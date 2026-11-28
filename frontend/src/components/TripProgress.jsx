@@ -42,7 +42,7 @@ export function isProgressStepLocked(stepNumber, currentStep, unlocks) {
   return false
 }
 
-export function TripProgress({ currentStep, variant = 'bar' }) {
+export function TripProgress({ currentStep, variant = 'bar', sticky = false }) {
   const slotRef = useRef(null)
   const [floating, setFloating] = useState(false)
   const [box, setBox] = useState({ left: 0, width: 0, height: 0 })
@@ -72,7 +72,7 @@ export function TripProgress({ currentStep, variant = 'bar' }) {
   const isStepLocked = (stepNumber) => isProgressStepLocked(stepNumber, currentStep, unlocks)
 
   useLayoutEffect(() => {
-    if (isSidebar) return
+    if (isSidebar || !sticky) return
     const slot = slotRef.current
     if (!slot) return
 
@@ -96,10 +96,13 @@ export function TripProgress({ currentStep, variant = 'bar' }) {
       observer?.disconnect()
       window.removeEventListener('resize', measure)
     }
-  }, [isSidebar])
+  }, [isSidebar, sticky])
 
   useEffect(() => {
-    if (isSidebar) return
+    if (isSidebar || !sticky) {
+      setFloating(false)
+      return undefined
+    }
     const slot = slotRef.current
     if (!slot) return
 
@@ -127,7 +130,7 @@ export function TripProgress({ currentStep, variant = 'bar' }) {
       window.removeEventListener('resize', onScroll)
       if (frame) cancelAnimationFrame(frame)
     }
-  }, [isSidebar])
+  }, [isSidebar, sticky])
 
   if (isSidebar) {
     return (
@@ -194,7 +197,7 @@ export function TripProgress({ currentStep, variant = 'bar' }) {
       style={floating ? { height: `${box.height}px` } : undefined}
     >
       <section
-        className={`trip-progress${floating ? ' is-floating' : ''}`}
+        className={`trip-progress${sticky ? '' : ' trip-progress--static'}${floating ? ' is-floating' : ''}`}
         style={floating ? { left: `${box.left}px`, width: `${box.width}px` } : undefined}
         aria-label="Trip planning progress"
       >

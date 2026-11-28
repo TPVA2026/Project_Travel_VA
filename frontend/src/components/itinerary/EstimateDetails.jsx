@@ -4,7 +4,7 @@ import {
   safeSourceUrl,
 } from '../../services/api.js'
 import { fmtMoney } from '../../services/mockData.js'
-import { formatMissingCostItem } from '../../services/tripEstimate.js'
+import { formatMissingCostList } from '../../services/tripEstimate.js'
 import EvaluationChecks from './EvaluationChecks.jsx'
 import Icon from '../common/Icon.jsx'
 
@@ -41,28 +41,34 @@ function DiningEstimateCard({ item }) {
 }
 
 export default function EstimateDetails({ plan, estimate, resolveName }) {
-  const missing = (estimate?.missingCombined || [])
-    .map((item) => formatMissingCostItem(item, resolveName))
-    .filter(Boolean)
+  const missing = formatMissingCostList(estimate?.missingCombined, resolveName)
   const verificationGroups = plan?.evaluation
     ? groupEvaluationReasons(plan.evaluation, plan.ranking, plan.planId || plan.id)
     : []
   const diningItems = estimate?.diningItems || []
 
   return (
-    <section className="estimate-details selected-wide" aria-labelledby="estimate-details-title">
-      <div className="selected-section-head">
-        <div>
-          <p className="page-eyebrow">Costs in context</p>
-          <h2 id="estimate-details-title">Understand your estimate</h2>
-          <p className="muted">
-            Known costs and clearly labelled estimates are added together. Missing costs stay outside
-            the total instead of becoming zero.
-          </p>
-        </div>
-      </div>
+    <details className="selected-disclosure estimate-details selected-wide">
+      <summary className="selected-disclosure-summary">
+        <span className="selected-disclosure-icon" aria-hidden="true">
+          <Icon name="info" size={18} />
+        </span>
+        <span className="selected-disclosure-copy">
+          <span className="selected-disclosure-title" id="estimate-details-title">
+            Understand your estimate &amp; verification checks
+          </span>
+          <span className="selected-disclosure-sub">
+            Dining estimates, cost assumptions, and check details
+          </span>
+        </span>
+        <span className={`selected-disclosure-badge${missing.length > 0 ? ' is-warn' : ''}`}>
+          {missing.length > 0 ? `${missing.length} missing` : 'All verified'}
+        </span>
+        <Icon name="chevronDown" size={17} className="selected-disclosure-chevron" />
+      </summary>
 
-      <div className="estimate-details-grid">
+      <div className="selected-disclosure-body">
+        <div className="estimate-details-grid">
         <div className="estimate-dining">
           <div className="estimate-subhead">
             <h3>Dining estimates</h3>
@@ -164,7 +170,8 @@ export default function EstimateDetails({ plan, estimate, resolveName }) {
             )}
           </div>
         </aside>
+        </div>
       </div>
-    </section>
+    </details>
   )
 }

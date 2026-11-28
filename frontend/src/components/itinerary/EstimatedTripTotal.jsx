@@ -1,5 +1,6 @@
+import { Link } from 'react-router-dom'
 import { fmtMoney } from '../../services/mockData.js'
-import { formatMissingCostItem } from '../../services/tripEstimate.js'
+import { formatMissingCostList } from '../../services/tripEstimate.js'
 import Icon from '../common/Icon.jsx'
 
 const SOURCE_BADGE = {
@@ -41,9 +42,7 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
   const total = estimate?.estimatedTotal
   const known = estimate?.knownTotal
   const complete = Boolean(estimate?.complete)
-  const missing = (estimate?.missingCombined || [])
-    .map((item) => formatMissingCostItem(item, resolveName))
-    .filter(Boolean)
+  const missing = formatMissingCostList(estimate?.missingCombined, resolveName)
   const shownMissing = missing.slice(0, 4)
   const extraMissing = missing.length - shownMissing.length
 
@@ -60,7 +59,7 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
           <Icon name="wallet" size={15} />
           Planning estimate
           <span className={`estimate-status ${complete ? 'is-complete' : 'is-partial'}`}>
-            {complete ? 'Complete' : 'Partial'}
+            {complete ? 'Complete' : 'Needs review · Partial'}
           </span>
         </p>
         <h2 id="trip-estimate-title">Estimated trip total</h2>
@@ -70,13 +69,13 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
             <small>VND</small>
           </p>
         ) : (
-          <p className="trip-estimate-amount trip-estimate-amount--unavailable">
-            Not enough data
+          <p className="trip-estimate-amount trip-estimate-amount--partial">
+            Partial estimate
           </p>
         )}
         {total == null && known != null && (
           <p className="trip-estimate-meta">
-            Known so far: {fmtMoney(known)} — the rest is missing, not zero.
+            Known so far: {fmtMoney(known)} — excluded items are not counted as zero.
           </p>
         )}
         {meta.length > 0 && <p className="trip-estimate-meta">For {meta.join(' · ')}</p>}
@@ -122,14 +121,17 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
           <p className="estimate-caveat">
             <Icon name="alert" size={14} />
             <span>
-              Not enough data for a full total.
+              Partial estimate — some costs are not included yet.
               {shownMissing.length > 0 && (
                 <>
                   {' '}Missing: {shownMissing.join(', ')}
                   {extraMissing > 0 ? ` and ${extraMissing} more` : ''}.
                 </>
               )}{' '}
-              Missing amounts are never treated as zero.
+              Missing amounts are never treated as zero.{' '}
+              <Link to="/" className="estimate-caveat-action">
+                Adjust trip details
+              </Link>
             </span>
           </p>
         )}

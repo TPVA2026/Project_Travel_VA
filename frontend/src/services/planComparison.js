@@ -18,14 +18,15 @@ function orderedDays(plan) {
 
 export function planStops(plan) {
   return orderedDays(plan).flatMap((day, dayIndex) => {
-    const dayNumber = Number(day?.dayNumber) || dayIndex + 1
+    const dayNumber = Number(day?.dayNumber ?? day?.day) || dayIndex + 1
     return orderedActivities(day).map((activity, index) => ({
       dayNumber,
-      activityId: activity?.activityId || `${dayNumber}-${index}`,
+      activityId: activity?.activityId || activity?.id || `${dayNumber}-${index}`,
       placeId: activity?.placeId == null ? '' : String(activity.placeId),
+      name: activity?.name ? String(activity.name) : '',
       type: activity?.type || 'activity',
-      startTime: activity?.startTime || '',
-      endTime: activity?.endTime || '',
+      startTime: activity?.startTime || activity?.start || '',
+      endTime: activity?.endTime || activity?.end || '',
     }))
   })
 }
@@ -36,13 +37,24 @@ export function planRoutes(plan, placesById) {
     if (!byDay.has(stop.dayNumber)) byDay.set(stop.dayNumber, [])
     byDay.get(stop.dayNumber).push({
       ...stop,
-      name: displayPlaceName(stop.placeId, placesById) || 'Unnamed stop',
+      name: displayPlaceName(stop.placeId, placesById, stop.name || null) || 'Unnamed stop',
       unique: false,
     })
   }
   return [...byDay.entries()]
     .sort((a, b) => a[0] - b[0])
     .map(([dayNumber, stops]) => ({ dayNumber, stops }))
+}
+
+export function planPaceLabel(plan) {
+  const days = orderedDays(plan)
+  const dayCount = days.length
+  if (dayCount === 0) return null
+  const stops = planStops(plan)
+  const avg = stops.length / dayCount
+  if (avg <= 2.5) return 'Relaxed pace'
+  if (avg <= 4) return 'Balanced pace'
+  return 'Packed pace'
 }
 
 export function routeSequence(plan) {
@@ -112,6 +124,12 @@ export function compareCandidatePlans(candidates, placesById) {
   const entries = (Array.isArray(candidates) ? candidates : []).map((candidate, index) => {
     const plan = candidate?.plan || {}
     const stops = planStops(plan)
+    const fallbackByPlaceId = new Map()
+    for (const stop of stops) {
+      if (stop.placeId && stop.name && !fallbackByPlaceId.has(stop.placeId)) {
+        fallbackByPlaceId.set(stop.placeId, stop.name)
+      }
+    }
     const placeIds = [...new Set(stops.map((stop) => stop.placeId).filter(Boolean))]
     const dayStats = planDayStats(plan)
     return {
@@ -122,8 +140,10 @@ export function compareCandidatePlans(candidates, placesById) {
       routes: planRoutes(plan, placesById),
       dayStats,
       mix: planMix(plan),
+      paceLabel: planPaceLabel(plan),
       placeIds,
-      placeNames: placeIds.map((id) => displayPlaceName(id, placesById) || id),
+      fallbackByPlaceId,
+      placeNames: placeIds.map((id) => displayPlaceName(id, placesById, fallbackByPlaceId.get(id) || null) || id),
       placeSet: placeIds.slice().sort().join('|'),
       sequence: stops.map((stop) => stop.placeId).filter(Boolean).join(' > '),
       uniquePlaceIds: [],
@@ -145,7 +165,7 @@ export function compareCandidatePlans(candidates, placesById) {
     )
     entry.uniquePlaceIds = uniquePlaceIds
     entry.uniqueNames = uniquePlaceIds.map(
-      (id) => displayPlaceName(id, placesById) || id
+      (id) => displayPlaceName(id, placesById, entry.fallbackByPlaceId.get(id) || null) || id
     )
     const difference = differenceCopy(entry, others)
     entry.difference = difference.text

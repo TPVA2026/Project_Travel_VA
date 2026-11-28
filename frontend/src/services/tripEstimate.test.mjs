@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import {
   formatMissingCostItem,
+  formatMissingCostList,
   getPlanEstimate,
   getTripChecklistItems,
 } from './tripEstimate.js'
@@ -77,6 +78,18 @@ test('missing cost labels resolve categories and activity names without internal
   )
   assert.equal(formatMissingCostItem('ATTR_UNKNOWN', () => null), 'An activity')
   assert.equal(formatMissingCostItem(null), null)
+  assert.deepEqual(
+    formatMissingCostList(['accommodation', 'ATTR_1', 'ATTR_2', 'ATTR_3'], () => null),
+    ['Stay', '3 activities']
+  )
+  assert.deepEqual(formatMissingCostList(['ATTR_1'], () => null), ['1 activity'])
+  assert.deepEqual(
+    formatMissingCostList(
+      ['act-1', 'act-2', 'act-1', 'dining'],
+      (id) => (id === 'act-1' ? 'Chùa Thiên Mụ' : null)
+    ),
+    ['Chùa Thiên Mụ', 'Dining', '1 activity']
+  )
 })
 
 test('checklist items follow the available stay, transport, and activity data', () => {

@@ -12,9 +12,32 @@ const TYPE_LABEL = {
 }
 
 const COST_STATUS_LABEL = {
-  KNOWN: 'Verified',
-  UNVERIFIED: 'Unverified',
-  NO_DATA: 'No data',
+  KNOWN: 'Price verified',
+  UNVERIFIED: 'Price unverified',
+  NO_DATA: 'Price unknown',
+}
+
+function parseClockMinutes(value) {
+  const match = /^(\d{1,2}):(\d{2})$/.exec(String(value || '').trim())
+  if (!match) return null
+  const hours = Number(match[1])
+  const minutes = Number(match[2])
+  if (hours > 23 || minutes > 59) return null
+  return hours * 60 + minutes
+}
+
+function formatTransferWarning(prevEndTime, startTime, travelLeg) {
+  if (!travelLeg || typeof travelLeg !== 'object') return null
+  const rawMinutes = travelLeg.durationMin ?? travelLeg.travel_minutes
+  if (rawMinutes == null || !Number.isFinite(Number(rawMinutes))) return null
+  const durationMin = Math.round(Number(rawMinutes))
+  const prev = parseClockMinutes(prevEndTime)
+  const next = parseClockMinutes(startTime)
+  if (prev != null && next != null && next >= prev && next - prev < durationMin + 5) {
+    return 'Tight transfer'
+  }
+  if (durationMin >= 45) return 'Long transfer'
+  return null
 }
 
 function costStatusClass(status) {
@@ -57,6 +80,7 @@ export default function ActivityCard({
   activity,
   place,
   travelLeg,
+  prevEndTime = null,
   showConnector = Boolean(travelLeg),
   destinationLabel,
   source,
@@ -108,6 +132,7 @@ export default function ActivityCard({
   const openingHours = place?.openingHours || null
   const referencePrice = place?.priceDisplay || null
   const connectorMeta = formatConnectorMeta(travelLeg)
+  const transferWarning = formatTransferWarning(prevEndTime, startTime, travelLeg)
   const mapsUrl = buildGoogleMapsUrl(name, place, activity, destinationLabel)
   const formattedCost =
     rawCost == null
@@ -127,6 +152,12 @@ export default function ActivityCard({
             <span className="tl-leg">
               <Icon name="bus" size={14} />
               <span className="tl-leg-text">{connectorMeta}</span>
+              {transferWarning && (
+                <span className="tl-leg-warn">
+                  <Icon name="alert" size={12} />
+                  {transferWarning}
+                </span>
+              )}
             </span>
           )}
         </div>

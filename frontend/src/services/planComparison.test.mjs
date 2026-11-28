@@ -6,6 +6,7 @@ import {
   compareCandidatePlans,
   planDayStats,
   planMix,
+  planPaceLabel,
   planStops,
   sharedDestination,
 } from './planComparison.js'
@@ -99,4 +100,22 @@ test('sharedDestination only returns one id when every plan matches', () => {
 test('candidateKey accepts both candidate and legacy plan shapes', () => {
   assert.equal(candidateKey(candidateA), 'a')
   assert.equal(candidateKey({ plan: { planId: 'legacy' } }), 'legacy')
+})
+
+test('planRoutes uses activity.name fallback instead of raw placeId when catalog misses an id', () => {
+  const planWithNames = candidate('named', [
+    {
+      dayNumber: 1,
+      activities: [
+        { activityId: 'a1', placeId: 'p1', name: 'Ngũ Hành Sơn', type: 'sightseeing', startTime: '08:30', endTime: '10:30' },
+        { activityId: 'a2', placeId: 'p2', name: 'Mì Quảng Bà Mua', type: 'dining', startTime: '11:30', endTime: '12:30' },
+      ],
+    },
+  ])
+  const [entry] = compareCandidatePlans([planWithNames], new Map())
+  assert.deepEqual(
+    entry.routes[0].stops.map((stop) => stop.name),
+    ['Ngũ Hành Sơn', 'Mì Quảng Bà Mua']
+  )
+  assert.equal(planPaceLabel(planWithNames.plan), 'Relaxed pace')
 })

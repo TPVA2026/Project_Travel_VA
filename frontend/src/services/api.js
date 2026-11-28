@@ -524,8 +524,8 @@ export function resolvePlaceName(placeId, placesById) {
   return placeFrom(placesById, placeId)?.name || null
 }
 
-export function displayPlaceName(placeId, placesById) {
-  return resolvePlaceName(placeId, placesById) || (placeId == null ? '' : String(placeId))
+export function displayPlaceName(placeId, placesById, fallbackName = null) {
+  return resolvePlaceName(placeId, placesById) || fallbackName || (placeId == null ? '' : String(placeId))
 }
 
 export function resolveDestinationName(destinationId, placesById) {
@@ -541,8 +541,15 @@ export function createNameResolver(plan, placesById) {
   const activityNames = new Map()
   for (const day of Array.isArray(plan?.days) ? plan.days : []) {
     for (const activity of Array.isArray(day?.activities) ? day.activities : []) {
-      if (activity?.activityId) {
-        activityNames.set(String(activity.activityId), displayPlaceName(activity.placeId, placesById))
+      const resolved = displayPlaceName(activity?.placeId, placesById, activity?.name || null)
+      if (activity?.activityId && resolved) {
+        activityNames.set(String(activity.activityId), resolved)
+      }
+      if (activity?.id && resolved) {
+        activityNames.set(String(activity.id), resolved)
+      }
+      if (activity?.placeId && activity?.name && !resolvePlaceName(activity.placeId, placesById)) {
+        activityNames.set(String(activity.placeId), String(activity.name))
       }
     }
   }

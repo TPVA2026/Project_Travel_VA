@@ -38,7 +38,7 @@ const FIELD_STEP = {
 const QUICK_EXAMPLES = [
   {
     id: "danang-2d",
-    label: "Try sample: Đà Nẵng · 2 days · 5M VND",
+    label: "Đà Nẵng · 2 days · 5M VND",
     departureLocation: "Hồ Chí Minh",
     destination: "Đà Nẵng",
     offsetDays: 7,
@@ -302,26 +302,39 @@ export default function TravelForm() {
   }, [formErrorFocus]);
 
   useEffect(() => {
-    if (!focusRequest) return;
+    if (!focusRequest) return undefined;
     const section = formRef.current?.querySelector(`[data-step="${focusRequest.step}"]`);
     const wanted = focusRequest.name ? CONTROL_NAME[focusRequest.name] ?? focusRequest.name : null;
     const control = wanted && [...(section?.querySelectorAll(`[data-error-for="${wanted}"], [name="${wanted}"]`) ?? [])].find(node => node.type !== "hidden" && !node.disabled);
     (control || section?.querySelector("[data-step-focus]:not([disabled])"))?.focus({ preventScroll: true });
-    const scrollTarget = formRef.current?.querySelector(".request-topbar") || formRef.current || section;
-    if (typeof scrollTarget?.scrollIntoView === "function") {
-      const clearance = typeof window !== "undefined" && window.matchMedia?.("(max-width: 1040px)")?.matches ? 80 : 88;
+
+    const adjustScroll = () => {
+      const scrollTarget = formRef.current?.querySelector(".request-topbar") || formRef.current?.closest(".plan-panel") || section || formRef.current;
+      if (typeof scrollTarget?.scrollIntoView !== "function") return;
       const rect = scrollTarget.getBoundingClientRect?.();
-      if (rect && rect.top < clearance) {
-        const reduced = typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+      const isMobile = typeof window !== "undefined" && Boolean(window.matchMedia?.("(max-width: 1040px)")?.matches);
+      const clearance = isMobile ? 76 : 84;
+      const viewportHeight = typeof window !== "undefined" ? (window.innerHeight || 0) : 0;
+      const reduced = typeof window !== "undefined" && Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches);
+      if (isMobile || !rect || rect.top < clearance || (viewportHeight > 0 && rect.top > viewportHeight * 0.45)) {
         scrollTarget.scrollIntoView({ block: "start", behavior: reduced ? "auto" : "smooth" });
       } else {
         scrollTarget.scrollIntoView({ block: "nearest" });
       }
+    };
+
+    if (typeof requestAnimationFrame === "function") {
+      const frame = requestAnimationFrame(adjustScroll);
+      return () => {
+        if (typeof cancelAnimationFrame === "function") cancelAnimationFrame(frame);
+      };
     }
+    adjustScroll();
+    return undefined;
   }, [focusRequest]);
 
   useEffect(() => {
-    if (formKey > 0 && step === PLACES) formRef.current?.querySelector("#departureLocation")?.focus();
+    if (formKey > 0 && step === PLACES) formRef.current?.querySelector("#departureLocation")?.focus({ preventScroll: true });
   }, [formKey, step]);
 
   useEffect(() => {
@@ -652,7 +665,7 @@ export default function TravelForm() {
               </Field>
             </div>
             <div className="request-examples" aria-label="Quick trip examples">
-              <span className="request-examples-label">Quick fill:</span>
+              <span className="request-examples-label">Try a sample:</span>
               <div className="request-example-pills">
                 {QUICK_EXAMPLES.map((example) => (
                   <button
