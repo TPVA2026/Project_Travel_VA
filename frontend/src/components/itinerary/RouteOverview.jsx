@@ -5,8 +5,8 @@ import {
 } from '../../services/api.js'
 import Icon from '../common/Icon.jsx'
 
-function placeName(placeId, placesById) {
-  return resolvePlaceName(placeId, placesById) || 'Unknown place'
+function placeName(placeId, placesById, fallbackName = null) {
+  return resolvePlaceName(placeId, placesById) || fallbackName || 'Unknown place'
 }
 
 function dayNumber(day, index) {
@@ -19,7 +19,7 @@ export default function RouteOverview({ plan, placesById }) {
       day,
       number: dayNumber(day, index),
       stops: (Array.isArray(day?.activities) ? day.activities : [])
-        .map((activity) => placeName(activity?.placeId, placesById)),
+        .map((activity) => placeName(activity?.placeId, placesById, activity?.name || null)),
     }))
     .filter((day) => day.stops.length > 0)
 

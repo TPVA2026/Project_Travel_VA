@@ -103,12 +103,16 @@ export default function ItineraryTimeline({
                     const source =
                       placeSource || activitySources?.get?.(String(act.activityId)) || null
 
+                    const prevAct = idx > 0 ? activities[idx - 1] : null
+                    const prevEndTime = prevAct?.end || prevAct?.endTime || null
+
                     return (
                       <ActivityCard
                         key={act.activityId || `${dayNumber}-${idx}`}
                         activity={act}
                         place={place}
                         travelLeg={idx > 0 ? leg : null}
+                        prevEndTime={prevEndTime}
                         showConnector={idx > 0}
                         destinationLabel={destinationLabel}
                         source={source}

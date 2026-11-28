@@ -15,6 +15,7 @@ import {
 } from '../../services/destinationImages.js'
 import { fmtMoney } from '../../services/mockData.js'
 import { compareCandidatePlans, sharedDestination } from '../../services/planComparison.js'
+import { formatMissingCostList } from '../../services/tripEstimate.js'
 import Icon from '../common/Icon.jsx'
 
 function money(value) {
@@ -131,12 +132,63 @@ function RankingLine({ ranking }) {
 }
 
 function CostLine({ cost }) {
+  const excluded = !cost.complete ? formatMissingCostList(cost.missing || []) : []
+  if (cost.complete) {
+    return (
+      <div className="card-cost-row">
+        <span className="cost-label">Total cost</span>
+        <strong className="card-cost">{money(cost.knownTotal)}</strong>
+      </div>
+    )
+  }
   return (
-    <div className="card-cost-row">
-      <span className="cost-label">
-        {cost.complete ? 'Total cost' : 'Known costs · partial'}
-      </span>
-      <strong className="card-cost">{money(cost.knownTotal)}</strong>
+    <div className="card-cost-row card-cost-row--partial">
+      <div className="card-cost-partial-head">
+        <span className="cost-label">Known costs · partial</span>
+        <span className="card-cost-partial-tag">Total unavailable</span>
+      </div>
+      <div className="card-cost-partial-body">
+        <strong className="card-cost card-cost--partial">{money(cost.knownTotal)}</strong>
+        {excluded.length > 0 && (
+          <span className="card-cost-excludes">Excludes: {excluded.join(', ')}</span>
+        )}
+      </div>
+    </div>
+  )
+}
+
+function ChecksStrip({ evaluation, routing }) {
+  const components = evaluation?.components
+  if (!components) return null
+  const costStatus = String(components.cost?.status || '').toUpperCase()
+  const scheduleStatus = String(components.schedule?.status || '').toUpperCase()
+  const costPill =
+    costStatus === 'FEASIBLE' || costStatus === 'PASS'
+      ? { label: 'Cost OK', tone: 'ok' }
+      : costStatus === 'INFEASIBLE' || costStatus === 'FAIL'
+        ? { label: 'Over budget', tone: 'danger' }
+        : { label: 'Cost partial', tone: 'warn' }
+  const hoursPill =
+    scheduleStatus === 'FEASIBLE' || scheduleStatus === 'PASS'
+      ? { label: 'Hours OK', tone: 'ok' }
+      : scheduleStatus === 'INFEASIBLE' || scheduleStatus === 'FAIL'
+        ? { label: 'Schedule conflict', tone: 'danger' }
+        : { label: 'Hours unverified', tone: 'warn' }
+  const routePill =
+    routing?.available && routing.total > 0
+      ? routing.unverified > 0
+        ? { label: `Legs ${routing.verified}/${routing.total}`, tone: 'warn' }
+        : { label: `Legs ${routing.verified}/${routing.total}`, tone: 'ok' }
+      : { label: 'Legs not checked', tone: 'warn' }
+
+  return (
+    <div className="card-checks-strip" aria-label="Verification breakdown">
+      {[costPill, hoursPill, routePill].map((item) => (
+        <span key={item.label} className={`card-check-pill card-check-pill--${item.tone}`}>
+          <Icon name={item.tone === 'ok' ? 'check' : item.tone === 'danger' ? 'alert' : 'info'} size={12} />
+          {item.label}
+        </span>
+      ))}
     </div>
   )
 }
@@ -341,12 +393,19 @@ function CandidateCard({
                   <Icon name="utensils" size={16} />
                   {entry.mix.meals} {entry.mix.meals === 1 ? 'meal' : 'meals'}
                 </span>
+                {entry.paceLabel && (
+                  <span>
+                    <Icon name="clock" size={16} />
+                    {entry.paceLabel}
+                  </span>
+                )}
               </div>
 
               <div className="card-details">
                 <RankingLine ranking={rank} />
                 <CostLine cost={cost} />
                 <RoutingLine evidence={routing} />
+                <ChecksStrip evaluation={candidate.evaluation} routing={routing} />
 
                 {isInfeasible && warnings.length > 0 && (
                   <p className="plan-note plan-note--danger">
@@ -588,41 +647,54 @@ function ComparisonMatrix({
   }, [differentRowCount])
 
   return (
-    <div className="compare-matrix-block">
-      <div className="compare-matrix-head">
-        <h3>Compare details</h3>
-        <div className="compare-matrix-tools">
-          <p className="muted small" aria-live="polite">
-            {focusedIndex != null
-              ? `Focused on Option ${focusedIndex + 1} · ${differentRowCount} ${
-                  differentRowCount === 1 ? 'row differs' : 'rows differ'
-                }.`
-              : differentRowCount === 1
-                ? '1 row differs.'
-                : `${differentRowCount} rows differ.`}
-          </p>
-          {focusedIndex != null && (
-            <button
-              type="button"
-              className="compare-focus-clear"
-              onClick={() => onToggleFocus?.(focusedIndex)}
-            >
-              Clear focus
-            </button>
-          )}
-          <ComparisonViewControl
-            differencesOnly={differencesOnly}
-            onChange={setDifferencesOnly}
-            disabled={differentRowCount === 0}
-          />
+    <details className="compare-matrix-block compare-disclosure">
+      <summary className="compare-disclosure-summary">
+        <span className="compare-disclosure-main">
+          <Icon name="swap" size={16} />
+          Compare details side-by-side
+        </span>
+        <span className="compare-disclosure-meta muted small">
+          {differentRowCount === 1
+            ? '1 row differs'
+            : `${differentRowCount} rows differ`}
+        </span>
+        <Icon name="chevronDown" size={18} className="compare-disclosure-chevron" />
+      </summary>
+      <div className="compare-disclosure-body">
+        <div className="compare-matrix-head">
+          <h3>Compare details</h3>
+          <div className="compare-matrix-tools">
+            <p className="muted small" aria-live="polite">
+              {focusedIndex != null
+                ? `Focused on Option ${focusedIndex + 1} · ${differentRowCount} ${
+                    differentRowCount === 1 ? 'row differs' : 'rows differ'
+                  }.`
+                : differentRowCount === 1
+                  ? '1 row differs.'
+                  : `${differentRowCount} rows differ.`}
+            </p>
+            {focusedIndex != null && (
+              <button
+                type="button"
+                className="compare-focus-clear"
+                onClick={() => onToggleFocus?.(focusedIndex)}
+              >
+                Clear focus
+              </button>
+            )}
+            <ComparisonViewControl
+              differencesOnly={differencesOnly}
+              onChange={setDifferencesOnly}
+              disabled={differentRowCount === 0}
+            />
+          </div>
         </div>
-      </div>
-      <div
-        className="compare-matrix-wrap"
-        role="region"
-        aria-label="Side-by-side plan comparison"
-        tabIndex={0}
-      >
+        <div
+          className="compare-matrix-wrap"
+          role="region"
+          aria-label="Side-by-side plan comparison"
+          tabIndex={0}
+        >
         <table className="compare-matrix">
           <thead>
             <tr>
@@ -686,7 +758,8 @@ function ComparisonMatrix({
       <p className="compare-matrix-hint muted small">
         Hover a plan to highlight its column. Swipe to compare every option.
       </p>
-    </div>
+      </div>
+    </details>
   )
 }
 
@@ -707,7 +780,7 @@ function DayByDayComparison({ entries, activeIndex, onHover }) {
   )
 
   return (
-    <details className="route-compare" open>
+    <details className="route-compare">
       <summary className="route-compare-summary">
         <span className="route-compare-summary-main">
           <Icon name="route" size={16} />
@@ -799,6 +872,25 @@ function DayByDayComparison({ entries, activeIndex, onHover }) {
   )
 }
 
+export function PlanSkeletonCard() {
+  return (
+    <div className="card plan-card plan-card--skeleton" aria-hidden="true">
+      <div className="skeleton-block skeleton-media" />
+      <div className="card-body">
+        <div className="skeleton-block skeleton-line skeleton-line--sm" />
+        <div className="skeleton-block skeleton-line skeleton-line--lg" />
+        <div className="skeleton-block skeleton-line skeleton-line--md" />
+      </div>
+      <div className="card-footer-action">
+        <div className="card-action-buttons">
+          <div className="skeleton-block skeleton-btn" />
+          <div className="skeleton-block skeleton-btn" />
+        </div>
+      </div>
+    </div>
+  )
+}
+
 export default function CandidateComparison({
   candidates,
   ranking,
@@ -806,6 +898,7 @@ export default function CandidateComparison({
   placesById,
   onSelectPlan,
   notice,
+  pendingSkeletonCount = 0,
 }) {
   const entries = useMemo(
     () => compareCandidatePlans(candidates, placesById),
@@ -939,6 +1032,10 @@ export default function CandidateComparison({
             onToggleFlip={() => toggleCardFlip(entry.index)}
           />
         ))}
+        {pendingSkeletonCount > 0 &&
+          Array.from({ length: pendingSkeletonCount }, (_, idx) => (
+            <PlanSkeletonCard key={`pending-skeleton-${idx}`} />
+          ))}
       </div>
 
       {entries.length > 1 && (

@@ -59,6 +59,31 @@ export function formatMissingCostItem(item, resolveName) {
   return 'An activity'
 }
 
+export function formatMissingCostList(items, resolveName) {
+  if (!Array.isArray(items) || items.length === 0) return []
+  const named = []
+  const seen = new Set()
+  let unnamedActivities = 0
+
+  for (const item of items) {
+    const label = formatMissingCostItem(item, resolveName)
+    if (!label) continue
+    if (label === 'An activity') {
+      unnamedActivities += 1
+      continue
+    }
+    if (!seen.has(label)) {
+      seen.add(label)
+      named.push(label)
+    }
+  }
+
+  if (unnamedActivities === 1) named.push('1 activity')
+  else if (unnamedActivities > 1) named.push(`${unnamedActivities} activities`)
+
+  return named
+}
+
 export function getPlanEstimate(plan) {
   const cost = plan?.evaluation?.components?.cost || null
   const projection = cost?.projection || null

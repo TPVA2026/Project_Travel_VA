@@ -211,25 +211,41 @@ function TransportCard({ item }) {
 export default function TripServices({ plan }) {
   if (!plan) return null
   const { stay, transport } = getPlanServiceItems(plan)
+  const hasAny = Boolean(stay || transport)
 
   return (
-    <section className="trip-services selected-wide" aria-labelledby="trip-services-heading">
-      <div className="services-head">
-        <div>
-          <p className="page-eyebrow">Stay &amp; transport</p>
-          <h2 id="trip-services-heading" className="services-title">
+    <details
+      className="selected-disclosure trip-services selected-wide"
+      open={hasAny}
+    >
+      <summary className="selected-disclosure-summary">
+        <span className="selected-disclosure-icon" aria-hidden="true">
+          <Icon name="bed" size={18} />
+        </span>
+        <span className="selected-disclosure-copy">
+          <span className="selected-disclosure-title" id="trip-services-heading">
+            Stay &amp; transport
+          </span>
+          <span className="selected-disclosure-sub">
             Where you stay and how you get there
-          </h2>
-          <p className="muted small">
-            These are reference details for this plan. Confirm prices and availability with the
-            provider before booking.
-          </p>
+          </span>
+        </span>
+        <span className={`selected-disclosure-badge${!hasAny ? ' is-warn' : ''}`}>
+          {hasAny ? 'Reference details' : 'No data yet'}
+        </span>
+        <Icon name="chevronDown" size={17} className="selected-disclosure-chevron" />
+      </summary>
+
+      <div className="selected-disclosure-body">
+        <p className="muted small selected-disclosure-note">
+          These are reference details for this plan. Confirm prices and availability with the
+          provider before booking.
+        </p>
+        <div className="services-grid">
+          <StayCard item={stay} />
+          <TransportCard item={transport} />
         </div>
       </div>
-      <div className="services-grid">
-        <StayCard item={stay} />
-        <TransportCard item={transport} />
-      </div>
-    </section>
+    </details>
   )
 }

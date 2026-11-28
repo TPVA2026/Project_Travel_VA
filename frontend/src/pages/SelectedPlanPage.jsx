@@ -16,7 +16,7 @@ import {
   createNameResolver,
 } from '../services/api.js'
 import {
-  formatMissingCostItem,
+  formatMissingCostList,
   getPlanEstimate,
   getTripChecklistItems,
 } from '../services/tripEstimate.js'
@@ -226,9 +226,7 @@ export default function SelectedPlanPage() {
       plan.destination ||
       ''
     const amount = (value, empty = 'Not included') => value == null ? empty : fmtMoney(value)
-    const missing = estimate.missingCombined
-      .map((item) => formatMissingCostItem(item, resolveName))
-      .filter(Boolean)
+    const missing = formatMissingCostList(estimate.missingCombined, resolveName)
     const doneCount = checklistItems.filter((item) => checkedChecklist[item.key]).length
     const summaryText = [
       `Your trip to ${destinationLabel || 'your destination'}`,
@@ -368,7 +366,7 @@ export default function SelectedPlanPage() {
     }
     return (
       <div className="selected-page-container">
-        <TripProgress currentStep={3} />
+        <TripProgress currentStep={3} sticky={false} />
         <div className="empty-chosen-view">
           <span className="empty-chosen-icon" aria-hidden="true">
             <Icon name="compass" size={34} />
@@ -524,7 +522,7 @@ export default function SelectedPlanPage() {
         )}
       </header>
 
-      <TripProgress currentStep={3} />
+      <TripProgress currentStep={3} sticky={false} />
 
       {loading && (
         <Loading message="Loading daily activity timeline, attractions, and dining..." />
@@ -581,28 +579,6 @@ export default function SelectedPlanPage() {
                 </div>
               </div>
             </div>
-          )}
-
-          <EstimatedTripTotal estimate={estimate} dayCount={dayCount} resolveName={resolveName} />
-
-          {checklistItems.length > 0 && (
-            <section className="checklist-prompt selected-wide" aria-labelledby="checklist-prompt-title">
-              <div className="checklist-prompt-icon" aria-hidden="true">
-                <Icon name="check" size={19} />
-              </div>
-              <div className="checklist-prompt-copy">
-                <h2 id="checklist-prompt-title">Before you go, use your checklist</h2>
-                <p>
-                  Confirm prices, opening hours, and travel times. Tick each item after checking it.
-                </p>
-              </div>
-              <div className="checklist-prompt-meta">
-                <span>{checklistDone} of {checklistItems.length} checked</span>
-                <button type="button" className="btn btn-primary" onClick={handleViewChecklist}>
-                  View checklist
-                </button>
-              </div>
-            </section>
           )}
 
           <section
@@ -683,16 +659,6 @@ export default function SelectedPlanPage() {
                         <span className="small-tip">
                           Adjust your budget or constraints and create a new plan.
                         </span>
-                      </span>
-                    </div>
-                  )}
-
-                  {plan.status === 'UNVERIFIED' && (
-                    <div className="plan-alert-box alert-unverified">
-                      <Icon name="info" size={16} />
-                      <span>
-                        <strong>Not fully verified.</strong> Missing amounts stay unverified and are
-                        not counted as zero.
                       </span>
                     </div>
                   )}
@@ -847,6 +813,7 @@ export default function SelectedPlanPage() {
             </div>
           </section>
 
+          <EstimatedTripTotal estimate={estimate} dayCount={dayCount} resolveName={resolveName} />
           <EstimateDetails plan={plan} estimate={estimate} resolveName={resolveName} />
           <TripServices plan={plan} />
           <RouteOverview plan={plan} placesById={placesById} />

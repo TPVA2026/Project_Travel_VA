@@ -18,7 +18,7 @@ import {
   getDestinationImage,
   getDestinationLabel,
 } from '../services/destinationImages.js'
-import CandidateComparison from '../components/comparison/CandidateComparison.jsx'
+import CandidateComparison, { PlanSkeletonCard } from '../components/comparison/CandidateComparison.jsx'
 import TripProgress from '../components/TripProgress.jsx'
 import Loading from '../components/common/Loading.jsx'
 import ErrorMessage from '../components/common/ErrorMessage.jsx'
@@ -371,7 +371,7 @@ export default function ResultsPage() {
     if (selectedPlanId === id) {
       clearSelectedPlan()
       setSelectedPlanId(null)
-      setActionNotice({ kind: 'info', message: 'Removed this plan from your trip.' })
+      setActionNotice(null)
       return
     }
     const plan = candidate.plan || {}
@@ -474,38 +474,19 @@ export default function ResultsPage() {
       {pendingRequest && aiLoading && (
         <div className="generating-panel" aria-busy="true">
           <Loading message={streamProgress
-                ? `Generating itinerary ${streamProgress.candidateIndex} of ${streamProgress.requestedCount}…`
-                : 'Building your plans'} />
+                ? `Checking travel times & budget — option ${streamProgress.candidateIndex} of ${streamProgress.requestedCount}…`
+                : 'Finding matching places and checking opening hours…'} />
           <p className="generating-note muted small">
-            This usually takes 30–90 seconds. Each option is checked against your budget,
+            This usually takes 1–2 minutes. Each option is checked against your budget,
             opening hours, and travel times before it appears.
           </p>
-          {(() => {
-            const skeletonCount = aiCandidates.length === 0
-              ? PIPELINE_MAX_CANDIDATES
-              : Math.max(0, PIPELINE_MAX_CANDIDATES - aiCandidates.length)
-            if (skeletonCount <= 0) return null
-            return (
-              <div className="cards plan-comparison-grid skeleton-grid" aria-hidden="true">
-                {Array.from({ length: skeletonCount }, (_, idx) => (
-                  <div className="card plan-card plan-card--skeleton" key={`skeleton-${idx}`}>
-                    <div className="skeleton-block skeleton-media" />
-                    <div className="card-body">
-                      <div className="skeleton-block skeleton-line skeleton-line--sm" />
-                      <div className="skeleton-block skeleton-line skeleton-line--lg" />
-                      <div className="skeleton-block skeleton-line skeleton-line--md" />
-                    </div>
-                    <div className="card-footer-action">
-                      <div className="card-action-buttons">
-                        <div className="skeleton-block skeleton-btn" />
-                        <div className="skeleton-block skeleton-btn" />
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )
-          })()}
+          {aiCandidates.length === 0 && (
+            <div className="cards plan-comparison-grid skeleton-grid" aria-hidden="true">
+              {Array.from({ length: PIPELINE_MAX_CANDIDATES }, (_, idx) => (
+                <PlanSkeletonCard key={`skeleton-${idx}`} />
+              ))}
+            </div>
+          )}
         </div>
       )}
 
@@ -523,7 +504,7 @@ export default function ResultsPage() {
             candidate={selectedCandidate}
             onClear={() => handleSelectCandidate(selectedCandidate)}
           />
-          {aiCandidates.length === 0 ? (
+          {!aiLoading && aiCandidates.length === 0 ? (
             <div className="empty-results-box">
               <span className="empty-icon" aria-hidden="true">
                 <Icon name="compass" size={26} />
@@ -536,13 +517,16 @@ export default function ResultsPage() {
                 Retry
               </button>
             </div>
-          ) : (
+          ) : aiCandidates.length > 0 ? (
             <CandidateComparison
               candidates={aiCandidates}
               ranking={pipeline.ranking}
               selectedPlanId={selectedPlanId}
               placesById={placesById}
               onSelectPlan={handleSelectCandidate}
+              pendingSkeletonCount={
+                aiLoading ? Math.max(0, PIPELINE_MAX_CANDIDATES - aiCandidates.length) : 0
+              }
               notice={
                 <>
                   {placeCatalogError && (
@@ -556,7 +540,7 @@ export default function ResultsPage() {
                 </>
               }
             />
-          )}
+          ) : null}
         </>
       )}
 
