@@ -2,7 +2,7 @@
   {
     "id": "OTM_VN_38_N560066512",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Phou Long",
     "source": "OpenTripMap",
     "sourceId": "N560066512",
@@ -13,13 +13,15 @@
     "longitude": 104.37666320800781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phou Long",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4655295501",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Đỉnh cao",
+    "city": "Thanh Hoa",
+    "name": "Cao Peak",
     "source": "OpenTripMap",
     "sourceId": "N4655295501",
     "sourceUrl": "https://opentripmap.com/en/card/N4655295501",
@@ -29,12 +31,14 @@
     "longitude": 104.54100799560547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cao Peak",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N5346495931",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Luong Dong Old Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5346495931",
@@ -45,12 +49,14 @@
     "longitude": 105.4118881225586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Luong Dong Old Bridge",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N5348524424",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5348524424",
@@ -61,13 +67,15 @@
     "longitude": 105.47491455078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N5428837821",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Đền Cửa Đạt",
+    "city": "Thanh Hoa",
+    "name": "Cua Dat Temple",
     "source": "OpenTripMap",
     "sourceId": "N5428837821",
     "sourceUrl": "https://opentripmap.com/en/card/N5428837821",
@@ -77,12 +85,14 @@
     "longitude": 105.28339385986328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cua Dat Temple",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N6841107486",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Lang Trech",
     "source": "OpenTripMap",
     "sourceId": "N6841107486",
@@ -93,13 +103,15 @@
     "longitude": 105.20254516601562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lang Trech",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4810006123",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Thác mây",
+    "city": "Thanh Hoa",
+    "name": "May Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4810006123",
     "sourceUrl": "https://opentripmap.com/en/card/N4810006123",
@@ -109,13 +121,15 @@
     "longitude": 105.44786834716797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "May Waterfall",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4862104723",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Suối cá Cẩm Lương",
+    "city": "Thanh Hoa",
+    "name": "Ca Cam Luong Stream",
     "source": "OpenTripMap",
     "sourceId": "N4862104723",
     "sourceUrl": "https://opentripmap.com/en/card/N4862104723",
@@ -125,12 +139,14 @@
     "longitude": 105.39044189453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ca Cam Luong Stream",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N7178651085",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "terrasse viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7178651085",
@@ -141,12 +157,14 @@
     "longitude": 105.114013671875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "terrasse viewpoint",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N7128335386",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Temple Inside a Cave",
     "source": "OpenTripMap",
     "sourceId": "N7128335386",
@@ -157,12 +175,14 @@
     "longitude": 105.47260284423828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Temple Inside a Cave",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N5661385221",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Cliffs and River View",
     "source": "OpenTripMap",
     "sourceId": "N5661385221",
@@ -173,12 +193,14 @@
     "longitude": 105.48103332519531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cliffs and River View",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N6215416985",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Waterfall Ban Hieu",
     "source": "OpenTripMap",
     "sourceId": "N6215416985",
@@ -189,13 +211,15 @@
     "longitude": 105.22257232666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Waterfall Ban Hieu",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N5191527721",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "khu bảo tồn thiên nhiên pù luông",
+    "city": "Thanh Hoa",
+    "name": "Pu luong Nature Reserve",
     "source": "OpenTripMap",
     "sourceId": "N5191527721",
     "sourceUrl": "https://opentripmap.com/en/card/N5191527721",
@@ -205,12 +229,14 @@
     "longitude": 105.17268371582031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pu luong Nature Reserve",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N5502405324",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "amazing rice fields",
     "source": "OpenTripMap",
     "sourceId": "N5502405324",
@@ -221,12 +247,14 @@
     "longitude": 105.12553405761719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "amazing rice fields",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N7127685586",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Hieu Waterfall (Thac Hieu)",
     "source": "OpenTripMap",
     "sourceId": "N7127685586",
@@ -237,12 +265,14 @@
     "longitude": 105.23030853271484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hieu Waterfall (Thac Hieu)",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N6872778385",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Ko Muong",
     "source": "OpenTripMap",
     "sourceId": "N6872778385",
@@ -253,12 +283,14 @@
     "longitude": 105.13155364990234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ko Muong",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N6458081785",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Kho Muong Cave",
     "source": "OpenTripMap",
     "sourceId": "N6458081785",
@@ -269,12 +301,14 @@
     "longitude": 105.13790893554688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kho Muong Cave",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N6872778485",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Ko Muong Cave",
     "source": "OpenTripMap",
     "sourceId": "N6872778485",
@@ -285,13 +319,15 @@
     "longitude": 105.1352767944336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ko Muong Cave",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4862104722",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Đảo nghi sơn",
+    "city": "Thanh Hoa",
+    "name": "Nghi son Island",
     "source": "OpenTripMap",
     "sourceId": "N4862104722",
     "sourceUrl": "https://opentripmap.com/en/card/N4862104722",
@@ -301,12 +337,14 @@
     "longitude": 105.82057189941406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nghi son Island",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N5406316125",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Thanh Hoa Train Station",
     "source": "OpenTripMap",
     "sourceId": "N5406316125",
@@ -317,12 +355,14 @@
     "longitude": 105.76783752441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Hoa Train Station",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_Q770339",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Ben En National Park",
     "source": "OpenTripMap",
     "sourceId": "Q770339",
@@ -333,13 +373,15 @@
     "longitude": 105.5250015258789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ben En National Park",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_Q2791723",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Bà Triệu Temple",
+    "city": "Thanh Hoa",
+    "name": "Ba Trieu Temple",
     "source": "OpenTripMap",
     "sourceId": "Q2791723",
     "sourceUrl": "https://opentripmap.com/en/card/Q2791723",
@@ -349,12 +391,14 @@
     "longitude": 105.81950378417969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Trieu Temple",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_Q7023385",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Nhoi mountain",
     "source": "OpenTripMap",
     "sourceId": "Q7023385",
@@ -365,13 +409,15 @@
     "longitude": 105.74939727783203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nhoi mountain",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N5064468223",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Nhà Ngoại",
+    "city": "Thanh Hoa",
+    "name": "Nha Ngoai",
     "source": "OpenTripMap",
     "sourceId": "N5064468223",
     "sourceUrl": "https://opentripmap.com/en/card/N5064468223",
@@ -381,13 +427,15 @@
     "longitude": 105.66352081298828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha Ngoai",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4914540921",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Ngoại",
+    "city": "Thanh Hoa",
+    "name": "Ngoai",
     "source": "OpenTripMap",
     "sourceId": "N4914540921",
     "sourceUrl": "https://opentripmap.com/en/card/N4914540921",
@@ -397,13 +445,15 @@
     "longitude": 105.65416717529297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoai",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N7234548185",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Chua Dai Bi",
+    "city": "Thanh Hoa",
+    "name": "Dai Bi Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7234548185",
     "sourceUrl": "https://opentripmap.com/en/card/N7234548185",
@@ -413,12 +463,14 @@
     "longitude": 105.7739028930664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Bi Pagoda",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4565113392",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Le Loi Statue",
     "source": "OpenTripMap",
     "sourceId": "N4565113392",
@@ -429,13 +481,15 @@
     "longitude": 105.77628326416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Le Loi Statue",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_W156190623",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Nhà Thờ",
+    "city": "Thanh Hoa",
+    "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "W156190623",
     "sourceUrl": "https://opentripmap.com/en/card/W156190623",
@@ -445,12 +499,14 @@
     "longitude": 105.77879333496094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Church",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4929589834",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Park",
     "source": "OpenTripMap",
     "sourceId": "N4929589834",
@@ -461,12 +517,14 @@
     "longitude": 105.78202819824219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Park",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4568730196",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Cathedral",
     "source": "OpenTripMap",
     "sourceId": "N4568730196",
@@ -477,12 +535,14 @@
     "longitude": 105.7787857055664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cathedral",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N6030274813",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Exhibition Centre",
     "source": "OpenTripMap",
     "sourceId": "N6030274813",
@@ -493,13 +553,15 @@
     "longitude": 105.80069732666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Exhibition Centre",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N8219764912",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Chùa Bảo Phúc",
+    "city": "Thanh Hoa",
+    "name": "Bao Phuc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8219764912",
     "sourceUrl": "https://opentripmap.com/en/card/N8219764912",
@@ -509,13 +571,15 @@
     "longitude": 105.80545806884766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bao Phuc Pagoda",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_W647769570",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Đền Cô Tiên",
+    "city": "Thanh Hoa",
+    "name": "Co Tien Temple",
     "source": "OpenTripMap",
     "sourceId": "W647769570",
     "sourceUrl": "https://opentripmap.com/en/card/W647769570",
@@ -525,13 +589,15 @@
     "longitude": 105.88654327392578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Tien Temple",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N8434370595",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Đền Đệ Tứ",
+    "city": "Thanh Hoa",
+    "name": "De Tu Temple",
     "source": "OpenTripMap",
     "sourceId": "N8434370595",
     "sourceUrl": "https://opentripmap.com/en/card/N8434370595",
@@ -541,13 +607,15 @@
     "longitude": 105.89167785644531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "De Tu Temple",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_W688119366",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Cồn Dứa",
+    "city": "Thanh Hoa",
+    "name": "Con Dua",
     "source": "OpenTripMap",
     "sourceId": "W688119366",
     "sourceUrl": "https://opentripmap.com/en/card/W688119366",
@@ -557,13 +625,15 @@
     "longitude": 105.88903045654297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Con Dua",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_W647769583",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Đền Thờ Tô Hiến Thành",
+    "city": "Thanh Hoa",
+    "name": "To Hien Thanh Temple",
     "source": "OpenTripMap",
     "sourceId": "W647769583",
     "sourceUrl": "https://opentripmap.com/en/card/W647769583",
@@ -573,13 +643,15 @@
     "longitude": 105.8951416015625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "To Hien Thanh Temple",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N8434370594",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Chùa Phước Hải",
+    "city": "Thanh Hoa",
+    "name": "Phuoc Hai Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8434370594",
     "sourceUrl": "https://opentripmap.com/en/card/N8434370594",
@@ -589,12 +661,14 @@
     "longitude": 105.89168548583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Hai Pagoda",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N5951728941",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "175m",
     "source": "OpenTripMap",
     "sourceId": "N5951728941",
@@ -605,13 +679,15 @@
     "longitude": 105.94620513916016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "175m",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N2774487978",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Nhà Nghỉ Ngân Khánh",
+    "city": "Thanh Hoa",
+    "name": "Nha Nghi Ngan Khanh",
     "source": "OpenTripMap",
     "sourceId": "N2774487978",
     "sourceUrl": "https://opentripmap.com/en/card/N2774487978",
@@ -621,13 +697,15 @@
     "longitude": 105.93153381347656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha Nghi Ngan Khanh",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4148782540",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Trường tiểu học Nga Thủy",
+    "city": "Thanh Hoa",
+    "name": "Truong tieu hoc Nga Thuy",
     "source": "OpenTripMap",
     "sourceId": "N4148782540",
     "sourceUrl": "https://opentripmap.com/en/card/N4148782540",
@@ -637,13 +715,15 @@
     "longitude": 105.98379516601562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truong tieu hoc Nga Thuy",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_W762771467",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Bảo tàng tỉnh Thanh Hóa",
+    "city": "Thanh Hoa",
+    "name": "Thanh Hoa Provincial Museum",
     "source": "OpenTripMap",
     "sourceId": "W762771467",
     "sourceUrl": "https://opentripmap.com/en/card/W762771467",
@@ -653,12 +733,14 @@
     "longitude": 105.78018951416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Hoa Provincial Museum",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4712021579",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "147m",
     "source": "OpenTripMap",
     "sourceId": "N4712021579",
@@ -669,12 +751,14 @@
     "longitude": 105.74021911621094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "147m",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4712021580",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "116m",
     "source": "OpenTripMap",
     "sourceId": "N4712021580",
@@ -685,13 +769,15 @@
     "longitude": 105.78107452392578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "116m",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4712809819",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Trường Lệ",
+    "city": "Thanh Hoa",
+    "name": "Truong Le",
     "source": "OpenTripMap",
     "sourceId": "N4712809819",
     "sourceUrl": "https://opentripmap.com/en/card/N4712809819",
@@ -701,12 +787,14 @@
     "longitude": 105.89540100097656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truong Le",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_W675939897",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Lam SonOpera House",
     "source": "OpenTripMap",
     "sourceId": "W675939897",
@@ -717,12 +805,14 @@
     "longitude": 105.77235412597656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lam SonOpera House",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N6330279018",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6330279018",
@@ -733,13 +823,15 @@
     "longitude": 105.78704833984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pagoda",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N8434370605",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Chùa Tranh",
+    "city": "Thanh Hoa",
+    "name": "Tranh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8434370605",
     "sourceUrl": "https://opentripmap.com/en/card/N8434370605",
@@ -749,12 +841,14 @@
     "longitude": 105.88301086425781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tranh Pagoda",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N6330280389",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6330280389",
@@ -765,13 +859,15 @@
     "longitude": 105.78324127197266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pagoda",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_W647764738",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Nghĩa Trang Liệt Sỹ Sầm Sơn",
+    "city": "Thanh Hoa",
+    "name": "Sam Son Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W647764738",
     "sourceUrl": "https://opentripmap.com/en/card/W647764738",
@@ -781,12 +877,14 @@
     "longitude": 105.88386535644531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sam Son Martyrs' Cemetery",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_W242169982",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Citadel of the Ho Dynasty",
     "source": "OpenTripMap",
     "sourceId": "W242169982",
@@ -797,12 +895,14 @@
     "longitude": 105.60446166992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Citadel of the Ho Dynasty",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_Q5157981",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Con Moong Cave",
     "source": "OpenTripMap",
     "sourceId": "Q5157981",
@@ -813,12 +913,14 @@
     "longitude": 105.6050033569336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Con Moong Cave",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N7577790285",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "Nam Giao Altar",
     "source": "OpenTripMap",
     "sourceId": "N7577790285",
@@ -829,12 +931,14 @@
     "longitude": 105.6226806640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam Giao Altar",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N7577790286",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
+    "city": "Thanh Hoa",
     "name": "La Thanh Outer Wall",
     "source": "OpenTripMap",
     "sourceId": "N7577790286",
@@ -845,13 +949,15 @@
     "longitude": 105.6177978515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "La Thanh Outer Wall",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4347786689",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Đền soong",
+    "city": "Thanh Hoa",
+    "name": "Soong Temple",
     "source": "OpenTripMap",
     "sourceId": "N4347786689",
     "sourceUrl": "https://opentripmap.com/en/card/N4347786689",
@@ -861,13 +967,15 @@
     "longitude": 105.85674285888672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Soong Temple",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N4347784689",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Đền rồng",
+    "city": "Thanh Hoa",
+    "name": "Rong Temple",
     "source": "OpenTripMap",
     "sourceId": "N4347784689",
     "sourceUrl": "https://opentripmap.com/en/card/N4347784689",
@@ -877,13 +985,15 @@
     "longitude": 105.85880279541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rong Temple",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_N2594175511",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "Bảo Tàng Thanh Nhà Hồ",
+    "city": "Thanh Hoa",
+    "name": "Thanh Nha Ho Museum",
     "source": "OpenTripMap",
     "sourceId": "N2594175511",
     "sourceUrl": "https://opentripmap.com/en/card/N2594175511",
@@ -893,13 +1003,15 @@
     "longitude": 105.60807037353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Nha Ho Museum",
+    "cityEn": "Thanh Hoa"
   },
   {
     "id": "OTM_VN_38_W477640073",
     "destinationId": "VN_38",
-    "city": "Thanh Hoá",
-    "name": "nghĩa trang",
+    "city": "Thanh Hoa",
+    "name": "Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W477640073",
     "sourceUrl": "https://opentripmap.com/en/card/W477640073",
@@ -909,6 +1021,8 @@
     "longitude": 105.6248779296875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cemetery",
+    "cityEn": "Thanh Hoa"
   }
 ]

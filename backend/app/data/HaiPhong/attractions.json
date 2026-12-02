@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_31_Q1532226",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Temple of Literature, Mao Điền",
+    "city": "Hai Phong",
+    "name": "Temple of Literature, Mao Dien",
     "source": "OpenTripMap",
     "sourceId": "Q1532226",
     "sourceUrl": "https://opentripmap.com/en/card/Q1532226",
@@ -13,13 +13,15 @@
     "longitude": 106.18611145019531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Temple of Literature, Mao Dien",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4319342389",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Hiệp sdtb",
+    "city": "Hai Phong",
+    "name": "Hiep sdtb",
     "source": "OpenTripMap",
     "sourceId": "N4319342389",
     "sourceUrl": "https://opentripmap.com/en/card/N4319342389",
@@ -29,13 +31,15 @@
     "longitude": 106.47190856933594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hiep sdtb",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W287211315",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa Trang TP. Hải Dương",
+    "city": "Hai Phong",
+    "name": "TP. Hai Duong Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W287211315",
     "sourceUrl": "https://opentripmap.com/en/card/W287211315",
@@ -45,13 +49,15 @@
     "longitude": 106.33535766601562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TP. Hai Duong Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628287021",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Làng Cập Nhất",
+    "city": "Hai Phong",
+    "name": "Cap Nhat Communal House",
     "source": "OpenTripMap",
     "sourceId": "W628287021",
     "sourceUrl": "https://opentripmap.com/en/card/W628287021",
@@ -61,12 +67,14 @@
     "longitude": 106.36649322509766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cap Nhat Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7579341085",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hoa’s House",
     "source": "OpenTripMap",
     "sourceId": "N7579341085",
@@ -77,13 +85,15 @@
     "longitude": 106.43120574951172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa’s House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5934425175",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Đồng Neo",
+    "city": "Hai Phong",
+    "name": "Dong Neo Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5934425175",
     "sourceUrl": "https://opentripmap.com/en/card/N5934425175",
@@ -93,13 +103,15 @@
     "longitude": 106.36569213867188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Neo Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628801979",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Đại Khánh",
+    "city": "Hai Phong",
+    "name": "Dai Khanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W628801979",
     "sourceUrl": "https://opentripmap.com/en/card/W628801979",
@@ -109,13 +121,15 @@
     "longitude": 106.395751953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Khanh Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3226328921",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đài tưởng niệm liệt sĩ Thanh Hà",
+    "city": "Hai Phong",
+    "name": "Thanh Ha Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "N3226328921",
     "sourceUrl": "https://opentripmap.com/en/card/N3226328921",
@@ -125,13 +139,15 @@
     "longitude": 106.42472839355469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Ha Martyrs' Memorial",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628802122",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Cả",
+    "city": "Hai Phong",
+    "name": "Ca Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W628802122",
     "sourceUrl": "https://opentripmap.com/en/card/W628802122",
@@ -141,13 +157,15 @@
     "longitude": 106.40777587890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ca Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N481837580",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "nghĩa trang liệt sĩ xã Cẩm Phúc",
+    "city": "Hai Phong",
+    "name": "Cam Phuc Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N481837580",
     "sourceUrl": "https://opentripmap.com/en/card/N481837580",
@@ -157,13 +175,15 @@
     "longitude": 106.20369720458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cam Phuc Commune Martyrs' Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2882846641",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà máy Sứ Hải Dương",
+    "city": "Hai Phong",
+    "name": "Nha may Su Hai Duong",
     "source": "OpenTripMap",
     "sourceId": "N2882846641",
     "sourceUrl": "https://opentripmap.com/en/card/N2882846641",
@@ -173,13 +193,15 @@
     "longitude": 106.32377624511719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha may Su Hai Duong",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W858175477",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đông Thuần Pagoda",
+    "city": "Hai Phong",
+    "name": "Dong Thuan Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W858175477",
     "sourceUrl": "https://opentripmap.com/en/card/W858175477",
@@ -189,12 +211,14 @@
     "longitude": 106.32794189453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Thuan Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6373563060",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Nha Banh Dau",
     "source": "OpenTripMap",
     "sourceId": "N6373563060",
@@ -205,13 +229,15 @@
     "longitude": 106.33312225341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha Banh Dau",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7324232448",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Linh Thông",
+    "city": "Hai Phong",
+    "name": "Linh Thong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7324232448",
     "sourceUrl": "https://opentripmap.com/en/card/N7324232448",
@@ -221,13 +247,15 @@
     "longitude": 106.33151245117188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Thong Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629203851",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Mẫu",
+    "city": "Hai Phong",
+    "name": "Mother Goddess Temple",
     "source": "OpenTripMap",
     "sourceId": "W629203851",
     "sourceUrl": "https://opentripmap.com/en/card/W629203851",
@@ -237,13 +265,15 @@
     "longitude": 106.37446594238281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mother Goddess Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629051504",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà thờ Giáo xứ Nhân Nghĩa",
+    "city": "Hai Phong",
+    "name": "Nhan Nghia Parish Church",
     "source": "OpenTripMap",
     "sourceId": "W629051504",
     "sourceUrl": "https://opentripmap.com/en/card/W629051504",
@@ -253,13 +283,15 @@
     "longitude": 106.36518096923828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nhan Nghia Parish Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628043704",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang Liệt sĩ Xã Quyết Thắng",
+    "city": "Hai Phong",
+    "name": "Quyet Thang Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W628043704",
     "sourceUrl": "https://opentripmap.com/en/card/W628043704",
@@ -269,13 +301,15 @@
     "longitude": 106.38494110107422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quyet Thang Commune Martyrs' Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629203781",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang Liệt sĩ Xã Nam Đồng",
+    "city": "Hai Phong",
+    "name": "Nam Dong Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W629203781",
     "sourceUrl": "https://opentripmap.com/en/card/W629203781",
@@ -285,13 +319,15 @@
     "longitude": 106.36406707763672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam Dong Commune Martyrs' Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628287093",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Miếu Đình Tứ Giáp",
+    "city": "Hai Phong",
+    "name": "Dinh Tu Giap Shrine",
     "source": "OpenTripMap",
     "sourceId": "W628287093",
     "sourceUrl": "https://opentripmap.com/en/card/W628287093",
@@ -301,13 +337,15 @@
     "longitude": 106.38139343261719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dinh Tu Giap Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628043705",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Cảnh Linh",
+    "city": "Hai Phong",
+    "name": "Canh Linh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W628043705",
     "sourceUrl": "https://opentripmap.com/en/card/W628043705",
@@ -317,13 +355,15 @@
     "longitude": 106.39215850830078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Canh Linh Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629203731",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang Liệt sĩ Phường Ái Quốc",
+    "city": "Hai Phong",
+    "name": "Ai Quoc Ward Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W629203731",
     "sourceUrl": "https://opentripmap.com/en/card/W629203731",
@@ -333,13 +373,15 @@
     "longitude": 106.38096618652344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ai Quoc Ward Martyrs' Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7324242151",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Bảo tàng Hải Dương",
+    "city": "Hai Phong",
+    "name": "Hai Duong Museum",
     "source": "OpenTripMap",
     "sourceId": "N7324242151",
     "sourceUrl": "https://opentripmap.com/en/card/N7324242151",
@@ -349,13 +391,15 @@
     "longitude": 106.32994079589844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Duong Museum",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628801971",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền An Liệt",
+    "city": "Hai Phong",
+    "name": "An Liet Temple",
     "source": "OpenTripMap",
     "sourceId": "W628801971",
     "sourceUrl": "https://opentripmap.com/en/card/W628801971",
@@ -365,13 +409,15 @@
     "longitude": 106.4017105102539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Liet Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628802245",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Miếu Nhân Lỳ",
+    "city": "Hai Phong",
+    "name": "Nhan Ly Shrine",
     "source": "OpenTripMap",
     "sourceId": "W628802245",
     "sourceUrl": "https://opentripmap.com/en/card/W628802245",
@@ -381,13 +427,15 @@
     "longitude": 106.42220306396484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nhan Ly Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628802255",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Xuân An",
+    "city": "Hai Phong",
+    "name": "Xuan An Communal House",
     "source": "OpenTripMap",
     "sourceId": "W628802255",
     "sourceUrl": "https://opentripmap.com/en/card/W628802255",
@@ -397,13 +445,15 @@
     "longitude": 106.421142578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan An Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628746702",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Minh Khánh",
+    "city": "Hai Phong",
+    "name": "Minh Khanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W628746702",
     "sourceUrl": "https://opentripmap.com/en/card/W628746702",
@@ -413,13 +463,15 @@
     "longitude": 106.42866516113281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Minh Khanh Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629051497",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Nhân Nghĩa",
+    "city": "Hai Phong",
+    "name": "Nhan Nghia Communal House",
     "source": "OpenTripMap",
     "sourceId": "W629051497",
     "sourceUrl": "https://opentripmap.com/en/card/W629051497",
@@ -429,13 +481,15 @@
     "longitude": 106.36166381835938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nhan Nghia Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629203787",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Chùa Văn Xá",
+    "city": "Hai Phong",
+    "name": "Van Xa Communal House and Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W629203787",
     "sourceUrl": "https://opentripmap.com/en/card/W629203787",
@@ -445,13 +499,15 @@
     "longitude": 106.37882995605469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Xa Communal House and Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629203783",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Gạo",
+    "city": "Hai Phong",
+    "name": "Gao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W629203783",
     "sourceUrl": "https://opentripmap.com/en/card/W629203783",
@@ -461,12 +517,14 @@
     "longitude": 106.37004852294922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gao Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W858602498",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hai Duong Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "W858602498",
@@ -477,13 +535,15 @@
     "longitude": 106.33428192138672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Duong Catholic Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628801977",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Phường Rối nước xã Thanh Hải",
+    "city": "Hai Phong",
+    "name": "Phuong Roi nuoc xa Thanh Hai",
     "source": "OpenTripMap",
     "sourceId": "W628801977",
     "sourceUrl": "https://opentripmap.com/en/card/W628801977",
@@ -493,12 +553,14 @@
     "longitude": 106.40152740478516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuong Roi nuoc xa Thanh Hai",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3697284586",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Venus Cinema",
     "source": "OpenTripMap",
     "sourceId": "N3697284586",
@@ -509,12 +571,14 @@
     "longitude": 106.31827545166016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Venus Cinema",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3939072232",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "RameStar",
     "source": "OpenTripMap",
     "sourceId": "N3939072232",
@@ -525,13 +589,15 @@
     "longitude": 106.30315399169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "RameStar",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628802055",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Lôi Động",
+    "city": "Hai Phong",
+    "name": "Loi Dong Communal House",
     "source": "OpenTripMap",
     "sourceId": "W628802055",
     "sourceUrl": "https://opentripmap.com/en/card/W628802055",
@@ -541,13 +607,15 @@
     "longitude": 106.39998626708984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Loi Dong Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W784087634",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Hội thánh Tin Lành Hải Dương",
+    "city": "Hai Phong",
+    "name": "Hai Duong Protestant Church",
     "source": "OpenTripMap",
     "sourceId": "W784087634",
     "sourceUrl": "https://opentripmap.com/en/card/W784087634",
@@ -557,13 +625,15 @@
     "longitude": 106.32778930664062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Duong Protestant Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629203717",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Hưng Phúc",
+    "city": "Hai Phong",
+    "name": "Hung Phuc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W629203717",
     "sourceUrl": "https://opentripmap.com/en/card/W629203717",
@@ -573,13 +643,15 @@
     "longitude": 106.3611831665039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung Phuc Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628287022",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đồng Ngọ Buddhist Temple",
+    "city": "Hai Phong",
+    "name": "Dong Ngo Buddhist Temple",
     "source": "OpenTripMap",
     "sourceId": "W628287022",
     "sourceUrl": "https://opentripmap.com/en/card/W628287022",
@@ -589,13 +661,15 @@
     "longitude": 106.36680603027344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Ngo Buddhist Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629203720",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Kim Độ",
+    "city": "Hai Phong",
+    "name": "Kim Do Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W629203720",
     "sourceUrl": "https://opentripmap.com/en/card/W629203720",
@@ -605,13 +679,15 @@
     "longitude": 106.36026000976562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Do Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628043709",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Đò",
+    "city": "Hai Phong",
+    "name": "Do Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W628043709",
     "sourceUrl": "https://opentripmap.com/en/card/W628043709",
@@ -621,13 +697,15 @@
     "longitude": 106.37824249267578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Do Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W629051476",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Ngo",
+    "city": "Hai Phong",
+    "name": "Ngo Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W629051476",
     "sourceUrl": "https://opentripmap.com/en/card/W629051476",
@@ -637,13 +715,15 @@
     "longitude": 106.36469268798828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngo Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W858602480",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chua Thien Phuc",
+    "city": "Hai Phong",
+    "name": "Thien Phuc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W858602480",
     "sourceUrl": "https://opentripmap.com/en/card/W858602480",
@@ -653,13 +733,15 @@
     "longitude": 106.33456420898438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Phuc Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N9039314692",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Điện thờ",
+    "city": "Hai Phong",
+    "name": "Shrine",
     "source": "OpenTripMap",
     "sourceId": "N9039314692",
     "sourceUrl": "https://opentripmap.com/en/card/N9039314692",
@@ -669,13 +751,15 @@
     "longitude": 106.27375030517578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W628801983",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang Liệt sĩ xã Thanh Hải",
+    "city": "Hai Phong",
+    "name": "Thanh Hai Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W628801983",
     "sourceUrl": "https://opentripmap.com/en/card/W628801983",
@@ -685,13 +769,15 @@
     "longitude": 106.40206909179688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Hai Commune Martyrs' Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N880247538",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Sao Đỏ",
+    "city": "Hai Phong",
+    "name": "Sao Do",
     "source": "OpenTripMap",
     "sourceId": "N880247538",
     "sourceUrl": "https://opentripmap.com/en/card/N880247538",
@@ -701,12 +787,14 @@
     "longitude": 106.38786315917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sao Do",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N8615755117",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Con Son",
     "source": "OpenTripMap",
     "sourceId": "N8615755117",
@@ -717,13 +805,15 @@
     "longitude": 106.38233947753906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Con Son",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W626399699",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Quốc Phụ",
+    "city": "Hai Phong",
+    "name": "Quoc Phu Temple",
     "source": "OpenTripMap",
     "sourceId": "W626399699",
     "sourceUrl": "https://opentripmap.com/en/card/W626399699",
@@ -733,13 +823,15 @@
     "longitude": 106.37168884277344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quoc Phu Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N880585795",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "đền Kiếp Bạc",
+    "city": "Hai Phong",
+    "name": "Kiep Bac Temple",
     "source": "OpenTripMap",
     "sourceId": "N880585795",
     "sourceUrl": "https://opentripmap.com/en/card/N880585795",
@@ -749,13 +841,15 @@
     "longitude": 106.328369140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kiep Bac Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5909090618",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Sùng Nghiêm",
+    "city": "Hai Phong",
+    "name": "Sung Nghiem Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5909090618",
     "sourceUrl": "https://opentripmap.com/en/card/N5909090618",
@@ -765,13 +859,15 @@
     "longitude": 106.33167266845703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sung Nghiem Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W529188257",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Chu Văn An",
+    "city": "Hai Phong",
+    "name": "Chu Van An Temple",
     "source": "OpenTripMap",
     "sourceId": "W529188257",
     "sourceUrl": "https://opentripmap.com/en/card/W529188257",
@@ -781,13 +877,15 @@
     "longitude": 106.35926818847656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chu Van An Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W625966631",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền thờ Bà chúa Sao Sa",
+    "city": "Hai Phong",
+    "name": "Ba chua Sao Sa Temple",
     "source": "OpenTripMap",
     "sourceId": "W625966631",
     "sourceUrl": "https://opentripmap.com/en/card/W625966631",
@@ -797,13 +895,15 @@
     "longitude": 106.3559341430664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba chua Sao Sa Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5141145956",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Khu di tích Côn Sơn - Kiếp Bạc",
+    "city": "Hai Phong",
+    "name": "Con Son - Kiep Bac Historic Site",
     "source": "OpenTripMap",
     "sourceId": "N5141145956",
     "sourceUrl": "https://opentripmap.com/en/card/N5141145956",
@@ -813,13 +913,15 @@
     "longitude": 106.38165283203125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Con Son - Kiep Bac Historic Site",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W626666821",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Thanh Trung",
+    "city": "Hai Phong",
+    "name": "Thanh Trung Communal House",
     "source": "OpenTripMap",
     "sourceId": "W626666821",
     "sourceUrl": "https://opentripmap.com/en/card/W626666821",
@@ -829,12 +931,14 @@
     "longitude": 106.38023376464844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Trung Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_Q993402",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cat Ba Island",
     "source": "OpenTripMap",
     "sourceId": "Q993402",
@@ -845,12 +949,14 @@
     "longitude": 106.99972534179688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cat Ba Island",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242055606",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Haiphong Opera House",
     "source": "OpenTripMap",
     "sourceId": "W242055606",
@@ -861,12 +967,14 @@
     "longitude": 106.68182373046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Haiphong Opera House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W174683856",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hai Phong Cathedral",
     "source": "OpenTripMap",
     "sourceId": "W174683856",
@@ -877,12 +985,14 @@
     "longitude": 106.68065643310547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Phong Cathedral",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_Q2890760",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Battle of Bach Dang River",
     "source": "OpenTripMap",
     "sourceId": "Q2890760",
@@ -893,13 +1003,15 @@
     "longitude": 106.63169860839844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Bach Dang River",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_Q73490",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Roman Catholic Diocese of Hai Phòng",
+    "city": "Hai Phong",
+    "name": "Roman Catholic Diocese of Hai Phong",
     "source": "OpenTripMap",
     "sourceId": "Q73490",
     "sourceUrl": "https://opentripmap.com/en/card/Q73490",
@@ -909,13 +1021,15 @@
     "longitude": 106.68070220947266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Roman Catholic Diocese of Hai Phong",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2496911129",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "An Dương",
+    "city": "Hai Phong",
+    "name": "An Duong",
     "source": "OpenTripMap",
     "sourceId": "N2496911129",
     "sourceUrl": "https://opentripmap.com/en/card/N2496911129",
@@ -925,12 +1039,14 @@
     "longitude": 106.6654052734375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Duong",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W897406815",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Bach Dang Bridge",
     "source": "OpenTripMap",
     "sourceId": "W897406815",
@@ -941,12 +1057,14 @@
     "longitude": 106.76220703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bach Dang Bridge",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_Q32254118",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Le Hong Phong - Nguyen Binh Khiem Interchange",
     "source": "OpenTripMap",
     "sourceId": "Q32254118",
@@ -957,13 +1075,15 @@
     "longitude": 106.70943450927734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Le Hong Phong - Nguyen Binh Khiem Interchange",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_Q1369379",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Battle of Bạch Đằng",
+    "city": "Hai Phong",
+    "name": "Battle of Bach Dang",
     "source": "OpenTripMap",
     "sourceId": "Q1369379",
     "sourceUrl": "https://opentripmap.com/en/card/Q1369379",
@@ -973,13 +1093,15 @@
     "longitude": 106.62899780273438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Bach Dang",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_Q10831649",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Cầu vượt Nguyễn Văn Linh",
+    "city": "Hai Phong",
+    "name": "Vuot Nguyen Van Linh Bridge",
     "source": "OpenTripMap",
     "sourceId": "Q10831649",
     "sourceUrl": "https://opentripmap.com/en/card/Q10831649",
@@ -989,12 +1111,14 @@
     "longitude": 106.68317413330078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vuot Nguyen Van Linh Bridge",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5360350621",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Dang Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5360350621",
@@ -1005,13 +1129,15 @@
     "longitude": 106.51242065429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dang Bridge",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W809380989",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang liệt sỹ xã Cổ Am",
+    "city": "Hai Phong",
+    "name": "Co Am Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W809380989",
     "sourceUrl": "https://opentripmap.com/en/card/W809380989",
@@ -1021,13 +1147,15 @@
     "longitude": 106.5436019897461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Am Commune Martyrs' Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7567834849",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà văn hóa thôn Gia Cát",
+    "city": "Hai Phong",
+    "name": "Gia Cat Hamlet Cultural Center",
     "source": "OpenTripMap",
     "sourceId": "N7567834849",
     "sourceUrl": "https://opentripmap.com/en/card/N7567834849",
@@ -1037,13 +1165,15 @@
     "longitude": 106.5434799194336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gia Cat Hamlet Cultural Center",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7567834850",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà thờ xã Cổ Am",
+    "city": "Hai Phong",
+    "name": "Co Am Commune Church",
     "source": "OpenTripMap",
     "sourceId": "N7567834850",
     "sourceUrl": "https://opentripmap.com/en/card/N7567834850",
@@ -1053,13 +1183,15 @@
     "longitude": 106.54412078857422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Am Commune Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3724780549",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Hàm Long",
+    "city": "Hai Phong",
+    "name": "Ham Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3724780549",
     "sourceUrl": "https://opentripmap.com/en/card/N3724780549",
@@ -1069,13 +1201,15 @@
     "longitude": 106.70396423339844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ham Long Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3724802104",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà thờ Lão Phú",
+    "city": "Hai Phong",
+    "name": "Lao Phu Church",
     "source": "OpenTripMap",
     "sourceId": "N3724802104",
     "sourceUrl": "https://opentripmap.com/en/card/N3724802104",
@@ -1085,12 +1219,14 @@
     "longitude": 106.71086120605469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lao Phu Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2797512242",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Bao Dai Villa",
     "source": "OpenTripMap",
     "sourceId": "N2797512242",
@@ -1101,13 +1237,15 @@
     "longitude": 106.79296875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bao Dai Villa",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242014562",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa Trang Đường Dứa",
+    "city": "Hai Phong",
+    "name": "Duong Dua Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W242014562",
     "sourceUrl": "https://opentripmap.com/en/card/W242014562",
@@ -1117,13 +1255,15 @@
     "longitude": 106.73253631591797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Dua Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242185079",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà Thờ Sâm Bồ",
+    "city": "Hai Phong",
+    "name": "Sam Bo Church",
     "source": "OpenTripMap",
     "sourceId": "W242185079",
     "sourceUrl": "https://opentripmap.com/en/card/W242185079",
@@ -1133,13 +1273,15 @@
     "longitude": 106.73827362060547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sam Bo Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242014561",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa Trang Khu 1 Nam Hải",
+    "city": "Hai Phong",
+    "name": "Khu 1 Nam Hai Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W242014561",
     "sourceUrl": "https://opentripmap.com/en/card/W242014561",
@@ -1149,12 +1291,14 @@
     "longitude": 106.73399353027344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu 1 Nam Hai Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5360350822",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Khue Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5360350822",
@@ -1165,12 +1309,14 @@
     "longitude": 106.57450103759766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khue Bridge",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5360351221",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Old Battlement",
     "source": "OpenTripMap",
     "sourceId": "N5360351221",
@@ -1181,13 +1327,15 @@
     "longitude": 106.578369140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Battlement",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W384635217",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang thôn Tiểu Trà",
+    "city": "Hai Phong",
+    "name": "Tieu Tra Hamlet Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W384635217",
     "sourceUrl": "https://opentripmap.com/en/card/W384635217",
@@ -1197,13 +1345,15 @@
     "longitude": 106.6874771118164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tieu Tra Hamlet Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W384635222",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Tiểu Trà",
+    "city": "Hai Phong",
+    "name": "Tieu Tra Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W384635222",
     "sourceUrl": "https://opentripmap.com/en/card/W384635222",
@@ -1213,12 +1363,14 @@
     "longitude": 106.68386840820312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tieu Tra Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4157815589",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Buddha Temple",
     "source": "OpenTripMap",
     "sourceId": "N4157815589",
@@ -1229,13 +1381,15 @@
     "longitude": 106.58190155029297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buddha Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4921481226",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Lối vào đại đức",
+    "city": "Hai Phong",
+    "name": "Loi vao dai duc",
     "source": "OpenTripMap",
     "sourceId": "N4921481226",
     "sourceUrl": "https://opentripmap.com/en/card/N4921481226",
@@ -1245,13 +1399,15 @@
     "longitude": 106.52522277832031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Loi vao dai duc",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4242300895",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Thu tiền điện PG",
+    "city": "Hai Phong",
+    "name": "Thu tien dien PG",
     "source": "OpenTripMap",
     "sourceId": "N4242300895",
     "sourceUrl": "https://opentripmap.com/en/card/N4242300895",
@@ -1261,13 +1417,15 @@
     "longitude": 106.65345764160156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thu tien dien PG",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2496920815",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền thờ Bác Hồ",
+    "city": "Hai Phong",
+    "name": "Bac Ho Temple",
     "source": "OpenTripMap",
     "sourceId": "N2496920815",
     "sourceUrl": "https://opentripmap.com/en/card/N2496920815",
@@ -1277,13 +1435,15 @@
     "longitude": 106.65055084228516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bac Ho Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241425394",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "nghĩa trang làng an trí",
+    "city": "Hai Phong",
+    "name": "An tri Village Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W241425394",
     "sourceUrl": "https://opentripmap.com/en/card/W241425394",
@@ -1293,13 +1453,15 @@
     "longitude": 106.64686584472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An tri Village Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241425395",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đài liệt sĩ Hồng Bàng",
+    "city": "Hai Phong",
+    "name": "Hong Bang Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "W241425395",
     "sourceUrl": "https://opentripmap.com/en/card/W241425395",
@@ -1309,13 +1471,15 @@
     "longitude": 106.6501693725586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hong Bang Martyrs' Memorial",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241915212",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "chùa An Lạc",
+    "city": "Hai Phong",
+    "name": "An Lac Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W241915212",
     "sourceUrl": "https://opentripmap.com/en/card/W241915212",
@@ -1325,12 +1489,14 @@
     "longitude": 106.6524887084961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Lac Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6609759286",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Pho Cheiu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6609759286",
@@ -1341,13 +1507,15 @@
     "longitude": 106.67694854736328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pho Cheiu Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W236830096",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "chùa Hàng",
+    "city": "Hai Phong",
+    "name": "Hang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W236830096",
     "sourceUrl": "https://opentripmap.com/en/card/W236830096",
@@ -1357,13 +1525,15 @@
     "longitude": 106.67607116699219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hang Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2487519669",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "nghĩa trang liệt sỹ Dư Hàng Kênh",
+    "city": "Hai Phong",
+    "name": "Du Hang Kenh Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N2487519669",
     "sourceUrl": "https://opentripmap.com/en/card/N2487519669",
@@ -1373,13 +1543,15 @@
     "longitude": 106.68421173095703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Du Hang Kenh Martyrs' Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W239951255",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang Đồng Kênh Trong",
+    "city": "Hai Phong",
+    "name": "Dong Kenh Trong Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W239951255",
     "sourceUrl": "https://opentripmap.com/en/card/W239951255",
@@ -1389,13 +1561,15 @@
     "longitude": 106.68981170654297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Kenh Trong Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4027160328",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Quán Nam",
+    "city": "Hai Phong",
+    "name": "Quan Nam",
     "source": "OpenTripMap",
     "sourceId": "N4027160328",
     "sourceUrl": "https://opentripmap.com/en/card/N4027160328",
@@ -1405,13 +1579,15 @@
     "longitude": 106.69241333007812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quan Nam",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240465774",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà Thờ Nam Phát",
+    "city": "Hai Phong",
+    "name": "Nam Phat Church",
     "source": "OpenTripMap",
     "sourceId": "W240465774",
     "sourceUrl": "https://opentripmap.com/en/card/W240465774",
@@ -1421,12 +1597,14 @@
     "longitude": 106.69873046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam Phat Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6672920985",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Pho Chieu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6672920985",
@@ -1437,13 +1615,15 @@
     "longitude": 106.67730712890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pho Chieu Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6385048414",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Cung văn hoá thiếu nhi",
+    "city": "Hai Phong",
+    "name": "Cung van hoa thieu nhi",
     "source": "OpenTripMap",
     "sourceId": "N6385048414",
     "sourceUrl": "https://opentripmap.com/en/card/N6385048414",
@@ -1453,13 +1633,15 @@
     "longitude": 106.69223022460938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cung van hoa thieu nhi",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W239872182",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đài tưởng niệm các anh hùng Liệt sĩ",
+    "city": "Hai Phong",
+    "name": "Cac anh hung Liet si Memorial",
     "source": "OpenTripMap",
     "sourceId": "W239872182",
     "sourceUrl": "https://opentripmap.com/en/card/W239872182",
@@ -1469,13 +1651,15 @@
     "longitude": 106.69222259521484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cac anh hung Liet si Memorial",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2476513827",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Miếu An Đà",
+    "city": "Hai Phong",
+    "name": "An Da Shrine",
     "source": "OpenTripMap",
     "sourceId": "N2476513827",
     "sourceUrl": "https://opentripmap.com/en/card/N2476513827",
@@ -1485,13 +1669,15 @@
     "longitude": 106.69622039794922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Da Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3758535205",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà cụ Nguyễn Sơn Hà",
+    "city": "Hai Phong",
+    "name": "Nha cu Nguyen Son Ha",
     "source": "OpenTripMap",
     "sourceId": "N3758535205",
     "sourceUrl": "https://opentripmap.com/en/card/N3758535205",
@@ -1501,13 +1687,15 @@
     "longitude": 106.69021606445312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha cu Nguyen Son Ha",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W961921403",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Tam Kì",
+    "city": "Hai Phong",
+    "name": "Tam Ki Temple",
     "source": "OpenTripMap",
     "sourceId": "W961921403",
     "sourceUrl": "https://opentripmap.com/en/card/W961921403",
@@ -1517,13 +1705,15 @@
     "longitude": 106.66948699951172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Ki Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6367863513",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Tam Kì",
+    "city": "Hai Phong",
+    "name": "Tam Ki",
     "source": "OpenTripMap",
     "sourceId": "N6367863513",
     "sourceUrl": "https://opentripmap.com/en/card/N6367863513",
@@ -1533,12 +1723,14 @@
     "longitude": 106.66944885253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Ki",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6951450389",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "old ship",
     "source": "OpenTripMap",
     "sourceId": "N6951450389",
@@ -1549,13 +1741,15 @@
     "longitude": 106.67056274414062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "old ship",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6380148000",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Bát Tràng",
+    "city": "Hai Phong",
+    "name": "Bat Trang Temple",
     "source": "OpenTripMap",
     "sourceId": "N6380148000",
     "sourceUrl": "https://opentripmap.com/en/card/N6380148000",
@@ -1565,13 +1759,15 @@
     "longitude": 106.67372131347656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bat Trang Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242184084",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Rạp Công Nhân",
+    "city": "Hai Phong",
+    "name": "Cong Nhan Cinema",
     "source": "OpenTripMap",
     "sourceId": "W242184084",
     "sourceUrl": "https://opentripmap.com/en/card/W242184084",
@@ -1581,12 +1777,14 @@
     "longitude": 106.68392944335938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cong Nhan Cinema",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6315496386",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "train street",
     "source": "OpenTripMap",
     "sourceId": "N6315496386",
@@ -1597,13 +1795,15 @@
     "longitude": 106.68043518066406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "train street",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2496867830",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Tượng bà Lê Chân",
+    "city": "Hai Phong",
+    "name": "Ba Le Chan Statue",
     "source": "OpenTripMap",
     "sourceId": "N2496867830",
     "sourceUrl": "https://opentripmap.com/en/card/N2496867830",
@@ -1613,12 +1813,14 @@
     "longitude": 106.6795654296875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Le Chan Statue",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6380146448",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Vietnam Airlines",
     "source": "OpenTripMap",
     "sourceId": "N6380146448",
@@ -1629,12 +1831,14 @@
     "longitude": 106.68131256103516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vietnam Airlines",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6315496287",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "train street",
     "source": "OpenTripMap",
     "sourceId": "N6315496287",
@@ -1645,12 +1849,14 @@
     "longitude": 106.68366241455078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "train street",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6315496285",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "day market",
     "source": "OpenTripMap",
     "sourceId": "N6315496285",
@@ -1661,13 +1867,15 @@
     "longitude": 106.68488311767578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "day market",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242065088",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà thờ Giáo Sứ An Hải",
+    "city": "Hai Phong",
+    "name": "Giao Su An Hai Church",
     "source": "OpenTripMap",
     "sourceId": "W242065088",
     "sourceUrl": "https://opentripmap.com/en/card/W242065088",
@@ -1677,13 +1885,15 @@
     "longitude": 106.69252014160156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giao Su An Hai Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2477239340",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Đông Khê",
+    "city": "Hai Phong",
+    "name": "Dong Khe Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2477239340",
     "sourceUrl": "https://opentripmap.com/en/card/N2477239340",
@@ -1693,13 +1903,15 @@
     "longitude": 106.69361877441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Khe Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2472197061",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Linh Quang",
+    "city": "Hai Phong",
+    "name": "Linh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2472197061",
     "sourceUrl": "https://opentripmap.com/en/card/N2472197061",
@@ -1709,13 +1921,15 @@
     "longitude": 106.6925277709961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Quang Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241212722",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Tiên Nga",
+    "city": "Hai Phong",
+    "name": "Tien Nga Temple",
     "source": "OpenTripMap",
     "sourceId": "W241212722",
     "sourceUrl": "https://opentripmap.com/en/card/W241212722",
@@ -1725,13 +1939,15 @@
     "longitude": 106.69332885742188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tien Nga Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241883004",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "nhà thờ",
+    "city": "Hai Phong",
+    "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "W241883004",
     "sourceUrl": "https://opentripmap.com/en/card/W241883004",
@@ -1741,13 +1957,15 @@
     "longitude": 106.67428588867188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241088022",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Bính",
+    "city": "Hai Phong",
+    "name": "Binh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W241088022",
     "sourceUrl": "https://opentripmap.com/en/card/W241088022",
@@ -1757,13 +1975,15 @@
     "longitude": 106.65917205810547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240781276",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đinh Tà Quan",
+    "city": "Hai Phong",
+    "name": "Dinh Ta Quan",
     "source": "OpenTripMap",
     "sourceId": "W240781276",
     "sourceUrl": "https://opentripmap.com/en/card/W240781276",
@@ -1773,13 +1993,15 @@
     "longitude": 106.68278503417969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dinh Ta Quan",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241433019",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Tân Dương",
+    "city": "Hai Phong",
+    "name": "Tan Duong Communal House",
     "source": "OpenTripMap",
     "sourceId": "W241433019",
     "sourceUrl": "https://opentripmap.com/en/card/W241433019",
@@ -1789,13 +2011,15 @@
     "longitude": 106.67838287353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Duong Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6659544085",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chỗ làm việc",
+    "city": "Hai Phong",
+    "name": "Cho lam viec",
     "source": "OpenTripMap",
     "sourceId": "N6659544085",
     "sourceUrl": "https://opentripmap.com/en/card/N6659544085",
@@ -1805,13 +2029,15 @@
     "longitude": 106.7223892211914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cho lam viec",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W384604795",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang Ninh Hải",
+    "city": "Hai Phong",
+    "name": "Ninh Hai Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W384604795",
     "sourceUrl": "https://opentripmap.com/en/card/W384604795",
@@ -1821,13 +2047,15 @@
     "longitude": 106.70397186279297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ninh Hai Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242014559",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Mồ liệt sỹ Nam Hải",
+    "city": "Hai Phong",
+    "name": "Mo liet sy Nam Hai",
     "source": "OpenTripMap",
     "sourceId": "W242014559",
     "sourceUrl": "https://opentripmap.com/en/card/W242014559",
@@ -1837,13 +2065,15 @@
     "longitude": 106.73626708984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mo liet sy Nam Hai",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242304047",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghia Trang Họ Lưu",
+    "city": "Hai Phong",
+    "name": "Nghia Trang Ho Luu",
     "source": "OpenTripMap",
     "sourceId": "W242304047",
     "sourceUrl": "https://opentripmap.com/en/card/W242304047",
@@ -1853,13 +2083,15 @@
     "longitude": 106.73174285888672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nghia Trang Ho Luu",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241935606",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Phú Xá",
+    "city": "Hai Phong",
+    "name": "Phu Xa Temple",
     "source": "OpenTripMap",
     "sourceId": "W241935606",
     "sourceUrl": "https://opentripmap.com/en/card/W241935606",
@@ -1869,13 +2101,15 @@
     "longitude": 106.72142791748047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Xa Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240473023",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Ngĩa Trang",
+    "city": "Hai Phong",
+    "name": "Ngia Trang",
     "source": "OpenTripMap",
     "sourceId": "W240473023",
     "sourceUrl": "https://opentripmap.com/en/card/W240473023",
@@ -1885,13 +2119,15 @@
     "longitude": 106.70475769042969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngia Trang",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240473024",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa Trang",
+    "city": "Hai Phong",
+    "name": "Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W240473024",
     "sourceUrl": "https://opentripmap.com/en/card/W240473024",
@@ -1901,13 +2137,15 @@
     "longitude": 106.70539093017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240473025",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà Thờ Thư Trung",
+    "city": "Hai Phong",
+    "name": "Thu Trung Church",
     "source": "OpenTripMap",
     "sourceId": "W240473025",
     "sourceUrl": "https://opentripmap.com/en/card/W240473025",
@@ -1917,13 +2155,15 @@
     "longitude": 106.70697021484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thu Trung Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242192799",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Bảo Quang",
+    "city": "Hai Phong",
+    "name": "Bao Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W242192799",
     "sourceUrl": "https://opentripmap.com/en/card/W242192799",
@@ -1933,13 +2173,15 @@
     "longitude": 106.7020263671875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bao Quang Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2487493521",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Miếu",
+    "city": "Hai Phong",
+    "name": "Shrine",
     "source": "OpenTripMap",
     "sourceId": "N2487493521",
     "sourceUrl": "https://opentripmap.com/en/card/N2487493521",
@@ -1949,13 +2191,15 @@
     "longitude": 106.7040786743164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2487493520",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Miếu",
+    "city": "Hai Phong",
+    "name": "Shrine",
     "source": "OpenTripMap",
     "sourceId": "N2487493520",
     "sourceUrl": "https://opentripmap.com/en/card/N2487493520",
@@ -1965,13 +2209,15 @@
     "longitude": 106.70706939697266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240982996",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Lũng Bắc",
+    "city": "Hai Phong",
+    "name": "Lung Bac Communal House",
     "source": "OpenTripMap",
     "sourceId": "W240982996",
     "sourceUrl": "https://opentripmap.com/en/card/W240982996",
@@ -1981,13 +2227,15 @@
     "longitude": 106.71700286865234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lung Bac Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241198424",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Đằng Lâm",
+    "city": "Hai Phong",
+    "name": "Dang Lam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W241198424",
     "sourceUrl": "https://opentripmap.com/en/card/W241198424",
@@ -1997,12 +2245,14 @@
     "longitude": 106.71495056152344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dang Lam Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6372554292",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Korea Town",
     "source": "OpenTripMap",
     "sourceId": "N6372554292",
@@ -2013,13 +2263,15 @@
     "longitude": 106.7003173828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Korea Town",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5938438385",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chè Cô Hương",
+    "city": "Hai Phong",
+    "name": "Che Co Huong",
     "source": "OpenTripMap",
     "sourceId": "N5938438385",
     "sourceUrl": "https://opentripmap.com/en/card/N5938438385",
@@ -2029,13 +2281,15 @@
     "longitude": 106.70014953613281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Che Co Huong",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241140104",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa Trang Liệt Sĩ",
+    "city": "Hai Phong",
+    "name": "Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W241140104",
     "sourceUrl": "https://opentripmap.com/en/card/W241140104",
@@ -2045,13 +2299,15 @@
     "longitude": 106.71646881103516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Martyrs' Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240983619",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Bảo Phúc",
+    "city": "Hai Phong",
+    "name": "Bao Phuc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W240983619",
     "sourceUrl": "https://opentripmap.com/en/card/W240983619",
@@ -2061,13 +2317,15 @@
     "longitude": 106.71670532226562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bao Phuc Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242014560",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa Trang Công Giao Xuân Bồ",
+    "city": "Hai Phong",
+    "name": "Cong Giao Xuan Bo Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W242014560",
     "sourceUrl": "https://opentripmap.com/en/card/W242014560",
@@ -2077,13 +2335,15 @@
     "longitude": 106.73390197753906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cong Giao Xuan Bo Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242304072",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Lương Xâm",
+    "city": "Hai Phong",
+    "name": "Luong Xam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W242304072",
     "sourceUrl": "https://opentripmap.com/en/card/W242304072",
@@ -2093,13 +2353,15 @@
     "longitude": 106.73564910888672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Luong Xam Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242193995",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Từ Lương Xâm",
+    "city": "Hai Phong",
+    "name": "Tu Luong Xam Communal House",
     "source": "OpenTripMap",
     "sourceId": "W242193995",
     "sourceUrl": "https://opentripmap.com/en/card/W242193995",
@@ -2109,13 +2371,15 @@
     "longitude": 106.73631286621094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tu Luong Xam Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241945254",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Lạc Viên",
+    "city": "Hai Phong",
+    "name": "Lac Vien Communal House",
     "source": "OpenTripMap",
     "sourceId": "W241945254",
     "sourceUrl": "https://opentripmap.com/en/card/W241945254",
@@ -2125,13 +2389,15 @@
     "longitude": 106.69985961914062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lac Vien Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242013804",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Vĩnh Khánh Phương Lưu",
+    "city": "Hai Phong",
+    "name": "Vinh Khanh Phuong Luu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W242013804",
     "sourceUrl": "https://opentripmap.com/en/card/W242013804",
@@ -2141,13 +2407,15 @@
     "longitude": 106.71131134033203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Khanh Phuong Luu Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242020934",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Vẽ",
+    "city": "Hai Phong",
+    "name": "Ve Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W242020934",
     "sourceUrl": "https://opentripmap.com/en/card/W242020934",
@@ -2157,13 +2425,15 @@
     "longitude": 106.72059631347656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ve Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241199235",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "chùa đỏ",
+    "city": "Hai Phong",
+    "name": "Do Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W241199235",
     "sourceUrl": "https://opentripmap.com/en/card/W241199235",
@@ -2173,13 +2443,15 @@
     "longitude": 106.70264434814453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Do Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4500377996",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "công viên Thuỷ Sơn Vĩnh Hằng",
+    "city": "Hai Phong",
+    "name": "Thuy Son Vinh Hang Park",
     "source": "OpenTripMap",
     "sourceId": "N4500377996",
     "sourceUrl": "https://opentripmap.com/en/card/N4500377996",
@@ -2189,13 +2461,15 @@
     "longitude": 106.66561889648438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thuy Son Vinh Hang Park",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7795617286",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Tuyệt Tình Cốc, Hải Phòng",
+    "city": "Hai Phong",
+    "name": "Tuyet Tinh Coc, Hai Phong",
     "source": "OpenTripMap",
     "sourceId": "N7795617286",
     "sourceUrl": "https://opentripmap.com/en/card/N7795617286",
@@ -2205,13 +2479,15 @@
     "longitude": 106.57129669189453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tuyet Tinh Coc, Hai Phong",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6278479148",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Di tích Bạch Đằng Giang",
+    "city": "Hai Phong",
+    "name": "Bach Dang Giang Historic Site",
     "source": "OpenTripMap",
     "sourceId": "N6278479148",
     "sourceUrl": "https://opentripmap.com/en/card/N6278479148",
@@ -2221,13 +2497,15 @@
     "longitude": 106.76604461669922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bach Dang Giang Historic Site",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6278479147",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Hoàng đế Lê Đại Hành",
+    "city": "Hai Phong",
+    "name": "Hoang de Le Dai Hanh",
     "source": "OpenTripMap",
     "sourceId": "N6278479147",
     "sourceUrl": "https://opentripmap.com/en/card/N6278479147",
@@ -2237,13 +2515,15 @@
     "longitude": 106.76585388183594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoang de Le Dai Hanh",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W670451943",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Lê Đại Hành",
+    "city": "Hai Phong",
+    "name": "Le Dai Hanh Temple",
     "source": "OpenTripMap",
     "sourceId": "W670451943",
     "sourceUrl": "https://opentripmap.com/en/card/W670451943",
@@ -2253,13 +2533,15 @@
     "longitude": 106.76201629638672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Le Dai Hanh Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W670451944",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Tràng Kênh",
+    "city": "Hai Phong",
+    "name": "Trang Kenh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W670451944",
     "sourceUrl": "https://opentripmap.com/en/card/W670451944",
@@ -2269,12 +2551,14 @@
     "longitude": 106.76262664794922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trang Kenh Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6562287685",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Secret Beach :) Brown Water :(",
     "source": "OpenTripMap",
     "sourceId": "N6562287685",
@@ -2285,12 +2569,14 @@
     "longitude": 106.9600601196289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Secret Beach :) Brown Water :(",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7171713785",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Viewpoint and nice small beach",
     "source": "OpenTripMap",
     "sourceId": "N7171713785",
@@ -2301,12 +2587,14 @@
     "longitude": 106.98245239257812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint and nice small beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5360350823",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Mangrove Swamp",
     "source": "OpenTripMap",
     "sourceId": "N5360350823",
@@ -2317,12 +2605,14 @@
     "longitude": 106.97584533691406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mangrove Swamp",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5668392534",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Little zoo",
     "source": "OpenTripMap",
     "sourceId": "N5668392534",
@@ -2333,12 +2623,14 @@
     "longitude": 106.98117065429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Little zoo",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5237643642",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Beach",
     "source": "OpenTripMap",
     "sourceId": "N5237643642",
@@ -2349,12 +2641,14 @@
     "longitude": 106.96619415283203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6818211882",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Observation Tower",
     "source": "OpenTripMap",
     "sourceId": "N6818211882",
@@ -2365,13 +2659,15 @@
     "longitude": 106.99889373779297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Observation Tower",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6569825995",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Dỉnh Kim Giao",
+    "city": "Hai Phong",
+    "name": "Dinh Kim Giao",
     "source": "OpenTripMap",
     "sourceId": "N6569825995",
     "sourceUrl": "https://opentripmap.com/en/card/N6569825995",
@@ -2381,12 +2677,14 @@
     "longitude": 106.99742889404297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dinh Kim Giao",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5222825324",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "The Forest Palace",
     "source": "OpenTripMap",
     "sourceId": "N5222825324",
@@ -2397,12 +2695,14 @@
     "longitude": 106.99932098388672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "The Forest Palace",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6660430785",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Back Entrance to Cat Ba National Park",
     "source": "OpenTripMap",
     "sourceId": "N6660430785",
@@ -2413,13 +2713,15 @@
     "longitude": 106.98631286621094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Back Entrance to Cat Ba National Park",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3494827665",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Dong Thien Long",
+    "city": "Hai Phong",
+    "name": "Thien Long Cave",
     "source": "OpenTripMap",
     "sourceId": "N3494827665",
     "sourceUrl": "https://opentripmap.com/en/card/N3494827665",
@@ -2429,12 +2731,14 @@
     "longitude": 106.93870544433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Long Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3494799892",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hand Da",
     "source": "OpenTripMap",
     "sourceId": "N3494799892",
@@ -2445,12 +2749,14 @@
     "longitude": 106.98423767089844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hand Da",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2562422554",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Shrine",
     "source": "OpenTripMap",
     "sourceId": "N2562422554",
@@ -2461,12 +2767,14 @@
     "longitude": 106.98312377929688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6474471514",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Wooden stilt bridge",
     "source": "OpenTripMap",
     "sourceId": "N6474471514",
@@ -2477,13 +2785,15 @@
     "longitude": 106.98249053955078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Wooden stilt bridge",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2495831902",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Khu du lịch Núi Voi",
+    "city": "Hai Phong",
+    "name": "Nui Voi Tourist Site",
     "source": "OpenTripMap",
     "sourceId": "N2495831902",
     "sourceUrl": "https://opentripmap.com/en/card/N2495831902",
@@ -2493,13 +2803,15 @@
     "longitude": 106.5694580078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nui Voi Tourist Site",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2495831824",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Bảo tàng Quân Khu 3",
+    "city": "Hai Phong",
+    "name": "Khu 3 District Museum",
     "source": "OpenTripMap",
     "sourceId": "N2495831824",
     "sourceUrl": "https://opentripmap.com/en/card/N2495831824",
@@ -2509,13 +2821,15 @@
     "longitude": 106.63668060302734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu 3 District Museum",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240479613",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Bảo Tàng Hải Quân",
+    "city": "Hai Phong",
+    "name": "Hai Quan Museum",
     "source": "OpenTripMap",
     "sourceId": "W240479613",
     "sourceUrl": "https://opentripmap.com/en/card/W240479613",
@@ -2525,13 +2839,15 @@
     "longitude": 106.70014190673828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Quan Museum",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W868234608",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Rạp Tháng Tám",
+    "city": "Hai Phong",
+    "name": "Thang Tam Cinema",
     "source": "OpenTripMap",
     "sourceId": "W868234608",
     "sourceUrl": "https://opentripmap.com/en/card/W868234608",
@@ -2541,13 +2857,15 @@
     "longitude": 106.68256378173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thang Tam Cinema",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W809435728",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Cổ Am",
+    "city": "Hai Phong",
+    "name": "Co Am Communal House",
     "source": "OpenTripMap",
     "sourceId": "W809435728",
     "sourceUrl": "https://opentripmap.com/en/card/W809435728",
@@ -2557,13 +2875,15 @@
     "longitude": 106.54766845703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Am Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N8317727517",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Giếng",
+    "city": "Hai Phong",
+    "name": "Gieng Communal House",
     "source": "OpenTripMap",
     "sourceId": "N8317727517",
     "sourceUrl": "https://opentripmap.com/en/card/N8317727517",
@@ -2573,13 +2893,15 @@
     "longitude": 106.59671783447266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gieng Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2487786319",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà thờ Hữu Quan",
+    "city": "Hai Phong",
+    "name": "Huu Quan Church",
     "source": "OpenTripMap",
     "sourceId": "N2487786319",
     "sourceUrl": "https://opentripmap.com/en/card/N2487786319",
@@ -2589,13 +2911,15 @@
     "longitude": 106.689697265625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huu Quan Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W670451949",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Tràng Kênh",
+    "city": "Hai Phong",
+    "name": "Trang Kenh Temple",
     "source": "OpenTripMap",
     "sourceId": "W670451949",
     "sourceUrl": "https://opentripmap.com/en/card/W670451949",
@@ -2605,13 +2929,15 @@
     "longitude": 106.76354217529297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trang Kenh Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W670451940",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Bảo tàng Chiến thắng Bạch Đằng",
+    "city": "Hai Phong",
+    "name": "Chien thang Bach Dang Museum",
     "source": "OpenTripMap",
     "sourceId": "W670451940",
     "sourceUrl": "https://opentripmap.com/en/card/W670451940",
@@ -2621,13 +2947,15 @@
     "longitude": 106.760986328125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chien thang Bach Dang Museum",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240654953",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Linh Quang",
+    "city": "Hai Phong",
+    "name": "Linh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W240654953",
     "sourceUrl": "https://opentripmap.com/en/card/W240654953",
@@ -2637,13 +2965,15 @@
     "longitude": 106.6542739868164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Quang Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242465870",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Lực Hành",
+    "city": "Hai Phong",
+    "name": "Luc Hanh Communal House",
     "source": "OpenTripMap",
     "sourceId": "W242465870",
     "sourceUrl": "https://opentripmap.com/en/card/W242465870",
@@ -2653,13 +2983,15 @@
     "longitude": 106.70865631103516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Luc Hanh Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W670451952",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền thờ Ngô Quyền",
+    "city": "Hai Phong",
+    "name": "Ngo Quyen Temple",
     "source": "OpenTripMap",
     "sourceId": "W670451952",
     "sourceUrl": "https://opentripmap.com/en/card/W670451952",
@@ -2669,13 +3001,15 @@
     "longitude": 106.76398468017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngo Quyen Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N994065787",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đinh Ngự Lâm",
+    "city": "Hai Phong",
+    "name": "Dinh Ngu Lam",
     "source": "OpenTripMap",
     "sourceId": "N994065787",
     "sourceUrl": "https://opentripmap.com/en/card/N994065787",
@@ -2685,12 +3019,14 @@
     "longitude": 106.99894714355469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dinh Ngu Lam",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4572365844",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hoa Cuong",
     "source": "OpenTripMap",
     "sourceId": "N4572365844",
@@ -2701,13 +3037,15 @@
     "longitude": 106.98422241210938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa Cuong",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4822867921",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Shop Điện thoại Huy Hoàng",
+    "city": "Hai Phong",
+    "name": "Shop Dien thoai Huy Hoang",
     "source": "OpenTripMap",
     "sourceId": "N4822867921",
     "sourceUrl": "https://opentripmap.com/en/card/N4822867921",
@@ -2717,12 +3055,14 @@
     "longitude": 106.55838775634766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Shop Dien thoai Huy Hoang",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6474418794",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Trung Trang Cave",
     "source": "OpenTripMap",
     "sourceId": "N6474418794",
@@ -2733,13 +3073,15 @@
     "longitude": 106.99740600585938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trung Trang Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240463140",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nhà Triển Lãm",
+    "city": "Hai Phong",
+    "name": "Nha Trien Lam",
     "source": "OpenTripMap",
     "sourceId": "W240463140",
     "sourceUrl": "https://opentripmap.com/en/card/W240463140",
@@ -2749,12 +3091,14 @@
     "longitude": 106.67898559570312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha Trien Lam",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2447228397",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hai Phong Museum",
     "source": "OpenTripMap",
     "sourceId": "N2447228397",
@@ -2765,13 +3109,15 @@
     "longitude": 106.68274688720703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Phong Museum",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3758545765",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Hội Liên Hiệp Văn Học Nghệ Thuật Hải Phòng",
+    "city": "Hai Phong",
+    "name": "Hoi Lien Hiep Van Hoc Nghe Thuat Hai Phong",
     "source": "OpenTripMap",
     "sourceId": "N3758545765",
     "sourceUrl": "https://opentripmap.com/en/card/N3758545765",
@@ -2781,12 +3127,14 @@
     "longitude": 106.68374633789062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoi Lien Hiep Van Hoc Nghe Thuat Hai Phong",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N8041734585",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "CGV AEON Hai Phong Cinemas",
     "source": "OpenTripMap",
     "sourceId": "N8041734585",
@@ -2797,12 +3145,14 @@
     "longitude": 106.6805419921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "CGV AEON Hai Phong Cinemas",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N8041723089",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "CGV Vincom Imperia Cinemas",
     "source": "OpenTripMap",
     "sourceId": "N8041723089",
@@ -2813,13 +3163,15 @@
     "longitude": 106.6622085571289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "CGV Vincom Imperia Cinemas",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242183725",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Rạp Lê Văn Tám",
+    "city": "Hai Phong",
+    "name": "Le Van Tam Cinema",
     "source": "OpenTripMap",
     "sourceId": "W242183725",
     "sourceUrl": "https://opentripmap.com/en/card/W242183725",
@@ -2829,12 +3181,14 @@
     "longitude": 106.68028259277344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Le Van Tam Cinema",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6361980930",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "CGV",
     "source": "OpenTripMap",
     "sourceId": "N6361980930",
@@ -2845,13 +3199,15 @@
     "longitude": 106.70672607421875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "CGV",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240893179",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang",
+    "city": "Hai Phong",
+    "name": "Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W240893179",
     "sourceUrl": "https://opentripmap.com/en/card/W240893179",
@@ -2861,13 +3217,15 @@
     "longitude": 106.69589233398438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6278479146",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đức Vương Ngô Quyền",
+    "city": "Hai Phong",
+    "name": "Duc Vuong Ngo Quyen",
     "source": "OpenTripMap",
     "sourceId": "N6278479146",
     "sourceUrl": "https://opentripmap.com/en/card/N6278479146",
@@ -2877,13 +3235,15 @@
     "longitude": 106.76596069335938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Vuong Ngo Quyen",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6278479145",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Hưng đạo Đại vương Trần Quốc Tuấn",
+    "city": "Hai Phong",
+    "name": "Hung dao Dai vuong Tran Quoc Tuan",
     "source": "OpenTripMap",
     "sourceId": "N6278479145",
     "sourceUrl": "https://opentripmap.com/en/card/N6278479145",
@@ -2893,13 +3253,15 @@
     "longitude": 106.76605224609375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung dao Dai vuong Tran Quoc Tuan",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2472196256",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang Văn Cao",
+    "city": "Hai Phong",
+    "name": "Van Cao Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N2472196256",
     "sourceUrl": "https://opentripmap.com/en/card/N2472196256",
@@ -2909,13 +3271,15 @@
     "longitude": 106.70199584960938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Cao Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241575619",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa Trang Kênh Dương",
+    "city": "Hai Phong",
+    "name": "Kenh Duong Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W241575619",
     "sourceUrl": "https://opentripmap.com/en/card/W241575619",
@@ -2925,13 +3289,15 @@
     "longitude": 106.68917083740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kenh Duong Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242192809",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa trang ĐỒNG RẮN - ĐẰNG LÂM",
+    "city": "Hai Phong",
+    "name": "DONG RAN - DANG LAM Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W242192809",
     "sourceUrl": "https://opentripmap.com/en/card/W242192809",
@@ -2941,13 +3307,15 @@
     "longitude": 106.70855712890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "DONG RAN - DANG LAM Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241066978",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghia trang Đông Khê",
+    "city": "Hai Phong",
+    "name": "Nghia trang Dong Khe",
     "source": "OpenTripMap",
     "sourceId": "W241066978",
     "sourceUrl": "https://opentripmap.com/en/card/W241066978",
@@ -2957,13 +3325,15 @@
     "longitude": 106.70806884765625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nghia trang Dong Khe",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W670451945",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền thờ Đức Thánh Trần",
+    "city": "Hai Phong",
+    "name": "Duc Thanh Tran Temple",
     "source": "OpenTripMap",
     "sourceId": "W670451945",
     "sourceUrl": "https://opentripmap.com/en/card/W670451945",
@@ -2973,13 +3343,15 @@
     "longitude": 106.76296997070312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Thanh Tran Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6380148018",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền Nghè",
+    "city": "Hai Phong",
+    "name": "Nghe Temple",
     "source": "OpenTripMap",
     "sourceId": "N6380148018",
     "sourceUrl": "https://opentripmap.com/en/card/N6380148018",
@@ -2989,13 +3361,15 @@
     "longitude": 106.68041229248047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nghe Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242016525",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Miếu Phương Lưu",
+    "city": "Hai Phong",
+    "name": "Luu Ward Shrine",
     "source": "OpenTripMap",
     "sourceId": "W242016525",
     "sourceUrl": "https://opentripmap.com/en/card/W242016525",
@@ -3005,13 +3379,15 @@
     "longitude": 106.71609497070312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Luu Ward Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2477239309",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Đông Khê",
+    "city": "Hai Phong",
+    "name": "Dong Khe Communal House",
     "source": "OpenTripMap",
     "sourceId": "N2477239309",
     "sourceUrl": "https://opentripmap.com/en/card/N2477239309",
@@ -3021,13 +3397,15 @@
     "longitude": 106.69731903076172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Khe Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242260491",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Linh Quang",
+    "city": "Hai Phong",
+    "name": "Linh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W242260491",
     "sourceUrl": "https://opentripmap.com/en/card/W242260491",
@@ -3037,13 +3415,15 @@
     "longitude": 106.72164916992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Quang Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241935579",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Phủ Lễ",
+    "city": "Hai Phong",
+    "name": "Phu Le Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W241935579",
     "sourceUrl": "https://opentripmap.com/en/card/W241935579",
@@ -3053,13 +3433,15 @@
     "longitude": 106.72201538085938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Le Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242303928",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Miếu Hạ Đoạn",
+    "city": "Hai Phong",
+    "name": "Ha Doan Shrine",
     "source": "OpenTripMap",
     "sourceId": "W242303928",
     "sourceUrl": "https://opentripmap.com/en/card/W242303928",
@@ -3069,13 +3451,15 @@
     "longitude": 106.73391723632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ha Doan Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242192808",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Nghĩa Trang liệt Sĩ Ngô Quyền",
+    "city": "Hai Phong",
+    "name": "Ngo Quyen Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W242192808",
     "sourceUrl": "https://opentripmap.com/en/card/W242192808",
@@ -3085,13 +3469,15 @@
     "longitude": 106.7020492553711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngo Quyen Martyrs' Cemetery",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W809435727",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Huệ Hương",
+    "city": "Hai Phong",
+    "name": "Hue Huong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W809435727",
     "sourceUrl": "https://opentripmap.com/en/card/W809435727",
@@ -3101,13 +3487,15 @@
     "longitude": 106.54733276367188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hue Huong Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6378297351",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Đông",
+    "city": "Hai Phong",
+    "name": "Dong Communal House",
     "source": "OpenTripMap",
     "sourceId": "N6378297351",
     "sourceUrl": "https://opentripmap.com/en/card/N6378297351",
@@ -3117,13 +3505,15 @@
     "longitude": 106.68798828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242009820",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Dương Quan",
+    "city": "Hai Phong",
+    "name": "Duong Quan Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W242009820",
     "sourceUrl": "https://opentripmap.com/en/card/W242009820",
@@ -3133,13 +3523,15 @@
     "longitude": 106.68521118164062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Quan Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W241198425",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền thờ đức vương Ngô Quyền",
+    "city": "Hai Phong",
+    "name": "Duc vuong Ngo Quyen Temple",
     "source": "OpenTripMap",
     "sourceId": "W241198425",
     "sourceUrl": "https://opentripmap.com/en/card/W241198425",
@@ -3149,13 +3541,15 @@
     "longitude": 106.71514129638672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc vuong Ngo Quyen Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W240983621",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Lũng Bắc",
+    "city": "Hai Phong",
+    "name": "Lung Bac Communal House",
     "source": "OpenTripMap",
     "sourceId": "W240983621",
     "sourceUrl": "https://opentripmap.com/en/card/W240983621",
@@ -3165,13 +3559,15 @@
     "longitude": 106.71627807617188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lung Bac Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242016742",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đền thờ Đức Thánh Vương Ngô Quyền",
+    "city": "Hai Phong",
+    "name": "Duc Thanh Vuong Ngo Quyen Temple",
     "source": "OpenTripMap",
     "sourceId": "W242016742",
     "sourceUrl": "https://opentripmap.com/en/card/W242016742",
@@ -3181,13 +3577,15 @@
     "longitude": 106.71684265136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Thanh Vuong Ngo Quyen Temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W242018880",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Miếu Thượng Đoạn",
+    "city": "Hai Phong",
+    "name": "Thuong Doan Shrine",
     "source": "OpenTripMap",
     "sourceId": "W242018880",
     "sourceUrl": "https://opentripmap.com/en/card/W242018880",
@@ -3197,13 +3595,15 @@
     "longitude": 106.71804809570312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thuong Doan Shrine",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W809380998",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Chùa Bến",
+    "city": "Hai Phong",
+    "name": "Ben Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W809380998",
     "sourceUrl": "https://opentripmap.com/en/card/W809380998",
@@ -3213,13 +3613,15 @@
     "longitude": 106.55327606201172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ben Pagoda",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W809380991",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Tràng Linh Tự (Miếu Cây Xanh)",
+    "city": "Hai Phong",
+    "name": "Trang Linh Tu (Mieu Cay Xanh)",
     "source": "OpenTripMap",
     "sourceId": "W809380991",
     "sourceUrl": "https://opentripmap.com/en/card/W809380991",
@@ -3229,13 +3631,15 @@
     "longitude": 106.5443115234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trang Linh Tu (Mieu Cay Xanh)",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W724075876",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "dinh Minh Quang",
+    "city": "Hai Phong",
+    "name": "Minh Quang Communal House",
     "source": "OpenTripMap",
     "sourceId": "W724075876",
     "sourceUrl": "https://opentripmap.com/en/card/W724075876",
@@ -3245,12 +3649,14 @@
     "longitude": 106.65934753417969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Minh Quang Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6375200024",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Old Mosque",
     "source": "OpenTripMap",
     "sourceId": "N6375200024",
@@ -3261,12 +3667,14 @@
     "longitude": 106.6845932006836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Mosque",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7287447885",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Rock climbing wall",
     "source": "OpenTripMap",
     "sourceId": "N7287447885",
@@ -3277,13 +3685,15 @@
     "longitude": 106.99671936035156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rock climbing wall",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6378297354",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Đình Hàng Kênh",
+    "city": "Hai Phong",
+    "name": "Hang Kenh Communal House",
     "source": "OpenTripMap",
     "sourceId": "N6378297354",
     "sourceUrl": "https://opentripmap.com/en/card/N6378297354",
@@ -3293,12 +3703,14 @@
     "longitude": 106.68431854248047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hang Kenh Communal House",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5285124521",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "tuyet tinh coc",
     "source": "OpenTripMap",
     "sourceId": "N5285124521",
@@ -3309,12 +3721,14 @@
     "longitude": 106.57156372070312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "tuyet tinh coc",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5410264521",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Full Moon party Bus",
     "source": "OpenTripMap",
     "sourceId": "N5410264521",
@@ -3325,12 +3739,14 @@
     "longitude": 107.050048828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Full Moon party Bus",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6067743085",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Sunset Beach",
     "source": "OpenTripMap",
     "sourceId": "N6067743085",
@@ -3341,12 +3757,14 @@
     "longitude": 107.01819610595703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sunset Beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5360350825",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5360350825",
@@ -3357,12 +3775,14 @@
     "longitude": 107.026123046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N1724610762",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Local Produce Market",
     "source": "OpenTripMap",
     "sourceId": "N1724610762",
@@ -3373,12 +3793,14 @@
     "longitude": 107.04698181152344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Local Produce Market",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6722564185",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Bar view point",
     "source": "OpenTripMap",
     "sourceId": "N6722564185",
@@ -3389,12 +3811,14 @@
     "longitude": 107.03289031982422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bar view point",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6207381386",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Great Beach",
     "source": "OpenTripMap",
     "sourceId": "N6207381386",
@@ -3405,12 +3829,14 @@
     "longitude": 107.0374755859375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Great Beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W458851649",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cannon Fort",
     "source": "OpenTripMap",
     "sourceId": "W458851649",
@@ -3421,12 +3847,14 @@
     "longitude": 107.05419158935547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cannon Fort",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5294753422",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Fourth canon",
     "source": "OpenTripMap",
     "sourceId": "N5294753422",
@@ -3437,12 +3865,14 @@
     "longitude": 107.05467987060547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fourth canon",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5294733037",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Third canon",
     "source": "OpenTripMap",
     "sourceId": "N5294733037",
@@ -3453,12 +3883,14 @@
     "longitude": 107.05488586425781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Third canon",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365850925",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cannon 3 behind Concrete Wall",
     "source": "OpenTripMap",
     "sourceId": "N5365850925",
@@ -3469,12 +3901,14 @@
     "longitude": 107.05467224121094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cannon 3 behind Concrete Wall",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3223449593",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Artillery Marker Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N3223449593",
@@ -3485,12 +3919,14 @@
     "longitude": 107.05242919921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Artillery Marker Viewpoint",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4542989231",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "The West Observatory",
     "source": "OpenTripMap",
     "sourceId": "N4542989231",
@@ -3501,12 +3937,14 @@
     "longitude": 107.0530776977539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "The West Observatory",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365850926",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cannon 4 behind Concrete Wall",
     "source": "OpenTripMap",
     "sourceId": "N5365850926",
@@ -3517,12 +3955,14 @@
     "longitude": 107.05494689941406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cannon 4 behind Concrete Wall",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365850922",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cannon No.1",
     "source": "OpenTripMap",
     "sourceId": "N5365850922",
@@ -3533,12 +3973,14 @@
     "longitude": 107.0528793334961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cannon No.1",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4542989233",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cannon Number 1",
     "source": "OpenTripMap",
     "sourceId": "N4542989233",
@@ -3549,12 +3991,14 @@
     "longitude": 107.05292510986328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cannon Number 1",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4542989232",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Anti Aircraft Artillery Site",
     "source": "OpenTripMap",
     "sourceId": "N4542989232",
@@ -3565,12 +4009,14 @@
     "longitude": 107.05337524414062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Anti Aircraft Artillery Site",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4742839723",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Path to Cat Ba Bay Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4742839723",
@@ -3581,12 +4027,14 @@
     "longitude": 107.05328369140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Path to Cat Ba Bay Viewpoint",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365843923",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Anti-Aircraft Artillery Site Ruins",
     "source": "OpenTripMap",
     "sourceId": "N5365843923",
@@ -3597,12 +4045,14 @@
     "longitude": 107.05374145507812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Anti-Aircraft Artillery Site Ruins",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365843922",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Ammunitions Depot",
     "source": "OpenTripMap",
     "sourceId": "N5365843922",
@@ -3613,12 +4063,14 @@
     "longitude": 107.05370330810547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ammunitions Depot",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W689427967",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Military Airport",
     "source": "OpenTripMap",
     "sourceId": "W689427967",
@@ -3629,12 +4081,14 @@
     "longitude": 107.05443572998047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Military Airport",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4542989255",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Ammunition Showroom",
     "source": "OpenTripMap",
     "sourceId": "N4542989255",
@@ -3645,12 +4099,14 @@
     "longitude": 107.0546875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ammunition Showroom",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365850927",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5365850927",
@@ -3661,12 +4117,14 @@
     "longitude": 107.05577850341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3880374090",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "East Observatory",
     "source": "OpenTripMap",
     "sourceId": "N3880374090",
@@ -3677,12 +4135,14 @@
     "longitude": 107.0550765991211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "East Observatory",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6117262366",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "View on the bay",
     "source": "OpenTripMap",
     "sourceId": "N6117262366",
@@ -3693,12 +4153,14 @@
     "longitude": 107.05733489990234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "View on the bay",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5504663926",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hidden path - bring good shoes",
     "source": "OpenTripMap",
     "sourceId": "N5504663926",
@@ -3709,12 +4171,14 @@
     "longitude": 107.05543518066406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hidden path - bring good shoes",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5518884867",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "N5518884867",
@@ -3725,12 +4189,14 @@
     "longitude": 107.05314636230469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Church",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N3678371027",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Transmitter tower",
     "source": "OpenTripMap",
     "sourceId": "N3678371027",
@@ -3741,12 +4207,14 @@
     "longitude": 107.05529022216797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Transmitter tower",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365851521",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Ruins of Old Fortress",
     "source": "OpenTripMap",
     "sourceId": "N5365851521",
@@ -3757,12 +4225,14 @@
     "longitude": 107.05571746826172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ruins of Old Fortress",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5360350824",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5360350824",
@@ -3773,12 +4243,14 @@
     "longitude": 107.0045394897461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7272601285",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Countryside homestay viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7272601285",
@@ -3789,13 +4261,15 @@
     "longitude": 107.02073669433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Countryside homestay viewpoint",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6207400285",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "бесплатный выход/вход в пещеру",
+    "city": "Hai Phong",
+    "name": "Cave Entrance and Exit",
     "source": "OpenTripMap",
     "sourceId": "N6207400285",
     "sourceUrl": "https://opentripmap.com/en/card/N6207400285",
@@ -3805,12 +4279,14 @@
     "longitude": 107.0103530883789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cave Entrance and Exit",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2237529470",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hospital Cave",
     "source": "OpenTripMap",
     "sourceId": "N2237529470",
@@ -3821,12 +4297,14 @@
     "longitude": 107.02041625976562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hospital Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6323201285",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "beach",
     "source": "OpenTripMap",
     "sourceId": "N6323201285",
@@ -3837,12 +4315,14 @@
     "longitude": 107.07050323486328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4934856722",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Beach",
     "source": "OpenTripMap",
     "sourceId": "N4934856722",
@@ -3853,12 +4333,14 @@
     "longitude": 107.07012939453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W627332733",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Tiger beach",
     "source": "OpenTripMap",
     "sourceId": "W627332733",
@@ -3869,12 +4351,14 @@
     "longitude": 107.06400299072266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tiger beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6518159604",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Oyster farm",
     "source": "OpenTripMap",
     "sourceId": "N6518159604",
@@ -3885,12 +4369,14 @@
     "longitude": 107.06301879882812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Oyster farm",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4587412889",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Amphitheatre",
     "source": "OpenTripMap",
     "sourceId": "N4587412889",
@@ -3901,12 +4387,14 @@
     "longitude": 107.06594848632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Amphitheatre",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7237992587",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "paradise valley",
     "source": "OpenTripMap",
     "sourceId": "N7237992587",
@@ -3917,12 +4405,14 @@
     "longitude": 107.07804107666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "paradise valley",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365851523",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Floating Fishing Villages",
     "source": "OpenTripMap",
     "sourceId": "N5365851523",
@@ -3933,12 +4423,14 @@
     "longitude": 107.0738754272461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Floating Fishing Villages",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365850931",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Beach",
     "source": "OpenTripMap",
     "sourceId": "N5365850931",
@@ -3949,12 +4441,14 @@
     "longitude": 107.09261322021484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5351876921",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Fish farm",
     "source": "OpenTripMap",
     "sourceId": "N5351876921",
@@ -3965,12 +4459,14 @@
     "longitude": 107.08284759521484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fish farm",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4588245391",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hang Ca Cave",
     "source": "OpenTripMap",
     "sourceId": "N4588245391",
@@ -3981,12 +4477,14 @@
     "longitude": 107.10295104980469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hang Ca Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4587394293",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Monkey wall",
     "source": "OpenTripMap",
     "sourceId": "N4587394293",
@@ -3997,12 +4495,14 @@
     "longitude": 107.09873962402344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Monkey wall",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7132790437",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Beach",
     "source": "OpenTripMap",
     "sourceId": "N7132790437",
@@ -4013,12 +4513,14 @@
     "longitude": 107.09874725341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365850933",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cave",
     "source": "OpenTripMap",
     "sourceId": "N5365850933",
@@ -4029,12 +4531,14 @@
     "longitude": 107.09770202636719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6326199785",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Dark cave, passage to lagoon on low tide",
     "source": "OpenTripMap",
     "sourceId": "N6326199785",
@@ -4045,12 +4549,14 @@
     "longitude": 107.09871673583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dark cave, passage to lagoon on low tide",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365843924",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cave",
     "source": "OpenTripMap",
     "sourceId": "N5365843924",
@@ -4061,12 +4567,14 @@
     "longitude": 107.09925842285156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6834201791",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "cave",
     "source": "OpenTripMap",
     "sourceId": "N6834201791",
@@ -4077,12 +4585,14 @@
     "longitude": 107.10099029541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365850932",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "House on the Hill",
     "source": "OpenTripMap",
     "sourceId": "N5365850932",
@@ -4093,12 +4603,14 @@
     "longitude": 107.1001205444336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "House on the Hill",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4588225491",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Polish pillar / Flying fish wall",
     "source": "OpenTripMap",
     "sourceId": "N4588225491",
@@ -4109,12 +4621,14 @@
     "longitude": 107.10501861572266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Polish pillar / Flying fish wall",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7027296785",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Bay",
     "source": "OpenTripMap",
     "sourceId": "N7027296785",
@@ -4125,12 +4639,14 @@
     "longitude": 107.10578918457031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bay",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365851023",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Beach and Rock Pillar",
     "source": "OpenTripMap",
     "sourceId": "N5365851023",
@@ -4141,12 +4657,14 @@
     "longitude": 107.10792541503906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beach and Rock Pillar",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4557121489",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Kayaking village",
     "source": "OpenTripMap",
     "sourceId": "N4557121489",
@@ -4157,12 +4675,14 @@
     "longitude": 107.10042572021484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kayaking village",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7056350645",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Navy Peak",
     "source": "OpenTripMap",
     "sourceId": "N7056350645",
@@ -4173,13 +4693,15 @@
     "longitude": 107.04630279541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Navy Peak",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N2649308278",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
-    "name": "Động Minh Châu",
+    "city": "Hai Phong",
+    "name": "Minh Chau Cave",
     "source": "OpenTripMap",
     "sourceId": "N2649308278",
     "sourceUrl": "https://opentripmap.com/en/card/N2649308278",
@@ -4189,12 +4711,14 @@
     "longitude": 107.01249694824219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Minh Chau Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4508895511",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Hospital Cave",
     "source": "OpenTripMap",
     "sourceId": "N4508895511",
@@ -4205,12 +4729,14 @@
     "longitude": 107.02073669433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hospital Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W409741434",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Public Beach Cat Co 3",
     "source": "OpenTripMap",
     "sourceId": "W409741434",
@@ -4221,12 +4747,14 @@
     "longitude": 107.05011749267578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Public Beach Cat Co 3",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W409741435",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Public Beach Cat Co 1",
     "source": "OpenTripMap",
     "sourceId": "W409741435",
@@ -4237,12 +4765,14 @@
     "longitude": 107.05304718017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Public Beach Cat Co 1",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4542989241",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Historical Objects Showroom",
     "source": "OpenTripMap",
     "sourceId": "N4542989241",
@@ -4253,12 +4783,14 @@
     "longitude": 107.05390167236328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Historical Objects Showroom",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4542264189",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Stairs",
     "source": "OpenTripMap",
     "sourceId": "N4542264189",
@@ -4269,12 +4801,14 @@
     "longitude": 107.04747772216797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Stairs",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5294733036",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Second canon",
     "source": "OpenTripMap",
     "sourceId": "N5294733036",
@@ -4285,12 +4819,14 @@
     "longitude": 107.05474853515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Second canon",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4742839722",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cat Ba Bay Viewpoint and Monument",
     "source": "OpenTripMap",
     "sourceId": "N4742839722",
@@ -4301,12 +4837,14 @@
     "longitude": 107.05191040039062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cat Ba Bay Viewpoint and Monument",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5294753329",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "First canon",
     "source": "OpenTripMap",
     "sourceId": "N5294753329",
@@ -4317,12 +4855,14 @@
     "longitude": 107.05496978759766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "First canon",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7132507285",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Sunset view point",
     "source": "OpenTripMap",
     "sourceId": "N7132507285",
@@ -4333,12 +4873,14 @@
     "longitude": 107.05230712890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sunset view point",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5907602186",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5907602186",
@@ -4349,12 +4891,14 @@
     "longitude": 107.05435943603516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5313962615",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Viewpoint and Ruins of Cannon Battlements",
     "source": "OpenTripMap",
     "sourceId": "N5313962615",
@@ -4365,12 +4909,14 @@
     "longitude": 107.05681610107422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint and Ruins of Cannon Battlements",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7079199585",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Telecommunications tower",
     "source": "OpenTripMap",
     "sourceId": "N7079199585",
@@ -4381,12 +4927,14 @@
     "longitude": 107.04643249511719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Telecommunications tower",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6950716585",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Linh Quang Pagoda and Buddhist temple",
     "source": "OpenTripMap",
     "sourceId": "N6950716585",
@@ -4397,12 +4945,14 @@
     "longitude": 107.0380859375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Quang Pagoda and Buddhist temple",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6654386485",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "The Cave",
     "source": "OpenTripMap",
     "sourceId": "N6654386485",
@@ -4413,12 +4963,14 @@
     "longitude": 107.04472351074219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "The Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6654382586",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "The Cave",
     "source": "OpenTripMap",
     "sourceId": "N6654382586",
@@ -4429,12 +4981,14 @@
     "longitude": 107.0447006225586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "The Cave",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5365850921",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Ammunition Showroom",
     "source": "OpenTripMap",
     "sourceId": "N5365850921",
@@ -4445,12 +4999,14 @@
     "longitude": 107.05459594726562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ammunition Showroom",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N5389528024",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "TAJ lake",
     "source": "OpenTripMap",
     "sourceId": "N5389528024",
@@ -4461,12 +5017,14 @@
     "longitude": 107.00215148925781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TAJ lake",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N6467573095",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cannon No.2",
     "source": "OpenTripMap",
     "sourceId": "N6467573095",
@@ -4477,12 +5035,14 @@
     "longitude": 107.05464172363281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cannon No.2",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N7287447886",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Rock climbing wall",
     "source": "OpenTripMap",
     "sourceId": "N7287447886",
@@ -4493,12 +5053,14 @@
     "longitude": 107.05592346191406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rock climbing wall",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4588218291",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Pirate's belly",
     "source": "OpenTripMap",
     "sourceId": "N4588218291",
@@ -4509,12 +5071,14 @@
     "longitude": 107.0636215209961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pirate's belly",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4625382997",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Castaway Island! #bor",
     "source": "OpenTripMap",
     "sourceId": "N4625382997",
@@ -4525,12 +5089,14 @@
     "longitude": 107.063720703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Castaway Island! #bor",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_N4529767996",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Beach",
     "source": "OpenTripMap",
     "sourceId": "N4529767996",
@@ -4541,12 +5107,14 @@
     "longitude": 107.09721374511719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beach",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_W689426884",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "U-Tunnel",
     "source": "OpenTripMap",
     "sourceId": "W689426884",
@@ -4557,12 +5125,14 @@
     "longitude": 107.0541763305664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "U-Tunnel",
+    "cityEn": "Hai Phong"
   },
   {
     "id": "OTM_VN_31_Q21155960",
     "destinationId": "VN_31",
-    "city": "Hải Phòng",
+    "city": "Hai Phong",
     "name": "Cat Ba Biosphere Reserve",
     "source": "OpenTripMap",
     "sourceId": "Q21155960",
@@ -4573,6 +5143,8 @@
     "longitude": 107.01055908203125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cat Ba Biosphere Reserve",
+    "cityEn": "Hai Phong"
   }
 ]

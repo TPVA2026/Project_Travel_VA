@@ -144,7 +144,20 @@ python -m pytest
 python -m uvicorn app.main:app --reload --port 3001
 ```
 
-Set `FREEMODEL_API_KEY` in `backend/.env` and restart the backend. The example config uses `https://freemodel.in/v1`. Health check: http://localhost:3001/health, API docs: http://localhost:3001/docs
+Set `FREEMODEL_API_KEY` in `backend/.env` to use the default FreeModel provider, then restart the backend.
+For the Codex proxy, fill `CODEX_API_KEY` in `backend/.env` (server only, never commit).
+To use Khoa's FIT HCMUS API, set `AI_PROVIDER=fitai` and fill `FITAI_API_KEY`
+in `backend/.env`. Its default endpoint is `https://api-fit.hcmus.edu.vn/v1`
+and its default model is `Qwen-27B`.
+The `AI_PROVIDER=codex` option uses `CODEX_MODEL=gpt-6-luna` and
+`CODEX_BASE_URL=https://api.ccpro.cn/v1`. For direct OpenAI access, set
+`AI_PROVIDER=openai`, `OPENAI_API_KEY`, `OPENAI_MODEL=gpt-6-luna`, and
+`OPENAI_TIMEOUT_MS=120000` instead. Direct OpenAI uses the Responses API with
+a strict CandidatePlan JSON schema; local schema and dataset grounding still run
+afterwards. Direct OpenAI calls are not automatically retried, including on HTTP 429.
+The other providers are `gemini` (`GEMINI_API_KEY`) and `freemodel`
+(`FREEMODEL_API_KEY`).
+Health check: http://localhost:3001/health, API docs: http://localhost:3001/docs
 
 ```bash
 # frontend (new terminal)

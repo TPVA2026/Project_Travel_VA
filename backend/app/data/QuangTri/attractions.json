@@ -16,7 +16,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Cua khau Cha Lo",
-    "intro": "Cua khau Cha Lo is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Cua khau Cha Lo as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4782144621"
+    ]
   },
   {
     "id": "OTM_VN_44_N2929087189",
@@ -35,7 +39,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Mu Gua Pass",
-    "intro": "OpenTripMap lists Mu Gua Pass as a battlefield."
+    "intro": "Mu Gua Pass is mapped as a battlefield.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/2929087189"
+    ]
   },
   {
     "id": "OTM_VN_44_N369522525",
@@ -54,7 +62,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Heavenly Gate of Cha Lo",
-    "intro": "OpenTripMap lists Heavenly Gate of Cha Lo as a battlefield."
+    "intro": "Heavenly Gate of Cha Lo is mapped as a battlefield.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/369522525"
+    ]
   },
   {
     "id": "OTM_VN_44_N4934949521",
@@ -73,7 +85,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Waterfall for swimming",
-    "intro": "OpenTripMap lists Waterfall for swimming as a waterfall."
+    "intro": "Waterfall for swimming is mapped as a waterfall.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4934949521"
+    ]
   },
   {
     "id": "OTM_VN_44_N6594445293",
@@ -92,7 +108,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Best place to swim is here",
-    "intro": "OpenTripMap lists Best place to swim is here as a waterfall."
+    "intro": "Best place to swim is here is mapped as a waterfall.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6594445293"
+    ]
   },
   {
     "id": "OTM_VN_44_N5342669822",
@@ -111,7 +131,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Mountain Viewpoint",
-    "intro": "OpenTripMap lists Mountain Viewpoint as a viewpoint."
+    "intro": "Mountain Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5342669822"
+    ]
   },
   {
     "id": "OTM_VN_44_N6292751685",
@@ -130,7 +154,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Small Waterfall for swimming",
-    "intro": "OpenTripMap lists Small Waterfall for swimming as a waterfall."
+    "intro": "Small Waterfall for swimming is mapped as a waterfall.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6292751685"
+    ]
   },
   {
     "id": "OTM_VN_44_N5342661925",
@@ -149,7 +177,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Mountain Viewpoint",
-    "intro": "OpenTripMap lists Mountain Viewpoint as a viewpoint."
+    "intro": "Mountain Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5342661925"
+    ]
   },
   {
     "id": "OTM_VN_44_N7350835585",
@@ -168,7 +200,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Valley Vieepoint",
-    "intro": "OpenTripMap lists Valley Vieepoint as a viewpoint."
+    "intro": "Valley Vieepoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7350835585"
+    ]
   },
   {
     "id": "OTM_VN_44_N3157796075",
@@ -187,7 +223,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Son Doong Cave",
-    "intro": "OpenTripMap lists Son Doong Cave as a cave."
+    "intro": "Wikidata identifies Son Doong Cave as a Largest cave passage in the world, located near the Laos-Vietnam border.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q44889",
+      "https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng"
+    ]
   },
   {
     "id": "OTM_VN_44_N6358064546",
@@ -206,7 +247,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Swallow Cave",
-    "intro": "OpenTripMap lists Swallow Cave as a cave."
+    "intro": "Wikidata identifies Swallow Cave as an En Cave in Quang Binh Province, Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q22278419",
+      "https://en.wikipedia.org/wiki/Hang_%C3%89n"
+    ]
   },
   {
     "id": "OTM_VN_44_N5653706622",
@@ -225,7 +271,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "River View",
-    "intro": "OpenTripMap lists River View as a viewpoint."
+    "intro": "River View is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5653706622"
+    ]
   },
   {
     "id": "OTM_VN_44_N4409003190",
@@ -244,7 +294,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Son Doong Cave",
-    "intro": "OpenTripMap lists Son Doong Cave as a cave."
+    "intro": "Son Doong Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4409003190"
+    ]
   },
   {
     "id": "OTM_VN_44_N4721498690",
@@ -263,7 +317,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Frontiere laos",
-    "intro": "OpenTripMap lists Frontiere laos as a viewpoint."
+    "intro": "Frontiere laos is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4721498690"
+    ]
   },
   {
     "id": "OTM_VN_44_N6888021585",
@@ -282,7 +340,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Viewpoint",
-    "intro": "OpenTripMap lists Viewpoint as a viewpoint."
+    "intro": "Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6888021585"
+    ]
   },
   {
     "id": "OTM_VN_44_N5573531923",
@@ -301,7 +363,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Ban Arem",
-    "intro": "Ban Arem is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Ban Arem as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5573531923"
+    ]
   },
   {
     "id": "OTM_VN_44_N6390566885",
@@ -320,13 +386,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "bridge",
-    "intro": "bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6390566885"
+    ]
   },
   {
     "id": "OTM_VN_44_N4409245091",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Nga ba Rinh Rinh nhanh Tay HCM",
+    "name": "Rinh Rinh nhanh Tay HCM Junction",
     "source": "OpenTripMap",
     "sourceId": "N4409245091",
     "sourceUrl": "https://opentripmap.com/en/card/N4409245091",
@@ -338,8 +408,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Nga ba Rinh Rinh nhanh Tay HCM",
-    "intro": "Nga ba Rinh Rinh nhanh Tay HCM is listed as a point of interest on OpenTripMap."
+    "nameEn": "Rinh Rinh nhanh Tay HCM Junction",
+    "intro": "OpenTripMap records Rinh Rinh nhanh Tay HCM Junction as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4409245091"
+    ]
   },
   {
     "id": "OTM_VN_44_N6300807289",
@@ -358,7 +432,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Nurse Cave",
-    "intro": "OpenTripMap lists Nurse Cave as a place of worship."
+    "intro": "Nurse Cave is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6300807289"
+    ]
   },
   {
     "id": "OTM_VN_44_N4387489190",
@@ -377,7 +455,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Hang En Cave",
-    "intro": "Hang En Cave is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Hang En Cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4387489190"
+    ]
   },
   {
     "id": "OTM_VN_44_N7185680485",
@@ -396,7 +478,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "concrete stairs",
-    "intro": "OpenTripMap lists concrete stairs as a viewpoint."
+    "intro": "concrete stairs is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7185680485"
+    ]
   },
   {
     "id": "OTM_VN_44_N7185674485",
@@ -415,7 +501,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Over artificial terraces",
-    "intro": "OpenTripMap lists Over artificial terraces as a viewpoint."
+    "intro": "Over artificial terraces is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7185674485"
+    ]
   },
   {
     "id": "OTM_VN_44_N4316781594",
@@ -434,7 +524,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "En Cave (starting point)",
-    "intro": "En Cave (starting point) is listed as a point of interest on OpenTripMap."
+    "intro": "En Cave (starting point) is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4316781594"
+    ]
   },
   {
     "id": "OTM_VN_44_N6114429390",
@@ -453,7 +547,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Ma Da Lake",
-    "intro": "OpenTripMap lists Ma Da Lake as a viewpoint."
+    "intro": "Ma Da Lake is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6114429390"
+    ]
   },
   {
     "id": "OTM_VN_44_N5632617421",
@@ -472,7 +570,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Tra Ang Cave",
-    "intro": "Tra Ang Cave is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Tra Ang Cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5632617421"
+    ]
   },
   {
     "id": "OTM_VN_44_N5507781121",
@@ -491,7 +593,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "abandoned building",
-    "intro": "OpenTripMap lists abandoned building as a museum."
+    "intro": "abandoned building is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5507781121"
+    ]
   },
   {
     "id": "OTM_VN_44_N3869591121",
@@ -510,7 +616,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Phou Vong",
-    "intro": "OpenTripMap lists Phou Vong as a mountain peak."
+    "intro": "Phou Vong is mapped as a mountain peak. OpenStreetMap records its elevation as 791 meters.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3869591121"
+    ]
   },
   {
     "id": "OTM_VN_44_R7039289",
@@ -529,7 +639,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Phong Nha-Ke Bang National Park",
-    "intro": "OpenTripMap lists Phong Nha-Ke Bang National Park as a national park."
+    "intro": "Wikidata identifies Phong Nha-Ke Bang National Park as The World Natural Heritage in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q23513",
+      "https://en.wikipedia.org/wiki/Phong_Nha%E2%80%93K%E1%BA%BB_B%C3%A0ng_National_Park"
+    ]
   },
   {
     "id": "OTM_VN_44_N3093700681",
@@ -548,7 +663,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Phong Nha cave",
-    "intro": "OpenTripMap lists Phong Nha cave as a cave."
+    "intro": "Wikidata identifies Phong Nha cave as a cave in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q3395915",
+      "https://en.wikipedia.org/wiki/Phong_Nha_Cave"
+    ]
   },
   {
     "id": "OTM_VN_44_N2733843565",
@@ -567,7 +687,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Paradise Cave",
-    "intro": "OpenTripMap lists Paradise Cave as a cave."
+    "intro": "Paradise Cave is mapped as a cave.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N2733843565"
+    ]
   },
   {
     "id": "OTM_VN_44_Q28197238",
@@ -586,7 +710,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Tu Lan Caves System",
-    "intro": "OpenTripMap lists Tu Lan Caves System as a cave."
+    "intro": "Wikidata identifies Tu Lan Caves System as a cave system in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q28197238",
+      "https://en.wikipedia.org/wiki/T%C3%BA_L%C3%A0n_Caves_System"
+    ]
   },
   {
     "id": "OTM_VN_44_N1011648564",
@@ -605,7 +734,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Ke Bang National Park",
-    "intro": "Ke Bang National Park is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Ke Bang National Park as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N1011648564"
+    ]
   },
   {
     "id": "OTM_VN_44_N4946696724",
@@ -624,7 +757,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Phong Nha",
-    "intro": "Phong Nha is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Phong Nha as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4946696724"
+    ]
   },
   {
     "id": "OTM_VN_44_N4946702521",
@@ -643,7 +780,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Phong Nha",
-    "intro": "Phong Nha is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Phong Nha as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4946702521"
+    ]
   },
   {
     "id": "OTM_VN_44_N4387487189",
@@ -662,7 +803,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Suoi Nuoc Mooc",
-    "intro": "OpenTripMap lists Suoi Nuoc Mooc as a memorial."
+    "intro": "Suoi Nuoc Mooc is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4387487189"
+    ]
   },
   {
     "id": "OTM_VN_44_N5512466121",
@@ -681,13 +826,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "mini free cave",
-    "intro": "OpenTripMap lists mini free cave as a museum."
+    "intro": "mini free cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5512466121"
+    ]
   },
   {
     "id": "OTM_VN_44_N4409288093",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Khu du lich Suoi nuoc Mooc",
+    "name": "Suoi nuoc Mooc Tourist Site",
     "source": "OpenTripMap",
     "sourceId": "N4409288093",
     "sourceUrl": "https://opentripmap.com/en/card/N4409288093",
@@ -699,8 +848,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Khu du lich Suoi nuoc Mooc",
-    "intro": "OpenTripMap lists Khu du lich Suoi nuoc Mooc as a cultural site."
+    "nameEn": "Suoi nuoc Mooc Tourist Site",
+    "intro": "Suoi nuoc Mooc Tourist Site is mapped as a water park.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4409288093"
+    ]
   },
   {
     "id": "OTM_VN_44_N5338995127",
@@ -719,7 +872,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Souvenir Shops",
-    "intro": "Souvenir Shops is listed as a point of interest on OpenTripMap."
+    "intro": "Souvenir Shops is mapped as a market.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5338995127"
+    ]
   },
   {
     "id": "OTM_VN_44_N5353612634",
@@ -738,13 +895,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Eight ladies cave",
-    "intro": "OpenTripMap lists Eight ladies cave as a cave."
+    "intro": "Eight ladies cave is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5353612634"
+    ]
   },
   {
     "id": "OTM_VN_44_N4409318889",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Di tich lich su Hang Tam Co",
+    "name": "Hang Tam Co Historic Site",
     "source": "OpenTripMap",
     "sourceId": "N4409318889",
     "sourceUrl": "https://opentripmap.com/en/card/N4409318889",
@@ -756,8 +917,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Di tich lich su Hang Tam Co",
-    "intro": "OpenTripMap lists Di tich lich su Hang Tam Co as a memorial."
+    "nameEn": "Hang Tam Co Historic Site",
+    "intro": "Hang Tam Co Historic Site is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4409318889"
+    ]
   },
   {
     "id": "OTM_VN_44_N6539100485",
@@ -776,7 +941,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Nice spot for swimming",
-    "intro": "OpenTripMap lists Nice spot for swimming as a viewpoint."
+    "intro": "Nice spot for swimming is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6539100485"
+    ]
   },
   {
     "id": "OTM_VN_44_N6114438286",
@@ -795,7 +964,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Elephant Cave",
-    "intro": "OpenTripMap lists Elephant Cave as a viewpoint."
+    "intro": "Elephant Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6114438286"
+    ]
   },
   {
     "id": "OTM_VN_44_N5389208023",
@@ -814,7 +987,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "8 Ladies Cave",
-    "intro": "8 Ladies Cave is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records 8 Ladies Cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5389208023"
+    ]
   },
   {
     "id": "OTM_VN_44_N5265690822",
@@ -833,13 +1010,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Gio Waterfall",
-    "intro": "OpenTripMap lists Gio Waterfall as a waterfall."
+    "intro": "Gio Waterfall is mapped as a waterfall.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5265690822"
+    ]
   },
   {
     "id": "OTM_VN_44_N5892605886",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Diem Ngam Canh Viewpoint",
+    "name": "Viewpoint Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5892605886",
     "sourceUrl": "https://opentripmap.com/en/card/N5892605886",
@@ -851,8 +1032,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Diem Ngam Canh Viewpoint",
-    "intro": "OpenTripMap lists Diem Ngam Canh Viewpoint as a viewpoint."
+    "nameEn": "Viewpoint Viewpoint",
+    "intro": "Viewpoint Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5892605886"
+    ]
   },
   {
     "id": "OTM_VN_44_N4801183023",
@@ -871,7 +1056,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Botanic Garden",
-    "intro": "Botanic Garden is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Botanic Garden as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4801183023"
+    ]
   },
   {
     "id": "OTM_VN_44_N4534959790",
@@ -890,7 +1079,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Weapon's cave",
-    "intro": "Weapon's cave is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Weapon's cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4534959790"
+    ]
   },
   {
     "id": "OTM_VN_44_N5342661923",
@@ -909,7 +1102,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Mountain Viewpoint",
-    "intro": "OpenTripMap lists Mountain Viewpoint as a viewpoint."
+    "intro": "Mountain Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5342661923"
+    ]
   },
   {
     "id": "OTM_VN_44_N5342669821",
@@ -928,7 +1125,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Deo Da Deo Memorial",
-    "intro": "OpenTripMap lists Deo Da Deo Memorial as a memorial."
+    "intro": "Deo Da Deo Memorial is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5342669821"
+    ]
   },
   {
     "id": "OTM_VN_44_N4322557289",
@@ -947,7 +1148,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Nature at its finest",
-    "intro": "OpenTripMap lists Nature at its finest as a viewpoint."
+    "intro": "Nature at its finest is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4322557289"
+    ]
   },
   {
     "id": "OTM_VN_44_N4668846589",
@@ -966,7 +1171,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Oxalis - Tu lan caving adventure",
-    "intro": "Oxalis - Tu lan caving adventure is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Oxalis - Tu lan caving adventure as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4668846589"
+    ]
   },
   {
     "id": "OTM_VN_44_N7639000085",
@@ -985,7 +1194,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "TRAI HANG KEN",
-    "intro": "OpenTripMap lists TRAI HANG KEN as a cultural site."
+    "intro": "TRAI HANG KEN is mapped as a cultural site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7639000085"
+    ]
   },
   {
     "id": "OTM_VN_44_N7639000088",
@@ -1004,7 +1217,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "DIEM CAM TRAI",
-    "intro": "OpenTripMap lists DIEM CAM TRAI as a cultural site."
+    "intro": "DIEM CAM TRAI is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7639000088"
+    ]
   },
   {
     "id": "OTM_VN_44_N7351312188",
@@ -1023,13 +1240,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Mountains and Gianh River Viewpoint",
-    "intro": "OpenTripMap lists Mountains and Gianh River Viewpoint as a viewpoint."
+    "intro": "Mountains and Gianh River Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7351312188"
+    ]
   },
   {
     "id": "OTM_VN_44_N4408961590",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Bia di tich chien thang Khe Gat",
+    "name": "Chien thang Khe Gat Historic Site Marker",
     "source": "OpenTripMap",
     "sourceId": "N4408961590",
     "sourceUrl": "https://opentripmap.com/en/card/N4408961590",
@@ -1041,8 +1262,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Bia di tich chien thang Khe Gat",
-    "intro": "OpenTripMap lists Bia di tich chien thang Khe Gat as a memorial."
+    "nameEn": "Chien thang Khe Gat Historic Site Marker",
+    "intro": "Chien thang Khe Gat Historic Site Marker is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4408961590"
+    ]
   },
   {
     "id": "OTM_VN_44_N3499339345",
@@ -1061,13 +1286,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "The Cave Gods Temple",
-    "intro": "OpenTripMap lists The Cave Gods Temple as a Buddhist site."
+    "intro": "The Cave Gods Temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3499339345"
+    ]
   },
   {
     "id": "OTM_VN_44_N4408964589",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Nha tuong niem liet sy Khe Gat",
+    "name": "Liet sy Khe Gat Memorial House",
     "source": "OpenTripMap",
     "sourceId": "N4408964589",
     "sourceUrl": "https://opentripmap.com/en/card/N4408964589",
@@ -1079,8 +1308,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Nha tuong niem liet sy Khe Gat",
-    "intro": "OpenTripMap lists Nha tuong niem liet sy Khe Gat as a memorial."
+    "nameEn": "Liet sy Khe Gat Memorial House",
+    "intro": "Liet sy Khe Gat Memorial House is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4408964589"
+    ]
   },
   {
     "id": "OTM_VN_44_N3499399985",
@@ -1099,7 +1332,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Tien Son cave",
-    "intro": "OpenTripMap lists Tien Son cave as a cave."
+    "intro": "Tien Son cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3499399985"
+    ]
   },
   {
     "id": "OTM_VN_44_N4786231785",
@@ -1118,7 +1355,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Bridge (tiny)",
-    "intro": "OpenTripMap lists Bridge (tiny) as a viewpoint."
+    "intro": "Bridge (tiny) is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4786231785"
+    ]
   },
   {
     "id": "OTM_VN_44_N5336847823",
@@ -1137,7 +1378,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Lighthouse Tower",
-    "intro": "Lighthouse Tower is listed as a point of interest on OpenTripMap."
+    "intro": "Lighthouse Tower is mapped as a lighthouse.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5336847823"
+    ]
   },
   {
     "id": "OTM_VN_44_N4769019123",
@@ -1156,7 +1401,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Bridge",
-    "intro": "OpenTripMap lists Bridge as a viewpoint."
+    "intro": "Bridge is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4769019123"
+    ]
   },
   {
     "id": "OTM_VN_44_N5336847621",
@@ -1175,7 +1424,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Boat Station",
-    "intro": "Boat Station is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Boat Station as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5336847621"
+    ]
   },
   {
     "id": "OTM_VN_44_N5336847622",
@@ -1194,7 +1447,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Concrete Totem Pole",
-    "intro": "Concrete Totem Pole is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Concrete Totem Pole as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5336847622"
+    ]
   },
   {
     "id": "OTM_VN_44_N4738230938",
@@ -1213,7 +1470,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Nhatobhausen",
-    "intro": "OpenTripMap lists Nhatobhausen as a place of worship."
+    "intro": "Nhatobhausen is mapped as a Christian place of worship. The mapped record gives a start date in 2011.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4738230938"
+    ]
   },
   {
     "id": "OTM_VN_44_N4796045821",
@@ -1232,7 +1493,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Church",
-    "intro": "OpenTripMap lists Church as a place of worship."
+    "intro": "Church is mapped as a Christian place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4796045821"
+    ]
   },
   {
     "id": "OTM_VN_44_N4708034831",
@@ -1251,7 +1516,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Tieng Viet bridge",
-    "intro": "Tieng Viet bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Tieng Viet bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4708034831"
+    ]
   },
   {
     "id": "OTM_VN_44_N5336819322",
@@ -1270,7 +1539,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Church",
-    "intro": "Church is listed as a point of interest on OpenTripMap."
+    "intro": "Church is mapped as a Christian place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5336819322"
+    ]
   },
   {
     "id": "OTM_VN_44_N4628661390",
@@ -1289,7 +1562,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "The semi-wild enclosure (langures)",
-    "intro": "The semi-wild enclosure (langures) is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records The semi-wild enclosure (langures) as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4628661390"
+    ]
   },
   {
     "id": "OTM_VN_44_N5336819323",
@@ -1308,7 +1585,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Shrine and Graveyard",
-    "intro": "Shrine and Graveyard is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Shrine and Graveyard as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5336819323"
+    ]
   },
   {
     "id": "OTM_VN_44_N5336819429",
@@ -1327,7 +1608,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Bridge",
-    "intro": "Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5336819429"
+    ]
   },
   {
     "id": "OTM_VN_44_N5468811486",
@@ -1346,7 +1631,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Jungle Boss Sales Office",
-    "intro": "Jungle Boss Sales Office is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Jungle Boss Sales Office as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5468811486"
+    ]
   },
   {
     "id": "OTM_VN_44_N6297199585",
@@ -1365,7 +1654,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Hai's Eco Tours - Wildlife and Jungle Experience",
-    "intro": "Hai's Eco Tours - Wildlife and Jungle Experience is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Hai's Eco Tours - Wildlife and Jungle Experience as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6297199585"
+    ]
   },
   {
     "id": "OTM_VN_44_N5340454021",
@@ -1384,7 +1677,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Three Working Men Statue",
-    "intro": "Three Working Men Statue is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Three Working Men Statue as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5340454021"
+    ]
   },
   {
     "id": "OTM_VN_44_N5601071835",
@@ -1403,7 +1700,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Pool with pub new place",
-    "intro": "OpenTripMap lists Pool with pub new place as a place of worship."
+    "intro": "Pool with pub new place is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5601071835"
+    ]
   },
   {
     "id": "OTM_VN_44_N5340428424",
@@ -1422,7 +1723,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Ha Loi Street",
-    "intro": "Ha Loi Street is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Ha Loi Street as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5340428424"
+    ]
   },
   {
     "id": "OTM_VN_44_N4408994091",
@@ -1441,7 +1746,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Monument",
-    "intro": "OpenTripMap lists Monument as a memorial."
+    "intro": "Monument is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4408994091"
+    ]
   },
   {
     "id": "OTM_VN_44_N4710902989",
@@ -1460,7 +1769,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Church",
-    "intro": "OpenTripMap lists Church as a place of worship."
+    "intro": "Church is mapped as a Christian place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4710902989"
+    ]
   },
   {
     "id": "OTM_VN_44_N5339019721",
@@ -1479,7 +1792,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Church - Ho Xuan Tien",
-    "intro": "Church - Ho Xuan Tien is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Church - Ho Xuan Tien as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5339019721"
+    ]
   },
   {
     "id": "OTM_VN_44_N5608138421",
@@ -1498,7 +1815,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Good shortcut",
-    "intro": "Good shortcut is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Good shortcut as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5608138421"
+    ]
   },
   {
     "id": "OTM_VN_44_N6496962385",
@@ -1517,7 +1838,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Church",
-    "intro": "OpenTripMap lists Church as a place of worship."
+    "intro": "Church is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6496962385"
+    ]
   },
   {
     "id": "OTM_VN_44_N6673009585",
@@ -1536,7 +1861,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "little tower in the middle of rice fields, belongs to a Farmstay and the owner is really friendly",
-    "intro": "OpenTripMap lists little tower in the middle of rice fields, belongs to a Farmstay and the owner is really friendly as a viewpoint."
+    "intro": "little tower in the middle of rice fields, belongs to a Farmstay and the owner is really friendly is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6673009585"
+    ]
   },
   {
     "id": "OTM_VN_44_N5340127522",
@@ -1555,7 +1884,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Wild Boar Eco Farm 3km from Bridge",
-    "intro": "Wild Boar Eco Farm 3km from Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Wild Boar Eco Farm 3km from Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5340127522"
+    ]
   },
   {
     "id": "OTM_VN_44_N5340128521",
@@ -1574,7 +1907,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "This Road is a Mud Road in Rainy Season",
-    "intro": "This Road is a Mud Road in Rainy Season is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records This Road is a Mud Road in Rainy Season as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5340128521"
+    ]
   },
   {
     "id": "OTM_VN_44_N5340127523",
@@ -1593,7 +1930,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "This Road is Mainly Concrete",
-    "intro": "This Road is Mainly Concrete is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records This Road is Mainly Concrete as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5340127523"
+    ]
   },
   {
     "id": "OTM_VN_44_N6842593885",
@@ -1612,7 +1953,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Bucolic Views",
-    "intro": "OpenTripMap lists Bucolic Views as a viewpoint."
+    "intro": "Bucolic Views is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6842593885"
+    ]
   },
   {
     "id": "OTM_VN_44_N5538133321",
@@ -1631,7 +1976,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Canh Duong",
-    "intro": "Canh Duong is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Canh Duong as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5538133321"
+    ]
   },
   {
     "id": "OTM_VN_44_N2495002567",
@@ -1650,7 +1999,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Burial place of General Vo Nguyen Giap",
-    "intro": "OpenTripMap lists Burial place of General Vo Nguyen Giap as a cemetery."
+    "intro": "Burial place of General Vo Nguyen Giap is mapped as a graveyard.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/2495002567"
+    ]
   },
   {
     "id": "OTM_VN_44_N8250669293",
@@ -1669,13 +2022,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Hoanh Son Quan Citadel Ruins",
-    "intro": "Hoanh Son Quan Citadel Ruins is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Hoanh Son Quan Citadel Ruins as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N8250669293"
+    ]
   },
   {
     "id": "OTM_VN_44_W875471252",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Giao xu Phu Kinh Church",
+    "name": "Phu Kinh Church",
     "source": "OpenTripMap",
     "sourceId": "W875471252",
     "sourceUrl": "https://opentripmap.com/en/card/W875471252",
@@ -1687,14 +2044,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Giao xu Phu Kinh Church",
-    "intro": "OpenTripMap lists Giao xu Phu Kinh Church as a place of worship."
+    "nameEn": "Phu Kinh Church",
+    "intro": "Phu Kinh Church is mapped as a Christian place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/875471252"
+    ]
   },
   {
     "id": "OTM_VN_44_W875471253",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Giao Xu KINH NHUAN Church",
+    "name": "KINH NHUAN Church",
     "source": "OpenTripMap",
     "sourceId": "W875471253",
     "sourceUrl": "https://opentripmap.com/en/card/W875471253",
@@ -1706,8 +2067,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Giao Xu KINH NHUAN Church",
-    "intro": "OpenTripMap lists Giao Xu KINH NHUAN Church as a place of worship."
+    "nameEn": "KINH NHUAN Church",
+    "intro": "KINH NHUAN Church is mapped as a Christian place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/875471253"
+    ]
   },
   {
     "id": "OTM_VN_44_N4732248823",
@@ -1726,7 +2091,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Xuan Son Memorial",
-    "intro": "OpenTripMap lists Xuan Son Memorial as a memorial."
+    "intro": "Xuan Son Memorial is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4732248823"
+    ]
   },
   {
     "id": "OTM_VN_44_N5339006724",
@@ -1745,7 +2114,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Pha Xuan Son",
-    "intro": "OpenTripMap lists Pha Xuan Son as a memorial."
+    "intro": "Pha Xuan Son is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5339006724"
+    ]
   },
   {
     "id": "OTM_VN_44_N5656498421",
@@ -1764,7 +2137,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Beat Sunset Over the Mountains",
-    "intro": "OpenTripMap lists Beat Sunset Over the Mountains as a viewpoint."
+    "intro": "Beat Sunset Over the Mountains is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5656498421"
+    ]
   },
   {
     "id": "OTM_VN_44_N5342661924",
@@ -1783,7 +2160,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Stunning Mountain Pass",
-    "intro": "Stunning Mountain Pass is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Stunning Mountain Pass as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5342661924"
+    ]
   },
   {
     "id": "OTM_VN_44_N5860705502",
@@ -1802,7 +2183,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Environmental Interpretation",
-    "intro": "Environmental Interpretation is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Environmental Interpretation as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5860705502"
+    ]
   },
   {
     "id": "OTM_VN_44_N5338995122",
@@ -1821,7 +2206,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Ha Loi Bridge",
-    "intro": "Ha Loi Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Ha Loi Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5338995122"
+    ]
   },
   {
     "id": "OTM_VN_44_N5340454022",
@@ -1840,7 +2229,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Arched Bridge",
-    "intro": "Arched Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Arched Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5340454022"
+    ]
   },
   {
     "id": "OTM_VN_44_W446194448",
@@ -1859,7 +2252,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "visitor center for Phong Nha Cave, Tien Son Cave and Dark Cave",
-    "intro": "visitor center for Phong Nha Cave, Tien Son Cave and Dark Cave is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records visitor center for Phong Nha Cave, Tien Son Cave and Dark Cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W446194448"
+    ]
   },
   {
     "id": "OTM_VN_44_N5354911221",
@@ -1878,7 +2275,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Phong Nha - Local Market",
-    "intro": "Phong Nha - Local Market is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Phong Nha - Local Market as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354911221"
+    ]
   },
   {
     "id": "OTM_VN_44_N5334861723",
@@ -1897,7 +2298,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Local Market - Phong Nha",
-    "intro": "Local Market - Phong Nha is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Local Market - Phong Nha as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5334861723"
+    ]
   },
   {
     "id": "OTM_VN_44_N5340453721",
@@ -1916,7 +2321,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Xuan Son Bridge",
-    "intro": "Xuan Son Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Xuan Son Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5340453721"
+    ]
   },
   {
     "id": "OTM_VN_44_N7013176085",
@@ -1935,7 +2344,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Hello Buffalo",
-    "intro": "Hello Buffalo is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Hello Buffalo as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7013176085"
+    ]
   },
   {
     "id": "OTM_VN_44_N5432562622",
@@ -1954,7 +2367,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Farmstay",
-    "intro": "Farmstay is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Farmstay as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5432562622"
+    ]
   },
   {
     "id": "OTM_VN_44_N5339019725",
@@ -1973,7 +2390,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Souvenir Shops",
-    "intro": "Souvenir Shops is listed as a point of interest on OpenTripMap."
+    "intro": "Souvenir Shops is mapped as a market.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5339019725"
+    ]
   },
   {
     "id": "OTM_VN_44_N6364358585",
@@ -1992,7 +2413,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Free swimming spot",
-    "intro": "Free swimming spot is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Free swimming spot as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6364358585"
+    ]
   },
   {
     "id": "OTM_VN_44_N5339006734",
@@ -2011,7 +2436,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Army Guard Station",
-    "intro": "Army Guard Station is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Army Guard Station as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5339006734"
+    ]
   },
   {
     "id": "OTM_VN_44_N4869595321",
@@ -2030,7 +2459,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Mooc spring",
-    "intro": "Mooc spring is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Mooc spring as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4869595321"
+    ]
   },
   {
     "id": "OTM_VN_44_N4194524589",
@@ -2049,13 +2482,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Suoi Nuoc Mooc",
-    "intro": "Suoi Nuoc Mooc is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Suoi Nuoc Mooc as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4194524589"
+    ]
   },
   {
     "id": "OTM_VN_44_N5063396623",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Hang toi - Dark Cave ticket 450 000d Apr.2018",
+    "name": "Toi - Dark Cave ticket 450 000d Apr.2018 Cave",
     "source": "OpenTripMap",
     "sourceId": "N5063396623",
     "sourceUrl": "https://opentripmap.com/en/card/N5063396623",
@@ -2067,14 +2504,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Hang toi - Dark Cave ticket 450 000d Apr.2018",
-    "intro": "Hang toi - Dark Cave ticket 450 000d Apr.2018 is listed as a point of interest on OpenTripMap."
+    "nameEn": "Toi - Dark Cave ticket 450 000d Apr.2018 Cave",
+    "intro": "Toi - Dark Cave ticket 450 000d Apr.2018 Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5063396623"
+    ]
   },
   {
     "id": "OTM_VN_44_N4318938089",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Hang 8 co",
+    "name": "8 co Cave",
     "source": "OpenTripMap",
     "sourceId": "N4318938089",
     "sourceUrl": "https://opentripmap.com/en/card/N4318938089",
@@ -2086,8 +2527,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Hang 8 co",
-    "intro": "Hang 8 co is listed as a point of interest on OpenTripMap."
+    "nameEn": "8 co Cave",
+    "intro": "OpenTripMap records 8 co Cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4318938089"
+    ]
   },
   {
     "id": "OTM_VN_44_N6534907286",
@@ -2106,7 +2551,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Ma Da lake (exact location)",
-    "intro": "Ma Da lake (exact location) is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Ma Da lake (exact location) as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6534907286"
+    ]
   },
   {
     "id": "OTM_VN_44_N5656498321",
@@ -2125,7 +2574,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Best Part of Ho Chi Minh Trail So Far",
-    "intro": "Best Part of Ho Chi Minh Trail So Far is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Best Part of Ho Chi Minh Trail So Far as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5656498321"
+    ]
   },
   {
     "id": "OTM_VN_44_N5789921955",
@@ -2144,7 +2597,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Peacock cage",
-    "intro": "Peacock cage is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Peacock cage as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5789921955"
+    ]
   },
   {
     "id": "OTM_VN_44_N5790021353",
@@ -2163,7 +2620,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Botanical garden",
-    "intro": "Botanical garden is listed as a point of interest on OpenTripMap."
+    "intro": "Botanical garden is mapped as a garden.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5790021353"
+    ]
   },
   {
     "id": "OTM_VN_44_N5339019722",
@@ -2182,7 +2643,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Army Checkpoint - Barrier",
-    "intro": "Army Checkpoint - Barrier is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Army Checkpoint - Barrier as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5339019722"
+    ]
   },
   {
     "id": "OTM_VN_44_N5468826593",
@@ -2201,7 +2666,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Jungle Boss Trekking Tours Headquarters",
-    "intro": "Jungle Boss Trekking Tours Headquarters is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Jungle Boss Trekking Tours Headquarters as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5468826593"
+    ]
   },
   {
     "id": "OTM_VN_44_N5761487553",
@@ -2220,7 +2689,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Scenic Road back into town.",
-    "intro": "Scenic Road back into town is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Scenic Road back into town as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5761487553"
+    ]
   },
   {
     "id": "OTM_VN_44_N7557843785",
@@ -2239,7 +2712,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Sunset spot",
-    "intro": "Sunset spot is listed as a point of interest on OpenTripMap."
+    "intro": "Sunset spot is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7557843785"
+    ]
   },
   {
     "id": "OTM_VN_44_N5745158221",
@@ -2258,7 +2735,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Bong Lai Rattan House",
-    "intro": "Bong Lai Rattan House is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bong Lai Rattan House as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5745158221"
+    ]
   },
   {
     "id": "OTM_VN_44_N5340127524",
@@ -2277,7 +2758,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Church - Bong Lai",
-    "intro": "Church - Bong Lai is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Church - Bong Lai as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5340127524"
+    ]
   },
   {
     "id": "OTM_VN_44_N5174972221",
@@ -2296,7 +2781,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Wild Boar Eco Farm",
-    "intro": "Wild Boar Eco Farm is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Wild Boar Eco Farm as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5174972221"
+    ]
   },
   {
     "id": "OTM_VN_44_N5339081323",
@@ -2315,7 +2804,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Bong Lai Suspension Bridge",
-    "intro": "Bong Lai Suspension Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bong Lai Suspension Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5339081323"
+    ]
   },
   {
     "id": "OTM_VN_44_N5172550125",
@@ -2334,7 +2827,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "The Duck Stop Bar",
-    "intro": "The Duck Stop Bar is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records The Duck Stop Bar as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5172550125"
+    ]
   },
   {
     "id": "OTM_VN_44_N6059919486",
@@ -2353,7 +2850,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "The Duck Stop",
-    "intro": "The Duck Stop is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records The Duck Stop as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6059919486"
+    ]
   },
   {
     "id": "OTM_VN_44_N4269807893",
@@ -2372,7 +2873,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Shortcut",
-    "intro": "Shortcut is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Shortcut as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4269807893"
+    ]
   },
   {
     "id": "OTM_VN_44_N6641274686",
@@ -2391,7 +2896,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Bong Lai Swing Nature Eco Farm",
-    "intro": "Bong Lai Swing Nature Eco Farm is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bong Lai Swing Nature Eco Farm as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6641274686"
+    ]
   },
   {
     "id": "OTM_VN_44_N4346788389",
@@ -2410,7 +2919,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Mr. Giap tomb",
-    "intro": "OpenTripMap lists Mr. Giap tomb as a cultural site."
+    "intro": "Mr. Giap tomb is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4346788389"
+    ]
   },
   {
     "id": "OTM_VN_44_N5340127526",
@@ -2429,7 +2942,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Bong Bridge",
-    "intro": "Bong Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bong Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5340127526"
+    ]
   },
   {
     "id": "OTM_VN_44_N4408992191",
@@ -2448,7 +2965,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Rockpile Hill",
-    "intro": "OpenTripMap lists Rockpile Hill as a historic site."
+    "intro": "Rockpile Hill is mapped as a castle.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4408992191"
+    ]
   },
   {
     "id": "OTM_VN_44_Q2237223",
@@ -2467,7 +2988,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "First Battle of Quang Tri",
-    "intro": "OpenTripMap lists First Battle of Quang Tri as a battlefield."
+    "intro": "Wikidata identifies First Battle of Quang Tri as a battle in Central Coast, South Vietnam in the Easter Offensive 1972.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q2237223",
+      "https://en.wikipedia.org/wiki/First_Battle_of_Qu%E1%BA%A3ng_Tr%E1%BB%8B"
+    ]
   },
   {
     "id": "OTM_VN_44_Q247253",
@@ -2486,7 +3012,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Khe Sanh",
-    "intro": "OpenTripMap lists Battle of Khe Sanh as a battlefield."
+    "intro": "Wikidata identifies Battle of Khe Sanh as a battle in Vietnam War in 1968.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q247253",
+      "https://en.wikipedia.org/wiki/Siege_of_Khe_Sanh"
+    ]
   },
   {
     "id": "OTM_VN_44_Q2889101",
@@ -2505,7 +3036,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Lang Vei",
-    "intro": "OpenTripMap lists Battle of Lang Vei as a battlefield."
+    "intro": "Wikidata identifies Battle of Lang Vei as a 1968 battle in the Vietnam War.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q2889101",
+      "https://en.wikipedia.org/wiki/Battle_of_Lang_Vei"
+    ]
   },
   {
     "id": "OTM_VN_44_Q4798235",
@@ -2524,7 +3060,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Second Battle of Quang Tri",
-    "intro": "OpenTripMap lists Second Battle of Quang Tri as a battlefield."
+    "intro": "Wikidata identifies Second Battle of Quang Tri as a 1972 battle in the Vietnam War.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q4798235",
+      "https://en.wikipedia.org/wiki/Second_Battle_of_Qu%E1%BA%A3ng_Tr%E1%BB%8B"
+    ]
   },
   {
     "id": "OTM_VN_44_N4408995494",
@@ -2543,7 +3084,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Truong Son Cemetery",
-    "intro": "OpenTripMap lists Truong Son Cemetery as a cemetery."
+    "intro": "Truong Son Cemetery is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4408995494"
+    ]
   },
   {
     "id": "OTM_VN_44_N4906097121",
@@ -2562,7 +3107,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Dakrong Strategic Bridge on Ho Chi Minh (trail) Highway",
-    "intro": "Dakrong Strategic Bridge on Ho Chi Minh (trail) Highway is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Dakrong Strategic Bridge on Ho Chi Minh (trail) Highway as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4906097121"
+    ]
   },
   {
     "id": "OTM_VN_44_N4409014090",
@@ -2581,13 +3130,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Lang Vay Victory Monument",
-    "intro": "OpenTripMap lists Lang Vay Victory Monument as a memorial."
+    "intro": "Lang Vay Victory Monument is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4409014090"
+    ]
   },
   {
     "id": "OTM_VN_44_W866849203",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Nghia trang Liet si huyen Huong Hoa - khu B",
+    "name": "Huong Hoa - khu B District Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W866849203",
     "sourceUrl": "https://opentripmap.com/en/card/W866849203",
@@ -2599,8 +3152,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Nghia trang Liet si huyen Huong Hoa - khu B",
-    "intro": "OpenTripMap lists Nghia trang Liet si huyen Huong Hoa - khu B as a cemetery."
+    "nameEn": "Huong Hoa - khu B District Martyrs' Cemetery",
+    "intro": "Huong Hoa - khu B District Martyrs' Cemetery is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W866849203"
+    ]
   },
   {
     "id": "OTM_VN_44_W868661276",
@@ -2619,13 +3176,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Catholic Church",
-    "intro": "OpenTripMap lists Khe Sanh Catholic Church as a church."
+    "intro": "Khe Sanh Catholic Church is mapped as a Roman Catholic church.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/868661276"
+    ]
   },
   {
     "id": "OTM_VN_44_W866849202",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Nghia trang Liet si huyen Huong Hoa - khu A",
+    "name": "Huong Hoa - khu A District Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W866849202",
     "sourceUrl": "https://opentripmap.com/en/card/W866849202",
@@ -2637,8 +3198,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Nghia trang Liet si huyen Huong Hoa - khu A",
-    "intro": "OpenTripMap lists Nghia trang Liet si huyen Huong Hoa - khu A as a cemetery."
+    "nameEn": "Huong Hoa - khu A District Martyrs' Cemetery",
+    "intro": "Huong Hoa - khu A District Martyrs' Cemetery is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W866849202"
+    ]
   },
   {
     "id": "OTM_VN_44_N8079921350",
@@ -2657,7 +3222,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "To quoc ghi cong",
-    "intro": "OpenTripMap lists To quoc ghi cong as a war memorial."
+    "intro": "To quoc ghi cong is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8079921350"
+    ]
   },
   {
     "id": "OTM_VN_44_N8074937300",
@@ -2676,7 +3245,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Victory Memorial",
-    "intro": "OpenTripMap lists Khe Sanh Victory Memorial as a war memorial."
+    "intro": "Khe Sanh Victory Memorial is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8074937300"
+    ]
   },
   {
     "id": "OTM_VN_44_N4351210790",
@@ -2695,7 +3268,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Combat Base",
-    "intro": "OpenTripMap lists Khe Sanh Combat Base as a memorial."
+    "intro": "Khe Sanh Combat Base is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4351210790"
+    ]
   },
   {
     "id": "OTM_VN_44_N5324019521",
@@ -2714,7 +3291,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Monument",
-    "intro": "OpenTripMap lists Monument as a memorial."
+    "intro": "Monument is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5324019521"
+    ]
   },
   {
     "id": "OTM_VN_44_N4408967891",
@@ -2733,7 +3314,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Ta Con air base",
-    "intro": "OpenTripMap lists Ta Con air base as a historic building."
+    "intro": "Ta Con air base is mapped as a ruined site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4408967891"
+    ]
   },
   {
     "id": "OTM_VN_44_W860365738",
@@ -2752,7 +3337,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Huong Phung Pagoda",
-    "intro": "OpenTripMap lists Huong Phung Pagoda as a Buddhist site."
+    "intro": "Huong Phung Pagoda is mapped as a Mahayana Buddhist temple.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/860365738"
+    ]
   },
   {
     "id": "OTM_VN_44_N7125331185",
@@ -2771,7 +3360,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Really nice view down to the valley",
-    "intro": "OpenTripMap lists Really nice view down to the valley as a viewpoint."
+    "intro": "Really nice view down to the valley is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7125331185"
+    ]
   },
   {
     "id": "OTM_VN_44_N4918616521",
@@ -2790,7 +3383,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "End of Sa Mu Pass",
-    "intro": "End of Sa Mu Pass is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records End of Sa Mu Pass as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4918616521"
+    ]
   },
   {
     "id": "OTM_VN_44_N5653697321",
@@ -2809,7 +3406,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "View from Bridge",
-    "intro": "OpenTripMap lists View from Bridge as a viewpoint."
+    "intro": "View from Bridge is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5653697321"
+    ]
   },
   {
     "id": "OTM_VN_44_N1077141940",
@@ -2828,7 +3429,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Camp Carroll",
-    "intro": "OpenTripMap lists Camp Carroll as a memorial."
+    "intro": "Camp Carroll is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1077141940"
+    ]
   },
   {
     "id": "OTM_VN_44_N2931348396",
@@ -2847,7 +3452,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Raving Pass",
-    "intro": "OpenTripMap lists Raving Pass as a battlefield."
+    "intro": "Raving Pass is mapped as a battlefield.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/2931348396"
+    ]
   },
   {
     "id": "OTM_VN_44_N6425488885",
@@ -2866,7 +3475,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Awesome Viewpoint",
-    "intro": "OpenTripMap lists Awesome Viewpoint as a viewpoint."
+    "intro": "Awesome Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6425488885"
+    ]
   },
   {
     "id": "OTM_VN_44_N7125331085",
@@ -2885,7 +3498,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Small Memorial",
-    "intro": "OpenTripMap lists Small Memorial as a memorial."
+    "intro": "Small Memorial is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7125331085"
+    ]
   },
   {
     "id": "OTM_VN_44_N4667117489",
@@ -2904,7 +3521,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Compat Base Con Thien",
-    "intro": "Compat Base Con Thien is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Compat Base Con Thien as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4667117489"
+    ]
   },
   {
     "id": "OTM_VN_44_N4906097122",
@@ -2923,7 +3544,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Lone concrete pillbox in a rubber plantation",
-    "intro": "Lone concrete pillbox in a rubber plantation is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Lone concrete pillbox in a rubber plantation as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4906097122"
+    ]
   },
   {
     "id": "OTM_VN_44_W866849200",
@@ -2942,7 +3567,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Pagoda",
-    "intro": "OpenTripMap lists Khe Sanh Pagoda as a Buddhist site."
+    "intro": "Khe Sanh Pagoda is mapped as a Mahayana Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/866849200"
+    ]
   },
   {
     "id": "OTM_VN_44_W866849206",
@@ -2961,7 +3590,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Memorial Hall of National heroes",
-    "intro": "OpenTripMap lists Memorial Hall of National heroes as a historic building."
+    "intro": "Memorial Hall of National heroes is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/866849206"
+    ]
   },
   {
     "id": "OTM_VN_44_N8079921028",
@@ -2980,7 +3613,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Cu Boc Hill",
-    "intro": "OpenTripMap lists Cu Boc Hill as a mountain peak."
+    "intro": "Cu Boc Hill is mapped as a mountain peak.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8079921028"
+    ]
   },
   {
     "id": "OTM_VN_44_N8018665937",
@@ -2999,7 +3636,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Dong Phuong",
-    "intro": "OpenTripMap lists Dong Phuong as a mountain peak."
+    "intro": "Dong Phuong is mapped as a mountain peak.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8018665937"
+    ]
   },
   {
     "id": "OTM_VN_44_N8018665938",
@@ -3018,7 +3659,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Dong Chua",
-    "intro": "OpenTripMap lists Dong Chua as a mountain peak."
+    "intro": "Dong Chua is mapped as a mountain peak. OpenStreetMap records its elevation as 1613 meters.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8018665938"
+    ]
   },
   {
     "id": "OTM_VN_44_N8018640188",
@@ -3037,7 +3682,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Chenh Venh Waterfall",
-    "intro": "OpenTripMap lists Chenh Venh Waterfall as a waterfall."
+    "intro": "Chenh Venh Waterfall is mapped as a waterfall.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8018640188"
+    ]
   },
   {
     "id": "OTM_VN_44_W870400500",
@@ -3056,7 +3705,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Battlefield Victory Museum",
-    "intro": "OpenTripMap lists Khe Sanh Battlefield Victory Museum as a museum."
+    "intro": "Khe Sanh Battlefield Victory Museum is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/870400500"
+    ]
   },
   {
     "id": "OTM_VN_44_N4408947191",
@@ -3075,7 +3728,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Sa Mu Pass",
-    "intro": "OpenTripMap lists Sa Mu Pass as a cultural site."
+    "intro": "Sa Mu Pass is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4408947191"
+    ]
   },
   {
     "id": "OTM_VN_44_N4411033490",
@@ -3094,7 +3751,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Con Tien",
-    "intro": "OpenTripMap lists Con Tien as a cultural site."
+    "intro": "Con Tien is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4411033490"
+    ]
   },
   {
     "id": "OTM_VN_44_N8108482899",
@@ -3113,7 +3774,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "US Army 8025",
-    "intro": "US Army 8025 is listed as a point of interest on OpenTripMap."
+    "intro": "US Army 8025 is mapped as a historic aircraft.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8108482899"
+    ]
   },
   {
     "id": "OTM_VN_44_N8108482896",
@@ -3132,7 +3797,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Tank 480",
-    "intro": "Tank 480 is listed as a point of interest on OpenTripMap."
+    "intro": "Tank 480 is mapped as a historic tank.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8108482896"
+    ]
   },
   {
     "id": "OTM_VN_44_N8108482895",
@@ -3151,7 +3820,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Tank 978",
-    "intro": "Tank 978 is listed as a point of interest on OpenTripMap."
+    "intro": "Tank 978 is mapped as a historic tank.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8108482895"
+    ]
   },
   {
     "id": "OTM_VN_44_N8399738491",
@@ -3170,7 +3843,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Lao Bao Prison memorial",
-    "intro": "OpenTripMap lists Lao Bao Prison memorial as a war memorial."
+    "intro": "Lao Bao Prison memorial is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8399738491"
+    ]
   },
   {
     "id": "OTM_VN_44_N8096992938",
@@ -3189,7 +3866,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Doi Ri",
-    "intro": "OpenTripMap lists Doi Ri as a mountain peak."
+    "intro": "Doi Ri is mapped as a mountain peak.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8096992938"
+    ]
   },
   {
     "id": "OTM_VN_44_N8018665943",
@@ -3208,7 +3889,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "A Hai Mountain",
-    "intro": "OpenTripMap lists A Hai Mountain as a mountain peak."
+    "intro": "A Hai Mountain is mapped as a mountain peak.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8018665943"
+    ]
   },
   {
     "id": "OTM_VN_44_N8108482898",
@@ -3227,7 +3912,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "US Army 8025",
-    "intro": "US Army 8025 is listed as a point of interest on OpenTripMap."
+    "intro": "US Army 8025 is mapped as a historic aircraft.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8108482898"
+    ]
   },
   {
     "id": "OTM_VN_44_N7160208485",
@@ -3246,7 +3935,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Amazing River and Valley Viewpoint",
-    "intro": "OpenTripMap lists Amazing River and Valley Viewpoint as a viewpoint."
+    "intro": "Amazing River and Valley Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7160208485"
+    ]
   },
   {
     "id": "OTM_VN_44_N7414666686",
@@ -3265,7 +3958,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Dakrong Nature Reserve",
-    "intro": "Dakrong Nature Reserve is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Dakrong Nature Reserve as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7414666686"
+    ]
   },
   {
     "id": "OTM_VN_44_Q20025373",
@@ -3284,7 +3981,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Hoang Phuc pagoda",
-    "intro": "OpenTripMap lists Hoang Phuc pagoda as a place of worship."
+    "intro": "Wikidata identifies Hoang Phuc pagoda as a building in Vietnam, Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q20025373",
+      "https://en.wikipedia.org/wiki/Ho%E1%BA%B1ng_Ph%C3%BAc_Temple"
+    ]
   },
   {
     "id": "OTM_VN_44_Q1760855",
@@ -3303,7 +4005,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Dong Hoi",
-    "intro": "OpenTripMap lists Battle of Dong Hoi as a battlefield."
+    "intro": "Wikidata identifies Battle of Dong Hoi as a 1972 battle.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q1760855",
+      "https://en.wikipedia.org/wiki/Battle_of_%C4%90%E1%BB%93ng_H%E1%BB%9Bi"
+    ]
   },
   {
     "id": "OTM_VN_44_Q1320876",
@@ -3322,7 +4029,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Da Nhay Beach",
-    "intro": "OpenTripMap lists Da Nhay Beach as a beach."
+    "intro": "Wikidata identifies Da Nhay Beach as a beach on the shore of the East Sea, Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q1320876",
+      "https://en.wikipedia.org/wiki/%C4%90%C3%A1_Nh%E1%BA%A3y_Beach"
+    ]
   },
   {
     "id": "OTM_VN_44_Q1960947",
@@ -3341,7 +4053,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Nhat Le Beach",
-    "intro": "OpenTripMap lists Nhat Le Beach as a beach."
+    "intro": "Wikidata identifies Nhat Le Beach as a beach in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q1960947",
+      "https://en.wikipedia.org/wiki/Nh%E1%BA%ADt_L%E1%BB%87_Beach"
+    ]
   },
   {
     "id": "OTM_VN_44_N5406331321",
@@ -3360,7 +4077,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "My Duc Train Station",
-    "intro": "My Duc Train Station is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records My Duc Train Station as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5406331321"
+    ]
   },
   {
     "id": "OTM_VN_44_N5323866724",
@@ -3379,7 +4100,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Nhat Le Bridge",
-    "intro": "Nhat Le Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Nhat Le Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5323866724"
+    ]
   },
   {
     "id": "OTM_VN_44_N4409014091",
@@ -3398,7 +4123,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Ho Village Victory Monument",
-    "intro": "OpenTripMap lists Ho Village Victory Monument as a memorial."
+    "intro": "Ho Village Victory Monument is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4409014091"
+    ]
   },
   {
     "id": "OTM_VN_44_N3833214617",
@@ -3417,13 +4146,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Raving Pass",
-    "intro": "OpenTripMap lists Raving Pass as a battlefield."
+    "intro": "Raving Pass is mapped as a battlefield.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3833214617"
+    ]
   },
   {
     "id": "OTM_VN_44_N7178476943",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "MIEU BA",
+    "name": "BA Shrine",
     "source": "OpenTripMap",
     "sourceId": "N7178476943",
     "sourceUrl": "https://opentripmap.com/en/card/N7178476943",
@@ -3435,14 +4168,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "MIEU BA",
-    "intro": "OpenTripMap lists MIEU BA as a place of worship."
+    "nameEn": "BA Shrine",
+    "intro": "BA Shrine is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7178476943"
+    ]
   },
   {
     "id": "OTM_VN_44_N7178476985",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "MIEU ONG",
+    "name": "ONG Shrine",
     "source": "OpenTripMap",
     "sourceId": "N7178476985",
     "sourceUrl": "https://opentripmap.com/en/card/N7178476985",
@@ -3454,8 +4191,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "MIEU ONG",
-    "intro": "OpenTripMap lists MIEU ONG as a place of worship."
+    "nameEn": "ONG Shrine",
+    "intro": "ONG Shrine is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7178476985"
+    ]
   },
   {
     "id": "OTM_VN_44_N7162264885",
@@ -3474,7 +4215,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Sand Dunes Next to the Highway",
-    "intro": "OpenTripMap lists Sand Dunes Next to the Highway as a viewpoint."
+    "intro": "Sand Dunes Next to the Highway is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7162264885"
+    ]
   },
   {
     "id": "OTM_VN_44_N4409198189",
@@ -3493,7 +4238,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Ben Pha Pagoda",
-    "intro": "OpenTripMap lists Ben Pha Pagoda as a memorial."
+    "intro": "Ben Pha Pagoda is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4409198189"
+    ]
   },
   {
     "id": "OTM_VN_44_N6205651286",
@@ -3512,7 +4261,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Quang Xa Pagoda",
-    "intro": "OpenTripMap lists Quang Xa Pagoda as a place of worship."
+    "intro": "Quang Xa Pagoda is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6205651286"
+    ]
   },
   {
     "id": "OTM_VN_44_N5334861322",
@@ -3531,7 +4284,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Long Dai Railway Bridge",
-    "intro": "Long Dai Railway Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Long Dai Railway Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5334861322"
+    ]
   },
   {
     "id": "OTM_VN_44_N8997786131",
@@ -3550,13 +4307,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Nga nam Quan Hau",
-    "intro": "Nga nam Quan Hau is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Nga nam Quan Hau as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N8997786131"
+    ]
   },
   {
     "id": "OTM_VN_44_N4409284590",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Nga ba Rinh Rinh Nhanh Dong HCM",
+    "name": "Rinh Rinh Nhanh Dong HCM Junction",
     "source": "OpenTripMap",
     "sourceId": "N4409284590",
     "sourceUrl": "https://opentripmap.com/en/card/N4409284590",
@@ -3568,14 +4329,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Nga ba Rinh Rinh Nhanh Dong HCM",
-    "intro": "Nga ba Rinh Rinh Nhanh Dong HCM is listed as a point of interest on OpenTripMap."
+    "nameEn": "Rinh Rinh Nhanh Dong HCM Junction",
+    "intro": "OpenTripMap records Rinh Rinh Nhanh Dong HCM Junction as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4409284590"
+    ]
   },
   {
     "id": "OTM_VN_44_W975253393",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Thanh duong Giao Xu Tam Toa",
+    "name": "Tam Toa Parish Church",
     "source": "OpenTripMap",
     "sourceId": "W975253393",
     "sourceUrl": "https://opentripmap.com/en/card/W975253393",
@@ -3587,14 +4352,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Thanh duong Giao Xu Tam Toa",
-    "intro": "Thanh duong Giao Xu Tam Toa is listed as a point of interest on OpenTripMap."
+    "nameEn": "Tam Toa Parish Church",
+    "intro": "OpenTripMap records Tam Toa Parish Church as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W975253393"
+    ]
   },
   {
     "id": "OTM_VN_44_W975348816",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Tuong dai Bac Ho",
+    "name": "Bac Ho Monument",
     "source": "OpenTripMap",
     "sourceId": "W975348816",
     "sourceUrl": "https://opentripmap.com/en/card/W975348816",
@@ -3606,8 +4375,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Tuong dai Bac Ho",
-    "intro": "OpenTripMap lists Tuong dai Bac Ho as a memorial."
+    "nameEn": "Bac Ho Monument",
+    "intro": "Bac Ho Monument is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/975348816"
+    ]
   },
   {
     "id": "OTM_VN_44_N6346469059",
@@ -3626,7 +4399,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Dong Phu ward's place of worship",
-    "intro": "OpenTripMap lists Dong Phu ward's place of worship as a place of worship."
+    "intro": "Dong Phu ward's place of worship is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6346469059"
+    ]
   },
   {
     "id": "OTM_VN_44_N8706712863",
@@ -3645,13 +4422,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Quang Binh Quan",
-    "intro": "OpenTripMap lists Quang Binh Quan as a historic site."
+    "intro": "Quang Binh Quan is mapped as a historic city gate.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8706712863"
+    ]
   },
   {
     "id": "OTM_VN_44_N8716478190",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Tuong dai Me Suot",
+    "name": "Me Suot Monument",
     "source": "OpenTripMap",
     "sourceId": "N8716478190",
     "sourceUrl": "https://opentripmap.com/en/card/N8716478190",
@@ -3663,8 +4444,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Tuong dai Me Suot",
-    "intro": "OpenTripMap lists Tuong dai Me Suot as a sculpture."
+    "nameEn": "Me Suot Monument",
+    "intro": "Me Suot Monument is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8716478190"
+    ]
   },
   {
     "id": "OTM_VN_44_N6346469056",
@@ -3683,7 +4468,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Dong Hoi castle Memorial board",
-    "intro": "OpenTripMap lists Dong Hoi castle Memorial board as a memorial."
+    "intro": "Dong Hoi castle Memorial board is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6346469056"
+    ]
   },
   {
     "id": "OTM_VN_44_N4323130591",
@@ -3702,13 +4491,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Thanh co Dong Hoi",
-    "intro": "OpenTripMap lists Thanh co Dong Hoi as a viewpoint."
+    "intro": "Thanh co Dong Hoi is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4323130591"
+    ]
   },
   {
     "id": "OTM_VN_44_N9025014751",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Khu vui choi Vincom Plaza",
+    "name": "Vincom Plaza Recreation Area",
     "source": "OpenTripMap",
     "sourceId": "N9025014751",
     "sourceUrl": "https://opentripmap.com/en/card/N9025014751",
@@ -3720,8 +4513,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Khu vui choi Vincom Plaza",
-    "intro": "Khu vui choi Vincom Plaza is listed as a point of interest on OpenTripMap."
+    "nameEn": "Vincom Plaza Recreation Area",
+    "intro": "OpenTripMap records Vincom Plaza Recreation Area as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N9025014751"
+    ]
   },
   {
     "id": "OTM_VN_44_N6346469062",
@@ -3740,7 +4537,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "A statue",
-    "intro": "OpenTripMap lists A statue as a sculpture."
+    "intro": "A statue is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6346469062"
+    ]
   },
   {
     "id": "OTM_VN_44_N5638746721",
@@ -3759,7 +4560,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "American war church ruin",
-    "intro": "OpenTripMap lists American war church ruin as a memorial."
+    "intro": "American war church ruin is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5638746721"
+    ]
   },
   {
     "id": "OTM_VN_44_N6346469051",
@@ -3778,7 +4583,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Cang Dong Hoi",
-    "intro": "OpenTripMap lists Cang Dong Hoi as a memorial."
+    "intro": "Cang Dong Hoi is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6346469051"
+    ]
   },
   {
     "id": "OTM_VN_44_N6235517986",
@@ -3797,7 +4606,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Bridge",
-    "intro": "OpenTripMap lists Bridge as a viewpoint."
+    "intro": "Bridge is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6235517986"
+    ]
   },
   {
     "id": "OTM_VN_44_N6346469064",
@@ -3816,13 +4629,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Dao Duy Tu's wall mone",
-    "intro": "OpenTripMap lists Dao Duy Tu's wall mone as a memorial."
+    "intro": "Dao Duy Tu's wall mone is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6346469064"
+    ]
   },
   {
     "id": "OTM_VN_44_N6346469055",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Nha tho",
+    "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "N6346469055",
     "sourceUrl": "https://opentripmap.com/en/card/N6346469055",
@@ -3834,8 +4651,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Nha tho",
-    "intro": "OpenTripMap lists Nha tho as a place of worship."
+    "nameEn": "Church",
+    "intro": "Church is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6346469055"
+    ]
   },
   {
     "id": "OTM_VN_44_N4991390121",
@@ -3854,7 +4675,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Nha ong ba ngoai Subell",
-    "intro": "OpenTripMap lists Nha ong ba ngoai Subell as a cultural site."
+    "intro": "Nha ong ba ngoai Subell is mapped as a theater.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4991390121"
+    ]
   },
   {
     "id": "OTM_VN_44_W975253399",
@@ -3873,7 +4698,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Giao hoi Phat giao VN tinh Quang Binh",
-    "intro": "OpenTripMap lists Giao hoi Phat giao VN tinh Quang Binh as a Buddhist site."
+    "intro": "Giao hoi Phat giao VN tinh Quang Binh is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/975253399"
+    ]
   },
   {
     "id": "OTM_VN_44_W940004472",
@@ -3892,7 +4721,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Quang Binh Quan",
-    "intro": "Quang Binh Quan is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Quang Binh Quan as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W940004472"
+    ]
   },
   {
     "id": "OTM_VN_44_W975348817",
@@ -3911,7 +4744,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "tong hop tinh Quang Binh Museum",
-    "intro": "OpenTripMap lists tong hop tinh Quang Binh Museum as a museum."
+    "intro": "tong hop tinh Quang Binh Museum is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W975348817"
+    ]
   },
   {
     "id": "OTM_VN_44_N5349083323",
@@ -3930,7 +4767,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Tuan Viet Center",
-    "intro": "OpenTripMap lists Tuan Viet Center as a cultural site."
+    "intro": "Tuan Viet Center is mapped as a cinema.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5349083323"
+    ]
   },
   {
     "id": "OTM_VN_44_N9025014749",
@@ -3949,13 +4790,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Lotte Cinema Dong Hoi",
-    "intro": "OpenTripMap lists Lotte Cinema Dong Hoi as a cultural site."
+    "intro": "Lotte Cinema Dong Hoi is mapped as a cinema.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/9025014749"
+    ]
   },
   {
     "id": "OTM_VN_44_N4409195790",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Di tich pha Long Dai",
+    "name": "Pha Long Dai Historic Site",
     "source": "OpenTripMap",
     "sourceId": "N4409195790",
     "sourceUrl": "https://opentripmap.com/en/card/N4409195790",
@@ -3967,8 +4812,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Di tich pha Long Dai",
-    "intro": "OpenTripMap lists Di tich pha Long Dai as a cultural site."
+    "nameEn": "Pha Long Dai Historic Site",
+    "intro": "Pha Long Dai Historic Site is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4409195790"
+    ]
   },
   {
     "id": "OTM_VN_44_N6346469052",
@@ -3987,7 +4836,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Children Statue",
-    "intro": "OpenTripMap lists Children Statue as a sculpture."
+    "intro": "Children Statue is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6346469052"
+    ]
   },
   {
     "id": "OTM_VN_44_N6346469053",
@@ -4006,7 +4859,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Dolphin statue",
-    "intro": "OpenTripMap lists Dolphin statue as a sculpture."
+    "intro": "Dolphin statue is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6346469053"
+    ]
   },
   {
     "id": "OTM_VN_44_N6346469058",
@@ -4025,7 +4882,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Memorial of martyrs",
-    "intro": "OpenTripMap lists Memorial of martyrs as a war memorial."
+    "intro": "Memorial of martyrs is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6346469058"
+    ]
   },
   {
     "id": "OTM_VN_44_W343077412",
@@ -4044,7 +4905,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Chung tich nha tho Tam Toa",
-    "intro": "OpenTripMap lists Chung tich nha tho Tam Toa as a place of worship."
+    "intro": "Chung tich nha tho Tam Toa is recorded as a church ruin associated with the Vietnam War.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/343077412"
+    ]
   },
   {
     "id": "OTM_VN_44_N5334861321",
@@ -4063,7 +4928,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Long Dai Bridge",
-    "intro": "Long Dai Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Long Dai Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5334861321"
+    ]
   },
   {
     "id": "OTM_VN_44_N4956897425",
@@ -4082,7 +4951,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "phuc khoi",
-    "intro": "phuc khoi is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records phuc khoi as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4956897425"
+    ]
   },
   {
     "id": "OTM_VN_44_W141958381",
@@ -4101,7 +4974,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "VAN MINH Lake",
-    "intro": "OpenTripMap lists VAN MINH Lake as a natural feature."
+    "intro": "VAN MINH Lake is mapped as a natural feature.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W141958381"
+    ]
   },
   {
     "id": "OTM_VN_44_W690204938",
@@ -4120,7 +4997,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Pilgrimage Center of Our Lady of La Vang",
-    "intro": "OpenTripMap lists Pilgrimage Center of Our Lady of La Vang as a church."
+    "intro": "Pilgrimage Center of Our Lady of La Vang is mapped as a Christian church in district of Hai Lang.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/690204938"
+    ]
   },
   {
     "id": "OTM_VN_44_W305408023",
@@ -4139,7 +5020,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Our Lady of La Vang Chapel",
-    "intro": "OpenTripMap lists Our Lady of La Vang Chapel as a church."
+    "intro": "Our Lady of La Vang Chapel is mapped as a church.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W305408023"
+    ]
   },
   {
     "id": "OTM_VN_44_Q60524390",
@@ -4158,7 +5043,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Dai Do",
-    "intro": "OpenTripMap lists Battle of Dai Do as a battlefield."
+    "intro": "Wikidata identifies Battle of Dai Do as a 1968 battle during the Vietnam War.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q60524390",
+      "https://en.wikipedia.org/wiki/Battle_of_Dai_Do"
+    ]
   },
   {
     "id": "OTM_VN_44_Q18609062",
@@ -4177,7 +5067,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Cua Viet",
-    "intro": "OpenTripMap lists Battle of Cua Viet as a battlefield."
+    "intro": "Wikidata identifies Battle of Cua Viet as a 1973 battle in Cura Viet naval war.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q18609062",
+      "https://en.wikipedia.org/wiki/Battle_of_C%E1%BB%ADa_Vi%E1%BB%87t"
+    ]
   },
   {
     "id": "OTM_VN_44_Q4872138",
@@ -4196,7 +5091,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Quang Tri",
-    "intro": "OpenTripMap lists Battle of Quang Tri as a battlefield."
+    "intro": "Wikidata identifies Battle of Quang Tri as a 1968 battle of the Vietnam War.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q4872138",
+      "https://en.wikipedia.org/wiki/Battle_of_Quang_Tri_%281968%29"
+    ]
   },
   {
     "id": "OTM_VN_44_Q85745817",
@@ -4215,7 +5115,12 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Binh An",
-    "intro": "OpenTripMap lists Battle of Binh An as a battlefield."
+    "intro": "Wikidata identifies Battle of Binh An as a 1968 battle during the Vietnam War.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q85745817",
+      "https://en.wikipedia.org/wiki/Battle_of_Binh_An"
+    ]
   },
   {
     "id": "OTM_VN_44_N3100293997",
@@ -4234,7 +5139,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Shrine of Our Lady of La Vang",
-    "intro": "OpenTripMap lists Shrine of Our Lady of La Vang as a memorial."
+    "intro": "Shrine of Our Lady of La Vang is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3100293997"
+    ]
   },
   {
     "id": "OTM_VN_44_N5324019524",
@@ -4253,7 +5162,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Monument",
-    "intro": "OpenTripMap lists Monument as a memorial."
+    "intro": "Monument is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5324019524"
+    ]
   },
   {
     "id": "OTM_VN_44_N7300993488",
@@ -4272,7 +5185,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "DucMeLaVang",
-    "intro": "OpenTripMap lists DucMeLaVang as a memorial."
+    "intro": "DucMeLaVang is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7300993488"
+    ]
   },
   {
     "id": "OTM_VN_44_N7298324386",
@@ -4291,7 +5208,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "DucMeLaVang",
-    "intro": "OpenTripMap lists DucMeLaVang as a memorial."
+    "intro": "DucMeLaVang is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7298324386"
+    ]
   },
   {
     "id": "OTM_VN_44_W305408028",
@@ -4310,7 +5231,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Thap chuong",
-    "intro": "Thap chuong is listed as a point of interest on OpenTripMap."
+    "intro": "Thap chuong is mapped as a tower.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/305408028"
+    ]
   },
   {
     "id": "OTM_VN_44_N3141269667",
@@ -4329,7 +5254,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Memorial to the Second Battle of Quang Tri",
-    "intro": "OpenTripMap lists Memorial to the Second Battle of Quang Tri as a memorial."
+    "intro": "Memorial to the Second Battle of Quang Tri is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3141269667"
+    ]
   },
   {
     "id": "OTM_VN_44_W344918979",
@@ -4348,7 +5277,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "National Cemetery Road 9",
-    "intro": "OpenTripMap lists National Cemetery Road 9 as a cemetery."
+    "intro": "National Cemetery Road 9 is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/344918979"
+    ]
   },
   {
     "id": "OTM_VN_44_N7160233887",
@@ -4367,7 +5300,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Fidel Park (Cong Vien Fidel)",
-    "intro": "Fidel Park (Cong Vien Fidel) is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Fidel Park (Cong Vien Fidel) as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7160233887"
+    ]
   },
   {
     "id": "OTM_VN_44_N5217494921",
@@ -4386,7 +5323,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Old US Hangar",
-    "intro": "Old US Hangar is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Old US Hangar as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5217494921"
+    ]
   },
   {
     "id": "OTM_VN_44_N6669331492",
@@ -4405,7 +5346,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Monument",
-    "intro": "OpenTripMap lists Monument as a memorial."
+    "intro": "Monument is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6669331492"
+    ]
   },
   {
     "id": "OTM_VN_44_N5332978922",
@@ -4424,7 +5369,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Le Duan Statue",
-    "intro": "Le Duan Statue is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Le Duan Statue as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5332978922"
+    ]
   },
   {
     "id": "OTM_VN_44_W833212762",
@@ -4443,7 +5392,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "lang Cao Hy Communal House",
-    "intro": "OpenTripMap lists lang Cao Hy Communal House as a place of worship."
+    "intro": "lang Cao Hy Communal House is mapped as a place of worship in Trieu Phong.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/833212762"
+    ]
   },
   {
     "id": "OTM_VN_44_N4411036389",
@@ -4462,7 +5415,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Doc Mieu",
-    "intro": "OpenTripMap lists Doc Mieu as a cultural site."
+    "intro": "Doc Mieu is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4411036389"
+    ]
   },
   {
     "id": "OTM_VN_44_N5334861221",
@@ -4481,7 +5438,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Large Three Man Statue",
-    "intro": "Large Three Man Statue is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Large Three Man Statue as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5334861221"
+    ]
   },
   {
     "id": "OTM_VN_44_N5053995521",
@@ -4500,7 +5461,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Project renew",
-    "intro": "OpenTripMap lists Project renew as a museum."
+    "intro": "Project renew is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5053995521"
+    ]
   },
   {
     "id": "OTM_VN_44_N5137781823",
@@ -4519,13 +5484,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Do an vat Yen Loan",
-    "intro": "OpenTripMap lists Do an vat Yen Loan as a museum."
+    "intro": "Do an vat Yen Loan is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5137781823"
+    ]
   },
   {
     "id": "OTM_VN_44_W318553024",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Nha Van hoa Trung Tam",
+    "name": "Trung Tam Cultural Center",
     "source": "OpenTripMap",
     "sourceId": "W318553024",
     "sourceUrl": "https://opentripmap.com/en/card/W318553024",
@@ -4537,8 +5506,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Nha Van hoa Trung Tam",
-    "intro": "OpenTripMap lists Nha Van hoa Trung Tam as a cultural site."
+    "nameEn": "Trung Tam Cultural Center",
+    "intro": "Trung Tam Cultural Center is mapped as a theater.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/318553024"
+    ]
   },
   {
     "id": "OTM_VN_44_N5137801722",
@@ -4557,7 +5530,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Long Hung bi nem bom Church",
-    "intro": "OpenTripMap lists Long Hung bi nem bom Church as a museum."
+    "intro": "Long Hung bi nem bom Church is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5137801722"
+    ]
   },
   {
     "id": "OTM_VN_44_N5137801721",
@@ -4576,7 +5553,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Banh my Da Nang",
-    "intro": "OpenTripMap lists Banh my Da Nang as a museum."
+    "intro": "Banh my Da Nang is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5137801721"
+    ]
   },
   {
     "id": "OTM_VN_44_W344918977",
@@ -4595,7 +5576,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Mine Action Visitor Center",
-    "intro": "OpenTripMap lists Mine Action Visitor Center as a museum."
+    "intro": "Mine Action Visitor Center is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/344918977"
+    ]
   },
   {
     "id": "OTM_VN_44_N5137800021",
@@ -4614,7 +5599,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Gieng tep",
-    "intro": "OpenTripMap lists Gieng tep as a museum."
+    "intro": "Gieng tep is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5137800021"
+    ]
   },
   {
     "id": "OTM_VN_44_N5137781822",
@@ -4633,7 +5622,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Gieng ba",
-    "intro": "OpenTripMap lists Gieng ba as a museum."
+    "intro": "Gieng ba is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5137781822"
+    ]
   },
   {
     "id": "OTM_VN_44_N5126103952",
@@ -4652,7 +5645,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Gieng co Gio An",
-    "intro": "OpenTripMap lists Gieng co Gio An as a museum."
+    "intro": "Gieng co Gio An is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5126103952"
+    ]
   },
   {
     "id": "OTM_VN_44_W344918978",
@@ -4671,7 +5668,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Museum of Quang Tri",
-    "intro": "OpenTripMap lists Museum of Quang Tri as a museum."
+    "intro": "Museum of Quang Tri is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/344918978"
+    ]
   },
   {
     "id": "OTM_VN_44_N5126103953",
@@ -4690,13 +5691,17 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Gieng ong",
-    "intro": "OpenTripMap lists Gieng ong as a museum."
+    "intro": "Gieng ong is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5126103953"
+    ]
   },
   {
     "id": "OTM_VN_44_N1016631030",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Cot co Cau Hien Luong",
+    "name": "Cau Hien Luong Flag Tower",
     "source": "OpenTripMap",
     "sourceId": "N1016631030",
     "sourceUrl": "https://opentripmap.com/en/card/N1016631030",
@@ -4708,14 +5713,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Cot co Cau Hien Luong",
-    "intro": "OpenTripMap lists Cot co Cau Hien Luong as a memorial."
+    "nameEn": "Cau Hien Luong Flag Tower",
+    "intro": "Cau Hien Luong Flag Tower is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1016631030"
+    ]
   },
   {
     "id": "OTM_VN_44_N4411036589",
     "destinationId": "VN_44",
     "city": "Quang Tri",
-    "name": "Tuong dai khat vong Thong Nhat",
+    "name": "Khat vong Thong Nhat Monument",
     "source": "OpenTripMap",
     "sourceId": "N4411036589",
     "sourceUrl": "https://opentripmap.com/en/card/N4411036589",
@@ -4727,8 +5736,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Quang Tri",
-    "nameEn": "Tuong dai khat vong Thong Nhat",
-    "intro": "OpenTripMap lists Tuong dai khat vong Thong Nhat as a memorial."
+    "nameEn": "Khat vong Thong Nhat Monument",
+    "intro": "Khat vong Thong Nhat Monument is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4411036589"
+    ]
   },
   {
     "id": "OTM_VN_44_N5914162435",
@@ -4747,7 +5760,11 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "Cong chao tren dao Con Co",
-    "intro": "Cong chao tren dao Con Co is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Cong chao tren dao Con Co as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5914162435"
+    ]
   },
   {
     "id": "OTM_VN_44_N1016631101",
@@ -4766,6 +5783,10 @@
     "openingHours": null,
     "cityEn": "Quang Tri",
     "nameEn": "lich su Cau Hien Luong Museum",
-    "intro": "OpenTripMap lists lich su Cau Hien Luong Museum as a museum."
+    "intro": "lich su Cau Hien Luong Museum is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1016631101"
+    ]
   }
 ]

@@ -2,7 +2,7 @@
   {
     "id": "OTM_VN_20_Q7709770",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Tham Khuyen",
     "source": "OpenTripMap",
     "sourceId": "Q7709770",
@@ -13,13 +13,15 @@
     "longitude": 106.41388702392578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tham Khuyen",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N8540554417",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Lối vào Thảo nguyên Đồng Lâm",
+    "city": "Lang Son",
+    "name": "Loi vao Thao nguyen Dong Lam",
     "source": "OpenTripMap",
     "sourceId": "N8540554417",
     "sourceUrl": "https://opentripmap.com/en/card/N8540554417",
@@ -29,13 +31,15 @@
     "longitude": 106.37283325195312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Loi vao Thao nguyen Dong Lam",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N8540579217",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Đình Nông Lục",
+    "city": "Lang Son",
+    "name": "Nong Luc Communal House",
     "source": "OpenTripMap",
     "sourceId": "N8540579217",
     "sourceUrl": "https://opentripmap.com/en/card/N8540579217",
@@ -45,12 +49,14 @@
     "longitude": 106.36199188232422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nong Luc Communal House",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5155521805",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Na Lay Peak (Bac Son Viewpoint)",
     "source": "OpenTripMap",
     "sourceId": "N5155521805",
@@ -61,12 +67,14 @@
     "longitude": 106.3346176147461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Na Lay Peak (Bac Son Viewpoint)",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6766031786",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Cave",
     "source": "OpenTripMap",
     "sourceId": "N6766031786",
@@ -77,12 +85,14 @@
     "longitude": 106.18423461914062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cave",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N8540543217",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Tam Canh Mountain pass - Bac Son history monument sites",
     "source": "OpenTripMap",
     "sourceId": "N8540543217",
@@ -93,12 +103,14 @@
     "longitude": 106.35004425048828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Canh Mountain pass - Bac Son history monument sites",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N4778187821",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Football Stadion",
     "source": "OpenTripMap",
     "sourceId": "N4778187821",
@@ -109,12 +121,14 @@
     "longitude": 106.46821594238281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Football Stadion",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5374449523",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5374449523",
@@ -125,12 +139,14 @@
     "longitude": 106.46415710449219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N4778188121",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Volleyball asphalt field",
     "source": "OpenTripMap",
     "sourceId": "N4778188121",
@@ -141,12 +157,14 @@
     "longitude": 106.4686050415039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Volleyball asphalt field",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N4778175521",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Old, rusty tank wreck",
     "source": "OpenTripMap",
     "sourceId": "N4778175521",
@@ -157,12 +175,14 @@
     "longitude": 106.46904754638672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old, rusty tank wreck",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5374449524",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5374449524",
@@ -173,12 +193,14 @@
     "longitude": 106.45551300048828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5374416823",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Stunning Mountain Road",
     "source": "OpenTripMap",
     "sourceId": "N5374416823",
@@ -189,12 +211,14 @@
     "longitude": 106.45712280273438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Stunning Mountain Road",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6301034380",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Dong Dang Fortress",
     "source": "OpenTripMap",
     "sourceId": "N6301034380",
@@ -205,12 +229,14 @@
     "longitude": 106.69544982910156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Dang Fortress",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_Q2889551",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Battle of Nui Bop",
     "source": "OpenTripMap",
     "sourceId": "Q2889551",
@@ -221,12 +247,14 @@
     "longitude": 106.75800323486328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Nui Bop",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_Q4870413",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Battle of Bang Bo",
     "source": "OpenTripMap",
     "sourceId": "Q4870413",
@@ -237,12 +265,14 @@
     "longitude": 106.75174713134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Bang Bo",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N7104473585",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Ky Cung Bridge (Cau Ky Cung)",
     "source": "OpenTripMap",
     "sourceId": "N7104473585",
@@ -253,12 +283,14 @@
     "longitude": 106.75792694091797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ky Cung Bridge (Cau Ky Cung)",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W718902760",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Ky Cung Bridge",
     "source": "OpenTripMap",
     "sourceId": "W718902760",
@@ -269,12 +301,14 @@
     "longitude": 106.75802612304688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ky Cung Bridge",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6743928910",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Tam Thanh",
     "source": "OpenTripMap",
     "sourceId": "N6743928910",
@@ -285,12 +319,14 @@
     "longitude": 106.74698638916016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Thanh",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_Q107479064",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Na Duong",
     "source": "OpenTripMap",
     "sourceId": "Q107479064",
@@ -301,13 +337,15 @@
     "longitude": 106.98332977294922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Na Duong",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_Q10748541",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Chùa Tam Thanh",
+    "city": "Lang Son",
+    "name": "Tam Thanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748541",
     "sourceUrl": "https://opentripmap.com/en/card/Q10748541",
@@ -317,12 +355,14 @@
     "longitude": 106.7333755493164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Thanh Pagoda",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5371976525",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5371976525",
@@ -333,12 +373,14 @@
     "longitude": 106.59284973144531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Valley Viewpoint",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5372010123",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5372010123",
@@ -349,12 +391,14 @@
     "longitude": 106.64984893798828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5372010124",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5372010124",
@@ -365,12 +409,14 @@
     "longitude": 106.64974212646484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W718877816",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Lang Son Cao Bang Diocese Archcathedral",
     "source": "OpenTripMap",
     "sourceId": "W718877816",
@@ -381,13 +427,15 @@
     "longitude": 106.75466918945312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lang Son Cao Bang Diocese Archcathedral",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W673000679",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Den Mau",
+    "city": "Lang Son",
+    "name": "Mother Goddess Temple",
     "source": "OpenTripMap",
     "sourceId": "W673000679",
     "sourceUrl": "https://opentripmap.com/en/card/W673000679",
@@ -397,12 +445,14 @@
     "longitude": 106.69634246826172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mother Goddess Temple",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5372787421",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Local Market Street",
     "source": "OpenTripMap",
     "sourceId": "N5372787421",
@@ -413,13 +463,15 @@
     "longitude": 106.69644165039062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Local Market Street",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W718126671",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Giáo xứ Ngạn Sơn",
+    "city": "Lang Son",
+    "name": "Ngan Son Parish",
     "source": "OpenTripMap",
     "sourceId": "W718126671",
     "sourceUrl": "https://opentripmap.com/en/card/W718126671",
@@ -429,13 +481,15 @@
     "longitude": 106.76492309570312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngan Son Parish",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6746352346",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Tiểu sử đồng chí Hoàng Văn Thụ",
+    "city": "Lang Son",
+    "name": "Tieu su dong chi Hoang Van Thu",
     "source": "OpenTripMap",
     "sourceId": "N6746352346",
     "sourceUrl": "https://opentripmap.com/en/card/N6746352346",
@@ -445,13 +499,15 @@
     "longitude": 106.75786590576172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tieu su dong chi Hoang Van Thu",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6746352327",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Công viên Bờ Sông Kỳ Cùng",
+    "city": "Lang Son",
+    "name": "Bo Song Ky Cung Park",
     "source": "OpenTripMap",
     "sourceId": "N6746352327",
     "sourceUrl": "https://opentripmap.com/en/card/N6746352327",
@@ -461,13 +517,15 @@
     "longitude": 106.7587890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bo Song Ky Cung Park",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W718902717",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Đền Cửa Đông",
+    "city": "Lang Son",
+    "name": "Cua Dong Temple",
     "source": "OpenTripMap",
     "sourceId": "W718902717",
     "sourceUrl": "https://opentripmap.com/en/card/W718902717",
@@ -477,13 +535,15 @@
     "longitude": 106.75860595703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cua Dong Temple",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6763184028",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Chùa Tam Giáo",
+    "city": "Lang Son",
+    "name": "Tam Giao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6763184028",
     "sourceUrl": "https://opentripmap.com/en/card/N6763184028",
@@ -493,13 +553,15 @@
     "longitude": 106.7518081665039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Giao Pagoda",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6757122874",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Hòn Vọng Phu",
+    "city": "Lang Son",
+    "name": "Hon Vong Phu",
     "source": "OpenTripMap",
     "sourceId": "N6757122874",
     "sourceUrl": "https://opentripmap.com/en/card/N6757122874",
@@ -509,12 +571,14 @@
     "longitude": 106.74858856201172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hon Vong Phu",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N7110185485",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Mac Dynasty Citadel and Wall",
     "source": "OpenTripMap",
     "sourceId": "N7110185485",
@@ -525,12 +589,14 @@
     "longitude": 106.74907684326172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mac Dynasty Citadel and Wall",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N7104473485",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Ky Cung Temple",
     "source": "OpenTripMap",
     "sourceId": "N7104473485",
@@ -541,12 +607,14 @@
     "longitude": 106.7581787109375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ky Cung Temple",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N7110210885",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "To Thi Mountain",
     "source": "OpenTripMap",
     "sourceId": "N7110210885",
@@ -557,12 +625,14 @@
     "longitude": 106.74866485595703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "To Thi Mountain",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N4780516421",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Dong Kinh Cinema",
     "source": "OpenTripMap",
     "sourceId": "N4780516421",
@@ -573,13 +643,15 @@
     "longitude": 106.76011657714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Kinh Cinema",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6744042147",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Tượng đài Bác Hồ",
+    "city": "Lang Son",
+    "name": "Bac Ho Monument",
     "source": "OpenTripMap",
     "sourceId": "N6744042147",
     "sourceUrl": "https://opentripmap.com/en/card/N6744042147",
@@ -589,13 +661,15 @@
     "longitude": 106.76164245605469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bac Ho Monument",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W718126714",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Đền Tả Phủ",
+    "city": "Lang Son",
+    "name": "Ta Phu Temple",
     "source": "OpenTripMap",
     "sourceId": "W718126714",
     "sourceUrl": "https://opentripmap.com/en/card/W718126714",
@@ -605,12 +679,14 @@
     "longitude": 106.75849151611328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta Phu Temple",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N7104457386",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Phai Ve Flagpole",
     "source": "OpenTripMap",
     "sourceId": "N7104457386",
@@ -621,13 +697,15 @@
     "longitude": 106.76731872558594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phai Ve Flagpole",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W720208838",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Nghĩa trang Liệt sĩ Thành phố Lạng Sơn",
+    "city": "Lang Son",
+    "name": "Thanh pho Lang Son Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W720208838",
     "sourceUrl": "https://opentripmap.com/en/card/W720208838",
@@ -637,13 +715,15 @@
     "longitude": 106.75260162353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh pho Lang Son Martyrs' Cemetery",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W721163548",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Nhà thờ Giáo xứ Mỹ Sơn",
+    "city": "Lang Son",
+    "name": "My Son Parish Church",
     "source": "OpenTripMap",
     "sourceId": "W721163548",
     "sourceUrl": "https://opentripmap.com/en/card/W721163548",
@@ -653,12 +733,14 @@
     "longitude": 106.77385711669922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My Son Parish Church",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N4780344823",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Football field",
     "source": "OpenTripMap",
     "sourceId": "N4780344823",
@@ -669,13 +751,15 @@
     "longitude": 106.75566101074219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Football field",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6759389178",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Tổ quốc ghi công",
+    "city": "Lang Son",
+    "name": "To quoc ghi cong",
     "source": "OpenTripMap",
     "sourceId": "N6759389178",
     "sourceUrl": "https://opentripmap.com/en/card/N6759389178",
@@ -685,13 +769,15 @@
     "longitude": 106.75285339355469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "To quoc ghi cong",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W672810736",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Nhà thờ Đồng Đăng",
+    "city": "Lang Son",
+    "name": "Dong Dang Church",
     "source": "OpenTripMap",
     "sourceId": "W672810736",
     "sourceUrl": "https://opentripmap.com/en/card/W672810736",
@@ -701,13 +787,15 @@
     "longitude": 106.70069885253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Dang Church",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5100968122",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Bia Thủy Môn Đình",
+    "city": "Lang Son",
+    "name": "Bia Thuy Mon Dinh",
     "source": "OpenTripMap",
     "sourceId": "N5100968122",
     "sourceUrl": "https://opentripmap.com/en/card/N5100968122",
@@ -717,13 +805,15 @@
     "longitude": 106.70211791992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bia Thuy Mon Dinh",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W672856268",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Đền Quan Ải",
+    "city": "Lang Son",
+    "name": "Ai District Temple",
     "source": "OpenTripMap",
     "sourceId": "W672856268",
     "sourceUrl": "https://opentripmap.com/en/card/W672856268",
@@ -733,13 +823,15 @@
     "longitude": 106.70125579833984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ai District Temple",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W724563685",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Nghĩa trang Liệt sĩ huyện Lộc Bình",
+    "city": "Lang Son",
+    "name": "Loc Binh District Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W724563685",
     "sourceUrl": "https://opentripmap.com/en/card/W724563685",
@@ -749,13 +841,15 @@
     "longitude": 106.90835571289062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Loc Binh District Martyrs' Cemetery",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W724045279",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Nhà thờ Giáo xứ Lộc Bình",
+    "city": "Lang Son",
+    "name": "Loc Binh Parish Church",
     "source": "OpenTripMap",
     "sourceId": "W724045279",
     "sourceUrl": "https://opentripmap.com/en/card/W724045279",
@@ -765,13 +859,15 @@
     "longitude": 106.91724395751953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Loc Binh Parish Church",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W724045281",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Nhà thờ Lộc Bình",
+    "city": "Lang Son",
+    "name": "Loc Binh Church",
     "source": "OpenTripMap",
     "sourceId": "W724045281",
     "sourceUrl": "https://opentripmap.com/en/card/W724045281",
@@ -781,13 +877,15 @@
     "longitude": 106.91746520996094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Loc Binh Church",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6799419133",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Khu du lịch Mẫu Sơn",
+    "city": "Lang Son",
+    "name": "Mau Son Tourist Site",
     "source": "OpenTripMap",
     "sourceId": "N6799419133",
     "sourceUrl": "https://opentripmap.com/en/card/N6799419133",
@@ -797,12 +895,14 @@
     "longitude": 106.917236328125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mau Son Tourist Site",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6779358406",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Hin Khao",
     "source": "OpenTripMap",
     "sourceId": "N6779358406",
@@ -813,13 +913,15 @@
     "longitude": 106.71522521972656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hin Khao",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6744042152",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Rạp Đông Kinh",
+    "city": "Lang Son",
+    "name": "Dong Kinh Cinema",
     "source": "OpenTripMap",
     "sourceId": "N6744042152",
     "sourceUrl": "https://opentripmap.com/en/card/N6744042152",
@@ -829,13 +931,15 @@
     "longitude": 106.76034545898438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Kinh Cinema",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W718877831",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Nhà thờ chính toà Giáo phận Lạng Sơn Cao Bằng",
+    "city": "Lang Son",
+    "name": "Chinh toa Giao phan Lang Son Cao Bang Church",
     "source": "OpenTripMap",
     "sourceId": "W718877831",
     "sourceUrl": "https://opentripmap.com/en/card/W718877831",
@@ -845,13 +949,15 @@
     "longitude": 106.75439453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chinh toa Giao phan Lang Son Cao Bang Church",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6779358405",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Khau Ngòm",
+    "city": "Lang Son",
+    "name": "Khau Ngom",
     "source": "OpenTripMap",
     "sourceId": "N6779358405",
     "sourceUrl": "https://opentripmap.com/en/card/N6779358405",
@@ -861,13 +967,15 @@
     "longitude": 106.72804260253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khau Ngom",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6757122873",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Núi Tô Thị",
+    "city": "Lang Son",
+    "name": "To Thi Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6757122873",
     "sourceUrl": "https://opentripmap.com/en/card/N6757122873",
@@ -877,13 +985,15 @@
     "longitude": 106.7484359741211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "To Thi Mountain",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6796687663",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Pò Pôi",
+    "city": "Lang Son",
+    "name": "Po Poi",
     "source": "OpenTripMap",
     "sourceId": "N6796687663",
     "sourceUrl": "https://opentripmap.com/en/card/N6796687663",
@@ -893,12 +1003,14 @@
     "longitude": 106.93399047851562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Po Poi",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6795312785",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Hu Sla",
     "source": "OpenTripMap",
     "sourceId": "N6795312785",
@@ -909,13 +1021,15 @@
     "longitude": 106.92716217041016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hu Sla",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6802443705",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Khuổi Giảo",
+    "city": "Lang Son",
+    "name": "Khuoi Giao",
     "source": "OpenTripMap",
     "sourceId": "N6802443705",
     "sourceUrl": "https://opentripmap.com/en/card/N6802443705",
@@ -925,13 +1039,15 @@
     "longitude": 106.94261169433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khuoi Giao",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6799419661",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Phặt Chỉ",
+    "city": "Lang Son",
+    "name": "Phat Chi",
     "source": "OpenTripMap",
     "sourceId": "N6799419661",
     "sourceUrl": "https://opentripmap.com/en/card/N6799419661",
@@ -941,13 +1057,15 @@
     "longitude": 106.91163635253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat Chi",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6799419659",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Yên Mạ",
+    "city": "Lang Son",
+    "name": "Yen Ma",
     "source": "OpenTripMap",
     "sourceId": "N6799419659",
     "sourceUrl": "https://opentripmap.com/en/card/N6799419659",
@@ -957,12 +1075,14 @@
     "longitude": 106.88848876953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Yen Ma",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N2884132725",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Phia Po",
     "source": "OpenTripMap",
     "sourceId": "N2884132725",
@@ -973,13 +1093,15 @@
     "longitude": 106.96070098876953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phia Po",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6799419660",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Chân Niu",
+    "city": "Lang Son",
+    "name": "Chan Niu",
     "source": "OpenTripMap",
     "sourceId": "N6799419660",
     "sourceUrl": "https://opentripmap.com/en/card/N6799419660",
@@ -989,13 +1111,15 @@
     "longitude": 106.89308166503906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chan Niu",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N4900753490",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Mẫu Sơn",
+    "city": "Lang Son",
+    "name": "Mau Son",
     "source": "OpenTripMap",
     "sourceId": "N4900753490",
     "sourceUrl": "https://opentripmap.com/en/card/N4900753490",
@@ -1005,13 +1129,15 @@
     "longitude": 106.91639709472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mau Son",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6799418953",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Kẻo Trảng",
+    "city": "Lang Son",
+    "name": "Keo Trang",
     "source": "OpenTripMap",
     "sourceId": "N6799418953",
     "sourceUrl": "https://opentripmap.com/en/card/N6799418953",
@@ -1021,13 +1147,15 @@
     "longitude": 106.93155670166016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Keo Trang",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N2884132726",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Phia Mè",
+    "city": "Lang Son",
+    "name": "Phia Me",
     "source": "OpenTripMap",
     "sourceId": "N2884132726",
     "sourceUrl": "https://opentripmap.com/en/card/N2884132726",
@@ -1037,12 +1165,14 @@
     "longitude": 106.97978973388672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phia Me",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5602133184",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Tam Thanh Grotto",
     "source": "OpenTripMap",
     "sourceId": "N5602133184",
@@ -1053,13 +1183,15 @@
     "longitude": 106.74679565429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Thanh Grotto",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6763184029",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Cửa sau Nhị Thanh",
+    "city": "Lang Son",
+    "name": "Cua sau Nhi Thanh",
     "source": "OpenTripMap",
     "sourceId": "N6763184029",
     "sourceUrl": "https://opentripmap.com/en/card/N6763184029",
@@ -1069,13 +1201,15 @@
     "longitude": 106.74939727783203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cua sau Nhi Thanh",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W718394413",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Bảo tàng tỉnh Lạng Sơn",
+    "city": "Lang Son",
+    "name": "Son Village Provincial Museum",
     "source": "OpenTripMap",
     "sourceId": "W718394413",
     "sourceUrl": "https://opentripmap.com/en/card/W718394413",
@@ -1085,13 +1219,15 @@
     "longitude": 106.75770568847656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Son Village Provincial Museum",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6746352367",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Hoàng Văn Thụ",
+    "city": "Lang Son",
+    "name": "Hoang Van Thu",
     "source": "OpenTripMap",
     "sourceId": "N6746352367",
     "sourceUrl": "https://opentripmap.com/en/card/N6746352367",
@@ -1101,13 +1237,15 @@
     "longitude": 106.75770568847656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoang Van Thu",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W718902747",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Đền Mẫu Thoải",
+    "city": "Lang Son",
+    "name": "Thoai Mother Goddess Temple",
     "source": "OpenTripMap",
     "sourceId": "W718902747",
     "sourceUrl": "https://opentripmap.com/en/card/W718902747",
@@ -1117,13 +1255,15 @@
     "longitude": 106.75859069824219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thoai Mother Goddess Temple",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W717904961",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Chua Thanh Pagoda",
+    "city": "Lang Son",
+    "name": "Thanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W717904961",
     "sourceUrl": "https://opentripmap.com/en/card/W717904961",
@@ -1133,12 +1273,14 @@
     "longitude": 106.75890350341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Pagoda",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_W718877834",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "South Gate of Lang Son Citadel",
     "source": "OpenTripMap",
     "sourceId": "W718877834",
@@ -1149,13 +1291,15 @@
     "longitude": 106.75529479980469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "South Gate of Lang Son Citadel",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6802443186",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Cá hồi Mẫu Sơn",
+    "city": "Lang Son",
+    "name": "Ca hoi Mau Son",
     "source": "OpenTripMap",
     "sourceId": "N6802443186",
     "sourceUrl": "https://opentripmap.com/en/card/N6802443186",
@@ -1165,13 +1309,15 @@
     "longitude": 106.92192077636719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ca hoi Mau Son",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6743928800",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Động Nhị Thanh",
+    "city": "Lang Son",
+    "name": "Nhi Thanh Cave",
     "source": "OpenTripMap",
     "sourceId": "N6743928800",
     "sourceUrl": "https://opentripmap.com/en/card/N6743928800",
@@ -1181,12 +1327,14 @@
     "longitude": 106.75177764892578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nhi Thanh Cave",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5374449621",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5374449621",
@@ -1197,12 +1345,14 @@
     "longitude": 106.58073425292969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5374416822",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5374416822",
@@ -1213,12 +1363,14 @@
     "longitude": 106.60081481933594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5374449521",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Stunning Mountain Road",
     "source": "OpenTripMap",
     "sourceId": "N5374449521",
@@ -1229,12 +1381,14 @@
     "longitude": 106.59330749511719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Stunning Mountain Road",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N5374449721",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5374449721",
@@ -1245,12 +1399,14 @@
     "longitude": 106.54393005371094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "River Viewpoint",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_Q6922067",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
+    "city": "Lang Son",
     "name": "Mount Mau Son",
     "source": "OpenTripMap",
     "sourceId": "Q6922067",
@@ -1261,13 +1417,15 @@
     "longitude": 107.00426483154297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mount Mau Son",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6807888796",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Núi Pò Tằm",
+    "city": "Lang Son",
+    "name": "Po Tam Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6807888796",
     "sourceUrl": "https://opentripmap.com/en/card/N6807888796",
@@ -1277,13 +1435,15 @@
     "longitude": 107.02562713623047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Po Tam Mountain",
+    "cityEn": "Lang Son"
   },
   {
     "id": "OTM_VN_20_N6807888795",
     "destinationId": "VN_20",
-    "city": "Lạng Sơn",
-    "name": "Núi Pò Vỉn Và",
+    "city": "Lang Son",
+    "name": "Po Vin Va Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6807888795",
     "sourceUrl": "https://opentripmap.com/en/card/N6807888795",
@@ -1293,6 +1453,8 @@
     "longitude": 107.03887939453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Po Vin Va Mountain",
+    "cityEn": "Lang Son"
   }
 ]

@@ -1,0 +1,53 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "request": {
+    "travelPeriod": {
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01"
+    },
+    "durationDays": 1,
+    "departureLocation": "Ha Noi",
+    "travelers": {
+      "count": 2
+    },
+    "budget": {
+      "amount": 3000000,
+      "currency": "VND",
+      "scope": "group"
+    },
+    "preferences": {
+      "destination": "Huế",
+      "interests": [
+        {
+          "type": "culture",
+          "priority": 1
+        }
+      ],
+      "transportation": [
+        "bus"
+      ]
+    }
+  },
+  "checks": {
+    "frontend": 200,
+    "destinations": 200,
+    "validation": 200
+  },
+  "httpStatus": 502,
+  "elapsedSeconds": 1.03,
+  "response": {
+    "error": "API_ERROR",
+    "message": "OpenAI returned HTTP 401",
+    "details": {
+      "provider": "openai",
+      "reason": "invalid_api_key"
+    }
+  },
+  "fixtureVerification": {
+    "source": "Existing acceptance fixture; not a live AI response",
+    "evaluateHttpStatus": 200,
+    "rankHttpStatus": 200,
+    "transportProjectionVnd": 800000
+  }
+}

@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_92_N6360684989",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Vòng Xoay",
+    "city": "Can Tho",
+    "name": "Roundabout",
     "source": "OpenTripMap",
     "sourceId": "N6360684989",
     "sourceUrl": "https://opentripmap.com/en/card/N6360684989",
@@ -13,13 +13,15 @@
     "longitude": 105.48136138916016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Roundabout",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W871112699",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Vị Hưng",
+    "city": "Can Tho",
+    "name": "Vi Hung Church",
     "source": "OpenTripMap",
     "sourceId": "W871112699",
     "sourceUrl": "https://opentripmap.com/en/card/W871112699",
@@ -29,13 +31,15 @@
     "longitude": 105.47956085205078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vi Hung Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W871112698",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Vị Thanh",
+    "city": "Can Tho",
+    "name": "Vi Thanh Church",
     "source": "OpenTripMap",
     "sourceId": "W871112698",
     "sourceUrl": "https://opentripmap.com/en/card/W871112698",
@@ -45,13 +49,15 @@
     "longitude": 105.46923065185547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vi Thanh Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6360685193",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tượng Chiến Thằng",
+    "city": "Can Tho",
+    "name": "Chien Thang Statue",
     "source": "OpenTripMap",
     "sourceId": "N6360685193",
     "sourceUrl": "https://opentripmap.com/en/card/N6360685193",
@@ -61,13 +67,15 @@
     "longitude": 105.48316192626953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chien Thang Statue",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6360678896",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Võ Nguyên Giáp",
+    "city": "Can Tho",
+    "name": "Vo Nguyen Giap",
     "source": "OpenTripMap",
     "sourceId": "N6360678896",
     "sourceUrl": "https://opentripmap.com/en/card/N6360678896",
@@ -77,13 +85,15 @@
     "longitude": 105.48357391357422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vo Nguyen Giap",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225077953",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Bảo Tịnh",
+    "city": "Can Tho",
+    "name": "Bao Tinh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W225077953",
     "sourceUrl": "https://opentripmap.com/en/card/W225077953",
@@ -93,12 +103,14 @@
     "longitude": 105.4358139038086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bao Tinh Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6351946332",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Lotus Lake",
     "source": "OpenTripMap",
     "sourceId": "N6351946332",
@@ -109,12 +121,14 @@
     "longitude": 105.46888732910156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lotus Lake",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W224480778",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Lotus Lake",
     "source": "OpenTripMap",
     "sourceId": "W224480778",
@@ -125,13 +139,15 @@
     "longitude": 105.46881866455078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lotus Lake",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254813",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Bích Du",
+    "city": "Can Tho",
+    "name": "Bich Du Church",
     "source": "OpenTripMap",
     "sourceId": "W868254813",
     "sourceUrl": "https://opentripmap.com/en/card/W868254813",
@@ -141,13 +157,15 @@
     "longitude": 105.29600524902344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bich Du Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254817",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Vạn Đồn",
+    "city": "Can Tho",
+    "name": "Van Don Church",
     "source": "OpenTripMap",
     "sourceId": "W868254817",
     "sourceUrl": "https://opentripmap.com/en/card/W868254817",
@@ -157,13 +175,15 @@
     "longitude": 105.28384399414062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Don Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868658935",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Thánh An Tôn",
+    "city": "Can Tho",
+    "name": "Thanh An Ton Church",
     "source": "OpenTripMap",
     "sourceId": "W868658935",
     "sourceUrl": "https://opentripmap.com/en/card/W868658935",
@@ -173,13 +193,15 @@
     "longitude": 105.27023315429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh An Ton Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868658941",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Bình Cát",
+    "city": "Can Tho",
+    "name": "Binh Cat Church",
     "source": "OpenTripMap",
     "sourceId": "W868658941",
     "sourceUrl": "https://opentripmap.com/en/card/W868658941",
@@ -189,13 +211,15 @@
     "longitude": 105.27322387695312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Cat Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868658939",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo xứ Hải Hưng",
+    "city": "Can Tho",
+    "name": "Hai Hung Parish",
     "source": "OpenTripMap",
     "sourceId": "W868658939",
     "sourceUrl": "https://opentripmap.com/en/card/W868658939",
@@ -205,13 +229,15 @@
     "longitude": 105.29171752929688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Hung Parish",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254837",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Đức Mẹ Vô Nhiễm",
+    "city": "Can Tho",
+    "name": "Duc Me Vo Nhiem Church",
     "source": "OpenTripMap",
     "sourceId": "W868254837",
     "sourceUrl": "https://opentripmap.com/en/card/W868254837",
@@ -221,13 +247,15 @@
     "longitude": 105.28242492675781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Me Vo Nhiem Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254835",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Hải Sơn",
+    "city": "Can Tho",
+    "name": "Hai Son Church",
     "source": "OpenTripMap",
     "sourceId": "W868254835",
     "sourceUrl": "https://opentripmap.com/en/card/W868254835",
@@ -237,13 +265,15 @@
     "longitude": 105.27574157714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Son Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868630158",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Bờ Bao",
+    "city": "Can Tho",
+    "name": "Bo Bao Church",
     "source": "OpenTripMap",
     "sourceId": "W868630158",
     "sourceUrl": "https://opentripmap.com/en/card/W868630158",
@@ -253,13 +283,15 @@
     "longitude": 105.34735107421875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bo Bao Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868630159",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Thạnh An",
+    "city": "Can Tho",
+    "name": "Thanh An Church",
     "source": "OpenTripMap",
     "sourceId": "W868630159",
     "sourceUrl": "https://opentripmap.com/en/card/W868630159",
@@ -269,13 +301,15 @@
     "longitude": 105.32589721679688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh An Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254847",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Kim Long",
+    "city": "Can Tho",
+    "name": "Kim Long Church",
     "source": "OpenTripMap",
     "sourceId": "W868254847",
     "sourceUrl": "https://opentripmap.com/en/card/W868254847",
@@ -285,13 +319,15 @@
     "longitude": 105.25580596923828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Long Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254844",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Thanh Hải",
+    "city": "Can Tho",
+    "name": "Thanh Hai Church",
     "source": "OpenTripMap",
     "sourceId": "W868254844",
     "sourceUrl": "https://opentripmap.com/en/card/W868254844",
@@ -301,13 +337,15 @@
     "longitude": 105.27133178710938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Hai Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254849",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ An Sơn",
+    "city": "Can Tho",
+    "name": "An Son Church",
     "source": "OpenTripMap",
     "sourceId": "W868254849",
     "sourceUrl": "https://opentripmap.com/en/card/W868254849",
@@ -317,13 +355,15 @@
     "longitude": 105.28224182128906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Son Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868658928",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo họ Thánh Mẫu",
+    "city": "Can Tho",
+    "name": "Thanh Mau Catholic Community",
     "source": "OpenTripMap",
     "sourceId": "W868658928",
     "sourceUrl": "https://opentripmap.com/en/card/W868658928",
@@ -333,13 +373,15 @@
     "longitude": 105.29161071777344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Mau Catholic Community",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254853",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo xứ Bắc Xuyên",
+    "city": "Can Tho",
+    "name": "Bac Xuyen Parish",
     "source": "OpenTripMap",
     "sourceId": "W868254853",
     "sourceUrl": "https://opentripmap.com/en/card/W868254853",
@@ -349,13 +391,15 @@
     "longitude": 105.30944061279297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bac Xuyen Parish",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868299651",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà Thờ Kim Hòa",
+    "city": "Can Tho",
+    "name": "Kim Hoa Church",
     "source": "OpenTripMap",
     "sourceId": "W868299651",
     "sourceUrl": "https://opentripmap.com/en/card/W868299651",
@@ -365,13 +409,15 @@
     "longitude": 105.33859252929688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Hoa Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254865",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Hiếu Thuận",
+    "city": "Can Tho",
+    "name": "Hieu Thuan Church",
     "source": "OpenTripMap",
     "sourceId": "W868254865",
     "sourceUrl": "https://opentripmap.com/en/card/W868254865",
@@ -381,13 +427,15 @@
     "longitude": 105.34888458251953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hieu Thuan Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254861",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Trung Tâm - xứ Đồng Công",
+    "city": "Can Tho",
+    "name": "Trung Tam - xu Dong Cong Church",
     "source": "OpenTripMap",
     "sourceId": "W868254861",
     "sourceUrl": "https://opentripmap.com/en/card/W868254861",
@@ -397,13 +445,15 @@
     "longitude": 105.30232238769531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trung Tam - xu Dong Cong Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868658922",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo Họ Thiện Dưỡng",
+    "city": "Can Tho",
+    "name": "Thien Duong Catholic Community",
     "source": "OpenTripMap",
     "sourceId": "W868658922",
     "sourceUrl": "https://opentripmap.com/en/card/W868658922",
@@ -413,13 +463,15 @@
     "longitude": 105.30777740478516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Duong Catholic Community",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N3735554276",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Ban trị sự Phật giáo thị trấn Vĩnh Thạnh",
+    "city": "Can Tho",
+    "name": "Ban tri su Phat giao thi tran Vinh Thanh",
     "source": "OpenTripMap",
     "sourceId": "N3735554276",
     "sourceUrl": "https://opentripmap.com/en/card/N3735554276",
@@ -429,13 +481,15 @@
     "longitude": 105.45255279541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ban tri su Phat giao thi tran Vinh Thanh",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N2342920264",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Đức Quang",
+    "city": "Can Tho",
+    "name": "Duc Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2342920264",
     "sourceUrl": "https://opentripmap.com/en/card/N2342920264",
@@ -445,13 +499,15 @@
     "longitude": 105.49134826660156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Quang Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N3737011402",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo xứ Đền Thánh Giuse An Bình",
+    "city": "Can Tho",
+    "name": "Den Thanh Giuse An Binh Parish",
     "source": "OpenTripMap",
     "sourceId": "N3737011402",
     "sourceUrl": "https://opentripmap.com/en/card/N3737011402",
@@ -461,13 +517,15 @@
     "longitude": 105.34562683105469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Den Thanh Giuse An Binh Parish",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N3737011384",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo phận Ngọc Thạch",
+    "city": "Can Tho",
+    "name": "Giao phan Ngoc Thach",
     "source": "OpenTripMap",
     "sourceId": "N3737011384",
     "sourceUrl": "https://opentripmap.com/en/card/N3737011384",
@@ -477,13 +535,15 @@
     "longitude": 105.36003875732422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giao phan Ngoc Thach",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254840",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo xứ Thanh Long",
+    "city": "Can Tho",
+    "name": "Thanh Long Parish",
     "source": "OpenTripMap",
     "sourceId": "W868254840",
     "sourceUrl": "https://opentripmap.com/en/card/W868254840",
@@ -493,13 +553,15 @@
     "longitude": 105.31352233886719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Long Parish",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254857",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo xứ Châu Long",
+    "city": "Can Tho",
+    "name": "Chau Long Parish",
     "source": "OpenTripMap",
     "sourceId": "W868254857",
     "sourceUrl": "https://opentripmap.com/en/card/W868254857",
@@ -509,13 +571,15 @@
     "longitude": 105.33145904541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chau Long Parish",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254858",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo Xứ Bình Thái",
+    "city": "Can Tho",
+    "name": "Binh Thai Parish",
     "source": "OpenTripMap",
     "sourceId": "W868254858",
     "sourceUrl": "https://opentripmap.com/en/card/W868254858",
@@ -525,13 +589,15 @@
     "longitude": 105.32196044921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Thai Parish",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868658926",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo Họ Châu Thái",
+    "city": "Can Tho",
+    "name": "Chau Thai Catholic Community",
     "source": "OpenTripMap",
     "sourceId": "W868658926",
     "sourceUrl": "https://opentripmap.com/en/card/W868658926",
@@ -541,13 +607,15 @@
     "longitude": 105.31684112548828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chau Thai Catholic Community",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254860",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Thánh Tâm",
+    "city": "Can Tho",
+    "name": "Thanh Tam Church",
     "source": "OpenTripMap",
     "sourceId": "W868254860",
     "sourceUrl": "https://opentripmap.com/en/card/W868254860",
@@ -557,13 +625,15 @@
     "longitude": 105.31021118164062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Tam Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868658925",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà Thờ Kim An",
+    "city": "Can Tho",
+    "name": "Kim An Church",
     "source": "OpenTripMap",
     "sourceId": "W868658925",
     "sourceUrl": "https://opentripmap.com/en/card/W868658925",
@@ -573,13 +643,15 @@
     "longitude": 105.33026885986328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim An Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5754291961",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo xứ Môi Khôi",
+    "city": "Can Tho",
+    "name": "Moi Khoi Parish",
     "source": "OpenTripMap",
     "sourceId": "N5754291961",
     "sourceUrl": "https://opentripmap.com/en/card/N5754291961",
@@ -589,13 +661,15 @@
     "longitude": 105.38404846191406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Moi Khoi Parish",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254850",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Thánh Giuse",
+    "city": "Can Tho",
+    "name": "Thanh Giuse Church",
     "source": "OpenTripMap",
     "sourceId": "W868254850",
     "sourceUrl": "https://opentripmap.com/en/card/W868254850",
@@ -605,13 +679,15 @@
     "longitude": 105.30146789550781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Giuse Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254843",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Thánh Linh",
+    "city": "Can Tho",
+    "name": "Thanh Linh Church",
     "source": "OpenTripMap",
     "sourceId": "W868254843",
     "sourceUrl": "https://opentripmap.com/en/card/W868254843",
@@ -621,13 +697,15 @@
     "longitude": 105.29436492919922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Linh Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W369966234",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo xứ Đền Thánh Giuse An Bình",
+    "city": "Can Tho",
+    "name": "Den Thanh Giuse An Binh Parish",
     "source": "OpenTripMap",
     "sourceId": "W369966234",
     "sourceUrl": "https://opentripmap.com/en/card/W369966234",
@@ -637,13 +715,15 @@
     "longitude": 105.34601593017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Den Thanh Giuse An Binh Parish",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254838",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Chúa Kitô Vua",
+    "city": "Can Tho",
+    "name": "Kito Vua Pagoda Church",
     "source": "OpenTripMap",
     "sourceId": "W868254838",
     "sourceUrl": "https://opentripmap.com/en/card/W868254838",
@@ -653,13 +733,15 @@
     "longitude": 105.3079833984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kito Vua Pagoda Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254830",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Tân Hải",
+    "city": "Can Tho",
+    "name": "Tan Hai Church",
     "source": "OpenTripMap",
     "sourceId": "W868254830",
     "sourceUrl": "https://opentripmap.com/en/card/W868254830",
@@ -669,13 +751,15 @@
     "longitude": 105.25675201416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Hai Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868254829",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thánh đường giáo họ Ba Khu",
+    "city": "Can Tho",
+    "name": "Giao ho Ba Khu Church",
     "source": "OpenTripMap",
     "sourceId": "W868254829",
     "sourceUrl": "https://opentripmap.com/en/card/W868254829",
@@ -685,13 +769,15 @@
     "longitude": 105.24974822998047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giao ho Ba Khu Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868658916",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Cống 16",
+    "city": "Can Tho",
+    "name": "Cong 16 Church",
     "source": "OpenTripMap",
     "sourceId": "W868658916",
     "sourceUrl": "https://opentripmap.com/en/card/W868658916",
@@ -701,13 +787,15 @@
     "longitude": 105.3443374633789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cong 16 Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868299653",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Long Bình",
+    "city": "Can Tho",
+    "name": "Long Binh Church",
     "source": "OpenTripMap",
     "sourceId": "W868299653",
     "sourceUrl": "https://opentripmap.com/en/card/W868299653",
@@ -717,13 +805,15 @@
     "longitude": 105.31602478027344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Binh Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W868658919",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Tân Mỹ",
+    "city": "Can Tho",
+    "name": "Tan My Church",
     "source": "OpenTripMap",
     "sourceId": "W868658919",
     "sourceUrl": "https://opentripmap.com/en/card/W868658919",
@@ -733,13 +823,15 @@
     "longitude": 105.30037689208984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan My Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W541655273",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đài tưởng niệm",
+    "city": "Can Tho",
+    "name": "Memorial",
     "source": "OpenTripMap",
     "sourceId": "W541655273",
     "sourceUrl": "https://opentripmap.com/en/card/W541655273",
@@ -749,13 +841,15 @@
     "longitude": 105.73097229003906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Memorial",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W543425455",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "lộc hòa tự",
+    "city": "Can Tho",
+    "name": "loc hoa tu",
     "source": "OpenTripMap",
     "sourceId": "W543425455",
     "sourceUrl": "https://opentripmap.com/en/card/W543425455",
@@ -765,13 +859,15 @@
     "longitude": 105.69554901123047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "loc hoa tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5253349890",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Lộc Hòa",
+    "city": "Can Tho",
+    "name": "Loc Hoa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5253349890",
     "sourceUrl": "https://opentripmap.com/en/card/N5253349890",
@@ -781,13 +877,15 @@
     "longitude": 105.69554138183594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Loc Hoa Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6387580593",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chiến thắng Xẻo Me 1951",
+    "city": "Can Tho",
+    "name": "Xeo Me 1951 Victory Site",
     "source": "OpenTripMap",
     "sourceId": "N6387580593",
     "sourceUrl": "https://opentripmap.com/en/card/N6387580593",
@@ -797,13 +895,15 @@
     "longitude": 105.93666076660156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xeo Me 1951 Victory Site",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682095541",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Ông Bổn",
+    "city": "Can Tho",
+    "name": "Ong Bon Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W682095541",
     "sourceUrl": "https://opentripmap.com/en/card/W682095541",
@@ -813,12 +913,14 @@
     "longitude": 105.93419647216797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Bon Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W680884730",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Pich Meangkol Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W680884730",
@@ -829,13 +931,15 @@
     "longitude": 105.96295166015625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pich Meangkol Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682076319",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Đôl Tru",
+    "city": "Can Tho",
+    "name": "Dol Tru Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W682076319",
     "sourceUrl": "https://opentripmap.com/en/card/W682076319",
@@ -845,12 +949,14 @@
     "longitude": 105.98715209960938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dol Tru Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681608983",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Srei Kandal Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W681608983",
@@ -861,13 +967,15 @@
     "longitude": 105.95845794677734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Srei Kandal Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682095497",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Đom Thnot",
+    "city": "Can Tho",
+    "name": "Dom Thnot Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W682095497",
     "sourceUrl": "https://opentripmap.com/en/card/W682095497",
@@ -877,13 +985,15 @@
     "longitude": 105.97327423095703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dom Thnot Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W680884771",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thanh Minh Cổ Miếu",
+    "city": "Can Tho",
+    "name": "Thanh Minh Co Mieu",
     "source": "OpenTripMap",
     "sourceId": "W680884771",
     "sourceUrl": "https://opentripmap.com/en/card/W680884771",
@@ -893,13 +1003,15 @@
     "longitude": 105.98194122314453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Minh Co Mieu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362273",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Quan Âm Tự",
+    "city": "Can Tho",
+    "name": "Quan Am Tu",
     "source": "OpenTripMap",
     "sourceId": "W681362273",
     "sourceUrl": "https://opentripmap.com/en/card/W681362273",
@@ -909,13 +1021,15 @@
     "longitude": 105.98284912109375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quan Am Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667222120",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang Họ đạo Hòa Lý",
+    "city": "Can Tho",
+    "name": "Ho dao Hoa Ly Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W667222120",
     "sourceUrl": "https://opentripmap.com/en/card/W667222120",
@@ -925,13 +1039,15 @@
     "longitude": 105.96930694580078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho dao Hoa Ly Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N8422578271",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hòa Tú 1940",
+    "city": "Can Tho",
+    "name": "Hoa Tu 1940",
     "source": "OpenTripMap",
     "sourceId": "N8422578271",
     "sourceUrl": "https://opentripmap.com/en/card/N8422578271",
@@ -941,12 +1057,14 @@
     "longitude": 105.89854431152344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa Tu 1940",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667871348",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Lac Hong Temple to National Founders",
     "source": "OpenTripMap",
     "sourceId": "W667871348",
@@ -957,13 +1075,15 @@
     "longitude": 105.974365234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lac Hong Temple to National Founders",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6247192354",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Bà",
+    "city": "Can Tho",
+    "name": "Ba Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6247192354",
     "sourceUrl": "https://opentripmap.com/en/card/N6247192354",
@@ -973,13 +1093,15 @@
     "longitude": 105.97212982177734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667222138",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Hòa Lý",
+    "city": "Can Tho",
+    "name": "Hoa Ly Church",
     "source": "OpenTripMap",
     "sourceId": "W667222138",
     "sourceUrl": "https://opentripmap.com/en/card/W667222138",
@@ -989,13 +1111,15 @@
     "longitude": 105.9710693359375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa Ly Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667685013",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Hòa Thượng",
+    "city": "Can Tho",
+    "name": "Hoa Thuong Church",
     "source": "OpenTripMap",
     "sourceId": "W667685013",
     "sourceUrl": "https://opentripmap.com/en/card/W667685013",
@@ -1005,13 +1129,15 @@
     "longitude": 105.96928405761719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa Thuong Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682095516",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thanh Hòa Cổ Miếu",
+    "city": "Can Tho",
+    "name": "Thanh Hoa Co Mieu",
     "source": "OpenTripMap",
     "sourceId": "W682095516",
     "sourceUrl": "https://opentripmap.com/en/card/W682095516",
@@ -1021,13 +1147,15 @@
     "longitude": 105.95500946044922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Hoa Co Mieu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362272",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Miếu Quan Đế",
+    "city": "Can Tho",
+    "name": "De District Shrine",
     "source": "OpenTripMap",
     "sourceId": "W681362272",
     "sourceUrl": "https://opentripmap.com/en/card/W681362272",
@@ -1037,13 +1165,15 @@
     "longitude": 105.98394012451172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "De District Shrine",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362275",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Vĩnh Khánh",
+    "city": "Can Tho",
+    "name": "Vinh Khanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W681362275",
     "sourceUrl": "https://opentripmap.com/en/card/W681362275",
@@ -1053,13 +1183,15 @@
     "longitude": 105.9879379272461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Khanh Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6382054187",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Soài Côn",
+    "city": "Can Tho",
+    "name": "Soai Con Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6382054187",
     "sourceUrl": "https://opentripmap.com/en/card/N6382054187",
@@ -1069,13 +1201,15 @@
     "longitude": 105.99037170410156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Soai Con Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667222149",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đài liệt sĩ",
+    "city": "Can Tho",
+    "name": "Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "W667222149",
     "sourceUrl": "https://opentripmap.com/en/card/W667222149",
@@ -1085,13 +1219,15 @@
     "longitude": 105.96949768066406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Martyrs' Memorial",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225386287",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang liệt sỹ Thạnh Trị",
+    "city": "Can Tho",
+    "name": "Thanh Tri Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W225386287",
     "sourceUrl": "https://opentripmap.com/en/card/W225386287",
@@ -1101,13 +1237,15 @@
     "longitude": 105.73118591308594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Tri Martyrs' Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W680884757",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thiên Hậu Cổ Miếu",
+    "city": "Can Tho",
+    "name": "Thien Hau Co Mieu",
     "source": "OpenTripMap",
     "sourceId": "W680884757",
     "sourceUrl": "https://opentripmap.com/en/card/W680884757",
@@ -1117,12 +1255,14 @@
     "longitude": 105.98550415039062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Hau Co Mieu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682095546",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Dom Pinh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W682095546",
@@ -1133,12 +1273,14 @@
     "longitude": 105.93938446044922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dom Pinh Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362237",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Vinh Chau Town Martyrs Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W681362237",
@@ -1149,13 +1291,15 @@
     "longitude": 105.98436737060547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Chau Town Martyrs Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362208",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tịnh xá Ngọc Châu Như",
+    "city": "Can Tho",
+    "name": "Ngoc Chau Nhu Buddhist Monastery",
     "source": "OpenTripMap",
     "sourceId": "W681362208",
     "sourceUrl": "https://opentripmap.com/en/card/W681362208",
@@ -1165,13 +1309,15 @@
     "longitude": 105.99504852294922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Chau Nhu Buddhist Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6284154242",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tượng đài Chiến thắng",
+    "city": "Can Tho",
+    "name": "Victory Monument",
     "source": "OpenTripMap",
     "sourceId": "N6284154242",
     "sourceUrl": "https://opentripmap.com/en/card/N6284154242",
@@ -1181,13 +1327,15 @@
     "longitude": 105.59870147705078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Victory Monument",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W671242074",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang Liệt sĩ Thị xã Ngã Năm",
+    "city": "Can Tho",
+    "name": "Thi xa Nga Nam Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W671242074",
     "sourceUrl": "https://opentripmap.com/en/card/W671242074",
@@ -1197,13 +1345,15 @@
     "longitude": 105.615478515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thi xa Nga Nam Martyrs' Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W671242025",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phật Địa Mẫu",
+    "city": "Can Tho",
+    "name": "Phat Dia Mau Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W671242025",
     "sourceUrl": "https://opentripmap.com/en/card/W671242025",
@@ -1213,12 +1363,14 @@
     "longitude": 105.59384155273438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat Dia Mau Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6065205886",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Floating market",
     "source": "OpenTripMap",
     "sourceId": "N6065205886",
@@ -1229,13 +1381,15 @@
     "longitude": 105.58931732177734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Floating market",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N2324069406",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hội thánh tin lành, chi hội Long Mỹ",
+    "city": "Can Tho",
+    "name": "Tin lanh, chi hoi Long My Church",
     "source": "OpenTripMap",
     "sourceId": "N2324069406",
     "sourceUrl": "https://opentripmap.com/en/card/N2324069406",
@@ -1245,13 +1399,15 @@
     "longitude": 105.57594299316406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tin lanh, chi hoi Long My Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W853764382",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình Phụng Hiệp",
+    "city": "Can Tho",
+    "name": "Phung Hiep Communal House",
     "source": "OpenTripMap",
     "sourceId": "W853764382",
     "sourceUrl": "https://opentripmap.com/en/card/W853764382",
@@ -1261,13 +1417,15 @@
     "longitude": 105.81909942626953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phung Hiep Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669499448",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang Giáo xứ Vinh Phát",
+    "city": "Can Tho",
+    "name": "Vinh Phat Parish Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W669499448",
     "sourceUrl": "https://opentripmap.com/en/card/W669499448",
@@ -1277,13 +1435,15 @@
     "longitude": 105.81387329101562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Phat Parish Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6383354600",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Tắc Giồng វត្តតាកយង់",
+    "city": "Can Tho",
+    "name": "Tac Giong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6383354600",
     "sourceUrl": "https://opentripmap.com/en/card/N6383354600",
@@ -1293,13 +1453,15 @@
     "longitude": 105.94091033935547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tac Giong Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668649240",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Wat Pătum Wôngsa Som Rông",
+    "city": "Can Tho",
+    "name": "Wat Patum Wongsa Som Rong",
     "source": "OpenTripMap",
     "sourceId": "W668649240",
     "sourceUrl": "https://opentripmap.com/en/card/W668649240",
@@ -1309,13 +1471,15 @@
     "longitude": 105.98181915283203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Wat Patum Wongsa Som Rong",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667871304",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Srey Won Phnô Kanh Chơ Thmây វត្តផ្នោកញ្ជើថ្មី",
+    "city": "Can Tho",
+    "name": "Srey Won Phno Kanh Cho Thmay Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W667871304",
     "sourceUrl": "https://opentripmap.com/en/card/W667871304",
@@ -1325,13 +1489,15 @@
     "longitude": 105.95108795166016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Srey Won Phno Kanh Cho Thmay Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6251472272",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Ban thờ Chiến sĩ trận vong",
+    "city": "Can Tho",
+    "name": "Ban tho Chien si tran vong",
     "source": "OpenTripMap",
     "sourceId": "N6251472272",
     "sourceUrl": "https://opentripmap.com/en/card/N6251472272",
@@ -1341,13 +1507,15 @@
     "longitude": 105.9813003540039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ban tho Chien si tran vong",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667662262",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình thần Mỹ Xuyên",
+    "city": "Can Tho",
+    "name": "My Xuyen Communal House",
     "source": "OpenTripMap",
     "sourceId": "W667662262",
     "sourceUrl": "https://opentripmap.com/en/card/W667662262",
@@ -1357,13 +1525,15 @@
     "longitude": 105.98360443115234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My Xuyen Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667459218",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang Liệt sĩ huyện Mỹ Xuyên",
+    "city": "Can Tho",
+    "name": "My Xuyen District Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W667459218",
     "sourceUrl": "https://opentripmap.com/en/card/W667459218",
@@ -1373,13 +1543,15 @@
     "longitude": 105.97917175292969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My Xuyen District Martyrs' Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W169088723",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hồ nước ngọt",
+    "city": "Can Tho",
+    "name": "Nuoc ngot Lake",
     "source": "OpenTripMap",
     "sourceId": "W169088723",
     "sourceUrl": "https://opentripmap.com/en/card/W169088723",
@@ -1389,13 +1561,15 @@
     "longitude": 105.97317504882812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nuoc ngot Lake",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667459352",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Xén Cón",
+    "city": "Can Tho",
+    "name": "Xen Con Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W667459352",
     "sourceUrl": "https://opentripmap.com/en/card/W667459352",
@@ -1405,13 +1579,15 @@
     "longitude": 105.99114227294922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xen Con Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668449633",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình Năm Ông",
+    "city": "Can Tho",
+    "name": "Nam Ong Communal House",
     "source": "OpenTripMap",
     "sourceId": "W668449633",
     "sourceUrl": "https://opentripmap.com/en/card/W668449633",
@@ -1421,13 +1597,15 @@
     "longitude": 105.9766845703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam Ong Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668869945",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phật Học",
+    "city": "Can Tho",
+    "name": "Phat Hoc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668869945",
     "sourceUrl": "https://opentripmap.com/en/card/W668869945",
@@ -1437,13 +1615,15 @@
     "longitude": 105.9673080444336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat Hoc Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668869953",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tịnh xá Ngọc Khánh",
+    "city": "Can Tho",
+    "name": "Ngoc Khanh Buddhist Monastery",
     "source": "OpenTripMap",
     "sourceId": "W668869953",
     "sourceUrl": "https://opentripmap.com/en/card/W668869953",
@@ -1453,13 +1633,15 @@
     "longitude": 105.968017578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Khanh Buddhist Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668869842",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chứng tích Khám lớn Sóc Trăng",
+    "city": "Can Tho",
+    "name": "Chung tich Kham lon Soc Trang",
     "source": "OpenTripMap",
     "sourceId": "W668869842",
     "sourceUrl": "https://opentripmap.com/en/card/W668869842",
@@ -1469,13 +1651,15 @@
     "longitude": 105.97067260742188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chung tich Kham lon Soc Trang",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669125040",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tịnh xá Ngọc Mỹ",
+    "city": "Can Tho",
+    "name": "Ngoc My Buddhist Monastery",
     "source": "OpenTripMap",
     "sourceId": "W669125040",
     "sourceUrl": "https://opentripmap.com/en/card/W669125040",
@@ -1485,13 +1669,15 @@
     "longitude": 105.9902572631836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc My Buddhist Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N2341499069",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tượng đài ba cô gái",
+    "city": "Can Tho",
+    "name": "Ba co gai Monument",
     "source": "OpenTripMap",
     "sourceId": "N2341499069",
     "sourceUrl": "https://opentripmap.com/en/card/N2341499069",
@@ -1501,13 +1687,15 @@
     "longitude": 105.97162628173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba co gai Monument",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668649112",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phổ Quang",
+    "city": "Can Tho",
+    "name": "Pho Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668649112",
     "sourceUrl": "https://opentripmap.com/en/card/W668649112",
@@ -1517,13 +1705,15 @@
     "longitude": 105.96981811523438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pho Quang Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W170056506",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Đại Hải",
+    "city": "Can Tho",
+    "name": "Dai Hai Church",
     "source": "OpenTripMap",
     "sourceId": "W170056506",
     "sourceUrl": "https://opentripmap.com/en/card/W170056506",
@@ -1533,13 +1723,15 @@
     "longitude": 105.86448669433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Hai Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1802574929",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Giác Long",
+    "city": "Can Tho",
+    "name": "Giac Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1802574929",
     "sourceUrl": "https://opentripmap.com/en/card/N1802574929",
@@ -1549,12 +1741,14 @@
     "longitude": 105.82721710205078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giac Long Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5427950221",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Ice Factory",
     "source": "OpenTripMap",
     "sourceId": "N5427950221",
@@ -1565,13 +1759,15 @@
     "longitude": 105.67694854736328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ice Factory",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W168252448",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang liệt sĩ Cần Thơ",
+    "city": "Can Tho",
+    "name": "Can Tho Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W168252448",
     "sourceUrl": "https://opentripmap.com/en/card/W168252448",
@@ -1581,13 +1777,15 @@
     "longitude": 105.744384765625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Can Tho Martyrs' Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225085138",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang liệt sĩ huyện Châu Thành",
+    "city": "Can Tho",
+    "name": "Chau Thanh District Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W225085138",
     "sourceUrl": "https://opentripmap.com/en/card/W225085138",
@@ -1597,13 +1795,15 @@
     "longitude": 105.76921081542969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chau Thanh District Martyrs' Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W169082727",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghiã trang liệt sĩ ngã Bảy",
+    "city": "Can Tho",
+    "name": "Nghia trang liet si nga Bay",
     "source": "OpenTripMap",
     "sourceId": "W169082727",
     "sourceUrl": "https://opentripmap.com/en/card/W169082727",
@@ -1613,13 +1813,15 @@
     "longitude": 105.7891845703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nghia trang liet si nga Bay",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1802536468",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Hưng Hiệp",
+    "city": "Can Tho",
+    "name": "Hung Hiep Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1802536468",
     "sourceUrl": "https://opentripmap.com/en/card/N1802536468",
@@ -1629,12 +1831,14 @@
     "longitude": 105.77690124511719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung Hiep Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6071945585",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Floating market",
     "source": "OpenTripMap",
     "sourceId": "N6071945585",
@@ -1645,12 +1849,14 @@
     "longitude": 105.66505432128906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Floating market",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6252354485",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Christian Graveyard",
     "source": "OpenTripMap",
     "sourceId": "N6252354485",
@@ -1661,13 +1867,15 @@
     "longitude": 105.72152709960938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Christian Graveyard",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5308041494",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thánh thất Nhơn Ái",
+    "city": "Can Tho",
+    "name": "Nhon Ai Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "N5308041494",
     "sourceUrl": "https://opentripmap.com/en/card/N5308041494",
@@ -1677,13 +1885,15 @@
     "longitude": 105.69271087646484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nhon Ai Cao Dai Temple",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4709395094",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thiền Viện Trúc Lâm Phương Nam",
+    "city": "Can Tho",
+    "name": "Truc Lam Phuong Nam Zen Monastery",
     "source": "OpenTripMap",
     "sourceId": "N4709395094",
     "sourceUrl": "https://opentripmap.com/en/card/N4709395094",
@@ -1693,13 +1903,15 @@
     "longitude": 105.70372009277344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truc Lam Phuong Nam Zen Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W168252450",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang Ba Láng",
+    "city": "Can Tho",
+    "name": "Ba Lang Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W168252450",
     "sourceUrl": "https://opentripmap.com/en/card/W168252450",
@@ -1709,13 +1921,15 @@
     "longitude": 105.74039459228516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Lang Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225085126",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Ngĩa trang từ thiện",
+    "city": "Can Tho",
+    "name": "Ngia trang tu thien",
     "source": "OpenTripMap",
     "sourceId": "W225085126",
     "sourceUrl": "https://opentripmap.com/en/card/W225085126",
@@ -1725,13 +1939,15 @@
     "longitude": 105.74669647216797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngia trang tu thien",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1806798967",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phước Thạnh",
+    "city": "Can Tho",
+    "name": "Phuoc Thanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1806798967",
     "sourceUrl": "https://opentripmap.com/en/card/N1806798967",
@@ -1741,13 +1957,15 @@
     "longitude": 105.7542953491211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Thanh Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1797818097",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Pháp Lạc",
+    "city": "Can Tho",
+    "name": "Phap Lac Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1797818097",
     "sourceUrl": "https://opentripmap.com/en/card/N1797818097",
@@ -1757,12 +1975,14 @@
     "longitude": 105.75776672363281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phap Lac Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6516450285",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Fish sauce factory",
     "source": "OpenTripMap",
     "sourceId": "N6516450285",
@@ -1773,12 +1993,14 @@
     "longitude": 105.73921966552734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fish sauce factory",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4682930989",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Rice noodle factory",
     "source": "OpenTripMap",
     "sourceId": "N4682930989",
@@ -1789,12 +2011,14 @@
     "longitude": 105.73921203613281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rice noodle factory",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W851997671",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Lung Ngoc Hoang Nature Reserve",
     "source": "OpenTripMap",
     "sourceId": "W851997671",
@@ -1805,13 +2029,15 @@
     "longitude": 105.69224548339844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lung Ngoc Hoang Nature Reserve",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W671060394",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Ông",
+    "city": "Can Tho",
+    "name": "Ong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W671060394",
     "sourceUrl": "https://opentripmap.com/en/card/W671060394",
@@ -1821,12 +2047,14 @@
     "longitude": 105.59593963623047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669329021",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Phung Hiep Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "W669329021",
@@ -1837,13 +2065,15 @@
     "longitude": 105.8193359375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phung Hiep Catholic Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669499449",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Vĩnh Phát",
+    "city": "Can Tho",
+    "name": "Vinh Phat Church",
     "source": "OpenTripMap",
     "sourceId": "W669499449",
     "sourceUrl": "https://opentripmap.com/en/card/W669499449",
@@ -1853,12 +2083,14 @@
     "longitude": 105.81348419189453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Phat Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667459317",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "My Xuyen Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "W667459317",
@@ -1869,13 +2101,15 @@
     "longitude": 105.98251342773438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My Xuyen Catholic Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667662279",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Ông Lớn 关圣帝庙",
+    "city": "Can Tho",
+    "name": "Ong Lon Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W667662279",
     "sourceUrl": "https://opentripmap.com/en/card/W667662279",
@@ -1885,12 +2119,14 @@
     "longitude": 105.9820327758789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Lon Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N7183039687",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Bat Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7183039687",
@@ -1901,13 +2137,15 @@
     "longitude": 105.97222137451172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bat Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667459354",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Miếu bà Thiên Hậu Triều Châu 天后古庙",
+    "city": "Can Tho",
+    "name": "Ba Thien Hau Trieu Chau Shrine",
     "source": "OpenTripMap",
     "sourceId": "W667459354",
     "sourceUrl": "https://opentripmap.com/en/card/W667459354",
@@ -1917,13 +2155,15 @@
     "longitude": 105.9883041381836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Thien Hau Trieu Chau Shrine",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667222031",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa bà Thiên Hậu Quảng Châu 天后庙",
+    "city": "Can Tho",
+    "name": "Ba Thien Hau Quang Chau Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W667222031",
     "sourceUrl": "https://opentripmap.com/en/card/W667222031",
@@ -1933,13 +2173,15 @@
     "longitude": 105.98908233642578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Thien Hau Quang Chau Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668449648",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Khánh Sơn",
+    "city": "Can Tho",
+    "name": "Khanh Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668449648",
     "sourceUrl": "https://opentripmap.com/en/card/W668449648",
@@ -1949,13 +2191,15 @@
     "longitude": 105.97371673583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khanh Son Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669125070",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Việt kiều",
+    "city": "Can Tho",
+    "name": "Viet kieu Church",
     "source": "OpenTripMap",
     "sourceId": "W669125070",
     "sourceUrl": "https://opentripmap.com/en/card/W669125070",
@@ -1965,13 +2209,15 @@
     "longitude": 105.98468780517578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viet kieu Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668231134",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Điện thờ Phật Mẫu Sóc Trăng",
+    "city": "Can Tho",
+    "name": "Soc Trang Mother Buddha Temple",
     "source": "OpenTripMap",
     "sourceId": "W668231134",
     "sourceUrl": "https://opentripmap.com/en/card/W668231134",
@@ -1981,13 +2227,15 @@
     "longitude": 105.97801971435547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Soc Trang Mother Buddha Temple",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668231170",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thánh thất Cao Đài TP Sóc Trăng",
+    "city": "Can Tho",
+    "name": "Cao Dai TP Soc Trang Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "W668231170",
     "sourceUrl": "https://opentripmap.com/en/card/W668231170",
@@ -1997,13 +2245,15 @@
     "longitude": 105.97526550292969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cao Dai TP Soc Trang Cao Dai Temple",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N3867252201",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chúa Hướng Sơn",
+    "city": "Can Tho",
+    "name": "Chua Huong Son",
     "source": "OpenTripMap",
     "sourceId": "N3867252201",
     "sourceUrl": "https://opentripmap.com/en/card/N3867252201",
@@ -2013,13 +2263,15 @@
     "longitude": 105.9666748046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chua Huong Son",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668449705",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Miếu bà Hỏa",
+    "city": "Can Tho",
+    "name": "Ba Hoa Shrine",
     "source": "OpenTripMap",
     "sourceId": "W668449705",
     "sourceUrl": "https://opentripmap.com/en/card/W668449705",
@@ -2029,13 +2281,15 @@
     "longitude": 105.97869110107422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Hoa Shrine",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668449712",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Ông Bổn",
+    "city": "Can Tho",
+    "name": "Ong Bon Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668449712",
     "sourceUrl": "https://opentripmap.com/en/card/W668449712",
@@ -2045,13 +2299,15 @@
     "longitude": 105.97591400146484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Bon Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668640557",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Dòng Chúa Quan Phòng",
+    "city": "Can Tho",
+    "name": "Dong Chua Quan Phong",
     "source": "OpenTripMap",
     "sourceId": "W668640557",
     "sourceUrl": "https://opentripmap.com/en/card/W668640557",
@@ -2061,12 +2317,14 @@
     "longitude": 105.97864532470703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Chua Quan Phong",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668640575",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Can Tho Lovers of the Holy Cross Convent",
     "source": "OpenTripMap",
     "sourceId": "W668640575",
@@ -2077,13 +2335,15 @@
     "longitude": 105.97783660888672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Can Tho Lovers of the Holy Cross Convent",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669125008",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa La Hán",
+    "city": "Can Tho",
+    "name": "La Han Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669125008",
     "sourceUrl": "https://opentripmap.com/en/card/W669125008",
@@ -2093,13 +2353,15 @@
     "longitude": 105.98050689697266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "La Han Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1812050592",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà Thờ Thiêt An",
+    "city": "Can Tho",
+    "name": "Thiet An Church",
     "source": "OpenTripMap",
     "sourceId": "N1812050592",
     "sourceUrl": "https://opentripmap.com/en/card/N1812050592",
@@ -2109,12 +2371,14 @@
     "longitude": 105.8596420288086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thiet An Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6335240786",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Vietnam heritage tree",
     "source": "OpenTripMap",
     "sourceId": "N6335240786",
@@ -2125,13 +2389,15 @@
     "longitude": 105.722900390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vietnam heritage tree",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668449707",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Tịnh Độ",
+    "city": "Can Tho",
+    "name": "Tinh Do Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668449707",
     "sourceUrl": "https://opentripmap.com/en/card/W668449707",
@@ -2141,13 +2407,15 @@
     "longitude": 105.97686004638672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh Do Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W853764367",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tịnh xá Ngọc Hiệp",
+    "city": "Can Tho",
+    "name": "Ngoc Hiep Buddhist Monastery",
     "source": "OpenTripMap",
     "sourceId": "W853764367",
     "sourceUrl": "https://opentripmap.com/en/card/W853764367",
@@ -2157,13 +2425,15 @@
     "longitude": 105.82282257080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Hiep Buddhist Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W852019595",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đài tưởng niệm liệt sĩ xã Hiệp Hưng",
+    "city": "Can Tho",
+    "name": "Xa Hiep Hung Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "W852019595",
     "sourceUrl": "https://opentripmap.com/en/card/W852019595",
@@ -2173,13 +2443,15 @@
     "longitude": 105.7505111694336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xa Hiep Hung Martyrs' Memorial",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W170056103",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thánh đường Thái Hải",
+    "city": "Can Tho",
+    "name": "Thai Hai Church",
     "source": "OpenTripMap",
     "sourceId": "W170056103",
     "sourceUrl": "https://opentripmap.com/en/card/W170056103",
@@ -2189,13 +2461,15 @@
     "longitude": 105.84325408935547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thai Hai Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W543810244",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phước An",
+    "city": "Can Tho",
+    "name": "Phuoc An Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W543810244",
     "sourceUrl": "https://opentripmap.com/en/card/W543810244",
@@ -2205,13 +2479,15 @@
     "longitude": 105.7141342163086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc An Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225386200",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Serey Nokorchum Ompuyear",
+    "city": "Can Tho",
+    "name": "Serey Nokorchum Ompuyear Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W225386200",
     "sourceUrl": "https://opentripmap.com/en/card/W225386200",
@@ -2221,13 +2497,15 @@
     "longitude": 105.84809875488281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Serey Nokorchum Ompuyear Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225364159",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Bảo tàng tỉnh Sóc Trăng",
+    "city": "Can Tho",
+    "name": "Soc Trang Provincial Museum",
     "source": "OpenTripMap",
     "sourceId": "W225364159",
     "sourceUrl": "https://opentripmap.com/en/card/W225364159",
@@ -2237,12 +2515,14 @@
     "longitude": 105.96995544433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Soc Trang Provincial Museum",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W653726077",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "My Khanh Tourist Village",
     "source": "OpenTripMap",
     "sourceId": "W653726077",
@@ -2253,13 +2533,15 @@
     "longitude": 105.7057876586914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My Khanh Tourist Village",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6743423885",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Quán Nhà hàng Hoa Súng",
+    "city": "Can Tho",
+    "name": "Quan Nha hang Hoa Sung",
     "source": "OpenTripMap",
     "sourceId": "N6743423885",
     "sourceUrl": "https://opentripmap.com/en/card/N6743423885",
@@ -2269,13 +2551,15 @@
     "longitude": 105.73400115966797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quan Nha hang Hoa Sung",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225364167",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang liệt sĩ TP Sóc Trăng",
+    "city": "Can Tho",
+    "name": "TP Soc Trang Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W225364167",
     "sourceUrl": "https://opentripmap.com/en/card/W225364167",
@@ -2285,13 +2569,15 @@
     "longitude": 105.96405792236328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TP Soc Trang Martyrs' Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668640555",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa địa Triều Châu",
+    "city": "Can Tho",
+    "name": "Trieu Chau Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W668640555",
     "sourceUrl": "https://opentripmap.com/en/card/W668640555",
@@ -2301,13 +2587,15 @@
     "longitude": 105.97711181640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trieu Chau Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669125142",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhị Tỳ Quảng Đông",
+    "city": "Can Tho",
+    "name": "Nhi Ty Quang Dong",
     "source": "OpenTripMap",
     "sourceId": "W669125142",
     "sourceUrl": "https://opentripmap.com/en/card/W669125142",
@@ -2317,12 +2605,14 @@
     "longitude": 105.97704315185547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nhi Ty Quang Dong",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6252354286",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Chinese Graveyard",
     "source": "OpenTripMap",
     "sourceId": "N6252354286",
@@ -2333,13 +2623,15 @@
     "longitude": 105.72208404541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chinese Graveyard",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669499462",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hội Thánh Tin lành Việt Nam Ngã Bảy",
+    "city": "Can Tho",
+    "name": "Viet Nam Nga Bay Protestant Church",
     "source": "OpenTripMap",
     "sourceId": "W669499462",
     "sourceUrl": "https://opentripmap.com/en/card/W669499462",
@@ -2349,13 +2641,15 @@
     "longitude": 105.80809783935547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viet Nam Nga Bay Protestant Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669499456",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Kim Phụng",
+    "city": "Can Tho",
+    "name": "Kim Phung Church",
     "source": "OpenTripMap",
     "sourceId": "W669499456",
     "sourceUrl": "https://opentripmap.com/en/card/W669499456",
@@ -2365,12 +2659,14 @@
     "longitude": 105.80525970458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Phung Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N3867253257",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Xa Lon Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3867253257",
@@ -2381,13 +2677,15 @@
     "longitude": 105.9205093383789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xa Lon Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W671242029",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Miếu Bà Chúa Xứ",
+    "city": "Can Tho",
+    "name": "Ba Chua Xu Shrine",
     "source": "OpenTripMap",
     "sourceId": "W671242029",
     "sourceUrl": "https://opentripmap.com/en/card/W671242029",
@@ -2397,13 +2695,15 @@
     "longitude": 105.5938720703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Chua Xu Shrine",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667222030",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Phong Thủy Đình",
+    "city": "Can Tho",
+    "name": "Phong Thuy Dinh",
     "source": "OpenTripMap",
     "sourceId": "W667222030",
     "sourceUrl": "https://opentripmap.com/en/card/W667222030",
@@ -2413,13 +2713,15 @@
     "longitude": 105.98937225341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phong Thuy Dinh",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667662247",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Miếu Neak Ta Ba thắc",
+    "city": "Can Tho",
+    "name": "Neak Ta Ba thac Shrine",
     "source": "OpenTripMap",
     "sourceId": "W667662247",
     "sourceUrl": "https://opentripmap.com/en/card/W667662247",
@@ -2429,13 +2731,15 @@
     "longitude": 105.98133850097656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Neak Ta Ba thac Shrine",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668449632",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chính điện",
+    "city": "Can Tho",
+    "name": "Chinh dien",
     "source": "OpenTripMap",
     "sourceId": "W668449632",
     "sourceUrl": "https://opentripmap.com/en/card/W668449632",
@@ -2445,13 +2749,15 @@
     "longitude": 105.9768295288086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chinh dien",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668640597",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Sóc Trăng",
+    "city": "Can Tho",
+    "name": "Soc Trang Church",
     "source": "OpenTripMap",
     "sourceId": "W668640597",
     "sourceUrl": "https://opentripmap.com/en/card/W668640597",
@@ -2461,13 +2767,15 @@
     "longitude": 105.97859954833984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Soc Trang Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667222039",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phnô Cam Bốth វត្តសិរីឧតម្តផ្នោកំបុក",
+    "city": "Can Tho",
+    "name": "Phno Cam Both Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W667222039",
     "sourceUrl": "https://opentripmap.com/en/card/W667222039",
@@ -2477,13 +2785,15 @@
     "longitude": 105.960205078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phno Cam Both Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667873029",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Srey Won Phnôr Kanh Chơ Chắs វត្តផ្នោកញ្ជើចាស់",
+    "city": "Can Tho",
+    "name": "Srey Won Phnor Kanh Cho Chas Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W667873029",
     "sourceUrl": "https://opentripmap.com/en/card/W667873029",
@@ -2493,13 +2803,15 @@
     "longitude": 105.956298828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Srey Won Phnor Kanh Cho Chas Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667662290",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phước Lâm",
+    "city": "Can Tho",
+    "name": "Phuoc Lam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W667662290",
     "sourceUrl": "https://opentripmap.com/en/card/W667662290",
@@ -2509,12 +2821,14 @@
     "longitude": 105.980224609375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Lam Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667662301",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Hluong Bassac Bay Chhau Buddhist Temple",
     "source": "OpenTripMap",
     "sourceId": "W667662301",
@@ -2525,13 +2839,15 @@
     "longitude": 105.98117065429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hluong Bassac Bay Chhau Buddhist Temple",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667459203",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phước Hòa",
+    "city": "Can Tho",
+    "name": "Phuoc Hoa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W667459203",
     "sourceUrl": "https://opentripmap.com/en/card/W667459203",
@@ -2541,12 +2857,14 @@
     "longitude": 105.98694610595703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Hoa Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669125218",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Mahatup Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669125218",
@@ -2557,13 +2875,15 @@
     "longitude": 105.97244262695312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mahatup Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667459344",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hưng Khánh Tự",
+    "city": "Can Tho",
+    "name": "Hung Khanh Tu",
     "source": "OpenTripMap",
     "sourceId": "W667459344",
     "sourceUrl": "https://opentripmap.com/en/card/W667459344",
@@ -2573,13 +2893,15 @@
     "longitude": 105.98533630371094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung Khanh Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668869864",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Hương Sơn",
+    "city": "Can Tho",
+    "name": "Huong Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668869864",
     "sourceUrl": "https://opentripmap.com/en/card/W668869864",
@@ -2589,13 +2911,15 @@
     "longitude": 105.96617126464844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huong Son Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669124973",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa La Hán",
+    "city": "Can Tho",
+    "name": "La Han Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669124973",
     "sourceUrl": "https://opentripmap.com/en/card/W669124973",
@@ -2605,13 +2929,15 @@
     "longitude": 105.98094177246094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "La Han Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668869956",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Vĩnh Hưng",
+    "city": "Can Tho",
+    "name": "Vinh Hung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668869956",
     "sourceUrl": "https://opentripmap.com/en/card/W668869956",
@@ -2621,13 +2947,15 @@
     "longitude": 105.96858215332031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Hung Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668869848",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Vạn Phước",
+    "city": "Can Tho",
+    "name": "Van Phuoc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668869848",
     "sourceUrl": "https://opentripmap.com/en/card/W668869848",
@@ -2637,13 +2965,15 @@
     "longitude": 105.96981048583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Phuoc Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668649096",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Từ Huyền",
+    "city": "Can Tho",
+    "name": "Tu Huyen Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668649096",
     "sourceUrl": "https://opentripmap.com/en/card/W668649096",
@@ -2653,12 +2983,14 @@
     "longitude": 105.96994018554688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tu Huyen Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225364168",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Khleang Temple",
     "source": "OpenTripMap",
     "sourceId": "W225364168",
@@ -2669,13 +3001,15 @@
     "longitude": 105.97673034667969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khleang Temple",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668640550",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Bửu Sơn Tự",
+    "city": "Can Tho",
+    "name": "Buu Son Tu",
     "source": "OpenTripMap",
     "sourceId": "W668640550",
     "sourceUrl": "https://opentripmap.com/en/card/W668640550",
@@ -2685,13 +3019,15 @@
     "longitude": 105.9802017211914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buu Son Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668640542",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phước Nghiêm",
+    "city": "Can Tho",
+    "name": "Phuoc Nghiem Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668640542",
     "sourceUrl": "https://opentripmap.com/en/card/W668640542",
@@ -2701,13 +3037,15 @@
     "longitude": 105.97927856445312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Nghiem Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W668640522",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Lăng Ca",
+    "city": "Can Tho",
+    "name": "Ca Village Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W668640522",
     "sourceUrl": "https://opentripmap.com/en/card/W668640522",
@@ -2717,13 +3055,15 @@
     "longitude": 105.98255920410156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ca Village Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5331784068",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Năng Nhơn",
+    "city": "Can Tho",
+    "name": "Nang Nhon Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5331784068",
     "sourceUrl": "https://opentripmap.com/en/card/N5331784068",
@@ -2733,13 +3073,15 @@
     "longitude": 105.95602416992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nang Nhon Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669329418",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hưng Đinh Tự",
+    "city": "Can Tho",
+    "name": "Hung Dinh Tu",
     "source": "OpenTripMap",
     "sourceId": "W669329418",
     "sourceUrl": "https://opentripmap.com/en/card/W669329418",
@@ -2749,13 +3091,15 @@
     "longitude": 105.82520294189453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung Dinh Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669329015",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Vĩnh Hiệp",
+    "city": "Can Tho",
+    "name": "Vinh Hiep Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669329015",
     "sourceUrl": "https://opentripmap.com/en/card/W669329015",
@@ -2765,13 +3109,15 @@
     "longitude": 105.82662963867188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Hiep Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669325493",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Phước Long",
+    "city": "Can Tho",
+    "name": "Phuoc Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669325493",
     "sourceUrl": "https://opentripmap.com/en/card/W669325493",
@@ -2781,13 +3127,15 @@
     "longitude": 105.82599639892578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Long Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225386191",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Trà Tim mới",
+    "city": "Can Tho",
+    "name": "Tra Tim moi Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W225386191",
     "sourceUrl": "https://opentripmap.com/en/card/W225386191",
@@ -2797,13 +3145,15 @@
     "longitude": 105.95061492919922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Tim moi Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225386196",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Chrui Tum Candal",
+    "city": "Can Tho",
+    "name": "Chrui Tum Candal Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W225386196",
     "sourceUrl": "https://opentripmap.com/en/card/W225386196",
@@ -2813,13 +3163,15 @@
     "longitude": 105.93566131591797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chrui Tum Candal Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225386188",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Wat Chroy Tim Chas Khet Khleang",
+    "city": "Can Tho",
+    "name": "Wat Chroy Tim Chas Khet Khleang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W225386188",
     "sourceUrl": "https://opentripmap.com/en/card/W225386188",
@@ -2829,12 +3181,14 @@
     "longitude": 105.95477294921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Wat Chroy Tim Chas Khet Khleang Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5482813523",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Fruits garden",
     "source": "OpenTripMap",
     "sourceId": "N5482813523",
@@ -2845,12 +3199,14 @@
     "longitude": 105.68849182128906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fruits garden",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N7016393893",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Cocoa plantation",
     "source": "OpenTripMap",
     "sourceId": "N7016393893",
@@ -2861,12 +3217,14 @@
     "longitude": 105.70896911621094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cocoa plantation",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6308020518",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Rice Noodle Manufacture",
     "source": "OpenTripMap",
     "sourceId": "N6308020518",
@@ -2877,13 +3235,15 @@
     "longitude": 105.73975372314453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rice Noodle Manufacture",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W169082726",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Lương Hiệp",
+    "city": "Can Tho",
+    "name": "Luong Hiep Church",
     "source": "OpenTripMap",
     "sourceId": "W169082726",
     "sourceUrl": "https://opentripmap.com/en/card/W169082726",
@@ -2893,13 +3253,15 @@
     "longitude": 105.78968048095703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Luong Hiep Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W671242107",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hội thánh Tin lành Ngã Năm",
+    "city": "Can Tho",
+    "name": "Nga Nam Protestant Church",
     "source": "OpenTripMap",
     "sourceId": "W671242107",
     "sourceUrl": "https://opentripmap.com/en/card/W671242107",
@@ -2909,13 +3271,15 @@
     "longitude": 105.59844970703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nga Nam Protestant Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6285930895",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chợ Nổi Ngã Năm",
+    "city": "Can Tho",
+    "name": "Noi Nga Nam Market",
     "source": "OpenTripMap",
     "sourceId": "N6285930895",
     "sourceUrl": "https://opentripmap.com/en/card/N6285930895",
@@ -2925,13 +3289,15 @@
     "longitude": 105.59720611572266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Noi Nga Nam Market",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W667222090",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Tắc Gồng",
+    "city": "Can Tho",
+    "name": "Tac Gong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W667222090",
     "sourceUrl": "https://opentripmap.com/en/card/W667222090",
@@ -2941,12 +3307,14 @@
     "longitude": 105.94088745117188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tac Gong Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W89608604",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Can Tho Museum",
     "source": "OpenTripMap",
     "sourceId": "W89608604",
@@ -2957,12 +3325,14 @@
     "longitude": 105.78684997558594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Can Tho Museum",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_Q73816",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Roman Catholic Diocese of Can Tho",
     "source": "OpenTripMap",
     "sourceId": "Q73816",
@@ -2973,13 +3343,15 @@
     "longitude": 105.78483581542969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Roman Catholic Diocese of Can Tho",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5253332052",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hội Quán Hưng Thạnh Tự",
+    "city": "Can Tho",
+    "name": "Hoi Quan Hung Thanh Tu",
     "source": "OpenTripMap",
     "sourceId": "N5253332052",
     "sourceUrl": "https://opentripmap.com/en/card/N5253332052",
@@ -2989,12 +3361,14 @@
     "longitude": 105.75025939941406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoi Quan Hung Thanh Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4620101689",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Snake Farm",
     "source": "OpenTripMap",
     "sourceId": "N4620101689",
@@ -3005,13 +3379,15 @@
     "longitude": 105.68297576904297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Snake Farm",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5253343580",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tịnh Thất Pháp Như",
+    "city": "Can Tho",
+    "name": "Tinh That Phap Nhu",
     "source": "OpenTripMap",
     "sourceId": "N5253343580",
     "sourceUrl": "https://opentripmap.com/en/card/N5253343580",
@@ -3021,12 +3397,14 @@
     "longitude": 105.7452163696289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh That Phap Nhu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N7016393892",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Chinese market",
     "source": "OpenTripMap",
     "sourceId": "N7016393892",
@@ -3037,13 +3415,15 @@
     "longitude": 105.75070190429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chinese market",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1797755565",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tu viện Thánh Gia",
+    "city": "Can Tho",
+    "name": "Thanh Gia Monastery",
     "source": "OpenTripMap",
     "sourceId": "N1797755565",
     "sourceUrl": "https://opentripmap.com/en/card/N1797755565",
@@ -3053,13 +3433,15 @@
     "longitude": 105.77200317382812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Gia Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N2341744817",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "nghĩa địa xã Xuân Thắng",
+    "city": "Can Tho",
+    "name": "Xuan Thang Commune Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N2341744817",
     "sourceUrl": "https://opentripmap.com/en/card/N2341744817",
@@ -3069,12 +3451,14 @@
     "longitude": 105.54531860351562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan Thang Commune Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6339114185",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "N6339114185",
@@ -3085,13 +3469,15 @@
     "longitude": 105.5907211303711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cao Dai Temple",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1805719444",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tượng đài Châu Văn Liêm",
+    "city": "Can Tho",
+    "name": "Chau Van Liem Monument",
     "source": "OpenTripMap",
     "sourceId": "N1805719444",
     "sourceUrl": "https://opentripmap.com/en/card/N1805719444",
@@ -3101,13 +3487,15 @@
     "longitude": 105.61942291259766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chau Van Liem Monument",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W168086179",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang Quận Ô Môn",
+    "city": "Can Tho",
+    "name": "O Mon District Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W168086179",
     "sourceUrl": "https://opentripmap.com/en/card/W168086179",
@@ -3117,13 +3505,15 @@
     "longitude": 105.6387710571289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "O Mon District Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6528661009",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Bà",
+    "city": "Can Tho",
+    "name": "Ba Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6528661009",
     "sourceUrl": "https://opentripmap.com/en/card/N6528661009",
@@ -3133,13 +3523,15 @@
     "longitude": 105.60880279541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W168091048",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang liệt sĩ TpCT",
+    "city": "Can Tho",
+    "name": "TpCT Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W168091048",
     "sourceUrl": "https://opentripmap.com/en/card/W168091048",
@@ -3149,12 +3541,14 @@
     "longitude": 105.72020721435547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TpCT Martyrs' Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N951963161",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Fruit garden",
     "source": "OpenTripMap",
     "sourceId": "N951963161",
@@ -3165,13 +3559,15 @@
     "longitude": 105.73238372802734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fruit garden",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5325732474",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thánh thất Trà Nóc",
+    "city": "Can Tho",
+    "name": "Tra Noc Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "N5325732474",
     "sourceUrl": "https://opentripmap.com/en/card/N5325732474",
@@ -3181,13 +3577,15 @@
     "longitude": 105.70293426513672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Noc Cao Dai Temple",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1793941447",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình Trà Nóc",
+    "city": "Can Tho",
+    "name": "Tra Noc Communal House",
     "source": "OpenTripMap",
     "sourceId": "N1793941447",
     "sourceUrl": "https://opentripmap.com/en/card/N1793941447",
@@ -3197,12 +3595,14 @@
     "longitude": 105.71989440917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Noc Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W543258661",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "123456",
     "source": "OpenTripMap",
     "sourceId": "W543258661",
@@ -3213,13 +3613,15 @@
     "longitude": 105.7752685546875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "123456",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1777707115",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "nhà thờ Tham Tướng",
+    "city": "Can Tho",
+    "name": "Tham Tuong Church",
     "source": "OpenTripMap",
     "sourceId": "N1777707115",
     "sourceUrl": "https://opentripmap.com/en/card/N1777707115",
@@ -3229,13 +3631,15 @@
     "longitude": 105.77604675292969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tham Tuong Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W543460304",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Quang Đức",
+    "city": "Can Tho",
+    "name": "Quang Duc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W543460304",
     "sourceUrl": "https://opentripmap.com/en/card/W543460304",
@@ -3245,13 +3649,15 @@
     "longitude": 105.7754898071289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Duc Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1781220945",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Bửu Trì",
+    "city": "Can Tho",
+    "name": "Buu Tri Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1781220945",
     "sourceUrl": "https://opentripmap.com/en/card/N1781220945",
@@ -3261,13 +3667,15 @@
     "longitude": 105.77094268798828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buu Tri Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1781225248",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Cty thủ công mỹ nghệ MEKO",
+    "city": "Can Tho",
+    "name": "Cty thu cong my nghe MEKO",
     "source": "OpenTripMap",
     "sourceId": "N1781225248",
     "sourceUrl": "https://opentripmap.com/en/card/N1781225248",
@@ -3277,13 +3685,15 @@
     "longitude": 105.76701354980469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cty thu cong my nghe MEKO",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5253408677",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nha Tho",
+    "city": "Can Tho",
+    "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "N5253408677",
     "sourceUrl": "https://opentripmap.com/en/card/N5253408677",
@@ -3293,13 +3703,15 @@
     "longitude": 105.76716613769531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5251451629",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Hội Linh",
+    "city": "Can Tho",
+    "name": "Hoi Linh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5251451629",
     "sourceUrl": "https://opentripmap.com/en/card/N5251451629",
@@ -3309,13 +3721,15 @@
     "longitude": 105.76551818847656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoi Linh Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W166553255",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thới Long Cổ Tự",
+    "city": "Can Tho",
+    "name": "Thoi Long Co Tu",
     "source": "OpenTripMap",
     "sourceId": "W166553255",
     "sourceUrl": "https://opentripmap.com/en/card/W166553255",
@@ -3325,13 +3739,15 @@
     "longitude": 105.77749633789062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thoi Long Co Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1805715443",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Chánh Tòa CT",
+    "city": "Can Tho",
+    "name": "Chanh Toa CT Church",
     "source": "OpenTripMap",
     "sourceId": "N1805715443",
     "sourceUrl": "https://opentripmap.com/en/card/N1805715443",
@@ -3341,13 +3757,15 @@
     "longitude": 105.78483581542969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chanh Toa CT Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N2598517887",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Pitu Khôsa Răngsây",
+    "city": "Can Tho",
+    "name": "Pitu Khosa Rangsay",
     "source": "OpenTripMap",
     "sourceId": "N2598517887",
     "sourceUrl": "https://opentripmap.com/en/card/N2598517887",
@@ -3357,13 +3775,15 @@
     "longitude": 105.78230285644531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pitu Khosa Rangsay",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5211590425",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hội Thánh Tinh Lành VN ( chi hội cần thơ)",
+    "city": "Can Tho",
+    "name": "Tinh Lanh VN ( chi hoi can tho) Church",
     "source": "OpenTripMap",
     "sourceId": "N5211590425",
     "sourceUrl": "https://opentripmap.com/en/card/N5211590425",
@@ -3373,13 +3793,15 @@
     "longitude": 105.78217315673828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh Lanh VN ( chi hoi can tho) Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W166433935",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Du Thuyền",
+    "city": "Can Tho",
+    "name": "Du Thuyen",
     "source": "OpenTripMap",
     "sourceId": "W166433935",
     "sourceUrl": "https://opentripmap.com/en/card/W166433935",
@@ -3389,13 +3811,15 @@
     "longitude": 105.78999328613281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Du Thuyen",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N7010796085",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Boats to Caí Rang Floating Market",
+    "city": "Can Tho",
+    "name": "Boats to Cai Rang Floating Market",
     "source": "OpenTripMap",
     "sourceId": "N7010796085",
     "sourceUrl": "https://opentripmap.com/en/card/N7010796085",
@@ -3405,12 +3829,14 @@
     "longitude": 105.78845977783203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Boats to Cai Rang Floating Market",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6711879790",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Marche Ong",
     "source": "OpenTripMap",
     "sourceId": "N6711879790",
@@ -3421,12 +3847,14 @@
     "longitude": 105.78845977783203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Marche Ong",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4258053789",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Floating market pier",
     "source": "OpenTripMap",
     "sourceId": "N4258053789",
@@ -3437,13 +3865,15 @@
     "longitude": 105.78893280029297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Floating market pier",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5177612399",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Dinh Than Tan An",
+    "city": "Can Tho",
+    "name": "Tan An Communal House",
     "source": "OpenTripMap",
     "sourceId": "N5177612399",
     "sourceUrl": "https://opentripmap.com/en/card/N5177612399",
@@ -3453,12 +3883,14 @@
     "longitude": 105.79242706298828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan An Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4465710189",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "pedestrian bridge",
     "source": "OpenTripMap",
     "sourceId": "N4465710189",
@@ -3469,12 +3901,14 @@
     "longitude": 105.7912368774414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "pedestrian bridge",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W166905353",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "XK Club",
     "source": "OpenTripMap",
     "sourceId": "W166905353",
@@ -3485,12 +3919,14 @@
     "longitude": 105.78684997558594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "XK Club",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5177612396",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Tinh That Ngoc Ngon",
     "source": "OpenTripMap",
     "sourceId": "N5177612396",
@@ -3501,13 +3937,15 @@
     "longitude": 105.7863998413086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh That Ngoc Ngon",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4730514522",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Bờ kè sông Hậu",
+    "city": "Can Tho",
+    "name": "Bo ke song Hau",
     "source": "OpenTripMap",
     "sourceId": "N4730514522",
     "sourceUrl": "https://opentripmap.com/en/card/N4730514522",
@@ -3517,12 +3955,14 @@
     "longitude": 105.7910385131836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bo ke song Hau",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5685222121",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "street food at night",
     "source": "OpenTripMap",
     "sourceId": "N5685222121",
@@ -3533,13 +3973,15 @@
     "longitude": 105.78990936279297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "street food at night",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4375003793",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "người tình nhà cổ Bình Thủy",
+    "city": "Can Tho",
+    "name": "nguoi tinh nha co Binh Thuy",
     "source": "OpenTripMap",
     "sourceId": "N4375003793",
     "sourceUrl": "https://opentripmap.com/en/card/N4375003793",
@@ -3549,12 +3991,14 @@
     "longitude": 105.74952697753906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "nguoi tinh nha co Binh Thuy",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1797968016",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Binh Thuy Orchid Garden",
     "source": "OpenTripMap",
     "sourceId": "N1797968016",
@@ -3565,13 +4009,15 @@
     "longitude": 105.7496337890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Thuy Orchid Garden",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W167976230",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình Bình Thủy",
+    "city": "Can Tho",
+    "name": "Binh Thuy Communal House",
     "source": "OpenTripMap",
     "sourceId": "W167976230",
     "sourceUrl": "https://opentripmap.com/en/card/W167976230",
@@ -3581,12 +4027,14 @@
     "longitude": 105.75239562988281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Thuy Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4714420689",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Dat Can tho",
     "source": "OpenTripMap",
     "sourceId": "N4714420689",
@@ -3597,12 +4045,14 @@
     "longitude": 105.74699401855469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dat Can tho",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4299949764",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Nha may X55",
     "source": "OpenTripMap",
     "sourceId": "N4299949764",
@@ -3613,13 +4063,15 @@
     "longitude": 105.7361068725586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha may X55",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5263927351",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Bình Thủy",
+    "city": "Can Tho",
+    "name": "Binh Thuy",
     "source": "OpenTripMap",
     "sourceId": "N5263927351",
     "sourceUrl": "https://opentripmap.com/en/card/N5263927351",
@@ -3629,12 +4081,14 @@
     "longitude": 105.75774383544922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Thuy",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N3918120668",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Bang Lang Bird sanctuary",
     "source": "OpenTripMap",
     "sourceId": "N3918120668",
@@ -3645,13 +4099,15 @@
     "longitude": 105.5052490234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bang Lang Bird sanctuary",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1805726419",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình Thốt Nốt",
+    "city": "Can Tho",
+    "name": "Thot Not Communal House",
     "source": "OpenTripMap",
     "sourceId": "N1805726419",
     "sourceUrl": "https://opentripmap.com/en/card/N1805726419",
@@ -3661,13 +4117,15 @@
     "longitude": 105.5341567993164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thot Not Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6274061387",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Bến Phà Tân Lộc - Bằng Tăng",
+    "city": "Can Tho",
+    "name": "Tan Loc - Bang Tang Ferry Terminal",
     "source": "OpenTripMap",
     "sourceId": "N6274061387",
     "sourceUrl": "https://opentripmap.com/en/card/N6274061387",
@@ -3677,13 +4135,15 @@
     "longitude": 105.61094665527344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Loc - Bang Tang Ferry Terminal",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W169406076",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà Bò Ót",
+    "city": "Can Tho",
+    "name": "Nha Bo Ot",
     "source": "OpenTripMap",
     "sourceId": "W169406076",
     "sourceUrl": "https://opentripmap.com/en/card/W169406076",
@@ -3693,12 +4153,14 @@
     "longitude": 105.50791931152344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha Bo Ot",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5466539124",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Ba Bo Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5466539124",
@@ -3709,13 +4171,15 @@
     "longitude": 105.74622344970703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Bo Bridge",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W543458621",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà hát Tây Đô",
+    "city": "Can Tho",
+    "name": "Tay Do Theater",
     "source": "OpenTripMap",
     "sourceId": "W543458621",
     "sourceUrl": "https://opentripmap.com/en/card/W543458621",
@@ -3725,13 +4189,15 @@
     "longitude": 105.77647399902344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tay Do Theater",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5256962158",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tượng đài Chiến Thắng",
+    "city": "Can Tho",
+    "name": "Victory Monument",
     "source": "OpenTripMap",
     "sourceId": "N5256962158",
     "sourceUrl": "https://opentripmap.com/en/card/N5256962158",
@@ -3741,13 +4207,15 @@
     "longitude": 105.76834869384766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Victory Monument",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5253336022",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thánh Đường Đức Mẹ Hằng Cứu Giúp",
+    "city": "Can Tho",
+    "name": "Duc Me Hang Cuu Giup Church",
     "source": "OpenTripMap",
     "sourceId": "N5253336022",
     "sourceUrl": "https://opentripmap.com/en/card/N5253336022",
@@ -3757,13 +4225,15 @@
     "longitude": 105.74948120117188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Me Hang Cuu Giup Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5253370623",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đại chủng viện Thánh Quý",
+    "city": "Can Tho",
+    "name": "Dai chung vien Thanh Quy",
     "source": "OpenTripMap",
     "sourceId": "N5253370623",
     "sourceUrl": "https://opentripmap.com/en/card/N5253370623",
@@ -3773,13 +4243,15 @@
     "longitude": 105.74751281738281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai chung vien Thanh Quy",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W225195316",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Đức Mẹ",
+    "city": "Can Tho",
+    "name": "Duc Me Church",
     "source": "OpenTripMap",
     "sourceId": "W225195316",
     "sourceUrl": "https://opentripmap.com/en/card/W225195316",
@@ -3789,13 +4261,15 @@
     "longitude": 105.6343765258789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Me Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W166671405",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ An Thạnh",
+    "city": "Can Tho",
+    "name": "An Thanh Church",
     "source": "OpenTripMap",
     "sourceId": "W166671405",
     "sourceUrl": "https://opentripmap.com/en/card/W166671405",
@@ -3805,13 +4279,15 @@
     "longitude": 105.77099609375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Thanh Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5177654983",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà Thờ An Thạnh",
+    "city": "Can Tho",
+    "name": "An Thanh Church",
     "source": "OpenTripMap",
     "sourceId": "N5177654983",
     "sourceUrl": "https://opentripmap.com/en/card/N5177654983",
@@ -3821,13 +4297,15 @@
     "longitude": 105.77095031738281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Thanh Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1797759532",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tu viện chùa Quang Phòng",
+    "city": "Can Tho",
+    "name": "Quang Phong Pagoda Monastery",
     "source": "OpenTripMap",
     "sourceId": "N1797759532",
     "sourceUrl": "https://opentripmap.com/en/card/N1797759532",
@@ -3837,13 +4315,15 @@
     "longitude": 105.77263641357422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Phong Pagoda Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5251466673",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "nhà thờ Rạch Súc A",
+    "city": "Can Tho",
+    "name": "Rach Suc A Church",
     "source": "OpenTripMap",
     "sourceId": "N5251466673",
     "sourceUrl": "https://opentripmap.com/en/card/N5251466673",
@@ -3853,13 +4333,15 @@
     "longitude": 105.74441528320312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rach Suc A Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5245298923",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đền Thờ Hải Thượng Lãng Ông",
+    "city": "Can Tho",
+    "name": "Hai Thuong Lang Ong Temple",
     "source": "OpenTripMap",
     "sourceId": "N5245298923",
     "sourceUrl": "https://opentripmap.com/en/card/N5245298923",
@@ -3869,13 +4351,15 @@
     "longitude": 105.77442932128906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Thuong Lang Ong Temple",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N7285588885",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Pagode khmère de munirangsyaram",
+    "city": "Can Tho",
+    "name": "Pagode khmere de munirangsyaram",
     "source": "OpenTripMap",
     "sourceId": "N7285588885",
     "sourceUrl": "https://opentripmap.com/en/card/N7285588885",
@@ -3885,13 +4369,15 @@
     "longitude": 105.78372955322266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pagode khmere de munirangsyaram",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N3919747837",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chua Muniransay",
+    "city": "Can Tho",
+    "name": "Muniransay Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3919747837",
     "sourceUrl": "https://opentripmap.com/en/card/N3919747837",
@@ -3901,13 +4387,15 @@
     "longitude": 105.78414916992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Muniransay Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W168525852",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tịnh xá Ngọc Minh",
+    "city": "Can Tho",
+    "name": "Ngoc Minh Buddhist Monastery",
     "source": "OpenTripMap",
     "sourceId": "W168525852",
     "sourceUrl": "https://opentripmap.com/en/card/W168525852",
@@ -3917,13 +4405,15 @@
     "longitude": 105.77680969238281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Minh Buddhist Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1778808143",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa phật học",
+    "city": "Can Tho",
+    "name": "Phat hoc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1778808143",
     "sourceUrl": "https://opentripmap.com/en/card/N1778808143",
@@ -3933,13 +4423,15 @@
     "longitude": 105.78419494628906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat hoc Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1780014958",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Thánh Phao LÔ",
+    "city": "Can Tho",
+    "name": "Thanh Phao LO Church",
     "source": "OpenTripMap",
     "sourceId": "N1780014958",
     "sourceUrl": "https://opentripmap.com/en/card/N1780014958",
@@ -3949,13 +4441,15 @@
     "longitude": 105.77710723876953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Phao LO Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1783273398",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ An Hội",
+    "city": "Can Tho",
+    "name": "An Hoi Church",
     "source": "OpenTripMap",
     "sourceId": "N1783273398",
     "sourceUrl": "https://opentripmap.com/en/card/N1783273398",
@@ -3965,13 +4459,15 @@
     "longitude": 105.78620147705078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Hoi Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5177612404",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Dinh Than Thoi Binh - Tan An",
+    "city": "Can Tho",
+    "name": "Thoi Binh - Tan An Communal House",
     "source": "OpenTripMap",
     "sourceId": "N5177612404",
     "sourceUrl": "https://opentripmap.com/en/card/N5177612404",
@@ -3981,13 +4477,15 @@
     "longitude": 105.78355407714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thoi Binh - Tan An Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1793935355",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Nam Nhã",
+    "city": "Can Tho",
+    "name": "Nam Nha Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1793935355",
     "sourceUrl": "https://opentripmap.com/en/card/N1793935355",
@@ -3997,13 +4495,15 @@
     "longitude": 105.75420379638672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam Nha Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W169405994",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Thốt Nốt",
+    "city": "Can Tho",
+    "name": "Thot Not Church",
     "source": "OpenTripMap",
     "sourceId": "W169405994",
     "sourceUrl": "https://opentripmap.com/en/card/W169405994",
@@ -4013,13 +4513,15 @@
     "longitude": 105.53170013427734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thot Not Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1780014959",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Vạn Đức Tự",
+    "city": "Can Tho",
+    "name": "Van Duc Tu",
     "source": "OpenTripMap",
     "sourceId": "N1780014959",
     "sourceUrl": "https://opentripmap.com/en/card/N1780014959",
@@ -4029,13 +4531,15 @@
     "longitude": 105.77600860595703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Duc Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6528682172",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Linh Quang Tự",
+    "city": "Can Tho",
+    "name": "Linh Quang Tu",
     "source": "OpenTripMap",
     "sourceId": "N6528682172",
     "sourceUrl": "https://opentripmap.com/en/card/N6528682172",
@@ -4045,13 +4549,15 @@
     "longitude": 105.59790802001953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Quang Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5253674702",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa",
+    "city": "Can Tho",
+    "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5253674702",
     "sourceUrl": "https://opentripmap.com/en/card/N5253674702",
@@ -4061,13 +4567,15 @@
     "longitude": 105.76995086669922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1777707967",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Bửu Linh",
+    "city": "Can Tho",
+    "name": "Buu Linh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1777707967",
     "sourceUrl": "https://opentripmap.com/en/card/N1777707967",
@@ -4077,13 +4585,15 @@
     "longitude": 105.77423095703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buu Linh Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5211512592",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Giác Linh",
+    "city": "Can Tho",
+    "name": "Giac Linh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5211512592",
     "sourceUrl": "https://opentripmap.com/en/card/N5211512592",
@@ -4093,13 +4603,15 @@
     "longitude": 105.77336120605469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giac Linh Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1814571913",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Thiên Quang",
+    "city": "Can Tho",
+    "name": "Thien Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1814571913",
     "sourceUrl": "https://opentripmap.com/en/card/N1814571913",
@@ -4109,13 +4621,15 @@
     "longitude": 105.77348327636719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Quang Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5257017305",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hiệp Minh",
+    "city": "Can Tho",
+    "name": "Hiep Minh",
     "source": "OpenTripMap",
     "sourceId": "N5257017305",
     "sourceUrl": "https://opentripmap.com/en/card/N5257017305",
@@ -4125,13 +4639,15 @@
     "longitude": 105.77413177490234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hiep Minh",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1924771927",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Ông",
+    "city": "Can Tho",
+    "name": "Ong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1924771927",
     "sourceUrl": "https://opentripmap.com/en/card/N1924771927",
@@ -4141,13 +4657,15 @@
     "longitude": 105.7884521484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5246579679",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ An Hòa",
+    "city": "Can Tho",
+    "name": "An Hoa Church",
     "source": "OpenTripMap",
     "sourceId": "N5246579679",
     "sourceUrl": "https://opentripmap.com/en/card/N5246579679",
@@ -4157,13 +4675,15 @@
     "longitude": 105.75605773925781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Hoa Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W543247134",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Miếu thờ Liệt sỹ",
+    "city": "Can Tho",
+    "name": "Tho Liet sy Shrine",
     "source": "OpenTripMap",
     "sourceId": "W543247134",
     "sourceUrl": "https://opentripmap.com/en/card/W543247134",
@@ -4173,13 +4693,15 @@
     "longitude": 105.77516174316406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tho Liet sy Shrine",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W543460306",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tin Lành An Phú",
+    "city": "Can Tho",
+    "name": "Tin Lanh An Phu",
     "source": "OpenTripMap",
     "sourceId": "W543460306",
     "sourceUrl": "https://opentripmap.com/en/card/W543460306",
@@ -4189,13 +4711,15 @@
     "longitude": 105.77494049072266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tin Lanh An Phu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W542538605",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Giáo sứ An Hội",
+    "city": "Can Tho",
+    "name": "Giao su An Hoi",
     "source": "OpenTripMap",
     "sourceId": "W542538605",
     "sourceUrl": "https://opentripmap.com/en/card/W542538605",
@@ -4205,13 +4729,15 @@
     "longitude": 105.77880096435547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giao su An Hoi",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_R1326051",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Bảo tàng Quân khu 9",
+    "city": "Can Tho",
+    "name": "Khu 9 District Museum",
     "source": "OpenTripMap",
     "sourceId": "R1326051",
     "sourceUrl": "https://opentripmap.com/en/card/R1326051",
@@ -4221,13 +4747,15 @@
     "longitude": 105.78508758544922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu 9 District Museum",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695038354",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình Thần Tân Lộc",
+    "city": "Can Tho",
+    "name": "Tan Loc Communal House",
     "source": "OpenTripMap",
     "sourceId": "W695038354",
     "sourceUrl": "https://opentripmap.com/en/card/W695038354",
@@ -4237,13 +4765,15 @@
     "longitude": 105.60215759277344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Loc Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_R7555123",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà hàng Hoàng tử",
+    "city": "Can Tho",
+    "name": "Nha hang Hoang tu",
     "source": "OpenTripMap",
     "sourceId": "R7555123",
     "sourceUrl": "https://opentripmap.com/en/card/R7555123",
@@ -4253,13 +4783,15 @@
     "longitude": 105.79564666748047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha hang Hoang tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W90080614",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Công viên Tao Đàn",
+    "city": "Can Tho",
+    "name": "Tao Dan Park",
     "source": "OpenTripMap",
     "sourceId": "W90080614",
     "sourceUrl": "https://opentripmap.com/en/card/W90080614",
@@ -4269,12 +4801,14 @@
     "longitude": 105.7869873046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tao Dan Park",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6278214586",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Tarot Museum",
     "source": "OpenTripMap",
     "sourceId": "N6278214586",
@@ -4285,13 +4819,15 @@
     "longitude": 105.78336334228516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tarot Museum",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W90071490",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Bảo tàng Hồ Chí Minh",
+    "city": "Can Tho",
+    "name": "Ho Chi Minh Museum",
     "source": "OpenTripMap",
     "sourceId": "W90071490",
     "sourceUrl": "https://opentripmap.com/en/card/W90071490",
@@ -4301,13 +4837,15 @@
     "longitude": 105.78582763671875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh Museum",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4374993694",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chợ Cần Thơ",
+    "city": "Can Tho",
+    "name": "Can Tho Market",
     "source": "OpenTripMap",
     "sourceId": "N4374993694",
     "sourceUrl": "https://opentripmap.com/en/card/N4374993694",
@@ -4317,13 +4855,15 @@
     "longitude": 105.78791809082031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Can Tho Market",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4374993693",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "khám lớn Cần Thơ",
+    "city": "Can Tho",
+    "name": "kham lon Can Tho",
     "source": "OpenTripMap",
     "sourceId": "N4374993693",
     "sourceUrl": "https://opentripmap.com/en/card/N4374993693",
@@ -4333,12 +4873,14 @@
     "longitude": 105.7883071899414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "kham lon Can Tho",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1781211387",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Phim 3D CARA",
     "source": "OpenTripMap",
     "sourceId": "N1781211387",
@@ -4349,13 +4891,15 @@
     "longitude": 105.7739028930664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phim 3D CARA",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6546373804",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tiệm Ảnh Màu Kỹ Thuật Số Thịnh Phát",
+    "city": "Can Tho",
+    "name": "Tiem Anh Mau Ky Thuat So Thinh Phat",
     "source": "OpenTripMap",
     "sourceId": "N6546373804",
     "sourceUrl": "https://opentripmap.com/en/card/N6546373804",
@@ -4365,13 +4909,15 @@
     "longitude": 105.78302764892578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tiem Anh Mau Ky Thuat So Thinh Phat",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6546373805",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Ảnh màu KTS Huỳnh Lâm",
+    "city": "Can Tho",
+    "name": "Anh mau KTS Huynh Lam",
     "source": "OpenTripMap",
     "sourceId": "N6546373805",
     "sourceUrl": "https://opentripmap.com/en/card/N6546373805",
@@ -4381,12 +4927,14 @@
     "longitude": 105.78266906738281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Anh mau KTS Huynh Lam",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1783263685",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Karaoke New Day",
     "source": "OpenTripMap",
     "sourceId": "N1783263685",
@@ -4397,12 +4945,14 @@
     "longitude": 105.7868423461914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Karaoke New Day",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4349886189",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "D",
     "source": "OpenTripMap",
     "sourceId": "N4349886189",
@@ -4413,13 +4963,15 @@
     "longitude": 105.77090454101562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "D",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1777169255",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "TT mỹ thuật Giáng Ngọc",
+    "city": "Can Tho",
+    "name": "TT my thuat Giang Ngoc",
     "source": "OpenTripMap",
     "sourceId": "N1777169255",
     "sourceUrl": "https://opentripmap.com/en/card/N1777169255",
@@ -4429,13 +4981,15 @@
     "longitude": 105.77603149414062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TT my thuat Giang Ngoc",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4349870297",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Công viên",
+    "city": "Can Tho",
+    "name": "Park",
     "source": "OpenTripMap",
     "sourceId": "N4349870297",
     "sourceUrl": "https://opentripmap.com/en/card/N4349870297",
@@ -4445,12 +4999,14 @@
     "longitude": 105.78022003173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Park",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N951963412",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Ho Chi Minh statue",
     "source": "OpenTripMap",
     "sourceId": "N951963412",
@@ -4461,13 +5017,15 @@
     "longitude": 105.7886962890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh statue",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5253309239",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Trung tâm mục vụ giáo phận Cần Thơ",
+    "city": "Can Tho",
+    "name": "Trung tam muc vu giao phan Can Tho",
     "source": "OpenTripMap",
     "sourceId": "N5253309239",
     "sourceUrl": "https://opentripmap.com/en/card/N5253309239",
@@ -4477,13 +5035,15 @@
     "longitude": 105.75987243652344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trung tam muc vu giao phan Can Tho",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5251451644",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Khu tưởng niệm thủ khoa Bùi Hữu Nghĩa",
+    "city": "Can Tho",
+    "name": "Thu khoa Bui Huu Nghia Memorial Site",
     "source": "OpenTripMap",
     "sourceId": "N5251451644",
     "sourceUrl": "https://opentripmap.com/en/card/N5251451644",
@@ -4493,13 +5053,15 @@
     "longitude": 105.76033020019531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thu khoa Bui Huu Nghia Memorial Site",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5256988878",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Thới long cổ tự",
+    "city": "Can Tho",
+    "name": "Thoi long co tu",
     "source": "OpenTripMap",
     "sourceId": "N5256988878",
     "sourceUrl": "https://opentripmap.com/en/card/N5256988878",
@@ -4509,12 +5071,14 @@
     "longitude": 105.77750396728516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thoi long co tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5177612390",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Tinh That Ngoc Nhu",
     "source": "OpenTripMap",
     "sourceId": "N5177612390",
@@ -4525,13 +5089,15 @@
     "longitude": 105.79078674316406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh That Ngoc Nhu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W684960465",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tịnh xá Ngọc Liên",
+    "city": "Can Tho",
+    "name": "Ngoc Lien Buddhist Monastery",
     "source": "OpenTripMap",
     "sourceId": "W684960465",
     "sourceUrl": "https://opentripmap.com/en/card/W684960465",
@@ -4541,13 +5107,15 @@
     "longitude": 105.78175354003906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Lien Buddhist Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695035690",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hảo Hòa Tự",
+    "city": "Can Tho",
+    "name": "Hao Hoa Tu",
     "source": "OpenTripMap",
     "sourceId": "W695035690",
     "sourceUrl": "https://opentripmap.com/en/card/W695035690",
@@ -4557,13 +5125,15 @@
     "longitude": 105.55894470214844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hao Hoa Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1777889652",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Quan Âm",
+    "city": "Can Tho",
+    "name": "Am District Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1777889652",
     "sourceUrl": "https://opentripmap.com/en/card/N1777889652",
@@ -4573,13 +5143,15 @@
     "longitude": 105.77889251708984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Am District Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695039566",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà Thờ Xã Trường Thành",
+    "city": "Can Tho",
+    "name": "Truong Thanh Commune Church",
     "source": "OpenTripMap",
     "sourceId": "W695039566",
     "sourceUrl": "https://opentripmap.com/en/card/W695039566",
@@ -4589,13 +5161,15 @@
     "longitude": 105.60520935058594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truong Thanh Commune Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695038355",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Linh Sơn Cổ Miếu",
+    "city": "Can Tho",
+    "name": "Linh Son Co Mieu",
     "source": "OpenTripMap",
     "sourceId": "W695038355",
     "sourceUrl": "https://opentripmap.com/en/card/W695038355",
@@ -4605,13 +5179,15 @@
     "longitude": 105.602783203125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Son Co Mieu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695039563",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Se Ray Vong Sa",
+    "city": "Can Tho",
+    "name": "Se Ray Vong Sa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W695039563",
     "sourceUrl": "https://opentripmap.com/en/card/W695039563",
@@ -4621,13 +5197,15 @@
     "longitude": 105.61296081542969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Se Ray Vong Sa Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695039564",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Se Ray Vong Sa",
+    "city": "Can Tho",
+    "name": "Se Ray Vong Sa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W695039564",
     "sourceUrl": "https://opentripmap.com/en/card/W695039564",
@@ -4637,13 +5215,15 @@
     "longitude": 105.61296844482422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Se Ray Vong Sa Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695039561",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Linh Quang Tự",
+    "city": "Can Tho",
+    "name": "Linh Quang Tu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W695039561",
     "sourceUrl": "https://opentripmap.com/en/card/W695039561",
@@ -4653,13 +5233,15 @@
     "longitude": 105.59398651123047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Quang Tu Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695039562",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Linh Quang Tự",
+    "city": "Can Tho",
+    "name": "Linh Quang Tu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W695039562",
     "sourceUrl": "https://opentripmap.com/en/card/W695039562",
@@ -4669,12 +5251,14 @@
     "longitude": 105.59417724609375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Quang Tu Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695038356",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "O-Mon Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "W695038356",
@@ -4685,13 +5269,15 @@
     "longitude": 105.62749481201172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "O-Mon Cao Dai Temple",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W832034149",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "An Hoà Tự",
+    "city": "Can Tho",
+    "name": "An Hoa Tu",
     "source": "OpenTripMap",
     "sourceId": "W832034149",
     "sourceUrl": "https://opentripmap.com/en/card/W832034149",
@@ -4701,13 +5287,15 @@
     "longitude": 105.6443099975586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Hoa Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695035692",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Long Sơn Cổ Tự",
+    "city": "Can Tho",
+    "name": "Long Son Co Tu",
     "source": "OpenTripMap",
     "sourceId": "W695035692",
     "sourceUrl": "https://opentripmap.com/en/card/W695035692",
@@ -4717,13 +5305,15 @@
     "longitude": 105.59557342529297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Son Co Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W695035691",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Giác Thuyền",
+    "city": "Can Tho",
+    "name": "Giac Thuyen Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W695035691",
     "sourceUrl": "https://opentripmap.com/en/card/W695035691",
@@ -4733,13 +5323,15 @@
     "longitude": 105.58537292480469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giac Thuyen Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1778805240",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Bảo An",
+    "city": "Can Tho",
+    "name": "Bao An Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1778805240",
     "sourceUrl": "https://opentripmap.com/en/card/N1778805240",
@@ -4749,13 +5341,15 @@
     "longitude": 105.78596496582031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bao An Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1778804463",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Bửu An",
+    "city": "Can Tho",
+    "name": "Buu An Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1778804463",
     "sourceUrl": "https://opentripmap.com/en/card/N1778804463",
@@ -4765,13 +5359,15 @@
     "longitude": 105.78544616699219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buu An Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1778803114",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Miên",
+    "city": "Can Tho",
+    "name": "Mien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1778803114",
     "sourceUrl": "https://opentripmap.com/en/card/N1778803114",
@@ -4781,13 +5377,15 @@
     "longitude": 105.78409576416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mien Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1778803108",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "chùa Hưng Định",
+    "city": "Can Tho",
+    "name": "Hung Dinh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1778803108",
     "sourceUrl": "https://opentripmap.com/en/card/N1778803108",
@@ -4797,13 +5395,15 @@
     "longitude": 105.7842025756836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung Dinh Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N1796911585",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình Thới Bình - Tân An",
+    "city": "Can Tho",
+    "name": "Thoi Binh - Tan An Communal House",
     "source": "OpenTripMap",
     "sourceId": "N1796911585",
     "sourceUrl": "https://opentripmap.com/en/card/N1796911585",
@@ -4813,13 +5413,15 @@
     "longitude": 105.78378295898438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thoi Binh - Tan An Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5251632999",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Lotte Cinema Ninh Kiều",
+    "city": "Can Tho",
+    "name": "Lotte Cinema Ninh Kieu",
     "source": "OpenTripMap",
     "sourceId": "N5251632999",
     "sourceUrl": "https://opentripmap.com/en/card/N5251632999",
@@ -4829,12 +5431,14 @@
     "longitude": 105.76690673828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lotte Cinema Ninh Kieu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4644080489",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Commercial Snake Farm. The animals get grown and killed. Skin and meat are sold.",
     "source": "OpenTripMap",
     "sourceId": "N4644080489",
@@ -4845,13 +5449,15 @@
     "longitude": 105.68289947509766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Commercial Snake Farm. The animals get grown and killed. Skin and meat are sold.",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N4349885792",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chợ đêm Cần Thơ",
+    "city": "Can Tho",
+    "name": "Dem Can Tho Market",
     "source": "OpenTripMap",
     "sourceId": "N4349885792",
     "sourceUrl": "https://opentripmap.com/en/card/N4349885792",
@@ -4861,12 +5467,14 @@
     "longitude": 105.78890228271484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dem Can Tho Market",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N5252234373",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Phat Hoc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5252234373",
@@ -4877,12 +5485,14 @@
     "longitude": 105.78421783447266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat Hoc Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_Q10748406",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Mahatup Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748406",
@@ -4893,12 +5503,14 @@
     "longitude": 106.14937591552734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mahatup Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362124",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Shrine to Neak Ta",
     "source": "OpenTripMap",
     "sourceId": "W681362124",
@@ -4909,12 +5521,14 @@
     "longitude": 106.01307678222656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Shrine to Neak Ta",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362195",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Srei Krosang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W681362195",
@@ -4925,13 +5539,15 @@
     "longitude": 106.0002670288086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Srei Krosang Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682073319",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Tầng Du",
+    "city": "Can Tho",
+    "name": "Tang Du Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W682073319",
     "sourceUrl": "https://opentripmap.com/en/card/W682073319",
@@ -4941,12 +5557,14 @@
     "longitude": 106.08091735839844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tang Du Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682073231",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Ta Sek Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W682073231",
@@ -4957,13 +5575,15 @@
     "longitude": 106.11686706542969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta Sek Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W689325027",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang Liệt sĩ Trà Mơn",
+    "city": "Can Tho",
+    "name": "Tra Mon Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W689325027",
     "sourceUrl": "https://opentripmap.com/en/card/W689325027",
@@ -4973,13 +5593,15 @@
     "longitude": 106.11137390136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Mon Martyrs' Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W689325061",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Prếk Chák",
+    "city": "Can Tho",
+    "name": "Prek Chak Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W689325061",
     "sourceUrl": "https://opentripmap.com/en/card/W689325061",
@@ -4989,13 +5611,15 @@
     "longitude": 106.12322998046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Prek Chak Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669312886",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình thần Nam Chánh",
+    "city": "Can Tho",
+    "name": "Nam Chanh Communal House",
     "source": "OpenTripMap",
     "sourceId": "W669312886",
     "sourceUrl": "https://opentripmap.com/en/card/W669312886",
@@ -5005,12 +5629,14 @@
     "longitude": 106.15043640136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam Chanh Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669312869",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Hoi Phuoc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669312869",
@@ -5021,12 +5647,14 @@
     "longitude": 106.15225982666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoi Phuoc Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W688635193",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Bai Gia Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "W688635193",
@@ -5037,13 +5665,15 @@
     "longitude": 106.19843292236328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bai Gia Catholic Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682095595",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình thần Khánh Hòa",
+    "city": "Can Tho",
+    "name": "Khanh Hoa Communal House",
     "source": "OpenTripMap",
     "sourceId": "W682095595",
     "sourceUrl": "https://opentripmap.com/en/card/W682095595",
@@ -5053,13 +5683,15 @@
     "longitude": 106.0134506225586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khanh Hoa Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N6387581401",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Miếu bà Chúa Xứ",
+    "city": "Can Tho",
+    "name": "Ba Chua Xu Shrine",
     "source": "OpenTripMap",
     "sourceId": "N6387581401",
     "sourceUrl": "https://opentripmap.com/en/card/N6387581401",
@@ -5069,13 +5701,15 @@
     "longitude": 106.01383209228516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Chua Xu Shrine",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362178",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tịnh xá Ngọc Định",
+    "city": "Can Tho",
+    "name": "Ngoc Dinh Buddhist Monastery",
     "source": "OpenTripMap",
     "sourceId": "W681362178",
     "sourceUrl": "https://opentripmap.com/en/card/W681362178",
@@ -5085,12 +5719,14 @@
     "longitude": 106.0058822631836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Dinh Buddhist Monastery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W688635181",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "St Michael’s Church",
     "source": "OpenTripMap",
     "sourceId": "W688635181",
@@ -5101,13 +5737,15 @@
     "longitude": 106.19903564453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "St Michael’s Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669312882",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chánh điện",
+    "city": "Can Tho",
+    "name": "Chanh dien",
     "source": "OpenTripMap",
     "sourceId": "W669312882",
     "sourceUrl": "https://opentripmap.com/en/card/W669312882",
@@ -5117,13 +5755,15 @@
     "longitude": 106.15372467041016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chanh dien",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669312879",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Kompong Pro Tel",
+    "city": "Can Tho",
+    "name": "Kompong Pro Tel Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669312879",
     "sourceUrl": "https://opentripmap.com/en/card/W669312879",
@@ -5133,12 +5773,14 @@
     "longitude": 106.15327453613281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kompong Pro Tel Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362148",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Sala Pothi Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W681362148",
@@ -5149,13 +5791,15 @@
     "longitude": 106.03146362304688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sala Pothi Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682076325",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Soài Côn",
+    "city": "Can Tho",
+    "name": "Soai Con Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W682076325",
     "sourceUrl": "https://opentripmap.com/en/card/W682076325",
@@ -5165,12 +5809,14 @@
     "longitude": 106.003662109375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Soai Con Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W682076314",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Chhata Won Tangyou Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W682076314",
@@ -5181,13 +5827,15 @@
     "longitude": 106.04956817626953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chhata Won Tangyou Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681860860",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Ta Đơk វត្តធម្មជោតិ",
+    "city": "Can Tho",
+    "name": "Ta Dok Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W681860860",
     "sourceUrl": "https://opentripmap.com/en/card/W681860860",
@@ -5197,13 +5845,15 @@
     "longitude": 106.07494354248047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta Dok Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W689325031",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Sê Rây Ta Mơn",
+    "city": "Can Tho",
+    "name": "Se Ray Ta Mon Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W689325031",
     "sourceUrl": "https://opentripmap.com/en/card/W689325031",
@@ -5213,13 +5863,15 @@
     "longitude": 106.10612487792969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Se Ray Ta Mon Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W681362121",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Tháp Chroy Rum Chếk",
+    "city": "Can Tho",
+    "name": "Chroy Rum Chek Tower",
     "source": "OpenTripMap",
     "sourceId": "W681362121",
     "sourceUrl": "https://opentripmap.com/en/card/W681362121",
@@ -5229,13 +5881,15 @@
     "longitude": 106.01807403564453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chroy Rum Chek Tower",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669691726",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Serey Pôthi Đơm Pô វត្តដើមពោធិ",
+    "city": "Can Tho",
+    "name": "Serey Pothi Dom Po Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669691726",
     "sourceUrl": "https://opentripmap.com/en/card/W669691726",
@@ -5245,13 +5899,15 @@
     "longitude": 106.16241455078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Serey Pothi Dom Po Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669691791",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Ngan Rô",
+    "city": "Can Tho",
+    "name": "Ngan Ro Church",
     "source": "OpenTripMap",
     "sourceId": "W669691791",
     "sourceUrl": "https://opentripmap.com/en/card/W669691791",
@@ -5261,13 +5917,15 @@
     "longitude": 106.16958618164062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngan Ro Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669691744",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Hưng Ân Tự",
+    "city": "Can Tho",
+    "name": "Hung An Tu",
     "source": "OpenTripMap",
     "sourceId": "W669691744",
     "sourceUrl": "https://opentripmap.com/en/card/W669691744",
@@ -5277,13 +5935,15 @@
     "longitude": 106.16323852539062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung An Tu",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669124826",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nghĩa trang Giáo xứ Tân Thạnh",
+    "city": "Can Tho",
+    "name": "Tan Thanh Parish Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W669124826",
     "sourceUrl": "https://opentripmap.com/en/card/W669124826",
@@ -5293,13 +5953,15 @@
     "longitude": 106.04593658447266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Thanh Parish Cemetery",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669124829",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Tân Thạnh",
+    "city": "Can Tho",
+    "name": "Tan Thanh Church",
     "source": "OpenTripMap",
     "sourceId": "W669124829",
     "sourceUrl": "https://opentripmap.com/en/card/W669124829",
@@ -5309,13 +5971,15 @@
     "longitude": 106.0467758178711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Thanh Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N7896794885",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chua Sangke",
+    "city": "Can Tho",
+    "name": "Sangke Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7896794885",
     "sourceUrl": "https://opentripmap.com/en/card/N7896794885",
@@ -5325,12 +5989,14 @@
     "longitude": 106.00846099853516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sangke Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_N7896019885",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Hau or Bassac River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7896019885",
@@ -5341,13 +6007,15 @@
     "longitude": 106.07872009277344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hau or Bassac River Viewpoint",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669499358",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Lăng Ông Nam Hải",
+    "city": "Can Tho",
+    "name": "Ong Nam Hai Tomb",
     "source": "OpenTripMap",
     "sourceId": "W669499358",
     "sourceUrl": "https://opentripmap.com/en/card/W669499358",
@@ -5357,13 +6025,15 @@
     "longitude": 106.20136260986328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Nam Hai Tomb",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669691914",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Đong Kđoong វត្តដងក្តោង",
+    "city": "Can Tho",
+    "name": "Dong Kdoong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669691914",
     "sourceUrl": "https://opentripmap.com/en/card/W669691914",
@@ -5373,13 +6043,15 @@
     "longitude": 106.19625854492188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Kdoong Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669691694",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Đình thần",
+    "city": "Can Tho",
+    "name": "Communal House",
     "source": "OpenTripMap",
     "sourceId": "W669691694",
     "sourceUrl": "https://opentripmap.com/en/card/W669691694",
@@ -5389,13 +6061,15 @@
     "longitude": 106.16868591308594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Communal House",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W872194574",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Cồn Tròn",
+    "city": "Can Tho",
+    "name": "Con Tron Church",
     "source": "OpenTripMap",
     "sourceId": "W872194574",
     "sourceUrl": "https://opentripmap.com/en/card/W872194574",
@@ -5405,13 +6079,15 @@
     "longitude": 106.20838165283203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Con Tron Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W872194573",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Thánh Tâm",
+    "city": "Can Tho",
+    "name": "Thanh Tam Church",
     "source": "OpenTripMap",
     "sourceId": "W872194573",
     "sourceUrl": "https://opentripmap.com/en/card/W872194573",
@@ -5421,13 +6097,15 @@
     "longitude": 106.07376098632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Tam Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W872194572",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Cồn Phước",
+    "city": "Can Tho",
+    "name": "Con Phuoc Church",
     "source": "OpenTripMap",
     "sourceId": "W872194572",
     "sourceUrl": "https://opentripmap.com/en/card/W872194572",
@@ -5437,13 +6115,15 @@
     "longitude": 106.03507232666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Con Phuoc Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W872194575",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Nhà thờ Rạch Tráng",
+    "city": "Can Tho",
+    "name": "Rach Trang Church",
     "source": "OpenTripMap",
     "sourceId": "W872194575",
     "sourceUrl": "https://opentripmap.com/en/card/W872194575",
@@ -5453,13 +6133,15 @@
     "longitude": 106.24788665771484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rach Trang Church",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W689466124",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Chắtusmukhănaram Peam Buône Kôn Kaek",
+    "city": "Can Tho",
+    "name": "Chatusmukhanaram Peam Buone Kon Kaek Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W689466124",
     "sourceUrl": "https://opentripmap.com/en/card/W689466124",
@@ -5469,12 +6151,14 @@
     "longitude": 106.13297271728516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chatusmukhanaram Peam Buone Kon Kaek Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669124935",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
+    "city": "Can Tho",
     "name": "Pem Buol Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669124935",
@@ -5485,13 +6169,15 @@
     "longitude": 106.02616119384766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pem Buol Pagoda",
+    "cityEn": "Can Tho"
   },
   {
     "id": "OTM_VN_92_W669124923",
     "destinationId": "VN_92",
-    "city": "Cần Thơ",
-    "name": "Chùa Quan Âm Linh Ứng",
+    "city": "Can Tho",
+    "name": "Am Linh Ung District Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W669124923",
     "sourceUrl": "https://opentripmap.com/en/card/W669124923",
@@ -5501,6 +6187,8 @@
     "longitude": 106.02040100097656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Am Linh Ung District Pagoda",
+    "cityEn": "Can Tho"
   }
 ]

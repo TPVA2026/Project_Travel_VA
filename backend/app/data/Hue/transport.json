@@ -17,9 +17,7 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_01",
-    "fromEn": "Hanoi",
-    "toEn": "Hue"
+    "fromDestinationId": "VN_01"
   },
   {
     "from": "Ha Noi",
@@ -39,9 +37,7 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_01",
-    "fromEn": "Hanoi",
-    "toEn": "Hue"
+    "fromDestinationId": "VN_01"
   },
   {
     "from": "Ha Noi",
@@ -61,9 +57,7 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_01",
-    "fromEn": "Hanoi",
-    "toEn": "Hue"
+    "fromDestinationId": "VN_01"
   },
   {
     "from": "Ho Chi Minh City",
@@ -83,9 +77,7 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "HCM",
-    "fromEn": "Ho Chi Minh City",
-    "toEn": "Hue"
+    "fromDestinationId": "HCM"
   },
   {
     "from": "Ho Chi Minh City",
@@ -105,9 +97,7 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "HCM",
-    "fromEn": "Ho Chi Minh City",
-    "toEn": "Hue"
+    "fromDestinationId": "HCM"
   },
   {
     "from": "Ho Chi Minh City",
@@ -127,9 +117,7 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "HCM",
-    "fromEn": "Ho Chi Minh City",
-    "toEn": "Hue"
+    "fromDestinationId": "HCM"
   },
   {
     "from": "Da Nang",
@@ -149,9 +137,7 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_48",
-    "fromEn": "Da Nang",
-    "toEn": "Hue"
+    "fromDestinationId": "VN_48"
   },
   {
     "from": "Da Nang",
@@ -171,9 +157,7 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_48",
-    "fromEn": "Da Nang",
-    "toEn": "Hue"
+    "fromDestinationId": "VN_48"
   },
   {
     "from": "Nha Trang",
@@ -193,8 +177,6 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "NT",
-    "fromEn": "Nha Trang",
-    "toEn": "Hue"
+    "fromDestinationId": "NT"
   }
 ]

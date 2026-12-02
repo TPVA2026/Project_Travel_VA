@@ -2,7 +2,7 @@
   {
     "id": "OTM_VN_04_N4970242427",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "DONT BIKE THIS ROAD",
     "source": "OpenTripMap",
     "sourceId": "N4970242427",
@@ -13,12 +13,14 @@
     "longitude": 105.7239761352539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "DONT BIKE THIS ROAD",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5380071429",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5380071429",
@@ -29,12 +31,14 @@
     "longitude": 105.72852325439453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Valley Viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5380071723",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5380071723",
@@ -45,12 +49,14 @@
     "longitude": 105.71361541748047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "River Viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5564044423",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Rough road but absolutely amazing",
     "source": "OpenTripMap",
     "sourceId": "N5564044423",
@@ -61,12 +67,14 @@
     "longitude": 105.72441864013672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rough road but absolutely amazing",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5300765322",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "DONT TAKE THIS PATH DOWN",
     "source": "OpenTripMap",
     "sourceId": "N5300765322",
@@ -77,12 +85,14 @@
     "longitude": 105.85192108154297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "DONT TAKE THIS PATH DOWN",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5380071722",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Mountain Viewpoint - 985m.",
     "source": "OpenTripMap",
     "sourceId": "N5380071722",
@@ -93,12 +103,14 @@
     "longitude": 105.85643768310547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint - 985m.",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5380071427",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Tinh Tuc Hanging Valley Viewpoint - 892m.",
     "source": "OpenTripMap",
     "sourceId": "N5380071427",
@@ -109,12 +121,14 @@
     "longitude": 105.90682983398438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh Tuc Hanging Valley Viewpoint - 892m.",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5382506831",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Amazing Mountain and Valley Road",
     "source": "OpenTripMap",
     "sourceId": "N5382506831",
@@ -125,12 +139,14 @@
     "longitude": 105.80121612548828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Amazing Mountain and Valley Road",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N6400475685",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Valley viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N6400475685",
@@ -141,12 +157,14 @@
     "longitude": 105.91289520263672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Valley viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5380071428",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Tinh Tuc Tin Mine",
     "source": "OpenTripMap",
     "sourceId": "N5380071428",
@@ -157,12 +175,14 @@
     "longitude": 105.87660217285156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh Tuc Tin Mine",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5382507225",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5382507225",
@@ -173,12 +193,14 @@
     "longitude": 105.54135131835938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lake Viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5382543121",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Dam",
     "source": "OpenTripMap",
     "sourceId": "N5382543121",
@@ -189,12 +211,14 @@
     "longitude": 105.5483627319336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dam",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5382522822",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Dam",
     "source": "OpenTripMap",
     "sourceId": "N5382522822",
@@ -205,12 +229,14 @@
     "longitude": 105.5204849243164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dam",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5526945821",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "cute town",
     "source": "OpenTripMap",
     "sourceId": "N5526945821",
@@ -221,12 +247,14 @@
     "longitude": 105.80247497558594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "cute town",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N8462793317",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Mountain pass with great views",
     "source": "OpenTripMap",
     "sourceId": "N8462793317",
@@ -237,12 +265,14 @@
     "longitude": 105.78118133544922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain pass with great views",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5382506833",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Bamboo Suspension Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5382506833",
@@ -253,12 +283,14 @@
     "longitude": 105.6059341430664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bamboo Suspension Bridge",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5382506834",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Stunning Valley River Road",
     "source": "OpenTripMap",
     "sourceId": "N5382506834",
@@ -269,12 +301,14 @@
     "longitude": 105.62102508544922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Stunning Valley River Road",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5382506832",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Mountain Rice Fields Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5382506832",
@@ -285,12 +319,14 @@
     "longitude": 105.65449523925781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Rice Fields Viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5526946021",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "beautiful road",
     "source": "OpenTripMap",
     "sourceId": "N5526946021",
@@ -301,12 +337,14 @@
     "longitude": 105.7208251953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "beautiful road",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5384961621",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Good and nice road to the south",
     "source": "OpenTripMap",
     "sourceId": "N5384961621",
@@ -317,12 +355,14 @@
     "longitude": 105.90550231933594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Good and nice road to the south",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4331929389",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Ho Chi Minh (Cao Bang)",
     "source": "OpenTripMap",
     "sourceId": "N4331929389",
@@ -333,12 +373,14 @@
     "longitude": 105.8798828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh (Cao Bang)",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5380071425",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Dragon-Back Panorama Viewpoint - 638m.",
     "source": "OpenTripMap",
     "sourceId": "N5380071425",
@@ -349,12 +391,14 @@
     "longitude": 105.93241882324219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dragon-Back Panorama Viewpoint - 638m.",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5382506830",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Amazing Mountain and Valley Road",
     "source": "OpenTripMap",
     "sourceId": "N5382506830",
@@ -365,12 +409,14 @@
     "longitude": 105.70500946044922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Amazing Mountain and Valley Road",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4765892324",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Volleyball field",
     "source": "OpenTripMap",
     "sourceId": "N4765892324",
@@ -381,12 +427,14 @@
     "longitude": 105.67972564697266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Volleyball field",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5380395923",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Central Market",
     "source": "OpenTripMap",
     "sourceId": "N5380395923",
@@ -397,12 +445,14 @@
     "longitude": 105.68074035644531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Central Market",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5419682922",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "There is no bridge here but you can use simple ferry",
     "source": "OpenTripMap",
     "sourceId": "N5419682922",
@@ -413,13 +463,15 @@
     "longitude": 105.51534271240234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "There is no bridge here but you can use simple ferry",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4686736092",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
-    "name": "Tượng đài chiến thắng Đông Khê",
+    "city": "Cao Bang",
+    "name": "Dong Khe Victory Monument",
     "source": "OpenTripMap",
     "sourceId": "N4686736092",
     "sourceUrl": "https://opentripmap.com/en/card/N4686736092",
@@ -429,12 +481,14 @@
     "longitude": 106.43293762207031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Khe Victory Monument",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N6105665285",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "DO NOT BIKE THIS ROAD",
     "source": "OpenTripMap",
     "sourceId": "N6105665285",
@@ -445,13 +499,15 @@
     "longitude": 106.03033447265625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "DO NOT BIKE THIS ROAD",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N1490415071",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
-    "name": "Kim Đồng Memorial",
+    "city": "Cao Bang",
+    "name": "Kim Dong Memorial",
     "source": "OpenTripMap",
     "sourceId": "N1490415071",
     "sourceUrl": "https://opentripmap.com/en/card/N1490415071",
@@ -461,12 +517,14 @@
     "longitude": 106.04690551757812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Dong Memorial",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5418467363",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Ho Chi Minh 0km monument",
     "source": "OpenTripMap",
     "sourceId": "N5418467363",
@@ -477,13 +535,15 @@
     "longitude": 106.0479965209961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh 0km monument",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N1490422835",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
-    "name": "Hăng Cốc Bó",
+    "city": "Cao Bang",
+    "name": "Hang Coc Bo",
     "source": "OpenTripMap",
     "sourceId": "N1490422835",
     "sourceUrl": "https://opentripmap.com/en/card/N1490422835",
@@ -493,12 +553,14 @@
     "longitude": 106.0502700805664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hang Coc Bo",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4529821554",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Ho Chi Minh Statue",
     "source": "OpenTripMap",
     "sourceId": "N4529821554",
@@ -509,12 +571,14 @@
     "longitude": 106.25877380371094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh Statue",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4774587326",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Volleyball fields",
     "source": "OpenTripMap",
     "sourceId": "N4774587326",
@@ -525,12 +589,14 @@
     "longitude": 106.25882720947266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Volleyball fields",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5377612024",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Small Local Produce Market",
     "source": "OpenTripMap",
     "sourceId": "N5377612024",
@@ -541,12 +607,14 @@
     "longitude": 106.2689437866211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Small Local Produce Market",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5374862823",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Local Goods Market",
     "source": "OpenTripMap",
     "sourceId": "N5374862823",
@@ -557,12 +625,14 @@
     "longitude": 106.26007843017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Local Goods Market",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5374862922",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Grocery Street Stalls",
     "source": "OpenTripMap",
     "sourceId": "N5374862922",
@@ -573,12 +643,14 @@
     "longitude": 106.2608871459961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Grocery Street Stalls",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5374449525",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5374449525",
@@ -589,12 +661,14 @@
     "longitude": 106.35337829589844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Valley Viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N7148088385",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Ho Tang Hen Lake",
     "source": "OpenTripMap",
     "sourceId": "N7148088385",
@@ -605,12 +679,14 @@
     "longitude": 106.29705810546875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Tang Hen Lake",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5374882821",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Local Produce Market",
     "source": "OpenTripMap",
     "sourceId": "N5374882821",
@@ -621,12 +697,14 @@
     "longitude": 106.26129913330078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Local Produce Market",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5374449622",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Stunning Mountain Road",
     "source": "OpenTripMap",
     "sourceId": "N5374449622",
@@ -637,12 +715,14 @@
     "longitude": 106.37570190429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Stunning Mountain Road",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5482444321",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Stone Arch",
     "source": "OpenTripMap",
     "sourceId": "N5482444321",
@@ -653,12 +733,14 @@
     "longitude": 106.30970001220703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Stone Arch",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N6965839885",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Angel Eye Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N6965839885",
@@ -669,12 +751,14 @@
     "longitude": 106.31841278076172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Angel Eye Viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N6966392385",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "ENTRY HERE TO ANGEL EYE ATTRACTION",
     "source": "OpenTripMap",
     "sourceId": "N6966392385",
@@ -685,13 +769,15 @@
     "longitude": 106.32807159423828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "ENTRY HERE TO ANGEL EYE ATTRACTION",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N1490413978",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
-    "name": "Bảo tằng Pắc Bó",
+    "city": "Cao Bang",
+    "name": "Bao tang Pac Bo",
     "source": "OpenTripMap",
     "sourceId": "N1490413978",
     "sourceUrl": "https://opentripmap.com/en/card/N1490413978",
@@ -701,13 +787,15 @@
     "longitude": 106.05097961425781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bao tang Pac Bo",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4773105432",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
-    "name": "Open air theatre - Rạp hát ngoài trời",
+    "city": "Cao Bang",
+    "name": "Open air theatre - Rap hat ngoai troi",
     "source": "OpenTripMap",
     "sourceId": "N4773105432",
     "sourceUrl": "https://opentripmap.com/en/card/N4773105432",
@@ -717,13 +805,15 @@
     "longitude": 106.25933837890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Open air theatre - Rap hat ngoai troi",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4774999430",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
-    "name": "Rạp chiếu phim trung tâm",
+    "city": "Cao Bang",
+    "name": "Trung tam Cinema",
     "source": "OpenTripMap",
     "sourceId": "N4774999430",
     "sourceUrl": "https://opentripmap.com/en/card/N4774999430",
@@ -733,12 +823,14 @@
     "longitude": 106.25403594970703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trung tam Cinema",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5377973428",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Fountain",
     "source": "OpenTripMap",
     "sourceId": "N5377973428",
@@ -749,12 +841,14 @@
     "longitude": 106.25871276855469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fountain",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5380071423",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Mountain Viewpoint - 390m.",
     "source": "OpenTripMap",
     "sourceId": "N5380071423",
@@ -765,12 +859,14 @@
     "longitude": 106.11740112304688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint - 390m.",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5380071424",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Mountain Rice Fields Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5380071424",
@@ -781,13 +877,15 @@
     "longitude": 106.04920196533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Rice Fields Viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5550348721",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
-    "name": "Möglichkeit für eine Base zum Erkunden",
+    "city": "Cao Bang",
+    "name": "Moglichkeit fur eine Base zum Erkunden",
     "source": "OpenTripMap",
     "sourceId": "N5550348721",
     "sourceUrl": "https://opentripmap.com/en/card/N5550348721",
@@ -797,12 +895,14 @@
     "longitude": 106.47750854492188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Moglichkeit fur eine Base zum Erkunden",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N8062097885",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Amazing historical pool",
     "source": "OpenTripMap",
     "sourceId": "N8062097885",
@@ -813,12 +913,14 @@
     "longitude": 106.2979965209961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Amazing historical pool",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5294753424",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Thang Hen lake",
     "source": "OpenTripMap",
     "sourceId": "N5294753424",
@@ -829,12 +931,14 @@
     "longitude": 106.29734802246094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thang Hen lake",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N6503646386",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "beautiful lake",
     "source": "OpenTripMap",
     "sourceId": "N6503646386",
@@ -845,12 +949,14 @@
     "longitude": 106.32372283935547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "beautiful lake",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4382782592",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Expansions Bridge",
     "source": "OpenTripMap",
     "sourceId": "N4382782592",
@@ -861,12 +967,14 @@
     "longitude": 106.56926727294922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Expansions Bridge",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4759574761",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Detian Falls",
     "source": "OpenTripMap",
     "sourceId": "N4759574761",
@@ -877,12 +985,14 @@
     "longitude": 106.72296905517578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Detian Falls",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N7712684163",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Ban Gioc–Detian Falls",
     "source": "OpenTripMap",
     "sourceId": "N7712684163",
@@ -893,12 +1003,14 @@
     "longitude": 106.72228240966797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ban Gioc–Detian Falls",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5814485953",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Monastery viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5814485953",
@@ -909,13 +1021,15 @@
     "longitude": 106.7235107421875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Monastery viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4457979489",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
-    "name": "Ngườm Ngao Cave",
+    "city": "Cao Bang",
+    "name": "Nguom Ngao Cave",
     "source": "OpenTripMap",
     "sourceId": "N4457979489",
     "sourceUrl": "https://opentripmap.com/en/card/N4457979489",
@@ -925,12 +1039,14 @@
     "longitude": 106.70604705810547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nguom Ngao Cave",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5814478753",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "View of Waterfall & China",
     "source": "OpenTripMap",
     "sourceId": "N5814478753",
@@ -941,12 +1057,14 @@
     "longitude": 106.72496032714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "View of Waterfall & China",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5455398522",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Vision Travel Ha Giang",
     "source": "OpenTripMap",
     "sourceId": "N5455398522",
@@ -957,12 +1075,14 @@
     "longitude": 106.72545623779297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vision Travel Ha Giang",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N6687025685",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Local market",
     "source": "OpenTripMap",
     "sourceId": "N6687025685",
@@ -973,12 +1093,14 @@
     "longitude": 106.68902587890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Local market",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N6687311785",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Saturday market",
     "source": "OpenTripMap",
     "sourceId": "N6687311785",
@@ -989,12 +1111,14 @@
     "longitude": 106.71121215820312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Saturday market",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N6395667611",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Shortcut to the pagoda and viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N6395667611",
@@ -1005,12 +1129,14 @@
     "longitude": 106.7228775024414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Shortcut to the pagoda and viewpoint",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N7249831385",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Point to cross the river",
     "source": "OpenTripMap",
     "sourceId": "N7249831385",
@@ -1021,13 +1147,15 @@
     "longitude": 106.72144317626953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Point to cross the river",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N4527762070",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
-    "name": "Ngườm Ngao Cave",
+    "city": "Cao Bang",
+    "name": "Nguom Ngao Cave",
     "source": "OpenTripMap",
     "sourceId": "N4527762070",
     "sourceUrl": "https://opentripmap.com/en/card/N4527762070",
@@ -1037,12 +1165,14 @@
     "longitude": 106.70569610595703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nguom Ngao Cave",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N8253503217",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Detian Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N8253503217",
@@ -1053,12 +1183,14 @@
     "longitude": 106.72322082519531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Detian Waterfall",
+    "cityEn": "Cao Bang"
   },
   {
     "id": "OTM_VN_04_N5814483755",
     "destinationId": "VN_04",
-    "city": "Cao Bằng",
+    "city": "Cao Bang",
     "name": "Monestry",
     "source": "OpenTripMap",
     "sourceId": "N5814483755",
@@ -1069,6 +1201,8 @@
     "longitude": 106.72319793701172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Monestry",
+    "cityEn": "Cao Bang"
   }
 ]

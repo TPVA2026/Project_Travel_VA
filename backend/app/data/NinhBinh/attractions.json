@@ -16,7 +16,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An",
-    "intro": "OpenTripMap lists Trang An as a historic site."
+    "intro": "The Trang An Landscape Complex in Ninh Binh contains limestone towers, valleys and cave waterways. The UNESCO property also includes the former capital of Hoa Lu.",
+    "introEvidence": "published_text",
+    "introSources": [
+      "https://whc.unesco.org/en/list/1438"
+    ]
   },
   {
     "id": "OTM_VN_37_W39624452",
@@ -35,7 +39,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cuc Phuong National Park",
-    "intro": "OpenTripMap lists Cuc Phuong National Park as a national park."
+    "intro": "Cuc Phuong National Park is mapped as a national park.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W39624452"
+    ]
   },
   {
     "id": "OTM_VN_37_N1540779110",
@@ -54,7 +62,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bich Dong",
-    "intro": "OpenTripMap lists Bich Dong as a Buddhist site."
+    "intro": "Bich Dong is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1540779110"
+    ]
   },
   {
     "id": "OTM_VN_37_Q16481025",
@@ -73,7 +85,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Chau Son Holy Mother Monastery",
-    "intro": "OpenTripMap lists Chau Son Holy Mother Monastery as a monastery."
+    "intro": "Chau Son Holy Mother Monastery is mapped as a monastery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/Q16481025"
+    ]
   },
   {
     "id": "OTM_VN_37_Q1406000",
@@ -92,7 +108,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tam Coc-Bich Dong",
-    "intro": "OpenTripMap lists Tam Coc-Bich Dong as a cave."
+    "intro": "Tam Coc and Bich Dong form part of the Trang An Landscape Complex in Ninh Binh. The area brings together limestone scenery, caves, waterways and historic religious sites.",
+    "introEvidence": "published_text",
+    "introSources": [
+      "https://whc.unesco.org/en/list/1438"
+    ]
   },
   {
     "id": "OTM_VN_37_N5973661787",
@@ -111,7 +131,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "An Tien Cave",
-    "intro": "OpenTripMap lists An Tien Cave as a Buddhist site."
+    "intro": "An Tien Cave is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5973661787"
+    ]
   },
   {
     "id": "OTM_VN_37_Q10748618",
@@ -130,7 +154,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dich Long Pagoda",
-    "intro": "OpenTripMap lists Dich Long Pagoda as a Buddhist site."
+    "intro": "Dich Long Pagoda is mapped as a Buddhist site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/Q10748618"
+    ]
   },
   {
     "id": "OTM_VN_37_Q10842301",
@@ -149,7 +177,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dong Thien Ton",
-    "intro": "OpenTripMap lists Dong Thien Ton as a Buddhist site."
+    "intro": "Dong Thien Ton is mapped as a Buddhist site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/Q10842301"
+    ]
   },
   {
     "id": "OTM_VN_37_Q3360468",
@@ -168,7 +200,12 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bai Dinh Temple",
-    "intro": "OpenTripMap lists Bai Dinh Temple as a Buddhist site."
+    "intro": "Wikidata identifies Bai Dinh Temple as a Buddhist pagoda complex in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q3360468",
+      "https://en.wikipedia.org/wiki/B%C3%A1i_%C4%90%C3%ADnh_Pagoda"
+    ]
   },
   {
     "id": "OTM_VN_37_N5250159922",
@@ -187,7 +224,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ancient tree",
-    "intro": "Ancient tree is listed as a point of interest on OpenTripMap."
+    "intro": "Ancient tree is mapped as a notable tree.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5250159922"
+    ]
   },
   {
     "id": "OTM_VN_37_N5261541823",
@@ -206,7 +247,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "1000 Year Old Tree",
-    "intro": "1000 Year Old Tree is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records 1000 Year Old Tree as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5261541823"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354274324",
@@ -225,7 +270,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Church",
-    "intro": "Church is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Church as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354274324"
+    ]
   },
   {
     "id": "OTM_VN_37_N4347622398",
@@ -244,13 +293,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "dau Temple",
-    "intro": "OpenTripMap lists dau Temple as a place of worship."
+    "intro": "dau Temple is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4347622398"
+    ]
   },
   {
     "id": "OTM_VN_37_W677781152",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nghia trang liet sy thanh pho Tam Diep",
+    "name": "Thanh pho Tam Diep Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W677781152",
     "sourceUrl": "https://opentripmap.com/en/card/W677781152",
@@ -262,14 +315,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nghia trang liet sy thanh pho Tam Diep",
-    "intro": "OpenTripMap lists Nghia trang liet sy thanh pho Tam Diep as a cemetery."
+    "nameEn": "Thanh pho Tam Diep Martyrs' Cemetery",
+    "intro": "Thanh pho Tam Diep Martyrs' Cemetery is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W677781152"
+    ]
   },
   {
     "id": "OTM_VN_37_N8716485457",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nghia dia xom Doi",
+    "name": "Xom Doi Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N8716485457",
     "sourceUrl": "https://opentripmap.com/en/card/N8716485457",
@@ -281,8 +338,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nghia dia xom Doi",
-    "intro": "OpenTripMap lists Nghia dia xom Doi as a cemetery."
+    "nameEn": "Xom Doi Cemetery",
+    "intro": "Xom Doi Cemetery is mapped as a graveyard.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8716485457"
+    ]
   },
   {
     "id": "OTM_VN_37_N5481675894",
@@ -301,7 +362,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Quang Hien Pagoda",
-    "intro": "OpenTripMap lists Quang Hien Pagoda as a place of worship."
+    "intro": "Quang Hien Pagoda is mapped as a Buddhist place of worship in Tam Diep.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5481675894"
+    ]
   },
   {
     "id": "OTM_VN_37_N4049605100",
@@ -320,7 +385,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Quang Hien Communal House",
-    "intro": "OpenTripMap lists Quang Hien Communal House as a place of worship."
+    "intro": "Quang Hien Communal House is mapped as a place of worship in Tam Diep.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4049605100"
+    ]
   },
   {
     "id": "OTM_VN_37_N4386893975",
@@ -339,7 +408,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dong Communal House",
-    "intro": "OpenTripMap lists Dong Communal House as a Buddhist site."
+    "intro": "Dong Communal House is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4386893975"
+    ]
   },
   {
     "id": "OTM_VN_37_N5350977622",
@@ -358,7 +431,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Local Produce Night Market",
-    "intro": "Local Produce Night Market is listed as a point of interest on OpenTripMap."
+    "intro": "Local Produce Night Market is mapped as a market.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5350977622"
+    ]
   },
   {
     "id": "OTM_VN_37_N2455467654",
@@ -377,7 +454,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Galaxy Grotto",
-    "intro": "OpenTripMap lists Galaxy Grotto as a cave."
+    "intro": "Galaxy Grotto is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/2455467654"
+    ]
   },
   {
     "id": "OTM_VN_37_N2455467653",
@@ -396,7 +477,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Buddha Cave",
-    "intro": "OpenTripMap lists Buddha Cave as a cave."
+    "intro": "Buddha Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/2455467653"
+    ]
   },
   {
     "id": "OTM_VN_37_N5573919622",
@@ -415,7 +500,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "BIRD'S HOUSE (4:30 to 6pm)",
-    "intro": "BIRD'S HOUSE (4:30 to 6pm) is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records BIRD'S HOUSE (4:30 to 6pm) as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5573919622"
+    ]
   },
   {
     "id": "OTM_VN_37_N4501702190",
@@ -434,7 +523,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cave",
-    "intro": "Cave is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4501702190"
+    ]
   },
   {
     "id": "OTM_VN_37_N6487330857",
@@ -453,7 +546,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Suoi Tien Temple",
-    "intro": "OpenTripMap lists Suoi Tien Temple as a Buddhist site."
+    "intro": "Suoi Tien Temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6487330857"
+    ]
   },
   {
     "id": "OTM_VN_37_N5303305522",
@@ -472,7 +569,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Moving Banyan Tree",
-    "intro": "The Moving Banyan Tree is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records The Moving Banyan Tree as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5303305522"
+    ]
   },
   {
     "id": "OTM_VN_37_N5303306022",
@@ -491,7 +592,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Thousand Year Old Tree",
-    "intro": "The Thousand Year Old Tree is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records The Thousand Year Old Tree as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5303306022"
+    ]
   },
   {
     "id": "OTM_VN_37_N2088310444",
@@ -510,7 +615,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bai Dinh Cave",
-    "intro": "OpenTripMap lists Bai Dinh Cave as a Buddhist site."
+    "intro": "Bai Dinh Cave is mapped as a Buddhist site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N2088310444"
+    ]
   },
   {
     "id": "OTM_VN_37_N5544886521",
@@ -529,7 +638,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bai Dinh cave",
-    "intro": "Bai Dinh cave is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bai Dinh cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5544886521"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354274231",
@@ -548,7 +661,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Amazing Viewpoint",
-    "intro": "OpenTripMap lists Amazing Viewpoint as a viewpoint."
+    "intro": "Amazing Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5354274231"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354274227",
@@ -567,7 +684,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lake Viewpoint",
-    "intro": "OpenTripMap lists Lake Viewpoint as a viewpoint."
+    "intro": "Lake Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354274227"
+    ]
   },
   {
     "id": "OTM_VN_37_N5765863353",
@@ -586,7 +707,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "International Convention Center",
-    "intro": "International Convention Center is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records International Convention Center as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5765863353"
+    ]
   },
   {
     "id": "OTM_VN_37_N5490603821",
@@ -605,7 +730,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tomb Pagoda",
-    "intro": "Tomb Pagoda is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Tomb Pagoda as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5490603821"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354281321",
@@ -624,7 +753,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Internal Three Gates",
-    "intro": "The Internal Three Gates is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records The Internal Three Gates as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354281321"
+    ]
   },
   {
     "id": "OTM_VN_37_N7056289885",
@@ -643,7 +776,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bai Dinh Pagoda Viewpoint",
-    "intro": "OpenTripMap lists Bai Dinh Pagoda Viewpoint as a viewpoint."
+    "intro": "Bai Dinh Pagoda Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7056289885"
+    ]
   },
   {
     "id": "OTM_VN_37_W449263545",
@@ -662,7 +799,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Three Gates",
-    "intro": "The Three Gates is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records The Three Gates as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W449263545"
+    ]
   },
   {
     "id": "OTM_VN_37_N6355906590",
@@ -681,7 +822,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Nhat Tru Pagoda",
-    "intro": "OpenTripMap lists Nhat Tru Pagoda as a Buddhist site."
+    "intro": "Nhat Tru Pagoda is mapped as a Buddhist site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6355906590"
+    ]
   },
   {
     "id": "OTM_VN_37_N5346893021",
@@ -700,7 +845,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Nice, quiet, field",
-    "intro": "OpenTripMap lists Nice, quiet, field as a viewpoint."
+    "intro": "Nice, quiet, field is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5346893021"
+    ]
   },
   {
     "id": "OTM_VN_37_N4367499201",
@@ -719,7 +868,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Linh Coc Pagoda",
-    "intro": "Linh Coc Pagoda is listed as a point of interest on OpenTripMap."
+    "intro": "Linh Coc Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4367499201"
+    ]
   },
   {
     "id": "OTM_VN_37_N5615035822",
@@ -738,7 +891,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cave viewpoint",
-    "intro": "OpenTripMap lists Cave viewpoint as a viewpoint."
+    "intro": "Cave viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5615035822"
+    ]
   },
   {
     "id": "OTM_VN_37_N5424181221",
@@ -757,7 +914,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Boat trip",
-    "intro": "Boat trip is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Boat trip as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5424181221"
+    ]
   },
   {
     "id": "OTM_VN_37_N5350591721",
@@ -776,7 +937,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Memorial",
-    "intro": "OpenTripMap lists Memorial as a memorial."
+    "intro": "Memorial is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5350591721"
+    ]
   },
   {
     "id": "OTM_VN_37_N4567308091",
@@ -795,7 +960,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tam Coc Boat Ride",
-    "intro": "Tam Coc Boat Ride is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Tam Coc Boat Ride as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4567308091"
+    ]
   },
   {
     "id": "OTM_VN_37_N3393595444",
@@ -814,7 +983,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ca Grotto Cave",
-    "intro": "OpenTripMap lists Ca Grotto Cave as a cave."
+    "intro": "Ca Grotto Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3393595444"
+    ]
   },
   {
     "id": "OTM_VN_37_N6487262685",
@@ -833,7 +1006,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Hanh Cung Vu Lam",
-    "intro": "OpenTripMap lists Hanh Cung Vu Lam as a Buddhist site."
+    "intro": "Hanh Cung Vu Lam is mapped as a Buddhist site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6487262685"
+    ]
   },
   {
     "id": "OTM_VN_37_N7043079085",
@@ -852,13 +1029,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Kim Quy Mountain",
-    "intro": "Kim Quy Mountain is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Kim Quy Mountain as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7043079085"
+    ]
   },
   {
     "id": "OTM_VN_37_N4496262791",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Chua ban long pagoda",
+    "name": "Ban long pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4496262791",
     "sourceUrl": "https://opentripmap.com/en/card/N4496262791",
@@ -870,8 +1051,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Chua ban long pagoda",
-    "intro": "OpenTripMap lists Chua ban long pagoda as a place of worship."
+    "nameEn": "Ban long pagoda",
+    "intro": "Ban long pagoda is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4496262791"
+    ]
   },
   {
     "id": "OTM_VN_37_N6627231185",
@@ -890,7 +1075,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Nice pic point",
-    "intro": "OpenTripMap lists Nice pic point as a viewpoint."
+    "intro": "Nice pic point is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6627231185"
+    ]
   },
   {
     "id": "OTM_VN_37_N7057639785",
@@ -909,7 +1098,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "nice little crater",
-    "intro": "OpenTripMap lists nice little crater as a viewpoint."
+    "intro": "nice little crater is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7057639785"
+    ]
   },
   {
     "id": "OTM_VN_37_N5026356121",
@@ -928,7 +1121,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Promenade montagne lac",
-    "intro": "OpenTripMap lists Promenade montagne lac as a viewpoint."
+    "intro": "Promenade montagne lac is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5026356121"
+    ]
   },
   {
     "id": "OTM_VN_37_N6669331487",
@@ -947,7 +1144,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "King Kong Island",
-    "intro": "King Kong Island is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records King Kong Island as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6669331487"
+    ]
   },
   {
     "id": "OTM_VN_37_N5873101885",
@@ -966,7 +1167,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Duck Pond and Pagoda",
-    "intro": "Duck Pond and Pagoda is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Duck Pond and Pagoda as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5873101885"
+    ]
   },
   {
     "id": "OTM_VN_37_N5765863553",
@@ -985,7 +1190,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tiny building in the rock",
-    "intro": "Tiny building in the rock is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Tiny building in the rock as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5765863553"
+    ]
   },
   {
     "id": "OTM_VN_37_N7037505785",
@@ -1004,7 +1213,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Church",
-    "intro": "OpenTripMap lists Church as a place of worship."
+    "intro": "Church is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7037505785"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354281323",
@@ -1023,13 +1236,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Local Market",
-    "intro": "Local Market is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Local Market as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354281323"
+    ]
   },
   {
     "id": "OTM_VN_37_W237370552",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Giao xu Ninh Binh Church",
+    "name": "Ninh Binh Church",
     "source": "OpenTripMap",
     "sourceId": "W237370552",
     "sourceUrl": "https://opentripmap.com/en/card/W237370552",
@@ -1041,8 +1258,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Giao xu Ninh Binh Church",
-    "intro": "OpenTripMap lists Giao xu Ninh Binh Church as a place of worship."
+    "nameEn": "Ninh Binh Church",
+    "intro": "Ninh Binh Church is mapped as a Christian place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/237370552"
+    ]
   },
   {
     "id": "OTM_VN_37_N5325374423",
@@ -1061,7 +1282,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lim Bridge",
-    "intro": "Lim Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Lim Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5325374423"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358502322",
@@ -1080,7 +1305,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Market Stalls",
-    "intro": "Market Stalls is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Market Stalls as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358502322"
+    ]
   },
   {
     "id": "OTM_VN_37_N4169111190",
@@ -1099,7 +1328,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Old Trang An Tour",
-    "intro": "OpenTripMap lists Old Trang An Tour as a place of worship."
+    "intro": "Old Trang An Tour is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4169111190"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352416126",
@@ -1118,7 +1351,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 9 Entrance",
-    "intro": "Route 1 - Cave 9 Entrance is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 1 - Cave 9 Entrance as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352416126"
+    ]
   },
   {
     "id": "OTM_VN_37_N5213893921",
@@ -1137,7 +1374,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "vang Pagoda",
-    "intro": "OpenTripMap lists vang Pagoda as a Buddhist site."
+    "intro": "vang Pagoda is mapped as a Buddhist site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5213893921"
+    ]
   },
   {
     "id": "OTM_VN_37_N7222461185",
@@ -1156,7 +1397,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dong am tiem.",
-    "intro": "Dong am tiem is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Dong am tiem as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7222461185"
+    ]
   },
   {
     "id": "OTM_VN_37_N6305170385",
@@ -1175,7 +1420,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "vua Dinh Temple",
-    "intro": "OpenTripMap lists vua Dinh Temple as a museum."
+    "intro": "vua Dinh Temple is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6305170385"
+    ]
   },
   {
     "id": "OTM_VN_37_N7852340985",
@@ -1194,7 +1443,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bac Pagoda",
-    "intro": "OpenTripMap lists Bac Pagoda as a Buddhist site."
+    "intro": "Bac Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7852340985"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515323",
@@ -1213,7 +1466,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dau Long Temple",
-    "intro": "Dau Long Temple is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Dau Long Temple as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358515323"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352541935",
@@ -1232,7 +1489,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ky Lan Mountain - 'Green Pearl'",
-    "intro": "Ky Lan Mountain - 'Green Pearl' is listed as a point of interest on OpenTripMap."
+    "intro": "Ky Lan Mountain - 'Green Pearl' is mapped as a mountain peak.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5352541935"
+    ]
   },
   {
     "id": "OTM_VN_37_N4491874789",
@@ -1251,7 +1512,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "River Viewpoint",
-    "intro": "OpenTripMap lists River Viewpoint as a viewpoint."
+    "intro": "River Viewpoint is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4491874789"
+    ]
   },
   {
     "id": "OTM_VN_37_N6518162188",
@@ -1270,7 +1535,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bia Hoi",
-    "intro": "Bia Hoi is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bia Hoi as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6518162188"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358516921",
@@ -1289,7 +1558,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Temple",
-    "intro": "Temple is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Temple as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358516921"
+    ]
   },
   {
     "id": "OTM_VN_37_N4169146889",
@@ -1308,7 +1581,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ponte Flutuante",
-    "intro": "OpenTripMap lists Ponte Flutuante as a viewpoint."
+    "intro": "Ponte Flutuante is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4169146889"
+    ]
   },
   {
     "id": "OTM_VN_37_N2392676523",
@@ -1327,7 +1604,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Kenh Ga Hot Spring",
-    "intro": "Kenh Ga Hot Spring is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Kenh Ga Hot Spring as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N2392676523"
+    ]
   },
   {
     "id": "OTM_VN_37_N4504835990",
@@ -1346,7 +1627,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Mam Tep Trang Quyet",
-    "intro": "Mam Tep Trang Quyet is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Mam Tep Trang Quyet as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4504835990"
+    ]
   },
   {
     "id": "OTM_VN_37_N7160088485",
@@ -1365,7 +1650,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "trau Mountain",
-    "intro": "OpenTripMap lists trau Mountain as a place of worship."
+    "intro": "trau Mountain is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7160088485"
+    ]
   },
   {
     "id": "OTM_VN_37_N2088273012",
@@ -1384,7 +1673,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Van Long Wetland Nature Reserve",
-    "intro": "OpenTripMap lists Van Long Wetland Nature Reserve as a viewpoint."
+    "intro": "Van Long Wetland Nature Reserve is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N2088273012"
+    ]
   },
   {
     "id": "OTM_VN_37_N5294753328",
@@ -1403,7 +1696,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Boat Trip - Start and Finish",
-    "intro": "Boat Trip - Start and Finish is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Boat Trip - Start and Finish as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5294753328"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354274427",
@@ -1422,7 +1719,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Old Cathedral",
-    "intro": "Old Cathedral is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Old Cathedral as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354274427"
+    ]
   },
   {
     "id": "OTM_VN_37_N937741359",
@@ -1441,7 +1742,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Mua cave",
-    "intro": "OpenTripMap lists Mua cave as a mountain peak."
+    "intro": "Mua cave is mapped as a mountain peak.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/937741359"
+    ]
   },
   {
     "id": "OTM_VN_37_N2198389436",
@@ -1460,7 +1765,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Turtle Conservation Center",
-    "intro": "OpenTripMap lists Turtle Conservation Center as a nature reserve."
+    "intro": "Turtle Conservation Center is mapped as a nature reserve.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N2198389436"
+    ]
   },
   {
     "id": "OTM_VN_37_N2198389433",
@@ -1479,7 +1788,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Endangered Primate Rescue Center",
-    "intro": "OpenTripMap lists Endangered Primate Rescue Center as a nature reserve."
+    "intro": "Endangered Primate Rescue Center is mapped as a nature reserve.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N2198389433"
+    ]
   },
   {
     "id": "OTM_VN_37_N6669331486",
@@ -1498,7 +1811,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Temple",
-    "intro": "OpenTripMap lists Temple as a place of worship."
+    "intro": "Temple is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6669331486"
+    ]
   },
   {
     "id": "OTM_VN_37_N4496334589",
@@ -1517,7 +1834,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Sang Temple",
-    "intro": "OpenTripMap lists Sang Temple as a place of worship."
+    "intro": "Sang Temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4496334589"
+    ]
   },
   {
     "id": "OTM_VN_37_N7041289053",
@@ -1536,7 +1857,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Pagoda",
-    "intro": "OpenTripMap lists Pagoda as a place of worship."
+    "intro": "Pagoda is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7041289053"
+    ]
   },
   {
     "id": "OTM_VN_37_N7041290607",
@@ -1555,7 +1880,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Pagoda",
-    "intro": "OpenTripMap lists Pagoda as a place of worship."
+    "intro": "Pagoda is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7041290607"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515322",
@@ -1574,7 +1903,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Temple",
-    "intro": "OpenTripMap lists Temple as a place of worship."
+    "intro": "Temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5358515322"
+    ]
   },
   {
     "id": "OTM_VN_37_N5481677762",
@@ -1593,7 +1926,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phu Lang Communal House",
-    "intro": "OpenTripMap lists Phu Lang Communal House as a Buddhist site."
+    "intro": "Phu Lang Communal House is mapped as a Buddhist place of worship in Hoa Lu.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5481677762"
+    ]
   },
   {
     "id": "OTM_VN_37_N4273127089",
@@ -1612,7 +1949,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Vuc Vong temple",
-    "intro": "OpenTripMap lists Vuc Vong temple as a Buddhist site."
+    "intro": "Vuc Vong temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4273127089"
+    ]
   },
   {
     "id": "OTM_VN_37_W772041801",
@@ -1631,7 +1972,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "vua Le Dai Hanh Temple",
-    "intro": "OpenTripMap lists vua Le Dai Hanh Temple as a Buddhist site."
+    "intro": "vua Le Dai Hanh Temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/772041801"
+    ]
   },
   {
     "id": "OTM_VN_37_W449263547",
@@ -1650,7 +1995,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Three Periods Hall and Temple",
-    "intro": "OpenTripMap lists The Three Periods Hall and Temple as a Buddhist site."
+    "intro": "The Three Periods Hall and Temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/449263547"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515624",
@@ -1669,7 +2018,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Head Bust",
-    "intro": "Head Bust is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Head Bust as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358515624"
+    ]
   },
   {
     "id": "OTM_VN_37_N1995508763",
@@ -1688,7 +2041,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Palace Cave",
-    "intro": "OpenTripMap lists Palace Cave as a cave."
+    "intro": "Palace Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1995508763"
+    ]
   },
   {
     "id": "OTM_VN_37_N1725481657",
@@ -1707,7 +2064,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cave Of Prehistoric Man",
-    "intro": "OpenTripMap lists Cave Of Prehistoric Man as a cave."
+    "intro": "Cave Of Prehistoric Man is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1725481657"
+    ]
   },
   {
     "id": "OTM_VN_37_N6366200005",
@@ -1726,7 +2087,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Entry of Mermaid Cave",
-    "intro": "OpenTripMap lists Entry of Mermaid Cave as a cave."
+    "intro": "Entry of Mermaid Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6366200005"
+    ]
   },
   {
     "id": "OTM_VN_37_N4414778348",
@@ -1745,7 +2110,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Exit of Mermaid Cave",
-    "intro": "OpenTripMap lists Exit of Mermaid Cave as a cave."
+    "intro": "Exit of Mermaid Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4414778348"
+    ]
   },
   {
     "id": "OTM_VN_37_N3189545835",
@@ -1764,7 +2133,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tien Grotto",
-    "intro": "OpenTripMap lists Tien Grotto as a cave."
+    "intro": "Tien Grotto is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3189545835"
+    ]
   },
   {
     "id": "OTM_VN_37_N3189559920",
@@ -1783,7 +2156,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ba Grotto Cave",
-    "intro": "OpenTripMap lists Ba Grotto Cave as a cave."
+    "intro": "Ba Grotto Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3189559920"
+    ]
   },
   {
     "id": "OTM_VN_37_N3189559919",
@@ -1802,7 +2179,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Hai Grotto Cave",
-    "intro": "OpenTripMap lists Hai Grotto Cave as a cave."
+    "intro": "Hai Grotto Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3189559919"
+    ]
   },
   {
     "id": "OTM_VN_37_N5305531028",
@@ -1821,7 +2202,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Buddha cave",
-    "intro": "OpenTripMap lists Buddha cave as a cave."
+    "intro": "Buddha cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5305531028"
+    ]
   },
   {
     "id": "OTM_VN_37_N4414728330",
@@ -1840,7 +2225,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Thanh Truot Cave",
-    "intro": "OpenTripMap lists Thanh Truot Cave as a cave."
+    "intro": "Thanh Truot Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4414728330"
+    ]
   },
   {
     "id": "OTM_VN_37_N6487229758",
@@ -1859,7 +2248,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Vang Cave",
-    "intro": "OpenTripMap lists Vang Cave as a cave."
+    "intro": "Vang Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6487229758"
+    ]
   },
   {
     "id": "OTM_VN_37_N4738240051",
@@ -1878,7 +2271,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lam Cave",
-    "intro": "OpenTripMap lists Lam Cave as a cave."
+    "intro": "Lam Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4738240051"
+    ]
   },
   {
     "id": "OTM_VN_37_N4539362110",
@@ -1897,7 +2294,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cuc Phuong Visitors Centre",
-    "intro": "OpenTripMap lists Cuc Phuong Visitors Centre as a museum."
+    "intro": "Cuc Phuong Visitors Centre is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4539362110"
+    ]
   },
   {
     "id": "OTM_VN_37_N7179065385",
@@ -1916,7 +2317,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Vietnamese Ancient Village",
-    "intro": "OpenTripMap lists Vietnamese Ancient Village as a museum."
+    "intro": "Vietnamese Ancient Village is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7179065385"
+    ]
   },
   {
     "id": "OTM_VN_37_N6123730486",
@@ -1935,7 +2340,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "QUAN DE CHINH THU",
-    "intro": "OpenTripMap lists QUAN DE CHINH THU as a cultural site."
+    "intro": "QUAN DE CHINH THU is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6123730486"
+    ]
   },
   {
     "id": "OTM_VN_37_W842069729",
@@ -1954,7 +2363,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tuong Dinh Tien Hoang",
-    "intro": "OpenTripMap lists Tuong Dinh Tien Hoang as a sculpture."
+    "intro": "Tuong Dinh Tien Hoang is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/842069729"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358516721",
@@ -1973,13 +2386,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Monument",
-    "intro": "OpenTripMap lists Monument as a memorial."
+    "intro": "Monument is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5358516721"
+    ]
   },
   {
     "id": "OTM_VN_37_N8716485454",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nghia dia Quang Hien",
+    "name": "Quang Hien Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N8716485454",
     "sourceUrl": "https://opentripmap.com/en/card/N8716485454",
@@ -1991,14 +2408,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nghia dia Quang Hien",
-    "intro": "OpenTripMap lists Nghia dia Quang Hien as a cemetery."
+    "nameEn": "Quang Hien Cemetery",
+    "intro": "Quang Hien Cemetery is mapped as a graveyard.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8716485454"
+    ]
   },
   {
     "id": "OTM_VN_37_W841600005",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Dai Tuong Niem Liet Si phuong Bich Dao",
+    "name": "Phuong Bich Dao Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "W841600005",
     "sourceUrl": "https://opentripmap.com/en/card/W841600005",
@@ -2010,8 +2431,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Dai Tuong Niem Liet Si phuong Bich Dao",
-    "intro": "OpenTripMap lists Dai Tuong Niem Liet Si phuong Bich Dao as a cemetery."
+    "nameEn": "Phuong Bich Dao Martyrs' Memorial",
+    "intro": "Phuong Bich Dao Martyrs' Memorial is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W841600005"
+    ]
   },
   {
     "id": "OTM_VN_37_N4424766405",
@@ -2030,13 +2455,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "One Pillar Temple",
-    "intro": "OpenTripMap lists One Pillar Temple as a place of worship."
+    "intro": "One Pillar Temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4424766405"
+    ]
   },
   {
     "id": "OTM_VN_37_N6401688195",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Chua Thuong",
+    "name": "Thuong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6401688195",
     "sourceUrl": "https://opentripmap.com/en/card/N6401688195",
@@ -2048,8 +2477,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Chua Thuong",
-    "intro": "OpenTripMap lists Chua Thuong as a place of worship."
+    "nameEn": "Thuong Pagoda",
+    "intro": "Thuong Pagoda is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6401688195"
+    ]
   },
   {
     "id": "OTM_VN_37_W772057039",
@@ -2068,7 +2501,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Thai Vi",
-    "intro": "OpenTripMap lists Thai Vi as a Buddhist site."
+    "intro": "Thai Vi is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/772057039"
+    ]
   },
   {
     "id": "OTM_VN_37_N6487192857",
@@ -2087,7 +2524,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cao Son Temple",
-    "intro": "OpenTripMap lists Cao Son Temple as a Buddhist site."
+    "intro": "Cao Son Temple is mapped as a Buddhist site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6487192857"
+    ]
   },
   {
     "id": "OTM_VN_37_N5481677763",
@@ -2106,7 +2547,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phu Lang Pagoda",
-    "intro": "OpenTripMap lists Phu Lang Pagoda as a Buddhist site."
+    "intro": "Phu Lang Pagoda is mapped as a Buddhist place of worship in Hoa Lu.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5481677763"
+    ]
   },
   {
     "id": "OTM_VN_37_N5481678715",
@@ -2125,7 +2570,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Quan Nghe Temple",
-    "intro": "OpenTripMap lists Quan Nghe Temple as a Buddhist site."
+    "intro": "Quan Nghe Temple is mapped as a Buddhist place of worship in Hoa Lu.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5481678715"
+    ]
   },
   {
     "id": "OTM_VN_37_W237134528",
@@ -2144,7 +2593,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Hoi Phat Giao Thong Nhat Viet Nam - Tru So - Chi Hoi Ninh Binh",
-    "intro": "OpenTripMap lists Hoi Phat Giao Thong Nhat Viet Nam - Tru So - Chi Hoi Ninh Binh as a Buddhist site."
+    "intro": "Hoi Phat Giao Thong Nhat Viet Nam - Tru So - Chi Hoi Ninh Binh is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/237134528"
+    ]
   },
   {
     "id": "OTM_VN_37_N936706068",
@@ -2163,7 +2616,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Mua Cave",
-    "intro": "OpenTripMap lists Mua Cave as a cave."
+    "intro": "Mua Cave is mapped as a cave.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N936706068"
+    ]
   },
   {
     "id": "OTM_VN_37_W449263543",
@@ -2182,7 +2639,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Buddha Sakyamuni Hall - Buddha Dharma Lord Temple",
-    "intro": "OpenTripMap lists The Buddha Sakyamuni Hall - Buddha Dharma Lord Temple as a Buddhist site."
+    "intro": "The Buddha Sakyamuni Hall - Buddha Dharma Lord Temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/449263543"
+    ]
   },
   {
     "id": "OTM_VN_37_W449266754",
@@ -2201,7 +2662,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Kuan-Yin Hall",
-    "intro": "OpenTripMap lists The Kuan-Yin Hall as a Buddhist site."
+    "intro": "The Kuan-Yin Hall is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/449266754"
+    ]
   },
   {
     "id": "OTM_VN_37_W449263544",
@@ -2220,7 +2685,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Bell Tower",
-    "intro": "OpenTripMap lists The Bell Tower as a Buddhist site."
+    "intro": "The Bell Tower is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/449263544"
+    ]
   },
   {
     "id": "OTM_VN_37_W772041809",
@@ -2239,7 +2708,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "King Dinh temple",
-    "intro": "OpenTripMap lists King Dinh temple as a Buddhist site."
+    "intro": "King Dinh temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/772041809"
+    ]
   },
   {
     "id": "OTM_VN_37_N936706040",
@@ -2258,7 +2731,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Thien Huong Dong",
-    "intro": "OpenTripMap lists Thien Huong Dong as a cave."
+    "intro": "Thien Huong Dong is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/936706040"
+    ]
   },
   {
     "id": "OTM_VN_37_W237128728",
@@ -2277,7 +2754,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Benh vien San Nhi tinh Ninh Binh cu",
-    "intro": "OpenTripMap lists Benh vien San Nhi tinh Ninh Binh cu as a historic building."
+    "intro": "Benh vien San Nhi tinh Ninh Binh cu is mapped as a historic building.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W237128728"
+    ]
   },
   {
     "id": "OTM_VN_37_N7145783285",
@@ -2296,7 +2777,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "1000 year old tree",
-    "intro": "OpenTripMap lists 1000 year old tree as a viewpoint."
+    "intro": "1000 year old tree is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7145783285"
+    ]
   },
   {
     "id": "OTM_VN_37_N6296921285",
@@ -2315,7 +2800,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ui Valley",
-    "intro": "OpenTripMap lists Ui Valley as a viewpoint."
+    "intro": "Ui Valley is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6296921285"
+    ]
   },
   {
     "id": "OTM_VN_37_N6296919785",
@@ -2334,7 +2823,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "zu Valley",
-    "intro": "OpenTripMap lists zu Valley as a viewpoint."
+    "intro": "zu Valley is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6296919785"
+    ]
   },
   {
     "id": "OTM_VN_37_N6649958886",
@@ -2353,7 +2846,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "view point-mountains, river",
-    "intro": "OpenTripMap lists view point-mountains, river as a viewpoint."
+    "intro": "view point-mountains, river is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6649958886"
+    ]
   },
   {
     "id": "OTM_VN_37_N7060605287",
@@ -2372,7 +2869,12 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "BEAR SANCTUARY Ninh Binh",
-    "intro": "BEAR SANCTUARY Ninh Binh is listed as a point of interest on OpenTripMap."
+    "intro": "Wikidata identifies BEAR SANCTUARY Ninh Binh as an animal sanctuary in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q63559191",
+      "https://en.wikipedia.org/wiki/Bear_Sanctuary_Ninh_Binh"
+    ]
   },
   {
     "id": "OTM_VN_37_N5294733035",
@@ -2391,7 +2893,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "5 big trees",
-    "intro": "5 big trees is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records 5 big trees as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5294733035"
+    ]
   },
   {
     "id": "OTM_VN_37_N5303306021",
@@ -2410,7 +2916,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bird Park viewpoint",
-    "intro": "Bird Park viewpoint is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bird Park viewpoint as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5303306021"
+    ]
   },
   {
     "id": "OTM_VN_37_W474584441",
@@ -2429,7 +2939,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Stupa",
-    "intro": "Stupa is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Stupa as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W474584441"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354310121",
@@ -2448,7 +2962,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Electric Car Ticket",
-    "intro": "Electric Car Ticket is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Electric Car Ticket as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354310121"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354274235",
@@ -2467,7 +2985,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Stupa",
-    "intro": "Stupa is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Stupa as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354274235"
+    ]
   },
   {
     "id": "OTM_VN_37_N4593703591",
@@ -2486,7 +3008,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Hoa Lu",
-    "intro": "Hoa Lu is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Hoa Lu as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4593703591"
+    ]
   },
   {
     "id": "OTM_VN_37_N6251103487",
@@ -2505,7 +3031,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Rise fields",
-    "intro": "Rise fields is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Rise fields as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6251103487"
+    ]
   },
   {
     "id": "OTM_VN_37_N7043053487",
@@ -2524,7 +3054,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Vu Lam Royal Steps",
-    "intro": "Vu Lam Royal Steps is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Vu Lam Royal Steps as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7043053487"
+    ]
   },
   {
     "id": "OTM_VN_37_N6487523970",
@@ -2543,7 +3077,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ship Wreck",
-    "intro": "Ship Wreck is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Ship Wreck as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6487523970"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515623",
@@ -2562,7 +3100,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Local Market",
-    "intro": "Local Market is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Local Market as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358515623"
+    ]
   },
   {
     "id": "OTM_VN_37_N5570892121",
@@ -2581,7 +3123,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Museum Ninh Binh",
-    "intro": "Museum Ninh Binh is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Museum Ninh Binh as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5570892121"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358516722",
@@ -2600,7 +3146,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Caged Monkeys and Birfs",
-    "intro": "Caged Monkeys and Birfs is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Caged Monkeys and Birfs as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358516722"
+    ]
   },
   {
     "id": "OTM_VN_37_N5544433324",
@@ -2619,7 +3169,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Quy Hau cave (100m)",
-    "intro": "Quy Hau cave (100m) is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Quy Hau cave (100m) as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5544433324"
+    ]
   },
   {
     "id": "OTM_VN_37_N5544434321",
@@ -2638,7 +3192,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tran cave (250m)",
-    "intro": "Tran cave (250m) is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Tran cave (250m) as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5544434321"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352427122",
@@ -2657,7 +3215,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 8 Entrance",
-    "intro": "Route 1 - Cave 8 Entrance is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 1 - Cave 8 Entrance as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352427122"
+    ]
   },
   {
     "id": "OTM_VN_37_N5392629123",
@@ -2676,7 +3238,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Vai Gioi Cave",
-    "intro": "Vai Gioi Cave is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Vai Gioi Cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5392629123"
+    ]
   },
   {
     "id": "OTM_VN_37_N7043053486",
@@ -2695,7 +3261,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Exit Vang Cave",
-    "intro": "Exit Vang Cave is listed as a point of interest on OpenTripMap."
+    "intro": "Exit Vang Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7043053486"
+    ]
   },
   {
     "id": "OTM_VN_37_N5522475921",
@@ -2714,7 +3284,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Entrance Vang Cave",
-    "intro": "Entrance Vang Cave is listed as a point of interest on OpenTripMap."
+    "intro": "Entrance Vang Cave is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5522475921"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352403322",
@@ -2733,7 +3307,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lots of Stairs to the Temples",
-    "intro": "Lots of Stairs to the Temples is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Lots of Stairs to the Temples as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352403322"
+    ]
   },
   {
     "id": "OTM_VN_37_N5294753622",
@@ -2752,7 +3330,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "FREE Entrance by Foot",
-    "intro": "FREE Entrance by Foot is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records FREE Entrance by Foot as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5294753622"
+    ]
   },
   {
     "id": "OTM_VN_37_N4929630921",
@@ -2771,7 +3353,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Entrance to Bai Dinh Parking",
-    "intro": "Entrance to Bai Dinh Parking is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Entrance to Bai Dinh Parking as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4929630921"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354274233",
@@ -2790,7 +3376,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Maitreya Buddha Statue and Viewpoint",
-    "intro": "Maitreya Buddha Statue and Viewpoint is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Maitreya Buddha Statue and Viewpoint as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354274233"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352416123",
@@ -2809,7 +3399,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 3 Entrance",
-    "intro": "Route 1 - Cave 3 Entrance is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 1 - Cave 3 Entrance as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352416123"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352416122",
@@ -2828,7 +3422,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 2 Entrance",
-    "intro": "Route 1 - Cave 2 Entrance is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 1 - Cave 2 Entrance as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352416122"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352426821",
@@ -2847,7 +3445,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 1 Entrance",
-    "intro": "Route 1 - Cave 1 Entrance is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 1 - Cave 1 Entrance as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352426821"
+    ]
   },
   {
     "id": "OTM_VN_37_N5544365521",
@@ -2866,7 +3468,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bat Gio cave (200m)",
-    "intro": "Bat Gio cave (200m) is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bat Gio cave (200m) as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5544365521"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352403323",
@@ -2885,7 +3491,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 4 Entrance",
-    "intro": "Route 1 - Cave 4 Entrance is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 1 - Cave 4 Entrance as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352403323"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352416124",
@@ -2904,7 +3514,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 5 Entrance",
-    "intro": "Route 1 - Cave 5 Entrance is listed as a point of interest on OpenTripMap."
+    "intro": "Route 1 - Cave 5 Entrance is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5352416124"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352403324",
@@ -2923,7 +3537,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 4 Exit",
-    "intro": "Route 1 - Cave 4 Exit is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 1 - Cave 4 Exit as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352403324"
+    ]
   },
   {
     "id": "OTM_VN_37_N5544345722",
@@ -2942,7 +3560,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Seo cave (100m)",
-    "intro": "Seo cave (100m) is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Seo cave (100m) as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5544345722"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352427021",
@@ -2961,7 +3583,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 5 Exit",
-    "intro": "Route 1 - Cave 5 Exit is listed as a point of interest on OpenTripMap."
+    "intro": "Route 1 - Cave 5 Exit is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5352427021"
+    ]
   },
   {
     "id": "OTM_VN_37_N5544427526",
@@ -2980,7 +3606,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Son Duong cave (250m)",
-    "intro": "Son Duong cave (250m) is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Son Duong cave (250m) as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5544427526"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352426921",
@@ -2999,7 +3629,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 6 Entrance",
-    "intro": "Route 1 - Cave 6 Entrance is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 1 - Cave 6 Entrance as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352426921"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352427121",
@@ -3018,7 +3652,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 6 Exit",
-    "intro": "Route 1 - Cave 6 Exit is listed as a point of interest on OpenTripMap."
+    "intro": "Route 1 - Cave 6 Exit is mapped as a cave entrance.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5352427121"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352416125",
@@ -3037,7 +3675,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 7 Entrance - Walk over this Cave",
-    "intro": "Route 1 - Cave 7 Entrance - Walk over this Cave is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 1 - Cave 7 Entrance - Walk over this Cave as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352416125"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352367223",
@@ -3056,7 +3698,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cave 7 Boat Pickup Point",
-    "intro": "Cave 7 Boat Pickup Point is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Cave 7 Boat Pickup Point as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352367223"
+    ]
   },
   {
     "id": "OTM_VN_37_N5423777421",
@@ -3075,7 +3721,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Old village of Kong Skull Island",
-    "intro": "Old village of Kong Skull Island is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Old village of Kong Skull Island as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5423777421"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352367222",
@@ -3094,7 +3744,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An Boat Tours Finish",
-    "intro": "Trang An Boat Tours Finish is listed as a point of interest on OpenTripMap."
+    "intro": "Trang An Boat Tours Finish is mapped as a ferry terminal.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5352367222"
+    ]
   },
   {
     "id": "OTM_VN_37_N5313984045",
@@ -3113,7 +3767,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An Boat Tour Tickets - 200,000₫. Feb.2018",
-    "intro": "Trang An Boat Tour Tickets - 200,000₫. Feb.2018 is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Trang An Boat Tour Tickets - 200,000₫. Feb.2018 as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5313984045"
+    ]
   },
   {
     "id": "OTM_VN_37_N5951023685",
@@ -3132,7 +3790,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An",
-    "intro": "Trang An is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Trang An as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5951023685"
+    ]
   },
   {
     "id": "OTM_VN_37_N4496262792",
@@ -3151,7 +3813,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An Boat Tour Start - Route 1 and 2",
-    "intro": "Trang An Boat Tour Start - Route 1 and 2 is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Trang An Boat Tour Start - Route 1 and 2 as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4496262792"
+    ]
   },
   {
     "id": "OTM_VN_37_N5352416127",
@@ -3170,7 +3836,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 2 - Cave 1 Entrance",
-    "intro": "Route 2 - Cave 1 Entrance is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Route 2 - Cave 1 Entrance as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5352416127"
+    ]
   },
   {
     "id": "OTM_VN_37_N5607343522",
@@ -3189,7 +3859,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "close road 2018",
-    "intro": "close road 2018 is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records close road 2018 as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5607343522"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515921",
@@ -3208,7 +3882,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Arched Bridge",
-    "intro": "Arched Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Arched Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358515921"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515621",
@@ -3227,7 +3905,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bell and Shrine",
-    "intro": "Bell and Shrine is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bell and Shrine as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358515621"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515622",
@@ -3246,7 +3928,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Foot Bridge",
-    "intro": "Foot Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Foot Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358515622"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515625",
@@ -3265,7 +3951,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Old Fortress",
-    "intro": "Old Fortress is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Old Fortress as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358515625"
+    ]
   },
   {
     "id": "OTM_VN_37_N5662152123",
@@ -3284,7 +3974,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Floating Pontoon - 3,000₫ Crossing Fee",
-    "intro": "Floating Pontoon - 3,000₫ Crossing Fee is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Floating Pontoon - 3,000₫ Crossing Fee as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5662152123"
+    ]
   },
   {
     "id": "OTM_VN_37_N5354274428",
@@ -3303,7 +3997,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Van Long Wetlands Nature Reserve",
-    "intro": "Van Long Wetlands Nature Reserve is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Van Long Wetlands Nature Reserve as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5354274428"
+    ]
   },
   {
     "id": "OTM_VN_37_N7147741585",
@@ -3322,7 +4020,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Amazing BenOnTrack scenic road on the rice fields",
-    "intro": "OpenTripMap lists Amazing BenOnTrack scenic road on the rice fields as a viewpoint."
+    "intro": "Amazing BenOnTrack scenic road on the rice fields is mapped as a viewpoint.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7147741585"
+    ]
   },
   {
     "id": "OTM_VN_37_N7178586085",
@@ -3341,7 +4043,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Pagoda",
-    "intro": "OpenTripMap lists Pagoda as a memorial."
+    "intro": "Pagoda is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N7178586085"
+    ]
   },
   {
     "id": "OTM_VN_37_N6707397387",
@@ -3360,7 +4066,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Three Periods Hall",
-    "intro": "OpenTripMap lists The Three Periods Hall as a cultural site."
+    "intro": "The Three Periods Hall is mapped as a cultural site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6707397387"
+    ]
   },
   {
     "id": "OTM_VN_37_N6707397287",
@@ -3379,7 +4089,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tam Chuc Pagoda (main gate)",
-    "intro": "OpenTripMap lists Tam Chuc Pagoda (main gate) as a place of worship."
+    "intro": "Tam Chuc Pagoda (main gate) is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6707397287"
+    ]
   },
   {
     "id": "OTM_VN_37_W693878907",
@@ -3398,7 +4112,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Duc Thanh Ca Temple",
-    "intro": "OpenTripMap lists Duc Thanh Ca Temple as a Buddhist site."
+    "intro": "Duc Thanh Ca Temple is mapped as a Buddhist place of worship in Ung Hoa.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/693878907"
+    ]
   },
   {
     "id": "OTM_VN_37_W425239211",
@@ -3417,13 +4135,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ngoc Dong Communal House",
-    "intro": "OpenTripMap lists Ngoc Dong Communal House as a place of worship."
+    "intro": "Ngoc Dong Communal House is mapped as a place of worship in Duy Tien.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/425239211"
+    ]
   },
   {
     "id": "OTM_VN_37_W511615572",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nha tho Tan Lang",
+    "name": "Tan Lang Church",
     "source": "OpenTripMap",
     "sourceId": "W511615572",
     "sourceUrl": "https://opentripmap.com/en/card/W511615572",
@@ -3435,8 +4157,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nha tho Tan Lang",
-    "intro": "OpenTripMap lists Nha tho Tan Lang as a place of worship."
+    "nameEn": "Tan Lang Church",
+    "intro": "Tan Lang Church is mapped as a Christian place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/511615572"
+    ]
   },
   {
     "id": "OTM_VN_37_W804545969",
@@ -3455,7 +4181,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Parish Church of Phu Ly",
-    "intro": "OpenTripMap lists Parish Church of Phu Ly as a church."
+    "intro": "Parish Church of Phu Ly is mapped as a Christian church.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/804545969"
+    ]
   },
   {
     "id": "OTM_VN_37_N6307426385",
@@ -3474,7 +4204,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Thap chua tam truc",
-    "intro": "OpenTripMap lists Thap chua tam truc as a museum."
+    "intro": "Thap chua tam truc is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6307426385"
+    ]
   },
   {
     "id": "OTM_VN_37_N6707397288",
@@ -3493,7 +4227,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Buddha Sakyamuni Hall",
-    "intro": "OpenTripMap lists The Buddha Sakyamuni Hall as a cultural site."
+    "intro": "The Buddha Sakyamuni Hall is mapped as a cultural site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6707397288"
+    ]
   },
   {
     "id": "OTM_VN_37_N6707397289",
@@ -3512,7 +4250,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trung tam Hoi nghi Tam Chuc",
-    "intro": "OpenTripMap lists Trung tam Hoi nghi Tam Chuc as a cultural site."
+    "intro": "Trung tam Hoi nghi Tam Chuc is mapped as a cultural site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N6707397289"
+    ]
   },
   {
     "id": "OTM_VN_37_W161664822",
@@ -3531,7 +4273,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phat Diem Cathedral",
-    "intro": "OpenTripMap lists Phat Diem Cathedral as a cathedral."
+    "intro": "Phat Diem Cathedral is mapped as a Roman Catholic cathedral.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/161664822"
+    ]
   },
   {
     "id": "OTM_VN_37_Q73529",
@@ -3550,7 +4296,12 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Roman Catholic Diocese of Bui Chu",
-    "intro": "OpenTripMap lists Roman Catholic Diocese of Bui Chu as a place of worship."
+    "intro": "Wikidata identifies Roman Catholic Diocese of Bui Chu as a diocese of the Catholic Church.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q73529",
+      "https://en.wikipedia.org/wiki/Diocese_of_B%C3%B9i_Chu"
+    ]
   },
   {
     "id": "OTM_VN_37_Q73481",
@@ -3569,7 +4320,12 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Roman Catholic Diocese of Phat Diem",
-    "intro": "OpenTripMap lists Roman Catholic Diocese of Phat Diem as a place of worship."
+    "intro": "Wikidata identifies Roman Catholic Diocese of Phat Diem as a diocese of the Catholic Church.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q73481",
+      "https://en.wikipedia.org/wiki/Diocese_of_Ph%C3%A1t_Di%E1%BB%87m"
+    ]
   },
   {
     "id": "OTM_VN_37_Q10834009",
@@ -3588,7 +4344,12 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Basilica of Immaculate Conception, Phu Nhai",
-    "intro": "OpenTripMap lists Basilica of Immaculate Conception, Phu Nhai as a church."
+    "intro": "Wikidata identifies Basilica of Immaculate Conception, Phu Nhai as a church in Xuan Truong, Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q10834009",
+      "https://en.wikipedia.org/wiki/Basilica_of_Immaculate_Conception%2C_Phu_Nhai"
+    ]
   },
   {
     "id": "OTM_VN_37_Q10748515",
@@ -3607,7 +4368,12 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Pho Minh Temple",
-    "intro": "OpenTripMap lists Pho Minh Temple as a Buddhist site."
+    "intro": "Wikidata identifies Pho Minh Temple as a Buddhist temple in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q10748515",
+      "https://en.wikipedia.org/wiki/Ph%E1%BB%95_Minh_Temple"
+    ]
   },
   {
     "id": "OTM_VN_37_N5348532724",
@@ -3626,7 +4392,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Kim Son Covered Wooden Bridge",
-    "intro": "Kim Son Covered Wooden Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Kim Son Covered Wooden Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5348532724"
+    ]
   },
   {
     "id": "OTM_VN_37_Q10748441",
@@ -3645,7 +4415,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Keo Hanh Thien Pagoda",
-    "intro": "OpenTripMap lists Keo Hanh Thien Pagoda as a Buddhist site."
+    "intro": "Keo Hanh Thien Pagoda is mapped as a Buddhist site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/Q10748441"
+    ]
   },
   {
     "id": "OTM_VN_37_N5281436822",
@@ -3664,7 +4438,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Kim Son, Ninh Binh",
-    "intro": "OpenTripMap lists Kim Son, Ninh Binh as a cultural site."
+    "intro": "Kim Son, Ninh Binh is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5281436822"
+    ]
   },
   {
     "id": "OTM_VN_37_W297876178",
@@ -3683,7 +4461,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Sacred Heart Chapel",
-    "intro": "OpenTripMap lists Sacred Heart Chapel as a place of worship."
+    "intro": "Sacred Heart Chapel is mapped as a Roman Catholic place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/297876178"
+    ]
   },
   {
     "id": "OTM_VN_37_W161671244",
@@ -3702,7 +4484,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Bell Tower",
-    "intro": "The Bell Tower is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records The Bell Tower as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W161671244"
+    ]
   },
   {
     "id": "OTM_VN_37_N5348990923",
@@ -3721,7 +4507,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lourdes Grotto",
-    "intro": "OpenTripMap lists Lourdes Grotto as a cultural site."
+    "intro": "Lourdes Grotto is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5348990923"
+    ]
   },
   {
     "id": "OTM_VN_37_N4888868574",
@@ -3740,7 +4530,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ho Pham Church",
-    "intro": "OpenTripMap lists Ho Pham Church as a place of worship."
+    "intro": "Ho Pham Church is mapped as a place of worship in Kim Son.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4888868574"
+    ]
   },
   {
     "id": "OTM_VN_37_N5350260625",
@@ -3759,7 +4553,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Church",
-    "intro": "Church is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Church as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5350260625"
+    ]
   },
   {
     "id": "OTM_VN_37_N1726872065",
@@ -3778,7 +4576,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lac Thien Pagoda",
-    "intro": "OpenTripMap lists Lac Thien Pagoda as a Buddhist site."
+    "intro": "Lac Thien Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1726872065"
+    ]
   },
   {
     "id": "OTM_VN_37_N5348990925",
@@ -3797,7 +4599,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Men at War Statue",
-    "intro": "Men at War Statue is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Men at War Statue as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5348990925"
+    ]
   },
   {
     "id": "OTM_VN_37_N5348990926",
@@ -3816,7 +4622,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Local Market",
-    "intro": "Local Market is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Local Market as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5348990926"
+    ]
   },
   {
     "id": "OTM_VN_37_N4049621016",
@@ -3835,7 +4645,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "An Quang Pagoda",
-    "intro": "OpenTripMap lists An Quang Pagoda as a place of worship."
+    "intro": "An Quang Pagoda is mapped as a place of worship in Kim Son.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4049621016"
+    ]
   },
   {
     "id": "OTM_VN_37_W161659397",
@@ -3854,7 +4668,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dong Dac Pagoda",
-    "intro": "OpenTripMap lists Dong Dac Pagoda as a Buddhist site."
+    "intro": "Dong Dac Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/161659397"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515324",
@@ -3873,7 +4691,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ferry Crossing - 8,000₫. One way. Feb.2018",
-    "intro": "Ferry Crossing - 8,000₫. One way. Feb.2018 is listed as a point of interest on OpenTripMap."
+    "intro": "Ferry Crossing - 8,000₫. One way. Feb.2018 is mapped as a ferry terminal.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5358515324"
+    ]
   },
   {
     "id": "OTM_VN_37_W163105323",
@@ -3892,7 +4714,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phu Van Cat",
-    "intro": "OpenTripMap lists Phu Van Cat as a museum."
+    "intro": "Phu Van Cat is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/163105323"
+    ]
   },
   {
     "id": "OTM_VN_37_W163105324",
@@ -3911,7 +4737,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phu Van Cat",
-    "intro": "OpenTripMap lists Phu Van Cat as a Buddhist site."
+    "intro": "Phu Van Cat is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/163105324"
+    ]
   },
   {
     "id": "OTM_VN_37_N4443409292",
@@ -3930,7 +4760,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dong lang - khang cuong- yen khanh- ninh binh",
-    "intro": "OpenTripMap lists Dong lang - khang cuong- yen khanh- ninh binh as a memorial."
+    "intro": "Dong lang - khang cuong- yen khanh- ninh binh is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4443409292"
+    ]
   },
   {
     "id": "OTM_VN_37_N8789675753",
@@ -3949,7 +4783,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "An Thinh Temple",
-    "intro": "OpenTripMap lists An Thinh Temple as a place of worship."
+    "intro": "An Thinh Temple is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8789675753"
+    ]
   },
   {
     "id": "OTM_VN_37_N1749150841",
@@ -3968,7 +4806,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Mau Tomb",
-    "intro": "OpenTripMap lists Mau Tomb as a memorial."
+    "intro": "Mau Tomb is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1749150841"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515326",
@@ -3987,7 +4829,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Old Church",
-    "intro": "OpenTripMap lists Old Church as a place of worship."
+    "intro": "Old Church is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5358515326"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358502323",
@@ -4006,7 +4852,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Large Cathedral",
-    "intro": "OpenTripMap lists Large Cathedral as a place of worship."
+    "intro": "Large Cathedral is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5358502323"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515922",
@@ -4025,13 +4875,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ferry Crossing - 7,000₫. One way. Feb.2018",
-    "intro": "Ferry Crossing - 7,000₫. One way. Feb.2018 is listed as a point of interest on OpenTripMap."
+    "intro": "Ferry Crossing - 7,000₫. One way. Feb.2018 is mapped as a ferry terminal.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5358515922"
+    ]
   },
   {
     "id": "OTM_VN_37_W886895055",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nghia trang Tra Thuy",
+    "name": "Tra Thuy Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W886895055",
     "sourceUrl": "https://opentripmap.com/en/card/W886895055",
@@ -4043,8 +4897,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nghia trang Tra Thuy",
-    "intro": "OpenTripMap lists Nghia trang Tra Thuy as a cemetery."
+    "nameEn": "Tra Thuy Cemetery",
+    "intro": "Tra Thuy Cemetery is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W886895055"
+    ]
   },
   {
     "id": "OTM_VN_37_N5358515327",
@@ -4063,13 +4921,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Luong Pagoda Covered Bridge",
-    "intro": "Luong Pagoda Covered Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Luong Pagoda Covered Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5358515327"
+    ]
   },
   {
     "id": "OTM_VN_37_W886905149",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Khu tuong niem co TBT Truong Chinh",
+    "name": "Co TBT Truong Chinh Memorial Site",
     "source": "OpenTripMap",
     "sourceId": "W886905149",
     "sourceUrl": "https://opentripmap.com/en/card/W886905149",
@@ -4081,8 +4943,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Khu tuong niem co TBT Truong Chinh",
-    "intro": "OpenTripMap lists Khu tuong niem co TBT Truong Chinh as a memorial."
+    "nameEn": "Co TBT Truong Chinh Memorial Site",
+    "intro": "Co TBT Truong Chinh Memorial Site is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/886905149"
+    ]
   },
   {
     "id": "OTM_VN_37_N4530874190",
@@ -4101,7 +4967,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "an ninh thon",
-    "intro": "OpenTripMap lists an ninh thon as a place of worship."
+    "intro": "an ninh thon is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4530874190"
+    ]
   },
   {
     "id": "OTM_VN_37_N8318512812",
@@ -4120,13 +4990,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dong Pagoda",
-    "intro": "OpenTripMap lists Dong Pagoda as a place of worship."
+    "intro": "Dong Pagoda is mapped as a place of worship in commune of Nam Cuong, district of Nam Truc.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8318512812"
+    ]
   },
   {
     "id": "OTM_VN_37_W772876622",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nghia Trang liet si xa Tho Nghiep",
+    "name": "Tho Nghiep Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W772876622",
     "sourceUrl": "https://opentripmap.com/en/card/W772876622",
@@ -4138,14 +5012,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nghia Trang liet si xa Tho Nghiep",
-    "intro": "OpenTripMap lists Nghia Trang liet si xa Tho Nghiep as a cemetery."
+    "nameEn": "Tho Nghiep Commune Martyrs' Cemetery",
+    "intro": "Tho Nghiep Commune Martyrs' Cemetery is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W772876622"
+    ]
   },
   {
     "id": "OTM_VN_37_W886897748",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nghia trang Quan Cong",
+    "name": "Cong District Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W886897748",
     "sourceUrl": "https://opentripmap.com/en/card/W886897748",
@@ -4157,14 +5035,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nghia trang Quan Cong",
-    "intro": "OpenTripMap lists Nghia trang Quan Cong as a cemetery."
+    "nameEn": "Cong District Cemetery",
+    "intro": "Cong District Cemetery is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W886897748"
+    ]
   },
   {
     "id": "OTM_VN_37_N1749371775",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "UBND Giao Lac",
+    "name": "Giao Lac People's Committee Office",
     "source": "OpenTripMap",
     "sourceId": "N1749371775",
     "sourceUrl": "https://opentripmap.com/en/card/N1749371775",
@@ -4176,8 +5058,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "UBND Giao Lac",
-    "intro": "OpenTripMap lists UBND Giao Lac as a museum."
+    "nameEn": "Giao Lac People's Committee Office",
+    "intro": "Giao Lac People's Committee Office is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1749371775"
+    ]
   },
   {
     "id": "OTM_VN_37_W886895053",
@@ -4196,7 +5082,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "to ho Pham Church",
-    "intro": "OpenTripMap lists to ho Pham Church as a place of worship."
+    "intro": "to ho Pham Church is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/886895053"
+    ]
   },
   {
     "id": "OTM_VN_37_N7236153086",
@@ -4215,7 +5105,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lotte Cinema",
-    "intro": "OpenTripMap lists Lotte Cinema as a cultural site."
+    "intro": "Lotte Cinema is mapped as a cinema.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7236153086"
+    ]
   },
   {
     "id": "OTM_VN_37_W752018075",
@@ -4234,7 +5128,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Olympiastadion",
-    "intro": "Olympiastadion is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Olympiastadion as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W752018075"
+    ]
   },
   {
     "id": "OTM_VN_37_N5065270751",
@@ -4253,7 +5151,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "lon Church",
-    "intro": "OpenTripMap lists lon Church as a place of worship."
+    "intro": "lon Church is mapped as a Christian place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5065270751"
+    ]
   },
   {
     "id": "OTM_VN_37_N5059604715",
@@ -4272,7 +5174,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Mo nha tho Tran Te Xuong",
-    "intro": "OpenTripMap lists Mo nha tho Tran Te Xuong as a historic site."
+    "intro": "Mo nha tho Tran Te Xuong is mapped as a tomb.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5059604715"
+    ]
   },
   {
     "id": "OTM_VN_37_N8512657017",
@@ -4291,13 +5197,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ca Pagoda",
-    "intro": "OpenTripMap lists Ca Pagoda as a Buddhist site."
+    "intro": "Ca Pagoda is mapped as a Buddhist site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N8512657017"
+    ]
   },
   {
     "id": "OTM_VN_37_W918137535",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nghia trang liet sy Loc Ha",
+    "name": "Loc Ha Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W918137535",
     "sourceUrl": "https://opentripmap.com/en/card/W918137535",
@@ -4309,8 +5219,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nghia trang liet sy Loc Ha",
-    "intro": "OpenTripMap lists Nghia trang liet sy Loc Ha as a cemetery."
+    "nameEn": "Loc Ha Martyrs' Cemetery",
+    "intro": "Loc Ha Martyrs' Cemetery is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W918137535"
+    ]
   },
   {
     "id": "OTM_VN_37_N7236288185",
@@ -4329,7 +5243,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Shrine and View of Red River",
-    "intro": "OpenTripMap lists Shrine and View of Red River as a place of worship."
+    "intro": "Shrine and View of Red River is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/7236288185"
+    ]
   },
   {
     "id": "OTM_VN_37_W770242604",
@@ -4348,7 +5266,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "tinh Nam Dinh Museum",
-    "intro": "OpenTripMap lists tinh Nam Dinh Museum as a museum."
+    "intro": "tinh Nam Dinh Museum is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/770242604"
+    ]
   },
   {
     "id": "OTM_VN_37_W161668643",
@@ -4367,7 +5289,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Nam Thanh Theatre",
-    "intro": "OpenTripMap lists Nam Thanh Theatre as a cultural site."
+    "intro": "Nam Thanh Theatre is mapped as a theater.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/161668643"
+    ]
   },
   {
     "id": "OTM_VN_37_N5061218090",
@@ -4386,7 +5312,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "3-2",
-    "intro": "OpenTripMap lists 3-2 as a cultural site."
+    "intro": "3-2 is mapped as a cultural site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5061218090"
+    ]
   },
   {
     "id": "OTM_VN_37_N5059636986",
@@ -4405,7 +5335,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trung tam dien anh sinh vien",
-    "intro": "OpenTripMap lists Trung tam dien anh sinh vien as a cultural site."
+    "intro": "Trung tam dien anh sinh vien is mapped as a cultural site.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5059636986"
+    ]
   },
   {
     "id": "OTM_VN_37_N3017769609",
@@ -4424,7 +5358,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "St Peter's statue",
-    "intro": "OpenTripMap lists St Peter's statue as a sculpture."
+    "intro": "St Peter's statue is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3017769609"
+    ]
   },
   {
     "id": "OTM_VN_37_W297876176",
@@ -4443,7 +5381,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Saint Peter Chapel",
-    "intro": "OpenTripMap lists Saint Peter Chapel as a place of worship."
+    "intro": "Saint Peter Chapel is mapped as a Roman Catholic place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/297876176"
+    ]
   },
   {
     "id": "OTM_VN_37_W297876177",
@@ -4462,7 +5404,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Saint Roch Chapel",
-    "intro": "OpenTripMap lists Saint Roch Chapel as a place of worship."
+    "intro": "Saint Roch Chapel is mapped as a Roman Catholic place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/297876177"
+    ]
   },
   {
     "id": "OTM_VN_37_W160544890",
@@ -4481,7 +5427,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Nguyen Cong Tru Temple",
-    "intro": "OpenTripMap lists Nguyen Cong Tru Temple as a place of worship."
+    "intro": "Nguyen Cong Tru Temple is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/160544890"
+    ]
   },
   {
     "id": "OTM_VN_37_N2593665548",
@@ -4500,7 +5450,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trung Linh Church",
-    "intro": "OpenTripMap lists Trung Linh Church as a place of worship."
+    "intro": "Trung Linh Church is mapped as a Christian place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/2593665548"
+    ]
   },
   {
     "id": "OTM_VN_37_W773078223",
@@ -4519,7 +5473,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "- Chua Tu Lac Temple",
-    "intro": "OpenTripMap lists - Chua Tu Lac Temple as a Buddhist site."
+    "intro": "- Chua Tu Lac Temple is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/773078223"
+    ]
   },
   {
     "id": "OTM_VN_37_W773078222",
@@ -4538,7 +5496,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "lang Lac Nghiep Temple",
-    "intro": "OpenTripMap lists lang Lac Nghiep Temple as a place of worship."
+    "intro": "lang Lac Nghiep Temple is mapped as a temple.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/773078222"
+    ]
   },
   {
     "id": "OTM_VN_37_W886897750",
@@ -4557,7 +5519,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "to ho Ngo Church",
-    "intro": "OpenTripMap lists to ho Ngo Church as a place of worship."
+    "intro": "to ho Ngo Church is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/886897750"
+    ]
   },
   {
     "id": "OTM_VN_37_W886895052",
@@ -4576,7 +5542,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tra Thuy Pagoda",
-    "intro": "OpenTripMap lists Tra Thuy Pagoda as a Buddhist site."
+    "intro": "Tra Thuy Pagoda is mapped as a Buddhist place of worship in Xuan Truong.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/886895052"
+    ]
   },
   {
     "id": "OTM_VN_37_W917223595",
@@ -4595,7 +5565,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Khoai Dong Church",
-    "intro": "OpenTripMap lists Khoai Dong Church as a place of worship."
+    "intro": "Khoai Dong Church is mapped as a church.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/917223595"
+    ]
   },
   {
     "id": "OTM_VN_37_W918491414",
@@ -4614,7 +5588,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phu Nghia Pagoda",
-    "intro": "OpenTripMap lists Phu Nghia Pagoda as a Buddhist site."
+    "intro": "Phu Nghia Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/918491414"
+    ]
   },
   {
     "id": "OTM_VN_37_W770242605",
@@ -4633,7 +5611,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "det may Viet Nam Museum",
-    "intro": "OpenTripMap lists det may Viet Nam Museum as a museum."
+    "intro": "det may Viet Nam Museum is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/770242605"
+    ]
   },
   {
     "id": "OTM_VN_37_W297876179",
@@ -4652,13 +5634,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Nha truyen thong",
-    "intro": "OpenTripMap lists Nha truyen thong as a museum."
+    "intro": "Nha truyen thong is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/297876179"
+    ]
   },
   {
     "id": "OTM_VN_37_N6338351682",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "nha van hoa - Bao Tang xa Lien Minh",
+    "name": "Bao Tang xa Lien Minh Cultural Center",
     "source": "OpenTripMap",
     "sourceId": "N6338351682",
     "sourceUrl": "https://opentripmap.com/en/card/N6338351682",
@@ -4670,8 +5656,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "nha van hoa - Bao Tang xa Lien Minh",
-    "intro": "OpenTripMap lists nha van hoa - Bao Tang xa Lien Minh as a museum."
+    "nameEn": "Bao Tang xa Lien Minh Cultural Center",
+    "intro": "Bao Tang xa Lien Minh Cultural Center is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/6338351682"
+    ]
   },
   {
     "id": "OTM_VN_37_W161870867",
@@ -4690,7 +5680,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Rap chieu bong Kim Mau",
-    "intro": "OpenTripMap lists Rap chieu bong Kim Mau as a cultural site."
+    "intro": "Rap chieu bong Kim Mau is mapped as a cinema.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/161870867"
+    ]
   },
   {
     "id": "OTM_VN_37_N4285695789",
@@ -4709,7 +5703,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Big C. Lotteria, Lotte Cinema",
-    "intro": "OpenTripMap lists Big C. Lotteria, Lotte Cinema as a cultural site."
+    "intro": "Big C. Lotteria, Lotte Cinema is mapped as a cinema.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4285695789"
+    ]
   },
   {
     "id": "OTM_VN_37_N3017769605",
@@ -4728,7 +5726,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Statue of Christ",
-    "intro": "OpenTripMap lists The Statue of Christ as a sculpture."
+    "intro": "The Statue of Christ is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3017769605"
+    ]
   },
   {
     "id": "OTM_VN_37_N3017769608",
@@ -4747,7 +5749,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "St Paul's statue",
-    "intro": "OpenTripMap lists St Paul's statue as a sculpture."
+    "intro": "St Paul's statue is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3017769608"
+    ]
   },
   {
     "id": "OTM_VN_37_N3017769607",
@@ -4766,7 +5772,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Calvary",
-    "intro": "OpenTripMap lists The Calvary as a sculpture."
+    "intro": "The Calvary is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3017769607"
+    ]
   },
   {
     "id": "OTM_VN_37_N3017769606",
@@ -4785,13 +5795,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lo Duc Mountain",
-    "intro": "OpenTripMap lists Lo Duc Mountain as a sculpture."
+    "intro": "Lo Duc Mountain is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3017769606"
+    ]
   },
   {
     "id": "OTM_VN_37_N8789672620",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nghia trang liet si Xa Nghia Thai",
+    "name": "Nghia Thai Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N8789672620",
     "sourceUrl": "https://opentripmap.com/en/card/N8789672620",
@@ -4803,14 +5817,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nghia trang liet si Xa Nghia Thai",
-    "intro": "OpenTripMap lists Nghia trang liet si Xa Nghia Thai as a memorial."
+    "nameEn": "Nghia Thai Commune Martyrs' Cemetery",
+    "intro": "Nghia Thai Commune Martyrs' Cemetery is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8789672620"
+    ]
   },
   {
     "id": "OTM_VN_37_W886904068",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Khu tuong niem liet si huyen Xuan Truong",
+    "name": "Liet si huyen Xuan Truong Memorial Site",
     "source": "OpenTripMap",
     "sourceId": "W886904068",
     "sourceUrl": "https://opentripmap.com/en/card/W886904068",
@@ -4822,8 +5840,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Khu tuong niem liet si huyen Xuan Truong",
-    "intro": "OpenTripMap lists Khu tuong niem liet si huyen Xuan Truong as a memorial."
+    "nameEn": "Liet si huyen Xuan Truong Memorial Site",
+    "intro": "Liet si huyen Xuan Truong Memorial Site is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/886904068"
+    ]
   },
   {
     "id": "OTM_VN_37_N1274538648",
@@ -4842,13 +5864,17 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tuong TBT Truong Chinh",
-    "intro": "OpenTripMap lists Tuong TBT Truong Chinh as a memorial."
+    "intro": "Tuong TBT Truong Chinh is mapped as a monument.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/1274538648"
+    ]
   },
   {
     "id": "OTM_VN_37_N5059604711",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Tuong dai Tran Hung Dao",
+    "name": "Tran Hung Dao Monument",
     "source": "OpenTripMap",
     "sourceId": "N5059604711",
     "sourceUrl": "https://opentripmap.com/en/card/N5059604711",
@@ -4860,14 +5886,18 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Tuong dai Tran Hung Dao",
-    "intro": "OpenTripMap lists Tuong dai Tran Hung Dao as a memorial."
+    "nameEn": "Tran Hung Dao Monument",
+    "intro": "Tran Hung Dao Monument is mapped as a memorial.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5059604711"
+    ]
   },
   {
     "id": "OTM_VN_37_W886897749",
     "destinationId": "VN_37",
     "city": "Ninh Binh",
-    "name": "Nghia trang Quan Cong",
+    "name": "Cong District Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W886897749",
     "sourceUrl": "https://opentripmap.com/en/card/W886897749",
@@ -4879,8 +5909,12 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Nghia trang Quan Cong",
-    "intro": "OpenTripMap lists Nghia trang Quan Cong as a cemetery."
+    "nameEn": "Cong District Cemetery",
+    "intro": "Cong District Cemetery is mapped as a cemetery.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W886897749"
+    ]
   },
   {
     "id": "OTM_VN_37_W297876175",
@@ -4899,7 +5933,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Saint Joseph Chapel",
-    "intro": "OpenTripMap lists Saint Joseph Chapel as a place of worship."
+    "intro": "Saint Joseph Chapel is mapped as a Roman Catholic place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/297876175"
+    ]
   },
   {
     "id": "OTM_VN_37_N8789672821",
@@ -4918,7 +5956,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tran Khe Temple",
-    "intro": "OpenTripMap lists Tran Khe Temple as a place of worship."
+    "intro": "Tran Khe Temple is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8789672821"
+    ]
   },
   {
     "id": "OTM_VN_37_N8789675821",
@@ -4937,7 +5979,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Thuong Ky Temple",
-    "intro": "OpenTripMap lists Thuong Ky Temple as a place of worship."
+    "intro": "Thuong Ky Temple is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8789675821"
+    ]
   },
   {
     "id": "OTM_VN_37_N8789672718",
@@ -4956,7 +6002,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Thuong Ky pagoda",
-    "intro": "OpenTripMap lists Thuong Ky pagoda as a place of worship."
+    "intro": "Thuong Ky pagoda is mapped as a place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8789672718"
+    ]
   },
   {
     "id": "OTM_VN_37_W773731956",
@@ -4975,7 +6025,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Quan Cong Church",
-    "intro": "OpenTripMap lists Quan Cong Church as a place of worship."
+    "intro": "Quan Cong Church is mapped as a church.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/773731956"
+    ]
   },
   {
     "id": "OTM_VN_37_W917303370",
@@ -4994,7 +6048,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phu Long",
-    "intro": "OpenTripMap lists Phu Long as a place of worship."
+    "intro": "Phu Long is mapped as a church.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/917303370"
+    ]
   },
   {
     "id": "OTM_VN_37_W297876180",
@@ -5013,7 +6071,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phat Diem Rock Church",
-    "intro": "OpenTripMap lists Phat Diem Rock Church as a church."
+    "intro": "Phat Diem Rock Church is mapped as a Catholic chapel.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/297876180"
+    ]
   },
   {
     "id": "OTM_VN_37_W773737996",
@@ -5032,7 +6094,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cat Tuong Pagoda",
-    "intro": "OpenTripMap lists Cat Tuong Pagoda as a Buddhist site."
+    "intro": "Cat Tuong Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/773737996"
+    ]
   },
   {
     "id": "OTM_VN_37_W163105543",
@@ -5051,7 +6117,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phu Tien Huong",
-    "intro": "OpenTripMap lists Phu Tien Huong as a Buddhist site."
+    "intro": "Phu Tien Huong is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/163105543"
+    ]
   },
   {
     "id": "OTM_VN_37_N8512652021",
@@ -5070,7 +6140,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phu Long Pagoda",
-    "intro": "OpenTripMap lists Phu Long Pagoda as a Buddhist site."
+    "intro": "Phu Long Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/8512652021"
+    ]
   },
   {
     "id": "OTM_VN_37_W916865965",
@@ -5089,7 +6163,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Vong Cung Pagoda",
-    "intro": "OpenTripMap lists Vong Cung Pagoda as a Buddhist site."
+    "intro": "Vong Cung Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/916865965"
+    ]
   },
   {
     "id": "OTM_VN_37_W773738026",
@@ -5108,7 +6186,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lac Nghiep Pagoda",
-    "intro": "OpenTripMap lists Lac Nghiep Pagoda as a Buddhist site."
+    "intro": "Lac Nghiep Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/773738026"
+    ]
   },
   {
     "id": "OTM_VN_37_N5349009821",
@@ -5127,7 +6209,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Luu Phuong Bridge",
-    "intro": "Luu Phuong Bridge is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Luu Phuong Bridge as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5349009821"
+    ]
   },
   {
     "id": "OTM_VN_37_N5348990924",
@@ -5146,7 +6232,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Father Six Tomb",
-    "intro": "Father Six Tomb is listed as a point of interest on OpenTripMap."
+    "intro": "Father Six Tomb is mapped as a tomb.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/5348990924"
+    ]
   },
   {
     "id": "OTM_VN_37_N5348989126",
@@ -5165,7 +6255,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Lake",
-    "intro": "The Lake is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records The Lake as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5348989126"
+    ]
   },
   {
     "id": "OTM_VN_37_N5361240624",
@@ -5184,7 +6278,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Luong Pagoda",
-    "intro": "Luong Pagoda is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Luong Pagoda as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N5361240624"
+    ]
   },
   {
     "id": "OTM_VN_37_N3017769604",
@@ -5203,7 +6301,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bethlehem Grotto",
-    "intro": "OpenTripMap lists Bethlehem Grotto as a sculpture."
+    "intro": "Bethlehem Grotto is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/3017769604"
+    ]
   },
   {
     "id": "OTM_VN_37_N2593687528",
@@ -5222,7 +6324,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phuc Lam Pagoda",
-    "intro": "OpenTripMap lists Phuc Lam Pagoda as a Buddhist site."
+    "intro": "Phuc Lam Pagoda is mapped as a Buddhist place of worship.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/2593687528"
+    ]
   },
   {
     "id": "OTM_VN_37_N4712948589",
@@ -5241,7 +6347,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bo Xa pagoda",
-    "intro": "Bo Xa pagoda is listed as a point of interest on OpenTripMap."
+    "intro": "OpenTripMap records Bo Xa pagoda as a point of interest. A specific description is not yet available.",
+    "introEvidence": "limited_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/N4712948589"
+    ]
   },
   {
     "id": "OTM_VN_37_N4900690486",
@@ -5260,7 +6370,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tran Thuong Temple",
-    "intro": "OpenTripMap lists Tran Thuong Temple as a place of worship."
+    "intro": "Tran Thuong Temple is mapped as a place of worship in Chan Ly.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4900690486"
+    ]
   },
   {
     "id": "OTM_VN_37_N4886978066",
@@ -5279,7 +6393,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "lang Dong Yen Pagoda",
-    "intro": "OpenTripMap lists lang Dong Yen Pagoda as a place of worship."
+    "intro": "lang Dong Yen Pagoda is mapped as a place of worship in Ly Nhan.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4886978066"
+    ]
   },
   {
     "id": "OTM_VN_37_N4900690923",
@@ -5298,7 +6416,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Thong Pagoda",
-    "intro": "OpenTripMap lists Thong Pagoda as a place of worship."
+    "intro": "Thong Pagoda is mapped as a place of worship in Ly Nhan.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4900690923"
+    ]
   },
   {
     "id": "OTM_VN_37_N4886977396",
@@ -5317,7 +6439,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "lang Dong Yen Communal House",
-    "intro": "OpenTripMap lists lang Dong Yen Communal House as a place of worship."
+    "intro": "lang Dong Yen Communal House is mapped as a place of worship in Ly Nhan.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4886977396"
+    ]
   },
   {
     "id": "OTM_VN_37_N4886972160",
@@ -5336,7 +6462,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "ho Tran Duy toc Church",
-    "intro": "OpenTripMap lists ho Tran Duy toc Church as a place of worship."
+    "intro": "ho Tran Duy toc Church is mapped as a place of worship in Ly Nhan.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4886972160"
+    ]
   },
   {
     "id": "OTM_VN_37_R7128004",
@@ -5355,6 +6485,11 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Xuan Thuy National Park",
-    "intro": "OpenTripMap lists Xuan Thuy National Park as a national park."
+    "intro": "Wikidata identifies Xuan Thuy National Park as a national park.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q1583627",
+      "https://en.wikipedia.org/wiki/Xu%C3%A2n_Th%E1%BB%A7y_National_Park"
+    ]
   }
 ]

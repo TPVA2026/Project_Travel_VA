@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_19_N9028183716",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Chùa Chung",
+    "city": "Thai Nguyen",
+    "name": "Chung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N9028183716",
     "sourceUrl": "https://opentripmap.com/en/card/N9028183716",
@@ -13,13 +13,15 @@
     "longitude": 105.83612823486328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chung Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028112977",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Chùa Bá Xuyên",
+    "city": "Thai Nguyen",
+    "name": "Ba Xuyen Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N9028112977",
     "sourceUrl": "https://opentripmap.com/en/card/N9028112977",
@@ -29,13 +31,15 @@
     "longitude": 105.83289337158203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Xuyen Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028202321",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Đền Thanh Lâm",
+    "city": "Thai Nguyen",
+    "name": "Thanh Lam Temple",
     "source": "OpenTripMap",
     "sourceId": "N9028202321",
     "sourceUrl": "https://opentripmap.com/en/card/N9028202321",
@@ -45,13 +49,15 @@
     "longitude": 105.85770416259766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Lam Temple",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N7165732721",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Đền Giá",
+    "city": "Thai Nguyen",
+    "name": "Gia Temple",
     "source": "OpenTripMap",
     "sourceId": "N7165732721",
     "sourceUrl": "https://opentripmap.com/en/card/N7165732721",
@@ -61,13 +67,15 @@
     "longitude": 105.89685821533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gia Temple",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028202322",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Đền Mẫu",
+    "city": "Thai Nguyen",
+    "name": "Mother Goddess Temple",
     "source": "OpenTripMap",
     "sourceId": "N9028202322",
     "sourceUrl": "https://opentripmap.com/en/card/N9028202322",
@@ -77,13 +85,15 @@
     "longitude": 105.86149597167969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mother Goddess Temple",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4756246029",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Nhà Thờ Thiên Chúa Giáo",
+    "city": "Thai Nguyen",
+    "name": "Thien Chua Giao Church",
     "source": "OpenTripMap",
     "sourceId": "N4756246029",
     "sourceUrl": "https://opentripmap.com/en/card/N4756246029",
@@ -93,13 +103,15 @@
     "longitude": 105.90982818603516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Chua Giao Church",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N7147983914",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Chùa Phú Cốc",
+    "city": "Thai Nguyen",
+    "name": "Phu Coc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7147983914",
     "sourceUrl": "https://opentripmap.com/en/card/N7147983914",
@@ -109,13 +121,15 @@
     "longitude": 105.89678955078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Coc Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N7165732722",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Chùa Đôi Cao",
+    "city": "Thai Nguyen",
+    "name": "Doi Cao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7165732722",
     "sourceUrl": "https://opentripmap.com/en/card/N7165732722",
@@ -125,13 +139,15 @@
     "longitude": 105.89350128173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Doi Cao Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028127523",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Chùa La Cảnh",
+    "city": "Thai Nguyen",
+    "name": "La Canh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N9028127523",
     "sourceUrl": "https://opentripmap.com/en/card/N9028127523",
@@ -141,12 +157,14 @@
     "longitude": 105.82804107666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "La Canh Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5613572021",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Cua Tu waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5613572021",
@@ -157,13 +175,15 @@
     "longitude": 105.54499053955078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cua Tu waterfall",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N3505512467",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Đài tưởng niệm Liệt sỹ xã Quyết Thắng",
+    "city": "Thai Nguyen",
+    "name": "Xa Quyet Thang Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "N3505512467",
     "sourceUrl": "https://opentripmap.com/en/card/N3505512467",
@@ -173,12 +193,14 @@
     "longitude": 105.7933120727539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xa Quyet Thang Martyrs' Memorial",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4328915189",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Home",
     "source": "OpenTripMap",
     "sourceId": "N4328915189",
@@ -189,12 +211,14 @@
     "longitude": 105.8028793334961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Home",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5630654722",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Road to Cua Tu waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5630654722",
@@ -205,12 +229,14 @@
     "longitude": 105.62623596191406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Road to Cua Tu waterfall",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5613586321",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "New Road Thai Nguyen to Bac Kan",
     "source": "OpenTripMap",
     "sourceId": "N5613586321",
@@ -221,13 +247,15 @@
     "longitude": 105.7889175415039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "New Road Thai Nguyen to Bac Kan",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028513683",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Nhà thờ xứ  Thái Nguyên",
+    "city": "Thai Nguyen",
+    "name": "Xu  Thai Nguyen Church",
     "source": "OpenTripMap",
     "sourceId": "N9028513683",
     "sourceUrl": "https://opentripmap.com/en/card/N9028513683",
@@ -237,13 +265,15 @@
     "longitude": 105.84007263183594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xu  Thai Nguyen Church",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N6169503778",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Đài tưởng niệm liệt sĩ huyện Đồng Hỷ",
+    "city": "Thai Nguyen",
+    "name": "Huyen Dong Hy Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "N6169503778",
     "sourceUrl": "https://opentripmap.com/en/card/N6169503778",
@@ -253,12 +283,14 @@
     "longitude": 105.84378051757812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huyen Dong Hy Martyrs' Memorial",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N7782931685",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Archeological Excavations",
     "source": "OpenTripMap",
     "sourceId": "N7782931685",
@@ -269,12 +301,14 @@
     "longitude": 105.88658905029297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Archeological Excavations",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N6283872386",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Tay Ethnic Minority Village",
     "source": "OpenTripMap",
     "sourceId": "N6283872386",
@@ -285,12 +319,14 @@
     "longitude": 105.80316925048828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tay Ethnic Minority Village",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N8263098472",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Mount Elephant",
     "source": "OpenTripMap",
     "sourceId": "N8263098472",
@@ -301,12 +337,14 @@
     "longitude": 105.82804107666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mount Elephant",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5757591021",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Kem La Bang stream",
     "source": "OpenTripMap",
     "sourceId": "N5757591021",
@@ -317,13 +355,15 @@
     "longitude": 105.52381134033203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kem La Bang stream",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4605231290",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Ninh Văn Công",
+    "city": "Thai Nguyen",
+    "name": "Ninh Van Cong",
     "source": "OpenTripMap",
     "sourceId": "N4605231290",
     "sourceUrl": "https://opentripmap.com/en/card/N4605231290",
@@ -333,13 +373,15 @@
     "longitude": 105.54045867919922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ninh Van Cong",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4888677226",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+    "city": "Thai Nguyen",
+    "name": "Van hoa cac Dan toc Viet Nam Museum",
     "source": "OpenTripMap",
     "sourceId": "N4888677226",
     "sourceUrl": "https://opentripmap.com/en/card/N4888677226",
@@ -349,13 +391,15 @@
     "longitude": 105.83875274658203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van hoa cac Dan toc Viet Nam Museum",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_W610426575",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Bảo tàng Lực lượng Vũ trang Việt Bắc Quân khu 1",
+    "city": "Thai Nguyen",
+    "name": "Luc luong Vu trang Viet Bac Quan khu 1 Museum",
     "source": "OpenTripMap",
     "sourceId": "W610426575",
     "sourceUrl": "https://opentripmap.com/en/card/W610426575",
@@ -365,12 +409,14 @@
     "longitude": 105.81971740722656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Luc luong Vu trang Viet Bac Quan khu 1 Museum",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5603343522",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Nam My Van lake view point",
     "source": "OpenTripMap",
     "sourceId": "N5603343522",
@@ -381,12 +427,14 @@
     "longitude": 105.69705963134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam My Van lake view point",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5558218021",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "nam my van - coc lake viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5558218021",
@@ -397,12 +445,14 @@
     "longitude": 105.69706726074219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "nam my van - coc lake viewpoint",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5630671423",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "ATK tourist zone - Ho Chi Minh's house",
     "source": "OpenTripMap",
     "sourceId": "N5630671423",
@@ -413,13 +463,15 @@
     "longitude": 105.50984954833984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "ATK tourist zone - Ho Chi Minh's house",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5227643021",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "nhà hàng beer 158",
+    "city": "Thai Nguyen",
+    "name": "nha hang beer 158",
     "source": "OpenTripMap",
     "sourceId": "N5227643021",
     "sourceUrl": "https://opentripmap.com/en/card/N5227643021",
@@ -429,13 +481,15 @@
     "longitude": 105.83815002441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "nha hang beer 158",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5614527823",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "DEN DUOM",
+    "city": "Thai Nguyen",
+    "name": "DUOM Temple",
     "source": "OpenTripMap",
     "sourceId": "N5614527823",
     "sourceUrl": "https://opentripmap.com/en/card/N5614527823",
@@ -445,13 +499,15 @@
     "longitude": 105.70745086669922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "DUOM Temple",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028225833",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Trường THCS Lương Sơn",
+    "city": "Thai Nguyen",
+    "name": "Truong THCS Luong Son",
     "source": "OpenTripMap",
     "sourceId": "N9028225833",
     "sourceUrl": "https://opentripmap.com/en/card/N9028225833",
@@ -461,13 +517,15 @@
     "longitude": 105.88982391357422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truong THCS Luong Son",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028225834",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Trường THCS Lương Sơn",
+    "city": "Thai Nguyen",
+    "name": "Truong THCS Luong Son",
     "source": "OpenTripMap",
     "sourceId": "N9028225834",
     "sourceUrl": "https://opentripmap.com/en/card/N9028225834",
@@ -477,13 +535,15 @@
     "longitude": 105.89159393310547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truong THCS Luong Son",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028664977",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Gò Đình",
+    "city": "Thai Nguyen",
+    "name": "Go Dinh",
     "source": "OpenTripMap",
     "sourceId": "N9028664977",
     "sourceUrl": "https://opentripmap.com/en/card/N9028664977",
@@ -493,13 +553,15 @@
     "longitude": 105.8644790649414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Go Dinh",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_W888611645",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Tổ đường Kim Sơn",
+    "city": "Thai Nguyen",
+    "name": "To duong Kim Son",
     "source": "OpenTripMap",
     "sourceId": "W888611645",
     "sourceUrl": "https://opentripmap.com/en/card/W888611645",
@@ -509,12 +571,14 @@
     "longitude": 105.84217834472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "To duong Kim Son",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_W888611648",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Great Buddha Hall",
     "source": "OpenTripMap",
     "sourceId": "W888611648",
@@ -525,12 +589,14 @@
     "longitude": 105.84176635742188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Great Buddha Hall",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_W888768368",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Ap Thai Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "W888768368",
@@ -541,12 +607,14 @@
     "longitude": 105.8500747680664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ap Thai Catholic Church",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_W886411672",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Hang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W886411672",
@@ -557,13 +625,15 @@
     "longitude": 105.84203338623047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hang Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028301082",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Chùa Làng Cả",
+    "city": "Thai Nguyen",
+    "name": "Ca Village Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N9028301082",
     "sourceUrl": "https://opentripmap.com/en/card/N9028301082",
@@ -573,13 +643,15 @@
     "longitude": 105.79154205322266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ca Village Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028270697",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Chùa Đản",
+    "city": "Thai Nguyen",
+    "name": "Dan Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N9028270697",
     "sourceUrl": "https://opentripmap.com/en/card/N9028270697",
@@ -589,13 +661,15 @@
     "longitude": 105.80381774902344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dan Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028203890",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Chùa Tân Yên",
+    "city": "Thai Nguyen",
+    "name": "Tan Yen Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N9028203890",
     "sourceUrl": "https://opentripmap.com/en/card/N9028203890",
@@ -605,13 +679,15 @@
     "longitude": 105.85304260253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Yen Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028664980",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Chùa Huống Thượng",
+    "city": "Thai Nguyen",
+    "name": "Huong Thuong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N9028664980",
     "sourceUrl": "https://opentripmap.com/en/card/N9028664980",
@@ -621,13 +697,15 @@
     "longitude": 105.87252807617188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huong Thuong Pagoda",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028664981",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Đền Thượng",
+    "city": "Thai Nguyen",
+    "name": "Thuong Temple",
     "source": "OpenTripMap",
     "sourceId": "N9028664981",
     "sourceUrl": "https://opentripmap.com/en/card/N9028664981",
@@ -637,12 +715,14 @@
     "longitude": 105.87960815429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thuong Temple",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N6280932085",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "wonderland",
     "source": "OpenTripMap",
     "sourceId": "N6280932085",
@@ -653,12 +733,14 @@
     "longitude": 105.76342010498047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "wonderland",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5630745722",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Tan Cuong tea plantation",
     "source": "OpenTripMap",
     "sourceId": "N5630745722",
@@ -669,12 +751,14 @@
     "longitude": 105.75995635986328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Cuong tea plantation",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N6788533685",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Bao Linh Lake",
     "source": "OpenTripMap",
     "sourceId": "N6788533685",
@@ -685,13 +769,15 @@
     "longitude": 105.5793228149414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bao Linh Lake",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N7782931585",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Thac Mua Roi",
+    "city": "Thai Nguyen",
+    "name": "Mua Roi Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N7782931585",
     "sourceUrl": "https://opentripmap.com/en/card/N7782931585",
@@ -701,13 +787,15 @@
     "longitude": 105.9161148071289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mua Roi Waterfall",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N9028513689",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Nhà thờ Thái Nguyên",
+    "city": "Thai Nguyen",
+    "name": "Thai Nguyen Church",
     "source": "OpenTripMap",
     "sourceId": "N9028513689",
     "sourceUrl": "https://opentripmap.com/en/card/N9028513689",
@@ -717,13 +805,15 @@
     "longitude": 105.84691619873047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thai Nguyen Church",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_R7110785",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Ba Bể National Park",
+    "city": "Thai Nguyen",
+    "name": "Ba Be National Park",
     "source": "OpenTripMap",
     "sourceId": "R7110785",
     "sourceUrl": "https://opentripmap.com/en/card/R7110785",
@@ -733,12 +823,14 @@
     "longitude": 105.60789489746094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Be National Park",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_R7109450",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Ba Be Lake",
     "source": "OpenTripMap",
     "sourceId": "R7109450",
@@ -749,12 +841,14 @@
     "longitude": 105.61522674560547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Be Lake",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_Q2889611",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Battle of Phu Tong Hoa",
     "source": "OpenTripMap",
     "sourceId": "Q2889611",
@@ -765,13 +859,15 @@
     "longitude": 105.883056640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Phu Tong Hoa",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4756441640",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Núi Hoa San",
+    "city": "Thai Nguyen",
+    "name": "Hoa San Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4756441640",
     "sourceUrl": "https://opentripmap.com/en/card/N4756441640",
@@ -781,12 +877,14 @@
     "longitude": 105.7882080078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa San Mountain",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4879886024",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Hua Ma Cave",
     "source": "OpenTripMap",
     "sourceId": "N4879886024",
@@ -797,12 +895,14 @@
     "longitude": 105.67671966552734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hua Ma Cave",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4701390389",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Ace-tham kit cave",
     "source": "OpenTripMap",
     "sourceId": "N4701390389",
@@ -813,12 +913,14 @@
     "longitude": 105.63235473632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ace-tham kit cave",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4757530337",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "An Ma Temple",
     "source": "OpenTripMap",
     "sourceId": "N4757530337",
@@ -829,12 +931,14 @@
     "longitude": 105.6155014038086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Ma Temple",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N7085645985",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Nice viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7085645985",
@@ -845,12 +949,14 @@
     "longitude": 105.63306427001953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nice viewpoint",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5244058923",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Pound",
     "source": "OpenTripMap",
     "sourceId": "N5244058923",
@@ -861,12 +967,14 @@
     "longitude": 105.6170425415039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pound",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5546826124",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Intersection street 276 to the north QL34",
     "source": "OpenTripMap",
     "sourceId": "N5546826124",
@@ -877,12 +985,14 @@
     "longitude": 105.71965026855469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Intersection street 276 to the north QL34",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5384964721",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Good and nice road to the north",
     "source": "OpenTripMap",
     "sourceId": "N5384964721",
@@ -893,12 +1003,14 @@
     "longitude": 105.8497085571289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Good and nice road to the north",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4475325103",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Puong Cave",
     "source": "OpenTripMap",
     "sourceId": "N4475325103",
@@ -909,12 +1021,14 @@
     "longitude": 105.65269470214844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Puong Cave",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4755846850",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Dau Dang",
     "source": "OpenTripMap",
     "sourceId": "N4755846850",
@@ -925,12 +1039,14 @@
     "longitude": 105.5686264038086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dau Dang",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4757552724",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Dau Dang waterfalls",
     "source": "OpenTripMap",
     "sourceId": "N4757552724",
@@ -941,12 +1057,14 @@
     "longitude": 105.5685806274414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dau Dang waterfalls",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N4628460533",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Silk Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4628460533",
@@ -957,12 +1075,14 @@
     "longitude": 105.65851593017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Silk Waterfall",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5521838874",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Second waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5521838874",
@@ -973,12 +1093,14 @@
     "longitude": 105.9301528930664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Second waterfall",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5349461721",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5349461721",
@@ -989,12 +1111,14 @@
     "longitude": 105.92906951904297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Waterfall",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5521799865",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5521799865",
@@ -1005,12 +1129,14 @@
     "longitude": 105.92725372314453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Entrance",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N7019205485",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Ba be lake",
     "source": "OpenTripMap",
     "sourceId": "N7019205485",
@@ -1021,12 +1147,14 @@
     "longitude": 105.64714050292969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba be lake",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5542106122",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Nice little road along rice fields",
     "source": "OpenTripMap",
     "sourceId": "N5542106122",
@@ -1037,12 +1165,14 @@
     "longitude": 105.83643341064453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nice little road along rice fields",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5300765323",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "DONT TAKE THIS DOTTED PATH",
     "source": "OpenTripMap",
     "sourceId": "N5300765323",
@@ -1053,12 +1183,14 @@
     "longitude": 105.80889892578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "DONT TAKE THIS DOTTED PATH",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5562043322",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5562043322",
@@ -1069,13 +1201,15 @@
     "longitude": 105.68749237060547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_W801572902",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
-    "name": "Khuôn Mánh Forest Monument",
+    "city": "Thai Nguyen",
+    "name": "Khuon Manh Forest Monument",
     "source": "OpenTripMap",
     "sourceId": "W801572902",
     "sourceUrl": "https://opentripmap.com/en/card/W801572902",
@@ -1085,12 +1219,14 @@
     "longitude": 106.05641174316406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khuon Manh Forest Monument",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5630671821",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Mo Ga stream",
     "source": "OpenTripMap",
     "sourceId": "N5630671821",
@@ -1101,12 +1237,14 @@
     "longitude": 106.11941528320312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mo Ga stream",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5630671921",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "Phuong Hoang Cave",
     "source": "OpenTripMap",
     "sourceId": "N5630671921",
@@ -1117,12 +1255,14 @@
     "longitude": 106.1182632446289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuong Hoang Cave",
+    "cityEn": "Thai Nguyen"
   },
   {
     "id": "OTM_VN_19_N5757591121",
     "destinationId": "VN_19",
-    "city": "Thái Nguyên",
+    "city": "Thai Nguyen",
     "name": "phuong hoang cave",
     "source": "OpenTripMap",
     "sourceId": "N5757591121",
@@ -1133,6 +1273,8 @@
     "longitude": 106.12001037597656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "phuong hoang cave",
+    "cityEn": "Thai Nguyen"
   }
 ]

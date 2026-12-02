@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_96_R7139210",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Mũi Cà Mau National Park",
+    "city": "Ca Mau",
+    "name": "Mui Ca Mau National Park",
     "source": "OpenTripMap",
     "sourceId": "R7139210",
     "sourceUrl": "https://opentripmap.com/en/card/R7139210",
@@ -13,13 +13,15 @@
     "longitude": 104.75824737548828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mui Ca Mau National Park",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W871572470",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ Xẽo Lá",
+    "city": "Ca Mau",
+    "name": "Xeo La Church",
     "source": "OpenTripMap",
     "sourceId": "W871572470",
     "sourceUrl": "https://opentripmap.com/en/card/W871572470",
@@ -29,12 +31,14 @@
     "longitude": 104.97169494628906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xeo La Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7899798786",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Mui Ca Mau Flagpole",
     "source": "OpenTripMap",
     "sourceId": "N7899798786",
@@ -45,12 +49,14 @@
     "longitude": 104.7193603515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mui Ca Mau Flagpole",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7979567015",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Hanoi Flag Tower",
     "source": "OpenTripMap",
     "sourceId": "N7979567015",
@@ -61,12 +67,14 @@
     "longitude": 104.71942901611328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hanoi Flag Tower",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N6276446019",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Khai Long Discovery Resort",
     "source": "OpenTripMap",
     "sourceId": "N6276446019",
@@ -77,13 +85,15 @@
     "longitude": 104.82582092285156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khai Long Discovery Resort",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N6274203277",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Đài Quan sát rừng",
+    "city": "Ca Mau",
+    "name": "Dai Quan sat rung",
     "source": "OpenTripMap",
     "sourceId": "N6274203277",
     "sourceUrl": "https://opentripmap.com/en/card/N6274203277",
@@ -93,13 +103,15 @@
     "longitude": 104.72187805175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Quan sat rung",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W871572471",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ Kênh Nước Lên",
+    "city": "Ca Mau",
+    "name": "Kenh Nuoc Len Church",
     "source": "OpenTripMap",
     "sourceId": "W871572471",
     "sourceUrl": "https://opentripmap.com/en/card/W871572471",
@@ -109,13 +121,15 @@
     "longitude": 104.92295837402344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kenh Nuoc Len Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W669955493",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Điểm nhóm Tin lành Đất Mũi",
+    "city": "Ca Mau",
+    "name": "Diem nhom Tin lanh Dat Mui",
     "source": "OpenTripMap",
     "sourceId": "W669955493",
     "sourceUrl": "https://opentripmap.com/en/card/W669955493",
@@ -125,13 +139,15 @@
     "longitude": 104.77176666259766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Diem nhom Tin lanh Dat Mui",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W871572473",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ Thánh Đa Minh",
+    "city": "Ca Mau",
+    "name": "Thanh Da Minh Church",
     "source": "OpenTripMap",
     "sourceId": "W871572473",
     "sourceUrl": "https://opentripmap.com/en/card/W871572473",
@@ -141,12 +157,14 @@
     "longitude": 104.95233154296875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Da Minh Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N6274203261",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "National Coordinates Landmark",
     "source": "OpenTripMap",
     "sourceId": "N6274203261",
@@ -157,12 +175,14 @@
     "longitude": 104.72071838378906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "National Coordinates Landmark",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N6274203280",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Ho Chi Minh Road - Ca Mau End Point",
     "source": "OpenTripMap",
     "sourceId": "N6274203280",
@@ -173,13 +193,15 @@
     "longitude": 104.72200775146484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh Road - Ca Mau End Point",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N6275635220",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Lăng Ông Nam Hải",
+    "city": "Ca Mau",
+    "name": "Ong Nam Hai Tomb",
     "source": "OpenTripMap",
     "sourceId": "N6275635220",
     "sourceUrl": "https://opentripmap.com/en/card/N6275635220",
@@ -189,12 +211,14 @@
     "longitude": 104.71728515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Nam Hai Tomb",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N6276446933",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Kwan Yin",
     "source": "OpenTripMap",
     "sourceId": "N6276446933",
@@ -205,12 +229,14 @@
     "longitude": 104.82489776611328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kwan Yin",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_Q3895714",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Lower U Minh National Park",
     "source": "OpenTripMap",
     "sourceId": "Q3895714",
@@ -221,13 +247,15 @@
     "longitude": 104.94527435302734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lower U Minh National Park",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N1803526098",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Khu căn cứ Tỉnh ủy Xẻo Đước",
+    "city": "Ca Mau",
+    "name": "Khu can cu Tinh uy Xeo Duoc",
     "source": "OpenTripMap",
     "sourceId": "N1803526098",
     "sourceUrl": "https://opentripmap.com/en/card/N1803526098",
@@ -237,13 +265,15 @@
     "longitude": 104.92066192626953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu can cu Tinh uy Xeo Duoc",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N5452836123",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Lăng Ông Nam Hải",
+    "city": "Ca Mau",
+    "name": "Ong Nam Hai Tomb",
     "source": "OpenTripMap",
     "sourceId": "N5452836123",
     "sourceUrl": "https://opentripmap.com/en/card/N5452836123",
@@ -253,13 +283,15 @@
     "longitude": 104.8203353881836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Nam Hai Tomb",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N5452836122",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Hội Quán Hưng Hải Tự",
+    "city": "Ca Mau",
+    "name": "Hoi Quan Hung Hai Tu",
     "source": "OpenTripMap",
     "sourceId": "N5452836122",
     "sourceUrl": "https://opentripmap.com/en/card/N5452836122",
@@ -269,13 +301,15 @@
     "longitude": 104.82097625732422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoi Quan Hung Hai Tu",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N5251674991",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà Bác Ba Phi",
+    "city": "Ca Mau",
+    "name": "Nha Bac Ba Phi",
     "source": "OpenTripMap",
     "sourceId": "N5251674991",
     "sourceUrl": "https://opentripmap.com/en/card/N5251674991",
@@ -285,13 +319,15 @@
     "longitude": 104.84882354736328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha Bac Ba Phi",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W940363417",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Vườn Quốc gia U Minh Hạ",
+    "city": "Ca Mau",
+    "name": "U Minh Ha National Park",
     "source": "OpenTripMap",
     "sourceId": "W940363417",
     "sourceUrl": "https://opentripmap.com/en/card/W940363417",
@@ -301,12 +337,14 @@
     "longitude": 104.93852996826172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "U Minh Ha National Park",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7902288685",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Lookout Tower",
     "source": "OpenTripMap",
     "sourceId": "N7902288685",
@@ -317,12 +355,14 @@
     "longitude": 104.95903015136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lookout Tower",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7902288585",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "U Minh Ha National Park",
     "source": "OpenTripMap",
     "sourceId": "N7902288585",
@@ -333,12 +373,14 @@
     "longitude": 104.93541717529297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "U Minh Ha National Park",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7902288686",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "U Minh Ha National Park Entrance",
     "source": "OpenTripMap",
     "sourceId": "N7902288686",
@@ -349,13 +391,15 @@
     "longitude": 104.95944213867188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "U Minh Ha National Park Entrance",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W871572476",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ Sông Đốc",
+    "city": "Ca Mau",
+    "name": "Song Doc Church",
     "source": "OpenTripMap",
     "sourceId": "W871572476",
     "sourceUrl": "https://opentripmap.com/en/card/W871572476",
@@ -365,13 +409,15 @@
     "longitude": 104.84078979492188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Song Doc Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W871572480",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ U Minh",
+    "city": "Ca Mau",
+    "name": "U Minh Church",
     "source": "OpenTripMap",
     "sourceId": "W871572480",
     "sourceUrl": "https://opentripmap.com/en/card/W871572480",
@@ -381,13 +427,15 @@
     "longitude": 104.93327331542969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "U Minh Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W871572481",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ Khánh Minh",
+    "city": "Ca Mau",
+    "name": "Khanh Minh Church",
     "source": "OpenTripMap",
     "sourceId": "W871572481",
     "sourceUrl": "https://opentripmap.com/en/card/W871572481",
@@ -397,13 +445,15 @@
     "longitude": 104.95732116699219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khanh Minh Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W543250366",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ Khánh Hưng A",
+    "city": "Ca Mau",
+    "name": "Khanh Hung A Church",
     "source": "OpenTripMap",
     "sourceId": "W543250366",
     "sourceUrl": "https://opentripmap.com/en/card/W543250366",
@@ -413,12 +463,14 @@
     "longitude": 104.8200912475586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khanh Hung A Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7902616585",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Banana Trees",
     "source": "OpenTripMap",
     "sourceId": "N7902616585",
@@ -429,12 +481,14 @@
     "longitude": 104.95504760742188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Banana Trees",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7902616685",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Bridge and River View",
     "source": "OpenTripMap",
     "sourceId": "N7902616685",
@@ -445,12 +499,14 @@
     "longitude": 104.95537567138672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bridge and River View",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7902616586",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Lookout Tower",
     "source": "OpenTripMap",
     "sourceId": "N7902616586",
@@ -461,13 +517,15 @@
     "longitude": 104.95578002929688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lookout Tower",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N5302720388",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Bia ghi công Liệt sĩ",
+    "city": "Ca Mau",
+    "name": "Bia ghi cong Liet si",
     "source": "OpenTripMap",
     "sourceId": "N5302720388",
     "sourceUrl": "https://opentripmap.com/en/card/N5302720388",
@@ -477,13 +535,15 @@
     "longitude": 104.8585433959961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bia ghi cong Liet si",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W871572479",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ Cái Rắn",
+    "city": "Ca Mau",
+    "name": "Cai Ran Church",
     "source": "OpenTripMap",
     "sourceId": "W871572479",
     "sourceUrl": "https://opentripmap.com/en/card/W871572479",
@@ -493,12 +553,14 @@
     "longitude": 105.04496765136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cai Ran Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N5446356921",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5446356921",
@@ -509,13 +571,15 @@
     "longitude": 105.14665985107422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pagoda",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N5446353922",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Hải Nam Cổ Miếu",
+    "city": "Ca Mau",
+    "name": "Hai Nam Co Mieu",
     "source": "OpenTripMap",
     "sourceId": "N5446353922",
     "sourceUrl": "https://opentripmap.com/en/card/N5446353922",
@@ -525,12 +589,14 @@
     "longitude": 105.14231872558594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Nam Co Mieu",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7902616785",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Toll Bridge",
     "source": "OpenTripMap",
     "sourceId": "N7902616785",
@@ -541,12 +607,14 @@
     "longitude": 105.04463958740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Toll Bridge",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N7899161785",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
+    "city": "Ca Mau",
     "name": "Trem River Ecotourism",
     "source": "OpenTripMap",
     "sourceId": "N7899161785",
@@ -557,13 +625,15 @@
     "longitude": 105.05438232421875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trem River Ecotourism",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N5435416824",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Khu Tưởng Niêm Chủ Tịch Hồ Chí Minh",
+    "city": "Ca Mau",
+    "name": "Khu Tuong Niem Chu Tich Ho Chi Minh",
     "source": "OpenTripMap",
     "sourceId": "N5435416824",
     "sourceUrl": "https://opentripmap.com/en/card/N5435416824",
@@ -573,13 +643,15 @@
     "longitude": 105.13585662841797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu Tuong Niem Chu Tich Ho Chi Minh",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N5237495146",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Tượng đài Thành phố Cà Mau",
+    "city": "Ca Mau",
+    "name": "Thanh pho Ca Mau Monument",
     "source": "OpenTripMap",
     "sourceId": "N5237495146",
     "sourceUrl": "https://opentripmap.com/en/card/N5237495146",
@@ -589,13 +661,15 @@
     "longitude": 105.15083312988281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh pho Ca Mau Monument",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N5446338323",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Tõa-Thánh Tây-Ninh",
+    "city": "Ca Mau",
+    "name": "Toa-Thanh Tay-Ninh",
     "source": "OpenTripMap",
     "sourceId": "N5446338323",
     "sourceUrl": "https://opentripmap.com/en/card/N5446338323",
@@ -605,13 +679,15 @@
     "longitude": 105.15165710449219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Toa-Thanh Tay-Ninh",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N4278629792",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ tắc sậy",
+    "city": "Ca Mau",
+    "name": "Tac say Church",
     "source": "OpenTripMap",
     "sourceId": "N4278629792",
     "sourceUrl": "https://opentripmap.com/en/card/N4278629792",
@@ -621,13 +697,15 @@
     "longitude": 105.39743041992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tac say Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N6088199188",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "CÂY CẦU 1500",
+    "city": "Ca Mau",
+    "name": "CAY CAU 1500",
     "source": "OpenTripMap",
     "sourceId": "N6088199188",
     "sourceUrl": "https://opentripmap.com/en/card/N6088199188",
@@ -637,13 +715,15 @@
     "longitude": 105.30667877197266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "CAY CAU 1500",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W871572484",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ Huyện Sử",
+    "city": "Ca Mau",
+    "name": "Su District Church",
     "source": "OpenTripMap",
     "sourceId": "W871572484",
     "sourceUrl": "https://opentripmap.com/en/card/W871572484",
@@ -653,13 +733,15 @@
     "longitude": 105.15269470214844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Su District Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W871572483",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà thờ Đức Mẹ Hằng Cứu Giúp",
+    "city": "Ca Mau",
+    "name": "Duc Me Hang Cuu Giup Church",
     "source": "OpenTripMap",
     "sourceId": "W871572483",
     "sourceUrl": "https://opentripmap.com/en/card/W871572483",
@@ -669,13 +751,15 @@
     "longitude": 105.06118774414062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Me Hang Cuu Giup Church",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W225533933",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Chùa Quan âm Nam Hải",
+    "city": "Ca Mau",
+    "name": "Am Nam Hai District Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W225533933",
     "sourceUrl": "https://opentripmap.com/en/card/W225533933",
@@ -685,13 +769,15 @@
     "longitude": 105.73700714111328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Am Nam Hai District Pagoda",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W225518611",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Quảng trường trung tâm",
+    "city": "Ca Mau",
+    "name": "Quang truong trung tam",
     "source": "OpenTripMap",
     "sourceId": "W225518611",
     "sourceUrl": "https://opentripmap.com/en/card/W225518611",
@@ -701,13 +787,15 @@
     "longitude": 105.72488403320312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang truong trung tam",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W225637795",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nghĩa địa",
+    "city": "Ca Mau",
+    "name": "Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W225637795",
     "sourceUrl": "https://opentripmap.com/en/card/W225637795",
@@ -717,13 +805,15 @@
     "longitude": 105.74119567871094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cemetery",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W586039312",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nghĩa trang Triều Châu và hỏa táng",
+    "city": "Ca Mau",
+    "name": "Trieu Chau va hoa tang Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W586039312",
     "sourceUrl": "https://opentripmap.com/en/card/W586039312",
@@ -733,13 +823,15 @@
     "longitude": 105.72600555419922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trieu Chau va hoa tang Cemetery",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_N4407485889",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "PHẬT BÀ NAM HẢI",
+    "city": "Ca Mau",
+    "name": "PHAT BA NAM HAI",
     "source": "OpenTripMap",
     "sourceId": "N4407485889",
     "sourceUrl": "https://opentripmap.com/en/card/N4407485889",
@@ -749,13 +841,15 @@
     "longitude": 105.73704528808594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "PHAT BA NAM HAI",
+    "cityEn": "Ca Mau"
   },
   {
     "id": "OTM_VN_96_W225637794",
     "destinationId": "VN_96",
-    "city": "Cà Mau",
-    "name": "Nhà Thờ Đức Mẹ Hồn Xác Lên Trời",
+    "city": "Ca Mau",
+    "name": "Duc Me Hon Xac Len Troi Church",
     "source": "OpenTripMap",
     "sourceId": "W225637794",
     "sourceUrl": "https://opentripmap.com/en/card/W225637794",
@@ -765,6 +859,8 @@
     "longitude": 105.72814178466797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Me Hon Xac Len Troi Church",
+    "cityEn": "Ca Mau"
   }
 ]
