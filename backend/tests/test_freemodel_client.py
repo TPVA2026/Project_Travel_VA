@@ -110,7 +110,7 @@ def test_server_environment_and_provider_dispatch(monkeypatch, provider):
         assert json.loads(gemini_client.request_text("prompt", {}, client=client)) == {}
 
 
-def test_codex_provider_defaults_to_ccpro_and_gpt_5_6_sol(monkeypatch):
+def test_codex_provider_defaults_to_ccpro_and_gpt_6_luna(monkeypatch):
     monkeypatch.setenv("AI_PROVIDER", "codex")
     monkeypatch.setenv("CODEX_API_KEY", "codex-secret")
     monkeypatch.delenv("CODEX_MODEL", raising=False)
@@ -118,10 +118,27 @@ def test_codex_provider_defaults_to_ccpro_and_gpt_5_6_sol(monkeypatch):
     def handler(request):
         assert str(request.url) == "https://api.ccpro.cn/v1/chat/completions"
         assert request.headers["authorization"] == "Bearer codex-secret"
-        assert json.loads(request.content)["model"] == "gpt-5.6-sol"
+        assert json.loads(request.content)["model"] == "gpt-6-luna"
         return httpx.Response(200, json=response('{}'))
     with transport(handler) as client:
         assert json.loads(gemini_client.request_text("prompt", {}, client=client)) == {}
+
+
+def test_fitai_provider_uses_its_own_key_model_and_base_url(monkeypatch):
+    monkeypatch.setenv("AI_PROVIDER", "fitai")
+    monkeypatch.setenv("FITAI_API_KEY", "fitai-secret")
+    monkeypatch.setenv("FITAI_MODEL", "Qwen-27B")
+    monkeypatch.setenv("FITAI_BASE_URL", "https://api-fit.hcmus.edu.vn/v1")
+    def handler(request):
+        assert str(request.url) == "https://api-fit.hcmus.edu.vn/v1/chat/completions"
+        assert request.headers["authorization"] == "Bearer fitai-secret"
+        assert json.loads(request.content)["model"] == "Qwen-27B"
+        return httpx.Response(200, json=response('{}'))
+    with transport(handler) as client:
+        assert json.loads(gemini_client.request_text("prompt", {}, client=client)) == {}
+    monkeypatch.delenv("FITAI_API_KEY")
+    with pytest.raises(GeminiError, match="FITAI_API_KEY"):
+        gemini_client.request_text("prompt", {}, client=client)
 
 
 @pytest.mark.parametrize("provider", ["", "not-a-provider"])

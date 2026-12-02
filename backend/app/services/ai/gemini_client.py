@@ -66,22 +66,36 @@ def request_text(
     `client` is an SDK-like object (`client.models.generate_content(...)`); tests inject a fake.
     """
     provider = os.getenv("AI_PROVIDER", "freemodel").strip().casefold()
-    if provider in ("freemodel", "codex"):
+    if provider == "openai":
+        from app.services.ai.openai_client import request_text as openai_request
+        return openai_request(
+            prompt, schema, api_key=api_key, model=model, timeout_s=timeout_s,
+            max_retries=max_retries, client=client, sleep=sleep,
+        )
+    if provider in ("freemodel", "codex", "fitai"):
         from app.services.ai.freemodel_client import request_text as freemodel_request
-        codex = provider == "codex"
-        if codex and api_key is None:
-            api_key = os.getenv("CODEX_API_KEY")
+        if provider in ("codex", "fitai") and api_key is None:
+            key_name = "FITAI_API_KEY" if provider == "fitai" else "CODEX_API_KEY"
+            api_key = os.getenv(key_name)
             if not isinstance(api_key, str) or not api_key.strip():
-                raise GeminiError("CONFIG", "CODEX_API_KEY is not set on the server")
+                raise GeminiError("CONFIG", f"{key_name} is not set on the server")
+        provider_model = None
+        provider_base_url = None
+        if provider == "codex":
+            provider_model = os.getenv("CODEX_MODEL") or "gpt-6-luna"
+            provider_base_url = os.getenv("CODEX_BASE_URL") or "https://api.ccpro.cn/v1"
+        elif provider == "fitai":
+            provider_model = os.getenv("FITAI_MODEL") or "Qwen-27B"
+            provider_base_url = os.getenv("FITAI_BASE_URL") or "https://api-fit.hcmus.edu.vn/v1"
         return freemodel_request(
             prompt, schema, api_key=api_key,
-            model=model or (os.getenv("CODEX_MODEL") or "gpt-5.6-sol") if codex else model,
+            model=model or provider_model,
             timeout_s=timeout_s, max_retries=max_retries, client=client, sleep=sleep,
-            base_url=(os.getenv("CODEX_BASE_URL") or "https://api.ccpro.cn/v1") if codex else None,
-            provider_name="Codex" if codex else "FreeModel",
+            base_url=provider_base_url,
+            provider_name={"codex": "Codex", "fitai": "FITAI"}.get(provider, "FreeModel"),
         )
     if provider != "gemini":
-        raise GeminiError("CONFIG", "AI_PROVIDER must be gemini, freemodel, or codex")
+        raise GeminiError("CONFIG", "AI_PROVIDER must be gemini, freemodel, codex, fitai, or openai")
     api_key = os.getenv("GEMINI_API_KEY") if api_key is None else api_key
     model = model or os.getenv("GEMINI_MODEL") or DEFAULT_MODEL
     if timeout_s is None:

@@ -13,7 +13,9 @@
     "distanceKm": 0.699,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Christ the King Cathedral",
+    "cityEn": "Nha Trang"
   },
   {
     "id": "OTM_NT_Q73695",
@@ -29,7 +31,9 @@
     "distanceKm": 0.713,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Roman Catholic Diocese of Nha Trang",
+    "cityEn": "Nha Trang"
   },
   {
     "id": "OTM_NT_N4633690289",
@@ -45,7 +49,9 @@
     "distanceKm": 0.711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Museum of Yersin",
+    "cityEn": "Nha Trang"
   },
   {
     "id": "OTM_NT_N2071858434",
@@ -61,7 +67,9 @@
     "distanceKm": 1.639,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Son Pagoda",
+    "cityEn": "Nha Trang"
   },
   {
     "id": "OTM_NT_W146780347",
@@ -77,7 +85,9 @@
     "distanceKm": 2.241,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Po Nagar Cham Towers",
+    "cityEn": "Nha Trang"
   },
   {
     "id": "OTM_NT_N2598936708",
@@ -93,13 +103,15 @@
     "distanceKm": 2.245,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Po Nagar Cham Tower",
+    "cityEn": "Nha Trang"
   },
   {
     "id": "OTM_NT_Q27863601",
     "destinationId": "NT",
     "city": "Nha Trang",
-    "name": "Кладбище нерождённых детей",
+    "name": "Cemetery of Unborn Children",
     "source": "OpenTripMap",
     "sourceId": "Q27863601",
     "sourceUrl": "https://opentripmap.com/en/card/Q27863601",
@@ -109,12 +121,14 @@
     "distanceKm": 5.747,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cemetery of Unborn Children",
+    "cityEn": "Nha Trang"
   },
   {
     "id": "OTM_VN_56_Q14208956",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Ca Na",
     "source": "OpenTripMap",
     "sourceId": "Q14208956",
@@ -126,13 +140,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ca Na",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4761581824",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chùa Lacson",
+    "city": "Khanh Hoa",
+    "name": "Lacson Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4761581824",
     "sourceUrl": "https://opentripmap.com/en/card/N4761581824",
@@ -143,12 +159,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Lacson Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4395552689",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "View Point",
     "source": "OpenTripMap",
     "sourceId": "N4395552689",
@@ -160,12 +178,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "View Point",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4395505595",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "View Point",
     "source": "OpenTripMap",
     "sourceId": "N4395505595",
@@ -177,12 +197,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "View Point",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4394588334",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "View Point",
     "source": "OpenTripMap",
     "sourceId": "N4394588334",
@@ -194,13 +216,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "View Point",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4817287023",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tháp Porome",
+    "city": "Khanh Hoa",
+    "name": "Porome Tower",
     "source": "OpenTripMap",
     "sourceId": "N4817287023",
     "sourceUrl": "https://opentripmap.com/en/card/N4817287023",
@@ -211,13 +235,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Porome Tower",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6861462285",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Пляж Кана",
+    "city": "Khanh Hoa",
+    "name": "Ca Na Beach",
     "source": "OpenTripMap",
     "sourceId": "N6861462285",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462285",
@@ -228,12 +254,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ca Na Beach",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4761576822",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N4761576822",
@@ -245,13 +273,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5406339123",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Thap Cham Train Station",
+    "city": "Khanh Hoa",
+    "name": "Train Station",
     "source": "OpenTripMap",
     "sourceId": "N5406339123",
     "sourceUrl": "https://opentripmap.com/en/card/N5406339123",
@@ -262,12 +292,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Train Station",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W804729100",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Po Klong Garai Temple",
     "source": "OpenTripMap",
     "sourceId": "W804729100",
@@ -279,12 +311,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Po Klong Garai Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N357476290",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Po Ro Me Towers",
     "source": "OpenTripMap",
     "sourceId": "N357476290",
@@ -296,13 +330,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Po Ro Me Towers",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4762095328",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tháp Pôrômê",
+    "city": "Khanh Hoa",
+    "name": "Porome Tower",
     "source": "OpenTripMap",
     "sourceId": "N4762095328",
     "sourceUrl": "https://opentripmap.com/en/card/N4762095328",
@@ -313,12 +349,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Porome Tower",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W908972081",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "K'Beu Rail Station",
     "source": "OpenTripMap",
     "sourceId": "W908972081",
@@ -330,13 +368,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "K'Beu Rail Station",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4293346394",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Đèo Ngoạn Mục",
+    "city": "Khanh Hoa",
+    "name": "Ngoan Muc Mountain Pass",
     "source": "OpenTripMap",
     "sourceId": "N4293346394",
     "sourceUrl": "https://opentripmap.com/en/card/N4293346394",
@@ -347,12 +387,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ngoan Muc Mountain Pass",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W908976520",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Song Pha Railway Station",
     "source": "OpenTripMap",
     "sourceId": "W908976520",
@@ -364,12 +406,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Song Pha Railway Station",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7196716785",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Nam Cuong Sand Dunes",
     "source": "OpenTripMap",
     "sourceId": "N7196716785",
@@ -381,13 +425,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nam Cuong Sand Dunes",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4817286822",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Trái cây dằm, sữa đậu phộng ngon",
+    "city": "Khanh Hoa",
+    "name": "Trai cay dam, sua dau phong ngon",
     "source": "OpenTripMap",
     "sourceId": "N4817286822",
     "sourceUrl": "https://opentripmap.com/en/card/N4817286822",
@@ -398,13 +444,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Trai cay dam, sua dau phong ngon",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N2868530083",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Nhà thờ Tấn Tài",
+    "city": "Khanh Hoa",
+    "name": "Tan Tai Church",
     "source": "OpenTripMap",
     "sourceId": "N2868530083",
     "sourceUrl": "https://opentripmap.com/en/card/N2868530083",
@@ -415,12 +463,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tan Tai Church",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4761297821",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N4761297821",
@@ -432,12 +482,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4817286821",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Nui 10k",
     "source": "OpenTripMap",
     "sourceId": "N4817286821",
@@ -449,13 +501,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nui 10k",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4664683189",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Bảo tàng Ninh Thuận",
+    "city": "Khanh Hoa",
+    "name": "Ninh Thuan Museum",
     "source": "OpenTripMap",
     "sourceId": "N4664683189",
     "sourceUrl": "https://opentripmap.com/en/card/N4664683189",
@@ -466,13 +520,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ninh Thuan Museum",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5091041221",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "nghệ nhân đàng xem gốm bầu trúc",
+    "city": "Khanh Hoa",
+    "name": "nghe nhan dang xem gom bau truc",
     "source": "OpenTripMap",
     "sourceId": "N5091041221",
     "sourceUrl": "https://opentripmap.com/en/card/N5091041221",
@@ -483,13 +539,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "nghe nhan dang xem gom bau truc",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4954226921",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Gà hải nam",
+    "city": "Khanh Hoa",
+    "name": "Ga hai nam",
     "source": "OpenTripMap",
     "sourceId": "N4954226921",
     "sourceUrl": "https://opentripmap.com/en/card/N4954226921",
@@ -500,13 +558,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ga hai nam",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4956622525",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Kem bánh plan",
+    "city": "Khanh Hoa",
+    "name": "Kem banh plan",
     "source": "OpenTripMap",
     "sourceId": "N4956622525",
     "sourceUrl": "https://opentripmap.com/en/card/N4956622525",
@@ -517,13 +577,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Kem banh plan",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4665525890",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Nhà nghỉ Như Ý Thanh Việt 150 k",
+    "city": "Khanh Hoa",
+    "name": "Nha nghi Nhu Y Thanh Viet 150 k",
     "source": "OpenTripMap",
     "sourceId": "N4665525890",
     "sourceUrl": "https://opentripmap.com/en/card/N4665525890",
@@ -534,12 +596,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nha nghi Nhu Y Thanh Viet 150 k",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5431625922",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "The Phan Rang Evangelical Church",
     "source": "OpenTripMap",
     "sourceId": "N5431625922",
@@ -551,13 +615,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "The Phan Rang Evangelical Church",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4817287121",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Đập Lâm Cấm Champa xây, Pháp gia cố",
+    "city": "Khanh Hoa",
+    "name": "Dap Lam Cam Champa xay, Phap gia co",
     "source": "OpenTripMap",
     "sourceId": "N4817287121",
     "sourceUrl": "https://opentripmap.com/en/card/N4817287121",
@@ -568,13 +634,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Dap Lam Cam Champa xay, Phap gia co",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4784340589",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Núi Yàng",
+    "city": "Khanh Hoa",
+    "name": "Yang Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4784340589",
     "sourceUrl": "https://opentripmap.com/en/card/N4784340589",
@@ -585,12 +653,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Yang Mountain",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_R7145864",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Phuoc Binh National Park",
     "source": "OpenTripMap",
     "sourceId": "R7145864",
@@ -602,12 +672,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Phuoc Binh National Park",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W472286696",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Dr. Alexandre Yersin's workplace",
     "source": "OpenTripMap",
     "sourceId": "W472286696",
@@ -619,13 +691,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Dr. Alexandre Yersin's workplace",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5453309023",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "đền thánh Đức Mẹ Nhân Lành",
+    "city": "Khanh Hoa",
+    "name": "Thanh Duc Me Nhan Lanh Temple",
     "source": "OpenTripMap",
     "sourceId": "N5453309023",
     "sourceUrl": "https://opentripmap.com/en/card/N5453309023",
@@ -636,12 +710,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Thanh Duc Me Nhan Lanh Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N2288757828",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "YangBay Waterfalls",
     "source": "OpenTripMap",
     "sourceId": "N2288757828",
@@ -653,12 +729,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "YangBay Waterfalls",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7962959585",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "River and Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7962959585",
@@ -670,13 +748,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "River and Mountain Viewpoint",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4737438728",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "ubnd xã sông cầu",
+    "city": "Khanh Hoa",
+    "name": "Song cau Commune People's Committee Office",
     "source": "OpenTripMap",
     "sourceId": "N4737438728",
     "sourceUrl": "https://opentripmap.com/en/card/N4737438728",
@@ -687,13 +767,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Song cau Commune People's Committee Office",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7155761988",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chua Bun Min",
+    "city": "Khanh Hoa",
+    "name": "Bun Min Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7155761988",
     "sourceUrl": "https://opentripmap.com/en/card/N7155761988",
@@ -704,12 +786,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Bun Min Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7962959487",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Suspension Bridge",
     "source": "OpenTripMap",
     "sourceId": "N7962959487",
@@ -721,13 +805,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Suspension Bridge",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4735757568",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Núi Chư Gren",
+    "city": "Khanh Hoa",
+    "name": "Chu Gren Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4735757568",
     "sourceUrl": "https://opentripmap.com/en/card/N4735757568",
@@ -738,13 +824,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Chu Gren Mountain",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6861462189",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Водопад Янг Бэй",
+    "city": "Khanh Hoa",
+    "name": "Yang Bay Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6861462189",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462189",
@@ -755,13 +843,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Yang Bay Waterfall",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6833063186",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "водопад Та Гу",
+    "city": "Khanh Hoa",
+    "name": "Ta Gu Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6833063186",
     "sourceUrl": "https://opentripmap.com/en/card/N6833063186",
@@ -772,13 +862,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ta Gu Waterfall",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4810813225",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Янг бей",
+    "city": "Khanh Hoa",
+    "name": "Yang Bay",
     "source": "OpenTripMap",
     "sourceId": "N4810813225",
     "sourceUrl": "https://opentripmap.com/en/card/N4810813225",
@@ -789,12 +881,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Yang Bay",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7962959485",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Rocky Outcrop and Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7962959485",
@@ -806,12 +900,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Rocky Outcrop and Viewpoint",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7962958588",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "View of Nha Trang",
     "source": "OpenTripMap",
     "sourceId": "N7962958588",
@@ -823,12 +919,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "View of Nha Trang",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7962959486",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7962959486",
@@ -840,12 +938,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Valley Viewpoint",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5632291021",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Lookout Tower",
     "source": "OpenTripMap",
     "sourceId": "N5632291021",
@@ -857,12 +957,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Lookout Tower",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N8569184073",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Waterfall wiev",
     "source": "OpenTripMap",
     "sourceId": "N8569184073",
@@ -874,12 +976,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Waterfall wiev",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7415249686",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Nha Trang Paragliding Sport",
     "source": "OpenTripMap",
     "sourceId": "N7415249686",
@@ -891,13 +995,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nha Trang Paragliding Sport",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7557653285",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Ban QLDA Mũi Dinh",
+    "city": "Khanh Hoa",
+    "name": "Ban QLDA Mui Dinh",
     "source": "OpenTripMap",
     "sourceId": "N7557653285",
     "sourceUrl": "https://opentripmap.com/en/card/N7557653285",
@@ -908,12 +1014,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ban QLDA Mui Dinh",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4394596791",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Big Rock",
     "source": "OpenTripMap",
     "sourceId": "N4394596791",
@@ -925,13 +1033,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Big Rock",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5392609722",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Hải đăng Mũi Dinh",
+    "city": "Khanh Hoa",
+    "name": "Mui Dinh Lighthouse",
     "source": "OpenTripMap",
     "sourceId": "N5392609722",
     "sourceUrl": "https://opentripmap.com/en/card/N5392609722",
@@ -942,13 +1052,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Mui Dinh Lighthouse",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7557639386",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Hải đăng Mũi Dinh",
+    "city": "Khanh Hoa",
+    "name": "Mui Dinh Lighthouse",
     "source": "OpenTripMap",
     "sourceId": "N7557639386",
     "sourceUrl": "https://opentripmap.com/en/card/N7557639386",
@@ -959,13 +1071,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Mui Dinh Lighthouse",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4663146893",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Gửi xe Hải Đăng Mũi Dinh 5k",
+    "city": "Khanh Hoa",
+    "name": "Gui xe Hai Dang Mui Dinh 5k",
     "source": "OpenTripMap",
     "sourceId": "N4663146893",
     "sourceUrl": "https://opentripmap.com/en/card/N4663146893",
@@ -976,12 +1090,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Gui xe Hai Dang Mui Dinh 5k",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_R7145765",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Nui Chua National Park",
     "source": "OpenTripMap",
     "sourceId": "R7145765",
@@ -993,12 +1109,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nui Chua National Park",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7191035885",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Nam Cuong Sand Dunes",
     "source": "OpenTripMap",
     "sourceId": "N7191035885",
@@ -1010,12 +1128,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nam Cuong Sand Dunes",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4757422922",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "View Tower",
     "source": "OpenTripMap",
     "sourceId": "N4757422922",
@@ -1027,13 +1147,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "View Tower",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4508485692",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Hoàn Cầu Resort",
+    "city": "Khanh Hoa",
+    "name": "Hoan Cau Resort",
     "source": "OpenTripMap",
     "sourceId": "N4508485692",
     "sourceUrl": "https://opentripmap.com/en/card/N4508485692",
@@ -1044,12 +1166,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Hoan Cau Resort",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4768847222",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Rock temple",
     "source": "OpenTripMap",
     "sourceId": "N4768847222",
@@ -1061,13 +1185,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Rock temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N2990412626",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tháp Hoà Lai",
+    "city": "Khanh Hoa",
+    "name": "Hoa Lai Tower",
     "source": "OpenTripMap",
     "sourceId": "N2990412626",
     "sourceUrl": "https://opentripmap.com/en/card/N2990412626",
@@ -1078,13 +1204,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Hoa Lai Tower",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5233871122",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Hang rái",
+    "city": "Khanh Hoa",
+    "name": "Rai Cave",
     "source": "OpenTripMap",
     "sourceId": "N5233871122",
     "sourceUrl": "https://opentripmap.com/en/card/N5233871122",
@@ -1095,13 +1223,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Rai Cave",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6861462286",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Мыс Хон Чонг",
+    "city": "Khanh Hoa",
+    "name": "Hon Chong Cape",
     "source": "OpenTripMap",
     "sourceId": "N6861462286",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462286",
@@ -1112,13 +1242,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Hon Chong Cape",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6861462187",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Гора Ба На",
+    "city": "Khanh Hoa",
+    "name": "Ba Na Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6861462187",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462187",
@@ -1129,12 +1261,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ba Na Mountain",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4448889689",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4448889689",
@@ -1146,12 +1280,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Viewpoint",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4448763095",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4448763095",
@@ -1163,13 +1299,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Viewpoint",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5042483221",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Vĩnh Hy",
+    "city": "Khanh Hoa",
+    "name": "Vinh Hy",
     "source": "OpenTripMap",
     "sourceId": "N5042483221",
     "sourceUrl": "https://opentripmap.com/en/card/N5042483221",
@@ -1180,13 +1318,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Vinh Hy",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6507853387",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "NN - Cam Ranh - Mỹ Thanh - QL1A - Cam Thịnh Đông - Cam Ranh",
+    "city": "Khanh Hoa",
+    "name": "NN - Cam Ranh - My Thanh - QL1A - Cam Thinh Dong - Cam Ranh",
     "source": "OpenTripMap",
     "sourceId": "N6507853387",
     "sourceUrl": "https://opentripmap.com/en/card/N6507853387",
@@ -1197,13 +1337,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "NN - Cam Ranh - My Thanh - QL1A - Cam Thinh Dong - Cam Ranh",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5307980522",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Từ Vân",
+    "city": "Khanh Hoa",
+    "name": "Tu Van",
     "source": "OpenTripMap",
     "sourceId": "N5307980522",
     "sourceUrl": "https://opentripmap.com/en/card/N5307980522",
@@ -1214,12 +1356,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tu Van",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7237876589",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Entrans to Dragon Cave",
     "source": "OpenTripMap",
     "sourceId": "N7237876589",
@@ -1231,13 +1375,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Entrans to Dragon Cave",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7124584287",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "с пещерой",
+    "city": "Khanh Hoa",
+    "name": "Site with a Cave",
     "source": "OpenTripMap",
     "sourceId": "N7124584287",
     "sourceUrl": "https://opentripmap.com/en/card/N7124584287",
@@ -1248,12 +1394,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Site with a Cave",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4448860090",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4448860090",
@@ -1265,12 +1413,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Viewpoint",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4448889390",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4448889390",
@@ -1282,13 +1432,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Viewpoint",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7003724792",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "nha thờ cổ",
+    "city": "Khanh Hoa",
+    "name": "nha tho co",
     "source": "OpenTripMap",
     "sourceId": "N7003724792",
     "sourceUrl": "https://opentripmap.com/en/card/N7003724792",
@@ -1299,13 +1451,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "nha tho co",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4817286921",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Trạm xăng Petrolimex",
+    "city": "Khanh Hoa",
+    "name": "Tram xang Petrolimex",
     "source": "OpenTripMap",
     "sourceId": "N4817286921",
     "sourceUrl": "https://opentripmap.com/en/card/N4817286921",
@@ -1316,13 +1470,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tram xang Petrolimex",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5286260321",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Trùng Sơn Cổ Tự",
+    "city": "Khanh Hoa",
+    "name": "Trung Son Co Tu",
     "source": "OpenTripMap",
     "sourceId": "N5286260321",
     "sourceUrl": "https://opentripmap.com/en/card/N5286260321",
@@ -1333,13 +1489,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Trung Son Co Tu",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4956042621",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Cơm gà sô10( 613 hùng vương)cam nghĩa cam Ranh",
+    "city": "Khanh Hoa",
+    "name": "Com ga so10( 613 hung vuong)cam nghia cam Ranh",
     "source": "OpenTripMap",
     "sourceId": "N4956042621",
     "sourceUrl": "https://opentripmap.com/en/card/N4956042621",
@@ -1350,13 +1508,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Com ga so10( 613 hung vuong)cam nghia cam Ranh",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W295329274",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tháp Nam",
+    "city": "Khanh Hoa",
+    "name": "Nam Tower",
     "source": "OpenTripMap",
     "sourceId": "W295329274",
     "sourceUrl": "https://opentripmap.com/en/card/W295329274",
@@ -1367,13 +1527,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nam Tower",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W243480753",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Bôi Chuối",
+    "city": "Khanh Hoa",
+    "name": "Boi Chuoi",
     "source": "OpenTripMap",
     "sourceId": "W243480753",
     "sourceUrl": "https://opentripmap.com/en/card/W243480753",
@@ -1384,13 +1546,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Boi Chuoi",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4817287021",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Cơm cá ngon 15 k",
+    "city": "Khanh Hoa",
+    "name": "Com ca ngon 15 k",
     "source": "OpenTripMap",
     "sourceId": "N4817287021",
     "sourceUrl": "https://opentripmap.com/en/card/N4817287021",
@@ -1401,13 +1565,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Com ca ngon 15 k",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4817286823",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chè thập cẩm ngon 5 k",
+    "city": "Khanh Hoa",
+    "name": "Che thap cam ngon 5 k",
     "source": "OpenTripMap",
     "sourceId": "N4817286823",
     "sourceUrl": "https://opentripmap.com/en/card/N4817286823",
@@ -1418,13 +1584,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Che thap cam ngon 5 k",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4956652621",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Hòn đỏ",
+    "city": "Khanh Hoa",
+    "name": "Hon do",
     "source": "OpenTripMap",
     "sourceId": "N4956652621",
     "sourceUrl": "https://opentripmap.com/en/card/N4956652621",
@@ -1435,13 +1603,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Hon do",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4817287022",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chợ cá Ninh Chữ",
+    "city": "Khanh Hoa",
+    "name": "Ca Ninh Chu Market",
     "source": "OpenTripMap",
     "sourceId": "N4817287022",
     "sourceUrl": "https://opentripmap.com/en/card/N4817287022",
@@ -1452,13 +1622,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ca Ninh Chu Market",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4680558993",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Quán cơm xe tải",
+    "city": "Khanh Hoa",
+    "name": "Quan com xe tai",
     "source": "OpenTripMap",
     "sourceId": "N4680558993",
     "sourceUrl": "https://opentripmap.com/en/card/N4680558993",
@@ -1469,13 +1641,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Quan com xe tai",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4647673109",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Nhà Ngoại TT",
+    "city": "Khanh Hoa",
+    "name": "Nha Ngoai TT",
     "source": "OpenTripMap",
     "sourceId": "N4647673109",
     "sourceUrl": "https://opentripmap.com/en/card/N4647673109",
@@ -1486,13 +1660,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nha Ngoai TT",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W301020996",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tháp Bắc",
+    "city": "Khanh Hoa",
+    "name": "Bac Tower",
     "source": "OpenTripMap",
     "sourceId": "W301020996",
     "sourceUrl": "https://opentripmap.com/en/card/W301020996",
@@ -1503,12 +1679,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Bac Tower",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4448788997",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4448788997",
@@ -1520,13 +1698,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Viewpoint",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4741481478",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Núi Chúa",
+    "city": "Khanh Hoa",
+    "name": "Chua Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4741481478",
     "sourceUrl": "https://opentripmap.com/en/card/N4741481478",
@@ -1537,12 +1717,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Chua Mountain",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4448871290",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4448871290",
@@ -1554,13 +1736,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Viewpoint",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6507837686",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "QA - Cơm Bình Dân",
+    "city": "Khanh Hoa",
+    "name": "QA - Com Binh Dan",
     "source": "OpenTripMap",
     "sourceId": "N6507837686",
     "sourceUrl": "https://opentripmap.com/en/card/N6507837686",
@@ -1571,12 +1755,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "QA - Com Binh Dan",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N2071858434",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Long Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2071858434",
@@ -1588,12 +1774,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Long Son Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N2598936708",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Po Nagar Cham Tower",
     "source": "OpenTripMap",
     "sourceId": "N2598936708",
@@ -1605,12 +1793,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Po Nagar Cham Tower",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W146780347",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Po Nagar Cham Towers",
     "source": "OpenTripMap",
     "sourceId": "W146780347",
@@ -1622,12 +1812,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Po Nagar Cham Towers",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_Q2942901",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Christ the King Cathedral",
     "source": "OpenTripMap",
     "sourceId": "Q2942901",
@@ -1639,12 +1831,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Christ the King Cathedral",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_Q73695",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Roman Catholic Diocese of Nha Trang",
     "source": "OpenTripMap",
     "sourceId": "Q73695",
@@ -1656,13 +1850,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Roman Catholic Diocese of Nha Trang",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_Q27863601",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Кладбище нерождённых детей",
+    "city": "Khanh Hoa",
+    "name": "Cemetery of Unborn Children",
     "source": "OpenTripMap",
     "sourceId": "Q27863601",
     "sourceUrl": "https://opentripmap.com/en/card/Q27863601",
@@ -1673,13 +1869,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Cemetery of Unborn Children",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6861462186",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Заповедник Хон Ба",
+    "city": "Khanh Hoa",
+    "name": "Hon Ba Nature Reserve",
     "source": "OpenTripMap",
     "sourceId": "N6861462186",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462186",
@@ -1690,13 +1888,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Hon Ba Nature Reserve",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N2401084526",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tượng Đài Cam Ranh",
+    "city": "Khanh Hoa",
+    "name": "Cam Ranh Monument",
     "source": "OpenTripMap",
     "sourceId": "N2401084526",
     "sourceUrl": "https://opentripmap.com/en/card/N2401084526",
@@ -1707,13 +1907,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Cam Ranh Monument",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7712355485",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Công ty cổ phần Đầm Thuỷ Triều",
+    "city": "Khanh Hoa",
+    "name": "Cong ty co phan Dam Thuy Trieu",
     "source": "OpenTripMap",
     "sourceId": "N7712355485",
     "sourceUrl": "https://opentripmap.com/en/card/N7712355485",
@@ -1724,13 +1926,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Cong ty co phan Dam Thuy Trieu",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7716693885",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "KT1 Nam Hùng",
+    "city": "Khanh Hoa",
+    "name": "KT1 Nam Hung",
     "source": "OpenTripMap",
     "sourceId": "N7716693885",
     "sourceUrl": "https://opentripmap.com/en/card/N7716693885",
@@ -1741,13 +1945,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "KT1 Nam Hung",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5047534424",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Khu Tưởng Niệm Chiến Sĩ Gạc Ma",
+    "city": "Khanh Hoa",
+    "name": "Chien Si Gac Ma Memorial Site",
     "source": "OpenTripMap",
     "sourceId": "N5047534424",
     "sourceUrl": "https://opentripmap.com/en/card/N5047534424",
@@ -1758,12 +1964,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Chien Si Gac Ma Memorial Site",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5431621221",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "The Dien Khanh Evangelical Church",
     "source": "OpenTripMap",
     "sourceId": "N5431621221",
@@ -1775,13 +1983,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "The Dien Khanh Evangelical Church",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N3355719306",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chua Suoi Do",
+    "city": "Khanh Hoa",
+    "name": "Suoi Do Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3355719306",
     "sourceUrl": "https://opentripmap.com/en/card/N3355719306",
@@ -1792,12 +2002,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Suoi Do Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N8314373588",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Alexandre Yersin’s tomb",
     "source": "OpenTripMap",
     "sourceId": "N8314373588",
@@ -1809,12 +2021,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Alexandre Yersin’s tomb",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5263355633",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Cathedral Ha Dua",
     "source": "OpenTripMap",
     "sourceId": "N5263355633",
@@ -1826,12 +2040,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Cathedral Ha Dua",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7188137485",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Dien Khanh Citadel",
     "source": "OpenTripMap",
     "sourceId": "N7188137485",
@@ -1843,12 +2059,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Dien Khanh Citadel",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5302045712",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Monument of martyrs",
     "source": "OpenTripMap",
     "sourceId": "N5302045712",
@@ -1860,13 +2078,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Monument of martyrs",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5227257421",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Thánh đường giáo xứ Cầu Ké",
+    "city": "Khanh Hoa",
+    "name": "Cau Ke Parish Church",
     "source": "OpenTripMap",
     "sourceId": "N5227257421",
     "sourceUrl": "https://opentripmap.com/en/card/N5227257421",
@@ -1877,13 +2097,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Cau Ke Parish Church",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N3333801695",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chua Thien Phu",
+    "city": "Khanh Hoa",
+    "name": "Thien Phu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3333801695",
     "sourceUrl": "https://opentripmap.com/en/card/N3333801695",
@@ -1894,13 +2116,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Thien Phu Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7155761986",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "буддийский храм",
+    "city": "Khanh Hoa",
+    "name": "Buddhist Temple",
     "source": "OpenTripMap",
     "sourceId": "N7155761986",
     "sourceUrl": "https://opentripmap.com/en/card/N7155761986",
@@ -1911,13 +2135,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Buddhist Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N3380955463",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chùa Tân Long",
+    "city": "Khanh Hoa",
+    "name": "Tan Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3380955463",
     "sourceUrl": "https://opentripmap.com/en/card/N3380955463",
@@ -1928,12 +2154,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tan Long Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7131041185",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "100 Egg theme park",
     "source": "OpenTripMap",
     "sourceId": "N7131041185",
@@ -1945,12 +2173,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "100 Egg theme park",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N1754697114",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Diamond Bay Resort",
     "source": "OpenTripMap",
     "sourceId": "N1754697114",
@@ -1962,12 +2192,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Diamond Bay Resort",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N8276548967",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Samadhi Spa",
     "source": "OpenTripMap",
     "sourceId": "N8276548967",
@@ -1979,12 +2211,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Samadhi Spa",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6821714585",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Snake show",
     "source": "OpenTripMap",
     "sourceId": "N6821714585",
@@ -1996,12 +2230,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Snake show",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7248365886",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Lang nghe truong son",
     "source": "OpenTripMap",
     "sourceId": "N7248365886",
@@ -2013,12 +2249,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Lang nghe truong son",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N474634295",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Tri Nguyen Aquarium",
     "source": "OpenTripMap",
     "sourceId": "N474634295",
@@ -2030,13 +2268,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tri Nguyen Aquarium",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6861462387",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Остров Хон Миеу",
+    "city": "Khanh Hoa",
+    "name": "Hon Mieu Island",
     "source": "OpenTripMap",
     "sourceId": "N6861462387",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462387",
@@ -2047,12 +2287,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Hon Mieu Island",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7130167186",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Moray Beach diving site",
     "source": "OpenTripMap",
     "sourceId": "N7130167186",
@@ -2064,12 +2306,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Moray Beach diving site",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4411359985",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Linh Quang Monastery",
     "source": "OpenTripMap",
     "sourceId": "N4411359985",
@@ -2081,12 +2325,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Linh Quang Monastery",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5540699523",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "silent bay",
     "source": "OpenTripMap",
     "sourceId": "N5540699523",
@@ -2098,12 +2344,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "silent bay",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6353428386",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "ASD",
     "source": "OpenTripMap",
     "sourceId": "N6353428386",
@@ -2115,13 +2363,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "ASD",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N2076777555",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chua Chanh Quang",
+    "city": "Khanh Hoa",
+    "name": "Chanh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2076777555",
     "sourceUrl": "https://opentripmap.com/en/card/N2076777555",
@@ -2132,13 +2382,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Chanh Quang Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4982941821",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "ĐƯỜNG HÙNG VƯƠNG",
+    "city": "Khanh Hoa",
+    "name": "DUONG HUNG VUONG",
     "source": "OpenTripMap",
     "sourceId": "N4982941821",
     "sourceUrl": "https://opentripmap.com/en/card/N4982941821",
@@ -2149,12 +2401,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "DUONG HUNG VUONG",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7204471685",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Lying Buddha",
     "source": "OpenTripMap",
     "sourceId": "N7204471685",
@@ -2166,12 +2420,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Lying Buddha",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6826315186",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "DucaShow",
     "source": "OpenTripMap",
     "sourceId": "N6826315186",
@@ -2183,13 +2439,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "DucaShow",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4987653522",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "ĐƯỜNG NGUYỄN THIỆN THUẬT",
+    "city": "Khanh Hoa",
+    "name": "DUONG NGUYEN THIEN THUAT",
     "source": "OpenTripMap",
     "sourceId": "N4987653522",
     "sourceUrl": "https://opentripmap.com/en/card/N4987653522",
@@ -2200,13 +2458,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "DUONG NGUYEN THIEN THUAT",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4979372422",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "ĐƯỜNG HÙNG VƯƠNG",
+    "city": "Khanh Hoa",
+    "name": "DUONG HUNG VUONG",
     "source": "OpenTripMap",
     "sourceId": "N4979372422",
     "sourceUrl": "https://opentripmap.com/en/card/N4979372422",
@@ -2217,13 +2477,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "DUONG HUNG VUONG",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5309785421",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "ㅇㅇ",
+    "city": "Khanh Hoa",
+    "name": "Unnamed Point of Interest",
     "source": "OpenTripMap",
     "sourceId": "N5309785421",
     "sourceUrl": "https://opentripmap.com/en/card/N5309785421",
@@ -2234,12 +2496,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Unnamed Point of Interest",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4449908789",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "LONGTHANH",
     "source": "OpenTripMap",
     "sourceId": "N4449908789",
@@ -2251,12 +2515,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "LONGTHANH",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7127769885",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Nghia-Phuong",
     "source": "OpenTripMap",
     "sourceId": "N7127769885",
@@ -2268,13 +2534,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nghia-Phuong",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7099408791",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Лебеди",
+    "city": "Khanh Hoa",
+    "name": "Swans",
     "source": "OpenTripMap",
     "sourceId": "N7099408791",
     "sourceUrl": "https://opentripmap.com/en/card/N7099408791",
@@ -2285,12 +2553,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Swans",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7040433200",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Dolphin show",
     "source": "OpenTripMap",
     "sourceId": "N7040433200",
@@ -2302,12 +2572,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Dolphin show",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N3333781736",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Loc Tho Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3333781736",
@@ -2319,12 +2591,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Loc Tho Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4826472721",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Russians' house",
     "source": "OpenTripMap",
     "sourceId": "N4826472721",
@@ -2336,12 +2610,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Russians' house",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4916364222",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Thap ba spa",
     "source": "OpenTripMap",
     "sourceId": "N4916364222",
@@ -2353,13 +2629,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Thap ba spa",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6699130882",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Пагода",
+    "city": "Khanh Hoa",
+    "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6699130882",
     "sourceUrl": "https://opentripmap.com/en/card/N6699130882",
@@ -2370,12 +2648,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6687335385",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Thap Ba Mud baths SPA",
     "source": "OpenTripMap",
     "sourceId": "N6687335385",
@@ -2387,13 +2667,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Thap Ba Mud baths SPA",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4327056016",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Сад",
+    "city": "Khanh Hoa",
+    "name": "Garden",
     "source": "OpenTripMap",
     "sourceId": "N4327056016",
     "sourceUrl": "https://opentripmap.com/en/card/N4327056016",
@@ -2404,12 +2686,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Garden",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7221564488",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "View point (many boats)",
     "source": "OpenTripMap",
     "sourceId": "N7221564488",
@@ -2421,12 +2705,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "View point (many boats)",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4884672927",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Duong 2 thang 4 thap ba",
     "source": "OpenTripMap",
     "sourceId": "N4884672927",
@@ -2438,13 +2724,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Duong 2 thang 4 thap ba",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N1400908663",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Nghĩa trang liệt sĩ Hòn Dung",
+    "city": "Khanh Hoa",
+    "name": "Hon Dung Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N1400908663",
     "sourceUrl": "https://opentripmap.com/en/card/N1400908663",
@@ -2455,13 +2743,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Hon Dung Martyrs' Cemetery",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N3928076807",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chùa Quan Âm Lộ Thiên",
+    "city": "Khanh Hoa",
+    "name": "Am Lo Thien District Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3928076807",
     "sourceUrl": "https://opentripmap.com/en/card/N3928076807",
@@ -2472,12 +2762,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Am Lo Thien District Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5388532822",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Hike trail",
     "source": "OpenTripMap",
     "sourceId": "N5388532822",
@@ -2489,12 +2781,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Hike trail",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4082426389",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Ba Ho Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4082426389",
@@ -2506,12 +2800,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ba Ho Waterfall",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5414356523",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Phap vien thanh son",
     "source": "OpenTripMap",
     "sourceId": "N5414356523",
@@ -2523,13 +2819,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Phap vien thanh son",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6798048985",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Пагода Тысячи Лиц",
+    "city": "Khanh Hoa",
+    "name": "Pagoda of a Thousand Faces",
     "source": "OpenTripMap",
     "sourceId": "N6798048985",
     "sourceUrl": "https://opentripmap.com/en/card/N6798048985",
@@ -2540,12 +2838,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Pagoda of a Thousand Faces",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5082884038",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "French Institute of the Holy Son",
     "source": "OpenTripMap",
     "sourceId": "N5082884038",
@@ -2557,12 +2857,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "French Institute of the Holy Son",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N2705114995",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Ba Ho Waterfalls",
     "source": "OpenTripMap",
     "sourceId": "N2705114995",
@@ -2574,12 +2876,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ba Ho Waterfalls",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5431625921",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "The Phu Huu Evangelical Church",
     "source": "OpenTripMap",
     "sourceId": "N5431625921",
@@ -2591,13 +2895,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "The Phu Huu Evangelical Church",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7330393387",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Храм Chua Linh Ung",
+    "city": "Khanh Hoa",
+    "name": "Linh Ung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7330393387",
     "sourceUrl": "https://opentripmap.com/en/card/N7330393387",
@@ -2608,12 +2914,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Linh Ung Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4248697393",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Monkey Island",
     "source": "OpenTripMap",
     "sourceId": "N4248697393",
@@ -2625,13 +2933,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Monkey Island",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6861462386",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Остров обезьян",
+    "city": "Khanh Hoa",
+    "name": "Monkey Island",
     "source": "OpenTripMap",
     "sourceId": "N6861462386",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462386",
@@ -2642,13 +2952,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Monkey Island",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7211462885",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Начало тропы к водопаду",
+    "city": "Khanh Hoa",
+    "name": "Waterfall Trailhead",
     "source": "OpenTripMap",
     "sourceId": "N7211462885",
     "sourceUrl": "https://opentripmap.com/en/card/N7211462885",
@@ -2659,13 +2971,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Waterfall Trailhead",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5126146721",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Остров Орхидей",
+    "city": "Khanh Hoa",
+    "name": "Orchid Island",
     "source": "OpenTripMap",
     "sourceId": "N5126146721",
     "sourceUrl": "https://opentripmap.com/en/card/N5126146721",
@@ -2676,13 +2990,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Orchid Island",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4843374629",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chùa Đức Hoà",
+    "city": "Khanh Hoa",
+    "name": "Duc Hoa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4843374629",
     "sourceUrl": "https://opentripmap.com/en/card/N4843374629",
@@ -2693,12 +3009,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Duc Hoa Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4884673232",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Duong 2_4 thap ba",
     "source": "OpenTripMap",
     "sourceId": "N4884673232",
@@ -2710,13 +3028,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Duong 2_4 thap ba",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N8599185772",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Pháo Đài 3",
+    "city": "Khanh Hoa",
+    "name": "Phao Dai 3",
     "source": "OpenTripMap",
     "sourceId": "N8599185772",
     "sourceUrl": "https://opentripmap.com/en/card/N8599185772",
@@ -2727,13 +3047,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Phao Dai 3",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N8599185775",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Lâu Đài 3",
+    "city": "Khanh Hoa",
+    "name": "Lau Dai 3",
     "source": "OpenTripMap",
     "sourceId": "N8599185775",
     "sourceUrl": "https://opentripmap.com/en/card/N8599185775",
@@ -2744,13 +3066,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Lau Dai 3",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N8599185774",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Lâu Đài 2",
+    "city": "Khanh Hoa",
+    "name": "Lau Dai 2",
     "source": "OpenTripMap",
     "sourceId": "N8599185774",
     "sourceUrl": "https://opentripmap.com/en/card/N8599185774",
@@ -2761,13 +3085,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Lau Dai 2",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N8599185770",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Pháo Đài 1",
+    "city": "Khanh Hoa",
+    "name": "Phao Dai 1",
     "source": "OpenTripMap",
     "sourceId": "N8599185770",
     "sourceUrl": "https://opentripmap.com/en/card/N8599185770",
@@ -2778,12 +3104,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Phao Dai 1",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7084192096",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Libra",
     "source": "OpenTripMap",
     "sourceId": "N7084192096",
@@ -2795,13 +3123,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Libra",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N8599185771",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Pháo Đài 2",
+    "city": "Khanh Hoa",
+    "name": "Phao Dai 2",
     "source": "OpenTripMap",
     "sourceId": "N8599185771",
     "sourceUrl": "https://opentripmap.com/en/card/N8599185771",
@@ -2812,13 +3142,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Phao Dai 2",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W544489149",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Giáo Xứ Cây Vông",
+    "city": "Khanh Hoa",
+    "name": "Cay Vong Parish",
     "source": "OpenTripMap",
     "sourceId": "W544489149",
     "sourceUrl": "https://opentripmap.com/en/card/W544489149",
@@ -2829,13 +3161,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Cay Vong Parish",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5126106825",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Пагода",
+    "city": "Khanh Hoa",
+    "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5126106825",
     "sourceUrl": "https://opentripmap.com/en/card/N5126106825",
@@ -2846,13 +3180,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5227239525",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Giáo xứ Bắc Thành",
+    "city": "Khanh Hoa",
+    "name": "Bac Thanh Parish",
     "source": "OpenTripMap",
     "sourceId": "N5227239525",
     "sourceUrl": "https://opentripmap.com/en/card/N5227239525",
@@ -2863,12 +3199,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Bac Thanh Parish",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4592077291",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Mung Chua Giang Sinh",
     "source": "OpenTripMap",
     "sourceId": "N4592077291",
@@ -2880,13 +3218,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Mung Chua Giang Sinh",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6699108644",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Пагода",
+    "city": "Khanh Hoa",
+    "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6699108644",
     "sourceUrl": "https://opentripmap.com/en/card/N6699108644",
@@ -2897,13 +3237,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5085897321",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "храм",
+    "city": "Khanh Hoa",
+    "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N5085897321",
     "sourceUrl": "https://opentripmap.com/en/card/N5085897321",
@@ -2914,13 +3256,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W162818208",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Nhà Thờ Chánh Tòa Nha Trang",
+    "city": "Khanh Hoa",
+    "name": "Chanh Toa Nha Trang Church",
     "source": "OpenTripMap",
     "sourceId": "W162818208",
     "sourceUrl": "https://opentripmap.com/en/card/W162818208",
@@ -2931,12 +3275,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Chanh Toa Nha Trang Church",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7132464585",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "100 egg",
     "source": "OpenTripMap",
     "sourceId": "N7132464585",
@@ -2948,12 +3294,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "100 egg",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5301711382",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Polly",
     "source": "OpenTripMap",
     "sourceId": "N5301711382",
@@ -2965,13 +3313,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Polly",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5283589956",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Núi Cô Tiên",
+    "city": "Khanh Hoa",
+    "name": "Co Tien Mountain",
     "source": "OpenTripMap",
     "sourceId": "N5283589956",
     "sourceUrl": "https://opentripmap.com/en/card/N5283589956",
@@ -2982,12 +3332,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Co Tien Mountain",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5301711383",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Anna",
     "source": "OpenTripMap",
     "sourceId": "N5301711383",
@@ -2999,13 +3351,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Anna",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7396772186",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Могила Александра Ерсина",
+    "city": "Khanh Hoa",
+    "name": "Tomb of Alexandre Yersin",
     "source": "OpenTripMap",
     "sourceId": "N7396772186",
     "sourceUrl": "https://opentripmap.com/en/card/N7396772186",
@@ -3016,13 +3370,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tomb of Alexandre Yersin",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4665525290",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Nhà nghỉ Vi va 150k",
+    "city": "Khanh Hoa",
+    "name": "Nha nghi Vi va 150k",
     "source": "OpenTripMap",
     "sourceId": "N4665525290",
     "sourceUrl": "https://opentripmap.com/en/card/N4665525290",
@@ -3033,12 +3389,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nha nghi Vi va 150k",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N474619571",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Oceanographic Institute of Nha Trang",
     "source": "OpenTripMap",
     "sourceId": "N474619571",
@@ -3050,12 +3408,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Oceanographic Institute of Nha Trang",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4245947689",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Museum (closed!)",
     "source": "OpenTripMap",
     "sourceId": "N4245947689",
@@ -3067,12 +3427,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Museum (closed!)",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5189505622",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Long Thanh Art Gallery",
     "source": "OpenTripMap",
     "sourceId": "N5189505622",
@@ -3084,12 +3446,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Long Thanh Art Gallery",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4538382593",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "long thanh photo studio",
     "source": "OpenTripMap",
     "sourceId": "N4538382593",
@@ -3101,13 +3465,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "long thanh photo studio",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4673823192",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Bánh canh Nguyên Loan dở 40k, bánh Batiso ngon 8k",
+    "city": "Khanh Hoa",
+    "name": "Banh canh Nguyen Loan do 40k, banh Batiso ngon 8k",
     "source": "OpenTripMap",
     "sourceId": "N4673823192",
     "sourceUrl": "https://opentripmap.com/en/card/N4673823192",
@@ -3118,12 +3484,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Banh canh Nguyen Loan do 40k, banh Batiso ngon 8k",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7087673293",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Mai Loc Photo Gallery",
     "source": "OpenTripMap",
     "sourceId": "N7087673293",
@@ -3135,13 +3503,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Mai Loc Photo Gallery",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5301738124",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "số 24",
+    "city": "Khanh Hoa",
+    "name": "so 24",
     "source": "OpenTripMap",
     "sourceId": "N5301738124",
     "sourceUrl": "https://opentripmap.com/en/card/N5301738124",
@@ -3152,13 +3522,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "so 24",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5301738125",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "hùng vương",
+    "city": "Khanh Hoa",
+    "name": "hung vuong",
     "source": "OpenTripMap",
     "sourceId": "N5301738125",
     "sourceUrl": "https://opentripmap.com/en/card/N5301738125",
@@ -3169,12 +3541,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "hung vuong",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6799642685",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Legend theatre(Ducashow)",
     "source": "OpenTripMap",
     "sourceId": "N6799642685",
@@ -3186,13 +3560,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Legend theatre(Ducashow)",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7716694785",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Sảnh 9T Nam Hung",
+    "city": "Khanh Hoa",
+    "name": "Sanh 9T Nam Hung",
     "source": "OpenTripMap",
     "sourceId": "N7716694785",
     "sourceUrl": "https://opentripmap.com/en/card/N7716694785",
@@ -3203,13 +3579,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Sanh 9T Nam Hung",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7099408789",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Чайник",
+    "city": "Khanh Hoa",
+    "name": "Teapot",
     "source": "OpenTripMap",
     "sourceId": "N7099408789",
     "sourceUrl": "https://opentripmap.com/en/card/N7099408789",
@@ -3220,13 +3598,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Teapot",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N8599185773",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Lâu Đài 1",
+    "city": "Khanh Hoa",
+    "name": "Lau Dai 1",
     "source": "OpenTripMap",
     "sourceId": "N8599185773",
     "sourceUrl": "https://opentripmap.com/en/card/N8599185773",
@@ -3237,12 +3617,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Lau Dai 1",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5249720503",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Amitabha Buddha statue",
     "source": "OpenTripMap",
     "sourceId": "N5249720503",
@@ -3254,13 +3636,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Amitabha Buddha statue",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4979372521",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "ĐƯỜNG HOÀNG VĂN THỤ",
+    "city": "Khanh Hoa",
+    "name": "DUONG HOANG VAN THU",
     "source": "OpenTripMap",
     "sourceId": "N4979372521",
     "sourceUrl": "https://opentripmap.com/en/card/N4979372521",
@@ -3271,13 +3655,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "DUONG HOANG VAN THU",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N3333781747",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chua Kim Son",
+    "city": "Khanh Hoa",
+    "name": "Kim Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3333781747",
     "sourceUrl": "https://opentripmap.com/en/card/N3333781747",
@@ -3288,13 +3674,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Kim Son Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5249720508",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chùa Phú Phong",
+    "city": "Khanh Hoa",
+    "name": "Phu Phong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5249720508",
     "sourceUrl": "https://opentripmap.com/en/card/N5249720508",
@@ -3305,13 +3693,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Phu Phong Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N3384220433",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chùa Phước Long",
+    "city": "Khanh Hoa",
+    "name": "Phuoc Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3384220433",
     "sourceUrl": "https://opentripmap.com/en/card/N3384220433",
@@ -3322,12 +3712,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Phuoc Long Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N3331426996",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Tong Lam Lo Son Temple",
     "source": "OpenTripMap",
     "sourceId": "N3331426996",
@@ -3339,12 +3731,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tong Lam Lo Son Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4522428063",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "chi linh son tu",
     "source": "OpenTripMap",
     "sourceId": "N4522428063",
@@ -3356,13 +3750,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "chi linh son tu",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N1754441381",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Nghĩa Minh Temple",
+    "city": "Khanh Hoa",
+    "name": "Nghia Minh Temple",
     "source": "OpenTripMap",
     "sourceId": "N1754441381",
     "sourceUrl": "https://opentripmap.com/en/card/N1754441381",
@@ -3373,12 +3769,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nghia Minh Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N1400796819",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Buddha",
     "source": "OpenTripMap",
     "sourceId": "N1400796819",
@@ -3390,13 +3788,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Buddha",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N3333779918",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Phương Sơn",
+    "city": "Khanh Hoa",
+    "name": "Phuong Son",
     "source": "OpenTripMap",
     "sourceId": "N3333779918",
     "sourceUrl": "https://opentripmap.com/en/card/N3333779918",
@@ -3407,13 +3807,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Phuong Son",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N1746426777",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chùa Linh Thửu",
+    "city": "Khanh Hoa",
+    "name": "Linh Thuu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1746426777",
     "sourceUrl": "https://opentripmap.com/en/card/N1746426777",
@@ -3424,12 +3826,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Linh Thuu Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5579693921",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Children House",
     "source": "OpenTripMap",
     "sourceId": "N5579693921",
@@ -3441,12 +3845,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Children House",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4172005092",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Vinpearl Amusement Park",
     "source": "OpenTripMap",
     "sourceId": "N4172005092",
@@ -3458,13 +3864,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Vinpearl Amusement Park",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4366139189",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tắm bùn khoáng i resort",
+    "city": "Khanh Hoa",
+    "name": "Tam bun khoang i resort",
     "source": "OpenTripMap",
     "sourceId": "N4366139189",
     "sourceUrl": "https://opentripmap.com/en/card/N4366139189",
@@ -3475,12 +3883,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tam bun khoang i resort",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4172003998",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "100 Eggs Mud Bath",
     "source": "OpenTripMap",
     "sourceId": "N4172003998",
@@ -3492,12 +3902,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "100 Eggs Mud Bath",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5283840924",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Nha Trang Snake Farm",
     "source": "OpenTripMap",
     "sourceId": "N5283840924",
@@ -3509,12 +3921,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nha Trang Snake Farm",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6821843385",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Aroma house coffee",
     "source": "OpenTripMap",
     "sourceId": "N6821843385",
@@ -3526,12 +3940,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Aroma house coffee",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W230791589",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Coral Reef",
     "source": "OpenTripMap",
     "sourceId": "W230791589",
@@ -3543,13 +3959,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Coral Reef",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6861462188",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Остров орхидей",
+    "city": "Khanh Hoa",
+    "name": "Orchid Island",
     "source": "OpenTripMap",
     "sourceId": "N6861462188",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462188",
@@ -3560,13 +3978,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Orchid Island",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4538859095",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "пагода Да Бао",
+    "city": "Khanh Hoa",
+    "name": "Da Bao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4538859095",
     "sourceUrl": "https://opentripmap.com/en/card/N4538859095",
@@ -3577,13 +3997,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Da Bao Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4673841090",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Cây xăng Petro",
+    "city": "Khanh Hoa",
+    "name": "Cay xang Petro",
     "source": "OpenTripMap",
     "sourceId": "N4673841090",
     "sourceUrl": "https://opentripmap.com/en/card/N4673841090",
@@ -3594,12 +4016,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Cay xang Petro",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7153642585",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Vinh-Luong Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "N7153642585",
@@ -3611,13 +4035,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Vinh-Luong Cao Dai Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7311724606",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Đồng Hồ Hóa",
+    "city": "Khanh Hoa",
+    "name": "Dong Ho Hoa",
     "source": "OpenTripMap",
     "sourceId": "N7311724606",
     "sourceUrl": "https://opentripmap.com/en/card/N7311724606",
@@ -3628,13 +4054,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Dong Ho Hoa",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7311724607",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Gạo Ly",
+    "city": "Khanh Hoa",
+    "name": "Gao Ly",
     "source": "OpenTripMap",
     "sourceId": "N7311724607",
     "sourceUrl": "https://opentripmap.com/en/card/N7311724607",
@@ -3645,13 +4073,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Gao Ly",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7291264098",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Giáo sứ Dục Mỹ",
+    "city": "Khanh Hoa",
+    "name": "Giao su Duc My",
     "source": "OpenTripMap",
     "sourceId": "N7291264098",
     "sourceUrl": "https://opentripmap.com/en/card/N7291264098",
@@ -3662,13 +4092,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Giao su Duc My",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7311724604",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Thái Lộc Mobile",
+    "city": "Khanh Hoa",
+    "name": "Thai Loc Mobile",
     "source": "OpenTripMap",
     "sourceId": "N7311724604",
     "sourceUrl": "https://opentripmap.com/en/card/N7311724604",
@@ -3679,13 +4111,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Thai Loc Mobile",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7291275583",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tin Lành Dục Mỹ",
+    "city": "Khanh Hoa",
+    "name": "Tin Lanh Duc My",
     "source": "OpenTripMap",
     "sourceId": "N7291275583",
     "sourceUrl": "https://opentripmap.com/en/card/N7291275583",
@@ -3696,12 +4130,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tin Lanh Duc My",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7966138711",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Sand Dunes and Viewpoint of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N7966138711",
@@ -3713,12 +4149,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Sand Dunes and Viewpoint of the Bay",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7965832986",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Viewpoint of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N7965832986",
@@ -3730,13 +4168,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Viewpoint of the Bay",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7056483586",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Соляная плантация Хон Хой",
+    "city": "Khanh Hoa",
+    "name": "Hon Khoi Salt Fields",
     "source": "OpenTripMap",
     "sourceId": "N7056483586",
     "sourceUrl": "https://opentripmap.com/en/card/N7056483586",
@@ -3747,13 +4187,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Hon Khoi Salt Fields",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4512894989",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Thủy Tiên",
+    "city": "Khanh Hoa",
+    "name": "Thuy Tien",
     "source": "OpenTripMap",
     "sourceId": "N4512894989",
     "sourceUrl": "https://opentripmap.com/en/card/N4512894989",
@@ -3764,12 +4206,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Thuy Tien",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4959115526",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Rang beach",
     "source": "OpenTripMap",
     "sourceId": "N4959115526",
@@ -3781,13 +4225,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Rang beach",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4674764890",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chè tím, bánh plan ngon",
+    "city": "Khanh Hoa",
+    "name": "Che tim, banh plan ngon",
     "source": "OpenTripMap",
     "sourceId": "N4674764890",
     "sourceUrl": "https://opentripmap.com/en/card/N4674764890",
@@ -3798,13 +4244,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Che tim, banh plan ngon",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4362369089",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Cảng ngồi tàu ra điệp sơn vạn giã, vạn ninh, khánh hòa",
+    "city": "Khanh Hoa",
+    "name": "Cang ngoi tau ra diep son van gia, van ninh, khanh hoa",
     "source": "OpenTripMap",
     "sourceId": "N4362369089",
     "sourceUrl": "https://opentripmap.com/en/card/N4362369089",
@@ -3815,12 +4263,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Cang ngoi tau ra diep son van gia, van ninh, khanh hoa",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7966138712",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "View of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N7966138712",
@@ -3832,13 +4282,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "View of the Bay",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5470242222",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Bãi Cát Thấm",
+    "city": "Khanh Hoa",
+    "name": "Bai Cat Tham",
     "source": "OpenTripMap",
     "sourceId": "N5470242222",
     "sourceUrl": "https://opentripmap.com/en/card/N5470242222",
@@ -3849,12 +4301,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Bai Cat Tham",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7966105415",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Walking Path and View of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N7966105415",
@@ -3866,13 +4320,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Walking Path and View of the Bay",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7311724603",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tạp Hóa Nghĩa",
+    "city": "Khanh Hoa",
+    "name": "Tap Hoa Nghia",
     "source": "OpenTripMap",
     "sourceId": "N7311724603",
     "sourceUrl": "https://opentripmap.com/en/card/N7311724603",
@@ -3883,13 +4339,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tap Hoa Nghia",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7311724605",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Nhà May Muội",
+    "city": "Khanh Hoa",
+    "name": "Nha May Muoi",
     "source": "OpenTripMap",
     "sourceId": "N7311724605",
     "sourceUrl": "https://opentripmap.com/en/card/N7311724605",
@@ -3900,13 +4358,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Nha May Muoi",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N4838570823",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tượng đài liệt sĩ 16/7",
+    "city": "Khanh Hoa",
+    "name": "Liet si 16/7 Monument",
     "source": "OpenTripMap",
     "sourceId": "N4838570823",
     "sourceUrl": "https://opentripmap.com/en/card/N4838570823",
@@ -3917,13 +4377,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Liet si 16/7 Monument",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N1660060665",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Bán Đảo Hòn Gốm",
+    "city": "Khanh Hoa",
+    "name": "Ban Dao Hon Gom",
     "source": "OpenTripMap",
     "sourceId": "N1660060665",
     "sourceUrl": "https://opentripmap.com/en/card/N1660060665",
@@ -3934,13 +4396,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ban Dao Hon Gom",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W141724769",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Hồ Suối Sim",
+    "city": "Khanh Hoa",
+    "name": "Suoi Sim Lake",
     "source": "OpenTripMap",
     "sourceId": "W141724769",
     "sourceUrl": "https://opentripmap.com/en/card/W141724769",
@@ -3951,12 +4415,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Suoi Sim Lake",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W597992122",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Truong Sa Lon Temple",
     "source": "OpenTripMap",
     "sourceId": "W597992122",
@@ -3968,12 +4434,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Truong Sa Lon Temple",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W701320925",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Sovereignty monument of Truong Sa Island",
     "source": "OpenTripMap",
     "sourceId": "W701320925",
@@ -3985,12 +4453,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Sovereignty monument of Truong Sa Island",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5692356255",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "N5692356255",
@@ -4002,12 +4472,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Martyrs' Memorial",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W597992123",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Ho Chi Minh Memorial Hall",
     "source": "OpenTripMap",
     "sourceId": "W597992123",
@@ -4019,12 +4491,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Ho Chi Minh Memorial Hall",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5808893324",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Sovereignty Monument",
     "source": "OpenTripMap",
     "sourceId": "N5808893324",
@@ -4036,12 +4510,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Sovereignty Monument",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7679858926",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Sovereign Tablet of Huayng Isl., Sansha, Hainan, PRC",
     "source": "OpenTripMap",
     "sourceId": "N7679858926",
@@ -4053,13 +4529,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Sovereign Tablet of Huayng Isl., Sansha, Hainan, PRC",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W915948075",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "永暑礁新沙洲",
+    "city": "Khanh Hoa",
+    "name": "New Sandbar at Fiery Cross Reef",
     "source": "OpenTripMap",
     "sourceId": "W915948075",
     "sourceUrl": "https://opentripmap.com/en/card/W915948075",
@@ -4070,12 +4548,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "New Sandbar at Fiery Cross Reef",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N6586930661",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Sovereignty monument of Phan Vinh Island",
     "source": "OpenTripMap",
     "sourceId": "N6586930661",
@@ -4087,13 +4567,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Sovereignty monument of Phan Vinh Island",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W701367048",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chùa Vinh Phúc",
+    "city": "Khanh Hoa",
+    "name": "Vinh Phuc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W701367048",
     "sourceUrl": "https://opentripmap.com/en/card/W701367048",
@@ -4104,13 +4586,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Vinh Phuc Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W603552900",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "太平島",
+    "city": "Khanh Hoa",
+    "name": "Taiping Island",
     "source": "OpenTripMap",
     "sourceId": "W603552900",
     "sourceUrl": "https://opentripmap.com/en/card/W603552900",
@@ -4121,12 +4605,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Taiping Island",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5809817017",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Sovereignty Monument",
     "source": "OpenTripMap",
     "sourceId": "N5809817017",
@@ -4138,13 +4624,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Sovereignty Monument",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N5788934070",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Tượng Trần Hưng Đạo",
+    "city": "Khanh Hoa",
+    "name": "Tran Hung Dao Statue",
     "source": "OpenTripMap",
     "sourceId": "N5788934070",
     "sourceUrl": "https://opentripmap.com/en/card/N5788934070",
@@ -4155,12 +4643,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Tran Hung Dao Statue",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N2645906877",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Sovereignty Monument",
     "source": "OpenTripMap",
     "sourceId": "N2645906877",
@@ -4172,13 +4662,15 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Sovereignty Monument",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_W610144920",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
-    "name": "Chùa Song Tử Tây",
+    "city": "Khanh Hoa",
+    "name": "Song Tu Tay Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W610144920",
     "sourceUrl": "https://opentripmap.com/en/card/W610144920",
@@ -4189,12 +4681,14 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Song Tu Tay Pagoda",
+    "cityEn": "Khanh Hoa"
   },
   {
     "id": "OTM_VN_56_N7674221745",
     "destinationId": "NT",
-    "city": "Khánh Hoà",
+    "city": "Khanh Hoa",
     "name": "Sovereign Tablet of Meiji Isl., Sansha, Hainan, PRC",
     "source": "OpenTripMap",
     "sourceId": "N7674221745",
@@ -4206,6 +4700,8 @@
     "priceVnd": null,
     "durationMin": null,
     "openingHours": null,
-    "legacyDestinationId": "VN_56"
+    "legacyDestinationId": "VN_56",
+    "nameEn": "Sovereign Tablet of Meiji Isl., Sansha, Hainan, PRC",
+    "cityEn": "Khanh Hoa"
   }
 ]

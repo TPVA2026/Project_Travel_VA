@@ -2,7 +2,7 @@
   {
     "id": "OTM_VN_51_Q1934378",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Chu Mom Ray National Park",
     "source": "OpenTripMap",
     "sourceId": "Q1934378",
@@ -13,12 +13,14 @@
     "longitude": 107.63333129882812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chu Mom Ray National Park",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q60524463",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Battle of Trung Nghia",
     "source": "OpenTripMap",
     "sourceId": "Q60524463",
@@ -29,12 +31,14 @@
     "longitude": 107.89600372314453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Trung Nghia",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4714337491",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Sesan River",
     "source": "OpenTripMap",
     "sourceId": "N4714337491",
@@ -45,12 +49,14 @@
     "longitude": 107.85880279541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sesan River",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6572558985",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Plei Jodrap Church",
     "source": "OpenTripMap",
     "sourceId": "N6572558985",
@@ -61,12 +67,14 @@
     "longitude": 107.90912628173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Plei Jodrap Church",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5078175221",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Dam viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5078175221",
@@ -77,12 +85,14 @@
     "longitude": 107.97428894042969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dam viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6231555788",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6231555788",
@@ -93,13 +103,15 @@
     "longitude": 107.7259750366211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Waterfall",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5490249353",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nhà thờ thôn Đắk Vớk",
+    "city": "Quang Ngai",
+    "name": "Dak Vok Hamlet Church",
     "source": "OpenTripMap",
     "sourceId": "N5490249353",
     "sourceUrl": "https://opentripmap.com/en/card/N5490249353",
@@ -109,12 +121,14 @@
     "longitude": 107.84490203857422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dak Vok Hamlet Church",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7691844288",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Khanh Phuoc Pagoda (Chua Khanh Phuoc)",
     "source": "OpenTripMap",
     "sourceId": "N7691844288",
@@ -125,13 +139,15 @@
     "longitude": 107.93473815917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khanh Phuoc Pagoda (Chua Khanh Phuoc)",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1634860331",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Chư Mơ Nu",
+    "city": "Quang Ngai",
+    "name": "Chu Mo Nu",
     "source": "OpenTripMap",
     "sourceId": "N1634860331",
     "sourceUrl": "https://opentripmap.com/en/card/N1634860331",
@@ -141,13 +157,15 @@
     "longitude": 107.61876678466797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chu Mo Nu",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1634860330",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Chư Môn Rây",
+    "city": "Quang Ngai",
+    "name": "Chu Mon Ray",
     "source": "OpenTripMap",
     "sourceId": "N1634860330",
     "sourceUrl": "https://opentripmap.com/en/card/N1634860330",
@@ -157,12 +175,14 @@
     "longitude": 107.69970703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chu Mon Ray",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4133869265",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Kon Tum Museum",
     "source": "OpenTripMap",
     "sourceId": "N4133869265",
@@ -173,12 +193,14 @@
     "longitude": 107.99873352050781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon Tum Museum",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q901263",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Battle of Dak To",
     "source": "OpenTripMap",
     "sourceId": "Q901263",
@@ -189,13 +211,15 @@
     "longitude": 107.79861450195312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Dak To",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N3822848446",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Đồi Tròn",
+    "city": "Quang Ngai",
+    "name": "Tron Hill",
     "source": "OpenTripMap",
     "sourceId": "N3822848446",
     "sourceUrl": "https://opentripmap.com/en/card/N3822848446",
@@ -205,12 +229,14 @@
     "longitude": 107.55657958984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tron Hill",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7778044385",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Slightly Hidden Left Turn Onto 675",
     "source": "OpenTripMap",
     "sourceId": "N7778044385",
@@ -221,12 +247,14 @@
     "longitude": 107.7297592163086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Slightly Hidden Left Turn Onto 675",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5834157486",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Road 14C",
     "source": "OpenTripMap",
     "sourceId": "N5834157486",
@@ -237,12 +265,14 @@
     "longitude": 107.68658447265625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Road 14C",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W354299015",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Tank",
     "source": "OpenTripMap",
     "sourceId": "W354299015",
@@ -253,12 +283,14 @@
     "longitude": 107.83841705322266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tank",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7196618186",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Epic totally empty 12 lines road",
     "source": "OpenTripMap",
     "sourceId": "N7196618186",
@@ -269,12 +301,14 @@
     "longitude": 107.69126892089844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Epic totally empty 12 lines road",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W354299465",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Tank",
     "source": "OpenTripMap",
     "sourceId": "W354299465",
@@ -285,13 +319,15 @@
     "longitude": 107.83848571777344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tank",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1621178555",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "chiến thắng Đắc Tô - Tân Cảnh",
+    "city": "Quang Ngai",
+    "name": "Dac To - Tan Canh Victory Site",
     "source": "OpenTripMap",
     "sourceId": "N1621178555",
     "sourceUrl": "https://opentripmap.com/en/card/N1621178555",
@@ -301,12 +337,14 @@
     "longitude": 107.83769989013672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dac To - Tan Canh Victory Site",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6813401785",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Buddhist Temple",
     "source": "OpenTripMap",
     "sourceId": "N6813401785",
@@ -317,12 +355,14 @@
     "longitude": 107.84905242919922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buddhist Temple",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6645630985",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "N6645630985",
@@ -333,12 +373,14 @@
     "longitude": 107.7179183959961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Church",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7733872686",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Multi-Tiered Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N7733872686",
@@ -349,12 +391,14 @@
     "longitude": 107.9784927368164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Multi-Tiered Waterfall",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1621178557",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "ngok Lang Giang",
     "source": "OpenTripMap",
     "sourceId": "N1621178557",
@@ -365,13 +409,15 @@
     "longitude": 107.61328887939453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "ngok Lang Giang",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1621178558",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "ngok Tuôn",
+    "city": "Quang Ngai",
+    "name": "ngok Tuon",
     "source": "OpenTripMap",
     "sourceId": "N1621178558",
     "sourceUrl": "https://opentripmap.com/en/card/N1621178558",
@@ -381,12 +427,14 @@
     "longitude": 107.97297668457031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "ngok Tuon",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W354299466",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Tank",
     "source": "OpenTripMap",
     "sourceId": "W354299466",
@@ -397,12 +445,14 @@
     "longitude": 107.83833312988281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tank",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N3490016273",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "T-Junction of Indochina",
     "source": "OpenTripMap",
     "sourceId": "N3490016273",
@@ -413,12 +463,14 @@
     "longitude": 107.55655670166016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "T-Junction of Indochina",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q27404086",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Cambodia–Laos–Vietnam tripoint",
     "source": "OpenTripMap",
     "sourceId": "Q27404086",
@@ -429,12 +481,14 @@
     "longitude": 107.55661010742188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cambodia–Laos–Vietnam tripoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q23925873",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Toroeng Prong",
     "source": "OpenTripMap",
     "sourceId": "Q23925873",
@@ -445,12 +499,14 @@
     "longitude": 108.0,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Toroeng Prong",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4652906389",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4652906389",
@@ -461,12 +517,14 @@
     "longitude": 107.75189208984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q73923",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Roman Catholic Diocese of Kontum",
     "source": "OpenTripMap",
     "sourceId": "Q73923",
@@ -477,12 +535,14 @@
     "longitude": 108.01319885253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Roman Catholic Diocese of Kontum",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q4273438",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Battle of Kontum",
     "source": "OpenTripMap",
     "sourceId": "Q4273438",
@@ -493,12 +553,14 @@
     "longitude": 108.00800323486328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Kontum",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q10783702",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Kon Klor Bridge",
     "source": "OpenTripMap",
     "sourceId": "Q10783702",
@@ -509,12 +571,14 @@
     "longitude": 108.03539276123047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon Klor Bridge",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5403062421",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Kon harachot",
     "source": "OpenTripMap",
     "sourceId": "N5403062421",
@@ -525,12 +589,14 @@
     "longitude": 108.00979614257812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon harachot",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4854885621",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Bishop of Kontum's Building",
     "source": "OpenTripMap",
     "sourceId": "N4854885621",
@@ -541,12 +607,14 @@
     "longitude": 108.0084228515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bishop of Kontum's Building",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5453769823",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Bishop of Kontum's Building",
     "source": "OpenTripMap",
     "sourceId": "N5453769823",
@@ -557,12 +625,14 @@
     "longitude": 108.01058197021484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bishop of Kontum's Building",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4855335621",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Theresa Orphanage",
     "source": "OpenTripMap",
     "sourceId": "N4855335621",
@@ -573,12 +643,14 @@
     "longitude": 108.0331802368164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Theresa Orphanage",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4714370089",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "konktu village",
     "source": "OpenTripMap",
     "sourceId": "N4714370089",
@@ -589,12 +661,14 @@
     "longitude": 108.06562805175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "konktu village",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8417979617",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Beautiful Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8417979617",
@@ -605,12 +679,14 @@
     "longitude": 108.08158111572266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beautiful Mountain Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5800116755",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Highland Eco Tours",
     "source": "OpenTripMap",
     "sourceId": "N5800116755",
@@ -621,13 +697,15 @@
     "longitude": 108.01783752441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Highland Eco Tours",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4133919102",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nhà rông Kon Klor",
+    "city": "Quang Ngai",
+    "name": "Nha rong Kon Klor",
     "source": "OpenTripMap",
     "sourceId": "N4133919102",
     "sourceUrl": "https://opentripmap.com/en/card/N4133919102",
@@ -637,13 +715,15 @@
     "longitude": 108.034423828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha rong Kon Klor",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6571328585",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Hội dòng Ảnh Phép Lạ (Ảnh Vảy)",
+    "city": "Quang Ngai",
+    "name": "Hoi dong Anh Phep La (Anh Vay)",
     "source": "OpenTripMap",
     "sourceId": "N6571328585",
     "sourceUrl": "https://opentripmap.com/en/card/N6571328585",
@@ -653,13 +733,15 @@
     "longitude": 108.01260375976562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoi dong Anh Phep La (Anh Vay)",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W464462620",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nhà thờ Tân Hương",
+    "city": "Quang Ngai",
+    "name": "Tan Huong Church",
     "source": "OpenTripMap",
     "sourceId": "W464462620",
     "sourceUrl": "https://opentripmap.com/en/card/W464462620",
@@ -669,12 +751,14 @@
     "longitude": 108.00536346435547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Huong Church",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W464462559",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Cathedral of Kon Tum",
     "source": "OpenTripMap",
     "sourceId": "W464462559",
@@ -685,12 +769,14 @@
     "longitude": 108.01322937011719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cathedral of Kon Tum",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4856928723",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Teresa Orphanage",
     "source": "OpenTripMap",
     "sourceId": "N4856928723",
@@ -701,12 +787,14 @@
     "longitude": 108.03328704833984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Teresa Orphanage",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4875471121",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Teresa Orphanage",
     "source": "OpenTripMap",
     "sourceId": "N4875471121",
@@ -717,12 +805,14 @@
     "longitude": 108.03325653076172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Teresa Orphanage",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8415010617",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Turn Left for Path to Bottom of Thac Koi To and Right to the Top",
     "source": "OpenTripMap",
     "sourceId": "N8415010617",
@@ -733,13 +823,15 @@
     "longitude": 108.11558532714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Turn Left for Path to Bottom of Thac Koi To and Right to the Top",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5492765364",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Quán Thế Âm Bồ Tát",
+    "city": "Quang Ngai",
+    "name": "Quan The Am Bo Tat",
     "source": "OpenTripMap",
     "sourceId": "N5492765364",
     "sourceUrl": "https://opentripmap.com/en/card/N5492765364",
@@ -749,12 +841,14 @@
     "longitude": 108.26944732666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quan The Am Bo Tat",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8415010618",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Great Viewpoint at Sunset",
     "source": "OpenTripMap",
     "sourceId": "N8415010618",
@@ -765,13 +859,15 @@
     "longitude": 108.26146697998047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Great Viewpoint at Sunset",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5490606691",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Chùa Khánh Lâm",
+    "city": "Quang Ngai",
+    "name": "Khanh Lam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5490606691",
     "sourceUrl": "https://opentripmap.com/en/card/N5490606691",
@@ -781,13 +877,15 @@
     "longitude": 108.26885986328125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khanh Lam Pagoda",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5490455749",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Hồ Đắk Ke",
+    "city": "Quang Ngai",
+    "name": "Dak Ke Lake",
     "source": "OpenTripMap",
     "sourceId": "N5490455749",
     "sourceUrl": "https://opentripmap.com/en/card/N5490455749",
@@ -797,12 +895,14 @@
     "longitude": 108.27660369873047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dak Ke Lake",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8409008717",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "View of Dak Nghe River",
     "source": "OpenTripMap",
     "sourceId": "N8409008717",
@@ -813,12 +913,14 @@
     "longitude": 108.2439193725586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "View of Dak Nghe River",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8409010617",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "View of Dak Nghe River",
     "source": "OpenTripMap",
     "sourceId": "N8409010617",
@@ -829,13 +931,15 @@
     "longitude": 108.23983001708984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "View of Dak Nghe River",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5490606655",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Thác Pa Sỷ",
+    "city": "Quang Ngai",
+    "name": "Pa Sy Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5490606655",
     "sourceUrl": "https://opentripmap.com/en/card/N5490606655",
@@ -845,12 +949,14 @@
     "longitude": 108.25666046142578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pa Sy Waterfall",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8409011017",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Dak Tang",
     "source": "OpenTripMap",
     "sourceId": "N8409011017",
@@ -861,13 +967,15 @@
     "longitude": 108.22771453857422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dak Tang",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5773636553",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Cầu treo thôn Đắk Lanh",
+    "city": "Quang Ngai",
+    "name": "Treo thon Dak Lanh Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5773636553",
     "sourceUrl": "https://opentripmap.com/en/card/N5773636553",
@@ -877,12 +985,14 @@
     "longitude": 108.1498031616211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Treo thon Dak Lanh Bridge",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8409011318",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Blue Suspension Bridge (Cau Treo Xanh Lam)",
     "source": "OpenTripMap",
     "sourceId": "N8409011318",
@@ -893,13 +1003,15 @@
     "longitude": 108.2459945678711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Blue Suspension Bridge (Cau Treo Xanh Lam)",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5777963855",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Cầu treo",
+    "city": "Quang Ngai",
+    "name": "Treo Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5777963855",
     "sourceUrl": "https://opentripmap.com/en/card/N5777963855",
@@ -909,12 +1021,14 @@
     "longitude": 108.2490234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Treo Bridge",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8409010618",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8409010618",
@@ -925,12 +1039,14 @@
     "longitude": 108.25395202636719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8409011320",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Bridge and River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8409011320",
@@ -941,12 +1057,14 @@
     "longitude": 108.25318908691406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bridge and River Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8409011319",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Dak Rong",
     "source": "OpenTripMap",
     "sourceId": "N8409011319",
@@ -957,12 +1075,14 @@
     "longitude": 108.25474548339844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dak Rong",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8409011018",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Dak Ring",
     "source": "OpenTripMap",
     "sourceId": "N8409011018",
@@ -973,13 +1093,15 @@
     "longitude": 108.25479888916016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dak Ring",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5792310863",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Điểm sạt lở",
+    "city": "Quang Ngai",
+    "name": "Diem sat lo",
     "source": "OpenTripMap",
     "sourceId": "N5792310863",
     "sourceUrl": "https://opentripmap.com/en/card/N5792310863",
@@ -989,12 +1111,14 @@
     "longitude": 108.27622985839844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Diem sat lo",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5490688957",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Our Lady of Mang Den",
     "source": "OpenTripMap",
     "sourceId": "N5490688957",
@@ -1005,13 +1129,15 @@
     "longitude": 108.29750061035156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Our Lady of Mang Den",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7836460287",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Đức Mẹ Măng đen",
+    "city": "Quang Ngai",
+    "name": "Duc Me Mang den",
     "source": "OpenTripMap",
     "sourceId": "N7836460287",
     "sourceUrl": "https://opentripmap.com/en/card/N7836460287",
@@ -1021,13 +1147,15 @@
     "longitude": 108.29971313476562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Me Mang den",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7320931585",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "ĐứcMẹMăngĐen",
+    "city": "Quang Ngai",
+    "name": "DucMeMangDen",
     "source": "OpenTripMap",
     "sourceId": "N7320931585",
     "sourceUrl": "https://opentripmap.com/en/card/N7320931585",
@@ -1037,12 +1165,14 @@
     "longitude": 108.29991149902344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "DucMeMangDen",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7742499685",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Kon Chu Rang Nature Reserve",
     "source": "OpenTripMap",
     "sourceId": "N7742499685",
@@ -1053,13 +1183,15 @@
     "longitude": 108.4468765258789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon Chu Rang Nature Reserve",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W571547035",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Đài Tổ quốc ghi công",
+    "city": "Quang Ngai",
+    "name": "Dai To quoc ghi cong",
     "source": "OpenTripMap",
     "sourceId": "W571547035",
     "sourceUrl": "https://opentripmap.com/en/card/W571547035",
@@ -1069,12 +1201,14 @@
     "longitude": 108.28829956054688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai To quoc ghi cong",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W571547036",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Kon Plong District Martyrs Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W571547036",
@@ -1085,13 +1219,15 @@
     "longitude": 108.28828430175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon Plong District Martyrs Cemetery",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5492564633",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Tượng đài Chiến thắng Măng Đen",
+    "city": "Quang Ngai",
+    "name": "Mang Den Victory Monument",
     "source": "OpenTripMap",
     "sourceId": "N5492564633",
     "sourceUrl": "https://opentripmap.com/en/card/N5492564633",
@@ -1101,13 +1237,15 @@
     "longitude": 108.29074096679688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mang Den Victory Monument",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W571547025",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Đài liệt sĩ",
+    "city": "Quang Ngai",
+    "name": "Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "W571547025",
     "sourceUrl": "https://opentripmap.com/en/card/W571547025",
@@ -1117,12 +1255,14 @@
     "longitude": 108.28887939453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Martyrs' Memorial",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404877117",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Lang Nghe Kon Nang Nha Rong",
     "source": "OpenTripMap",
     "sourceId": "N8404877117",
@@ -1133,12 +1273,14 @@
     "longitude": 108.29386138916016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lang Nghe Kon Nang Nha Rong",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7780765286",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Park and Lake",
     "source": "OpenTripMap",
     "sourceId": "N7780765286",
@@ -1149,12 +1291,14 @@
     "longitude": 108.29048919677734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Park and Lake",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404876818",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Turn Right For Shorter Route to Mang Den",
     "source": "OpenTripMap",
     "sourceId": "N8404876818",
@@ -1165,12 +1309,14 @@
     "longitude": 108.35570526123047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Turn Right For Shorter Route to Mang Den",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404876817",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Road From Dak Lo Connects Here",
     "source": "OpenTripMap",
     "sourceId": "N8404876817",
@@ -1181,12 +1327,14 @@
     "longitude": 108.3584213256836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Road From Dak Lo Connects Here",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404665118",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Road Doesn’t End Here! It Connects to Road to Mang Den!",
     "source": "OpenTripMap",
     "sourceId": "N8404665118",
@@ -1197,12 +1345,14 @@
     "longitude": 108.35111999511719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Road Doesn’t End Here! It Connects to Road to Mang Den!",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6438157485",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "damaged path",
     "source": "OpenTripMap",
     "sourceId": "N6438157485",
@@ -1213,12 +1363,14 @@
     "longitude": 108.37261199951172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "damaged path",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404665117",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Valley and Rice Field Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8404665117",
@@ -1229,12 +1381,14 @@
     "longitude": 108.34477233886719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Valley and Rice Field Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404665017",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Viewpoint and Son Tay Graveyard",
     "source": "OpenTripMap",
     "sourceId": "N8404665017",
@@ -1245,12 +1399,14 @@
     "longitude": 108.35143280029297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint and Son Tay Graveyard",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W836135428",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Our Lady of Mang Den Church",
     "source": "OpenTripMap",
     "sourceId": "W836135428",
@@ -1261,12 +1417,14 @@
     "longitude": 108.29788970947266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Our Lady of Mang Den Church",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1621178559",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "ngok Wang",
     "source": "OpenTripMap",
     "sourceId": "N1621178559",
@@ -1277,12 +1435,14 @@
     "longitude": 108.0257568359375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "ngok Wang",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1621178556",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "ngok Kring",
     "source": "OpenTripMap",
     "sourceId": "N1621178556",
@@ -1293,13 +1453,15 @@
     "longitude": 108.12749481201172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "ngok Kring",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1620139956",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Ngok Bộc",
+    "city": "Quang Ngai",
+    "name": "Ngok Boc",
     "source": "OpenTripMap",
     "sourceId": "N1620139956",
     "sourceUrl": "https://opentripmap.com/en/card/N1620139956",
@@ -1309,12 +1471,14 @@
     "longitude": 108.28823852539062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngok Boc",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4729489467",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Ngok Tem",
     "source": "OpenTripMap",
     "sourceId": "N4729489467",
@@ -1325,12 +1489,14 @@
     "longitude": 108.36579132080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngok Tem",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4652673899",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Lich",
     "source": "OpenTripMap",
     "sourceId": "N4652673899",
@@ -1341,12 +1507,14 @@
     "longitude": 108.25657653808594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lich",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4642006489",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Pa Sy",
     "source": "OpenTripMap",
     "sourceId": "N4642006489",
@@ -1357,13 +1525,15 @@
     "longitude": 108.25691223144531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pa Sy",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8415010517",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Thac Koi To (Koi To Waterfall)",
+    "city": "Quang Ngai",
+    "name": "Koi To (Koi To Waterfall) Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N8415010517",
     "sourceUrl": "https://opentripmap.com/en/card/N8415010517",
@@ -1373,13 +1543,15 @@
     "longitude": 108.11547088623047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Koi To (Koi To Waterfall) Waterfall",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5777969553",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Cầu tràn Đắk Ring",
+    "city": "Quang Ngai",
+    "name": "Tran Dak Ring Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5777969553",
     "sourceUrl": "https://opentripmap.com/en/card/N5777969553",
@@ -1389,12 +1561,14 @@
     "longitude": 108.24378967285156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tran Dak Ring Bridge",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7804206061",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Arch of Kon Plong Market",
     "source": "OpenTripMap",
     "sourceId": "N7804206061",
@@ -1405,12 +1579,14 @@
     "longitude": 108.28842163085938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Arch of Kon Plong Market",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404665417",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Don’t Take the Dirt Road to the Left! Stay on the Main Road!",
     "source": "OpenTripMap",
     "sourceId": "N8404665417",
@@ -1421,12 +1597,14 @@
     "longitude": 108.38671875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Don’t Take the Dirt Road to the Left! Stay on the Main Road!",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404665217",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8404665217",
@@ -1437,12 +1615,14 @@
     "longitude": 108.38706970214844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404665018",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Rice Field Viewpoint on Border Between Quang Ngai and Kon Tum",
     "source": "OpenTripMap",
     "sourceId": "N8404665018",
@@ -1453,13 +1633,15 @@
     "longitude": 108.36898803710938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rice Field Viewpoint on Border Between Quang Ngai and Kon Tum",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5490688956",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nhà Rông Kon Pring",
+    "city": "Quang Ngai",
+    "name": "Nha Rong Kon Pring",
     "source": "OpenTripMap",
     "sourceId": "N5490688956",
     "sourceUrl": "https://opentripmap.com/en/card/N5490688956",
@@ -1469,12 +1651,14 @@
     "longitude": 108.30323028564453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha Rong Kon Pring",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8409011317",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Waterfall Next to the Bridge",
     "source": "OpenTripMap",
     "sourceId": "N8409011317",
@@ -1485,13 +1669,15 @@
     "longitude": 108.22757720947266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Waterfall Next to the Bridge",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q15212130",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Cu Lao Cham Marine Park",
+    "city": "Quang Ngai",
+    "name": "Cham Marine Park",
     "source": "OpenTripMap",
     "sourceId": "Q15212130",
     "sourceUrl": "https://opentripmap.com/en/card/Q15212130",
@@ -1501,12 +1687,14 @@
     "longitude": 108.38610076904297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cham Marine Park",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404664318",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8404664318",
@@ -1517,12 +1705,14 @@
     "longitude": 108.37894439697266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Valley Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404639119",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Son Tay Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8404639119",
@@ -1533,12 +1723,14 @@
     "longitude": 108.41705322265625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Son Tay Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404664417",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Hillside Viewpoint of Tra Khuc River",
     "source": "OpenTripMap",
     "sourceId": "N8404664417",
@@ -1549,12 +1741,14 @@
     "longitude": 108.46372985839844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hillside Viewpoint of Tra Khuc River",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404664317",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Tra Khuc River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8404664317",
@@ -1565,12 +1759,14 @@
     "longitude": 108.4705810546875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Khuc River Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W842524171",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "North–South Express Railway",
     "source": "OpenTripMap",
     "sourceId": "W842524171",
@@ -1581,12 +1777,14 @@
     "longitude": 108.88440704345703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "North–South Express Railway",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8420066417",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Great Valley Viewpoint at the Vi O Lak Pass",
     "source": "OpenTripMap",
     "sourceId": "N8420066417",
@@ -1597,12 +1795,14 @@
     "longitude": 108.52605438232422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Great Valley Viewpoint at the Vi O Lak Pass",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8420066517",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Rest Stop and Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8420066517",
@@ -1613,12 +1813,14 @@
     "longitude": 108.52839660644531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rest Stop and Valley Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7548151085",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Quang Ngai Stone Wall",
     "source": "OpenTripMap",
     "sourceId": "N7548151085",
@@ -1629,13 +1831,15 @@
     "longitude": 108.79448699951172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Ngai Stone Wall",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6462275639",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nhà thờ Họ Phạm",
+    "city": "Quang Ngai",
+    "name": "Pham Ancestral House",
     "source": "OpenTripMap",
     "sourceId": "N6462275639",
     "sourceUrl": "https://opentripmap.com/en/card/N6462275639",
@@ -1645,12 +1849,14 @@
     "longitude": 108.95405578613281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pham Ancestral House",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5633972525",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Buddhist Temple",
     "source": "OpenTripMap",
     "sourceId": "N5633972525",
@@ -1661,13 +1867,15 @@
     "longitude": 108.975830078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buddhist Temple",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6433819915",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nhà thờ đồng chí Nguyễn Suyền",
+    "city": "Quang Ngai",
+    "name": "Dong chi Nguyen Suyen Church",
     "source": "OpenTripMap",
     "sourceId": "N6433819915",
     "sourceUrl": "https://opentripmap.com/en/card/N6433819915",
@@ -1677,13 +1885,15 @@
     "longitude": 108.88404846191406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong chi Nguyen Suyen Church",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6458005702",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Chùa Tú Sơn",
+    "city": "Quang Ngai",
+    "name": "Tu Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6458005702",
     "sourceUrl": "https://opentripmap.com/en/card/N6458005702",
@@ -1693,13 +1903,15 @@
     "longitude": 108.91368865966797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tu Son Pagoda",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6462226678",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nhà Thờ Họ Nguyễn",
+    "city": "Quang Ngai",
+    "name": "Nguyen Ancestral House",
     "source": "OpenTripMap",
     "sourceId": "N6462226678",
     "sourceUrl": "https://opentripmap.com/en/card/N6462226678",
@@ -1709,13 +1921,15 @@
     "longitude": 108.93950653076172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nguyen Ancestral House",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1620139966",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Núi Lang râm",
+    "city": "Quang Ngai",
+    "name": "Ram Village Mountain",
     "source": "OpenTripMap",
     "sourceId": "N1620139966",
     "sourceUrl": "https://opentripmap.com/en/card/N1620139966",
@@ -1725,12 +1939,14 @@
     "longitude": 108.7110824584961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ram Village Mountain",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5591026348",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "132m",
     "source": "OpenTripMap",
     "sourceId": "N5591026348",
@@ -1741,12 +1957,14 @@
     "longitude": 108.96769714355469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "132m",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6339080885",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Trang Minh Long Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6339080885",
@@ -1757,13 +1975,15 @@
     "longitude": 108.65979766845703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trang Minh Long Waterfall",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W687707765",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Chùa Kim Long",
+    "city": "Quang Ngai",
+    "name": "Kim Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W687707765",
     "sourceUrl": "https://opentripmap.com/en/card/W687707765",
@@ -1773,13 +1993,15 @@
     "longitude": 108.9518051147461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Long Pagoda",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W686607117",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Chùa Huệ Lâm",
+    "city": "Quang Ngai",
+    "name": "Hue Lam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W686607117",
     "sourceUrl": "https://opentripmap.com/en/card/W686607117",
@@ -1789,13 +2011,15 @@
     "longitude": 108.91146087646484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hue Lam Pagoda",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4969416721",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Công ty TNHH NLG THƯỢNG HẢI",
+    "city": "Quang Ngai",
+    "name": "Cong ty TNHH NLG THUONG HAI",
     "source": "OpenTripMap",
     "sourceId": "N4969416721",
     "sourceUrl": "https://opentripmap.com/en/card/N4969416721",
@@ -1805,12 +2029,14 @@
     "longitude": 108.7554931640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cong ty TNHH NLG THUONG HAI",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5406339421",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Quang Ngai Train Station",
     "source": "OpenTripMap",
     "sourceId": "N5406339421",
@@ -1821,12 +2047,14 @@
     "longitude": 108.78131103515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Ngai Train Station",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q1477118",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Operation Starlite",
     "source": "OpenTripMap",
     "sourceId": "Q1477118",
@@ -1837,13 +2065,15 @@
     "longitude": 108.83999633789062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Operation Starlite",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q6983802",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Sơn Mỹ Memorial",
+    "city": "Quang Ngai",
+    "name": "Son My Memorial",
     "source": "OpenTripMap",
     "sourceId": "Q6983802",
     "sourceUrl": "https://opentripmap.com/en/card/Q6983802",
@@ -1853,12 +2083,14 @@
     "longitude": 108.88639068603516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Son My Memorial",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7543215185",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Quang Ngai Stone Wall",
     "source": "OpenTripMap",
     "sourceId": "N7543215185",
@@ -1869,12 +2101,14 @@
     "longitude": 108.70133972167969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Ngai Stone Wall",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W609087127",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "City Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W609087127",
@@ -1885,12 +2119,14 @@
     "longitude": 108.81241607666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "City Cemetery",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N2749636592",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Son My Museum",
     "source": "OpenTripMap",
     "sourceId": "N2749636592",
@@ -1901,12 +2137,14 @@
     "longitude": 108.87202453613281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Son My Museum",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7543192185",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Ong Pagoda (Chua Ong)",
     "source": "OpenTripMap",
     "sourceId": "N7543192185",
@@ -1917,13 +2155,15 @@
     "longitude": 108.88046264648438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Pagoda (Chua Ong)",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W909011618",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Hội Thánh Tin Lành Việt Nam - Chi hội thành phố Quãng Ngãi",
+    "city": "Quang Ngai",
+    "name": "Viet Nam - Chi hoi thanh pho Quang Ngai Protestant Church",
     "source": "OpenTripMap",
     "sourceId": "W909011618",
     "sourceUrl": "https://opentripmap.com/en/card/W909011618",
@@ -1933,12 +2173,14 @@
     "longitude": 108.8225326538086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viet Nam - Chi hoi thanh pho Quang Ngai Protestant Church",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8404639118",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Tra Khuc River and Dam Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8404639118",
@@ -1949,12 +2191,14 @@
     "longitude": 108.61711120605469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Khuc River and Dam Viewpoint",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N8403746920",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Tra Khuc River Viewpoint and Ferry Crossing",
     "source": "OpenTripMap",
     "sourceId": "N8403746920",
@@ -1965,12 +2209,14 @@
     "longitude": 108.671142578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Khuc River Viewpoint and Ferry Crossing",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5287075722",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N5287075722",
@@ -1981,13 +2227,15 @@
     "longitude": 108.77801513671875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Temple",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6337041885",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Chùa Thiên Ấn",
+    "city": "Quang Ngai",
+    "name": "Thien An Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6337041885",
     "sourceUrl": "https://opentripmap.com/en/card/N6337041885",
@@ -1997,13 +2245,15 @@
     "longitude": 108.81871032714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien An Pagoda",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6261955918",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Thiên Ấn",
+    "city": "Quang Ngai",
+    "name": "Thien An",
     "source": "OpenTripMap",
     "sourceId": "N6261955918",
     "sourceUrl": "https://opentripmap.com/en/card/N6261955918",
@@ -2013,12 +2263,14 @@
     "longitude": 108.81841278076172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien An",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7543206685",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Chau Sa Citadel",
     "source": "OpenTripMap",
     "sourceId": "N7543206685",
@@ -2029,12 +2281,14 @@
     "longitude": 108.84449005126953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chau Sa Citadel",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N6337082085",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Road to temple",
     "source": "OpenTripMap",
     "sourceId": "N6337082085",
@@ -2045,12 +2299,14 @@
     "longitude": 108.82019805908203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Road to temple",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7543192188",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Dieu Giac Pagoda (Chua Dieu Giac)",
     "source": "OpenTripMap",
     "sourceId": "N7543192188",
@@ -2061,13 +2317,15 @@
     "longitude": 108.75257110595703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dieu Giac Pagoda (Chua Dieu Giac)",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W943196101",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Bàu Cá Cái",
+    "city": "Quang Ngai",
+    "name": "Ca Cai Lake",
     "source": "OpenTripMap",
     "sourceId": "W943196101",
     "sourceUrl": "https://opentripmap.com/en/card/W943196101",
@@ -2077,13 +2335,15 @@
     "longitude": 108.82793426513672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ca Cai Lake",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W424832037",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Giáo Xứ Quảng Ngãi",
+    "city": "Quang Ngai",
+    "name": "Quang Ngai Parish",
     "source": "OpenTripMap",
     "sourceId": "W424832037",
     "sourceUrl": "https://opentripmap.com/en/card/W424832037",
@@ -2093,13 +2353,15 @@
     "longitude": 108.79899597167969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Ngai Parish",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N5488101021",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Sơn Hạ Church",
+    "city": "Quang Ngai",
+    "name": "Son Ha Church",
     "source": "OpenTripMap",
     "sourceId": "N5488101021",
     "sourceUrl": "https://opentripmap.com/en/card/N5488101021",
@@ -2109,12 +2371,14 @@
     "longitude": 108.57142639160156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Son Ha Church",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4523507791",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "NTT house",
     "source": "OpenTripMap",
     "sourceId": "N4523507791",
@@ -2125,13 +2389,15 @@
     "longitude": 108.80621337890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "NTT house",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7549753685",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Thiên An Pagoda (Chua Thiên An)",
+    "city": "Quang Ngai",
+    "name": "Thien An Pagoda (Chua Thien An)",
     "source": "OpenTripMap",
     "sourceId": "N7549753685",
     "sourceUrl": "https://opentripmap.com/en/card/N7549753685",
@@ -2141,13 +2407,15 @@
     "longitude": 108.82192993164062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien An Pagoda (Chua Thien An)",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N1620139989",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Quần Thể Di Tích Sa Huỳnh",
+    "city": "Quang Ngai",
+    "name": "Quan The Di Tich Sa Huynh",
     "source": "OpenTripMap",
     "sourceId": "N1620139989",
     "sourceUrl": "https://opentripmap.com/en/card/N1620139989",
@@ -2157,12 +2425,14 @@
     "longitude": 109.06983184814453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quan The Di Tich Sa Huynh",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N7976071085",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Lang Go Co",
     "source": "OpenTripMap",
     "sourceId": "N7976071085",
@@ -2173,13 +2443,15 @@
     "longitude": 109.07373809814453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lang Go Co",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N4472617092",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "An Bình",
+    "city": "Quang Ngai",
+    "name": "An Binh",
     "source": "OpenTripMap",
     "sourceId": "N4472617092",
     "sourceUrl": "https://opentripmap.com/en/card/N4472617092",
@@ -2189,12 +2461,14 @@
     "longitude": 109.08065795898438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Binh",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_Q10748417",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
+    "city": "Quang Ngai",
     "name": "Hang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748417",
@@ -2205,13 +2479,15 @@
     "longitude": 109.12110900878906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hang Pagoda",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W860754006",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Tổ quốc ghi công",
+    "city": "Quang Ngai",
+    "name": "To quoc ghi cong",
     "source": "OpenTripMap",
     "sourceId": "W860754006",
     "sourceUrl": "https://opentripmap.com/en/card/W860754006",
@@ -2221,13 +2497,15 @@
     "longitude": 109.11715698242188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "To quoc ghi cong",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W844730656",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nghĩa trang",
+    "city": "Quang Ngai",
+    "name": "Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W844730656",
     "sourceUrl": "https://opentripmap.com/en/card/W844730656",
@@ -2237,13 +2515,15 @@
     "longitude": 109.11409759521484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cemetery",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W863492143",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Chùa Giác Lâm",
+    "city": "Quang Ngai",
+    "name": "Giac Lam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W863492143",
     "sourceUrl": "https://opentripmap.com/en/card/W863492143",
@@ -2253,13 +2533,15 @@
     "longitude": 109.12310028076172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giac Lam Pagoda",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W844730277",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nghĩa trang",
+    "city": "Quang Ngai",
+    "name": "Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W844730277",
     "sourceUrl": "https://opentripmap.com/en/card/W844730277",
@@ -2269,13 +2551,15 @@
     "longitude": 109.11456298828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cemetery",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W860296223",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Nghĩa trang tập trung Huyện Lý Sơn",
+    "city": "Quang Ngai",
+    "name": "Tap trung Huyen Ly Son Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W860296223",
     "sourceUrl": "https://opentripmap.com/en/card/W860296223",
@@ -2285,13 +2569,15 @@
     "longitude": 109.11270141601562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tap trung Huyen Ly Son Cemetery",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_W860296224",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Chùa Đục",
+    "city": "Quang Ngai",
+    "name": "Duc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W860296224",
     "sourceUrl": "https://opentripmap.com/en/card/W860296224",
@@ -2301,13 +2587,15 @@
     "longitude": 109.10187530517578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Pagoda",
+    "cityEn": "Quang Ngai"
   },
   {
     "id": "OTM_VN_51_N2714921060",
     "destinationId": "VN_51",
-    "city": "Quảng Ngãi",
-    "name": "Đỉnh Thới Lới",
+    "city": "Quang Ngai",
+    "name": "Thoi Loi Peak",
     "source": "OpenTripMap",
     "sourceId": "N2714921060",
     "sourceUrl": "https://opentripmap.com/en/card/N2714921060",
@@ -2317,6 +2605,8 @@
     "longitude": 109.12902069091797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thoi Loi Peak",
+    "cityEn": "Quang Ngai"
   }
 ]

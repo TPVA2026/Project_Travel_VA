@@ -13,7 +13,9 @@
     "longitude": 108.0,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Attack on Camp Holloway",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_Q714749",
@@ -29,7 +31,9 @@
     "longitude": 107.71666717529297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Ia Drang",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7652656385",
@@ -45,13 +49,15 @@
     "longitude": 107.70295715332031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battlefield of La Drang",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7791767285",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Doi Chè Hoa Muong Tea Plantations",
+    "name": "Doi Che Hoa Muong Tea Plantations",
     "source": "OpenTripMap",
     "sourceId": "N7791767285",
     "sourceUrl": "https://opentripmap.com/en/card/N7791767285",
@@ -61,7 +67,9 @@
     "longitude": 107.89048767089844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Doi Che Hoa Muong Tea Plantations",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7803406185",
@@ -77,7 +85,9 @@
     "longitude": 107.95194244384766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoang An Dam",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6813397785",
@@ -93,13 +103,15 @@
     "longitude": 107.98281860351562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buddhist Temple",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1720384571",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Khu Du Lịch Đại Vinh Gia Trang",
+    "name": "Dai Vinh Gia Trang Tourist Site",
     "source": "OpenTripMap",
     "sourceId": "N1720384571",
     "sourceUrl": "https://opentripmap.com/en/card/N1720384571",
@@ -109,13 +121,15 @@
     "longitude": 107.99162292480469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Vinh Gia Trang Tourist Site",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5877099885",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Bửu Hải",
+    "name": "Buu Hai Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5877099885",
     "sourceUrl": "https://opentripmap.com/en/card/N5877099885",
@@ -125,13 +139,15 @@
     "longitude": 107.99925231933594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buu Hai Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6470299376",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Phước Minh",
+    "name": "Phuoc Minh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6470299376",
     "sourceUrl": "https://opentripmap.com/en/card/N6470299376",
@@ -141,7 +157,9 @@
     "longitude": 107.990966796875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Minh Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7790409785",
@@ -157,7 +175,9 @@
     "longitude": 107.85184478759766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xung Khoeng Waterfall (Thac Xung Khoeng)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7790384785",
@@ -173,13 +193,15 @@
     "longitude": 107.86560821533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Doi 3 Waterfall (Thac Doi 3)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4708237491",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "quán ốc",
+    "name": "quan oc",
     "source": "OpenTripMap",
     "sourceId": "N4708237491",
     "sourceUrl": "https://opentripmap.com/en/card/N4708237491",
@@ -189,13 +211,15 @@
     "longitude": 107.9994888305664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "quan oc",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4708238192",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Bột lọc Cakes",
+    "name": "Bot loc Cakes",
     "source": "OpenTripMap",
     "sourceId": "N4708238192",
     "sourceUrl": "https://opentripmap.com/en/card/N4708238192",
@@ -205,13 +229,15 @@
     "longitude": 107.99213409423828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bot loc Cakes",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W690244813",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Thánh thất Nguyên Bình",
+    "name": "Nguyen Binh Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "W690244813",
     "sourceUrl": "https://opentripmap.com/en/card/W690244813",
@@ -221,13 +247,15 @@
     "longitude": 107.98934936523438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nguyen Binh Cao Dai Temple",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W689684113",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tịnh xá Ngọc Phúc",
+    "name": "Ngoc Phuc Buddhist Monastery",
     "source": "OpenTripMap",
     "sourceId": "W689684113",
     "sourceUrl": "https://opentripmap.com/en/card/W689684113",
@@ -237,13 +265,15 @@
     "longitude": 107.98831939697266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Phuc Buddhist Monastery",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7790372386",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Doi Chè Hoa Muong Tea Plantations",
+    "name": "Doi Che Hoa Muong Tea Plantations",
     "source": "OpenTripMap",
     "sourceId": "N7790372386",
     "sourceUrl": "https://opentripmap.com/en/card/N7790372386",
@@ -253,7 +283,9 @@
     "longitude": 107.8936538696289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Doi Che Hoa Muong Tea Plantations",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7790401185",
@@ -269,7 +301,9 @@
     "longitude": 107.605224609375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mo Waterfall (Thac Mo)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7790428585",
@@ -285,13 +319,15 @@
     "longitude": 107.83564758300781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chin Tang Waterfall (Thac Chin Tang)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N3600339699",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Biển Hồ",
+    "name": "Bien Ho",
     "source": "OpenTripMap",
     "sourceId": "N3600339699",
     "sourceUrl": "https://opentripmap.com/en/card/N3600339699",
@@ -301,7 +337,9 @@
     "longitude": 107.99983215332031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bien Ho",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7796420685",
@@ -317,7 +355,9 @@
     "longitude": 107.82533264160156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "9 Level Waterfall (Thac Chin Tang)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_Q4871659",
@@ -333,7 +373,9 @@
     "longitude": 108.25,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Mang Yang Pass",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7742488785",
@@ -349,7 +391,9 @@
     "longitude": 108.01525115966797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nui Ham Rong (Ham Rong Mountain)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4845622521",
@@ -365,13 +409,15 @@
     "longitude": 108.01243591308594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Key man",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1793136407",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Nhà thờ Thăng Thiên",
+    "name": "Thang Thien Church",
     "source": "OpenTripMap",
     "sourceId": "N1793136407",
     "sourceUrl": "https://opentripmap.com/en/card/N1793136407",
@@ -381,7 +427,9 @@
     "longitude": 108.00607299804688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thang Thien Church",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7784390386",
@@ -397,13 +445,15 @@
     "longitude": 108.01286315917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Touch Cinema",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5997147685",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Quảng trường Đại Đoàn Kết",
+    "name": "Quang truong Dai Doan Ket",
     "source": "OpenTripMap",
     "sourceId": "N5997147685",
     "sourceUrl": "https://opentripmap.com/en/card/N5997147685",
@@ -413,7 +463,9 @@
     "longitude": 108.00598907470703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang truong Dai Doan Ket",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7742505285",
@@ -429,13 +481,15 @@
     "longitude": 108.08392333984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Xanh Park (Cong Vien Dong Xanh)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1720384570",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Vĩnh Nghiêm",
+    "name": "Vinh Nghiem Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1720384570",
     "sourceUrl": "https://opentripmap.com/en/card/N1720384570",
@@ -445,7 +499,9 @@
     "longitude": 108.00342559814453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Nghiem Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W696072946",
@@ -461,7 +517,9 @@
     "longitude": 108.0675277709961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My Thach Church",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W696072947",
@@ -477,13 +535,15 @@
     "longitude": 108.06884002685547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dominican Sisters of Saint Roma of Lima - My Linh Residence House",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4787075844",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Khu du lịch sinh thái thác Phú Cường",
+    "name": "Thac Phu Cuong Ecotourism Site",
     "source": "OpenTripMap",
     "sourceId": "N4787075844",
     "sourceUrl": "https://opentripmap.com/en/card/N4787075844",
@@ -493,13 +553,15 @@
     "longitude": 108.1363525390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thac Phu Cuong Ecotourism Site",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4787075848",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Khu du lịch sinh thái thác Phú Cường",
+    "name": "Thac Phu Cuong Ecotourism Site",
     "source": "OpenTripMap",
     "sourceId": "N4787075848",
     "sourceUrl": "https://opentripmap.com/en/card/N4787075848",
@@ -509,13 +571,15 @@
     "longitude": 108.1364517211914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thac Phu Cuong Ecotourism Site",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4464298690",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "очень крутой",
+    "name": "Unnamed Point of Interest",
     "source": "OpenTripMap",
     "sourceId": "N4464298690",
     "sourceUrl": "https://opentripmap.com/en/card/N4464298690",
@@ -525,13 +589,15 @@
     "longitude": 108.13607025146484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Unnamed Point of Interest",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W672575880",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Bảo tàng Hồ Chí Minh",
+    "name": "Ho Chi Minh Museum",
     "source": "OpenTripMap",
     "sourceId": "W672575880",
     "sourceUrl": "https://opentripmap.com/en/card/W672575880",
@@ -541,13 +607,15 @@
     "longitude": 108.00599670410156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh Museum",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5740163625",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Bảo tàng Tịch Hồ Chí Minh CN Gia lai",
+    "name": "Tich Ho Chi Minh CN Gia lai Museum",
     "source": "OpenTripMap",
     "sourceId": "N5740163625",
     "sourceUrl": "https://opentripmap.com/en/card/N5740163625",
@@ -557,13 +625,15 @@
     "longitude": 108.00609588623047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tich Ho Chi Minh CN Gia lai Museum",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4694935790",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Hô Chí Minh statue",
+    "name": "Ho Chi Minh statue",
     "source": "OpenTripMap",
     "sourceId": "N4694935790",
     "sourceUrl": "https://opentripmap.com/en/card/N4694935790",
@@ -573,7 +643,9 @@
     "longitude": 108.00548553466797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh statue",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7554177585",
@@ -589,13 +661,15 @@
     "longitude": 108.00627899169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Minh Thanh Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5740163626",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Bảo tàng tỉnh Gia Lai",
+    "name": "Gia Lai Provincial Museum",
     "source": "OpenTripMap",
     "sourceId": "N5740163626",
     "sourceUrl": "https://opentripmap.com/en/card/N5740163626",
@@ -605,7 +679,9 @@
     "longitude": 108.00557708740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gia Lai Provincial Museum",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_R7144438",
@@ -621,7 +697,9 @@
     "longitude": 108.35946655273438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon Ka Kinh National Park",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6577789686",
@@ -637,7 +715,9 @@
     "longitude": 108.0518798828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Da Church",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5439114923",
@@ -653,7 +733,9 @@
     "longitude": 108.01325988769531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buddhist Temple",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7773508785",
@@ -669,7 +751,9 @@
     "longitude": 108.02647399902344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tien Son Church (Nha Tho Tien Son)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6053632591",
@@ -685,7 +769,9 @@
     "longitude": 108.15705108642578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Coon Village",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1621215287",
@@ -701,13 +787,15 @@
     "longitude": 108.39374542236328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon Ka Kinh",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5965727438",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chư Đăng Ya Volcano",
+    "name": "Chu Dang Ya Volcano",
     "source": "OpenTripMap",
     "sourceId": "N5965727438",
     "sourceUrl": "https://opentripmap.com/en/card/N5965727438",
@@ -717,7 +805,9 @@
     "longitude": 108.05484008789062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chu Dang Ya Volcano",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6053669985",
@@ -733,7 +823,9 @@
     "longitude": 108.12531280517578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ky Sa Coon",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1621215354",
@@ -749,13 +841,15 @@
     "longitude": 108.36079406738281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "ngok Roo",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1636139791",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Núi Thu Dương",
+    "name": "Thu Duong Mountain",
     "source": "OpenTripMap",
     "sourceId": "N1636139791",
     "sourceUrl": "https://opentripmap.com/en/card/N1636139791",
@@ -765,13 +859,15 @@
     "longitude": 108.93392181396484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thu Duong Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1636139786",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Núi Am",
+    "name": "Am Mountain",
     "source": "OpenTripMap",
     "sourceId": "N1636139786",
     "sourceUrl": "https://opentripmap.com/en/card/N1636139786",
@@ -781,13 +877,15 @@
     "longitude": 108.97028350830078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Am Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1636139790",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Núi Chua",
+    "name": "Chua Mountain",
     "source": "OpenTripMap",
     "sourceId": "N1636139790",
     "sourceUrl": "https://opentripmap.com/en/card/N1636139790",
@@ -797,7 +895,9 @@
     "longitude": 108.90249633789062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chua Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4472575491",
@@ -813,7 +913,9 @@
     "longitude": 108.5256576538086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mang Yang Pass",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W233480579",
@@ -829,13 +931,15 @@
     "longitude": 108.87438201904297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Phong Dam",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W249516977",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Hầm Hô",
+    "name": "Ham Ho",
     "source": "OpenTripMap",
     "sourceId": "W249516977",
     "sourceUrl": "https://opentripmap.com/en/card/W249516977",
@@ -845,7 +949,9 @@
     "longitude": 108.86022186279297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ham Ho",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8431599217",
@@ -861,13 +967,15 @@
     "longitude": 108.8739242553711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Phong Dam and Kon River Viewpoint",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W249510510",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Đàn tế Trời Đất - Tây Sơn",
+    "name": "Dan te Troi Dat - Tay Son",
     "source": "OpenTripMap",
     "sourceId": "W249510510",
     "sourceUrl": "https://opentripmap.com/en/card/W249510510",
@@ -877,13 +985,15 @@
     "longitude": 108.86459350585938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dan te Troi Dat - Tay Son",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6426140115",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Phổ Quang",
+    "name": "Pho Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6426140115",
     "sourceUrl": "https://opentripmap.com/en/card/N6426140115",
@@ -893,13 +1003,15 @@
     "longitude": 108.826171875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pho Quang Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W232410627",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Đền thờ Đô đóc Bùi Thị Xuân",
+    "name": "Do doc Bui Thi Xuan Temple",
     "source": "OpenTripMap",
     "sourceId": "W232410627",
     "sourceUrl": "https://opentripmap.com/en/card/W232410627",
@@ -909,7 +1021,9 @@
     "longitude": 108.92761993408203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Do doc Bui Thi Xuan Temple",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8431599017",
@@ -925,7 +1039,9 @@
     "longitude": 108.99893188476562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon River Viewpoint",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4524518294",
@@ -941,13 +1057,15 @@
     "longitude": 108.99130249023438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thu Thien Tower",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W241583288",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Nhà thờ Tin Lành Phú Phong",
+    "name": "Tin Lanh Phu Phong Church",
     "source": "OpenTripMap",
     "sourceId": "W241583288",
     "sourceUrl": "https://opentripmap.com/en/card/W241583288",
@@ -957,7 +1075,9 @@
     "longitude": 108.91360473632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tin Lanh Phu Phong Church",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1636145819",
@@ -973,13 +1093,15 @@
     "longitude": 108.76241302490234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "LKong Kdiong",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7759330985",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Đàn Tế Trời - Tây Sơn",
+    "name": "Dan Te Troi - Tay Son",
     "source": "OpenTripMap",
     "sourceId": "N7759330985",
     "sourceUrl": "https://opentripmap.com/en/card/N7759330985",
@@ -989,7 +1111,9 @@
     "longitude": 108.86504364013672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dan Te Troi - Tay Son",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W239866174",
@@ -1005,13 +1129,15 @@
     "longitude": 108.92088317871094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Trung Museum",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N2491924004",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Thiên Tôn",
+    "name": "Thien Ton Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2491924004",
     "sourceUrl": "https://opentripmap.com/en/card/N2491924004",
@@ -1021,13 +1147,15 @@
     "longitude": 108.89837646484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Ton Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W230797837",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Phước Long Pagoda",
+    "name": "Phuoc Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W230797837",
     "sourceUrl": "https://opentripmap.com/en/card/W230797837",
@@ -1037,13 +1165,15 @@
     "longitude": 108.91712951660156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Long Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W241575724",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Ngọc Bình",
+    "name": "Ngoc Binh",
     "source": "OpenTripMap",
     "sourceId": "W241575724",
     "sourceUrl": "https://opentripmap.com/en/card/W241575724",
@@ -1053,13 +1183,15 @@
     "longitude": 108.92100524902344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Binh",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1682705322",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Hầm Hô",
+    "name": "Ham Ho",
     "source": "OpenTripMap",
     "sourceId": "N1682705322",
     "sourceUrl": "https://opentripmap.com/en/card/N1682705322",
@@ -1069,13 +1201,15 @@
     "longitude": 108.87581634521484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ham Ho",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W231894919",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tháp Dương Long",
+    "name": "Duong Long Tower",
     "source": "OpenTripMap",
     "sourceId": "W231894919",
     "sourceUrl": "https://opentripmap.com/en/card/W231894919",
@@ -1085,13 +1219,15 @@
     "longitude": 108.99085998535156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Long Tower",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1620027003",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Hòn Riêng",
+    "name": "Hon Rieng",
     "source": "OpenTripMap",
     "sourceId": "N1620027003",
     "sourceUrl": "https://opentripmap.com/en/card/N1620027003",
@@ -1101,13 +1237,15 @@
     "longitude": 108.9748306274414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hon Rieng",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1620027032",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Núi Hòn Nóc",
+    "name": "Hon Noc Mountain",
     "source": "OpenTripMap",
     "sourceId": "N1620027032",
     "sourceUrl": "https://opentripmap.com/en/card/N1620027032",
@@ -1117,13 +1255,15 @@
     "longitude": 108.896728515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hon Noc Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5154907722",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "sân bay dã chiến",
+    "name": "san bay da chien",
     "source": "OpenTripMap",
     "sourceId": "N5154907722",
     "sourceUrl": "https://opentripmap.com/en/card/N5154907722",
@@ -1133,7 +1273,9 @@
     "longitude": 108.60359191894531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "san bay da chien",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8410417117",
@@ -1149,7 +1291,9 @@
     "longitude": 108.56878662109375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Turn Left Here For DT637 to Binh Dinh",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8411867117",
@@ -1165,13 +1309,15 @@
     "longitude": 108.58055877685547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Son B Lake (Ho Vinh Son B)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5154456821",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "khu Bảo tồn Kon chơ răng",
+    "name": "khu Bao ton Kon cho rang",
     "source": "OpenTripMap",
     "sourceId": "N5154456821",
     "sourceUrl": "https://opentripmap.com/en/card/N5154456821",
@@ -1181,13 +1327,15 @@
     "longitude": 108.54010009765625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "khu Bao ton Kon cho rang",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1621215351",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "hòn Nác",
+    "name": "hon Nac",
     "source": "OpenTripMap",
     "sourceId": "N1621215351",
     "sourceUrl": "https://opentripmap.com/en/card/N1621215351",
@@ -1197,7 +1345,9 @@
     "longitude": 108.8321304321289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "hon Nac",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1621215279",
@@ -1213,13 +1363,15 @@
     "longitude": 108.51152038574219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon K'bang",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1620026976",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Bạc Bàn",
+    "name": "Bac Ban",
     "source": "OpenTripMap",
     "sourceId": "N1620026976",
     "sourceUrl": "https://opentripmap.com/en/card/N1620026976",
@@ -1229,13 +1381,15 @@
     "longitude": 108.80123901367188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bac Ban",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1621216786",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "núi La Đang",
+    "name": "La Dang Mountain",
     "source": "OpenTripMap",
     "sourceId": "N1621216786",
     "sourceUrl": "https://opentripmap.com/en/card/N1621216786",
@@ -1245,13 +1399,15 @@
     "longitude": 108.74947357177734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "La Dang Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1621215327",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Núi Kta",
+    "name": "Kta Mountain",
     "source": "OpenTripMap",
     "sourceId": "N1621215327",
     "sourceUrl": "https://opentripmap.com/en/card/N1621215327",
@@ -1261,13 +1417,15 @@
     "longitude": 108.89075469970703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kta Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5158684722",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "trai trâu",
+    "name": "trai trau",
     "source": "OpenTripMap",
     "sourceId": "N5158684722",
     "sourceUrl": "https://opentripmap.com/en/card/N5158684722",
@@ -1277,13 +1435,15 @@
     "longitude": 108.60533905029297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "trai trau",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W686364756",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Giáo Xứ Gia Chiểu",
+    "name": "Gia Chieu Parish",
     "source": "OpenTripMap",
     "sourceId": "W686364756",
     "sourceUrl": "https://opentripmap.com/en/card/W686364756",
@@ -1293,7 +1453,9 @@
     "longitude": 108.96082305908203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gia Chieu Parish",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N2400607637",
@@ -1309,7 +1471,9 @@
     "longitude": 108.8965835571289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "war memorial",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7757049185",
@@ -1325,13 +1489,15 @@
     "longitude": 108.98786926269531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "mountain top",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1621215272",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Kon Chư Răng",
+    "name": "Kon Chu Rang",
     "source": "OpenTripMap",
     "sourceId": "N1621215272",
     "sourceUrl": "https://opentripmap.com/en/card/N1621215272",
@@ -1341,13 +1507,15 @@
     "longitude": 108.55036926269531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kon Chu Rang",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1620139963",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Núi Cheu",
+    "name": "Cheu Mountain",
     "source": "OpenTripMap",
     "sourceId": "N1620139963",
     "sourceUrl": "https://opentripmap.com/en/card/N1620139963",
@@ -1357,7 +1525,9 @@
     "longitude": 108.81895446777344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cheu Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W579761288",
@@ -1373,7 +1543,9 @@
     "longitude": 109.27992248535156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "flc luxury resort quy nhon",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5489916650",
@@ -1389,13 +1561,15 @@
     "longitude": 109.21839141845703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Small hole",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336414623",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Nghĩa trang Liệt sĩ Thị trấn Diêu Trì",
+    "name": "Thi tran Dieu Tri Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N5336414623",
     "sourceUrl": "https://opentripmap.com/en/card/N5336414623",
@@ -1405,13 +1579,15 @@
     "longitude": 109.1453628540039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thi tran Dieu Tri Martyrs' Cemetery",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W300672913",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Nghĩa Trang Liệt sĩ",
+    "name": "Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W300672913",
     "sourceUrl": "https://opentripmap.com/en/card/W300672913",
@@ -1421,13 +1597,15 @@
     "longitude": 109.20455932617188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Martyrs' Cemetery",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N3193946251",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Giáo xứ Ngọc Thạnh",
+    "name": "Ngoc Thanh Parish",
     "source": "OpenTripMap",
     "sourceId": "N3193946251",
     "sourceUrl": "https://opentripmap.com/en/card/N3193946251",
@@ -1437,7 +1615,9 @@
     "longitude": 109.14952850341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Thanh Parish",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W313794334",
@@ -1453,13 +1633,15 @@
     "longitude": 109.14559936523438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Long Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W318343216",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Nghĩa trang liệt sỹ",
+    "name": "Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W318343216",
     "sourceUrl": "https://opentripmap.com/en/card/W318343216",
@@ -1469,13 +1651,15 @@
     "longitude": 109.14786529541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Martyrs' Cemetery",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W557574468",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Nghĩa trang Liệt sĩ Huyện Tuy Phước",
+    "name": "Tuy Phuoc District Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W557574468",
     "sourceUrl": "https://opentripmap.com/en/card/W557574468",
@@ -1485,7 +1669,9 @@
     "longitude": 109.1442642211914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tuy Phuoc District Martyrs' Cemetery",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4679445800",
@@ -1501,13 +1687,15 @@
     "longitude": 109.11177062988281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien An Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5344189074",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Đình làng Quảng Tín",
+    "name": "Quang Tin Communal House",
     "source": "OpenTripMap",
     "sourceId": "N5344189074",
     "sourceUrl": "https://opentripmap.com/en/card/N5344189074",
@@ -1517,7 +1705,9 @@
     "longitude": 109.13642883300781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Tin Communal House",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336423721",
@@ -1533,7 +1723,9 @@
     "longitude": 109.12548065185547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huynh Kim Church",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6333358634",
@@ -1549,7 +1741,9 @@
     "longitude": 109.13774871826172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buddha statue",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5381002022",
@@ -1565,7 +1759,9 @@
     "longitude": 109.15959930419922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Luc Le Church",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5273251622",
@@ -1581,13 +1777,15 @@
     "longitude": 109.1965103149414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W300672914",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Nghĩa Trang Liệt sĩ",
+    "name": "Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W300672914",
     "sourceUrl": "https://opentripmap.com/en/card/W300672914",
@@ -1597,13 +1795,15 @@
     "longitude": 109.20573425292969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Martyrs' Cemetery",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336416674",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tượng đài Nguyễn Sinh Sắc - Nguyễn Tất Thành",
+    "name": "Nguyen Sinh Sac - Nguyen Tat Thanh Monument",
     "source": "OpenTripMap",
     "sourceId": "N5336416674",
     "sourceUrl": "https://opentripmap.com/en/card/N5336416674",
@@ -1613,13 +1813,15 @@
     "longitude": 109.22096252441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nguyen Sinh Sac - Nguyen Tat Thanh Monument",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4470940896",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "LUỒNG QUY NHƠN",
+    "name": "LUONG QUY NHON",
     "source": "OpenTripMap",
     "sourceId": "N4470940896",
     "sourceUrl": "https://opentripmap.com/en/card/N4470940896",
@@ -1629,13 +1831,15 @@
     "longitude": 109.24258422851562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "LUONG QUY NHON",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1534828632",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tháp Đôi",
+    "name": "Doi Tower",
     "source": "OpenTripMap",
     "sourceId": "N1534828632",
     "sourceUrl": "https://opentripmap.com/en/card/N1534828632",
@@ -1645,7 +1849,9 @@
     "longitude": 109.2110824584961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Doi Tower",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8379897488",
@@ -1661,7 +1867,9 @@
     "longitude": 109.21878814697266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Welcome to Quy Nhon City",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1532359114",
@@ -1677,13 +1885,15 @@
     "longitude": 109.22624206542969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Memorial of Emperor Quang Trung",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W186491962",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tượng Đài Trần Hưng Đạo",
+    "name": "Tran Hung Dao Monument",
     "source": "OpenTripMap",
     "sourceId": "W186491962",
     "sourceUrl": "https://opentripmap.com/en/card/W186491962",
@@ -1693,7 +1903,9 @@
     "longitude": 109.25167083740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tran Hung Dao Monument",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8430803417",
@@ -1709,13 +1921,15 @@
     "longitude": 109.18526458740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "View of the Valley and Truong Uc Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5344179215",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Sơn Long",
+    "name": "Son Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5344179215",
     "sourceUrl": "https://opentripmap.com/en/card/N5344179215",
@@ -1725,7 +1939,9 @@
     "longitude": 109.17764282226562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Son Long Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336423922",
@@ -1741,13 +1957,15 @@
     "longitude": 109.18738555908203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ky Son Moutain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336373668",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Núi Trường Úc",
+    "name": "Truong Uc Mountain",
     "source": "OpenTripMap",
     "sourceId": "N5336373668",
     "sourceUrl": "https://opentripmap.com/en/card/N5336373668",
@@ -1757,7 +1975,9 @@
     "longitude": 109.1756820678711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truong Uc Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336414626",
@@ -1773,13 +1993,15 @@
     "longitude": 109.17598724365234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truong Uc Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6270746985",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Ngọc Sơn",
+    "name": "Ngoc Son",
     "source": "OpenTripMap",
     "sourceId": "N6270746985",
     "sourceUrl": "https://opentripmap.com/en/card/N6270746985",
@@ -1789,7 +2011,9 @@
     "longitude": 109.18984985351562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Son",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336909223",
@@ -1805,13 +2029,15 @@
     "longitude": 109.29065704345703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Hoa Buddhist Temple",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6271521485",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Eo Gió",
+    "name": "Eo Gio",
     "source": "OpenTripMap",
     "sourceId": "N6271521485",
     "sourceUrl": "https://opentripmap.com/en/card/N6271521485",
@@ -1821,7 +2047,9 @@
     "longitude": 109.2918930053711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Eo Gio",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5116739422",
@@ -1837,7 +2065,9 @@
     "longitude": 109.2941665649414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khanh An travel ( Diving - Snokling )",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8423109217",
@@ -1853,7 +2083,9 @@
     "longitude": 109.07218933105469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoang De Citadel",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8431598917",
@@ -1869,13 +2101,15 @@
     "longitude": 109.07079315185547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Nhon Cao Dai Temple",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W252581205",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tử cấm thành - Thành Hoàng Đế",
+    "name": "Tu cam thanh - Thanh Hoang De",
     "source": "OpenTripMap",
     "sourceId": "W252581205",
     "sourceUrl": "https://opentripmap.com/en/card/W252581205",
@@ -1885,13 +2119,15 @@
     "longitude": 109.07096099853516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tu cam thanh - Thanh Hoang De",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W252581202",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Thiên Hưng",
+    "name": "Thien Hung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W252581202",
     "sourceUrl": "https://opentripmap.com/en/card/W252581202",
@@ -1901,7 +2137,9 @@
     "longitude": 109.09413146972656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Hung Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4524518293",
@@ -1917,7 +2155,9 @@
     "longitude": 109.07504272460938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Canh Tien Tower",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5287075723",
@@ -1933,7 +2173,9 @@
     "longitude": 109.06159973144531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "flower temple strictly",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4524565700",
@@ -1949,7 +2191,9 @@
     "longitude": 109.09228515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Way up to the Tower",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4524565893",
@@ -1965,7 +2209,9 @@
     "longitude": 109.08959197998047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Loc Tower",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7526654986",
@@ -1981,7 +2227,9 @@
     "longitude": 109.18536376953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thap Binh Lam",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6333290166",
@@ -1997,13 +2245,15 @@
     "longitude": 109.23456573486328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "The statue of Gautama Buddha",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1966237296",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Ông Núi",
+    "name": "Ong Nui Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1966237296",
     "sourceUrl": "https://opentripmap.com/en/card/N1966237296",
@@ -2013,7 +2263,9 @@
     "longitude": 109.23452758789062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Nui Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5595997723",
@@ -2029,7 +2281,9 @@
     "longitude": 109.23747253417969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Big Buda on the mountain entrance",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4132751593",
@@ -2045,13 +2299,15 @@
     "longitude": 109.29141235351562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Eo Gio",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W252581207",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tháp Bánh Ít",
+    "name": "Banh It Tower",
     "source": "OpenTripMap",
     "sourceId": "W252581207",
     "sourceUrl": "https://opentripmap.com/en/card/W252581207",
@@ -2061,13 +2317,15 @@
     "longitude": 109.1352310180664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Banh It Tower",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1532249217",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "BẢO TÀNG TƯ NHÂN GỐM CỔ GÒ SÀNH VIJAYA - CHAMPA - BÌNH ĐỊNH",
+    "name": "TU NHAN GOM CO GO SANH VIJAYA - CHAMPA - BINH DINH Museum",
     "source": "OpenTripMap",
     "sourceId": "N1532249217",
     "sourceUrl": "https://opentripmap.com/en/card/N1532249217",
@@ -2077,7 +2335,9 @@
     "longitude": 109.22733306884766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TU NHAN GOM CO GO SANH VIJAYA - CHAMPA - BINH DINH Museum",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4525932092",
@@ -2093,13 +2353,15 @@
     "longitude": 109.2077407836914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "CGV Cinema",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5377399970",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Nhà Thờ Phú Trung",
+    "name": "Phu Trung Church",
     "source": "OpenTripMap",
     "sourceId": "N5377399970",
     "sourceUrl": "https://opentripmap.com/en/card/N5377399970",
@@ -2109,13 +2371,15 @@
     "longitude": 109.149169921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Trung Church",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1527934275",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Nhà Thờ Nhọn",
+    "name": "Nhon Church",
     "source": "OpenTripMap",
     "sourceId": "N1527934275",
     "sourceUrl": "https://opentripmap.com/en/card/N1527934275",
@@ -2125,7 +2389,9 @@
     "longitude": 109.23500061035156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nhon Church",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336237621",
@@ -2141,13 +2407,15 @@
     "longitude": 109.14543151855469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trung Thanh Temple",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W252581208",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tu viện Nguyên Thiều",
+    "name": "Nguyen Thieu Monastery",
     "source": "OpenTripMap",
     "sourceId": "W252581208",
     "sourceUrl": "https://opentripmap.com/en/card/W252581208",
@@ -2157,7 +2425,9 @@
     "longitude": 109.13932800292969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nguyen Thieu Monastery",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336414625",
@@ -2173,13 +2443,15 @@
     "longitude": 109.19223022460938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vung Chua Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N2049372028",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Núi Bà Hỏa",
+    "name": "Ba Hoa Mountain",
     "source": "OpenTripMap",
     "sourceId": "N2049372028",
     "sourceUrl": "https://opentripmap.com/en/card/N2049372028",
@@ -2189,7 +2461,9 @@
     "longitude": 109.21178436279297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Hoa Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5489916651",
@@ -2205,13 +2479,15 @@
     "longitude": 109.1469497680664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Two pools waterfall",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336423921",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Thành Đồ Bàn",
+    "name": "Thanh Do Ban",
     "source": "OpenTripMap",
     "sourceId": "N5336423921",
     "sourceUrl": "https://opentripmap.com/en/card/N5336423921",
@@ -2221,7 +2497,9 @@
     "longitude": 109.07130432128906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Do Ban",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4464533796",
@@ -2237,13 +2515,15 @@
     "longitude": 109.27071380615234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "FLC Quy Nhon Beach & Golf Resort",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5116744021",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tour Biển, Đảo - Kỳ Co , diving, sanho \" Du lịch Khánh An \"",
+    "name": "Tour Bien, Dao - Ky Co , diving, sanho \" Du lich Khanh An \"",
     "source": "OpenTripMap",
     "sourceId": "N5116744021",
     "sourceUrl": "https://opentripmap.com/en/card/N5116744021",
@@ -2253,13 +2533,15 @@
     "longitude": 109.28992462158203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tour Bien, Dao - Ky Co , diving, sanho \" Du lich Khanh An \"",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5116739423",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Khánh An Travel - Mộc Xanh Restaurant",
+    "name": "Khanh An Travel - Moc Xanh Restaurant",
     "source": "OpenTripMap",
     "sourceId": "N5116739423",
     "sourceUrl": "https://opentripmap.com/en/card/N5116739423",
@@ -2269,7 +2551,9 @@
     "longitude": 109.2906265258789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khanh An Travel - Moc Xanh Restaurant",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5381138522",
@@ -2285,7 +2569,9 @@
     "longitude": 109.1451187133789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dieu Phong Temple",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5336230121",
@@ -2301,13 +2587,15 @@
     "longitude": 109.13606262207031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buu Quang Temple",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W252581203",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Thập Tháp",
+    "name": "Thap Thap Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W252581203",
     "sourceUrl": "https://opentripmap.com/en/card/W252581203",
@@ -2317,13 +2605,15 @@
     "longitude": 109.07913970947266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thap Thap Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5377399969",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Gia Khánh",
+    "name": "Gia Khanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5377399969",
     "sourceUrl": "https://opentripmap.com/en/card/N5377399969",
@@ -2333,7 +2623,9 @@
     "longitude": 109.14904022216797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gia Khanh Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1532249206",
@@ -2349,13 +2641,15 @@
     "longitude": 109.22943115234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Khanh Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W677227553",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Tháp Bánh Ít",
+    "name": "Banh It Tower",
     "source": "OpenTripMap",
     "sourceId": "W677227553",
     "sourceUrl": "https://opentripmap.com/en/card/W677227553",
@@ -2365,13 +2659,15 @@
     "longitude": 109.13518524169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Banh It Tower",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4748447822",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Xuân Vân Mountain",
+    "name": "Xuan Van Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4748447822",
     "sourceUrl": "https://opentripmap.com/en/card/N4748447822",
@@ -2381,13 +2677,15 @@
     "longitude": 109.21399688720703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan Van Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1636134720",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Bãi Tắm Hoàng Hậu",
+    "name": "Hoang Hau Beach",
     "source": "OpenTripMap",
     "sourceId": "N1636134720",
     "sourceUrl": "https://opentripmap.com/en/card/N1636134720",
@@ -2397,7 +2695,9 @@
     "longitude": 109.21556091308594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoang Hau Beach",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4748451721",
@@ -2413,7 +2713,9 @@
     "longitude": 109.21611022949219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Stairs to the Viewpoint",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5673881422",
@@ -2429,7 +2731,9 @@
     "longitude": 109.25154876708984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quy Nhon activity centre",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7669958685",
@@ -2445,7 +2749,9 @@
     "longitude": 109.26930236816406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sand Dunes",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7669958785",
@@ -2461,13 +2767,15 @@
     "longitude": 109.26895141601562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Solar Panels on the Sand Dunes",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N667953368",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Ngã Ba Phú Tài",
+    "name": "Phu Tai Junction",
     "source": "OpenTripMap",
     "sourceId": "N667953368",
     "sourceUrl": "https://opentripmap.com/en/card/N667953368",
@@ -2477,13 +2785,15 @@
     "longitude": 109.14823913574219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Tai Junction",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N5344171794",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Hương Mai",
+    "name": "Huong Mai Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5344171794",
     "sourceUrl": "https://opentripmap.com/en/card/N5344171794",
@@ -2493,7 +2803,9 @@
     "longitude": 109.28888702392578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huong Mai Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6437358550",
@@ -2509,7 +2821,9 @@
     "longitude": 109.0516357421875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu My",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8422278618",
@@ -2525,7 +2839,9 @@
     "longitude": 109.24273681640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "View of the Bay",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8422278718",
@@ -2541,7 +2857,9 @@
     "longitude": 109.1720962524414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Great View of the Bay",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4637264792",
@@ -2557,7 +2875,9 @@
     "longitude": 109.05252075195312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Marketplace",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8422278317",
@@ -2573,13 +2893,15 @@
     "longitude": 109.10110473632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Great Viewpoint Looking North to the Valley and Coastline",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_W686746326",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Tịnh Quang",
+    "name": "Tinh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W686746326",
     "sourceUrl": "https://opentripmap.com/en/card/W686746326",
@@ -2589,13 +2911,15 @@
     "longitude": 109.0545425415039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh Quang Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N1619903019",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Núi Bà",
+    "name": "Ba Mountain",
     "source": "OpenTripMap",
     "sourceId": "N1619903019",
     "sourceUrl": "https://opentripmap.com/en/card/N1619903019",
@@ -2605,13 +2929,15 @@
     "longitude": 109.11862182617188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Mountain",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N6437369182",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Đài Tưởng Niêm Liệt Sĩ Huyện Phù Mỹ",
+    "name": "Dai Tuong Niem Liet Si Huyen Phu My",
     "source": "OpenTripMap",
     "sourceId": "N6437369182",
     "sourceUrl": "https://opentripmap.com/en/card/N6437369182",
@@ -2621,7 +2947,9 @@
     "longitude": 109.05021667480469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Tuong Niem Liet Si Huyen Phu My",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8422278617",
@@ -2637,7 +2965,9 @@
     "longitude": 109.11775970458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "View of the Bay Looking South",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N7972946285",
@@ -2653,7 +2983,9 @@
     "longitude": 109.16291809082031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Solar Panel Field (Under Construction Oct 2020)",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N8422278817",
@@ -2669,13 +3001,15 @@
     "longitude": 109.18995666503906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Waterfront and Fishing Boats at Mui Rong",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N3673171228",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Hội thánh Cao Đài Tam Quan",
+    "name": "Cao Dai Tam Quan Church",
     "source": "OpenTripMap",
     "sourceId": "N3673171228",
     "sourceUrl": "https://opentripmap.com/en/card/N3673171228",
@@ -2685,13 +3019,15 @@
     "longitude": 109.04518127441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cao Dai Tam Quan Church",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N3673169335",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Chùa Hoằng Hóa",
+    "name": "Hoang Hoa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3673169335",
     "sourceUrl": "https://opentripmap.com/en/card/N3673169335",
@@ -2701,13 +3037,15 @@
     "longitude": 109.04581451416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoang Hoa Pagoda",
+    "cityEn": "Gia Lai"
   },
   {
     "id": "OTM_VN_52_N4327763291",
     "destinationId": "VN_52",
     "city": "Gia Lai",
-    "name": "Đèo Bình Đê",
+    "name": "Binh De Mountain Pass",
     "source": "OpenTripMap",
     "sourceId": "N4327763291",
     "sourceUrl": "https://opentripmap.com/en/card/N4327763291",
@@ -2717,6 +3055,8 @@
     "longitude": 109.05311584472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh De Mountain Pass",
+    "cityEn": "Gia Lai"
   }
 ]

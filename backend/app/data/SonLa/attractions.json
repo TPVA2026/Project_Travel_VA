@@ -2,7 +2,7 @@
   {
     "id": "OTM_VN_14_N5670961070",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "rice field",
     "source": "OpenTripMap",
     "sourceId": "N5670961070",
@@ -13,13 +13,15 @@
     "longitude": 103.77891540527344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "rice field",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6894279685",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Nghĩa trang Liệt sỹ Nhà Tù Sơn La",
+    "city": "Son La",
+    "name": "Nha Tu Son La Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "N6894279685",
     "sourceUrl": "https://opentripmap.com/en/card/N6894279685",
@@ -29,12 +31,14 @@
     "longitude": 103.90641784667969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha Tu Son La Martyrs' Cemetery",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4727524392",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Hot Spring",
     "source": "OpenTripMap",
     "sourceId": "N4727524392",
@@ -45,12 +49,14 @@
     "longitude": 103.89974975585938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hot Spring",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6894279586",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "HCM Statue",
     "source": "OpenTripMap",
     "sourceId": "N6894279586",
@@ -61,13 +67,15 @@
     "longitude": 103.91059112548828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "HCM Statue",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6894279585",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Đền Thờ Vua Lê Thánh Tông",
+    "city": "Son La",
+    "name": "Vua Le Thanh Tong Temple",
     "source": "OpenTripMap",
     "sourceId": "N6894279585",
     "sourceUrl": "https://opentripmap.com/en/card/N6894279585",
@@ -77,12 +85,14 @@
     "longitude": 103.90956115722656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vua Le Thanh Tong Temple",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4168486889",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "My House",
     "source": "OpenTripMap",
     "sourceId": "N4168486889",
@@ -93,12 +103,14 @@
     "longitude": 103.91991424560547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My House",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N5395104323",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Son La, Museum and Jail",
     "source": "OpenTripMap",
     "sourceId": "N5395104323",
@@ -109,13 +121,15 @@
     "longitude": 103.90764617919922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Son La, Museum and Jail",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6894264787",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Văn Bia Quế Lâm ngự chế",
+    "city": "Son La",
+    "name": "Van Bia Que Lam ngu che",
     "source": "OpenTripMap",
     "sourceId": "N6894264787",
     "sourceUrl": "https://opentripmap.com/en/card/N6894264787",
@@ -125,12 +139,14 @@
     "longitude": 103.909912109375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Bia Que Lam ngu che",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6039268087",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Lake view",
     "source": "OpenTripMap",
     "sourceId": "N6039268087",
@@ -141,12 +157,14 @@
     "longitude": 103.54634094238281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lake view",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N7003993586",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Pha Din Pass",
     "source": "OpenTripMap",
     "sourceId": "N7003993586",
@@ -157,12 +175,14 @@
     "longitude": 103.51847076416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pha Din Pass",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N7003993585",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Pu Pha Din Viewing Tower",
     "source": "OpenTripMap",
     "sourceId": "N7003993585",
@@ -173,12 +193,14 @@
     "longitude": 103.51822662353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pu Pha Din Viewing Tower",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N5237501223",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5237501223",
@@ -189,12 +211,14 @@
     "longitude": 104.47357940673828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Waterfall",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_Q2889446",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Battle of Na San",
     "source": "OpenTripMap",
     "sourceId": "Q2889446",
@@ -205,12 +229,14 @@
     "longitude": 104.03600311279297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Na San",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6966254212",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Beginning of Road to Dinosaur Backbone",
     "source": "OpenTripMap",
     "sourceId": "N6966254212",
@@ -221,13 +247,15 @@
     "longitude": 104.42557525634766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beginning of Road to Dinosaur Backbone",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4416147692",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Ngã ba Cò Nòi",
+    "city": "Son La",
+    "name": "Co Noi Junction",
     "source": "OpenTripMap",
     "sourceId": "N4416147692",
     "sourceUrl": "https://opentripmap.com/en/card/N4416147692",
@@ -237,13 +265,15 @@
     "longitude": 104.16744232177734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Noi Junction",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4416131101",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Tượng đài Mai Sơn",
+    "city": "Son La",
+    "name": "Mai Son Monument",
     "source": "OpenTripMap",
     "sourceId": "N4416131101",
     "sourceUrl": "https://opentripmap.com/en/card/N4416131101",
@@ -253,13 +283,15 @@
     "longitude": 104.1953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mai Son Monument",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6897430190",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Start of mud trail to Trạm Tấu",
+    "city": "Son La",
+    "name": "Start of mud trail to Tram Tau",
     "source": "OpenTripMap",
     "sourceId": "N6897430190",
     "sourceUrl": "https://opentripmap.com/en/card/N6897430190",
@@ -269,12 +301,14 @@
     "longitude": 104.36721801757812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Start of mud trail to Tram Tau",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6961548191",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Viewpoint of Rice Fields and Bac Yen",
     "source": "OpenTripMap",
     "sourceId": "N6961548191",
@@ -285,12 +319,14 @@
     "longitude": 104.44357299804688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint of Rice Fields and Bac Yen",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N5132908921",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Son la",
     "source": "OpenTripMap",
     "sourceId": "N5132908921",
@@ -301,12 +337,14 @@
     "longitude": 104.43260955810547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Son la",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4850945330",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Ta Xua - Dragon Spine \"Back Bone\"",
     "source": "OpenTripMap",
     "sourceId": "N4850945330",
@@ -317,13 +355,15 @@
     "longitude": 104.4695053100586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta Xua - Dragon Spine \"Back Bone\"",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N5738384291",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Đỉnh Tà Xùa",
+    "city": "Son La",
+    "name": "Ta Xua Peak",
     "source": "OpenTripMap",
     "sourceId": "N5738384291",
     "sourceUrl": "https://opentripmap.com/en/card/N5738384291",
@@ -333,12 +373,14 @@
     "longitude": 104.30339050292969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta Xua Peak",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4842817621",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Ta xua",
     "source": "OpenTripMap",
     "sourceId": "N4842817621",
@@ -349,12 +391,14 @@
     "longitude": 104.42294311523438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta xua",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4842802721",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Pha luong mountain moc chau",
     "source": "OpenTripMap",
     "sourceId": "N4842802721",
@@ -365,12 +409,14 @@
     "longitude": 104.6381607055664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pha luong mountain moc chau",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6403815785",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Chimi Farm",
     "source": "OpenTripMap",
     "sourceId": "N6403815785",
@@ -381,12 +427,14 @@
     "longitude": 104.62646484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chimi Farm",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4593881290",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Pine Forest",
     "source": "OpenTripMap",
     "sourceId": "N4593881290",
@@ -397,12 +445,14 @@
     "longitude": 104.62809753417969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pine Forest",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6876935185",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Pa Phach Village",
     "source": "OpenTripMap",
     "sourceId": "N6876935185",
@@ -413,12 +463,14 @@
     "longitude": 104.66803741455078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pa Phach Village",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4592300589",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Historic place",
     "source": "OpenTripMap",
     "sourceId": "N4592300589",
@@ -429,12 +481,14 @@
     "longitude": 104.61563110351562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Historic place",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6876947985",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Hang Doi Cave",
     "source": "OpenTripMap",
     "sourceId": "N6876947985",
@@ -445,13 +499,15 @@
     "longitude": 104.63844299316406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hang Doi Cave",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6888754586",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Đồi Chè Trái Tim",
+    "city": "Son La",
+    "name": "Che Trai Tim Hill",
     "source": "OpenTripMap",
     "sourceId": "N6888754586",
     "sourceUrl": "https://opentripmap.com/en/card/N6888754586",
@@ -461,12 +517,14 @@
     "longitude": 104.6865463256836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Che Trai Tim Hill",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6961548190",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Doi Cave (Hang Doi)",
     "source": "OpenTripMap",
     "sourceId": "N6961548190",
@@ -477,12 +535,14 @@
     "longitude": 104.63884735107422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Doi Cave (Hang Doi)",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6885060185",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Oolong Tea Fields",
     "source": "OpenTripMap",
     "sourceId": "N6885060185",
@@ -493,12 +553,14 @@
     "longitude": 104.69298553466797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Oolong Tea Fields",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N7037505886",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Heart of the tea mountain",
     "source": "OpenTripMap",
     "sourceId": "N7037505886",
@@ -509,12 +571,14 @@
     "longitude": 104.68339538574219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Heart of the tea mountain",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N7037506285",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Nice view on tea plantations",
     "source": "OpenTripMap",
     "sourceId": "N7037506285",
@@ -525,12 +589,14 @@
     "longitude": 104.68863677978516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nice view on tea plantations",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N5350183222",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Tea Plantation",
     "source": "OpenTripMap",
     "sourceId": "N5350183222",
@@ -541,12 +607,14 @@
     "longitude": 104.69429779052734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tea Plantation",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N5237501222",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5237501222",
@@ -557,12 +625,14 @@
     "longitude": 104.53902435302734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Waterfall",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N5592850623",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Chieng khoa watefall",
     "source": "OpenTripMap",
     "sourceId": "N5592850623",
@@ -573,12 +643,14 @@
     "longitude": 104.85928344726562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chieng khoa watefall",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6723003385",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "mocchau greenfarm",
     "source": "OpenTripMap",
     "sourceId": "N6723003385",
@@ -589,13 +661,15 @@
     "longitude": 104.70895385742188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "mocchau greenfarm",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4958586922",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Thác Dải Yếm",
+    "city": "Son La",
+    "name": "Dai Yem Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4958586922",
     "sourceUrl": "https://opentripmap.com/en/card/N4958586922",
@@ -605,12 +679,14 @@
     "longitude": 104.59168243408203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Yem Waterfall",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6888754587",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Endless Tea Plantations",
     "source": "OpenTripMap",
     "sourceId": "N6888754587",
@@ -621,13 +697,15 @@
     "longitude": 104.68255615234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Endless Tea Plantations",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N6880572188",
     "destinationId": "VN_14",
-    "city": "Sơn La",
-    "name": "Thàc Tạt Nàng",
+    "city": "Son La",
+    "name": "Thac Tat Nang",
     "source": "OpenTripMap",
     "sourceId": "N6880572188",
     "sourceUrl": "https://opentripmap.com/en/card/N6880572188",
@@ -637,12 +715,14 @@
     "longitude": 104.96570587158203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thac Tat Nang",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N5311342721",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Damage Pass",
     "source": "OpenTripMap",
     "sourceId": "N5311342721",
@@ -653,12 +733,14 @@
     "longitude": 104.7425765991211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Damage Pass",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4842817322",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Boat pass",
     "source": "OpenTripMap",
     "sourceId": "N4842817322",
@@ -669,12 +751,14 @@
     "longitude": 104.70599365234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Boat pass",
+    "cityEn": "Son La"
   },
   {
     "id": "OTM_VN_14_N4842817622",
     "destinationId": "VN_14",
-    "city": "Sơn La",
+    "city": "Son La",
     "name": "Boat pass",
     "source": "OpenTripMap",
     "sourceId": "N4842817622",
@@ -685,6 +769,8 @@
     "longitude": 104.71135711669922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Boat pass",
+    "cityEn": "Son La"
   }
 ]

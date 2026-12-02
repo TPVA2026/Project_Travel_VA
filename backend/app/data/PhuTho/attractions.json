@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_25_N446043766",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "đỉnh dốc",
+    "city": "Phu Tho",
+    "name": "Doc Peak",
     "source": "OpenTripMap",
     "sourceId": "N446043766",
     "sourceUrl": "https://opentripmap.com/en/card/N446043766",
@@ -13,12 +13,14 @@
     "longitude": 104.98703002929688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Doc Peak",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_Q1749733",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Xuan Son National Park",
     "source": "OpenTripMap",
     "sourceId": "Q1749733",
@@ -29,13 +31,15 @@
     "longitude": 104.93299865722656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan Son National Park",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5236037323",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Thac Lung Troi",
+    "city": "Phu Tho",
+    "name": "Lung Troi Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5236037323",
     "sourceUrl": "https://opentripmap.com/en/card/N5236037323",
@@ -45,13 +49,15 @@
     "longitude": 104.92494201660156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lung Troi Waterfall",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4862122221",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Thác Mu",
+    "city": "Phu Tho",
+    "name": "Mu Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4862122221",
     "sourceUrl": "https://opentripmap.com/en/card/N4862122221",
@@ -61,12 +67,14 @@
     "longitude": 105.37264251708984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mu Waterfall",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5139878122",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hoa Binh Dam",
     "source": "OpenTripMap",
     "sourceId": "N5139878122",
@@ -77,12 +85,14 @@
     "longitude": 105.32496643066406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa Binh Dam",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_Q4871237",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Battle of Hoa Binh",
     "source": "OpenTripMap",
     "sourceId": "Q4871237",
@@ -93,12 +103,14 @@
     "longitude": 105.33799743652344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Battle of Hoa Binh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5725299021",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "bamboo chopsticks factory",
     "source": "OpenTripMap",
     "sourceId": "N5725299021",
@@ -109,12 +121,14 @@
     "longitude": 105.01862335205078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "bamboo chopsticks factory",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7104326885",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "View over mai chau valley (ask for a guide)",
     "source": "OpenTripMap",
     "sourceId": "N7104326885",
@@ -125,12 +139,14 @@
     "longitude": 105.00402069091797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "View over mai chau valley (ask for a guide)",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5112141922",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Chieu Cave",
     "source": "OpenTripMap",
     "sourceId": "N5112141922",
@@ -141,12 +157,14 @@
     "longitude": 105.08444213867188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chieu Cave",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N3294682392",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Viewpoint over Mai Chau Valley",
     "source": "OpenTripMap",
     "sourceId": "N3294682392",
@@ -157,12 +175,14 @@
     "longitude": 105.08528137207031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint over Mai Chau Valley",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5417760821",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Entrance to 1200 Step Cave",
     "source": "OpenTripMap",
     "sourceId": "N5417760821",
@@ -173,12 +193,14 @@
     "longitude": 105.0831069946289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Entrance to 1200 Step Cave",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4142686008",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Go Lao waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4142686008",
@@ -189,12 +211,14 @@
     "longitude": 105.05587005615234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Go Lao waterfall",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N6892630485",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Mountain viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N6892630485",
@@ -205,12 +229,14 @@
     "longitude": 105.11180114746094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain viewpoint",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N6087234586",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Lake viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N6087234586",
@@ -221,12 +247,14 @@
     "longitude": 105.06520080566406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lake viewpoint",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5385183321",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5385183321",
@@ -237,12 +265,14 @@
     "longitude": 105.09136962890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lake Viewpoint",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N2320764818",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Ho Chi Min memorial",
     "source": "OpenTripMap",
     "sourceId": "N2320764818",
@@ -253,13 +283,15 @@
     "longitude": 105.33235168457031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Min memorial",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W591708293",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Bảo Tàng Thủy Điện Hòa Bình",
+    "city": "Phu Tho",
+    "name": "Thuy Dien Hoa Binh Museum",
     "source": "OpenTripMap",
     "sourceId": "W591708293",
     "sourceUrl": "https://opentripmap.com/en/card/W591708293",
@@ -269,12 +301,14 @@
     "longitude": 105.32498931884766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thuy Dien Hoa Binh Museum",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N697344049",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hmong-Museum",
     "source": "OpenTripMap",
     "sourceId": "N697344049",
@@ -285,13 +319,15 @@
     "longitude": 105.3094253540039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hmong-Museum",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5641363079",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa Phật Quang",
+    "city": "Phu Tho",
+    "name": "Phat Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5641363079",
     "sourceUrl": "https://opentripmap.com/en/card/N5641363079",
@@ -301,13 +337,15 @@
     "longitude": 105.33167266845703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat Quang Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W591480162",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa Phật  Quang",
+    "city": "Phu Tho",
+    "name": "Phat  Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W591480162",
     "sourceUrl": "https://opentripmap.com/en/card/W591480162",
@@ -317,13 +355,15 @@
     "longitude": 105.33157348632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat  Quang Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W591459720",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Nhà thờ TP Hòa Bình",
+    "city": "Phu Tho",
+    "name": "TP Hoa Binh Church",
     "source": "OpenTripMap",
     "sourceId": "W591459720",
     "sourceUrl": "https://opentripmap.com/en/card/W591459720",
@@ -333,13 +373,15 @@
     "longitude": 105.35896301269531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TP Hoa Binh Church",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5643366522",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Tượng đài TP Hòa Bình",
+    "city": "Phu Tho",
+    "name": "TP Hoa Binh Monument",
     "source": "OpenTripMap",
     "sourceId": "N5643366522",
     "sourceUrl": "https://opentripmap.com/en/card/N5643366522",
@@ -349,13 +391,15 @@
     "longitude": 105.33906555175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TP Hoa Binh Monument",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N446043019",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "thác Thăng thiên",
+    "city": "Phu Tho",
+    "name": "Thang thien Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N446043019",
     "sourceUrl": "https://opentripmap.com/en/card/N446043019",
@@ -365,13 +409,15 @@
     "longitude": 105.44022369384766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thang thien Waterfall",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W591475526",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa Phật Quang",
+    "city": "Phu Tho",
+    "name": "Phat Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W591475526",
     "sourceUrl": "https://opentripmap.com/en/card/W591475526",
@@ -381,12 +427,14 @@
     "longitude": 105.33163452148438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat Quang Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7608097885",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Trang waterfall",
     "source": "OpenTripMap",
     "sourceId": "N7608097885",
@@ -397,12 +445,14 @@
     "longitude": 105.27800750732422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trang waterfall",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N3294682361",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Thai Museum",
     "source": "OpenTripMap",
     "sourceId": "N3294682361",
@@ -413,12 +463,14 @@
     "longitude": 105.07678985595703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thai Museum",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5385166923",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5385166923",
@@ -429,13 +481,15 @@
     "longitude": 105.11003875732422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N6325382585",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đền Bà Chúa Chèm",
+    "city": "Phu Tho",
+    "name": "Ba Chua Chem Temple",
     "source": "OpenTripMap",
     "sourceId": "N6325382585",
     "sourceUrl": "https://opentripmap.com/en/card/N6325382585",
@@ -445,13 +499,15 @@
     "longitude": 105.32860565185547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Chua Chem Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5641451482",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Nhà Thờ Hòa Bình",
+    "city": "Phu Tho",
+    "name": "Hoa Binh Church",
     "source": "OpenTripMap",
     "sourceId": "N5641451482",
     "sourceUrl": "https://opentripmap.com/en/card/N5641451482",
@@ -461,13 +517,15 @@
     "longitude": 105.35865783691406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa Binh Church",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5641365646",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đền Mẫu",
+    "city": "Phu Tho",
+    "name": "Mother Goddess Temple",
     "source": "OpenTripMap",
     "sourceId": "N5641365646",
     "sourceUrl": "https://opentripmap.com/en/card/N5641365646",
@@ -477,13 +535,15 @@
     "longitude": 105.3329849243164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mother Goddess Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_Q7187240",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Phong Châu",
+    "city": "Phu Tho",
+    "name": "Phong Chau",
     "source": "OpenTripMap",
     "sourceId": "Q7187240",
     "sourceUrl": "https://opentripmap.com/en/card/Q7187240",
@@ -493,13 +553,15 @@
     "longitude": 105.44200134277344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phong Chau",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_Q5964889",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Hùng Temple",
+    "city": "Phu Tho",
+    "name": "Hung Temple",
     "source": "OpenTripMap",
     "sourceId": "Q5964889",
     "sourceUrl": "https://opentripmap.com/en/card/Q5964889",
@@ -509,13 +571,15 @@
     "longitude": 105.32463073730469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4876434822",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "nhà ông ngoại trường",
+    "city": "Phu Tho",
+    "name": "nha ong ngoai truong",
     "source": "OpenTripMap",
     "sourceId": "N4876434822",
     "sourceUrl": "https://opentripmap.com/en/card/N4876434822",
@@ -525,12 +589,14 @@
     "longitude": 105.15818786621094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "nha ong ngoai truong",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N6699610087",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "N6699610087",
@@ -541,13 +607,15 @@
     "longitude": 105.14148712158203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Catholic Church",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N8509323923",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đền Thờ Đức Bà Xuân Nương",
+    "city": "Phu Tho",
+    "name": "Duc Ba Xuan Nuong Temple",
     "source": "OpenTripMap",
     "sourceId": "N8509323923",
     "sourceUrl": "https://opentripmap.com/en/card/N8509323923",
@@ -557,12 +625,14 @@
     "longitude": 105.24586486816406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc Ba Xuan Nuong Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5539127921",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Viet Tri City (pop 280,000)",
     "source": "OpenTripMap",
     "sourceId": "N5539127921",
@@ -573,13 +643,15 @@
     "longitude": 105.4160385131836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viet Tri City (pop 280,000)",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4317682289",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Khu 4, Gia Thanh, Phù Ninh, Phú Thọ",
+    "city": "Phu Tho",
+    "name": "Khu 4, Gia Thanh, Phu Ninh, Phu Tho",
     "source": "OpenTripMap",
     "sourceId": "N4317682289",
     "sourceUrl": "https://opentripmap.com/en/card/N4317682289",
@@ -589,13 +661,15 @@
     "longitude": 105.32369995117188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu 4, Gia Thanh, Phu Ninh, Phu Tho",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7189828683",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Bảo tàng Hùng Vương",
+    "city": "Phu Tho",
+    "name": "Hung Vuong Museum",
     "source": "OpenTripMap",
     "sourceId": "N7189828683",
     "sourceUrl": "https://opentripmap.com/en/card/N7189828683",
@@ -605,13 +679,15 @@
     "longitude": 105.3229751586914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung Vuong Museum",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N8521085712",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "ĐIỆN TỬ Tân Hà",
+    "city": "Phu Tho",
+    "name": "DIEN TU Tan Ha",
     "source": "OpenTripMap",
     "sourceId": "N8521085712",
     "sourceUrl": "https://opentripmap.com/en/card/N8521085712",
@@ -621,13 +697,15 @@
     "longitude": 105.1143798828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "DIEN TU Tan Ha",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N6174414185",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "cầu Phú Hậu",
+    "city": "Phu Tho",
+    "name": "Phu Hau Bridge",
     "source": "OpenTripMap",
     "sourceId": "N6174414185",
     "sourceUrl": "https://opentripmap.com/en/card/N6174414185",
@@ -637,13 +715,15 @@
     "longitude": 105.45667266845703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Hau Bridge",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W588323235",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đình Thôn An Lão Trên",
+    "city": "Phu Tho",
+    "name": "An Lao Tren Hamlet Communal House",
     "source": "OpenTripMap",
     "sourceId": "W588323235",
     "sourceUrl": "https://opentripmap.com/en/card/W588323235",
@@ -653,13 +733,15 @@
     "longitude": 105.48210144042969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Lao Tren Hamlet Communal House",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W589463324",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Nghĩa địa",
+    "city": "Phu Tho",
+    "name": "Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W589463324",
     "sourceUrl": "https://opentripmap.com/en/card/W589463324",
@@ -669,13 +751,15 @@
     "longitude": 105.4825668334961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cemetery",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7108167985",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa Quế Lâm",
+    "city": "Phu Tho",
+    "name": "Que Lam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7108167985",
     "sourceUrl": "https://opentripmap.com/en/card/N7108167985",
@@ -685,13 +769,15 @@
     "longitude": 105.43466186523438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Que Lam Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5628801046",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa An Sơn",
+    "city": "Phu Tho",
+    "name": "An Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5628801046",
     "sourceUrl": "https://opentripmap.com/en/card/N5628801046",
@@ -701,12 +787,14 @@
     "longitude": 105.48269653320312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Son Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4265724390",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "tea leaf forests",
     "source": "OpenTripMap",
     "sourceId": "N4265724390",
@@ -717,12 +805,14 @@
     "longitude": 105.09099578857422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "tea leaf forests",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4265730528",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "VIP Game",
     "source": "OpenTripMap",
     "sourceId": "N4265730528",
@@ -733,13 +823,15 @@
     "longitude": 105.07658386230469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "VIP Game",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N446043737",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Khu du lịch Làng Văn hoá",
+    "city": "Phu Tho",
+    "name": "Van hoa Village Tourist Site",
     "source": "OpenTripMap",
     "sourceId": "N446043737",
     "sourceUrl": "https://opentripmap.com/en/card/N446043737",
@@ -749,13 +841,15 @@
     "longitude": 105.51602172851562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van hoa Village Tourist Site",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W779903816",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Nhà thờ Ngọc Bảo",
+    "city": "Phu Tho",
+    "name": "Ngoc Bao Church",
     "source": "OpenTripMap",
     "sourceId": "W779903816",
     "sourceUrl": "https://opentripmap.com/en/card/W779903816",
@@ -765,12 +859,14 @@
     "longitude": 105.6779556274414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Bao Church",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031722621",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Tiep ban",
     "source": "OpenTripMap",
     "sourceId": "N5031722621",
@@ -781,12 +877,14 @@
     "longitude": 105.53733825683594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tiep ban",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5062063624",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Nam tuan",
     "source": "OpenTripMap",
     "sourceId": "N5062063624",
@@ -797,12 +895,14 @@
     "longitude": 105.55531311035156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam tuan",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5040121222",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Tuan tuoi",
     "source": "OpenTripMap",
     "sourceId": "N5040121222",
@@ -813,12 +913,14 @@
     "longitude": 105.55604553222656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tuan tuoi",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5001483722",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Minh nhan",
     "source": "OpenTripMap",
     "sourceId": "N5001483722",
@@ -829,12 +931,14 @@
     "longitude": 105.54981231689453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Minh nhan",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031705426",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Huong hieu",
     "source": "OpenTripMap",
     "sourceId": "N5031705426",
@@ -845,12 +949,14 @@
     "longitude": 105.55013275146484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huong hieu",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5063155622",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Thinh mai",
     "source": "OpenTripMap",
     "sourceId": "N5063155622",
@@ -861,13 +967,15 @@
     "longitude": 105.57124328613281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thinh mai",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1874093498",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Nhà Thờ Đạo Đức",
+    "city": "Phu Tho",
+    "name": "Dao Duc Church",
     "source": "OpenTripMap",
     "sourceId": "N1874093498",
     "sourceUrl": "https://opentripmap.com/en/card/N1874093498",
@@ -877,12 +985,14 @@
     "longitude": 105.68538665771484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dao Duc Church",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5033650321",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Ba chiu ban",
     "source": "OpenTripMap",
     "sourceId": "N5033650321",
@@ -893,12 +1003,14 @@
     "longitude": 105.53502655029297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba chiu ban",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5033650222",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hung du (home)",
     "source": "OpenTripMap",
     "sourceId": "N5033650222",
@@ -909,12 +1021,14 @@
     "longitude": 105.5351333618164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung du (home)",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5033650022",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Thanh lieu",
     "source": "OpenTripMap",
     "sourceId": "N5033650022",
@@ -925,12 +1039,14 @@
     "longitude": 105.5368423461914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh lieu",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5033650021",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hien hoan",
     "source": "OpenTripMap",
     "sourceId": "N5033650021",
@@ -941,12 +1057,14 @@
     "longitude": 105.53671264648438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hien hoan",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031704747",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hieu dau",
     "source": "OpenTripMap",
     "sourceId": "N5031704747",
@@ -957,13 +1075,15 @@
     "longitude": 105.53880310058594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hieu dau",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7178614704",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đài phun nước Vĩnh Yên",
+    "city": "Phu Tho",
+    "name": "Vinh Yen Fountain",
     "source": "OpenTripMap",
     "sourceId": "N7178614704",
     "sourceUrl": "https://opentripmap.com/en/card/N7178614704",
@@ -973,13 +1093,15 @@
     "longitude": 105.5934829711914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Yen Fountain",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7178615025",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Nhà thờ Vĩnh Yên",
+    "city": "Phu Tho",
+    "name": "Vinh Yen Church",
     "source": "OpenTripMap",
     "sourceId": "N7178615025",
     "sourceUrl": "https://opentripmap.com/en/card/N7178615025",
@@ -989,13 +1111,15 @@
     "longitude": 105.59595489501953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Yen Church",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7178615268",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đài tưởng niệm anh hùng liệt sĩ tỉnh Vĩnh Phúc",
+    "city": "Phu Tho",
+    "name": "Anh hung liet si tinh Vinh Phuc Memorial",
     "source": "OpenTripMap",
     "sourceId": "N7178615268",
     "sourceUrl": "https://opentripmap.com/en/card/N7178615268",
@@ -1005,13 +1129,15 @@
     "longitude": 105.6136245727539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Anh hung liet si tinh Vinh Phuc Memorial",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1758516734",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đền Trình Quốc Mẫu Tây Thiên",
+    "city": "Phu Tho",
+    "name": "Trinh Quoc Mau Tay Thien Temple",
     "source": "OpenTripMap",
     "sourceId": "N1758516734",
     "sourceUrl": "https://opentripmap.com/en/card/N1758516734",
@@ -1021,12 +1147,14 @@
     "longitude": 105.57337951660156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trinh Quoc Mau Tay Thien Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7487781654",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "building",
     "source": "OpenTripMap",
     "sourceId": "N7487781654",
@@ -1037,12 +1165,14 @@
     "longitude": 105.69454193115234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "building",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4463582690",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Flamingo Dai Lai Resort",
     "source": "OpenTripMap",
     "sourceId": "N4463582690",
@@ -1053,13 +1183,15 @@
     "longitude": 105.71509552001953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Flamingo Dai Lai Resort",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N6741791491",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Tây Thiên Great Mandala Stupa",
+    "city": "Phu Tho",
+    "name": "Tay Thien Great Mandala Stupa",
     "source": "OpenTripMap",
     "sourceId": "N6741791491",
     "sourceUrl": "https://opentripmap.com/en/card/N6741791491",
@@ -1069,13 +1201,15 @@
     "longitude": 105.5757827758789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tay Thien Great Mandala Stupa",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5662907957",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đền Thờ 2 Bà Trưng",
+    "city": "Phu Tho",
+    "name": "2 Ba Trung Temple",
     "source": "OpenTripMap",
     "sourceId": "N5662907957",
     "sourceUrl": "https://opentripmap.com/en/card/N5662907957",
@@ -1085,13 +1219,15 @@
     "longitude": 105.520751953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "2 Ba Trung Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1758520539",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đền Thông",
+    "city": "Phu Tho",
+    "name": "Thong Temple",
     "source": "OpenTripMap",
     "sourceId": "N1758520539",
     "sourceUrl": "https://opentripmap.com/en/card/N1758520539",
@@ -1101,13 +1237,15 @@
     "longitude": 105.58033752441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thong Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1758555216",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Thắc Bạc",
+    "city": "Phu Tho",
+    "name": "Thac Bac",
     "source": "OpenTripMap",
     "sourceId": "N1758555216",
     "sourceUrl": "https://opentripmap.com/en/card/N1758555216",
@@ -1117,13 +1255,15 @@
     "longitude": 105.60333251953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thac Bac",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1758539342",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đền Thượng",
+    "city": "Phu Tho",
+    "name": "Thuong Temple",
     "source": "OpenTripMap",
     "sourceId": "N1758539342",
     "sourceUrl": "https://opentripmap.com/en/card/N1758539342",
@@ -1133,12 +1273,14 @@
     "longitude": 105.61339569091797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thuong Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N6534832085",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "peak near tower",
     "source": "OpenTripMap",
     "sourceId": "N6534832085",
@@ -1149,13 +1291,15 @@
     "longitude": 105.64566802978516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "peak near tower",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7178614705",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Bảo tàng Vĩnh Phúc",
+    "city": "Phu Tho",
+    "name": "Vinh Phuc Museum",
     "source": "OpenTripMap",
     "sourceId": "N7178614705",
     "sourceUrl": "https://opentripmap.com/en/card/N7178614705",
@@ -1165,12 +1309,14 @@
     "longitude": 105.59300231933594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Phuc Museum",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031703384",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Kim dan",
     "source": "OpenTripMap",
     "sourceId": "N5031703384",
@@ -1181,13 +1327,15 @@
     "longitude": 105.56932067871094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim dan",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5628801050",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Văn Miếu",
+    "city": "Phu Tho",
+    "name": "Temple of Literature",
     "source": "OpenTripMap",
     "sourceId": "N5628801050",
     "sourceUrl": "https://opentripmap.com/en/card/N5628801050",
@@ -1197,13 +1345,15 @@
     "longitude": 105.60260009765625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Temple of Literature",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N6264901785",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "chùa bì la",
+    "city": "Phu Tho",
+    "name": "Bi la Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6264901785",
     "sourceUrl": "https://opentripmap.com/en/card/N6264901785",
@@ -1213,13 +1363,15 @@
     "longitude": 105.50582885742188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bi la Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1758562897",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Thiên Viện Trúc Lâm Tây Thiên",
+    "city": "Phu Tho",
+    "name": "Thien Vien Truc Lam Tay Thien",
     "source": "OpenTripMap",
     "sourceId": "N1758562897",
     "sourceUrl": "https://opentripmap.com/en/card/N1758562897",
@@ -1229,13 +1381,15 @@
     "longitude": 105.58622741699219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Vien Truc Lam Tay Thien",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1758555004",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đền Cậu",
+    "city": "Phu Tho",
+    "name": "Cau Temple",
     "source": "OpenTripMap",
     "sourceId": "N1758555004",
     "sourceUrl": "https://opentripmap.com/en/card/N1758555004",
@@ -1245,13 +1399,15 @@
     "longitude": 105.59187316894531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cau Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W967540663",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa Láp - An Trấn Tự",
+    "city": "Phu Tho",
+    "name": "Lap - An Tran Tu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W967540663",
     "sourceUrl": "https://opentripmap.com/en/card/W967540663",
@@ -1261,13 +1417,15 @@
     "longitude": 105.59622192382812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lap - An Tran Tu Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W779903784",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa Ái Vân",
+    "city": "Phu Tho",
+    "name": "Ai Van Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W779903784",
     "sourceUrl": "https://opentripmap.com/en/card/W779903784",
@@ -1277,13 +1435,15 @@
     "longitude": 105.68579864501953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ai Van Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W779903775",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Nhà thờ Bá Cầu",
+    "city": "Phu Tho",
+    "name": "Ba Cau Church",
     "source": "OpenTripMap",
     "sourceId": "W779903775",
     "sourceUrl": "https://opentripmap.com/en/card/W779903775",
@@ -1293,13 +1453,15 @@
     "longitude": 105.67374420166016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Cau Church",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1874058010",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "UBND xã Tiền Châu",
+    "city": "Phu Tho",
+    "name": "Tien Chau Commune People's Committee Office",
     "source": "OpenTripMap",
     "sourceId": "N1874058010",
     "sourceUrl": "https://opentripmap.com/en/card/N1874058010",
@@ -1309,12 +1471,14 @@
     "longitude": 105.6944351196289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tien Chau Commune People's Committee Office",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W770668527",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Vinh Phuc Theatre",
     "source": "OpenTripMap",
     "sourceId": "W770668527",
@@ -1325,13 +1489,15 @@
     "longitude": 105.61343383789062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Phuc Theatre",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5367509821",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Rạp 19-5",
+    "city": "Phu Tho",
+    "name": "19-5 Cinema",
     "source": "OpenTripMap",
     "sourceId": "N5367509821",
     "sourceUrl": "https://opentripmap.com/en/card/N5367509821",
@@ -1341,13 +1507,15 @@
     "longitude": 105.59446716308594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "19-5 Cinema",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N7178614810",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Rạp ngoài trời Vĩnh Yên",
+    "city": "Phu Tho",
+    "name": "Ngoai troi Vinh Yen Cinema",
     "source": "OpenTripMap",
     "sourceId": "N7178614810",
     "sourceUrl": "https://opentripmap.com/en/card/N7178614810",
@@ -1357,12 +1525,14 @@
     "longitude": 105.59300231933594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoai troi Vinh Yen Cinema",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5001479425",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hai doan",
     "source": "OpenTripMap",
     "sourceId": "N5001479425",
@@ -1373,12 +1543,14 @@
     "longitude": 105.54186248779297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai doan",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5033650221",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Vin chuong",
     "source": "OpenTripMap",
     "sourceId": "N5033650221",
@@ -1389,12 +1561,14 @@
     "longitude": 105.53572845458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vin chuong",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5040126121",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Nam xuyen",
     "source": "OpenTripMap",
     "sourceId": "N5040126121",
@@ -1405,12 +1579,14 @@
     "longitude": 105.53639221191406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam xuyen",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5033650023",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Cham la",
     "source": "OpenTripMap",
     "sourceId": "N5033650023",
@@ -1421,12 +1597,14 @@
     "longitude": 105.53645324707031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cham la",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5001479422",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Phuong Nam",
     "source": "OpenTripMap",
     "sourceId": "N5001479422",
@@ -1437,12 +1615,14 @@
     "longitude": 105.5450668334961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuong Nam",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5062063623",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Tuyen minh",
     "source": "OpenTripMap",
     "sourceId": "N5062063623",
@@ -1453,12 +1633,14 @@
     "longitude": 105.5489730834961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tuyen minh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4995961721",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Long chien",
     "source": "OpenTripMap",
     "sourceId": "N4995961721",
@@ -1469,12 +1651,14 @@
     "longitude": 105.55499267578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long chien",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4995953723",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Manh sinh",
     "source": "OpenTripMap",
     "sourceId": "N4995953723",
@@ -1485,12 +1669,14 @@
     "longitude": 105.55291748046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Manh sinh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031705622",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Nam xuyen",
     "source": "OpenTripMap",
     "sourceId": "N5031705622",
@@ -1501,12 +1687,14 @@
     "longitude": 105.53765869140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam xuyen",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5001479427",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hai lu",
     "source": "OpenTripMap",
     "sourceId": "N5001479427",
@@ -1517,12 +1705,14 @@
     "longitude": 105.5614013671875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai lu",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031709022",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Mai cuu",
     "source": "OpenTripMap",
     "sourceId": "N5031709022",
@@ -1533,12 +1723,14 @@
     "longitude": 105.56482696533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mai cuu",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031703386",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hung chuc",
     "source": "OpenTripMap",
     "sourceId": "N5031703386",
@@ -1549,12 +1741,14 @@
     "longitude": 105.56758117675781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung chuc",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031705425",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Loan khu",
     "source": "OpenTripMap",
     "sourceId": "N5031705425",
@@ -1565,12 +1759,14 @@
     "longitude": 105.5682601928711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Loan khu",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031703383",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Lanh tinh",
     "source": "OpenTripMap",
     "sourceId": "N5031703383",
@@ -1581,12 +1777,14 @@
     "longitude": 105.56146240234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lanh tinh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5061600122",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Le thu",
     "source": "OpenTripMap",
     "sourceId": "N5061600122",
@@ -1597,12 +1795,14 @@
     "longitude": 105.56034088134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Le thu",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031704909",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Cao oai",
     "source": "OpenTripMap",
     "sourceId": "N5031704909",
@@ -1613,12 +1813,14 @@
     "longitude": 105.56391143798828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cao oai",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5062038323",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hoa nong",
     "source": "OpenTripMap",
     "sourceId": "N5062038323",
@@ -1629,12 +1831,14 @@
     "longitude": 105.56597137451172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa nong",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031703385",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Xuan huu",
     "source": "OpenTripMap",
     "sourceId": "N5031703385",
@@ -1645,12 +1849,14 @@
     "longitude": 105.56887817382812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan huu",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5062066024",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Da lan",
     "source": "OpenTripMap",
     "sourceId": "N5062066024",
@@ -1661,12 +1867,14 @@
     "longitude": 105.57121276855469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Da lan",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4998754422",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Thang Hoa",
     "source": "OpenTripMap",
     "sourceId": "N4998754422",
@@ -1677,12 +1885,14 @@
     "longitude": 105.57093048095703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thang Hoa",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5062038324",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hien thuc",
     "source": "OpenTripMap",
     "sourceId": "N5062038324",
@@ -1693,12 +1903,14 @@
     "longitude": 105.57135009765625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hien thuc",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5001483921",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Huong van",
     "source": "OpenTripMap",
     "sourceId": "N5001483921",
@@ -1709,12 +1921,14 @@
     "longitude": 105.57106018066406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huong van",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N4998757921",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Phan kiem",
     "source": "OpenTripMap",
     "sourceId": "N4998757921",
@@ -1725,12 +1939,14 @@
     "longitude": 105.57171630859375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phan kiem",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5001483721",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Tam ha",
     "source": "OpenTripMap",
     "sourceId": "N5001483721",
@@ -1741,12 +1957,14 @@
     "longitude": 105.57144165039062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam ha",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5001453623",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Lang Nam",
     "source": "OpenTripMap",
     "sourceId": "N5001453623",
@@ -1757,12 +1975,14 @@
     "longitude": 105.57193756103516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lang Nam",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031709021",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Tien hau",
     "source": "OpenTripMap",
     "sourceId": "N5031709021",
@@ -1773,12 +1993,14 @@
     "longitude": 105.56812286376953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tien hau",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031704910",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Ong giao Hao",
     "source": "OpenTripMap",
     "sourceId": "N5031704910",
@@ -1789,12 +2011,14 @@
     "longitude": 105.5604019165039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong giao Hao",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031703390",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Cu dinh",
     "source": "OpenTripMap",
     "sourceId": "N5031703390",
@@ -1805,12 +2029,14 @@
     "longitude": 105.56128692626953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cu dinh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031704911",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Ong an",
     "source": "OpenTripMap",
     "sourceId": "N5031704911",
@@ -1821,12 +2047,14 @@
     "longitude": 105.5619125366211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong an",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031704913",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Xuan khanh",
     "source": "OpenTripMap",
     "sourceId": "N5031704913",
@@ -1837,13 +2065,15 @@
     "longitude": 105.55889129638672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan khanh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5057529521",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Quyền phễu nhà ngoài",
+    "city": "Phu Tho",
+    "name": "Quyen pheu nha ngoai",
     "source": "OpenTripMap",
     "sourceId": "N5057529521",
     "sourceUrl": "https://opentripmap.com/en/card/N5057529521",
@@ -1853,12 +2083,14 @@
     "longitude": 105.55693054199219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quyen pheu nha ngoai",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5063241321",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Ha trung",
     "source": "OpenTripMap",
     "sourceId": "N5063241321",
@@ -1869,13 +2101,15 @@
     "longitude": 105.55706024169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ha trung",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5063241322",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Quang Chiên",
+    "city": "Phu Tho",
+    "name": "Quang Chien",
     "source": "OpenTripMap",
     "sourceId": "N5063241322",
     "sourceUrl": "https://opentripmap.com/en/card/N5063241322",
@@ -1885,12 +2119,14 @@
     "longitude": 105.55714416503906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Chien",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5061600123",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Nam truong",
     "source": "OpenTripMap",
     "sourceId": "N5061600123",
@@ -1901,12 +2137,14 @@
     "longitude": 105.5573501586914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nam truong",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5061624121",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Thinh dung",
     "source": "OpenTripMap",
     "sourceId": "N5061624121",
@@ -1917,12 +2155,14 @@
     "longitude": 105.55753326416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thinh dung",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5063241421",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Thang lao",
     "source": "OpenTripMap",
     "sourceId": "N5063241421",
@@ -1933,12 +2173,14 @@
     "longitude": 105.5573501586914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thang lao",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5063239922",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Nhuom lac",
     "source": "OpenTripMap",
     "sourceId": "N5063239922",
@@ -1949,12 +2191,14 @@
     "longitude": 105.55754089355469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nhuom lac",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031704912",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Thom thinh",
     "source": "OpenTripMap",
     "sourceId": "N5031704912",
@@ -1965,12 +2209,14 @@
     "longitude": 105.56194305419922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thom thinh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031704914",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Xuan thoi",
     "source": "OpenTripMap",
     "sourceId": "N5031704914",
@@ -1981,12 +2227,14 @@
     "longitude": 105.55680084228516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan thoi",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5061600124",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hong thanh",
     "source": "OpenTripMap",
     "sourceId": "N5061600124",
@@ -1997,12 +2245,14 @@
     "longitude": 105.56501007080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hong thanh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5033650223",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Ha dung",
     "source": "OpenTripMap",
     "sourceId": "N5033650223",
@@ -2013,12 +2263,14 @@
     "longitude": 105.5707015991211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ha dung",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031704746",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Gam khanh",
     "source": "OpenTripMap",
     "sourceId": "N5031704746",
@@ -2029,12 +2281,14 @@
     "longitude": 105.57010650634766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gam khanh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031703389",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Thuyen lay",
     "source": "OpenTripMap",
     "sourceId": "N5031703389",
@@ -2045,12 +2299,14 @@
     "longitude": 105.53777313232422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thuyen lay",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031703388",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Muon phien",
     "source": "OpenTripMap",
     "sourceId": "N5031703388",
@@ -2061,12 +2317,14 @@
     "longitude": 105.53865814208984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Muon phien",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5031703387",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hai mau",
     "source": "OpenTripMap",
     "sourceId": "N5031703387",
@@ -2077,12 +2335,14 @@
     "longitude": 105.5387191772461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai mau",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5033650024",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Tuan thuy",
     "source": "OpenTripMap",
     "sourceId": "N5033650024",
@@ -2093,12 +2353,14 @@
     "longitude": 105.54346466064453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tuan thuy",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5061624122",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Linh nguyen",
     "source": "OpenTripMap",
     "sourceId": "N5061624122",
@@ -2109,12 +2371,14 @@
     "longitude": 105.55972290039062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh nguyen",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5061624321",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Cu mui",
     "source": "OpenTripMap",
     "sourceId": "N5061624321",
@@ -2125,13 +2389,15 @@
     "longitude": 105.56111907958984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cu mui",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W779903783",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đình làng Ái Vân",
+    "city": "Phu Tho",
+    "name": "Ai Van Communal House",
     "source": "OpenTripMap",
     "sourceId": "W779903783",
     "sourceUrl": "https://opentripmap.com/en/card/W779903783",
@@ -2141,13 +2407,15 @@
     "longitude": 105.68682861328125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ai Van Communal House",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5628801049",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa Hà",
+    "city": "Phu Tho",
+    "name": "Ha Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5628801049",
     "sourceUrl": "https://opentripmap.com/en/card/N5628801049",
@@ -2157,13 +2425,15 @@
     "longitude": 105.59869384765625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ha Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W779903817",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa Ngọc Bảo",
+    "city": "Phu Tho",
+    "name": "Ngoc Bao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W779903817",
     "sourceUrl": "https://opentripmap.com/en/card/W779903817",
@@ -2173,13 +2443,15 @@
     "longitude": 105.67716217041016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Bao Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W779903788",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Chùa An Lão",
+    "city": "Phu Tho",
+    "name": "An Lao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W779903788",
     "sourceUrl": "https://opentripmap.com/en/card/W779903788",
@@ -2189,12 +2461,14 @@
     "longitude": 105.6810073852539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Lao Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1417938297",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Ngoc Thanh",
     "source": "OpenTripMap",
     "sourceId": "N1417938297",
@@ -2205,13 +2479,15 @@
     "longitude": 105.74395751953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngoc Thanh",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N1758556119",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Đền Cô Bé",
+    "city": "Phu Tho",
+    "name": "Co Be Temple",
     "source": "OpenTripMap",
     "sourceId": "N1758556119",
     "sourceUrl": "https://opentripmap.com/en/card/N1758556119",
@@ -2221,12 +2497,14 @@
     "longitude": 105.60721588134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Be Temple",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N5704584127",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "1",
     "source": "OpenTripMap",
     "sourceId": "N5704584127",
@@ -2237,12 +2515,14 @@
     "longitude": 105.58362579345703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "1",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_Q1749057",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Tam Dao National Park",
     "source": "OpenTripMap",
     "sourceId": "Q1749057",
@@ -2253,12 +2533,14 @@
     "longitude": 105.55000305175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Dao National Park",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_N3459027856",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
+    "city": "Phu Tho",
     "name": "Hell Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3459027856",
@@ -2269,13 +2551,15 @@
     "longitude": 105.61344909667969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hell Pagoda",
+    "cityEn": "Phu Tho"
   },
   {
     "id": "OTM_VN_25_W596074179",
     "destinationId": "VN_25",
-    "city": "Phú Thọ",
-    "name": "Vườn quốc gia Tam Đảo",
+    "city": "Phu Tho",
+    "name": "Tam Dao National Park",
     "source": "OpenTripMap",
     "sourceId": "W596074179",
     "sourceUrl": "https://opentripmap.com/en/card/W596074179",
@@ -2285,6 +2569,8 @@
     "longitude": 105.60005950927734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Dao National Park",
+    "cityEn": "Phu Tho"
   }
 ]

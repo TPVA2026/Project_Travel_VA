@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_42_Q3143381",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Hương Sơn",
+    "city": "Ha Tinh",
+    "name": "Huong Son",
     "source": "OpenTripMap",
     "sourceId": "Q3143381",
     "sourceUrl": "https://opentripmap.com/en/card/Q3143381",
@@ -13,12 +13,14 @@
     "longitude": 105.32917022705078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huong Son",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_Q11697940",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Vu Quang National Park",
     "source": "OpenTripMap",
     "sourceId": "Q11697940",
@@ -29,13 +31,15 @@
     "longitude": 105.40799713134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vu Quang National Park",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5115399759",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Nhà thờ Xứ Kẻ Mui",
+    "city": "Ha Tinh",
+    "name": "Xu Ke Mui Church",
     "source": "OpenTripMap",
     "sourceId": "N5115399759",
     "sourceUrl": "https://opentripmap.com/en/card/N5115399759",
@@ -45,12 +49,14 @@
     "longitude": 105.42926025390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xu Ke Mui Church",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_Q7293667",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Rao Co",
     "source": "OpenTripMap",
     "sourceId": "Q7293667",
@@ -61,13 +67,15 @@
     "longitude": 105.58333587646484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rao Co",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_W478473546",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Di tích thành Sơn Phòng",
+    "city": "Ha Tinh",
+    "name": "Thanh Son Phong Historic Site",
     "source": "OpenTripMap",
     "sourceId": "W478473546",
     "sourceUrl": "https://opentripmap.com/en/card/W478473546",
@@ -77,12 +85,14 @@
     "longitude": 105.66419982910156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Son Phong Historic Site",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5342661928",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Ho Chi Minh Statue",
     "source": "OpenTripMap",
     "sourceId": "N5342661928",
@@ -93,12 +103,14 @@
     "longitude": 105.70088195800781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh Statue",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5414813721",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "N5414813721",
@@ -109,12 +121,14 @@
     "longitude": 105.70645141601562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Church",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5342661930",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Local Market",
     "source": "OpenTripMap",
     "sourceId": "N5342661930",
@@ -125,12 +139,14 @@
     "longitude": 105.70391845703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Local Market",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5414812522",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Cathedral",
     "source": "OpenTripMap",
     "sourceId": "N5414812522",
@@ -141,12 +157,14 @@
     "longitude": 105.71641540527344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cathedral",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5344833123",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "N5344833123",
@@ -157,13 +175,15 @@
     "longitude": 105.60245513916016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Church",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N9040900717",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "UBND xã Quang Thọ",
+    "city": "Ha Tinh",
+    "name": "Quang Tho Commune People's Committee Office",
     "source": "OpenTripMap",
     "sourceId": "N9040900717",
     "sourceUrl": "https://opentripmap.com/en/card/N9040900717",
@@ -173,12 +193,14 @@
     "longitude": 105.57505798339844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Tho Commune People's Committee Office",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N6240950585",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "2 war jets, military vehicles and statues",
     "source": "OpenTripMap",
     "sourceId": "N6240950585",
@@ -189,13 +211,15 @@
     "longitude": 105.73910522460938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "2 war jets, military vehicles and statues",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N4409284591",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Tháp Chuông Đồng Lộc",
+    "city": "Ha Tinh",
+    "name": "Chuong Dong Loc Tower",
     "source": "OpenTripMap",
     "sourceId": "N4409284591",
     "sourceUrl": "https://opentripmap.com/en/card/N4409284591",
@@ -205,13 +229,15 @@
     "longitude": 105.74024963378906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chuong Dong Loc Tower",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N4409318890",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Tượng đài Xô Viết Nghệ Tĩnh",
+    "city": "Ha Tinh",
+    "name": "Xo Viet Nghe Tinh Monument",
     "source": "OpenTripMap",
     "sourceId": "N4409318890",
     "sourceUrl": "https://opentripmap.com/en/card/N4409318890",
@@ -221,12 +247,14 @@
     "longitude": 105.77600860595703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xo Viet Nghe Tinh Monument",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N4795078123",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Patriotic monument",
     "source": "OpenTripMap",
     "sourceId": "N4795078123",
@@ -237,13 +265,15 @@
     "longitude": 105.77571868896484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Patriotic monument",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_W593645239",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Khu lưu niệm Bác Hồ",
+    "city": "Ha Tinh",
+    "name": "Khu luu niem Bac Ho",
     "source": "OpenTripMap",
     "sourceId": "W593645239",
     "sourceUrl": "https://opentripmap.com/en/card/W593645239",
@@ -253,13 +283,15 @@
     "longitude": 105.9040298461914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu luu niem Bac Ho",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5374643593",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Cảm Sơn",
+    "city": "Ha Tinh",
+    "name": "Cam Son",
     "source": "OpenTripMap",
     "sourceId": "N5374643593",
     "sourceUrl": "https://opentripmap.com/en/card/N5374643593",
@@ -269,13 +301,15 @@
     "longitude": 105.91519165039062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cam Son",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_W367547101",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Giáo xứ Tân Giang",
+    "city": "Ha Tinh",
+    "name": "Tan Giang Parish",
     "source": "OpenTripMap",
     "sourceId": "W367547101",
     "sourceUrl": "https://opentripmap.com/en/card/W367547101",
@@ -285,13 +319,15 @@
     "longitude": 105.90872192382812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Giang Parish",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_W556944514",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Tượng Đại liệt Sĩ",
+    "city": "Ha Tinh",
+    "name": "Dai liet Si Statue",
     "source": "OpenTripMap",
     "sourceId": "W556944514",
     "sourceUrl": "https://opentripmap.com/en/card/W556944514",
@@ -301,13 +337,15 @@
     "longitude": 105.89949798583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai liet Si Statue",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_W557053007",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Rạp 26-3",
+    "city": "Ha Tinh",
+    "name": "26-3 Cinema",
     "source": "OpenTripMap",
     "sourceId": "W557053007",
     "sourceUrl": "https://opentripmap.com/en/card/W557053007",
@@ -317,13 +355,15 @@
     "longitude": 105.90373992919922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "26-3 Cinema",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N4349285789",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Đồng Lộc Memorial Juntion",
+    "city": "Ha Tinh",
+    "name": "Dong Loc Memorial Juntion",
     "source": "OpenTripMap",
     "sourceId": "N4349285789",
     "sourceUrl": "https://opentripmap.com/en/card/N4349285789",
@@ -333,12 +373,14 @@
     "longitude": 105.73847961425781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Loc Memorial Juntion",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N4322571390",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "TT DVVL TN Ha Tinh",
     "source": "OpenTripMap",
     "sourceId": "N4322571390",
@@ -349,13 +391,15 @@
     "longitude": 105.88867950439453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TT DVVL TN Ha Tinh",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5372143970",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Đài tưởng niệm",
+    "city": "Ha Tinh",
+    "name": "Memorial",
     "source": "OpenTripMap",
     "sourceId": "N5372143970",
     "sourceUrl": "https://opentripmap.com/en/card/N5372143970",
@@ -365,12 +409,14 @@
     "longitude": 105.89962005615234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Memorial",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5342669823",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Arched Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5342669823",
@@ -381,12 +427,14 @@
     "longitude": 105.70052337646484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Arched Bridge",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5585389621",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Butterfly road",
     "source": "OpenTripMap",
     "sourceId": "N5585389621",
@@ -397,12 +445,14 @@
     "longitude": 105.73391723632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Butterfly road",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5344833124",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Three Men Statue",
     "source": "OpenTripMap",
     "sourceId": "N5344833124",
@@ -413,13 +463,15 @@
     "longitude": 105.50056457519531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Three Men Statue",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5373874858",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Đền Võ Miếu",
+    "city": "Ha Tinh",
+    "name": "Vo Mieu Temple",
     "source": "OpenTripMap",
     "sourceId": "N5373874858",
     "sourceUrl": "https://opentripmap.com/en/card/N5373874858",
@@ -429,13 +481,15 @@
     "longitude": 105.90858459472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vo Mieu Temple",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_Q10748432",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Chùa Hương Tích",
+    "city": "Ha Tinh",
+    "name": "Huong Tich Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748432",
     "sourceUrl": "https://opentripmap.com/en/card/Q10748432",
@@ -445,13 +499,15 @@
     "longitude": 105.78500366210938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huong Tich Pagoda",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N6339726290",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Giáo Xứ Đông Tràng",
+    "city": "Ha Tinh",
+    "name": "Dong Trang Parish",
     "source": "OpenTripMap",
     "sourceId": "N6339726290",
     "sourceUrl": "https://opentripmap.com/en/card/N6339726290",
@@ -461,13 +517,15 @@
     "longitude": 105.50122833251953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Trang Parish",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N8481581579",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Nhà Thờ Họ Nguyễn Văn - Mai Hồ - Đức Thọ - Hà Tĩnh",
+    "city": "Ha Tinh",
+    "name": "Nguyen Van - Mai Ho - Duc Tho - Ha Tinh Ancestral House",
     "source": "OpenTripMap",
     "sourceId": "N8481581579",
     "sourceUrl": "https://opentripmap.com/en/card/N8481581579",
@@ -477,12 +535,14 @@
     "longitude": 105.57624053955078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nguyen Van - Mai Ho - Duc Tho - Ha Tinh Ancestral House",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N5662165721",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "Tho Tuong Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5662165721",
@@ -493,13 +553,15 @@
     "longitude": 105.58920288085938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tho Tuong Bridge",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N4346781190",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Đền củi",
+    "city": "Ha Tinh",
+    "name": "Cui Temple",
     "source": "OpenTripMap",
     "sourceId": "N4346781190",
     "sourceUrl": "https://opentripmap.com/en/card/N4346781190",
@@ -509,13 +571,15 @@
     "longitude": 105.6973876953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cui Temple",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N7261144420",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Khu lưu niệm Đại Thi Hào Nguyễn Du",
+    "city": "Ha Tinh",
+    "name": "Khu luu niem Dai Thi Hao Nguyen Du",
     "source": "OpenTripMap",
     "sourceId": "N7261144420",
     "sourceUrl": "https://opentripmap.com/en/card/N7261144420",
@@ -525,13 +589,15 @@
     "longitude": 105.7667236328125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu luu niem Dai Thi Hao Nguyen Du",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_W887411366",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Hoành Sơn Church",
+    "city": "Ha Tinh",
+    "name": "Hoanh Son Church",
     "source": "OpenTripMap",
     "sourceId": "W887411366",
     "sourceUrl": "https://opentripmap.com/en/card/W887411366",
@@ -541,13 +607,15 @@
     "longitude": 106.47188568115234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoanh Son Church",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N4322626895",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Bãi biển đá nhảy Hà Tĩnh",
+    "city": "Ha Tinh",
+    "name": "Da nhay Ha Tinh Beach",
     "source": "OpenTripMap",
     "sourceId": "N4322626895",
     "sourceUrl": "https://opentripmap.com/en/card/N4322626895",
@@ -557,13 +625,15 @@
     "longitude": 106.47777557373047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Da nhay Ha Tinh Beach",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_W862438716",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Nhà của Quỳnh",
+    "city": "Ha Tinh",
+    "name": "Nha cua Quynh",
     "source": "OpenTripMap",
     "sourceId": "W862438716",
     "sourceUrl": "https://opentripmap.com/en/card/W862438716",
@@ -573,13 +643,15 @@
     "longitude": 106.32341003417969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha cua Quynh",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N4346788489",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Mẫu kỳ anh",
+    "city": "Ha Tinh",
+    "name": "Mau ky anh",
     "source": "OpenTripMap",
     "sourceId": "N4346788489",
     "sourceUrl": "https://opentripmap.com/en/card/N4346788489",
@@ -589,13 +661,15 @@
     "longitude": 106.3256607055664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mau ky anh",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_N4348556912",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
-    "name": "Mẫu kỳ anh",
+    "city": "Ha Tinh",
+    "name": "Mau ky anh",
     "source": "OpenTripMap",
     "sourceId": "N4348556912",
     "sourceUrl": "https://opentripmap.com/en/card/N4348556912",
@@ -605,12 +679,14 @@
     "longitude": 106.34687805175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mau ky anh",
+    "cityEn": "Ha Tinh"
   },
   {
     "id": "OTM_VN_42_W884236354",
     "destinationId": "VN_42",
-    "city": "Hà Tĩnh",
+    "city": "Ha Tinh",
     "name": "St. Joseph Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "W884236354",
@@ -621,6 +697,8 @@
     "longitude": 106.39374542236328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "St. Joseph Catholic Church",
+    "cityEn": "Ha Tinh"
   }
 ]

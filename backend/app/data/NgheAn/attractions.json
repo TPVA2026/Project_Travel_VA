@@ -2,7 +2,7 @@
   {
     "id": "OTM_VN_40_Q1766698",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Phu Xai Lai Leng",
     "source": "OpenTripMap",
     "sourceId": "Q1766698",
@@ -13,13 +13,15 @@
     "longitude": 104.1816635131836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Xai Lai Leng",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N7226611285",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Den Van Cua Rao",
+    "city": "Nghe An",
+    "name": "Van Cua Rao Temple",
     "source": "OpenTripMap",
     "sourceId": "N7226611285",
     "sourceUrl": "https://opentripmap.com/en/card/N7226611285",
@@ -29,12 +31,14 @@
     "longitude": 104.42729187011719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Cua Rao Temple",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_R7143215",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Pu Mat National Park",
     "source": "OpenTripMap",
     "sourceId": "R7143215",
@@ -45,12 +49,14 @@
     "longitude": 104.68168640136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pu Mat National Park",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_Q98325711",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Northern Vietnam lowland rain forests",
     "source": "OpenTripMap",
     "sourceId": "Q98325711",
@@ -61,12 +67,14 @@
     "longitude": 105.0,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Northern Vietnam lowland rain forests",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5220854523",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Gibbon listening point",
     "source": "OpenTripMap",
     "sourceId": "N5220854523",
@@ -77,12 +85,14 @@
     "longitude": 104.6251220703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gibbon listening point",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5220862022",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Khe Choang forest protection station",
     "source": "OpenTripMap",
     "sourceId": "N5220862022",
@@ -93,12 +103,14 @@
     "longitude": 104.68438720703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khe Choang forest protection station",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4946894621",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Kem Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4946894621",
@@ -109,13 +121,15 @@
     "longitude": 104.80017852783203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kem Waterfall",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N6217798086",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Trạm kiểm lâm Phà Lài",
+    "city": "Nghe An",
+    "name": "Tram kiem lam Pha Lai",
     "source": "OpenTripMap",
     "sourceId": "N6217798086",
     "sourceUrl": "https://opentripmap.com/en/card/N6217798086",
@@ -125,12 +139,14 @@
     "longitude": 104.9328384399414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tram kiem lam Pha Lai",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N560066160",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Phou Mate",
     "source": "OpenTripMap",
     "sourceId": "N560066160",
@@ -141,12 +157,14 @@
     "longitude": 104.51667022705078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phou Mate",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4946873923",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Kem Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4946873923",
@@ -157,12 +175,14 @@
     "longitude": 104.8001937866211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kem Waterfall",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_Q7988111",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Western Nghe An",
     "source": "OpenTripMap",
     "sourceId": "Q7988111",
@@ -173,12 +193,14 @@
     "longitude": 104.91999816894531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Western Nghe An",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N7222485386",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Tam Thai",
     "source": "OpenTripMap",
     "sourceId": "N7222485386",
@@ -189,13 +211,15 @@
     "longitude": 104.53146362304688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Thai",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N6399956387",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Khu DLST bản Quang Phúc",
+    "city": "Nghe An",
+    "name": "Khu DLST ban Quang Phuc",
     "source": "OpenTripMap",
     "sourceId": "N6399956387",
     "sourceUrl": "https://opentripmap.com/en/card/N6399956387",
@@ -205,12 +229,14 @@
     "longitude": 104.57990264892578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu DLST ban Quang Phuc",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5582993221",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Moc stream",
     "source": "OpenTripMap",
     "sourceId": "N5582993221",
@@ -221,13 +247,15 @@
     "longitude": 104.89041900634766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Moc stream",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4938567623",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Road to kem thác waterfall",
+    "city": "Nghe An",
+    "name": "Road to kem thac waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4938567623",
     "sourceUrl": "https://opentripmap.com/en/card/N4938567623",
@@ -237,13 +265,15 @@
     "longitude": 104.84701538085938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Road to kem thac waterfall",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N8891610610",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Vườn quốc gia Phù Mát",
+    "city": "Nghe An",
+    "name": "Phu Mat National Park",
     "source": "OpenTripMap",
     "sourceId": "N8891610610",
     "sourceUrl": "https://opentripmap.com/en/card/N8891610610",
@@ -253,13 +283,15 @@
     "longitude": 104.85773468017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Mat National Park",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5490168886",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Thác Sao Va",
+    "city": "Nghe An",
+    "name": "Sao Va Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5490168886",
     "sourceUrl": "https://opentripmap.com/en/card/N5490168886",
@@ -269,13 +301,15 @@
     "longitude": 104.9462661743164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sao Va Waterfall",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5490169135",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Mường Đán",
+    "city": "Nghe An",
+    "name": "Muong Dan",
     "source": "OpenTripMap",
     "sourceId": "N5490169135",
     "sourceUrl": "https://opentripmap.com/en/card/N5490169135",
@@ -285,13 +319,15 @@
     "longitude": 104.85453033447266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Muong Dan",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5154431221",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Giao xu Quan Lang",
+    "city": "Nghe An",
+    "name": "Lang District Parish",
     "source": "OpenTripMap",
     "sourceId": "N5154431221",
     "sourceUrl": "https://opentripmap.com/en/card/N5154431221",
@@ -301,13 +337,15 @@
     "longitude": 105.03238677978516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lang District Parish",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5235965924",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "giao xu quan lang",
+    "city": "Nghe An",
+    "name": "Lang District Parish",
     "source": "OpenTripMap",
     "sourceId": "N5235965924",
     "sourceUrl": "https://opentripmap.com/en/card/N5235965924",
@@ -317,12 +355,14 @@
     "longitude": 105.033935546875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lang District Parish",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5346495927",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5346495927",
@@ -333,12 +373,14 @@
     "longitude": 105.46735382080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lake Viewpoint",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5637886421",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Tea plantation",
     "source": "OpenTripMap",
     "sourceId": "N5637886421",
@@ -349,12 +391,14 @@
     "longitude": 105.28221893310547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tea plantation",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5346495929",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "War Monument and Statues",
     "source": "OpenTripMap",
     "sourceId": "N5346495929",
@@ -365,12 +409,14 @@
     "longitude": 105.41224670410156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "War Monument and Statues",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5346677123",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5346677123",
@@ -381,13 +427,15 @@
     "longitude": 105.42693328857422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lake Viewpoint",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N7639630785",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "QUÁN CƠM",
+    "city": "Nghe An",
+    "name": "QUAN COM",
     "source": "OpenTripMap",
     "sourceId": "N7639630785",
     "sourceUrl": "https://opentripmap.com/en/card/N7639630785",
@@ -397,12 +445,14 @@
     "longitude": 105.1636734008789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "QUAN COM",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5346677124",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "War Memorial - To Quoc Ghi Cong",
     "source": "OpenTripMap",
     "sourceId": "N5346677124",
@@ -413,12 +463,14 @@
     "longitude": 105.39686584472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "War Memorial - To Quoc Ghi Cong",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5346709922",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Temple or Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5346709922",
@@ -429,12 +481,14 @@
     "longitude": 105.4104232788086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Temple or Pagoda",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5346677125",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5346677125",
@@ -445,12 +499,14 @@
     "longitude": 105.44292449951172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lake Viewpoint",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N6267041087",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N6267041087",
@@ -461,13 +517,15 @@
     "longitude": 105.44489288330078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lake Viewpoint",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N8616860118",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Nhà chồng Nhài",
+    "city": "Nghe An",
+    "name": "Nha chong Nhai",
     "source": "OpenTripMap",
     "sourceId": "N8616860118",
     "sourceUrl": "https://opentripmap.com/en/card/N8616860118",
@@ -477,13 +535,15 @@
     "longitude": 105.41061401367188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha chong Nhai",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_Q6409093",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Kim Liên museum",
+    "city": "Nghe An",
+    "name": "Kim Lien museum",
     "source": "OpenTripMap",
     "sourceId": "Q6409093",
     "sourceUrl": "https://opentripmap.com/en/card/Q6409093",
@@ -493,12 +553,14 @@
     "longitude": 105.55443572998047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Lien museum",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344826822",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Large Graveyard",
     "source": "OpenTripMap",
     "sourceId": "N5344826822",
@@ -509,13 +571,15 @@
     "longitude": 105.59217071533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Large Graveyard",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4940164522",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "quê nội bác",
+    "city": "Nghe An",
+    "name": "que noi bac",
     "source": "OpenTripMap",
     "sourceId": "N4940164522",
     "sourceUrl": "https://opentripmap.com/en/card/N4940164522",
@@ -525,13 +589,15 @@
     "longitude": 105.55474853515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "que noi bac",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4681189989",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "NHA THO LUONG TOC DAI TON",
+    "city": "Nghe An",
+    "name": "LUONG TOC DAI TON Church",
     "source": "OpenTripMap",
     "sourceId": "N4681189989",
     "sourceUrl": "https://opentripmap.com/en/card/N4681189989",
@@ -541,13 +607,15 @@
     "longitude": 105.62360382080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "LUONG TOC DAI TON Church",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_W446778605",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Đền Thánh Độc Lôi Sơn",
+    "city": "Nghe An",
+    "name": "Thanh Doc Loi Son Temple",
     "source": "OpenTripMap",
     "sourceId": "W446778605",
     "sourceUrl": "https://opentripmap.com/en/card/W446778605",
@@ -557,12 +625,14 @@
     "longitude": 105.5916976928711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Doc Loi Son Temple",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5328620421",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Old Citadel Wall",
     "source": "OpenTripMap",
     "sourceId": "N5328620421",
@@ -573,12 +643,14 @@
     "longitude": 105.66576385498047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Citadel Wall",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5328620321",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Old Citadel Wall",
     "source": "OpenTripMap",
     "sourceId": "N5328620321",
@@ -589,13 +661,15 @@
     "longitude": 105.66831970214844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Citadel Wall",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4563618489",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Rạp 12-9 Cinema",
+    "city": "Nghe An",
+    "name": "12-9 Cinema Cinema",
     "source": "OpenTripMap",
     "sourceId": "N4563618489",
     "sourceUrl": "https://opentripmap.com/en/card/N4563618489",
@@ -605,12 +679,14 @@
     "longitude": 105.67457580566406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "12-9 Cinema Cinema",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833034",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Independence and Freedom Monument",
     "source": "OpenTripMap",
     "sourceId": "N5344833034",
@@ -621,13 +697,15 @@
     "longitude": 105.6690444946289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Independence and Freedom Monument",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N6322104886",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Đền Ông Hoàng Mười - Lăng mộ",
+    "city": "Nghe An",
+    "name": "Ong Hoang Muoi - Lang mo Temple",
     "source": "OpenTripMap",
     "sourceId": "N6322104886",
     "sourceUrl": "https://opentripmap.com/en/card/N6322104886",
@@ -637,13 +715,15 @@
     "longitude": 105.6916275024414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Hoang Muoi - Lang mo Temple",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4346788589",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Đền Ông Hoàng Mười",
+    "city": "Nghe An",
+    "name": "Ong Hoang Muoi Temple",
     "source": "OpenTripMap",
     "sourceId": "N4346788589",
     "sourceUrl": "https://opentripmap.com/en/card/N4346788589",
@@ -653,12 +733,14 @@
     "longitude": 105.6976547241211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Hoang Muoi Temple",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4628808389",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Ho Chi Minh",
     "source": "OpenTripMap",
     "sourceId": "N4628808389",
@@ -669,13 +751,15 @@
     "longitude": 105.68990325927734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Chi Minh",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N7321528873",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Nhà thờ công giáo",
+    "city": "Nghe An",
+    "name": "Cong giao Church",
     "source": "OpenTripMap",
     "sourceId": "N7321528873",
     "sourceUrl": "https://opentripmap.com/en/card/N7321528873",
@@ -685,12 +769,14 @@
     "longitude": 105.65824890136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cong giao Church",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833027",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Fountain",
     "source": "OpenTripMap",
     "sourceId": "N5344833027",
@@ -701,12 +787,14 @@
     "longitude": 105.67466735839844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fountain",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833026",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Local Market",
     "source": "OpenTripMap",
     "sourceId": "N5344833026",
@@ -717,13 +805,15 @@
     "longitude": 105.67477416992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Local Market",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4857236634",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Diễn lộc Docial",
+    "city": "Nghe An",
+    "name": "Dien loc Docial",
     "source": "OpenTripMap",
     "sourceId": "N4857236634",
     "sourceUrl": "https://opentripmap.com/en/card/N4857236634",
@@ -733,12 +823,14 @@
     "longitude": 105.59935760498047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dien loc Docial",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N7083837986",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7083837986",
@@ -749,12 +841,14 @@
     "longitude": 105.60507202148438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pagoda",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4303625189",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "beach",
     "source": "OpenTripMap",
     "sourceId": "N4303625189",
@@ -765,12 +859,14 @@
     "longitude": 105.65291595458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "beach",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833035",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Museum of Ethnology",
     "source": "OpenTripMap",
     "sourceId": "N5344833035",
@@ -781,12 +877,14 @@
     "longitude": 105.66938018798828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Museum of Ethnology",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5052423221",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Hometown",
     "source": "OpenTripMap",
     "sourceId": "N5052423221",
@@ -797,13 +895,15 @@
     "longitude": 105.66085815429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hometown",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_W450192459",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Cổng Tả Môn",
+    "city": "Nghe An",
+    "name": "Ta Mon Gate",
     "source": "OpenTripMap",
     "sourceId": "W450192459",
     "sourceUrl": "https://opentripmap.com/en/card/W450192459",
@@ -813,13 +913,15 @@
     "longitude": 105.671630859375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta Mon Gate",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5451558823",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Khu tổ hợp vui chơi",
+    "city": "Nghe An",
+    "name": "Khu to hop vui choi",
     "source": "OpenTripMap",
     "sourceId": "N5451558823",
     "sourceUrl": "https://opentripmap.com/en/card/N5451558823",
@@ -829,12 +931,14 @@
     "longitude": 105.67683410644531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu to hop vui choi",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4564569790",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Lotte Cinema",
     "source": "OpenTripMap",
     "sourceId": "N4564569790",
@@ -845,13 +949,15 @@
     "longitude": 105.66578674316406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lotte Cinema",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4510559589",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Làng Đô Yên",
+    "city": "Nghe An",
+    "name": "Do Yen Village",
     "source": "OpenTripMap",
     "sourceId": "N4510559589",
     "sourceUrl": "https://opentripmap.com/en/card/N4510559589",
@@ -861,12 +967,14 @@
     "longitude": 105.64891815185547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Do Yen Village",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4731719622",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Truong Thi Benthuy 1930-1931",
     "source": "OpenTripMap",
     "sourceId": "N4731719622",
@@ -877,12 +985,14 @@
     "longitude": 105.7041015625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truong Thi Benthuy 1930-1931",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344826726",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Old Citadel Wall Archway Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5344826726",
@@ -893,12 +1003,14 @@
     "longitude": 105.67161560058594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Citadel Wall Archway Entrance",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833032",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Old Citadel Wall Archway Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5344833032",
@@ -909,12 +1021,14 @@
     "longitude": 105.6693115234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Citadel Wall Archway Entrance",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5328620322",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Old Citadel Wall",
     "source": "OpenTripMap",
     "sourceId": "N5328620322",
@@ -925,12 +1039,14 @@
     "longitude": 105.6700668334961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Citadel Wall",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5328620323",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Old Citadel Wall",
     "source": "OpenTripMap",
     "sourceId": "N5328620323",
@@ -941,12 +1057,14 @@
     "longitude": 105.67235565185547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Citadel Wall",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833033",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Old Citadel Wall Archway Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5344833033",
@@ -957,12 +1075,14 @@
     "longitude": 105.66699981689453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Citadel Wall Archway Entrance",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5328620221",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Old Citadel Wall",
     "source": "OpenTripMap",
     "sourceId": "N5328620221",
@@ -973,12 +1093,14 @@
     "longitude": 105.66963958740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Old Citadel Wall",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833031",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Statue",
     "source": "OpenTripMap",
     "sourceId": "N5344833031",
@@ -989,12 +1111,14 @@
     "longitude": 105.6745834350586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Statue",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833129",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Gold Bull Statue",
     "source": "OpenTripMap",
     "sourceId": "N5344833129",
@@ -1005,12 +1129,14 @@
     "longitude": 105.67435455322266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gold Bull Statue",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833130",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Pagoda or Temple",
     "source": "OpenTripMap",
     "sourceId": "N5344833130",
@@ -1021,12 +1147,14 @@
     "longitude": 105.67481231689453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pagoda or Temple",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344826725",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Very Poor Neighborhood",
     "source": "OpenTripMap",
     "sourceId": "N5344826725",
@@ -1037,12 +1165,14 @@
     "longitude": 105.6749496459961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Very Poor Neighborhood",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5344833126",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "Noi Quy Bao Ve Bridge - Trains and Motorbikes ONLY",
     "source": "OpenTripMap",
     "sourceId": "N5344833126",
@@ -1053,13 +1183,15 @@
     "longitude": 105.61445617675781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Noi Quy Bao Ve Bridge - Trains and Motorbikes ONLY",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_W241936050",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Khu lăng mộ Bà Hoàng Thị Loan",
+    "city": "Nghe An",
+    "name": "Khu lang mo Ba Hoang Thi Loan",
     "source": "OpenTripMap",
     "sourceId": "W241936050",
     "sourceUrl": "https://opentripmap.com/en/card/W241936050",
@@ -1069,13 +1201,15 @@
     "longitude": 105.58430480957031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu lang mo Ba Hoang Thi Loan",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N8196433986",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Giáo họ Tân Lộc",
+    "city": "Nghe An",
+    "name": "Tan Loc Catholic Community",
     "source": "OpenTripMap",
     "sourceId": "N8196433986",
     "sourceUrl": "https://opentripmap.com/en/card/N8196433986",
@@ -1085,13 +1219,15 @@
     "longitude": 105.70172882080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Loc Catholic Community",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N8196434835",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Giáo họ Tân Thủy",
+    "city": "Nghe An",
+    "name": "Tan Thuy Catholic Community",
     "source": "OpenTripMap",
     "sourceId": "N8196434835",
     "sourceUrl": "https://opentripmap.com/en/card/N8196434835",
@@ -1101,13 +1237,15 @@
     "longitude": 105.70457458496094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Thuy Catholic Community",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N8196409697",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Giáo họ Xuân Lộc",
+    "city": "Nghe An",
+    "name": "Xuan Loc Catholic Community",
     "source": "OpenTripMap",
     "sourceId": "N8196409697",
     "sourceUrl": "https://opentripmap.com/en/card/N8196409697",
@@ -1117,13 +1255,15 @@
     "longitude": 105.70549774169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan Loc Catholic Community",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N8196418969",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Trường Giáo lý Lộc Thủy",
+    "city": "Nghe An",
+    "name": "Truong Giao ly Loc Thuy",
     "source": "OpenTripMap",
     "sourceId": "N8196418969",
     "sourceUrl": "https://opentripmap.com/en/card/N8196418969",
@@ -1133,13 +1273,15 @@
     "longitude": 105.7101821899414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truong Giao ly Loc Thuy",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N4349411090",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Đền cờn",
+    "city": "Nghe An",
+    "name": "Con Temple",
     "source": "OpenTripMap",
     "sourceId": "N4349411090",
     "sourceUrl": "https://opentripmap.com/en/card/N4349411090",
@@ -1149,13 +1291,15 @@
     "longitude": 105.73690795898438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Con Temple",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N8196389565",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Giáo xứ Lộc Thủy",
+    "city": "Nghe An",
+    "name": "Loc Thuy Parish",
     "source": "OpenTripMap",
     "sourceId": "N8196389565",
     "sourceUrl": "https://opentripmap.com/en/card/N8196389565",
@@ -1165,13 +1309,15 @@
     "longitude": 105.71188354492188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Loc Thuy Parish",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N8196391611",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Giáo họ Thanh Lộc",
+    "city": "Nghe An",
+    "name": "Thanh Loc Catholic Community",
     "source": "OpenTripMap",
     "sourceId": "N8196391611",
     "sourceUrl": "https://opentripmap.com/en/card/N8196391611",
@@ -1181,12 +1327,14 @@
     "longitude": 105.71465301513672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Loc Catholic Community",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_N5281622722",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
+    "city": "Nghe An",
     "name": "tt yen thanh",
     "source": "OpenTripMap",
     "sourceId": "N5281622722",
@@ -1197,13 +1345,15 @@
     "longitude": 105.53378295898438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "tt yen thanh",
+    "cityEn": "Nghe An"
   },
   {
     "id": "OTM_VN_40_W891375250",
     "destinationId": "VN_40",
-    "city": "Nghệ An",
-    "name": "Ao cá",
+    "city": "Nghe An",
+    "name": "Ao ca",
     "source": "OpenTripMap",
     "sourceId": "W891375250",
     "sourceUrl": "https://opentripmap.com/en/card/W891375250",
@@ -1213,6 +1363,8 @@
     "longitude": 105.67875671386719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ao ca",
+    "cityEn": "Nghe An"
   }
 ]

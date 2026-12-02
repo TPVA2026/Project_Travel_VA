@@ -669,7 +669,8 @@
     "cityEn": "Hue",
     "nameEn": "Lumiere Boutique Vy Da",
     "descriptionEn": "The rooms pictured feature wooden floors and furniture with orange headboard accents or tall arches. The dining area has wooden tables, a bar and windows looking onto greenery.",
-    "addressEn": "98 Pham Van Dong, Vy Da, Hue"
+    "addressEn": "98 Pham Van Dong, Vy Da, Hue",
+    "sourceAlignmentNote": "The property name and type come from the label of the supplied URL. Page details and similarly named Codo properties have not been matched."
   },
   {
     "id": "ACCOM_H_04",
@@ -1163,7 +1164,8 @@
     "cityEn": "Hue",
     "nameEn": "Sankofa Village Hill Resort & Spa",
     "descriptionEn": "The outdoor pool is framed by palms and loungers. The room uses wood across its floor, walls and ceiling, and a green path follows the river.",
-    "addressEn": "08 Ngoc Ho, Kim Long Ward, Hue"
+    "addressEn": "08 Ngoc Ho, Kim Long Ward, Hue",
+    "sourceAlignmentNote": "Supplementary information is from Traveloka's Deluxe Villa listing. Confirm that Agoda property h49389055 refers to the same property before booking."
   },
   {
     "id": "ACCOM_H_07",

@@ -951,7 +951,7 @@
       },
       {
         "url": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Bun-Giam-Nuoc-chan-cau-Gia-Hoi.html/pid/3957/cid/383",
-        "publisher": "Khám Phá Huế",
+        "publisher": "Explore Hue",
         "providedVia": "backend/app/data/link.txt",
         "accessedOn": "2026-11-11",
         "verificationStatus": "partial",
@@ -2368,7 +2368,7 @@
     "sources": [
       {
         "url": "https://hues.vn/dia-diem/tiem-banh-mi-truong-tien-o-tho/",
-        "publisher": "HueS — Huế trong tầm tay",
+        "publisher": "HueS — Hue at Your Fingertips",
         "accessedOn": "2026-11-11",
         "fields": [
           "address",
@@ -2743,7 +2743,7 @@
     "sources": [
       {
         "url": "https://news.huengaynay.vn/travel/the-best-food-in-vietnam-60385.html",
-        "publisher": "Báo Huế ngày nay",
+        "publisher": "Hue Today Newspaper",
         "accessedOn": "2026-11-11",
         "fields": [
           "address"
@@ -2763,7 +2763,7 @@
       },
       {
         "url": "https://huetripo.hue.gov.vn/co-so-an-uong/quan-an/vit-thuan-897020",
-        "publisher": "Huế TRIPO",
+        "publisher": "Hue TRIPO",
         "providedVia": "backend/app/data/link.txt",
         "lastCheckedOn": "2026-11-11",
         "verificationStatus": "unverified",
@@ -2773,7 +2773,7 @@
       },
       {
         "url": "https://thanhphohue.net/dia-diem-hue/chao-vit-thuan",
-        "publisher": "Thành Phố Huế NET",
+        "publisher": "Hue City NET",
         "providedVia": "backend/app/data/link.txt",
         "publishedOn": "2024-09-29",
         "accessedOn": "2026-11-11",
@@ -3105,7 +3105,7 @@
     "sources": [
       {
         "url": "https://hue-ictc.husc.edu.vn/baiviet.php?id=5",
-        "publisher": "Hue-ICT Challenge 2026 — Trường Đại học Khoa học, Đại học Huế",
+        "publisher": "Hue-ICT Challenge 2026 — University of Sciences, Hue University",
         "accessedOn": "2026-11-11",
         "fields": [
           "address"
@@ -3125,7 +3125,7 @@
       },
       {
         "url": "https://huetripo.hue.gov.vn/co-so-an-uong/quan-an/che-cam-742890",
-        "publisher": "Huế TRIPO",
+        "publisher": "Hue TRIPO",
         "providedVia": "backend/app/data/link.txt",
         "lastCheckedOn": "2026-11-11",
         "verificationStatus": "unverified",
@@ -3472,7 +3472,7 @@
     "sources": [
       {
         "url": "https://thanhphohue.net/dia-diem-hue/banh-canh-nam-pho-chi-thuy",
-        "publisher": "Thành Phố Huế NET",
+        "publisher": "Hue City NET",
         "accessedOn": "2026-11-11",
         "fields": [
           "address"
