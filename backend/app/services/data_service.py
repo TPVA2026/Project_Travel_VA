@@ -8,6 +8,7 @@ conversion is exact. Ambiguous ranges stay ``None``.
 from copy import deepcopy
 from pathlib import Path
 import json
+import os
 import re
 import unicodedata
 
@@ -15,7 +16,13 @@ from app.services.destination_resolution import request_destination, resolve_des
 from app.schemas.transport_reference import TransportReference
 
 
-DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+_configured_data_dir = os.getenv("TRAVEL_DATA_DIR")
+DATA_DIR = (Path(_configured_data_dir).expanduser().resolve() if _configured_data_dir
+            else Path(__file__).resolve().parents[1] / "data")
+ATTRACTION_FILES = tuple(
+    f"attractions/{category}.json"
+    for category in ("sightseeing", "culture", "nature", "relaxation")
+)
 
 
 def _load(name: str):
@@ -200,8 +207,13 @@ def _load_destination_collections(destinations: list[dict]) -> dict:
             raise ValueError("Invalid or duplicate destination folder/ID")
         folders.add(folder.casefold())
         destination_ids.add(destination_id)
-        for key, filename in (("attractions", "attractions.json"),
-                              ("dining", "restaurants.json"), ("hotels", "accomodation.json")):
+        attraction_files = (
+            ATTRACTION_FILES if (DATA_DIR / folder / "attractions").is_dir()
+            else ("attractions.json",)
+        )
+        files = [("attractions", filename) for filename in attraction_files]
+        files.extend([("dining", "restaurants.json"), ("hotels", "accomodation.json")])
+        for key, filename in files:
             rows = _load(f"{folder}/{filename}")
             if not isinstance(rows, list):
                 raise ValueError(f"Invalid collection: {folder}/{filename}")
@@ -216,7 +228,7 @@ def _load_destination_collections(destinations: list[dict]) -> dict:
         if not isinstance(transport, list):
             raise ValueError(f"Invalid transport collection: {folder}")
         for raw in transport:
-            record = TransportReference.model_validate(raw).model_dump(by_alias=True)
+            record = TransportReference.model_validate(raw).model_dump(by_alias=True, exclude_unset=True)
             if record["destinationId"] != destination_id or record["id"] in place_ids:
                 raise ValueError(f"Invalid or misplaced transport record: {folder}")
             place_ids.add(record["id"])

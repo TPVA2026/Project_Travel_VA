@@ -1,5 +1,3 @@
-import { getPlaceCatalog } from './api.js'
-
 const SIGHTSEEING_TYPES = new Set(['sightseeing', 'attraction'])
 const DINING_TYPES = new Set(['dining', 'meal'])
 
@@ -69,7 +67,7 @@ function sameDestination(plan, place) {
   return String(place.destinationId) === String(destination)
 }
 
-export function getValidAlternatives(plan, dayNumber, activityId, catalog = getPlaceCatalog()) {
+export function getValidAlternatives(plan, dayNumber, activityId, catalog = []) {
   const day = findDay(plan, dayNumber)
   const activity = day ? findActivity(day, activityId) : null
   if (!activity) return []
@@ -125,7 +123,7 @@ export function applyStopChange(plan, dayNumber, activityId, alternative) {
     previousPlaceId: activity.placeId,
     cost: price ?? null,
     estimatedCostVnd: price ?? null,
-    costStatus: price != null ? 'KNOWN' : alternative.costStatus || 'NO_DATA',
+    costStatus: price != null ? alternative.costStatus || 'KNOWN' : 'NO_DATA',
     reason: `Changed by you to ${alternative.name || 'another place'}.`,
   }
 

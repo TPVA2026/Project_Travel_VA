@@ -11,10 +11,7 @@ function priceLabel(place) {
 }
 
 function costStatusClass(place) {
-  const status =
-    place?.priceVnd != null
-      ? 'known'
-      : String(place?.costStatus || 'NO_DATA').toLowerCase().replace('_', '-')
+  const status = String(place?.costStatus || 'NO_DATA').toLowerCase().replace('_', '-')
   return `cost-status--${status}`
 }
 
@@ -29,6 +26,7 @@ export default function StopAlternativesDialog({
   activity,
   currentName,
   alternatives = [],
+  loading = false,
   status = 'idle',
   error = '',
   onConfirm,
@@ -108,12 +106,14 @@ export default function StopAlternativesDialog({
           )}
         </div>
 
-        {alternatives.length === 0 ? (
+        {loading ? (
+          <p className="stop-dialog-empty" role="status">Loading places…</p>
+        ) : alternatives.length === 0 && !error ? (
           <p className="stop-dialog-empty">
             <Icon name="info" size={16} />
             No valid alternatives are open at this time. Your itinerary stays the same.
           </p>
-        ) : (
+        ) : alternatives.length > 0 && (
           <fieldset className="stop-options">
             <legend className="stop-options-legend">
               Valid alternatives for this time slot

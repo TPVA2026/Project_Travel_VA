@@ -13,7 +13,10 @@
     "longitude": 107.48411560058594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dinh",
+    "intro": "OpenTripMap lists Dinh as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N6308020164",
@@ -29,7 +32,10 @@
     "longitude": 107.42855834960938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Forest Floor Lodge Restaurant Terrace",
+    "intro": "OpenTripMap lists Forest Floor Lodge Restaurant Terrace as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5798125656",
@@ -45,7 +51,10 @@
     "longitude": 107.42911529541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ben Cu Rapids",
+    "intro": "Ben Cu Rapids is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5365987123",
@@ -61,7 +70,10 @@
     "longitude": 107.43315124511719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dao Tien Endangered Primate Species Centre",
+    "intro": "Dao Tien Endangered Primate Species Centre is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5362986721",
@@ -77,7 +89,10 @@
     "longitude": 107.43122863769531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Botanical Garden, Trail 3 start",
+    "intro": "Botanical Garden, Trail 3 start is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6344700974",
@@ -93,7 +108,10 @@
     "longitude": 107.48443603515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Khanh Van Pagoda",
+    "intro": "OpenTripMap lists Khanh Van Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N5853857789",
@@ -109,7 +127,10 @@
     "longitude": 107.31793975830078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "phuoc cat Pagoda",
+    "intro": "OpenTripMap lists phuoc cat Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4459153112",
@@ -125,7 +146,10 @@
     "longitude": 107.42012786865234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha chu Phong",
+    "intro": "OpenTripMap lists Nha chu Phong as a place of worship."
   },
   {
     "id": "OTM_VN_68_W448949323",
@@ -141,7 +165,10 @@
     "longitude": 107.4063491821289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia trang Dak Ru",
+    "intro": "OpenTripMap lists Nghia trang Dak Ru as a cemetery."
   },
   {
     "id": "OTM_VN_68_N4459153114",
@@ -157,7 +184,10 @@
     "longitude": 107.42012023925781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha ong Nho",
+    "intro": "OpenTripMap lists Nha ong Nho as a place of worship."
   },
   {
     "id": "OTM_VN_68_N5853872489",
@@ -173,7 +203,10 @@
     "longitude": 107.31227111816406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "nga 4 phuoc cat 1",
+    "intro": "OpenTripMap lists nga 4 phuoc cat 1 as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4934699935",
@@ -189,7 +222,10 @@
     "longitude": 107.48130798339844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha Tho Dateh",
+    "intro": "OpenTripMap lists Nha Tho Dateh as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4459153113",
@@ -205,7 +241,10 @@
     "longitude": 107.4203109741211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha ong Man",
+    "intro": "OpenTripMap lists Nha ong Man as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N765600499",
@@ -221,7 +260,10 @@
     "longitude": 107.99154663085938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ke Ga Lighthouse",
+    "intro": "OpenTripMap lists Ke Ga Lighthouse as a viewpoint."
   },
   {
     "id": "OTM_VN_68_Q2463567",
@@ -237,7 +279,10 @@
     "longitude": 107.88333129882812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ta Cu Mount",
+    "intro": "OpenTripMap lists Ta Cu Mount as a mountain peak."
   },
   {
     "id": "OTM_VN_68_Q10748598",
@@ -253,7 +298,10 @@
     "longitude": 107.88277435302734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ta Cu Pagoda",
+    "intro": "OpenTripMap lists Ta Cu Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W666647424",
@@ -269,7 +317,10 @@
     "longitude": 107.63252258300781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia trang Giao xu Cu Mi",
+    "intro": "OpenTripMap lists Nghia trang Giao xu Cu Mi as a cemetery."
   },
   {
     "id": "OTM_VN_68_W666615498",
@@ -285,7 +336,10 @@
     "longitude": 107.58604431152344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Giuse",
+    "intro": "OpenTripMap lists Giao xu Giuse as a place of worship."
   },
   {
     "id": "OTM_VN_68_N7947339485",
@@ -301,7 +355,10 @@
     "longitude": 107.72982025146484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Sand Dunes",
+    "intro": "OpenTripMap lists Sand Dunes as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4379938790",
@@ -317,7 +374,10 @@
     "longitude": 107.7752685546875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "lagi Market",
+    "intro": "OpenTripMap lists lagi Market as a cultural site."
   },
   {
     "id": "OTM_VN_68_N2403004219",
@@ -333,7 +393,10 @@
     "longitude": 107.7552719116211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phap Hoi Pagoda",
+    "intro": "OpenTripMap lists Phap Hoi Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W688412245",
@@ -349,7 +412,10 @@
     "longitude": 107.71205139160156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia trang Giao xu Tan Chau",
+    "intro": "OpenTripMap lists Nghia trang Giao xu Tan Chau as a cemetery."
   },
   {
     "id": "OTM_VN_68_W688156963",
@@ -365,7 +431,10 @@
     "longitude": 107.65492248535156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phuc Am 1 Evangelical Church",
+    "intro": "OpenTripMap lists Phuc Am 1 Evangelical Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N2128041030",
@@ -381,7 +450,10 @@
     "longitude": 107.8942642211914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ta ku mountain park",
+    "intro": "OpenTripMap lists Ta ku mountain park as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4172519489",
@@ -397,7 +469,10 @@
     "longitude": 107.87031555175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ta Cu Moutain",
+    "intro": "Ta Cu Moutain is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N491586867",
@@ -413,7 +488,10 @@
     "longitude": 107.89501953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Biggest Buddha Vietnam",
+    "intro": "Biggest Buddha Vietnam is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4661290789",
@@ -429,7 +507,10 @@
     "longitude": 107.98561096191406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Banh xeo banh canh 20 k",
+    "intro": "OpenTripMap lists Banh xeo banh canh 20 k as a museum."
   },
   {
     "id": "OTM_VN_68_N4894680023",
@@ -445,7 +526,10 @@
     "longitude": 107.98562622070312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Duong ra Ke Ga",
+    "intro": "OpenTripMap lists Duong ra Ke Ga as a cultural site."
   },
   {
     "id": "OTM_VN_68_N6145233586",
@@ -461,7 +545,10 @@
     "longitude": 107.99016571044922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Turt to Lighttower",
+    "intro": "Turt to Lighttower is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4661082495",
@@ -477,7 +564,10 @@
     "longitude": 107.76329040527344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Banh can",
+    "intro": "OpenTripMap lists Banh can as a museum."
   },
   {
     "id": "OTM_VN_68_W666615492",
@@ -493,7 +583,10 @@
     "longitude": 107.57609558105469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thang Hai Communal House",
+    "intro": "OpenTripMap lists Thang Hai Communal House as a place of worship."
   },
   {
     "id": "OTM_VN_68_W666647454",
@@ -509,7 +602,10 @@
     "longitude": 107.6377944946289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Man Coi",
+    "intro": "OpenTripMap lists Giao xu Man Coi as a place of worship."
   },
   {
     "id": "OTM_VN_68_W666647433",
@@ -525,7 +621,10 @@
     "longitude": 107.6287841796875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Thanh Anton",
+    "intro": "OpenTripMap lists Giao xu Thanh Anton as a place of worship."
   },
   {
     "id": "OTM_VN_68_W688412252",
@@ -541,7 +640,10 @@
     "longitude": 107.71815490722656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tan Chau Catholic Church",
+    "intro": "OpenTripMap lists Tan Chau Catholic Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_W688412271",
@@ -557,7 +659,10 @@
     "longitude": 107.72318267822266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hoi thanh Lien huu Co doc - Chi hoi Tan Nghia",
+    "intro": "OpenTripMap lists Hoi thanh Lien huu Co doc - Chi hoi Tan Nghia as a place of worship."
   },
   {
     "id": "OTM_VN_68_W688412270",
@@ -573,7 +678,10 @@
     "longitude": 107.72334289550781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tan Nghia Evangelical Church",
+    "intro": "OpenTripMap lists Tan Nghia Evangelical Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6452075465",
@@ -589,7 +697,10 @@
     "longitude": 107.63672637939453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hoi thanh Tin lanh Tan Minh",
+    "intro": "OpenTripMap lists Hoi thanh Tin lanh Tan Minh as a place of worship."
   },
   {
     "id": "OTM_VN_68_W688156950",
@@ -605,7 +716,10 @@
     "longitude": 107.66400909423828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phuc Am 2 Evangelical Church",
+    "intro": "OpenTripMap lists Phuc Am 2 Evangelical Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_W321991600",
@@ -621,7 +735,10 @@
     "longitude": 107.77399444580078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Vinh Tan",
+    "intro": "OpenTripMap lists Giao xu Vinh Tan as a place of worship."
   },
   {
     "id": "OTM_VN_68_W688382470",
@@ -637,7 +754,10 @@
     "longitude": 107.72173309326172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Martyrs Memorial",
+    "intro": "OpenTripMap lists Martyrs Memorial as a historic building."
   },
   {
     "id": "OTM_VN_68_N6961182025",
@@ -653,7 +773,10 @@
     "longitude": 107.5362777709961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ta Loc Mountain",
+    "intro": "OpenTripMap lists Ta Loc Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_68_N4790035231",
@@ -669,7 +792,10 @@
     "longitude": 107.50526428222656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "May Tao Mountain",
+    "intro": "OpenTripMap lists May Tao Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_68_W215416207",
@@ -685,7 +811,10 @@
     "longitude": 107.94957733154297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hon Lan Villas",
+    "intro": "OpenTripMap lists Hon Lan Villas as a beach."
   },
   {
     "id": "OTM_VN_68_N4817287024",
@@ -701,7 +830,10 @@
     "longitude": 107.98625183105469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tram xang Petrolimex",
+    "intro": "OpenTripMap lists Tram xang Petrolimex as a museum."
   },
   {
     "id": "OTM_VN_68_N4894698121",
@@ -717,7 +849,10 @@
     "longitude": 107.84159088134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lagi Town Poplar Hill Beach",
+    "intro": "OpenTripMap lists Lagi Town Poplar Hill Beach as a cultural site."
   },
   {
     "id": "OTM_VN_68_W666647396",
@@ -733,7 +868,10 @@
     "longitude": 107.62699890136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Cu Mi",
+    "intro": "OpenTripMap lists Giao xu Cu Mi as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4172515990",
@@ -749,7 +887,10 @@
     "longitude": 107.89741516113281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Son Truong Tho Pagoda",
+    "intro": "OpenTripMap lists Linh Son Truong Tho Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_W321991603",
@@ -765,7 +906,10 @@
     "longitude": 107.77303314208984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Thanh Xuan",
+    "intro": "OpenTripMap lists Giao xu Thanh Xuan as a place of worship."
   },
   {
     "id": "OTM_VN_68_W688412146",
@@ -781,7 +925,10 @@
     "longitude": 107.71526336669922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Dong Ha Church",
+    "intro": "OpenTripMap lists Giao xu Dong Ha Church as a church."
   },
   {
     "id": "OTM_VN_68_W666615487",
@@ -797,7 +944,10 @@
     "longitude": 107.57593536376953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Quang Thang Pagoda",
+    "intro": "OpenTripMap lists Quang Thang Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W688412263",
@@ -813,7 +963,10 @@
     "longitude": 107.72099304199219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "To dinh Quang An",
+    "intro": "OpenTripMap lists To dinh Quang An as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W688157063",
@@ -829,7 +982,10 @@
     "longitude": 107.63166046142578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phuoc Thien Pagoda",
+    "intro": "OpenTripMap lists Phuoc Thien Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W688157029",
@@ -845,7 +1001,10 @@
     "longitude": 107.63427734375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thach Long Pagoda",
+    "intro": "OpenTripMap lists Thach Long Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N6596282240",
@@ -861,7 +1020,10 @@
     "longitude": 107.8394775390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Kim Son Pagoda",
+    "intro": "OpenTripMap lists Kim Son Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N4792110608",
@@ -877,7 +1039,10 @@
     "longitude": 107.79005432128906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ong Mountain",
+    "intro": "OpenTripMap lists Ong Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_68_N6323252855",
@@ -893,7 +1058,10 @@
     "longitude": 107.50720977783203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Vo Dat Church",
+    "intro": "OpenTripMap lists Vo Dat Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4180811902",
@@ -909,7 +1077,10 @@
     "longitude": 107.72872924804688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Trung Tam Hanh Huong Duc Me TaPao",
+    "intro": "OpenTripMap lists Trung Tam Hanh Huong Duc Me TaPao as a memorial."
   },
   {
     "id": "OTM_VN_68_N6404633486",
@@ -925,7 +1096,10 @@
     "longitude": 107.72098541259766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Quang Duc Temp",
+    "intro": "OpenTripMap lists Quang Duc Temp as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1271385413",
@@ -941,7 +1115,10 @@
     "longitude": 107.72332000732422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ba Waterfall",
+    "intro": "Ba Waterfall is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W407601487",
@@ -957,7 +1134,10 @@
     "longitude": 107.57878875732422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Khu du lich Madagui",
+    "intro": "Khu du lich Madagui is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4398735890",
@@ -973,7 +1153,10 @@
     "longitude": 107.54602813720703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Huoai Memorial",
+    "intro": "OpenTripMap lists Da Huoai Memorial as a memorial."
   },
   {
     "id": "OTM_VN_68_N5504714222",
@@ -989,7 +1172,10 @@
     "longitude": 107.85680389404297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Cashewnødde plantage",
+    "intro": "Cashewnødde plantage is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5805971053",
@@ -1005,7 +1191,10 @@
     "longitude": 107.7303466796875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "memorial victory Bao Loc",
+    "intro": "OpenTripMap lists memorial victory Bao Loc as a memorial."
   },
   {
     "id": "OTM_VN_68_N5577650721",
@@ -1021,7 +1210,10 @@
     "longitude": 107.81592559814453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Quy Phap An",
+    "intro": "OpenTripMap lists Linh Quy Phap An as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6365584085",
@@ -1037,7 +1229,10 @@
     "longitude": 107.71235656738281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Our Lady Queen of Peace",
+    "intro": "OpenTripMap lists Our Lady Queen of Peace as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4330925790",
@@ -1053,7 +1248,10 @@
     "longitude": 107.80776977539062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Quy Phap An",
+    "intro": "OpenTripMap lists Linh Quy Phap An as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4201689590",
@@ -1069,7 +1267,10 @@
     "longitude": 107.72801208496094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "DUC ME TAPAO",
+    "intro": "OpenTripMap lists DUC ME TAPAO as a memorial."
   },
   {
     "id": "OTM_VN_68_N6683202385",
@@ -1085,7 +1286,10 @@
     "longitude": 107.66683959960938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Temple Buddha",
+    "intro": "OpenTripMap lists Temple Buddha as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4986330523",
@@ -1101,7 +1305,10 @@
     "longitude": 107.82271575927734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Quy Phap An",
+    "intro": "OpenTripMap lists Linh Quy Phap An as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4398306991",
@@ -1117,7 +1324,10 @@
     "longitude": 107.8705825805664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Quy Phap An",
+    "intro": "OpenTripMap lists Linh Quy Phap An as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6259843186",
@@ -1133,7 +1343,10 @@
     "longitude": 107.89130401611328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Прекрасныи вид на долину",
+    "intro": "OpenTripMap lists Прекрасныи вид на долину as a viewpoint."
   },
   {
     "id": "OTM_VN_68_Q10825642",
@@ -1149,7 +1362,10 @@
     "longitude": 107.74333190917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dambri falls",
+    "intro": "OpenTripMap lists Dambri falls as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4211002492",
@@ -1165,7 +1381,10 @@
     "longitude": 107.74251556396484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dambri waterfall",
+    "intro": "Dambri waterfall is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5564560256",
@@ -1181,7 +1400,10 @@
     "longitude": 107.67195129394531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "M'Bri Dam Wall",
+    "intro": "OpenTripMap lists M'Bri Dam Wall as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5564560226",
@@ -1197,7 +1419,10 @@
     "longitude": 107.6701431274414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "M'Bri Dam",
+    "intro": "OpenTripMap lists M'Bri Dam as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7024709290",
@@ -1213,7 +1438,10 @@
     "longitude": 107.74382019042969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tam Chau Tea Hill",
+    "intro": "Tam Chau Tea Hill is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W237494116",
@@ -1229,7 +1457,10 @@
     "longitude": 107.78926849365234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Thanh Tam Church",
+    "intro": "OpenTripMap lists Giao xu Thanh Tam Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_W237494115",
@@ -1245,7 +1476,10 @@
     "longitude": 107.77880096435547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "giao xu Tan Ha Church",
+    "intro": "OpenTripMap lists giao xu Tan Ha Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N7935888885",
@@ -1261,7 +1495,10 @@
     "longitude": 107.80501556396484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "diem 1",
+    "intro": "OpenTripMap lists diem 1 as a cultural site."
   },
   {
     "id": "OTM_VN_68_W237495797",
@@ -1277,7 +1514,10 @@
     "longitude": 107.8069076538086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phuoc Hue Pagoda",
+    "intro": "OpenTripMap lists Phuoc Hue Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W508046655",
@@ -1293,7 +1533,10 @@
     "longitude": 107.86085510253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hoa An Church",
+    "intro": "OpenTripMap lists Hoa An Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N8622822118",
@@ -1309,7 +1552,10 @@
     "longitude": 107.90253448486328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Xom 4 thon 1",
+    "intro": "OpenTripMap lists Xom 4 thon 1 as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4689020593",
@@ -1325,7 +1571,10 @@
     "longitude": 107.83529663085938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Minh Rong Church",
+    "intro": "OpenTripMap lists Minh Rong Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N5503133625",
@@ -1341,7 +1590,10 @@
     "longitude": 107.87821960449219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Coffee and Tea farm",
+    "intro": "Coffee and Tea farm is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7283959585",
@@ -1357,7 +1609,10 @@
     "longitude": 107.9234848022461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ta Dung Panoramic Viewpoint",
+    "intro": "OpenTripMap lists Ta Dung Panoramic Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_W654251725",
@@ -1373,7 +1628,10 @@
     "longitude": 107.72159576416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phuoc Dien Pagoda",
+    "intro": "OpenTripMap lists Phuoc Dien Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W237495798",
@@ -1389,7 +1647,10 @@
     "longitude": 107.80621337890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Bao Loc Church",
+    "intro": "OpenTripMap lists Giao xu Bao Loc Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4953816290",
@@ -1405,7 +1666,10 @@
     "longitude": 107.88668823242188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha Tho",
+    "intro": "OpenTripMap lists Nha Tho as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6683201385",
@@ -1421,7 +1685,10 @@
     "longitude": 107.91028594970703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Temple",
+    "intro": "OpenTripMap lists Temple as a place of worship."
   },
   {
     "id": "OTM_VN_68_W237533556",
@@ -1437,7 +1704,10 @@
     "longitude": 107.8450927734375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Loc Thanh",
+    "intro": "OpenTripMap lists Loc Thanh as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6147212485",
@@ -1453,7 +1723,10 @@
     "longitude": 107.73929595947266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Водопад",
+    "intro": "OpenTripMap lists Водопад as a waterfall."
   },
   {
     "id": "OTM_VN_68_N7840044385",
@@ -1469,7 +1742,10 @@
     "longitude": 107.73368072509766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lieng Nung Waterfall (Thac Lieng Nung)",
+    "intro": "OpenTripMap lists Lieng Nung Waterfall (Thac Lieng Nung) as a waterfall."
   },
   {
     "id": "OTM_VN_68_N7602091586",
@@ -1485,7 +1761,10 @@
     "longitude": 107.73445129394531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lieng Nung Waterfall",
+    "intro": "OpenTripMap lists Lieng Nung Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N6438221484",
@@ -1501,7 +1780,10 @@
     "longitude": 107.84542083740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Waterfall",
+    "intro": "OpenTripMap lists Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_W654251642",
@@ -1517,7 +1799,10 @@
     "longitude": 107.70214080810547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha truyen thong LLVT tinh Dak Nong",
+    "intro": "OpenTripMap lists Nha truyen thong LLVT tinh Dak Nong as a museum."
   },
   {
     "id": "OTM_VN_68_N4748244322",
@@ -1533,7 +1818,10 @@
     "longitude": 107.52336883544922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "da teh Lake",
+    "intro": "OpenTripMap lists da teh Lake as a cultural site."
   },
   {
     "id": "OTM_VN_68_W237494136",
@@ -1549,7 +1837,10 @@
     "longitude": 107.80699157714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia trang Bao Loc",
+    "intro": "OpenTripMap lists Nghia trang Bao Loc as a cemetery."
   },
   {
     "id": "OTM_VN_68_W654251825",
@@ -1565,7 +1856,10 @@
     "longitude": 107.6852798461914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia trang Doi Phao",
+    "intro": "OpenTripMap lists Nghia trang Doi Phao as a cemetery."
   },
   {
     "id": "OTM_VN_68_N4831870722",
@@ -1581,7 +1875,10 @@
     "longitude": 107.78810119628906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "phap an Pagoda",
+    "intro": "OpenTripMap lists phap an Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_W656501346",
@@ -1597,7 +1894,10 @@
     "longitude": 107.79991149902344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Quang Phuc",
+    "intro": "OpenTripMap lists Giao xu Quang Phuc as a place of worship."
   },
   {
     "id": "OTM_VN_68_W639650648",
@@ -1613,7 +1913,10 @@
     "longitude": 107.84329223632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dong Men Thanh gia - Da Lat",
+    "intro": "OpenTripMap lists Dong Men Thanh gia - Da Lat as a place of worship."
   },
   {
     "id": "OTM_VN_68_W333543319",
@@ -1629,7 +1932,10 @@
     "longitude": 107.50187683105469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Building Church",
+    "intro": "OpenTripMap lists Building Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N7024678196",
@@ -1645,7 +1951,10 @@
     "longitude": 107.74385833740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tam Chau Tea Hills",
+    "intro": "OpenTripMap lists Tam Chau Tea Hills as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7024678195",
@@ -1661,7 +1970,10 @@
     "longitude": 107.74335479736328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Clearest Water in Vietnam",
+    "intro": "OpenTripMap lists Clearest Water in Vietnam as a viewpoint."
   },
   {
     "id": "OTM_VN_68_W237491833",
@@ -1677,7 +1989,10 @@
     "longitude": 107.80876922607422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "HDND - UBND Tp.Bao Loc",
+    "intro": "HDND - UBND Tp.Bao Loc is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N3786987971",
@@ -1693,7 +2008,10 @@
     "longitude": 107.50222778320312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Nha Church",
+    "intro": "OpenTripMap lists Da Nha Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_W656501345",
@@ -1709,7 +2027,10 @@
     "longitude": 107.79191589355469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hoi thanh Tin lanh Quang Khe",
+    "intro": "OpenTripMap lists Hoi thanh Tin lanh Quang Khe as a place of worship."
   },
   {
     "id": "OTM_VN_68_W654251722",
@@ -1725,7 +2046,10 @@
     "longitude": 107.70929718017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tinh that Thien Hoa",
+    "intro": "OpenTripMap lists Tinh that Thien Hoa as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_Q20025761",
@@ -1741,7 +2065,10 @@
     "longitude": 107.94493865966797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Krong No volcanic cave system",
+    "intro": "OpenTripMap lists Krong No volcanic cave system as a cave."
   },
   {
     "id": "OTM_VN_68_W627556562",
@@ -1757,7 +2084,10 @@
     "longitude": 107.67672729492188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia trang Liet si tinh Dak Nong",
+    "intro": "OpenTripMap lists Nghia trang Liet si tinh Dak Nong as a cemetery."
   },
   {
     "id": "OTM_VN_68_N5924017558",
@@ -1773,7 +2103,10 @@
     "longitude": 107.67655181884766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "To quoc ghi cong",
+    "intro": "OpenTripMap lists To quoc ghi cong as a memorial."
   },
   {
     "id": "OTM_VN_68_W627556548",
@@ -1789,7 +2122,10 @@
     "longitude": 107.6796646118164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tinh xa Ngoc Thien",
+    "intro": "OpenTripMap lists Tinh xa Ngoc Thien as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W654251798",
@@ -1805,7 +2141,10 @@
     "longitude": 107.69506072998047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Gia Nghia Church",
+    "intro": "OpenTripMap lists Giao xu Gia Nghia Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N7856494585",
@@ -1821,7 +2160,10 @@
     "longitude": 107.6578598022461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giac Nguyen Pagoda (Chua Giac Nguyen)",
+    "intro": "OpenTripMap lists Giac Nguyen Pagoda (Chua Giac Nguyen) as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1738828485",
@@ -1837,7 +2179,10 @@
     "longitude": 107.90986633300781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Du Lich Ho Sin No",
+    "intro": "Du Lich Ho Sin No is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4601224690",
@@ -1853,7 +2198,10 @@
     "longitude": 107.87969970703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "bts thon nam hai",
+    "intro": "OpenTripMap lists bts thon nam hai as a historic site."
   },
   {
     "id": "OTM_VN_68_N1738878161",
@@ -1869,7 +2217,10 @@
     "longitude": 107.68689727783203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dak Sak Church",
+    "intro": "OpenTripMap lists Dak Sak Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1738893059",
@@ -1885,7 +2236,10 @@
     "longitude": 107.61442565917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nguc Dak Mil",
+    "intro": "Nguc Dak Mil is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6784117487",
@@ -1901,7 +2255,10 @@
     "longitude": 107.87981414794922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bon Dak Pri Church",
+    "intro": "OpenTripMap lists Bon Dak Pri Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6419222633",
@@ -1917,7 +2274,10 @@
     "longitude": 107.68030548095703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thac Luuly waterfall",
+    "intro": "OpenTripMap lists Thac Luuly waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N7349757585",
@@ -1933,7 +2293,10 @@
     "longitude": 107.63233947753906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dakmil homestay & coffee",
+    "intro": "OpenTripMap lists Dakmil homestay & coffee as a cultural site."
   },
   {
     "id": "OTM_VN_68_W653946642",
@@ -1949,7 +2312,10 @@
     "longitude": 107.68551635742188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phap Hoa Pagoda",
+    "intro": "OpenTripMap lists Phap Hoa Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N7182981999",
@@ -1965,7 +2331,10 @@
     "longitude": 107.89969635009766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Volcanic cave",
+    "intro": "OpenTripMap lists Volcanic cave as a cave."
   },
   {
     "id": "OTM_VN_68_N7141872102",
@@ -1981,7 +2350,10 @@
     "longitude": 107.88801574707031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Passerelle",
+    "intro": "OpenTripMap lists Passerelle as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4839879521",
@@ -1997,7 +2369,10 @@
     "longitude": 107.9210205078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bridge and waterfall closed with barbwire",
+    "intro": "Bridge and waterfall closed with barbwire is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N1744024145",
@@ -2013,7 +2388,10 @@
     "longitude": 107.89247131347656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phuc Loc Church",
+    "intro": "OpenTripMap lists Phuc Loc Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1731350170",
@@ -2029,7 +2407,10 @@
     "longitude": 107.92163848876953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Gia Long Waterfall",
+    "intro": "OpenTripMap lists Gia Long Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4613742375",
@@ -2045,7 +2426,10 @@
     "longitude": 107.88761138916016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "lua Cu Jut Mountain",
+    "intro": "OpenTripMap lists lua Cu Jut Mountain as a natural feature."
   },
   {
     "id": "OTM_VN_68_N7182961142",
@@ -2061,7 +2445,10 @@
     "longitude": 107.89822387695312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Volcanic cave C3",
+    "intro": "OpenTripMap lists Volcanic cave C3 as a cave."
   },
   {
     "id": "OTM_VN_68_N1731350169",
@@ -2077,7 +2464,10 @@
     "longitude": 107.88842010498047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dray Sap Waterfall",
+    "intro": "OpenTripMap lists Dray Sap Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N5406330129",
@@ -2093,7 +2483,10 @@
     "longitude": 108.00350189208984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Binh Thuan Train Station",
+    "intro": "Binh Thuan Train Station is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W261710309",
@@ -2109,7 +2502,10 @@
     "longitude": 108.09605407714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Truong Duc Thanh",
+    "intro": "OpenTripMap lists Truong Duc Thanh as a museum."
   },
   {
     "id": "OTM_VN_68_W261710641",
@@ -2125,7 +2521,10 @@
     "longitude": 108.09400177001953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "The Bishop's House of Phan Thiet Diocese",
+    "intro": "OpenTripMap lists The Bishop's House of Phan Thiet Diocese as a place of worship."
   },
   {
     "id": "OTM_VN_68_N491586801",
@@ -2141,7 +2540,10 @@
     "longitude": 108.1457748413086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lau Ong Hoang",
+    "intro": "OpenTripMap lists Lau Ong Hoang as a historic building."
   },
   {
     "id": "OTM_VN_68_W263645931",
@@ -2157,7 +2559,10 @@
     "longitude": 108.15196990966797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia trang Phan Thiet",
+    "intro": "OpenTripMap lists Nghia trang Phan Thiet as a cemetery."
   },
   {
     "id": "OTM_VN_68_W261710864",
@@ -2173,7 +2578,10 @@
     "longitude": 108.09466552734375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Saint Nicolas Seminary",
+    "intro": "OpenTripMap lists Saint Nicolas Seminary as a place of worship."
   },
   {
     "id": "OTM_VN_68_N491586906",
@@ -2189,7 +2597,10 @@
     "longitude": 108.09542083740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tuong Phat Ba",
+    "intro": "Tuong Phat Ba is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N2666384178",
@@ -2205,7 +2616,10 @@
     "longitude": 108.09991455078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thap nuoc Phan Thiet",
+    "intro": "Thap nuoc Phan Thiet is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6816994344",
@@ -2221,7 +2635,10 @@
     "longitude": 108.0957260131836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tuong Bac Ho va cac chau",
+    "intro": "OpenTripMap lists Tuong Bac Ho va cac chau as a memorial."
   },
   {
     "id": "OTM_VN_68_N5676445376",
@@ -2237,7 +2654,10 @@
     "longitude": 108.1037368774414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha gi Loan",
+    "intro": "OpenTripMap lists Nha gi Loan as a cultural site."
   },
   {
     "id": "OTM_VN_68_N2668133800",
@@ -2253,7 +2673,10 @@
     "longitude": 108.10162353515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tuong dai Duc Thanh Tran Hung Dao",
+    "intro": "OpenTripMap lists Tuong dai Duc Thanh Tran Hung Dao as a memorial."
   },
   {
     "id": "OTM_VN_68_N6984111946",
@@ -2269,7 +2692,10 @@
     "longitude": 108.09513854980469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bia Chien Cong",
+    "intro": "OpenTripMap lists Bia Chien Cong as a war memorial."
   },
   {
     "id": "OTM_VN_68_N4869504324",
@@ -2285,7 +2711,10 @@
     "longitude": 108.10539245605469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Minh Chau",
+    "intro": "OpenTripMap lists Minh Chau as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6984111947",
@@ -2301,7 +2730,10 @@
     "longitude": 108.09503936767578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao Xu Thanh Mau",
+    "intro": "OpenTripMap lists Giao Xu Thanh Mau as a place of worship."
   },
   {
     "id": "OTM_VN_68_W261043145",
@@ -2317,7 +2749,10 @@
     "longitude": 108.12664794921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia trang Dat Thanh Thanh Hai",
+    "intro": "OpenTripMap lists Nghia trang Dat Thanh Thanh Hai as a cemetery."
   },
   {
     "id": "OTM_VN_68_N7108799702",
@@ -2333,7 +2768,10 @@
     "longitude": 108.10980987548828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tuong chien si cach mang",
+    "intro": "OpenTripMap lists Tuong chien si cach mang as a memorial."
   },
   {
     "id": "OTM_VN_68_N6816894525",
@@ -2349,7 +2787,10 @@
     "longitude": 108.11572265625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ngu Hanh Mieu",
+    "intro": "OpenTripMap lists Ngu Hanh Mieu as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N6326995199",
@@ -2365,7 +2806,10 @@
     "longitude": 108.11579895019531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thanh Minh Tu",
+    "intro": "OpenTripMap lists Thanh Minh Tu as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N7949434289",
@@ -2381,7 +2825,10 @@
     "longitude": 108.13607788085938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Fishing Boats",
+    "intro": "OpenTripMap lists Fishing Boats as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N2982155234",
@@ -2397,7 +2844,10 @@
     "longitude": 108.14588165283203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Buu Son Pagoda",
+    "intro": "OpenTripMap lists Buu Son Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N491586802",
@@ -2413,7 +2863,10 @@
     "longitude": 108.14604949951172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "The Champa temple of Po Sah Inu",
+    "intro": "The Champa temple of Po Sah Inu is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5933150585",
@@ -2429,7 +2882,10 @@
     "longitude": 108.14700317382812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Po Sah Inu Cham Towers",
+    "intro": "Po Sah Inu Cham Towers is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5933140085",
@@ -2445,7 +2901,10 @@
     "longitude": 108.16650390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Forgotten land",
+    "intro": "Forgotten land is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5933175885",
@@ -2461,7 +2920,10 @@
     "longitude": 108.1832046508789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Seelinks city Beach",
+    "intro": "Seelinks city Beach is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N491537831",
@@ -2477,7 +2939,10 @@
     "longitude": 108.27932739257812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mui Ne harbor",
+    "intro": "OpenTripMap lists Mui Ne harbor as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5507108926",
@@ -2493,7 +2958,10 @@
     "longitude": 108.27935791015625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Fiskersted",
+    "intro": "Fiskersted is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6002094795",
@@ -2509,7 +2977,10 @@
     "longitude": 108.20174407958984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Entrance to beach",
+    "intro": "OpenTripMap lists Entrance to beach as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4172512390",
@@ -2525,7 +2996,10 @@
     "longitude": 108.21331024169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mui Ne Hot Spring Center",
+    "intro": "Mui Ne Hot Spring Center is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5201427722",
@@ -2541,7 +3015,10 @@
     "longitude": 108.2234115600586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Small plage",
+    "intro": "Small plage is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5450092725",
@@ -2557,7 +3034,10 @@
     "longitude": 108.25638580322266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "entrance to fairy stream",
+    "intro": "entrance to fairy stream is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4210802590",
@@ -2573,7 +3053,10 @@
     "longitude": 108.25669860839844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Fairy Stream",
+    "intro": "OpenTripMap lists Fairy Stream as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N6861461987",
@@ -2589,7 +3072,10 @@
     "longitude": 108.25606536865234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Красныи ручеи",
+    "intro": "Красныи ручеи is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N491537832",
@@ -2605,7 +3091,10 @@
     "longitude": 108.25675201416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Фабрика рыбного соуса",
+    "intro": "Фабрика рыбного соуса is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5373858923",
@@ -2621,7 +3110,10 @@
     "longitude": 108.24720001220703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "2 live chickens, sitting in a tyre",
+    "intro": "2 live chickens, sitting in a tyre is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N8693352417",
@@ -2637,7 +3129,10 @@
     "longitude": 108.26842498779297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "I Love Mui Ne",
+    "intro": "I Love Mui Ne is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6231555790",
@@ -2653,7 +3148,10 @@
     "longitude": 108.26007080078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Free entrance canyon, go down to the sand way",
+    "intro": "Free entrance canyon, go down to the sand way is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4290667290",
@@ -2669,7 +3167,10 @@
     "longitude": 108.2624740600586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Fairy Stream Waterfall",
+    "intro": "Fairy Stream Waterfall is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N2684686512",
@@ -2685,7 +3186,10 @@
     "longitude": 108.28372955322266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Catholic Church of Mui Ne",
+    "intro": "OpenTripMap lists Catholic Church of Mui Ne as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4210808689",
@@ -2701,7 +3205,10 @@
     "longitude": 108.2959213256836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Red dunes",
+    "intro": "OpenTripMap lists Red dunes as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4351926193",
@@ -2717,7 +3224,10 @@
     "longitude": 108.2926254272461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Red dunes",
+    "intro": "Red dunes is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4624128289",
@@ -2733,7 +3243,10 @@
     "longitude": 108.30690002441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Red canyon",
+    "intro": "Red canyon is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N8936653317",
@@ -2749,7 +3262,10 @@
     "longitude": 108.29475402832031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ветряки",
+    "intro": "Ветряки is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5933102986",
@@ -2765,7 +3281,10 @@
     "longitude": 108.16552734375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Fisherman show - Vietnam FM",
+    "intro": "OpenTripMap lists Fisherman show - Vietnam FM as a cultural site."
   },
   {
     "id": "OTM_VN_68_N2673080246",
@@ -2781,7 +3300,10 @@
     "longitude": 108.0953369140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ho Chi Minh Museum",
+    "intro": "OpenTripMap lists Ho Chi Minh Museum as a museum."
   },
   {
     "id": "OTM_VN_68_N4869504323",
@@ -2797,7 +3319,10 @@
     "longitude": 108.10800170898438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dat Ma",
+    "intro": "OpenTripMap lists Dat Ma as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1612695544",
@@ -2813,7 +3338,10 @@
     "longitude": 108.12860870361328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao xu Thanh Hai",
+    "intro": "OpenTripMap lists Giao xu Thanh Hai as a place of worship."
   },
   {
     "id": "OTM_VN_68_N7108856807",
@@ -2829,7 +3357,10 @@
     "longitude": 108.09883880615234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tho Liet Si Temple",
+    "intro": "OpenTripMap lists Tho Liet Si Temple as a place of worship."
   },
   {
     "id": "OTM_VN_68_W75392594",
@@ -2845,7 +3376,10 @@
     "longitude": 108.22016143798828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Temple",
+    "intro": "OpenTripMap lists Temple as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N7108856820",
@@ -2861,7 +3395,10 @@
     "longitude": 108.09539794921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thanh That Phan Thiet",
+    "intro": "OpenTripMap lists Thanh That Phan Thiet as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1612954372",
@@ -2877,7 +3414,10 @@
     "longitude": 108.0963134765625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Guan Yu Temple",
+    "intro": "OpenTripMap lists Guan Yu Temple as a place of worship."
   },
   {
     "id": "OTM_VN_68_N7016157385",
@@ -2893,7 +3433,10 @@
     "longitude": 108.26256561279297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Fairy Stream Waterfall",
+    "intro": "OpenTripMap lists Fairy Stream Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_W75065375",
@@ -2909,7 +3452,10 @@
     "longitude": 108.20182037353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bai tam Ham Tien",
+    "intro": "OpenTripMap lists Bai tam Ham Tien as a beach."
   },
   {
     "id": "OTM_VN_68_N2673095809",
@@ -2925,7 +3471,10 @@
     "longitude": 108.097900390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Binh Thuan Museum",
+    "intro": "OpenTripMap lists Binh Thuan Museum as a museum."
   },
   {
     "id": "OTM_VN_68_N2673097160",
@@ -2941,7 +3490,10 @@
     "longitude": 108.10053253173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Military Museum",
+    "intro": "OpenTripMap lists Military Museum as a museum."
   },
   {
     "id": "OTM_VN_68_W541543886",
@@ -2957,7 +3509,10 @@
     "longitude": 108.0953369140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ho Chi Minh Museum",
+    "intro": "OpenTripMap lists Ho Chi Minh Museum as a museum."
   },
   {
     "id": "OTM_VN_68_W541543856",
@@ -2973,7 +3528,10 @@
     "longitude": 108.1007308959961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "luc luong vu trang Museum",
+    "intro": "OpenTripMap lists luc luong vu trang Museum as a museum."
   },
   {
     "id": "OTM_VN_68_N3852310928",
@@ -2989,7 +3547,10 @@
     "longitude": 108.25883483886719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Vita Garden Mini-Zoo",
+    "intro": "OpenTripMap lists Vita Garden Mini-Zoo as a museum."
   },
   {
     "id": "OTM_VN_68_N3852310929",
@@ -3005,7 +3566,10 @@
     "longitude": 108.25838470458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Vita Garden Mini-Zoo",
+    "intro": "OpenTripMap lists Vita Garden Mini-Zoo as a museum."
   },
   {
     "id": "OTM_VN_68_N4792626022",
@@ -3021,7 +3585,10 @@
     "longitude": 108.05384826660156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "TDC Phan Thiet",
+    "intro": "OpenTripMap lists TDC Phan Thiet as a cultural site."
   },
   {
     "id": "OTM_VN_68_N5512160926",
@@ -3037,7 +3604,10 @@
     "longitude": 108.22550964355469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bo Ke Mui Ne Center - Food, Drink, Nightlife",
+    "intro": "OpenTripMap lists Bo Ke Mui Ne Center - Food, Drink, Nightlife as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4831840921",
@@ -3053,7 +3623,10 @@
     "longitude": 108.29804992675781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nam Chau",
+    "intro": "OpenTripMap lists Nam Chau as a cultural site."
   },
   {
     "id": "OTM_VN_68_N2673139139",
@@ -3069,7 +3642,10 @@
     "longitude": 108.10427856445312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "The Victory Monument",
+    "intro": "OpenTripMap lists The Victory Monument as a memorial."
   },
   {
     "id": "OTM_VN_68_N6984111945",
@@ -3085,7 +3661,10 @@
     "longitude": 108.09748077392578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bia tuong niem liet si",
+    "intro": "OpenTripMap lists Bia tuong niem liet si as a memorial."
   },
   {
     "id": "OTM_VN_68_N7108856813",
@@ -3101,7 +3680,10 @@
     "longitude": 108.09747314453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bia tuong niem",
+    "intro": "OpenTripMap lists Bia tuong niem as a memorial."
   },
   {
     "id": "OTM_VN_68_W261709585",
@@ -3117,7 +3699,10 @@
     "longitude": 108.09504699707031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Sacred Heart Cathedral",
+    "intro": "OpenTripMap lists Sacred Heart Cathedral as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6076365085",
@@ -3133,7 +3718,10 @@
     "longitude": 108.28578186035156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "linh long",
+    "intro": "OpenTripMap lists linh long as a place of worship."
   },
   {
     "id": "OTM_VN_68_W260062342",
@@ -3149,7 +3737,10 @@
     "longitude": 108.11819458007812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "The Catholic Church of Vinh Thuy",
+    "intro": "OpenTripMap lists The Catholic Church of Vinh Thuy as a place of worship."
   },
   {
     "id": "OTM_VN_68_W261716651",
@@ -3165,7 +3756,10 @@
     "longitude": 108.1080093383789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Van Thien Pagoda",
+    "intro": "OpenTripMap lists Van Thien Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W218688456",
@@ -3181,7 +3775,10 @@
     "longitude": 108.18199157714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Wine Castle",
+    "intro": "OpenTripMap lists Wine Castle as a historic site."
   },
   {
     "id": "OTM_VN_68_N491586898",
@@ -3197,7 +3794,10 @@
     "longitude": 108.10010528564453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thuy Tu Temple",
+    "intro": "OpenTripMap lists Thuy Tu Temple as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6305519885",
@@ -3213,7 +3813,10 @@
     "longitude": 108.24727630615234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Amazing International Food Court",
+    "intro": "Amazing International Food Court is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6861462287",
@@ -3229,7 +3832,10 @@
     "longitude": 108.28251647949219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Рыбацкая гавань",
+    "intro": "Рыбацкая гавань is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W168455398",
@@ -3245,7 +3851,10 @@
     "longitude": 108.29129028320312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mui Ne Sand dunes",
+    "intro": "Mui Ne Sand dunes is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4717545493",
@@ -3261,7 +3870,10 @@
     "longitude": 108.3399887084961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bussttop",
+    "intro": "Bussttop is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4494173589",
@@ -3277,7 +3889,10 @@
     "longitude": 108.3043212890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Red Canyon",
+    "intro": "Red Canyon is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7108856826",
@@ -3293,7 +3908,10 @@
     "longitude": 108.09513854980469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phat Hoc Pagoda",
+    "intro": "OpenTripMap lists Phat Hoc Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6328264150",
@@ -3309,7 +3927,10 @@
     "longitude": 108.09718322753906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Phuc Kien Pagoda",
+    "intro": "OpenTripMap lists Phuc Kien Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N5507108924",
@@ -3325,7 +3946,10 @@
     "longitude": 108.07402801513672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dragon Fruit Plantage",
+    "intro": "Dragon Fruit Plantage is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W141722609",
@@ -3341,7 +3965,10 @@
     "longitude": 108.4163589477539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lotus Lake",
+    "intro": "Lotus Lake is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6618208585",
@@ -3357,7 +3984,10 @@
     "longitude": 108.34952545166016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Sunrise view",
+    "intro": "OpenTripMap lists Sunrise view as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7950397085",
@@ -3373,7 +4003,10 @@
     "longitude": 108.35800170898438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Red and White Sand Dune Viewpoint",
+    "intro": "OpenTripMap lists Red and White Sand Dune Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5918784290",
@@ -3389,7 +4022,10 @@
     "longitude": 108.35730743408203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Strand",
+    "intro": "Strand is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4502353093",
@@ -3405,7 +4041,10 @@
     "longitude": 108.40828704833984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "bau trang",
+    "intro": "OpenTripMap lists bau trang as a cultural site."
   },
   {
     "id": "OTM_VN_68_N7123701586",
@@ -3421,7 +4060,10 @@
     "longitude": 108.42687225341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dunes & lakes",
+    "intro": "OpenTripMap lists Dunes & lakes as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N6246457386",
@@ -3437,7 +4079,10 @@
     "longitude": 108.42687225341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Песчаные дюны",
+    "intro": "Песчаные дюны is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7229023085",
@@ -3453,7 +4098,10 @@
     "longitude": 108.42799377441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "White Sand",
+    "intro": "White Sand is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6975273586",
@@ -3469,7 +4117,10 @@
     "longitude": 108.36298370361328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Reisfelder",
+    "intro": "OpenTripMap lists Reisfelder as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7954050985",
@@ -3485,7 +4136,10 @@
     "longitude": 108.35124206542969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dam and Viewpoint of the Lake and Mountains",
+    "intro": "OpenTripMap lists Dam and Viewpoint of the Lake and Mountains as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N6830429186",
@@ -3501,7 +4155,10 @@
     "longitude": 108.0668716430664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thac Cau waterfall. So beautiful, no peopel, good for camping.",
+    "intro": "OpenTripMap lists Thac Cau waterfall. So beautiful, no peopel, good for camping as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4654861890",
@@ -3517,7 +4174,10 @@
     "longitude": 108.12847137451172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "nha Tuyen",
+    "intro": "OpenTripMap lists nha Tuyen as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4290667291",
@@ -3533,7 +4193,10 @@
     "longitude": 108.40457153320312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Binh Nhon Temple",
+    "intro": "OpenTripMap lists Binh Nhon Temple as a place of worship."
   },
   {
     "id": "OTM_VN_68_N7954050986",
@@ -3549,7 +4212,10 @@
     "longitude": 108.35736846923828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mountain and Valley Viewpoint",
+    "intro": "OpenTripMap lists Mountain and Valley Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7950397185",
@@ -3565,7 +4231,10 @@
     "longitude": 108.35565948486328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Industrial Yet Beautiful Viewpoint",
+    "intro": "OpenTripMap lists Industrial Yet Beautiful Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5918762286",
@@ -3581,7 +4250,10 @@
     "longitude": 108.35777282714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Sehr schoner strand",
+    "intro": "Sehr schoner strand is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4752378024",
@@ -3597,7 +4269,10 @@
     "longitude": 108.37259674072266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Policecontrol",
+    "intro": "Policecontrol is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N491587048",
@@ -3613,7 +4288,10 @@
     "longitude": 108.38078308105469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Red Canyon",
+    "intro": "Red Canyon is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6612876595",
@@ -3629,7 +4307,10 @@
     "longitude": 108.45220947265625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "whit sand dunes",
+    "intro": "whit sand dunes is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6271586785",
@@ -3645,7 +4326,10 @@
     "longitude": 108.42919921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "White Sand Dunes",
+    "intro": "White Sand Dunes is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N491587036",
@@ -3661,7 +4345,10 @@
     "longitude": 108.42729949951172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "White Dunes",
+    "intro": "White Dunes is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6861462385",
@@ -3677,7 +4364,10 @@
     "longitude": 108.3987045288086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Озеро лотосов",
+    "intro": "Озеро лотосов is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N669359968",
@@ -3693,7 +4383,10 @@
     "longitude": 108.4305419921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Domain de Marie",
+    "intro": "OpenTripMap lists Domain de Marie as a church."
   },
   {
     "id": "OTM_VN_68_N1152350935",
@@ -3709,7 +4402,10 @@
     "longitude": 108.45958709716797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thien Vuong Co Sat",
+    "intro": "OpenTripMap lists Thien Vuong Co Sat as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N1492323130",
@@ -3725,7 +4421,10 @@
     "longitude": 108.4306640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hang Nga Crazy House",
+    "intro": "OpenTripMap lists Hang Nga Crazy House as a museum."
   },
   {
     "id": "OTM_VN_68_N669403184",
@@ -3741,7 +4440,10 @@
     "longitude": 108.26556396484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Pongour Waterfall",
+    "intro": "OpenTripMap lists Pongour Waterfall as a nature reserve."
   },
   {
     "id": "OTM_VN_68_N2706917665",
@@ -3757,7 +4459,10 @@
     "longitude": 108.33467864990234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Elephant waterfall",
+    "intro": "OpenTripMap lists Elephant waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4502225092",
@@ -3773,7 +4478,10 @@
     "longitude": 108.44947814941406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Datanla waterfall",
+    "intro": "OpenTripMap lists Datanla waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N1152347611",
@@ -3789,7 +4497,10 @@
     "longitude": 108.43769836425781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Son Pagoda",
+    "intro": "OpenTripMap lists Linh Son Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N7131393585",
@@ -3805,7 +4516,10 @@
     "longitude": 108.42890930175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Quang Pagoda",
+    "intro": "OpenTripMap lists Linh Quang Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_N5268216622",
@@ -3821,7 +4535,10 @@
     "longitude": 108.42832946777344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Quang Pagoda",
+    "intro": "OpenTripMap lists Linh Quang Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4096525696",
@@ -3837,7 +4554,10 @@
     "longitude": 108.47010040283203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Prenn Waterfall",
+    "intro": "OpenTripMap lists Prenn Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4004067949",
@@ -3853,7 +4573,10 @@
     "longitude": 108.49946594238281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Phuoc",
+    "intro": "OpenTripMap lists Linh Phuoc as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N1160978725",
@@ -3869,7 +4592,10 @@
     "longitude": 108.43562316894531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Truc Lam Zen Pagoda",
+    "intro": "OpenTripMap lists Truc Lam Zen Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N1152350044",
@@ -3885,7 +4611,10 @@
     "longitude": 108.43766021728516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "St. Nicholas Cathedral",
+    "intro": "OpenTripMap lists St. Nicholas Cathedral as a cathedral."
   },
   {
     "id": "OTM_VN_68_W263418651",
@@ -3901,7 +4630,10 @@
     "longitude": 108.45445251464844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Lat Railway Station",
+    "intro": "OpenTripMap lists Da Lat Railway Station as a railway station."
   },
   {
     "id": "OTM_VN_68_W473771564",
@@ -3917,7 +4649,10 @@
     "longitude": 108.44893646240234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "The Love Valley",
+    "intro": "OpenTripMap lists The Love Valley as a garden or park."
   },
   {
     "id": "OTM_VN_68_Q73524",
@@ -3933,7 +4668,10 @@
     "longitude": 108.4376220703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Roman Catholic Diocese of Da Lat",
+    "intro": "OpenTripMap lists Roman Catholic Diocese of Da Lat as a place of worship."
   },
   {
     "id": "OTM_VN_68_Q10825223",
@@ -3949,7 +4687,10 @@
     "longitude": 108.44197082519531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Van Hanh Zen Monastery",
+    "intro": "OpenTripMap lists Van Hanh Zen Monastery as a monastery."
   },
   {
     "id": "OTM_VN_68_Q10752061",
@@ -3965,7 +4706,10 @@
     "longitude": 108.44971466064453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Lat flower park",
+    "intro": "OpenTripMap lists Da Lat flower park as a garden or park."
   },
   {
     "id": "OTM_VN_68_Q74903337",
@@ -3981,7 +4725,10 @@
     "longitude": 108.5,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Southern Annamites montane rain forests",
+    "intro": "Southern Annamites montane rain forests is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W473088090",
@@ -3997,7 +4744,10 @@
     "longitude": 108.4217300415039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Biological Institute",
+    "intro": "OpenTripMap lists Biological Institute as a museum."
   },
   {
     "id": "OTM_VN_68_N5274759821",
@@ -4013,7 +4763,10 @@
     "longitude": 108.42967224121094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dinh III",
+    "intro": "Dinh III is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7004037185",
@@ -4029,7 +4782,10 @@
     "longitude": 108.42245483398438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Camly Church",
+    "intro": "OpenTripMap lists Camly Church as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N1152350875",
@@ -4045,7 +4801,10 @@
     "longitude": 108.45990753173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lam Dong Museum",
+    "intro": "OpenTripMap lists Lam Dong Museum as a museum."
   },
   {
     "id": "OTM_VN_68_N5801773753",
@@ -4061,7 +4820,10 @@
     "longitude": 108.02017211914062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thac Bo Bla",
+    "intro": "OpenTripMap lists Thac Bo Bla as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4696601293",
@@ -4077,7 +4839,10 @@
     "longitude": 108.1074447631836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Kala lake",
+    "intro": "OpenTripMap lists Kala lake as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4961718824",
@@ -4093,7 +4858,10 @@
     "longitude": 108.26549530029297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Pongour Waterfall",
+    "intro": "OpenTripMap lists Pongour Waterfall as a museum."
   },
   {
     "id": "OTM_VN_68_N7954051285",
@@ -4109,7 +4877,10 @@
     "longitude": 108.3417739868164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lake Viewpoint",
+    "intro": "OpenTripMap lists Lake Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4155758292",
@@ -4125,7 +4896,10 @@
     "longitude": 108.30349731445312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "nga 3 Ta Hine",
+    "intro": "nga 3 Ta Hine is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4155758293",
@@ -4141,7 +4915,10 @@
     "longitude": 108.30479431152344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "nga 3 Ta Hine",
+    "intro": "nga 3 Ta Hine is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6283737386",
@@ -4157,7 +4934,10 @@
     "longitude": 108.3208999633789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "красиво когда сброс воды",
+    "intro": "OpenTripMap lists красиво когда сброс воды as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5501444922",
@@ -4173,7 +4953,10 @@
     "longitude": 108.3127670288086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Noc Ninh, Garden",
+    "intro": "Noc Ninh, Garden is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6623499186",
@@ -4189,7 +4972,10 @@
     "longitude": 108.3219223022461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Loan Anh lake",
+    "intro": "OpenTripMap lists Loan Anh lake as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N6364086685",
@@ -4205,7 +4991,10 @@
     "longitude": 108.37557220458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Cf - Cafe Trung Ca - - Cau Pre - Phu Hoi - Duc Trong - Lam Dong",
+    "intro": "Cf - Cafe Trung Ca - - Cau Pre - Phu Hoi - Duc Trong - Lam Dong is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4426151489",
@@ -4221,7 +5010,10 @@
     "longitude": 108.43744659423828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dalat Milk",
+    "intro": "OpenTripMap lists Dalat Milk as a cultural site."
   },
   {
     "id": "OTM_VN_68_N5825064153",
@@ -4237,7 +5029,10 @@
     "longitude": 108.38525390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lien Khuong Waterfall",
+    "intro": "OpenTripMap lists Lien Khuong Waterfall as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5423887723",
@@ -4253,7 +5048,10 @@
     "longitude": 108.3343505859375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh An Pagoda",
+    "intro": "OpenTripMap lists Linh An Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_N5063378727",
@@ -4269,7 +5067,10 @@
     "longitude": 108.33260345458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Viewpoint",
+    "intro": "OpenTripMap lists Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5147403125",
@@ -4285,7 +5086,10 @@
     "longitude": 108.33361053466797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Entrance to Viewpoint",
+    "intro": "Entrance to Viewpoint is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4564900090",
@@ -4301,7 +5105,10 @@
     "longitude": 108.33859252929688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Cuong Han Silk Factory",
+    "intro": "Cuong Han Silk Factory is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4830024121",
@@ -4317,7 +5124,10 @@
     "longitude": 108.4190673828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Statue",
+    "intro": "OpenTripMap lists Statue as a memorial."
   },
   {
     "id": "OTM_VN_68_N5666385422",
@@ -4333,7 +5143,10 @@
     "longitude": 108.3480453491211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Vuon Hoa Tam Giac Mach, Hoa Cai",
+    "intro": "OpenTripMap lists Vuon Hoa Tam Giac Mach, Hoa Cai as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7202547685",
@@ -4349,7 +5162,10 @@
     "longitude": 108.4300765991211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "samson peak",
+    "intro": "OpenTripMap lists samson peak as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4176791789",
@@ -4365,7 +5181,10 @@
     "longitude": 108.34783935546875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Me Linh Coffee Garden",
+    "intro": "Me Linh Coffee Garden is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5726280821",
@@ -4381,7 +5200,10 @@
     "longitude": 108.44145965576172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Everything is happening RIGHT NOW",
+    "intro": "OpenTripMap lists Everything is happening RIGHT NOW as a cultural site."
   },
   {
     "id": "OTM_VN_68_N5064283723",
@@ -4397,7 +5219,10 @@
     "longitude": 108.44100952148438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Old hotel ruins",
+    "intro": "OpenTripMap lists Old hotel ruins as a memorial."
   },
   {
     "id": "OTM_VN_68_N1160978736",
@@ -4413,7 +5238,10 @@
     "longitude": 108.4372329711914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tuyen Lam Lake",
+    "intro": "OpenTripMap lists Tuyen Lam Lake as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N6193892886",
@@ -4429,7 +5257,10 @@
     "longitude": 108.42108917236328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lavander Dalat Garden",
+    "intro": "Lavander Dalat Garden is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N1164597191",
@@ -4445,7 +5276,10 @@
     "longitude": 108.44873809814453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Datanla Fall",
+    "intro": "OpenTripMap lists Datanla Fall as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4144220200",
@@ -4461,7 +5295,10 @@
     "longitude": 108.37177276611328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "View point",
+    "intro": "OpenTripMap lists View point as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5500159021",
@@ -4477,7 +5314,10 @@
     "longitude": 108.44749450683594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "New Alpine Coaster;New Alpine Coaster entrance",
+    "intro": "New Alpine Coaster;New Alpine Coaster entrance is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5595997722",
@@ -4493,7 +5333,10 @@
     "longitude": 108.37614440917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nice park area",
+    "intro": "Nice park area is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N1492409613",
@@ -4509,7 +5352,10 @@
     "longitude": 108.41200256347656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Flower farm",
+    "intro": "Flower farm is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6322222686",
@@ -4525,7 +5371,10 @@
     "longitude": 108.4262924194336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Garnet Cellar Farden",
+    "intro": "Garnet Cellar Farden is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N357447237",
@@ -4541,7 +5390,10 @@
     "longitude": 108.44342803955078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Lat Cable Car",
+    "intro": "Da Lat Cable Car is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6165224585",
@@ -4557,7 +5409,10 @@
     "longitude": 108.45159912109375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Khu du lich La Phong",
+    "intro": "OpenTripMap lists Khu du lich La Phong as a cultural site."
   },
   {
     "id": "OTM_VN_68_N7368312544",
@@ -4573,7 +5428,10 @@
     "longitude": 108.42118835449219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dai Duc Me",
+    "intro": "OpenTripMap lists Dai Duc Me as a sculpture."
   },
   {
     "id": "OTM_VN_68_N1152350177",
@@ -4589,7 +5447,10 @@
     "longitude": 108.42109680175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Cam Ly Fall",
+    "intro": "OpenTripMap lists Cam Ly Fall as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7081709185",
@@ -4605,7 +5466,10 @@
     "longitude": 108.45147705078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Maple Leaf Art Garden",
+    "intro": "Maple Leaf Art Garden is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5707858322",
@@ -4621,7 +5485,10 @@
     "longitude": 108.4247817993164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "tuong me quan am",
+    "intro": "OpenTripMap lists tuong me quan am as a place of worship."
   },
   {
     "id": "OTM_VN_68_N7004004495",
@@ -4637,7 +5504,10 @@
     "longitude": 108.4241714477539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "cui kho",
+    "intro": "OpenTripMap lists cui kho as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7004004494",
@@ -4653,7 +5523,10 @@
     "longitude": 108.42499542236328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "cui kho",
+    "intro": "OpenTripMap lists cui kho as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5532420621",
@@ -4669,7 +5542,10 @@
     "longitude": 108.4305191040039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Crazy House (work in progress) 60 000 VND entrance fee",
+    "intro": "Crazy House (work in progress) 60 000 VND entrance fee is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4281629703",
@@ -4685,7 +5561,10 @@
     "longitude": 108.42655181884766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Narsinghpur",
+    "intro": "Narsinghpur is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4281671795",
@@ -4701,7 +5580,10 @@
     "longitude": 108.42716217041016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Alleyway for hotel entrance",
+    "intro": "OpenTripMap lists Alleyway for hotel entrance as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4791226321",
@@ -4717,7 +5599,10 @@
     "longitude": 108.4317398071289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Yamaha Motorcycle Dealership",
+    "intro": "Yamaha Motorcycle Dealership is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4791576322",
@@ -4733,7 +5618,10 @@
     "longitude": 108.43365478515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Shortcut Up Hill",
+    "intro": "Shortcut Up Hill is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4961720922",
@@ -4749,7 +5637,10 @@
     "longitude": 108.4225082397461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Cafe Co Bong",
+    "intro": "OpenTripMap lists Cafe Co Bong as a museum."
   },
   {
     "id": "OTM_VN_68_N1152313894",
@@ -4765,7 +5656,10 @@
     "longitude": 108.42343139648438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Le Lai Palace Area",
+    "intro": "OpenTripMap lists Le Lai Palace Area as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4444199589",
@@ -4781,7 +5675,10 @@
     "longitude": 108.41447448730469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Flower Farm Van Thanh",
+    "intro": "Flower Farm Van Thanh is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N8378314517",
@@ -4797,7 +5694,10 @@
     "longitude": 108.42847442626953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "villa",
+    "intro": "OpenTripMap lists villa as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N1152316975",
@@ -4813,7 +5713,10 @@
     "longitude": 108.42648315429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Natioan Storage Center 4",
+    "intro": "OpenTripMap lists Natioan Storage Center 4 as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4285738191",
@@ -4829,7 +5732,10 @@
     "longitude": 108.433837890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Le Ky Tea & Coffee",
+    "intro": "Le Ky Tea & Coffee is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4650370092",
@@ -4845,7 +5751,10 @@
     "longitude": 108.43728637695312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Langfarm",
+    "intro": "Langfarm is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N1152347054",
@@ -4861,7 +5770,10 @@
     "longitude": 108.44768524169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bao Dai Palace 2",
+    "intro": "OpenTripMap lists Bao Dai Palace 2 as a historic site."
   },
   {
     "id": "OTM_VN_68_N4602678191",
@@ -4877,7 +5789,10 @@
     "longitude": 108.44087982177734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Paddle Boat Rental",
+    "intro": "Paddle Boat Rental is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7149817185",
@@ -4893,7 +5808,10 @@
     "longitude": 108.45089721679688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "French Quarter",
+    "intro": "French Quarter is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5367408923",
@@ -4909,7 +5827,10 @@
     "longitude": 108.45406341552734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Lat",
+    "intro": "Da Lat is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5661470624",
@@ -4925,7 +5846,10 @@
     "longitude": 108.45460510253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Old Train & Carriages",
+    "intro": "Old Train & Carriages is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6543877402",
@@ -4941,7 +5865,10 @@
     "longitude": 108.45036315917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Quan The Am Pagoda",
+    "intro": "OpenTripMap lists Quan The Am Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1152313117",
@@ -4957,7 +5884,10 @@
     "longitude": 108.46516418457031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Phong",
+    "intro": "OpenTripMap lists Linh Phong as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N6296989885",
@@ -4973,7 +5903,10 @@
     "longitude": 108.45060729980469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Lat Highland Strawberry",
+    "intro": "Da Lat Highland Strawberry is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W407607923",
@@ -4989,7 +5922,10 @@
     "longitude": 108.47242736816406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Prenn Tourist Attraction",
+    "intro": "Prenn Tourist Attraction is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5041204522",
@@ -5005,7 +5941,10 @@
     "longitude": 108.47027587890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Home ipad Cko?",
+    "intro": "OpenTripMap lists Home ipad Cko as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4299365893",
@@ -5021,7 +5960,10 @@
     "longitude": 108.4673080444336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "coffee weasels plantation",
+    "intro": "coffee weasels plantation is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N1152345096",
@@ -5037,7 +5979,10 @@
     "longitude": 108.4698715209961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bao Dai Palace 1",
+    "intro": "OpenTripMap lists Bao Dai Palace 1 as a historic site."
   },
   {
     "id": "OTM_VN_68_N6296990088",
@@ -5053,7 +5998,10 @@
     "longitude": 108.48658752441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "DL Nature",
+    "intro": "DL Nature is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7156369085",
@@ -5069,7 +6017,10 @@
     "longitude": 108.4880142211914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Viewpoint (20k vnd entry)",
+    "intro": "OpenTripMap lists Viewpoint (20k vnd entry) as a viewpoint."
   },
   {
     "id": "OTM_VN_68_W473551461",
@@ -5085,7 +6036,10 @@
     "longitude": 108.43282318115234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thanh Mau Church",
+    "intro": "OpenTripMap lists Thanh Mau Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N5156725623",
@@ -5101,7 +6055,10 @@
     "longitude": 108.37105560302734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dap thuy dien Ankroet",
+    "intro": "Dap thuy dien Ankroet is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W473551454",
@@ -5117,7 +6074,10 @@
     "longitude": 108.44529724121094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Khu du lich Doi Mong Mo",
+    "intro": "Khu du lich Doi Mong Mo is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5478294951",
@@ -5133,7 +6093,10 @@
     "longitude": 108.42369842529297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mom House Da Lat",
+    "intro": "Mom House Da Lat is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5287638924",
@@ -5149,7 +6112,10 @@
     "longitude": 108.43507385253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "la viet coffee",
+    "intro": "la viet coffee is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4599933336",
@@ -5165,7 +6131,10 @@
     "longitude": 108.4441146850586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Statue of Golden Buddha",
+    "intro": "OpenTripMap lists Statue of Golden Buddha as a sculpture."
   },
   {
     "id": "OTM_VN_68_N6543860758",
@@ -5181,7 +6150,10 @@
     "longitude": 108.45154571533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thien Lam Church",
+    "intro": "OpenTripMap lists Thien Lam Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1160978742",
@@ -5197,7 +6169,10 @@
     "longitude": 108.4497299194336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Valley of Love",
+    "intro": "OpenTripMap lists Valley of Love as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4699135201",
@@ -5213,7 +6188,10 @@
     "longitude": 108.44438171386719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Golden Buddha",
+    "intro": "Golden Buddha is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6265499185",
@@ -5229,7 +6207,10 @@
     "longitude": 108.44737243652344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Архитектурные памятники мира в миниатюре",
+    "intro": "OpenTripMap lists Архитектурные памятники мира в миниатюре as a cultural site."
   },
   {
     "id": "OTM_VN_68_N6259080085",
@@ -5245,7 +6226,10 @@
     "longitude": 108.44740295410156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Достопримечательности мира в миниатюре",
+    "intro": "Достопримечательности мира в миниатюре is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6228532185",
@@ -5261,7 +6245,10 @@
     "longitude": 108.36876678466797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thit nuong ngon",
+    "intro": "OpenTripMap lists Thit nuong ngon as a museum."
   },
   {
     "id": "OTM_VN_68_N4438550789",
@@ -5277,7 +6264,10 @@
     "longitude": 108.43798828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "da lat Milk",
+    "intro": "OpenTripMap lists da lat Milk as a museum."
   },
   {
     "id": "OTM_VN_68_N1152349765",
@@ -5293,7 +6283,10 @@
     "longitude": 108.4398193359375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Don Basco",
+    "intro": "OpenTripMap lists Don Basco as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6521809485",
@@ -5309,7 +6302,10 @@
     "longitude": 108.43762969970703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dominican Sisters of Saint Rosa of Lima Congregation - St. Catherine Residence House for College Students",
+    "intro": "OpenTripMap lists Dominican Sisters of Saint Rosa of Lima Congregation - St. Catherine Residence House for College Students as a place of worship."
   },
   {
     "id": "OTM_VN_68_N6259346286",
@@ -5325,7 +6321,10 @@
     "longitude": 108.43048095703125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Pagoda (under construction)",
+    "intro": "OpenTripMap lists Pagoda (under construction) as a place of worship."
   },
   {
     "id": "OTM_VN_68_W618049068",
@@ -5341,7 +6340,10 @@
     "longitude": 108.43646240234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hoi Thanh Tin Lanh Viet Nam Chi Hoi Da Lat",
+    "intro": "OpenTripMap lists Hoi Thanh Tin Lanh Viet Nam Chi Hoi Da Lat as a church."
   },
   {
     "id": "OTM_VN_68_N6861462486",
@@ -5357,7 +6359,10 @@
     "longitude": 108.42926025390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Озеро Туен Лам",
+    "intro": "Озеро Туен Лам is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6987067786",
@@ -5373,7 +6378,10 @@
     "longitude": 108.26683044433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "пангур",
+    "intro": "OpenTripMap lists пангур as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4620468191",
@@ -5389,7 +6397,10 @@
     "longitude": 108.34940338134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bao dai",
+    "intro": "OpenTripMap lists Bao dai as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4644080689",
@@ -5405,7 +6416,10 @@
     "longitude": 108.35025787353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bao Dai Waterfall",
+    "intro": "OpenTripMap lists Bao Dai Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N7019446388",
@@ -5421,7 +6435,10 @@
     "longitude": 108.43907928466797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Spill Way",
+    "intro": "OpenTripMap lists Spill Way as a waterfall."
   },
   {
     "id": "OTM_VN_68_N6344633685",
@@ -5437,7 +6454,10 @@
     "longitude": 108.4444580078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Waterfall?",
+    "intro": "OpenTripMap lists Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N7958857687",
@@ -5453,7 +6473,10 @@
     "longitude": 108.44754028320312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mountain Ridge Trail to Datanla Waterfall",
+    "intro": "OpenTripMap lists Mountain Ridge Trail to Datanla Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N6546925785",
@@ -5469,7 +6492,10 @@
     "longitude": 108.42552947998047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "bao dai ; lang xi trum Waterfall",
+    "intro": "OpenTripMap lists bao dai ; lang xi trum Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N6861462191",
@@ -5485,7 +6511,10 @@
     "longitude": 108.421142578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Водопад Кам Ли",
+    "intro": "OpenTripMap lists Водопад Кам Ли as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4701301589",
@@ -5501,7 +6530,10 @@
     "longitude": 108.42105102539062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Cam Ly Waterfall",
+    "intro": "OpenTripMap lists Cam Ly Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N7260055485",
@@ -5517,7 +6549,10 @@
     "longitude": 108.47010803222656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Прен",
+    "intro": "OpenTripMap lists Прен as a waterfall."
   },
   {
     "id": "OTM_VN_68_N6228532186",
@@ -5533,7 +6568,10 @@
     "longitude": 108.44813537597656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hotel Lam Phan",
+    "intro": "OpenTripMap lists Hotel Lam Phan as a museum."
   },
   {
     "id": "OTM_VN_68_N4956619833",
@@ -5549,7 +6587,10 @@
     "longitude": 108.43415832519531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tiem an gia hoang",
+    "intro": "OpenTripMap lists Tiem an gia hoang as a museum."
   },
   {
     "id": "OTM_VN_68_N4961719222",
@@ -5565,7 +6606,10 @@
     "longitude": 108.43384552001953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Banh trang nuong vi la 17k",
+    "intro": "OpenTripMap lists Banh trang nuong vi la 17k as a museum."
   },
   {
     "id": "OTM_VN_68_N4961718923",
@@ -5581,7 +6625,10 @@
     "longitude": 108.4339599609375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Sua Dau xanh ngon",
+    "intro": "OpenTripMap lists Sua Dau xanh ngon as a museum."
   },
   {
     "id": "OTM_VN_68_N4956621222",
@@ -5597,7 +6644,10 @@
     "longitude": 108.43077850341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ngo quan",
+    "intro": "OpenTripMap lists Ngo quan as a museum."
   },
   {
     "id": "OTM_VN_68_N4961719022",
@@ -5613,7 +6663,10 @@
     "longitude": 108.43358612060547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Banh my chao 27",
+    "intro": "OpenTripMap lists Banh my chao 27 as a museum."
   },
   {
     "id": "OTM_VN_68_N4961718922",
@@ -5629,7 +6682,10 @@
     "longitude": 108.46355438232422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha Phap gan tu vien bo hoang",
+    "intro": "OpenTripMap lists Nha Phap gan tu vien bo hoang as a museum."
   },
   {
     "id": "OTM_VN_68_N4961720921",
@@ -5645,7 +6701,10 @@
     "longitude": 108.4218521118164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Biological museum",
+    "intro": "OpenTripMap lists Biological museum as a museum."
   },
   {
     "id": "OTM_VN_68_N6085697085",
@@ -5661,7 +6720,10 @@
     "longitude": 108.44570922851562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Cinestar",
+    "intro": "OpenTripMap lists Cinestar as a cultural site."
   },
   {
     "id": "OTM_VN_68_N1152347882",
@@ -5677,7 +6739,10 @@
     "longitude": 108.43616485595703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "3-4",
+    "intro": "OpenTripMap lists 3-4 as a cultural site."
   },
   {
     "id": "OTM_VN_68_N6149286485",
@@ -5693,7 +6758,10 @@
     "longitude": 108.36561584472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "cho lam",
+    "intro": "OpenTripMap lists cho lam as a cultural site."
   },
   {
     "id": "OTM_VN_68_N6547332885",
@@ -5709,7 +6777,10 @@
     "longitude": 108.4110336303711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Duong ham dieu khac-du lich",
+    "intro": "OpenTripMap lists Duong ham dieu khac-du lich as a cultural site."
   },
   {
     "id": "OTM_VN_68_N6548795185",
@@ -5725,7 +6796,10 @@
     "longitude": 108.40845489501953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "lang hoa van thanh moi",
+    "intro": "OpenTripMap lists lang hoa van thanh moi as a cultural site."
   },
   {
     "id": "OTM_VN_68_N6547426285",
@@ -5741,7 +6815,10 @@
     "longitude": 108.42630004882812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "ham ruou du lich",
+    "intro": "OpenTripMap lists ham ruou du lich as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4330865724",
@@ -5757,7 +6834,10 @@
     "longitude": 108.42808532714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Vuon hoa dao10 loi",
+    "intro": "OpenTripMap lists Vuon hoa dao10 loi as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4960234431",
@@ -5773,7 +6853,10 @@
     "longitude": 108.42979431152344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Lat",
+    "intro": "OpenTripMap lists Da Lat as a cultural site."
   },
   {
     "id": "OTM_VN_68_N5004024422",
@@ -5789,7 +6872,10 @@
     "longitude": 108.43403625488281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nguyen Tattoo Studio",
+    "intro": "OpenTripMap lists Nguyen Tattoo Studio as a cultural site."
   },
   {
     "id": "OTM_VN_68_N7079436287",
@@ -5805,7 +6891,10 @@
     "longitude": 108.43480682373047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Laneway with flower murals",
+    "intro": "OpenTripMap lists Laneway with flower murals as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4880374421",
@@ -5821,7 +6910,10 @@
     "longitude": 108.43479919433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nguyen Tattoo Studio",
+    "intro": "OpenTripMap lists Nguyen Tattoo Studio as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4746797222",
@@ -5837,7 +6929,10 @@
     "longitude": 108.43468475341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Viet Challenge Tours",
+    "intro": "OpenTripMap lists Viet Challenge Tours as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4426136289",
@@ -5853,7 +6948,10 @@
     "longitude": 108.44214630126953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha Van Hoa Thieu Nhi",
+    "intro": "OpenTripMap lists Nha Van Hoa Thieu Nhi as a cultural site."
   },
   {
     "id": "OTM_VN_68_N5423884722",
@@ -5869,7 +6967,10 @@
     "longitude": 108.47767639160156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Me And U homestay",
+    "intro": "OpenTripMap lists Me And U homestay as a cultural site."
   },
   {
     "id": "OTM_VN_68_N5811546454",
@@ -5885,7 +6986,10 @@
     "longitude": 108.43219757080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "strawberry 88",
+    "intro": "OpenTripMap lists strawberry 88 as a cultural site."
   },
   {
     "id": "OTM_VN_68_N5707915421",
@@ -5901,7 +7005,10 @@
     "longitude": 108.43356323242188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "view dep",
+    "intro": "OpenTripMap lists view dep as a cultural site."
   },
   {
     "id": "OTM_VN_68_W689473170",
@@ -5917,7 +7024,10 @@
     "longitude": 108.38018798828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia Trang An Hiep",
+    "intro": "OpenTripMap lists Nghia Trang An Hiep as a cemetery."
   },
   {
     "id": "OTM_VN_68_W473755163",
@@ -5933,7 +7043,10 @@
     "longitude": 108.41281127929688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia trang Du Sinh - Dai Hoa Tang Da Lat",
+    "intro": "OpenTripMap lists Nghia trang Du Sinh - Dai Hoa Tang Da Lat as a cemetery."
   },
   {
     "id": "OTM_VN_68_N4821934521",
@@ -5949,7 +7062,10 @@
     "longitude": 108.34993743896484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Van Duc Pagoda",
+    "intro": "OpenTripMap lists Van Duc Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1152344714",
@@ -5965,7 +7081,10 @@
     "longitude": 108.46150970458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tao Tac",
+    "intro": "OpenTripMap lists Tao Tac as a place of worship."
   },
   {
     "id": "OTM_VN_68_W542486131",
@@ -5981,7 +7100,10 @@
     "longitude": 108.41976928710938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha nguyen Man coi",
+    "intro": "OpenTripMap lists Nha nguyen Man coi as a place of worship."
   },
   {
     "id": "OTM_VN_68_W542486117",
@@ -5997,7 +7119,10 @@
     "longitude": 108.42237854003906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Couvent des Oiseaux",
+    "intro": "OpenTripMap lists Couvent des Oiseaux as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1152319884",
@@ -6013,7 +7138,10 @@
     "longitude": 108.45155334472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Gia Hoa",
+    "intro": "OpenTripMap lists Gia Hoa as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W463866440",
@@ -6029,7 +7157,10 @@
     "longitude": 108.43635559082031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "An Binh Church",
+    "intro": "OpenTripMap lists An Binh Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N1152318438",
@@ -6045,7 +7176,10 @@
     "longitude": 108.46029663085938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Minh Nguyet",
+    "intro": "OpenTripMap lists Minh Nguyet as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N1152312963",
@@ -6061,7 +7195,10 @@
     "longitude": 108.4596176147461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Truc Lam",
+    "intro": "OpenTripMap lists Truc Lam as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N1152347449",
@@ -6077,7 +7214,10 @@
     "longitude": 108.43017578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tue Quang",
+    "intro": "OpenTripMap lists Tue Quang as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N1152349231",
@@ -6093,7 +7233,10 @@
     "longitude": 108.43327331542969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ky Vien",
+    "intro": "OpenTripMap lists Ky Vien as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N4259838689",
@@ -6109,7 +7252,10 @@
     "longitude": 108.42485809326172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ngoc Da Monastery",
+    "intro": "OpenTripMap lists Ngoc Da Monastery as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_W475032481",
@@ -6125,7 +7271,10 @@
     "longitude": 108.41893005371094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Bao Pagoda",
+    "intro": "OpenTripMap lists Linh Bao Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N7142369187",
@@ -6141,7 +7290,10 @@
     "longitude": 108.34915161132812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Amazing wiev",
+    "intro": "OpenTripMap lists Amazing wiev as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7954051085",
@@ -6157,7 +7309,10 @@
     "longitude": 108.3475570678711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lake and Valley Viewpoint",
+    "intro": "OpenTripMap lists Lake and Valley Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7883592585",
@@ -6173,7 +7328,10 @@
     "longitude": 108.43970489501953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Stone cross",
+    "intro": "OpenTripMap lists Stone cross as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5614812721",
@@ -6189,7 +7347,10 @@
     "longitude": 108.2935791015625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bee Garden",
+    "intro": "Bee Garden is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4539465399",
@@ -6205,7 +7366,10 @@
     "longitude": 108.33330535888672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Big Blue Buda",
+    "intro": "Big Blue Buda is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5500442225",
@@ -6221,7 +7385,10 @@
     "longitude": 108.33380126953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Kæmpe Buddistisk tempel",
+    "intro": "Kæmpe Buddistisk tempel is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5419832526",
@@ -6237,7 +7404,10 @@
     "longitude": 108.43653106689453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Big Chicken Statue",
+    "intro": "Big Chicken Statue is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6398597585",
@@ -6253,7 +7423,10 @@
     "longitude": 108.44037628173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mountain Peak",
+    "intro": "Mountain Peak is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6861462190",
@@ -6269,7 +7442,10 @@
     "longitude": 108.44429779052734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Озеро Сюан Хыонг",
+    "intro": "Озеро Сюан Хыонг is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5872808085",
@@ -6285,7 +7461,10 @@
     "longitude": 108.44517517089844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Xuan Huong Lake",
+    "intro": "Xuan Huong Lake is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5462633521",
@@ -6301,7 +7480,10 @@
     "longitude": 108.46114349365234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "King palace (lonely planet)",
+    "intro": "King palace (lonely planet) is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4752125323",
@@ -6317,7 +7499,10 @@
     "longitude": 108.46759796142578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bao Dai Palace 1 - entrance",
+    "intro": "Bao Dai Palace 1 - entrance is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6938756966",
@@ -6333,7 +7518,10 @@
     "longitude": 108.48384094238281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Miso Villa",
+    "intro": "Miso Villa is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5500479422",
@@ -6349,7 +7537,10 @@
     "longitude": 108.34152221679688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Kaffe plantage",
+    "intro": "Kaffe plantage is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4912364521",
@@ -6365,7 +7556,10 @@
     "longitude": 108.3450927734375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Kho",
+    "intro": "Kho is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4368051989",
@@ -6381,7 +7575,10 @@
     "longitude": 108.41121673583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Clay Tunnels - Dalat Star",
+    "intro": "Clay Tunnels - Dalat Star is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6452250287",
@@ -6397,7 +7594,10 @@
     "longitude": 108.41802215576172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Flower Garden",
+    "intro": "Flower Garden is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4391504389",
@@ -6413,7 +7613,10 @@
     "longitude": 108.41815948486328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ride elephants",
+    "intro": "Ride elephants is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7200684585",
@@ -6429,7 +7632,10 @@
     "longitude": 108.43575286865234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Тропа в Храм",
+    "intro": "Тропа в Храм is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7200616186",
@@ -6445,7 +7651,10 @@
     "longitude": 108.43806457519531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Тротуар вдоль канала",
+    "intro": "Тротуар вдоль канала is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W407704132",
@@ -6461,7 +7670,10 @@
     "longitude": 108.43716430664062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Lat Night Market",
+    "intro": "Da Lat Night Market is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4644382089",
@@ -6477,7 +7689,10 @@
     "longitude": 108.45698547363281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Coffee plantation",
+    "intro": "Coffee plantation is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6475590461",
@@ -6493,7 +7708,10 @@
     "longitude": 108.47208404541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Khu Du Lich Prenn",
+    "intro": "Khu Du Lich Prenn is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6650055385",
@@ -6509,7 +7727,10 @@
     "longitude": 108.44815063476562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "No entry - just a fence",
+    "intro": "No entry - just a fence is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4135863789",
@@ -6525,7 +7746,10 @@
     "longitude": 108.44734191894531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "XQ Da Lat Historical Village",
+    "intro": "XQ Da Lat Historical Village is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4198641897",
@@ -6541,7 +7765,10 @@
     "longitude": 108.44771575927734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Centre historique de la broderie",
+    "intro": "Centre historique de la broderie is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4670435890",
@@ -6557,7 +7784,10 @@
     "longitude": 108.24063110351562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "adam_utit",
+    "intro": "OpenTripMap lists adam_utit as a memorial."
   },
   {
     "id": "OTM_VN_68_W689473836",
@@ -6573,7 +7803,10 @@
     "longitude": 108.38082885742188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nghia Trang Giao Xu An Hoa",
+    "intro": "OpenTripMap lists Nghia Trang Giao Xu An Hoa as a cemetery."
   },
   {
     "id": "OTM_VN_68_W689474175",
@@ -6589,7 +7822,10 @@
     "longitude": 108.3765869140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Giao Xu An Hoa",
+    "intro": "OpenTripMap lists Giao Xu An Hoa as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4620475793",
@@ -6605,7 +7841,10 @@
     "longitude": 108.35839080810547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Golden valley",
+    "intro": "OpenTripMap lists Golden valley as a waterfall."
   },
   {
     "id": "OTM_VN_68_N5666324924",
@@ -6621,7 +7860,10 @@
     "longitude": 108.36332702636719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Doi Co Hong",
+    "intro": "OpenTripMap lists Doi Co Hong as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4272525590",
@@ -6637,7 +7879,10 @@
     "longitude": 108.45172882080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Art Market",
+    "intro": "Art Market is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7293713085",
@@ -6653,7 +7898,10 @@
     "longitude": 108.48527526855469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Greenhouses",
+    "intro": "Greenhouses is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_Q23925858",
@@ -6669,7 +7917,10 @@
     "longitude": 108.19999694824219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Haut Dong Nai",
+    "intro": "OpenTripMap lists Haut Dong Nai as a mountain peak."
   },
   {
     "id": "OTM_VN_68_N4293297115",
@@ -6685,7 +7936,10 @@
     "longitude": 108.3827896118164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Golden Valley",
+    "intro": "OpenTripMap lists Golden Valley as a cultural site."
   },
   {
     "id": "OTM_VN_68_N2688028631",
@@ -6701,7 +7955,10 @@
     "longitude": 108.44073486328125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lang Biang",
+    "intro": "OpenTripMap lists Lang Biang as a mountain peak."
   },
   {
     "id": "OTM_VN_68_Q3217169",
@@ -6717,7 +7974,10 @@
     "longitude": 108.44100189208984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lang Bian",
+    "intro": "OpenTripMap lists Lang Bian as a mountain peak."
   },
   {
     "id": "OTM_VN_68_Q22680821",
@@ -6733,7 +7993,10 @@
     "longitude": 108.44999694824219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Langbiang",
+    "intro": "OpenTripMap lists Langbiang as a nature reserve."
   },
   {
     "id": "OTM_VN_68_N6152535085",
@@ -6749,7 +8012,10 @@
     "longitude": 108.36302185058594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Lang Cu Lan",
+    "intro": "OpenTripMap lists Lang Cu Lan as a cultural site."
   },
   {
     "id": "OTM_VN_68_N6267254693",
@@ -6765,7 +8031,10 @@
     "longitude": 108.4128189086914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tin Lanh B’Nor C Church",
+    "intro": "OpenTripMap lists Tin Lanh B’Nor C Church as a place of worship."
   },
   {
     "id": "OTM_VN_68_N5666387521",
@@ -6781,7 +8050,10 @@
     "longitude": 108.38407897949219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "cay thong Co Don",
+    "intro": "OpenTripMap lists cay thong Co Don as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7959462165",
@@ -6797,7 +8069,10 @@
     "longitude": 108.40206146240234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Trail to Mount Lang Biang",
+    "intro": "OpenTripMap lists Trail to Mount Lang Biang as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N6341135085",
@@ -6813,7 +8088,10 @@
     "longitude": 108.338623046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Blue lake",
+    "intro": "OpenTripMap lists Blue lake as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N2090212777",
@@ -6829,7 +8107,10 @@
     "longitude": 108.41352844238281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mont Lang Biang belvedere",
+    "intro": "OpenTripMap lists Mont Lang Biang belvedere as a mountain peak."
   },
   {
     "id": "OTM_VN_68_N6267330581",
@@ -6845,7 +8126,10 @@
     "longitude": 108.4457015991211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ong Mountain",
+    "intro": "OpenTripMap lists Ong Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_68_N4798005122",
@@ -6861,7 +8145,10 @@
     "longitude": 108.4130630493164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "K'ho Coffee",
+    "intro": "K'ho Coffee is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5276928222",
@@ -6877,7 +8164,10 @@
     "longitude": 108.38307189941406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "cay thong co don",
+    "intro": "cay thong co don is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6861462585",
@@ -6893,7 +8183,10 @@
     "longitude": 108.41696166992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Плато Лангбиан",
+    "intro": "Плато Лангбиан is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5514520623",
@@ -6909,7 +8202,10 @@
     "longitude": 108.42445373535156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Entry to mountain, 30k dong, march 2018",
+    "intro": "Entry to mountain, 30k dong, march 2018 is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6267330582",
@@ -6925,7 +8221,10 @@
     "longitude": 108.42426300048828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bang hieu Langbiang",
+    "intro": "Bang hieu Langbiang is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4330922989",
@@ -6941,7 +8240,10 @@
     "longitude": 108.34735870361328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ma Rung Lu Quan",
+    "intro": "OpenTripMap lists Ma Rung Lu Quan as a cultural site."
   },
   {
     "id": "OTM_VN_68_W875450495",
@@ -6957,7 +8259,10 @@
     "longitude": 108.94495391845703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Linh Quang Pagoda",
+    "intro": "OpenTripMap lists Linh Quang Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N5406330127",
@@ -6973,7 +8278,10 @@
     "longitude": 108.74238586425781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Vinh Hoa Train Station",
+    "intro": "Vinh Hoa Train Station is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5406330128",
@@ -6989,7 +8297,10 @@
     "longitude": 108.67420196533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Song Long Song Train Station",
+    "intro": "Song Long Song Train Station is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_Q10748415",
@@ -7005,7 +8316,10 @@
     "longitude": 108.7155532836914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hang, Binh Thuan Pagoda",
+    "intro": "OpenTripMap lists Hang, Binh Thuan Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_68_N4472648589",
@@ -7021,7 +8335,10 @@
     "longitude": 108.50505065917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "White sand dunes",
+    "intro": "OpenTripMap lists White sand dunes as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4661290790",
@@ -7037,7 +8354,10 @@
     "longitude": 108.5557632446289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dat Hai",
+    "intro": "OpenTripMap lists Dat Hai as a museum."
   },
   {
     "id": "OTM_VN_68_N3304098646",
@@ -7053,7 +8373,10 @@
     "longitude": 108.50817108154297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dai Tuong niem Bac Binh",
+    "intro": "OpenTripMap lists Dai Tuong niem Bac Binh as a memorial."
   },
   {
     "id": "OTM_VN_68_N3305270302",
@@ -7069,7 +8392,10 @@
     "longitude": 108.56632232666016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "To quoc Ghi cong",
+    "intro": "OpenTripMap lists To quoc Ghi cong as a memorial."
   },
   {
     "id": "OTM_VN_68_N4249974605",
@@ -7085,7 +8411,10 @@
     "longitude": 108.71583557128906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Co Thach",
+    "intro": "OpenTripMap lists Co Thach as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4920678826",
@@ -7101,7 +8430,10 @@
     "longitude": 108.71602630615234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "hang co thach Pagoda",
+    "intro": "OpenTripMap lists hang co thach Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_68_N4607152591",
@@ -7117,7 +8449,10 @@
     "longitude": 108.728271484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Market Place",
+    "intro": "Market Place is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4595604991",
@@ -7133,7 +8468,10 @@
     "longitude": 108.73191833496094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Chua Thien Tuong",
+    "intro": "OpenTripMap lists Chua Thien Tuong as a place of worship."
   },
   {
     "id": "OTM_VN_68_N5663132923",
@@ -7149,7 +8487,10 @@
     "longitude": 108.65855407714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Stop 8",
+    "intro": "Stop 8 is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N4661921812",
@@ -7165,7 +8506,10 @@
     "longitude": 108.56419372558594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Cua bien Phan Ri Cua",
+    "intro": "OpenTripMap lists Cua bien Phan Ri Cua as a museum."
   },
   {
     "id": "OTM_VN_68_N4663120294",
@@ -7181,7 +8525,10 @@
     "longitude": 108.56513977050781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha co giong tiem tap hoa",
+    "intro": "OpenTripMap lists Nha co giong tiem tap hoa as a museum."
   },
   {
     "id": "OTM_VN_68_N4663175790",
@@ -7197,7 +8544,10 @@
     "longitude": 108.5652847290039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Nha co nha may Tram",
+    "intro": "OpenTripMap lists Nha co nha may Tram as a museum."
   },
   {
     "id": "OTM_VN_68_N4663147093",
@@ -7213,7 +8563,10 @@
     "longitude": 108.57465362548828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Quyen-100k",
+    "intro": "OpenTripMap lists Quyen-100k as a museum."
   },
   {
     "id": "OTM_VN_68_N4605141689",
@@ -7229,7 +8582,10 @@
     "longitude": 108.7357406616211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dai Liet si",
+    "intro": "OpenTripMap lists Dai Liet si as a memorial."
   },
   {
     "id": "OTM_VN_68_N4609665795",
@@ -7245,7 +8601,10 @@
     "longitude": 108.73697662353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mieu Thanh Minh",
+    "intro": "OpenTripMap lists Mieu Thanh Minh as a place of worship."
   },
   {
     "id": "OTM_VN_68_N5663001624",
@@ -7261,7 +8620,10 @@
     "longitude": 108.60448455810547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Stop bo suoi",
+    "intro": "Stop bo suoi is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5662987525",
@@ -7277,7 +8639,10 @@
     "longitude": 108.5924072265625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Stop 7",
+    "intro": "Stop 7 is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5662987524",
@@ -7293,7 +8658,10 @@
     "longitude": 108.57978057861328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Campus 6 night",
+    "intro": "Campus 6 night is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5663001821",
@@ -7309,7 +8677,10 @@
     "longitude": 108.56864166259766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Stop 5",
+    "intro": "Stop 5 is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_Q42293656",
@@ -7325,7 +8696,10 @@
     "longitude": 108.57755279541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dan Vien Thanh Mau Chau Son Don Duong",
+    "intro": "OpenTripMap lists Dan Vien Thanh Mau Chau Son Don Duong as a monastery."
   },
   {
     "id": "OTM_VN_68_N5663001622",
@@ -7341,7 +8715,10 @@
     "longitude": 108.53236389160156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Stop 2 TN - PD",
+    "intro": "OpenTripMap lists Stop 2 TN - PD as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7019446389",
@@ -7357,7 +8734,10 @@
     "longitude": 108.53207397460938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Flower Gardens View",
+    "intro": "OpenTripMap lists Flower Gardens View as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N3377418953",
@@ -7373,7 +8753,10 @@
     "longitude": 108.59581756591797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Don Duong (Dran) Train Station",
+    "intro": "OpenTripMap lists Don Duong (Dran) Train Station as a historic building."
   },
   {
     "id": "OTM_VN_68_N6546337786",
@@ -7389,7 +8772,10 @@
     "longitude": 108.56033325195312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "doi che cau dat",
+    "intro": "OpenTripMap lists doi che cau dat as a cultural site."
   },
   {
     "id": "OTM_VN_68_N4698647291",
@@ -7405,7 +8791,10 @@
     "longitude": 108.50247955322266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Decent sized place on hill",
+    "intro": "OpenTripMap lists Decent sized place on hill as a place of worship."
   },
   {
     "id": "OTM_VN_68_N3377407366",
@@ -7421,7 +8810,10 @@
     "longitude": 108.53239440917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Le Bosquet Rail Station",
+    "intro": "OpenTripMap lists Le Bosquet Rail Station as a historic building."
   },
   {
     "id": "OTM_VN_68_N5666385423",
@@ -7437,7 +8829,10 @@
     "longitude": 108.51306915283203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Vuon Hoa Cam Tu Cau",
+    "intro": "OpenTripMap lists Vuon Hoa Cam Tu Cau as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5661583321",
@@ -7453,7 +8848,10 @@
     "longitude": 108.5013427734375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Da Lat Railway Tour Turnaround",
+    "intro": "Da Lat Railway Tour Turnaround is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W908997107",
@@ -7469,7 +8867,10 @@
     "longitude": 108.63777923583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Eo Gio Rail Station",
+    "intro": "OpenTripMap lists Eo Gio Rail Station as a historic building."
   },
   {
     "id": "OTM_VN_68_N3816819309",
@@ -7485,7 +8886,10 @@
     "longitude": 108.5476303100586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Tiger Waterfall (temporarily closed)",
+    "intro": "OpenTripMap lists Tiger Waterfall (temporarily closed) as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4380328692",
@@ -7501,7 +8905,10 @@
     "longitude": 108.5306396484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Railway Tunnel no. 4",
+    "intro": "OpenTripMap lists Railway Tunnel no. 4 as a museum."
   },
   {
     "id": "OTM_VN_68_N7019446390",
@@ -7517,7 +8924,10 @@
     "longitude": 108.53069305419922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Railway tunnel no.4",
+    "intro": "OpenTripMap lists Railway tunnel no.4 as a museum."
   },
   {
     "id": "OTM_VN_68_N4380328291",
@@ -7533,7 +8943,10 @@
     "longitude": 108.52985382080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Railway Tunnel no.5",
+    "intro": "OpenTripMap lists Railway Tunnel no.5 as a museum."
   },
   {
     "id": "OTM_VN_68_N5065340922",
@@ -7549,7 +8962,10 @@
     "longitude": 108.56082916259766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Cau Dat Tea hill",
+    "intro": "Cau Dat Tea hill is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5662987522",
@@ -7565,7 +8981,10 @@
     "longitude": 108.548583984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Stop 3",
+    "intro": "Stop 3 is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5663001623",
@@ -7581,7 +9000,10 @@
     "longitude": 108.55722045898438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Stop 4 lunch",
+    "intro": "Stop 4 lunch is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5662987523",
@@ -7597,7 +9019,10 @@
     "longitude": 108.56118774414062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Moc 3 tinh Lam dong - Ninh thuan - Binh thuan 1701m",
+    "intro": "Moc 3 tinh Lam dong - Ninh thuan - Binh thuan 1701m is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_R7143312",
@@ -7613,7 +9038,10 @@
     "longitude": 108.57376098632812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bidoup Nui Ba National Park",
+    "intro": "OpenTripMap lists Bidoup Nui Ba National Park as a national park."
   },
   {
     "id": "OTM_VN_68_N4744498924",
@@ -7629,7 +9057,10 @@
     "longitude": 108.52958679199219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Thien Thai Waterfall",
+    "intro": "OpenTripMap lists Thien Thai Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N7003724695",
@@ -7645,7 +9076,10 @@
     "longitude": 108.58440399169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "adante farm",
+    "intro": "OpenTripMap lists adante farm as a cultural site."
   },
   {
     "id": "OTM_VN_68_N7962958685",
@@ -7661,7 +9095,10 @@
     "longitude": 108.61417388916016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mountain and Woodland Viewpoint",
+    "intro": "OpenTripMap lists Mountain and Woodland Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7962958785",
@@ -7677,7 +9114,10 @@
     "longitude": 108.62918853759766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Mountain and Valley Viewpoint",
+    "intro": "OpenTripMap lists Mountain and Valley Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N7962958586",
@@ -7693,7 +9133,10 @@
     "longitude": 108.6987075805664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bidoup Nui Ba NP Hon Giao Biodiversity Trail",
+    "intro": "OpenTripMap lists Bidoup Nui Ba NP Hon Giao Biodiversity Trail as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N4782699320",
@@ -7709,7 +9152,10 @@
     "longitude": 108.58332061767578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Dinh Hon Giao",
+    "intro": "OpenTripMap lists Dinh Hon Giao as a mountain peak."
   },
   {
     "id": "OTM_VN_68_N7962958985",
@@ -7725,6 +9171,9 @@
     "longitude": 108.70015716552734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "River Crossing",
+    "intro": "OpenTripMap lists River Crossing as a viewpoint."
   }
 ]

@@ -13,7 +13,10 @@
     "longitude": 106.46749877929688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Welcome Gate to Quang Ninh province",
+    "intro": "OpenTripMap lists Welcome Gate to Quang Ninh province as a cultural site."
   },
   {
     "id": "OTM_VN_22_Q7850623",
@@ -29,7 +32,10 @@
     "longitude": 106.99099731445312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Tuan Chau Aquarium",
+    "intro": "OpenTripMap lists Tuan Chau Aquarium as a museum."
   },
   {
     "id": "OTM_VN_22_W683639731",
@@ -45,7 +51,10 @@
     "longitude": 106.95124816894531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Pearl Farm",
+    "intro": "Pearl Farm is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_W743192131",
@@ -61,7 +70,10 @@
     "longitude": 106.98670959472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dolphinarium (closed?)",
+    "intro": "Dolphinarium (closed?) is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_W676796082",
@@ -77,7 +89,10 @@
     "longitude": 106.99000549316406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Nghia trang Ha Khau",
+    "intro": "OpenTripMap lists Nghia trang Ha Khau as a cemetery."
   },
   {
     "id": "OTM_VN_22_N5329165421",
@@ -93,7 +108,10 @@
     "longitude": 106.98518371582031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Tuan Chau Island",
+    "intro": "Tuan Chau Island is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_W677629841",
@@ -109,7 +127,10 @@
     "longitude": 106.91761016845703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Loi Am Ha Pagoda",
+    "intro": "OpenTripMap lists Loi Am Ha Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_Q16481408",
@@ -125,7 +146,10 @@
     "longitude": 106.71900177001953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "The Complex of Yen Tu Monuments and Landscape",
+    "intro": "OpenTripMap lists The Complex of Yen Tu Monuments and Landscape as a historic building."
   },
   {
     "id": "OTM_VN_22_Q10802059",
@@ -141,7 +165,10 @@
     "longitude": 106.69750213623047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Mount Yen Tu",
+    "intro": "OpenTripMap lists Mount Yen Tu as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_N5834388839",
@@ -157,7 +184,10 @@
     "longitude": 106.50637817382812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Tuong dai van hoa thi xa Dong Trieu",
+    "intro": "OpenTripMap lists Tuong dai van hoa thi xa Dong Trieu as a memorial."
   },
   {
     "id": "OTM_VN_22_W501042413",
@@ -173,7 +203,10 @@
     "longitude": 106.62248229980469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Nghia trang liet si Dong Trieu",
+    "intro": "OpenTripMap lists Nghia trang liet si Dong Trieu as a memorial."
   },
   {
     "id": "OTM_VN_22_N4698512741",
@@ -189,7 +222,10 @@
     "longitude": 106.66412353515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Chua Hang Son",
+    "intro": "OpenTripMap lists Chua Hang Son as a place of worship."
   },
   {
     "id": "OTM_VN_22_N5502539221",
@@ -205,7 +241,10 @@
     "longitude": 106.6117172241211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Yen Duc Village puppet show",
+    "intro": "Yen Duc Village puppet show is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_W678143729",
@@ -221,7 +260,10 @@
     "longitude": 106.8435287475586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Giao xu Bieu Nghi Church",
+    "intro": "OpenTripMap lists Giao xu Bieu Nghi Church as a place of worship."
   },
   {
     "id": "OTM_VN_22_W501034153",
@@ -237,7 +279,10 @@
     "longitude": 106.7585678100586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dai tuong niem liet si",
+    "intro": "OpenTripMap lists Dai tuong niem liet si as a memorial."
   },
   {
     "id": "OTM_VN_22_W500948968",
@@ -253,7 +298,10 @@
     "longitude": 106.76416015625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Ba Vang Pagoda",
+    "intro": "OpenTripMap lists Ba Vang Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_N4698488290",
@@ -269,7 +317,10 @@
     "longitude": 106.79308319091797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "cong ty CP TM&XD Tien Dung Quang Ninh",
+    "intro": "OpenTripMap lists cong ty CP TM&XD Tien Dung Quang Ninh as a place of worship."
   },
   {
     "id": "OTM_VN_22_N5269460121",
@@ -285,7 +336,10 @@
     "longitude": 106.87307739257812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Nui da chong mountain - Rocky Husband",
+    "intro": "OpenTripMap lists Nui da chong mountain - Rocky Husband as a viewpoint."
   },
   {
     "id": "OTM_VN_22_N4888857415",
@@ -301,7 +355,10 @@
     "longitude": 106.71726989746094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Phat hoang Tran Nhan Tong",
+    "intro": "OpenTripMap lists Phat hoang Tran Nhan Tong as a place of worship."
   },
   {
     "id": "OTM_VN_22_W500829667",
@@ -317,7 +374,10 @@
     "longitude": 106.53742980957031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "An Sinh tho cac vi vua Tran Temple",
+    "intro": "OpenTripMap lists An Sinh tho cac vi vua Tran Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_N5369764332",
@@ -333,7 +393,10 @@
     "longitude": 106.86024475097656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Mountain Viewpoint",
+    "intro": "OpenTripMap lists Mountain Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_22_N5369786822",
@@ -349,7 +412,10 @@
     "longitude": 106.85316467285156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Stunning Mountain Road",
+    "intro": "Stunning Mountain Road is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_W678143560",
@@ -365,7 +431,10 @@
     "longitude": 106.88121032714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Trieu Pagoda",
+    "intro": "OpenTripMap lists Trieu Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_N5369786821",
@@ -381,7 +450,10 @@
     "longitude": 106.87645721435547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Valley Viewpoint",
+    "intro": "OpenTripMap lists Valley Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_22_W899707070",
@@ -397,7 +469,10 @@
     "longitude": 106.77014923095703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Rap hat Uong Bi",
+    "intro": "OpenTripMap lists Rap hat Uong Bi as a cultural site."
   },
   {
     "id": "OTM_VN_22_W677419383",
@@ -413,7 +488,10 @@
     "longitude": 106.99286651611328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Nha hat Lon thi tran Troi",
+    "intro": "OpenTripMap lists Nha hat Lon thi tran Troi as a cultural site."
   },
   {
     "id": "OTM_VN_22_W501225225",
@@ -429,7 +507,10 @@
     "longitude": 106.76832580566406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bieu tuong thanh pho Uong Bi",
+    "intro": "OpenTripMap lists Bieu tuong thanh pho Uong Bi as a memorial."
   },
   {
     "id": "OTM_VN_22_N4886986961",
@@ -445,7 +526,10 @@
     "longitude": 106.71714782714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dinh nui Yen Tu",
+    "intro": "OpenTripMap lists Dinh nui Yen Tu as a mountain peak."
   },
   {
     "id": "OTM_VN_22_N4886986344",
@@ -461,7 +545,10 @@
     "longitude": 106.71479797363281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dong Pagoda",
+    "intro": "OpenTripMap lists Dong Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_22_W914593350",
@@ -477,7 +564,10 @@
     "longitude": 107.06526184082031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bai Chay Bridge",
+    "intro": "OpenTripMap lists Bai Chay Bridge as a bridge."
   },
   {
     "id": "OTM_VN_22_Q1537215",
@@ -493,7 +583,10 @@
     "longitude": 107.4070816040039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Cat Ba National Park",
+    "intro": "OpenTripMap lists Cat Ba National Park as a national park."
   },
   {
     "id": "OTM_VN_22_N4730928605",
@@ -509,7 +602,10 @@
     "longitude": 107.0172119140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Thien Cung Cave",
+    "intro": "OpenTripMap lists Thien Cung Cave as a cave."
   },
   {
     "id": "OTM_VN_22_N4730928606",
@@ -525,7 +621,10 @@
     "longitude": 107.01866149902344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dau Go Cave",
+    "intro": "OpenTripMap lists Dau Go Cave as a cave."
   },
   {
     "id": "OTM_VN_22_N995292463",
@@ -541,7 +640,10 @@
     "longitude": 107.01813507080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Floating Village",
+    "intro": "Floating Village is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N6006695609",
@@ -557,7 +659,10 @@
     "longitude": 107.1304931640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Cave Entrance to laguna (free)",
+    "intro": "Cave Entrance to laguna (free) is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N5636738321",
@@ -573,7 +678,10 @@
     "longitude": 107.12998962402344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Skull Island (King Kong Movie)",
+    "intro": "Skull Island (King Kong Movie) is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N4730877540",
@@ -589,7 +697,10 @@
     "longitude": 107.1179428100586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Cua Van",
+    "intro": "Cua Van is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N994065796",
@@ -605,7 +716,10 @@
     "longitude": 107.08457946777344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dong Me Cung",
+    "intro": "OpenTripMap lists Dong Me Cung as a cave."
   },
   {
     "id": "OTM_VN_22_N3887702636",
@@ -621,7 +735,10 @@
     "longitude": 107.1070785522461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Skall Cave",
+    "intro": "OpenTripMap lists Skall Cave as a cave."
   },
   {
     "id": "OTM_VN_22_N3887713515",
@@ -637,7 +754,10 @@
     "longitude": 107.10787963867188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Hang Nic",
+    "intro": "OpenTripMap lists Hang Nic as a cave."
   },
   {
     "id": "OTM_VN_22_N5502493621",
@@ -653,7 +773,10 @@
     "longitude": 107.16458892822266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Vung Viet floating village",
+    "intro": "Vung Viet floating village is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N6318162906",
@@ -669,7 +792,10 @@
     "longitude": 107.01277923583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "CGV Ha Long",
+    "intro": "OpenTripMap lists CGV Ha Long as a cultural site."
   },
   {
     "id": "OTM_VN_22_N4785696122",
@@ -685,7 +811,10 @@
     "longitude": 107.01469421386719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Huy Hoang Water Puppet Theatre",
+    "intro": "OpenTripMap lists Huy Hoang Water Puppet Theatre as a cultural site."
   },
   {
     "id": "OTM_VN_22_N5571227421",
@@ -701,7 +830,10 @@
     "longitude": 107.043701171875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Viewing Tower",
+    "intro": "OpenTripMap lists Viewing Tower as a viewpoint."
   },
   {
     "id": "OTM_VN_22_N5433015125",
@@ -717,7 +849,10 @@
     "longitude": 107.04971313476562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Sun World theme park",
+    "intro": "Sun World theme park is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N6704380387",
@@ -733,7 +868,10 @@
     "longitude": 107.0481185913086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "du lich",
+    "intro": "OpenTripMap lists du lich as a cultural site."
   },
   {
     "id": "OTM_VN_22_W676796113",
@@ -749,7 +887,10 @@
     "longitude": 107.00235748291016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Chua Tieu Dao Communal House",
+    "intro": "OpenTripMap lists Chua Tieu Dao Communal House as a place of worship."
   },
   {
     "id": "OTM_VN_22_W676796073",
@@ -765,7 +906,10 @@
     "longitude": 107.00096130371094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Minh Tam Pagoda",
+    "intro": "OpenTripMap lists Minh Tam Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_W674419334",
@@ -781,7 +925,10 @@
     "longitude": 107.04963684082031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Cai Lan cu Temple",
+    "intro": "OpenTripMap lists Cai Lan cu Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_N7044140886",
@@ -797,7 +944,10 @@
     "longitude": 107.05570220947266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Halong International Cruise Port",
+    "intro": "Halong International Cruise Port is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N6313934207",
@@ -813,7 +963,10 @@
     "longitude": 107.07274627685547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Koi Bridge",
+    "intro": "OpenTripMap lists Koi Bridge as a viewpoint."
   },
   {
     "id": "OTM_VN_22_N4453536667",
@@ -829,7 +982,10 @@
     "longitude": 107.078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bai Tho Mountain",
+    "intro": "OpenTripMap lists Bai Tho Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_22_N5652189821",
@@ -845,7 +1001,10 @@
     "longitude": 107.07799530029297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bai Tho Mountain",
+    "intro": "OpenTripMap lists Bai Tho Mountain as a viewpoint."
   },
   {
     "id": "OTM_VN_22_N6897850386",
@@ -861,7 +1020,10 @@
     "longitude": 107.0792465209961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Poem Mountain Entry - Garded by a policeman 19-oct-19",
+    "intro": "OpenTripMap lists Poem Mountain Entry - Garded by a policeman 19-oct-19 as a viewpoint."
   },
   {
     "id": "OTM_VN_22_W674228574",
@@ -877,7 +1039,10 @@
     "longitude": 107.0823745727539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Hon Gai Church",
+    "intro": "OpenTripMap lists Hon Gai Church as a place of worship."
   },
   {
     "id": "OTM_VN_22_N6314163138",
@@ -893,7 +1058,10 @@
     "longitude": 107.09059143066406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Tuong dai dong chi Vu Van Hieu",
+    "intro": "OpenTripMap lists Tuong dai dong chi Vu Van Hieu as a memorial."
   },
   {
     "id": "OTM_VN_22_W674228542",
@@ -909,7 +1077,10 @@
     "longitude": 107.08519744873047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Thap Dong Ho",
+    "intro": "Thap Dong Ho is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N6314162950",
@@ -925,7 +1096,10 @@
     "longitude": 107.09156036376953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dai tuong niem Liet si Ha Long",
+    "intro": "OpenTripMap lists Dai tuong niem Liet si Ha Long as a memorial."
   },
   {
     "id": "OTM_VN_22_W676780280",
@@ -941,7 +1115,10 @@
     "longitude": 107.11104583740234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Giao ho Hong Hai Church",
+    "intro": "OpenTripMap lists Giao ho Hong Hai Church as a place of worship."
   },
   {
     "id": "OTM_VN_22_N5395107122",
@@ -957,7 +1134,10 @@
     "longitude": 107.0975570678711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Quang Ninh Museum",
+    "intro": "OpenTripMap lists Quang Ninh Museum as a museum."
   },
   {
     "id": "OTM_VN_22_N6332183385",
@@ -973,7 +1153,10 @@
     "longitude": 107.17069244384766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Tran Ai Linh Tu Temple",
+    "intro": "OpenTripMap lists Tran Ai Linh Tu Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_W675567588",
@@ -989,7 +1172,10 @@
     "longitude": 107.15213775634766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Quang Nghiem Pagoda",
+    "intro": "OpenTripMap lists Quang Nghiem Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_W675996045",
@@ -1005,7 +1191,10 @@
     "longitude": 107.15872955322266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "lang Ha Phong Communal House",
+    "intro": "OpenTripMap lists lang Ha Phong Communal House as a place of worship."
   },
   {
     "id": "OTM_VN_22_N5858401285",
@@ -1021,7 +1210,10 @@
     "longitude": 107.15509033203125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "เดนทางจาก halong bay ไป mongguy",
+    "intro": "เดนทางจาก halong bay ไป mongguy is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_W498065942",
@@ -1037,7 +1229,10 @@
     "longitude": 107.47046661376953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Hidden beach",
+    "intro": "OpenTripMap lists Hidden beach as a beach."
   },
   {
     "id": "OTM_VN_22_N5973661786",
@@ -1053,7 +1248,10 @@
     "longitude": 107.48953247070312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Temple",
+    "intro": "OpenTripMap lists Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_N4155614989",
@@ -1069,7 +1267,10 @@
     "longitude": 107.49651336669922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Buddha Temple",
+    "intro": "OpenTripMap lists Buddha Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_N6367480301",
@@ -1085,7 +1286,10 @@
     "longitude": 107.31244659423828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Linh Son",
+    "intro": "OpenTripMap lists Linh Son as a mountain peak."
   },
   {
     "id": "OTM_VN_22_W673097001",
@@ -1101,7 +1305,10 @@
     "longitude": 107.07511901855469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Temple to King Le Thanh Tong",
+    "intro": "OpenTripMap lists Temple to King Le Thanh Tong as a place of worship."
   },
   {
     "id": "OTM_VN_22_W674228648",
@@ -1117,7 +1324,10 @@
     "longitude": 107.07400512695312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Mua roi nuoc Anh Trang",
+    "intro": "OpenTripMap lists Mua roi nuoc Anh Trang as a cultural site."
   },
   {
     "id": "OTM_VN_22_N6319535050",
@@ -1133,7 +1343,10 @@
     "longitude": 107.03528594970703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bai Chay Mountain",
+    "intro": "OpenTripMap lists Bai Chay Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_22_W673097060",
@@ -1149,7 +1362,10 @@
     "longitude": 107.04705810546875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bai Chay",
+    "intro": "OpenTripMap lists Bai Chay as a beach."
   },
   {
     "id": "OTM_VN_22_W673345614",
@@ -1165,7 +1381,10 @@
     "longitude": 107.03913116455078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bai Chay",
+    "intro": "OpenTripMap lists Bai Chay as a beach."
   },
   {
     "id": "OTM_VN_22_W673345611",
@@ -1181,7 +1400,10 @@
     "longitude": 107.03170776367188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bai Chay",
+    "intro": "OpenTripMap lists Bai Chay as a beach."
   },
   {
     "id": "OTM_VN_22_W675995973",
@@ -1197,7 +1419,10 @@
     "longitude": 107.14778900146484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Nghia trang Goc Khe",
+    "intro": "OpenTripMap lists Nghia trang Goc Khe as a cemetery."
   },
   {
     "id": "OTM_VN_22_W674228634",
@@ -1213,7 +1438,10 @@
     "longitude": 107.07197570800781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Zen Garden",
+    "intro": "Zen Garden is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N3223452251",
@@ -1229,7 +1457,10 @@
     "longitude": 107.09778594970703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Oyster Farm",
+    "intro": "Oyster Farm is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N3494811567",
@@ -1245,7 +1476,10 @@
     "longitude": 107.08885955810547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Pelican Cave",
+    "intro": "OpenTripMap lists Pelican Cave as a cave."
   },
   {
     "id": "OTM_VN_22_N5246605622",
@@ -1261,7 +1495,10 @@
     "longitude": 107.0960922241211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "kayaking",
+    "intro": "kayaking is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N2797595065",
@@ -1277,7 +1514,10 @@
     "longitude": 107.0959701538086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Hang Luon",
+    "intro": "OpenTripMap lists Hang Luon as a cave."
   },
   {
     "id": "OTM_VN_22_W677038212",
@@ -1293,7 +1533,10 @@
     "longitude": 107.04320526123047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Nhac nuoc",
+    "intro": "OpenTripMap lists Nhac nuoc as a cultural site."
   },
   {
     "id": "OTM_VN_22_W674228548",
@@ -1309,7 +1552,10 @@
     "longitude": 107.08356475830078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Quan Son Temple",
+    "intro": "OpenTripMap lists Quan Son Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_W680054145",
@@ -1325,7 +1571,10 @@
     "longitude": 107.29673767089844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Vung Duc Temple",
+    "intro": "OpenTripMap lists Vung Duc Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_N6367480869",
@@ -1341,7 +1590,10 @@
     "longitude": 107.31539154052734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Hon Mot",
+    "intro": "OpenTripMap lists Hon Mot as a mountain peak."
   },
   {
     "id": "OTM_VN_22_W677419358",
@@ -1357,7 +1609,10 @@
     "longitude": 107.002197265625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Nghia trang Liet si huyen Hoanh Bo",
+    "intro": "OpenTripMap lists Nghia trang Liet si huyen Hoanh Bo as a cemetery."
   },
   {
     "id": "OTM_VN_22_N7092510525",
@@ -1373,7 +1628,10 @@
     "longitude": 107.2756118774414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Hang Ma Ba Dung",
+    "intro": "OpenTripMap lists Hang Ma Ba Dung as a place of worship."
   },
   {
     "id": "OTM_VN_22_N6356206243",
@@ -1389,7 +1647,10 @@
     "longitude": 107.25904846191406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Cao Lam Temple",
+    "intro": "OpenTripMap lists Cao Lam Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_W679438389",
@@ -1405,7 +1666,10 @@
     "longitude": 107.28692626953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Giao xu Cam Pha Church",
+    "intro": "OpenTripMap lists Giao xu Cam Pha Church as a place of worship."
   },
   {
     "id": "OTM_VN_22_W680054381",
@@ -1421,7 +1685,10 @@
     "longitude": 107.2960433959961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Ong Hoang Doi Temple",
+    "intro": "OpenTripMap lists Ong Hoang Doi Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_N3724371247",
@@ -1437,7 +1704,10 @@
     "longitude": 107.36907958984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Tran Quoc Tang",
+    "intro": "OpenTripMap lists Tran Quoc Tang as a sculpture."
   },
   {
     "id": "OTM_VN_22_W680690057",
@@ -1453,7 +1723,10 @@
     "longitude": 107.36954498291016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Trung Temple",
+    "intro": "OpenTripMap lists Trung Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_W368583847",
@@ -1469,7 +1742,10 @@
     "longitude": 107.36907958984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Cua Ong Temple",
+    "intro": "OpenTripMap lists Cua Ong Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_N4778026926",
@@ -1485,7 +1761,10 @@
     "longitude": 107.42176055908203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Khu 4 thi tran cai rong huyen van don tinh quang ninh",
+    "intro": "OpenTripMap lists Khu 4 thi tran cai rong huyen van don tinh quang ninh as a historic site."
   },
   {
     "id": "OTM_VN_22_W678843319",
@@ -1501,7 +1780,10 @@
     "longitude": 107.26041412353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dong Cuong Vong Tu Temple",
+    "intro": "OpenTripMap lists Dong Cuong Vong Tu Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_W679438550",
@@ -1517,7 +1799,10 @@
     "longitude": 107.28384399414062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Nha Van hoa Cong Nhan Cam Pha",
+    "intro": "OpenTripMap lists Nha Van hoa Cong Nhan Cam Pha as a cultural site."
   },
   {
     "id": "OTM_VN_22_W625066525",
@@ -1533,7 +1818,10 @@
     "longitude": 107.30693054199219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Pha Thien Pagoda",
+    "intro": "OpenTripMap lists Pha Thien Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_N4631597517",
@@ -1549,7 +1837,10 @@
     "longitude": 107.17130279541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Khe Na",
+    "intro": "OpenTripMap lists Khe Na as a mountain peak."
   },
   {
     "id": "OTM_VN_22_N1501604360",
@@ -1565,7 +1856,10 @@
     "longitude": 107.36284637451172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1300/4",
+    "intro": "OpenTripMap lists 1300/4 as a memorial."
   },
   {
     "id": "OTM_VN_22_N4775482115",
@@ -1581,7 +1875,10 @@
     "longitude": 107.51518249511719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Nang Tien Mountain",
+    "intro": "OpenTripMap lists Nang Tien Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_22_N4940164422",
@@ -1597,7 +1894,10 @@
     "longitude": 107.76323699951172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bai lua trai",
+    "intro": "Bai lua trai is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N4940136730",
@@ -1613,7 +1913,10 @@
     "longitude": 107.76793670654297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Golden HT",
+    "intro": "Golden HT is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N4940136729",
@@ -1629,7 +1932,10 @@
     "longitude": 107.76795196533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Golden HT",
+    "intro": "Golden HT is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N4775482116",
@@ -1645,7 +1951,10 @@
     "longitude": 107.57424926757812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Van Hoa Mountain",
+    "intro": "OpenTripMap lists Van Hoa Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_22_N1608499060",
@@ -1661,7 +1970,10 @@
     "longitude": 107.50489807128906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Cai Bau Pagoda",
+    "intro": "OpenTripMap lists Cai Bau Pagoda as a place of worship."
   },
   {
     "id": "OTM_VN_22_N4599216290",
@@ -1677,7 +1989,10 @@
     "longitude": 107.5968017578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dinh Thuong-90 Le Luong",
+    "intro": "OpenTripMap lists Dinh Thuong-90 Le Luong as a viewpoint."
   },
   {
     "id": "OTM_VN_22_W662555829",
@@ -1693,7 +2008,10 @@
     "longitude": 107.94310760498047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Van Ninh Pagoda",
+    "intro": "OpenTripMap lists Van Ninh Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_N5803473325",
@@ -1709,7 +2027,10 @@
     "longitude": 107.96939849853516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Do Mountain",
+    "intro": "OpenTripMap lists Do Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_22_N4634238323",
@@ -1725,7 +2046,10 @@
     "longitude": 107.54750061035156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Cao Ba Lanh",
+    "intro": "OpenTripMap lists Cao Ba Lanh as a mountain peak."
   },
   {
     "id": "OTM_VN_22_N4936727363",
@@ -1741,7 +2065,10 @@
     "longitude": 107.57081604003906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "song Mooc Waterfall",
+    "intro": "song Mooc Waterfall is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N5792111783",
@@ -1757,7 +2084,10 @@
     "longitude": 107.92229461669922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1364(2)",
+    "intro": "OpenTripMap lists 1364(2) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111813",
@@ -1773,7 +2103,10 @@
     "longitude": 107.96690368652344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1368(2)",
+    "intro": "OpenTripMap lists 1368(2) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111812",
@@ -1789,7 +2122,10 @@
     "longitude": 107.96614074707031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1368(1)",
+    "intro": "OpenTripMap lists 1368(1) as a memorial."
   },
   {
     "id": "OTM_VN_22_W611934160",
@@ -1805,7 +2141,10 @@
     "longitude": 107.9551773071289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Ninh Duong Parish Church",
+    "intro": "OpenTripMap lists Ninh Duong Parish Church as a place of worship."
   },
   {
     "id": "OTM_VN_22_N8998746156",
@@ -1821,7 +2160,10 @@
     "longitude": 107.96235656738281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Dai liet si",
+    "intro": "OpenTripMap lists Dai liet si as a war memorial."
   },
   {
     "id": "OTM_VN_22_W610529440",
@@ -1837,7 +2179,10 @@
     "longitude": 107.97920227050781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Xuan Lan Pagoda",
+    "intro": "OpenTripMap lists Xuan Lan Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_N5792111796",
@@ -1853,7 +2198,10 @@
     "longitude": 107.95487976074219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1367(2)",
+    "intro": "OpenTripMap lists 1367(2) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111795",
@@ -1869,7 +2217,10 @@
     "longitude": 107.95602416992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1367(1)",
+    "intro": "OpenTripMap lists 1367(1) as a memorial."
   },
   {
     "id": "OTM_VN_22_W286780025",
@@ -1885,7 +2236,10 @@
     "longitude": 107.96858978271484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Beilun Bridge",
+    "intro": "OpenTripMap lists Beilun Bridge as a bridge."
   },
   {
     "id": "OTM_VN_22_W610783746",
@@ -1901,7 +2255,10 @@
     "longitude": 107.9653091430664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Xa Tac Temple",
+    "intro": "Xa Tac Temple is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_N5792111822",
@@ -1917,7 +2274,10 @@
     "longitude": 107.97938537597656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1370(1)",
+    "intro": "OpenTripMap lists 1370(1) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111814",
@@ -1933,7 +2293,10 @@
     "longitude": 107.96475219726562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1368(3)",
+    "intro": "OpenTripMap lists 1368(3) as a memorial."
   },
   {
     "id": "OTM_VN_22_W971390960",
@@ -1949,7 +2312,10 @@
     "longitude": 107.96965789794922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Giao ho Mong Cai Church",
+    "intro": "OpenTripMap lists Giao ho Mong Cai Church as a place of worship."
   },
   {
     "id": "OTM_VN_22_W971999801",
@@ -1965,7 +2331,10 @@
     "longitude": 107.92870330810547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Linh Son Pagoda",
+    "intro": "OpenTripMap lists Linh Son Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_W384652650",
@@ -1981,7 +2350,10 @@
     "longitude": 107.97400665283203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Xuan Ninh Catholic Church",
+    "intro": "OpenTripMap lists Xuan Ninh Catholic Church as a church."
   },
   {
     "id": "OTM_VN_22_N8998748123",
@@ -1997,7 +2369,10 @@
     "longitude": 107.96735382080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Duc Vong Mountain",
+    "intro": "OpenTripMap lists Duc Vong Mountain as a mountain peak."
   },
   {
     "id": "OTM_VN_22_N5792111830",
@@ -2013,7 +2388,10 @@
     "longitude": 107.99846649169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1371(3)",
+    "intro": "OpenTripMap lists 1371(3) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111829",
@@ -2029,7 +2407,10 @@
     "longitude": 107.99944305419922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1371(2)",
+    "intro": "OpenTripMap lists 1371(2) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111817",
@@ -2045,7 +2426,10 @@
     "longitude": 107.968994140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1369(2)",
+    "intro": "OpenTripMap lists 1369(2) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111816",
@@ -2061,7 +2445,10 @@
     "longitude": 107.96814727783203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1369(1)",
+    "intro": "OpenTripMap lists 1369(1) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111828",
@@ -2077,7 +2464,10 @@
     "longitude": 107.9983901977539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1371(1)",
+    "intro": "OpenTripMap lists 1371(1) as a memorial."
   },
   {
     "id": "OTM_VN_22_W610783696",
@@ -2093,7 +2483,10 @@
     "longitude": 108.01570892333984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Tra Co Village Temple",
+    "intro": "OpenTripMap lists Tra Co Village Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_W610783646",
@@ -2109,7 +2502,10 @@
     "longitude": 108.0127944946289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Van Linh Khanh Pagoda",
+    "intro": "OpenTripMap lists Van Linh Khanh Pagoda as a Buddhist site."
   },
   {
     "id": "OTM_VN_22_N5784054226",
@@ -2125,7 +2521,10 @@
     "longitude": 108.01171875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Bieu tuong du lich nga ba Tra Co",
+    "intro": "Bieu tuong du lich nga ba Tra Co is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_22_W610783687",
@@ -2141,7 +2540,10 @@
     "longitude": 108.01976013183594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Thien Hau Thanh Mau Temple",
+    "intro": "OpenTripMap lists Thien Hau Thanh Mau Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_W610783665",
@@ -2157,7 +2559,10 @@
     "longitude": 108.03791809082031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Tra Co Catholic Church",
+    "intro": "OpenTripMap lists Tra Co Catholic Church as a place of worship."
   },
   {
     "id": "OTM_VN_22_N8725594617",
@@ -2173,7 +2578,10 @@
     "longitude": 108.04973602294922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Ben Dau",
+    "intro": "OpenTripMap lists Ben Dau as a museum."
   },
   {
     "id": "OTM_VN_22_W610783660",
@@ -2189,7 +2597,10 @@
     "longitude": 108.0535888671875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Trang Vi Village Temple",
+    "intro": "OpenTripMap lists Trang Vi Village Temple as a place of worship."
   },
   {
     "id": "OTM_VN_22_N3099046008",
@@ -2205,7 +2616,10 @@
     "longitude": 108.06917572021484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Sa Vi Cape",
+    "intro": "OpenTripMap lists Sa Vi Cape as a viewpoint."
   },
   {
     "id": "OTM_VN_22_W384652653",
@@ -2221,7 +2635,10 @@
     "longitude": 108.06756591796875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Cum Thong tin Co dong bien gioi Sa Vi",
+    "intro": "OpenTripMap lists Cum Thong tin Co dong bien gioi Sa Vi as a cultural site."
   },
   {
     "id": "OTM_VN_22_N8725594817",
@@ -2237,7 +2654,10 @@
     "longitude": 108.03752899169922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "Ben Duy",
+    "intro": "OpenTripMap lists Ben Duy as a museum."
   },
   {
     "id": "OTM_VN_22_N5792111834",
@@ -2253,7 +2673,10 @@
     "longitude": 108.00899505615234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1372(1)",
+    "intro": "OpenTripMap lists 1372(1) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111837",
@@ -2269,7 +2692,10 @@
     "longitude": 108.01019287109375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1372(3)",
+    "intro": "OpenTripMap lists 1372(3) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111840",
@@ -2285,7 +2711,10 @@
     "longitude": 108.03736877441406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1374",
+    "intro": "OpenTripMap lists 1374 as a memorial."
   },
   {
     "id": "OTM_VN_22_N5792111839",
@@ -2301,7 +2730,10 @@
     "longitude": 108.0345687866211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "1373(2)",
+    "intro": "OpenTripMap lists 1373(2) as a memorial."
   },
   {
     "id": "OTM_VN_22_N5790023521",
@@ -2317,6 +2749,9 @@
     "longitude": 108.03865051269531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "cityEn": "Quang Ninh",
+    "nameEn": "To Chim Mountain",
+    "intro": "OpenTripMap lists To Chim Mountain as a mountain peak."
   }
 ]

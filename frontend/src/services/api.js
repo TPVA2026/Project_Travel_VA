@@ -245,41 +245,15 @@ export async function fetchDestinations() {
   return Array.isArray(body.destinations) ? body.destinations : [];
 }
 
-/**
- * Display-only snapshot of the curated Huê place metadata.
- * The backend stays the source of truth for grounding, costs and statuses; this
- * snapshot only turns place ids into readable names/hours/prices in the UI.
- * Unknown ids are never guessed and are shown as ids by the caller.
- */
-const PLACE_CATALOG = [
-  { id: "ATTR_H_01", name: "lăng Khải Định", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Núi Châu Chữ, phường Thủy Xuân, thành phố Huế", openingHours: "07:00 - 17:30", priceVnd: 150000, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_02", name: "Cung An Định", type: 'sightseeing', destinationId: "H", city: "Huế", address: "97 Phan Đình Phùng, thành phố Huế", openingHours: "07:00 - 17:00", priceVnd: 25000, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_03", name: "Đại Nội", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Đường 23/8, phường Phú Xuân, thành phố Huế", openingHours: "07:00 - 17:30", priceVnd: 200000, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_04", name: "Bến Xưa Vỹ Dạ", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Kiệt 73 Nguyễn Sinh Cung, Vỹ Dạ, Huế", openingHours: "tự do", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_05", name: "chợ Đông Ba", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Đường Trần Hưng Đạo, bên sông Hương, thành phố Huế", openingHours: "07:00 - 19:00", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_06", name: "làng nón bài thơ Tây Hồ", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Thôn Tây Hồ, xã Phú Hồ, huyện Phú Vang, Thừa Thiên Huế", openingHours: "không cố định", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_07", name: "Quốc Học Huế", type: 'sightseeing', destinationId: "H", city: "Huế", address: "12 Lê Lợi, phường Thuận Hóa, thành phố Huế", openingHours: "Ngày trong tuần: buổi chiều; Chủ nhật: cả ngày", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_08", name: "Làng Hương Thủy Xuân", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Đường Huyền Trân Công Chúa, phường Thủy Xuân, Huế", openingHours: "09:00 - 22:00", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_09", name: "Chùa Thiên Mụ", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Đồi Hà Khê, khu vực Kim Long, Huế", openingHours: "24/7", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_10", name: "Cầu Trường Tiền", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Cầu Trường Tiền, bắc qua sông Hương, Huế", openingHours: "tự do", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "REST_H_01", name: "Quán bánh O Lé", type: 'dining', destinationId: "H", city: "Huế", address: "9/17, kiệt 104 Kim Long, thành phố Huế", openingHours: "11:00 - 20:00", priceVnd: null, priceDisplay: "35.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_02", name: "Bánh ướt - Bún thịt nướng Huyền Anh", type: 'dining', destinationId: "H", city: "Huế", address: "50 Kim Long, thành phố Huế", openingHours: null, priceVnd: null, priceDisplay: null, priceScope: "unspecified", costStatus: 'NO_DATA' },
-  { id: "REST_H_03", name: "Bún giấm nuốc Gia Hội", type: 'dining', destinationId: "H", city: "Huế", address: "02 Chi Lăng, phường Phú Cát, thành phố Huế", openingHours: "15:00 - 18:00", priceVnd: null, priceDisplay: "30.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_04", name: "Quán hến Hoa Đông", type: 'dining', destinationId: "H", city: "Huế", address: "64 kiệt 7 Ưng Bình, Huế", openingHours: "07:00 - 22:00", priceVnd: null, priceDisplay: "7.000 - 10.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_05", name: "Bún bò mệ Kéo", type: 'dining', destinationId: "H", city: "Huế", address: "20 Bạch Đằng, Huế", openingHours: "06:00 - 10:00", priceVnd: null, priceDisplay: "20.000 - 30.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_06", name: "Cơm niêu chạn", type: 'dining', destinationId: "H", city: "Huế", address: "1 Nguyễn Thái Học, Huế", openingHours: "08:00 - 22:00", priceVnd: null, priceDisplay: "50.000 - 250.000 VND", priceScope: "unspecified", costStatus: 'NO_DATA' },
-  { id: "REST_H_07", name: "Bánh mì O Tho", type: 'dining', destinationId: "H", city: "Huế", address: "14 Trần Cao Vân, Huế", openingHours: "06:30 - 11:00; 15:00 - 03:00", priceVnd: null, priceDisplay: "10.000 - 25.000 VND", priceScope: "perItem", costStatus: 'NO_DATA' },
-  { id: "REST_H_08", name: "Cháo Vịt Thuận", type: 'dining', destinationId: "H", city: "Huế", address: "94 Bùi Thị Xuân, Huế", openingHours: "11:00 - 20:00", priceVnd: null, priceDisplay: "35.000 - 100.000 VND", priceScope: "unspecified", costStatus: 'NO_DATA' },
-  { id: "REST_H_09", name: "Chè Cầm", type: 'dining', destinationId: "H", city: "Huế", address: "10 Nguyễn Sinh Cung, Vỹ Dạ, Huế", openingHours: "16:00 - 22:00", priceVnd: null, priceDisplay: "Từ 15.000 VND/ly", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_10", name: "Bánh canh Nam Phổ - Thúy", type: 'dining', destinationId: "H", city: "Huế", address: "16 Phạm Hồng Thái, Huế", openingHours: "11:15 - 20:00", priceVnd: null, priceDisplay: "5.000 - 15.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-];
-
-export function getPlaceCatalog(ids) {
-  if (!Array.isArray(ids) || ids.length === 0) return PLACE_CATALOG;
-  const wanted = new Set(ids.map(String));
-  return PLACE_CATALOG.filter((place) => wanted.has(String(place.id)));
+export async function fetchDestinationPlaceCatalog(destination) {
+  if (!destination) return [];
+  const query = new URLSearchParams({ destination, catalog: 'true' });
+  const response = await fetch(apiUrl(`/api/v1/places?${query}`));
+  if (!response.ok) throw new Error('Could not load places for this destination.');
+  const body = await response.json();
+  if (!Array.isArray(body.places)) throw new Error('The place catalog is invalid.');
+  return body.places;
 }
-
 
 export async function fetchPlaceCatalog({ ids, destination } = {}) {
   if (!Array.isArray(ids) || ids.length === 0) return [];

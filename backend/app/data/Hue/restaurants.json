@@ -316,7 +316,13 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "O Le Hue Rice Cakes",
+    "descriptionEn": "Small plates of rice cakes come with individual dipping bowls. The covered tiled courtyard has low tables and greenery.",
+    "addressEn": "9/17, alley 104 Kim Long, Hue",
+    "openingHoursEn": "11:00 - 20:00",
+    "priceDisplayEn": "35,000 VND"
   },
   {
     "id": "REST_H_02",
@@ -673,7 +679,12 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "Huyen Anh Steamed Rice Rolls and Grilled Pork Noodles",
+    "descriptionEn": "The photos show rice noodles with vegetables, cucumber and toppings, served with dipping bowls. The dining area has long tables and low plastic stools.",
+    "addressEn": "50 Kim Long, Hue",
+    "openingHoursEn": "08:00 - 19:00"
   },
   {
     "id": "REST_H_03",
@@ -1030,7 +1041,13 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "Gia Hoi Bun Giam Nuoc",
+    "descriptionEn": "The noodle bowl is shown with vegetables and translucent toppings. The storefront sign names the dish, and low seating sits near the entrance.",
+    "addressEn": "02 Chi Lang, Phu Cat Ward, Hue",
+    "openingHoursEn": "15:00 - 18:00",
+    "priceDisplayEn": "30,000 VND"
   },
   {
     "id": "REST_H_04",
@@ -1385,7 +1402,13 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "Hoa Dong Clam Restaurant",
+    "descriptionEn": "The small storefront advertises Hoa Dong and its clam dishes. The food photos show bowls with clams, vegetables and toppings.",
+    "addressEn": "64 alley 7 Ung Binh, Hue",
+    "openingHoursEn": "07:00 - 22:00",
+    "priceDisplayEn": "7,000 - 10,000 VND"
   },
   {
     "id": "REST_H_05",
@@ -1737,7 +1760,13 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "Me Keo Hue Beef Noodle Soup",
+    "descriptionEn": "The noodle bowls in the photos have orange-red broth, meat and herbs, with vegetables and small bowls of seasoning or dipping sauce on the side.",
+    "addressEn": "20 Bach Dang, Hue",
+    "openingHoursEn": "06:00 - 10:00",
+    "priceDisplayEn": "20,000 - 30,000 VND"
   },
   {
     "id": "REST_H_06",
@@ -2094,7 +2123,13 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "Chan Clay Pot Rice",
+    "descriptionEn": "The storefront has an arched doorway flanked by plants. The photos show a family-style meal with clay pots, bowls and shared dishes.",
+    "addressEn": "1 Nguyen Thai Hoc, Hue",
+    "openingHoursEn": "08:00 - 22:00",
+    "priceDisplayEn": "50,000 - 250,000 VND"
   },
   {
     "id": "REST_H_07",
@@ -2455,7 +2490,13 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "O Tho Banh Mi",
+    "descriptionEn": "A glass-front counter sits beneath a Trang Tien banh mi sign. A close-up shows sandwiches prepared at the counter beside trays of ingredients.",
+    "addressEn": "14 Tran Cao Van, Hue",
+    "openingHoursEn": "06:30 - 11:00; 15:00 - 03:00",
+    "priceDisplayEn": "10,000 - 25,000 VND"
   },
   {
     "id": "REST_H_08",
@@ -2819,7 +2860,13 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "Thuan Duck Porridge",
+    "descriptionEn": "The open storefront advertises duck specialties, with motorbike parking out front and tables farther inside.",
+    "addressEn": "94 Bui Thi Xuan, Hue",
+    "openingHoursEn": "11:00 - 20:00",
+    "priceDisplayEn": "35,000 - 100,000 VND"
   },
   {
     "id": "REST_H_09",
@@ -3180,7 +3227,13 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "Cam Sweet Soup",
+    "descriptionEn": "The photos show a small shop with low seating, patterned tiles and diners. They do not include a close-up of the sweet soups.",
+    "addressEn": "10 Nguyen Sinh Cung, Vy Da, Hue",
+    "openingHoursEn": "16:00 - 22:00",
+    "priceDisplayEn": "From 15,000 VND per glass"
   },
   {
     "id": "REST_H_10",
@@ -3515,6 +3568,12 @@
         "license": null,
         "verificationStatus": "user_reported"
       }
-    ]
+    ],
+    "cityEn": "Hue",
+    "nameEn": "Thuy Nam Pho Thick Noodle Soup",
+    "descriptionEn": "The open storefront advertises Nam Pho thick noodle soup. Low tables are visible inside; the photos do not include a close-up of the dish.",
+    "addressEn": "16 Pham Hong Thai, Hue",
+    "openingHoursEn": "11:15 - 20:00",
+    "priceDisplayEn": "5,000 - 15,000 VND"
   }
 ]

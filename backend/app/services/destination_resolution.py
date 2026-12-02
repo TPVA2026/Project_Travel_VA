@@ -34,7 +34,7 @@ def resolve_destination_id(selection: object, destinations: list[dict]) -> str |
     if not matches:
         matches = {
             d["id"] for d in destinations
-            if any(key == name_key(d.get(field)) for field in ("name", "city", "city_name"))
+            if any(key == name_key(d.get(field)) for field in ("name", "city", "city_name", "nameEn", "cityEn"))
             or any(key == name_key(alias) for alias in (d.get("aliases") or []))
         }
     return next(iter(matches)) if len(matches) == 1 else None

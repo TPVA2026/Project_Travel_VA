@@ -70,7 +70,11 @@
         "/images/accomodation.HUE/HOTEL_H_EMM_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "EMM Hotel Hue",
+    "descriptionEn": "The photos show an outdoor pool with greenery and loungers. The restaurant and lobby feature bright interiors, purple accents and large windows.",
+    "addressEn": "15 Ly Thuong Kiet, Hue"
   },
   {
     "id": "HOTEL_H_EMM_FAMILY",
@@ -143,7 +147,11 @@
         "/images/accomodation.HUE/HOTEL_H_EMM_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "EMM Hotel Hue",
+    "descriptionEn": "The photos show an outdoor pool with greenery and loungers. The restaurant and lobby feature bright interiors, purple accents and large windows.",
+    "addressEn": "15 Ly Thuong Kiet, Hue"
   },
   {
     "id": "HOTEL_H_ROSALEEN_SUPERIOR",
@@ -215,7 +223,11 @@
         "/images/accomodation.HUE/HOTEL_H_ROSALEEN_SUPERIOR_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Rosaleen Boutique Hotel",
+    "descriptionEn": "A photographed room combines cream tones and wood with a double bed, large curtains and a vanity. Other views show a food counter and an outdoor pool with loungers and umbrellas.",
+    "addressEn": "34–36 Chu Van An, Hue"
   },
   {
     "id": "ACCOM_H_01",
@@ -365,7 +377,11 @@
         "/images/accomodation.HUE/ACCOM_H_01_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Magnolia Boutique Hotel",
+    "descriptionEn": "The photos show a double bed, wooden furniture and patterned floor tiles, with doors opening onto a balcony. A separate sitting area has a sofa, and the bathroom has a glass partition.",
+    "addressEn": "10 Tran Huu Duc, Hue"
   },
   {
     "id": "ACCOM_H_02",
@@ -506,7 +522,11 @@
         "/images/accomodation.HUE/ACCOM_H_02_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Bailey Hotel Hue",
+    "descriptionEn": "The photos show a long covered pool beside glass doors. The rooms use light colors with gold and red accents, and another view shows a small dining area by the windows.",
+    "addressEn": "5/28 Vo Thi Sau, Phu Hoi, Hue"
   },
   {
     "id": "ACCOM_H_03",
@@ -645,7 +665,11 @@
         "/images/accomodation.HUE/ACCOM_H_03_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Lumiere Boutique Vy Da",
+    "descriptionEn": "The rooms pictured feature wooden floors and furniture with orange headboard accents or tall arches. The dining area has wooden tables, a bar and windows looking onto greenery.",
+    "addressEn": "98 Pham Van Dong, Vy Da, Hue"
   },
   {
     "id": "ACCOM_H_04",
@@ -786,7 +810,11 @@
         "/images/accomodation.HUE/ACCOM_H_04_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Century Riverside Hotel Hue",
+    "descriptionEn": "The photographed room has two beds, wood floors and a large window facing the water. Another photo shows terrace dining with coconut palms and a river view.",
+    "addressEn": "49 Le Loi, Phu Hoi, Hue"
   },
   {
     "id": "ACCOM_H_05",
@@ -954,7 +982,11 @@
         "/images/accomodation.HUE/ACCOM_H_05_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Deluxe Villa Hue",
+    "descriptionEn": "The kitchen and dining area combine light surfaces and dark cabinets. The terrace has greenery and outdoor furniture, while the bedroom features a double bed and large glass doors.",
+    "addressEn": "20 Ly Tu Trong, Xuan Phu, Hue"
   },
   {
     "id": "ACCOM_H_06",
@@ -1127,7 +1159,11 @@
         "/images/accomodation.HUE/ACCOM_H_06_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Sankofa Village Hill Resort & Spa",
+    "descriptionEn": "The outdoor pool is framed by palms and loungers. The room uses wood across its floor, walls and ceiling, and a green path follows the river.",
+    "addressEn": "08 Ngoc Ho, Kim Long Ward, Hue"
   },
   {
     "id": "ACCOM_H_07",
@@ -1283,7 +1319,11 @@
         "/images/accomodation.HUE/ACCOM_H_07_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "La Vela Hue Hotel",
+    "descriptionEn": "The room photos show two beds, padded headboards and large city-facing windows. The restaurant photos show a buffet and dark dining decor with green accents.",
+    "addressEn": "17, Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue"
   },
   {
     "id": "ACCOM_H_08",
@@ -1432,7 +1472,11 @@
         "/images/accomodation.HUE/ACCOM_H_08_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Indochine Palace",
+    "descriptionEn": "The spacious room has a double bed, separate seating, wood furniture and cream-gold tones. The restaurant photos show wooden chairs, decorative lighting and a food display.",
+    "addressEn": "105A Hung Vuong, Thuan Hoa Ward, Hue"
   },
   {
     "id": "ACCOM_H_09",
@@ -1571,7 +1615,11 @@
         "/images/accomodation.HUE/ACCOM_H_09_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Melia Vinpearl Hue",
+    "descriptionEn": "A covered pool with large windows and loungers overlooks the city at sunset. The rooms shown feature modern furniture, patterned carpet and bright accents.",
+    "addressEn": "50A Hung Vuong, Phu Nhuan, Hue"
   },
   {
     "id": "ACCOM_H_10",
@@ -1712,6 +1760,10 @@
         "/images/accomodation.HUE/ACCOM_H_10_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Azerai La Residence Hue",
+    "descriptionEn": "A light-colored building curves around a leafy garden. The photos show dark wood furnishings and balcony doors, with the river visible behind the property after dark.",
+    "addressEn": "05 Le Loi, Vinh Ninh, Hue"
   }
 ]
