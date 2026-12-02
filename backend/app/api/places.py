@@ -70,7 +70,10 @@ def list_places(ids: list[str] = Query(default=[], max_length=500), destination:
     except (OSError, ValueError):
         raise HTTPException(status_code=500, detail="Unable to load place metadata.") from None
     wanted = set(ids)
-    fields = ("id", "name", "destinationId", "city", "address", "openingHours", "priceDisplay")
+    fields = (
+        "id", "name", "nameEn", "destinationId", "city", "address",
+        "openingHours", "priceDisplay", "description", "descriptionEn", "intro", "images",
+    )
     places = []
     for collection, kind in (("attractions", "sightseeing"), ("dining", "dining"), ("hotels", "accommodation")):
         for place in dataset.get(collection, []):

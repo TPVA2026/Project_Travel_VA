@@ -668,7 +668,7 @@ test('SelectedPlanPage shows projections and verification details for a plan', a
     assert.match(body, /Hà Nội → Huế/)
     assert.match(body, /2 people/)
     assert.match(body, /800,000 VND/)
-    assert.match(body, /Travel legs by day/)
+    assert.doesNotMatch(body, /Travel legs by day/)
     const serviceSources = dom.window.document.querySelectorAll('.service-card .source-name-link')
     assert.equal(serviceSources.length, 2)
     assert.equal(serviceSources[0].getAttribute('href'), 'https://example.com/hotel')

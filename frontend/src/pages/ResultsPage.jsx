@@ -473,9 +473,12 @@ export default function ResultsPage() {
 
       {pendingRequest && aiLoading && (
         <div className="generating-panel" aria-busy="true">
-          <Loading message={streamProgress
-                ? `Checking travel times & budget — option ${streamProgress.candidateIndex} of ${streamProgress.requestedCount}…`
-                : 'Finding matching places and checking opening hours…'} />
+          <Loading
+            variant="plane"
+            message={streamProgress
+              ? `Checking travel times & budget — option ${streamProgress.candidateIndex} of ${streamProgress.requestedCount}…`
+              : 'Finding matching places and checking opening hours…'}
+          />
           <p className="generating-note muted small">
             This usually takes 1–2 minutes. Each option is checked against your budget,
             opening hours, and travel times before it appears.

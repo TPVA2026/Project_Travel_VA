@@ -120,7 +120,9 @@ export default function ActivityCard({
   const isSightseeing = activity.type === 'sightseeing' || activity.type === 'attraction'
   const isDining = activity.type === 'dining' || activity.type === 'meal'
   const canEdit = Boolean(onEditStop && (isSightseeing || isDining))
-  const thumbImage = thumbFailed ? null : getPlaceImageUrl(activity.placeId)
+  const thumbImage = thumbFailed
+    ? null
+    : place?.images?.[0]?.url || getPlaceImageUrl(activity.placeId)
 
   function openThumbPreview() {
     if (!thumbImage) return
@@ -259,8 +261,6 @@ export default function ActivityCard({
             </span>
           </div>
         </div>
-
-        {activity.reason && <p className="activity-desc muted small">{activity.reason}</p>}
 
         <div className="activity-divider" aria-hidden="true" />
 

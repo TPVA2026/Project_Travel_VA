@@ -22,11 +22,11 @@ import {
 } from '../services/tripEstimate.js'
 import { applyStopChange, getValidAlternatives } from '../services/itineraryEdit.js'
 import ItineraryTimeline from '../components/itinerary/ItineraryTimeline.jsx'
+import PlacesQuickView from '../components/itinerary/PlacesQuickView.jsx'
 import StopAlternativesDialog from '../components/itinerary/StopAlternativesDialog.jsx'
 import EstimatedTripTotal from '../components/itinerary/EstimatedTripTotal.jsx'
 import EstimateDetails from '../components/itinerary/EstimateDetails.jsx'
 import TripServices from '../components/itinerary/TripServices.jsx'
-import RouteOverview from '../components/itinerary/RouteOverview.jsx'
 import TripChecklist from '../components/itinerary/TripChecklist.jsx'
 import TripProgress from '../components/TripProgress.jsx'
 import Loading from '../components/common/Loading.jsx'
@@ -775,9 +775,15 @@ export default function SelectedPlanPage() {
             </div>
           </section>
 
+          <PlacesQuickView
+            days={scheduleDays}
+            placesById={placesById}
+            resolveName={resolveName}
+            destinationId={plan.destinationId}
+          />
+
           <EstimateDetails plan={plan} estimate={estimate} resolveName={resolveName} />
           <TripServices plan={plan} />
-          <RouteOverview plan={plan} placesById={placesById} />
 
           {checklistItems.length > 0 && (
             <TripChecklist

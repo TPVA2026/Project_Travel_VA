@@ -1,0 +1,27 @@
+<svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="54.3695" cy="120.763" r="8.5" fill="#3498DB"/>
+<circle cx="50.137" cy="144.766" r="7.93666" fill="#3498DB" fill-opacity="0.95625"/>
+<circle cx="51.8373" cy="169.081" r="7.38449" fill="#3498DB" fill-opacity="0.9125"/>
+<circle cx="59.3692" cy="192.262" r="6.84402" fill="#3498DB" fill-opacity="0.86875"/>
+<circle cx="72.2854" cy="212.932" r="6.3159" fill="#3498DB" fill-opacity="0.825"/>
+<circle cx="89.8185" cy="229.864" r="5.80083" fill="#3498DB" fill-opacity="0.78125"/>
+<circle cx="110.927" cy="242.05" r="5.29964" fill="#3498DB" fill-opacity="0.7375"/>
+<circle cx="134.357" cy="248.769" r="4.81327" fill="#3498DB" fill-opacity="0.69375"/>
+<circle cx="158.716" cy="249.619" r="4.34288" fill="#3498DB" fill-opacity="0.65"/>
+<circle cx="182.557" cy="244.552" r="3.88984" fill="#3498DB" fill-opacity="0.60625"/>
+<circle cx="204.464" cy="233.867" r="3.45586" fill="#3498DB" fill-opacity="0.5625"/>
+<circle cx="223.135" cy="218.2" r="3.04313" fill="#3498DB" fill-opacity="0.51875"/>
+<circle cx="237.462" cy="198.481" r="2.65457" fill="#3498DB" fill-opacity="0.475"/>
+<circle cx="246.593" cy="175.882" r="2.29433" fill="#3498DB" fill-opacity="0.43125"/>
+<circle cx="249.985" cy="151.745" r="1.9689" fill="#3498DB" fill-opacity="0.3875"/>
+<circle cx="247.437" cy="127.505" r="1.69043" fill="#3498DB" fill-opacity="0.34375"/>
+<circle cx="239.101" cy="104.601" r="1.5" fill="#3498DB" fill-opacity="0.3"/>
+<g clip-path="url(#clip0_223_3318)">
+<path d="M88.7174 103.802L92.4886 100.031L86.8318 75.5181L97.2027 65.1472C98.7677 63.5821 98.7677 61.0554 97.2027 59.4903C95.6376 57.9253 93.1109 57.9253 91.5458 59.4903L81.1749 69.8612L56.6619 64.2044L52.8907 67.9756L72.6896 78.3465L62.3187 88.7174L55.7191 87.7746L52.8907 90.603L61.3759 95.3171L66.09 103.802L68.9184 100.974L67.9756 94.3743L78.3465 84.0034L88.7174 103.802Z" fill="#3498DB"/>
+</g>
+<defs>
+<clipPath id="clip0_223_3318">
+<rect width="64" height="64" fill="white" transform="translate(79.2893 34.0345) rotate(45)"/>
+</clipPath>
+</defs>
+</svg>
