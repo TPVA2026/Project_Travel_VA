@@ -1,5 +1,5 @@
 import { getPipelineIdentity } from '../services/pipelineSession.js'
-import { useState, useEffect, useCallback } from 'react'
+import { useState, useEffect, useCallback, useRef } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import {
   collectPlaceIds,
@@ -255,7 +255,7 @@ function migrateCachedPipeline(saved) {
 }
 
 export default function ResultsPage() {
-  const { user, isGoogleConfigured } = useAuth()
+  const { user } = useAuth()
   const navigate = useNavigate()
   const [selectedPlanId, setSelectedPlanId] = useState(() => getSelectedPlanId())
   const [savedTripIds, setSavedTripIds] = useState(() => {
@@ -273,6 +273,7 @@ export default function ResultsPage() {
   const [celebrate, setCelebrate] = useState(false)
   const [saveError, setSaveError] = useState(null)
   const [actionNotice, setActionNotice] = useState(null)
+  const redirectTimerRef = useRef(null)
 
   useEffect(() => {
     if (!actionNotice || actionNotice.kind === 'warning') return undefined
@@ -281,6 +282,18 @@ export default function ResultsPage() {
   }, [actionNotice])
 
   const [generationAttempt, setGenerationAttempt] = useState(0)
+
+  useEffect(() => () => {
+    if (redirectTimerRef.current) window.clearTimeout(redirectTimerRef.current)
+  }, [])
+
+  const scheduleRedirect = useCallback((to, options) => {
+    if (redirectTimerRef.current) window.clearTimeout(redirectTimerRef.current)
+    redirectTimerRef.current = window.setTimeout(() => {
+      redirectTimerRef.current = null
+      navigate(to, options)
+    }, 2000)
+  }, [navigate])
 
   const loadAiPlan = useCallback(() => {
     setGenerationAttempt(value => value + 1)
@@ -400,16 +413,11 @@ export default function ResultsPage() {
     }
     setSaveError(null)
     if (!user) {
-      setSelectedPlan(savedPlan)
-      setSelectedPlanId(id)
-      setCelebrate(true)
       setActionNotice({
-        kind: 'success',
-        message: isGoogleConfigured
-          ? 'Selected for this browser session. Sign in anytime to sync to My Trips.'
-          : 'Selected and saved in this browser.',
-        showSignInLink: isGoogleConfigured,
+        kind: 'warning',
+        message: 'Sign in to save this itinerary to My Trips. Taking you to sign in…',
       })
+      scheduleRedirect('/signin', { state: { from: '/results' } })
       return
     }
     try {
@@ -417,7 +425,8 @@ export default function ResultsPage() {
       setSavedTripIds((current) => ({ ...current, [id]: result.trip.id }))
       setSelectedPlanId(id)
       setCelebrate(true)
-      setActionNotice({ kind: 'success', message: 'Added to My Trips successfully.' })
+      setActionNotice({ kind: 'success', message: 'Saved to My Trips. Opening your itinerary…' })
+      scheduleRedirect(`/selected?id=${encodeURIComponent(id)}`)
     } catch (err) {
       setSaveError(err?.message || 'Could not save this trip.')
     }

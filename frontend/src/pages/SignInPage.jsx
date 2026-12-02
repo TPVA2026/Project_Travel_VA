@@ -130,13 +130,19 @@ export default function SignInPage() {
 
           <div className="signin-action">
             <div className="signin-google-frame">
-              {isGoogleConfigured ? (
-                <div ref={googleBtnRef} className="signin-google-btn" aria-label="Continue with Google" />
-              ) : (
-                <button type="button" className="signin-google-unavailable" disabled>
-                  Continue with Google (Unavailable)
-                </button>
-              )}
+              <div className={`signin-google-btn${isGoogleConfigured ? '' : ' signin-google-btn--disabled'}`}>
+                <span className="signin-google-pill" aria-hidden="true">
+                  <span className="signin-google-chip">
+                    <img src="/assets/google-icon.svg" alt="" width="18" height="18" />
+                  </span>
+                  <span>Continue with Google</span>
+                </span>
+                {isGoogleConfigured ? (
+                  <div ref={googleBtnRef} className="signin-google-hitbox" aria-label="Continue with Google" />
+                ) : (
+                  <button type="button" className="signin-google-hitbox" disabled aria-label="Continue with Google (Unavailable)" />
+                )}
+              </div>
             </div>
             <p className="signin-note">
               {isGoogleConfigured
