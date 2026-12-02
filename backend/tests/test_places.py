@@ -15,8 +15,8 @@ def test_place_names_come_from_destination_dataset_for_requested_ids_only():
     assert response.status_code == 200
     places = {p["id"]: p for p in response.json()["places"]}
     assert set(places) == set(ids) - {"UNKNOWN"}
-    assert places["ATTR_H_03"]["name"] == "Đại Nội"
-    assert places["REST_H_05"]["name"] == "Bún bò mệ Kéo"
+    assert places["ATTR_H_03"]["name"] == "Hue Imperial City"
+    assert places["REST_H_05"]["name"] == "Me Keo Hue Beef Noodle Soup"
     assert places[imported["id"]]["name"] == imported["name"]
     assert places[hotel["id"]]["name"] == hotel["name"]
     assert "distancesToAttractions" not in places["ATTR_H_03"]

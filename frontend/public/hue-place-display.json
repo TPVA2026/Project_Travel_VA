@@ -3,36 +3,36 @@
   "places": [
     {
       "id": "ATTR_H_01",
-      "name": "lăng Khải Định",
-      "description": "Những bậc thang đá rộng dẫn qua các cổng và trụ trang trí cầu kỳ. Sân có hàng tượng người và ngựa bằng đá, phía xa là đồi cây xanh.",
+      "name": "Tomb of Khai Dinh",
+      "description": "Broad stone steps lead past decorated gates and pillars. Rows of stone figures and horses stand in the courtyard, with wooded hills beyond.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_01_01.jpg",
-          "alt": "lăng Khải Định",
+          "alt": "Tomb of Khai Dinh",
           "sourceUrl": null,
           "sourceType": "user_original_photo",
-          "credit": "Ảnh tự chụp do người dùng cung cấp",
+          "credit": "Original photo supplied by the user",
           "authorName": null,
           "license": null,
           "verificationStatus": "user_reported"
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_01_02.jpg",
-          "alt": "lăng Khải Định",
+          "alt": "Tomb of Khai Dinh",
           "sourceUrl": null,
           "sourceType": "user_original_photo",
-          "credit": "Ảnh tự chụp do người dùng cung cấp",
+          "credit": "Original photo supplied by the user",
           "authorName": null,
           "license": null,
           "verificationStatus": "user_reported"
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_01_03.jpg",
-          "alt": "lăng Khải Định",
+          "alt": "Tomb of Khai Dinh",
           "sourceUrl": null,
           "sourceType": "user_original_photo",
-          "credit": "Ảnh tự chụp do người dùng cung cấp",
+          "credit": "Original photo supplied by the user",
           "authorName": null,
           "license": null,
           "verificationStatus": "user_reported"
@@ -42,13 +42,13 @@
     },
     {
       "id": "ATTR_H_02",
-      "name": "Cung An Định",
-      "description": "Cổng và đình nhỏ có nhiều chi tiết trang trí nổi bật giữa hàng cây. Ảnh nội thất cho thấy cầu thang uốn cong hai phía, tông vàng và các mảng tường hoa văn.",
+      "name": "An Dinh Palace",
+      "description": "An ornate gate and small pavilion stand among trees. Interior photos show a double curved stairway, yellow tones and patterned walls.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_02_01.png",
-          "alt": "Cung An Định",
+          "alt": "An Dinh Palace",
           "sourceUrl": "https://eticket.hueworldheritage.org.vn/diem-den/cung-an-dinh",
           "sourceType": "web",
           "credit": null,
@@ -58,7 +58,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_02_02.png",
-          "alt": "Cung An Định",
+          "alt": "An Dinh Palace",
           "sourceUrl": "https://eticket.hueworldheritage.org.vn/diem-den/cung-an-dinh",
           "sourceType": "web",
           "credit": null,
@@ -68,7 +68,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_02_03.png",
-          "alt": "Cung An Định",
+          "alt": "An Dinh Palace",
           "sourceUrl": "https://eticket.hueworldheritage.org.vn/diem-den/cung-an-dinh",
           "sourceType": "web",
           "credit": null,
@@ -81,36 +81,36 @@
     },
     {
       "id": "ATTR_H_03",
-      "name": "Đại Nội",
-      "description": "Bộ ảnh ghi lại cổng thành nhiều tầng mái, súng thần công trưng bày dưới mái che và Kỳ Đài nhìn từ khoảng sân cỏ rộng. Đây là các góc trong khu di sản và vùng phụ cận, cần phân biệt với phạm vi tham quan bên trong Đại Nội.",
+      "name": "Hue Imperial City",
+      "description": "The photographs show a tiered citadel gate, cannons displayed under cover and the Flag Tower seen across a lawn. These views include the wider heritage area and should be distinguished from the visitor area inside the Imperial City.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_03_01.jpg",
-          "alt": "Đại Nội",
+          "alt": "Hue Imperial City",
           "sourceUrl": null,
           "sourceType": "user_original_photo",
-          "credit": "Ảnh tự chụp do người dùng cung cấp",
+          "credit": "Original photo supplied by the user",
           "authorName": null,
           "license": null,
           "verificationStatus": "user_reported"
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_03_02.jpg",
-          "alt": "Đại Nội",
+          "alt": "Hue Imperial City",
           "sourceUrl": null,
           "sourceType": "user_original_photo",
-          "credit": "Ảnh tự chụp do người dùng cung cấp",
+          "credit": "Original photo supplied by the user",
           "authorName": null,
           "license": null,
           "verificationStatus": "user_reported"
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_03_03.jpg",
-          "alt": "Đại Nội",
+          "alt": "Hue Imperial City",
           "sourceUrl": null,
           "sourceType": "user_original_photo",
-          "credit": "Ảnh tự chụp do người dùng cung cấp",
+          "credit": "Original photo supplied by the user",
           "authorName": null,
           "license": null,
           "verificationStatus": "user_reported"
@@ -120,13 +120,13 @@
     },
     {
       "id": "ATTR_H_04",
-      "name": "Bến Xưa Vỹ Dạ",
-      "description": "Lối đi có cây xanh, hoa và những bộ bàn ghế nhỏ. Một góc khác mở ra mặt nước, với bóng cây phủ xuống tạo cảm giác gần gũi và yên tĩnh trong ảnh.",
+      "name": "Ben Xua Vy Da",
+      "description": "A path is lined with plants, flowers and small tables and chairs. Another view opens onto the water under the shade of trees.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_04_01.jpeg",
-          "alt": "Bến Xưa Vỹ Dạ",
+          "alt": "Ben Xua Vy Da",
           "sourceUrl": "https://nangtrip.com/activities/ben-xua-vy-da",
           "sourceType": "web",
           "credit": null,
@@ -136,7 +136,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_04_02.jpg",
-          "alt": "Bến Xưa Vỹ Dạ",
+          "alt": "Ben Xua Vy Da",
           "sourceUrl": "https://www.threads.com/@haanhpham.1806/post/DOWeiFJEnMT/media",
           "sourceType": "web",
           "credit": null,
@@ -149,13 +149,13 @@
     },
     {
       "id": "ATTR_H_05",
-      "name": "chợ Đông Ba",
-      "description": "Cổng chợ nổi bật với dòng chữ đỏ Chợ Đông Ba và khu vực phía trước nhộn nhịp xe cộ. Bộ ảnh còn có hàng đặc sản đóng gói và quầy ăn dưới ánh đèn buổi tối.",
+      "name": "Dong Ba Market",
+      "description": "Red lettering marks the busy market entrance. The photos also show packaged local specialties and food stalls lit in the evening.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_05_01.jpg",
-          "alt": "chợ Đông Ba",
+          "alt": "Dong Ba Market",
           "sourceUrl": "https://mia.vn/cam-nang-du-lich/kham-pha-cho-dong-ba-khu-cho-phon-hoa-bac-nhat-xu-kinh-ky-2251",
           "sourceType": "web",
           "credit": null,
@@ -165,7 +165,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_05_02.jpg",
-          "alt": "chợ Đông Ba",
+          "alt": "Dong Ba Market",
           "sourceUrl": "https://travel.com.vn/tin-tuc-du-lich/cho-dong-ba-hue-co-gi-hap-dan-v16168.aspx",
           "sourceType": "web",
           "credit": null,
@@ -175,7 +175,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_05_03.jpg",
-          "alt": "chợ Đông Ba",
+          "alt": "Dong Ba Market",
           "sourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Thuong-thuc-am-thuc-dem-tai-Cho-Dong-Ba-Hue.html/pid/14738/cid/383",
           "sourceType": "web",
           "credit": null,
@@ -188,13 +188,13 @@
     },
     {
       "id": "ATTR_H_06",
-      "name": "làng nón bài thơ Tây Hồ",
-      "description": "Những chiếc nón lá xếp thành chồng và treo thành cụm tạo nét nhận diện của nghề làm nón. Ảnh còn thể hiện người làm nghề thao tác thủ công cùng các mẫu nón có hình trang trí.",
+      "name": "Tay Ho Conical Hat Village",
+      "description": "Stacks and hanging clusters of conical hats illustrate the local craft. The photos show a maker working by hand and hats with decorative patterns.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_06_01.jpg",
-          "alt": "làng nón bài thơ Tây Hồ",
+          "alt": "Tay Ho Conical Hat Village",
           "sourceUrl": "https://mia.vn/cam-nang-du-lich/nghieng-minh-truoc-que-huong-cua-nhung-chiec-non-bai-tho-lang-tay-ho-2525",
           "sourceType": "web",
           "credit": null,
@@ -204,7 +204,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_06_02.png",
-          "alt": "làng nón bài thơ Tây Hồ",
+          "alt": "Tay Ho Conical Hat Village",
           "sourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Lang-nghe-non-la-xu-Hue.html/pid/8543/cid/323",
           "sourceType": "web",
           "credit": null,
@@ -214,7 +214,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_06_03.jpg",
-          "alt": "làng nón bài thơ Tây Hồ",
+          "alt": "Tay Ho Conical Hat Village",
           "sourceUrl": "https://cdn3.ivivu.com/2014/05/lang-tay-ho-noi-xuat-xu-non-bai-tho-xu-hue-8-ivivu.jpg",
           "sourceType": "web",
           "credit": null,
@@ -227,13 +227,13 @@
     },
     {
       "id": "ATTR_H_07",
-      "name": "Quốc Học Huế",
-      "description": "Cổng trường và dãy nhà nổi bật với tông đỏ sẫm, đường viền sáng màu và mái ngói. Sân trường rộng có cây xanh, tạo nhiều góc nhìn vào mặt đứng kiến trúc.",
+      "name": "Quoc Hoc Hue High School",
+      "description": "Deep red walls, pale trim and tiled roofs frame a large courtyard shaded by trees.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_07_01.jpg",
-          "alt": "Quốc Học Huế",
+          "alt": "Quoc Hoc Hue High School",
           "sourceUrl": "https://mia.vn/cam-nang-du-lich/truong-quoc-hoc-hue-chiem-nguong-ve-dep-dam-chat-troi-au-tai-co-do-2448",
           "sourceType": "web",
           "credit": null,
@@ -243,7 +243,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_07_02.jpg",
-          "alt": "Quốc Học Huế",
+          "alt": "Quoc Hoc Hue High School",
           "sourceUrl": "https://mia.vn/cam-nang-du-lich/truong-quoc-hoc-hue-chiem-nguong-ve-dep-dam-chat-troi-au-tai-co-do-2448",
           "sourceType": "web",
           "credit": null,
@@ -253,7 +253,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_07_03.jpg",
-          "alt": "Quốc Học Huế",
+          "alt": "Quoc Hoc Hue High School",
           "sourceUrl": "https://mia.vn/cam-nang-du-lich/truong-quoc-hoc-hue-chiem-nguong-ve-dep-dam-chat-troi-au-tai-co-do-2448",
           "sourceType": "web",
           "credit": null,
@@ -266,13 +266,13 @@
     },
     {
       "id": "ATTR_H_08",
-      "name": "Làng Hương Thủy Xuân",
-      "description": "Các bó hương nhiều màu được xòe thành hình quạt và xếp thành những mảng màu bắt mắt. Một ảnh cận cảnh ghi lại thao tác se hương bằng tay trên bàn gỗ.",
+      "name": "Thuy Xuan Incense Village",
+      "description": "Bright bundles of incense fan out in bands of color. A close-up shows incense being rolled by hand on a wooden table.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_08_01.jpeg",
-          "alt": "Làng Hương Thủy Xuân",
+          "alt": "Thuy Xuan Incense Village",
           "sourceUrl": "https://mia.vn/cam-nang-du-lich/alo-o-day-co-tat-tan-tat-kinh-nghiem-di-lang-huong-thuy-xuan-ne-ban-oi-2542",
           "sourceType": "web",
           "credit": null,
@@ -282,7 +282,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_08_02.jpg",
-          "alt": "Làng Hương Thủy Xuân",
+          "alt": "Thuy Xuan Incense Village",
           "sourceUrl": "https://www.lagunalangco.com/vi/lang-huong-thuy-xuan-lang-nghe-700-tuoi-giua-long-co-do/",
           "sourceType": "web",
           "credit": null,
@@ -292,7 +292,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_08_03.jpg",
-          "alt": "Làng Hương Thủy Xuân",
+          "alt": "Thuy Xuan Incense Village",
           "sourceUrl": "https://www.lagunalangco.com/vi/lang-huong-thuy-xuan-lang-nghe-700-tuoi-giua-long-co-do/",
           "sourceType": "web",
           "credit": null,
@@ -305,33 +305,33 @@
     },
     {
       "id": "ATTR_H_09",
-      "name": "Chùa Thiên Mụ",
-      "description": "Tòa tháp nhiều tầng nổi bật giữa cây xanh, với các ô cửa vòm và chi tiết trang trí trên thân tháp. Ảnh toàn cảnh cho thấy khuôn viên nhiều cây nằm cạnh sông và bến thuyền.",
+      "name": "Thien Mu Pagoda",
+      "description": "A tiered tower with arched openings rises among trees. A wide shot shows the grounds alongside the river and boat landing.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_09_01.jpg",
-          "alt": "Chùa Thiên Mụ",
+          "alt": "Thien Mu Pagoda",
           "sourceUrl": null,
           "sourceType": "user_original_photo",
-          "credit": "Ảnh tự chụp do người dùng cung cấp",
+          "credit": "Original photo supplied by the user",
           "authorName": null,
           "license": null,
           "verificationStatus": "user_reported"
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_09_02.jpg",
-          "alt": "Chùa Thiên Mụ",
+          "alt": "Thien Mu Pagoda",
           "sourceUrl": null,
           "sourceType": "user_original_photo",
-          "credit": "Ảnh tự chụp do người dùng cung cấp",
+          "credit": "Original photo supplied by the user",
           "authorName": null,
           "license": null,
           "verificationStatus": "user_reported"
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_09_03.jpg",
-          "alt": "Chùa Thiên Mụ",
+          "alt": "Thien Mu Pagoda",
           "sourceUrl": "https://vietluxtour.com/kham-pha/chua-thien-mu-hue.html?srsltid=AYCX9vIQkTUIyWktreG7mcbOM53qzJPZi1aPy1fm_dzydF0ltX38WVq5",
           "sourceType": "web",
           "credit": null,
@@ -344,13 +344,13 @@
     },
     {
       "id": "ATTR_H_10",
-      "name": "Cầu Trường Tiền",
-      "description": "Nhịp cầu bằng thép chạy ngang mặt sông tạo đường nét dễ nhận diện khi nhìn từ bờ. Ảnh buổi tối ghi lại ánh sáng nhiều màu phản chiếu trên mặt nước trong thời điểm chụp.",
+      "name": "Truong Tien Bridge",
+      "description": "Steel spans cross the river. In the evening photograph, colored lights reflect on the water.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/attractions.HUE/ATTR_H_10_01.jpg",
-          "alt": "Cầu Trường Tiền",
+          "alt": "Truong Tien Bridge",
           "sourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Cau-Truong-Tien.html/pid/10594/cid/81",
           "sourceType": "web",
           "credit": null,
@@ -360,7 +360,7 @@
         },
         {
           "url": "/images/attractions.HUE/ATTR_H_10_02.jpg",
-          "alt": "Cầu Trường Tiền",
+          "alt": "Truong Tien Bridge",
           "sourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Cau-Truong-Tien.html/pid/10594/cid/81",
           "sourceType": "web",
           "credit": null,
@@ -373,13 +373,13 @@
     },
     {
       "id": "REST_H_01",
-      "name": "Quán bánh O Lé",
-      "description": "Các phần bánh được bày trên đĩa nhỏ, ăn kèm những chén nước chấm riêng. Ảnh không gian cho thấy sân lát gạch có mái che, bàn ghế thấp và cây xanh.",
+      "name": "O Le Hue Rice Cakes",
+      "description": "Small plates of rice cakes come with individual dipping bowls. The covered tiled courtyard has low tables and greenery.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_01_01.jpg",
-          "alt": "Quán bánh O Lé",
+          "alt": "O Le Hue Rice Cakes",
           "sourceUrl": "https://www.foody.vn/hue/banh-beo-o-le",
           "sourceType": "web",
           "credit": null,
@@ -389,7 +389,7 @@
         },
         {
           "url": "/images/restaurants.HUE/REST_H_01_02.jpg",
-          "alt": "Quán bánh O Lé",
+          "alt": "O Le Hue Rice Cakes",
           "sourceUrl": "https://www.foody.vn/hue/banh-beo-o-le",
           "sourceType": "web",
           "credit": null,
@@ -402,13 +402,13 @@
     },
     {
       "id": "REST_H_02",
-      "name": "Bánh ướt - Bún thịt nướng Huyền Anh",
-      "description": "Ảnh món ăn cho thấy đĩa bún với rau, dưa leo và phần topping phủ phía trên, kèm các chén nước chấm. Không gian quán có bàn dài và ghế nhựa thấp, cách bài trí giản dị.",
+      "name": "Huyen Anh Steamed Rice Rolls and Grilled Pork Noodles",
+      "description": "The photos show rice noodles with vegetables, cucumber and toppings, served with dipping bowls. The dining area has long tables and low plastic stools.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_02_01.jpg",
-          "alt": "Bánh ướt - Bún thịt nướng Huyền Anh",
+          "alt": "Huyen Anh Steamed Rice Rolls and Grilled Pork Noodles",
           "sourceUrl": "https://www.bachhoaxanh.com/kinh-nghiem-hay/quan-banh-uot-cuon-thit-nuong-3-the-he-noi-tieng-dong-khach-o-hue-1548402",
           "sourceType": "web",
           "credit": null,
@@ -418,7 +418,7 @@
         },
         {
           "url": "/images/restaurants.HUE/REST_H_02_02.jpg",
-          "alt": "Bánh ướt - Bún thịt nướng Huyền Anh",
+          "alt": "Huyen Anh Steamed Rice Rolls and Grilled Pork Noodles",
           "sourceUrl": "https://www.bachhoaxanh.com/kinh-nghiem-hay/quan-banh-uot-cuon-thit-nuong-3-the-he-noi-tieng-dong-khach-o-hue-1548402",
           "sourceType": "web",
           "credit": null,
@@ -431,13 +431,13 @@
     },
     {
       "id": "REST_H_03",
-      "name": "Bún giấm nuốc Gia Hội",
-      "description": "Tô bún có phần topping trong, rau xanh và nước dùng hoặc nước trộn ở đáy tô. Ảnh mặt tiền cho thấy biển Bún giấm nuốc cùng bàn ghế thấp sát khu vực lối vào.",
+      "name": "Gia Hoi Bun Giam Nuoc",
+      "description": "The noodle bowl is shown with vegetables and translucent toppings. The storefront sign names the dish, and low seating sits near the entrance.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_03_01.jpg",
-          "alt": "Bún giấm nuốc Gia Hội",
+          "alt": "Gia Hoi Bun Giam Nuoc",
           "sourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Bun-Giam-Nuoc-chan-cau-Gia-Hoi.html/pid/3957/cid/383",
           "sourceType": "web",
           "credit": null,
@@ -447,7 +447,7 @@
         },
         {
           "url": "/images/restaurants.HUE/REST_H_03_02.jpg",
-          "alt": "Bún giấm nuốc Gia Hội",
+          "alt": "Gia Hoi Bun Giam Nuoc",
           "sourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Bun-Giam-Nuoc-chan-cau-Gia-Hoi.html/pid/3957/cid/383",
           "sourceType": "web",
           "credit": null,
@@ -460,13 +460,13 @@
     },
     {
       "id": "REST_H_04",
-      "name": "Quán hến Hoa Đông",
-      "description": "Mặt tiền nhỏ có biển Hoa Đông và tên các món hến. Ảnh món ăn ghi lại những tô có rau, hến và các phần ăn kèm phủ phía trên.",
+      "name": "Hoa Dong Clam Restaurant",
+      "description": "The small storefront advertises Hoa Dong and its clam dishes. The food photos show bowls with clams, vegetables and toppings.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_04_01.jpg",
-          "alt": "Quán hến Hoa Đông",
+          "alt": "Hoa Dong Clam Restaurant",
           "sourceUrl": "https://www.foody.vn/hue/quan-hoa-dong",
           "sourceType": "web",
           "credit": null,
@@ -476,7 +476,7 @@
         },
         {
           "url": "/images/restaurants.HUE/REST_H_04_02.jpg",
-          "alt": "Quán hến Hoa Đông",
+          "alt": "Hoa Dong Clam Restaurant",
           "sourceUrl": "https://www.foody.vn/hue/quan-hoa-dong",
           "sourceType": "web",
           "credit": null,
@@ -489,13 +489,13 @@
     },
     {
       "id": "REST_H_05",
-      "name": "Bún bò mệ Kéo",
-      "description": "Các tô bún có nước dùng màu cam đỏ, phần thịt và rau thơm phủ trên mặt. Ảnh ghi lại cách phục vụ với rau và chén gia vị hoặc nước chấm đặt bên cạnh.",
+      "name": "Me Keo Hue Beef Noodle Soup",
+      "description": "The noodle bowls in the photos have orange-red broth, meat and herbs, with vegetables and small bowls of seasoning or dipping sauce on the side.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_05_01.jpg",
-          "alt": "Bún bò mệ Kéo",
+          "alt": "Me Keo Hue Beef Noodle Soup",
           "sourceUrl": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
           "sourceType": "web",
           "credit": null,
@@ -505,7 +505,7 @@
         },
         {
           "url": "/images/restaurants.HUE/REST_H_05_02.jpg",
-          "alt": "Bún bò mệ Kéo",
+          "alt": "Me Keo Hue Beef Noodle Soup",
           "sourceUrl": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
           "sourceType": "web",
           "credit": null,
@@ -518,13 +518,13 @@
     },
     {
       "id": "REST_H_06",
-      "name": "Cơm niêu chạn",
-      "description": "Mặt tiền có cửa vòm, biển Chạn và các chậu cây hai bên. Mâm cơm trong ảnh được bày với niêu, bát và đĩa thức ăn dùng chung, tạo cảm giác bữa cơm gia đình.",
+      "name": "Chan Clay Pot Rice",
+      "description": "The storefront has an arched doorway flanked by plants. The photos show a family-style meal with clay pots, bowls and shared dishes.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_06_01.jpg",
-          "alt": "Cơm niêu chạn",
+          "alt": "Chan Clay Pot Rice",
           "sourceUrl": "https://hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/tb/Chan-Nha-hang-com-nieu-mon-Hue-287595",
           "sourceType": "web",
           "credit": null,
@@ -534,7 +534,7 @@
         },
         {
           "url": "/images/restaurants.HUE/REST_H_06_02.jpg",
-          "alt": "Cơm niêu chạn",
+          "alt": "Chan Clay Pot Rice",
           "sourceUrl": "https://hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/tb/Chan-Nha-hang-com-nieu-mon-Hue-287595",
           "sourceType": "web",
           "credit": null,
@@ -547,13 +547,13 @@
     },
     {
       "id": "REST_H_07",
-      "name": "Bánh mì O Tho",
-      "description": "Quầy bánh mì có tủ kính phía trước và biển Bánh mì Trường Tiền. Ảnh cận cảnh ghi lại người bán chuẩn bị bánh ngay tại quầy với nhiều khay nguyên liệu.",
+      "name": "O Tho Banh Mi",
+      "description": "A glass-front counter sits beneath a Trang Tien banh mi sign. A close-up shows sandwiches prepared at the counter beside trays of ingredients.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_07_01.jpg",
-          "alt": "Bánh mì O Tho",
+          "alt": "O Tho Banh Mi",
           "sourceUrl": "https://hues.vn/dia-diem/tiem-banh-mi-truong-tien-o-tho/",
           "sourceType": "web",
           "credit": null,
@@ -563,7 +563,7 @@
         },
         {
           "url": "/images/restaurants.HUE/REST_H_07_02.jpg",
-          "alt": "Bánh mì O Tho",
+          "alt": "O Tho Banh Mi",
           "sourceUrl": "https://hues.vn/dia-diem/tiem-banh-mi-truong-tien-o-tho/",
           "sourceType": "web",
           "credit": null,
@@ -576,13 +576,13 @@
     },
     {
       "id": "REST_H_08",
-      "name": "Cháo Vịt Thuận",
-      "description": "Quán có mặt tiền mở, biển Đặc sản vịt Thuận và khu vực để xe máy phía trước. Từ ảnh có thể thấy bàn ghế được bố trí sâu vào bên trong quán.",
+      "name": "Thuan Duck Porridge",
+      "description": "The open storefront advertises duck specialties, with motorbike parking out front and tables farther inside.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_08_01.jpg",
-          "alt": "Cháo Vịt Thuận",
+          "alt": "Thuan Duck Porridge",
           "sourceUrl": "https://hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/tb/Vit-Thuan-Huong-vi-dan-da-trong-am-thuc-Hue-570907",
           "sourceType": "web",
           "credit": null,
@@ -595,13 +595,13 @@
     },
     {
       "id": "REST_H_09",
-      "name": "Chè Cầm",
-      "description": "Ảnh cho thấy không gian quán nhỏ với bàn ghế thấp, sàn hoa văn và khách ngồi bên trong. Bộ ảnh hiện chưa có ảnh cận cảnh chè để mô tả riêng các món.",
+      "name": "Cam Sweet Soup",
+      "description": "The photos show a small shop with low seating, patterned tiles and diners. They do not include a close-up of the sweet soups.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_09_01.jpg",
-          "alt": "Chè Cầm",
+          "alt": "Cam Sweet Soup",
           "sourceUrl": "https://huetripo.hue.gov.vn/co-so-an-uong/quan-an/che-cam-742890",
           "sourceType": "web",
           "credit": null,
@@ -614,13 +614,13 @@
     },
     {
       "id": "REST_H_10",
-      "name": "Bánh canh Nam Phổ - Thúy",
-      "description": "Mặt tiền quán mở ra đường với biển Thúy và tên món bánh canh Nam Phổ. Bên trong có bàn ghế thấp; ảnh hiện chưa có cận cảnh tô bánh canh.",
+      "name": "Thuy Nam Pho Thick Noodle Soup",
+      "description": "The open storefront advertises Nam Pho thick noodle soup. Low tables are visible inside; the photos do not include a close-up of the dish.",
       "descriptionReviewStatus": "draft_visual_description",
       "images": [
         {
           "url": "/images/restaurants.HUE/REST_H_10_01.jpg",
-          "alt": "Bánh canh Nam Phổ - Thúy",
+          "alt": "Thuy Nam Pho Thick Noodle Soup",
           "sourceUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QT5JpJbQ5e9rWL2UgSxPr-3h8BOpJ78SUJoXqur3WAjEN0P_Er2uVeMSC6edE2-DJS6HM3lM13QA45ib6DXcPYViUf2bScU3FuQTSrkBxLCwmRDJaugjB2nPms7me0LOHdepa1W6FuNegy=s1360-w1360-h1020-rw",
           "sourceType": "web",
           "credit": null,
@@ -633,8 +633,8 @@
     },
     {
       "id": "HOTEL_H_EMM_DELUXE",
-      "name": "ÊMM Hotel Hue",
-      "description": "Ảnh cho thấy hồ bơi ngoài trời được bao quanh bởi cây xanh và ghế nằm. Không gian nhà hàng và sảnh dùng tông sáng điểm màu tím, với cửa kính lớn và nhiều chỗ ngồi.",
+      "name": "EMM Hotel Hue",
+      "description": "The photos show an outdoor pool with greenery and loungers. The restaurant and lobby feature bright interiors, purple accents and large windows.",
       "images": [
         {
           "url": "/images/accomodation.HUE/HOTEL_H_EMM_01.jpg",
@@ -644,8 +644,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "ÊMM Hotel Hue — Hồ bơi ngoài trời với cây xanh và ghế nằm",
-          "caption": "Hồ bơi ngoài trời với cây xanh và ghế nằm",
+          "alt": "EMM Hotel Hue — Outdoor pool with greenery and loungers",
+          "caption": "Outdoor pool with greenery and loungers",
           "roomType": null
         },
         {
@@ -656,8 +656,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "ÊMM Hotel Hue — Không gian nhà hàng với bàn ăn và cửa kính lớn",
-          "caption": "Không gian nhà hàng với bàn ăn và cửa kính lớn",
+          "alt": "EMM Hotel Hue — Restaurant dining area with large windows",
+          "caption": "Restaurant dining area with large windows",
           "roomType": null
         },
         {
@@ -668,8 +668,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "ÊMM Hotel Hue — Khu vực sảnh với ghế ngồi tông tím",
-          "caption": "Khu vực sảnh với ghế ngồi tông tím",
+          "alt": "EMM Hotel Hue — Lobby seating with purple accents",
+          "caption": "Lobby seating with purple accents",
           "roomType": null
         }
       ],
@@ -685,8 +685,8 @@
     },
     {
       "id": "HOTEL_H_EMM_FAMILY",
-      "name": "ÊMM Hotel Hue",
-      "description": "Ảnh cho thấy hồ bơi ngoài trời được bao quanh bởi cây xanh và ghế nằm. Không gian nhà hàng và sảnh dùng tông sáng điểm màu tím, với cửa kính lớn và nhiều chỗ ngồi.",
+      "name": "EMM Hotel Hue",
+      "description": "The photos show an outdoor pool with greenery and loungers. The restaurant and lobby feature bright interiors, purple accents and large windows.",
       "images": [
         {
           "url": "/images/accomodation.HUE/HOTEL_H_EMM_01.jpg",
@@ -696,8 +696,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "ÊMM Hotel Hue — Hồ bơi ngoài trời với cây xanh và ghế nằm",
-          "caption": "Hồ bơi ngoài trời với cây xanh và ghế nằm",
+          "alt": "EMM Hotel Hue — Outdoor pool with greenery and loungers",
+          "caption": "Outdoor pool with greenery and loungers",
           "roomType": null
         },
         {
@@ -708,8 +708,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "ÊMM Hotel Hue — Không gian nhà hàng với bàn ăn và cửa kính lớn",
-          "caption": "Không gian nhà hàng với bàn ăn và cửa kính lớn",
+          "alt": "EMM Hotel Hue — Restaurant dining area with large windows",
+          "caption": "Restaurant dining area with large windows",
           "roomType": null
         },
         {
@@ -720,8 +720,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "ÊMM Hotel Hue — Khu vực sảnh với ghế ngồi tông tím",
-          "caption": "Khu vực sảnh với ghế ngồi tông tím",
+          "alt": "EMM Hotel Hue — Lobby seating with purple accents",
+          "caption": "Lobby seating with purple accents",
           "roomType": null
         }
       ],
@@ -738,7 +738,7 @@
     {
       "id": "HOTEL_H_ROSALEEN_SUPERIOR",
       "name": "Rosaleen Boutique Hotel",
-      "description": "Phòng trong ảnh dùng tông màu kem và gỗ, với giường đôi, rèm lớn và bàn trang điểm. Các ảnh khác ghi lại quầy đồ ăn và hồ bơi ngoài trời có ghế nằm, ô che nắng.",
+      "description": "A photographed room combines cream tones and wood with a double bed, large curtains and a vanity. Other views show a food counter and an outdoor pool with loungers and umbrellas.",
       "images": [
         {
           "url": "/images/accomodation.HUE/HOTEL_H_ROSALEEN_SUPERIOR_01.jpg",
@@ -748,8 +748,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Rosaleen Boutique Hotel — Phòng ngủ với giường đôi và cửa sổ",
-          "caption": "Phòng ngủ với giường đôi và cửa sổ",
+          "alt": "Rosaleen Boutique Hotel — Bedroom with a double bed and window",
+          "caption": "Bedroom with a double bed and window",
           "roomType": null
         },
         {
@@ -760,8 +760,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Rosaleen Boutique Hotel — Quầy trưng bày các món ăn",
-          "caption": "Quầy trưng bày các món ăn",
+          "alt": "Rosaleen Boutique Hotel — Food display counter",
+          "caption": "Food display counter",
           "roomType": null
         },
         {
@@ -772,8 +772,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Rosaleen Boutique Hotel — Hồ bơi ngoài trời với ghế nằm và ô che nắng",
-          "caption": "Hồ bơi ngoài trời với ghế nằm và ô che nắng",
+          "alt": "Rosaleen Boutique Hotel — Outdoor pool with loungers and umbrellas",
+          "caption": "Outdoor pool with loungers and umbrellas",
           "roomType": null
         }
       ],
@@ -790,7 +790,7 @@
     {
       "id": "ACCOM_H_01",
       "name": "Magnolia Boutique Hotel",
-      "description": "Ảnh phòng cho thấy giường đôi, nội thất gỗ và nền gạch hoa văn xanh trắng, với cửa mở ra ban công. Khu ngồi riêng có ghế sofa; phòng tắm dùng vách kính và mảng tường xanh làm điểm nhấn.",
+      "description": "The photos show a double bed, wooden furniture and patterned floor tiles, with doors opening onto a balcony. A separate sitting area has a sofa, and the bathroom has a glass partition.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_01_01.jpg",
@@ -800,8 +800,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Magnolia Boutique Hotel — Phòng giường đôi với cửa ra ban công và gạch hoa văn",
-          "caption": "Phòng giường đôi với cửa ra ban công và gạch hoa văn",
+          "alt": "Magnolia Boutique Hotel — Double room with balcony doors and patterned tiles",
+          "caption": "Double room with balcony doors and patterned tiles",
           "roomType": null
         },
         {
@@ -812,8 +812,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Magnolia Boutique Hotel — Khu ghế sofa với kệ gỗ và tivi",
-          "caption": "Khu ghế sofa với kệ gỗ và tivi",
+          "alt": "Magnolia Boutique Hotel — Sofa area with wooden shelving and a television",
+          "caption": "Sofa area with wooden shelving and a television",
           "roomType": null
         },
         {
@@ -824,8 +824,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Magnolia Boutique Hotel — Phòng tắm có vách kính và gạch tông xanh",
-          "caption": "Phòng tắm có vách kính và gạch tông xanh",
+          "alt": "Magnolia Boutique Hotel — Bathroom with a glass partition and blue-toned tiles",
+          "caption": "Bathroom with a glass partition and blue-toned tiles",
           "roomType": null
         }
       ],
@@ -834,7 +834,7 @@
         "identityStatus": "user_confirmed_identity",
         "sourceType": "web_search_and_user_confirmation",
         "checkedOn": "2026-11-19",
-        "note": "Người dùng xác nhận đúng cơ sở Magnolia tại số 10 Trần Hữu Dực, Huế. Giữ khác biệt địa chỉ hiển thị trên Booking (2 Hoàng Văn Thụ 22) làm ghi chú nguồn; không coi là địa chỉ thay thế đã xác minh.",
+        "note": "The user confirmed the Magnolia property at 10 Tran Huu Duc Street, Hue. Booking shows 2 Hoang Van Thu 22, which is recorded as a source discrepancy.",
         "liveAvailabilityVerified": false,
         "quote": null
       }
@@ -842,7 +842,7 @@
     {
       "id": "ACCOM_H_02",
       "name": "Bailey Hotel Hue",
-      "description": "Bộ ảnh cho thấy hồ bơi dạng dài trong không gian có mái che và cửa kính. Nội thất phòng có tông sáng, chi tiết vàng và đỏ; một ảnh khác thể hiện khu bàn ăn nhỏ cạnh cửa kính.",
+      "description": "The photos show a long covered pool beside glass doors. The rooms use light colors with gold and red accents, and another view shows a small dining area by the windows.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_02_01.jpg",
@@ -852,8 +852,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Bailey Hotel Hue — Hồ bơi dài trong không gian có mái che",
-          "caption": "Hồ bơi dài trong không gian có mái che",
+          "alt": "Bailey Hotel Hue — Long pool in a covered area",
+          "caption": "Long pool in a covered area",
           "roomType": null
         },
         {
@@ -864,8 +864,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Bailey Hotel Hue — Khu bàn ăn nhỏ cạnh cửa kính",
-          "caption": "Khu bàn ăn nhỏ cạnh cửa kính",
+          "alt": "Bailey Hotel Hue — Small dining area by the glass doors",
+          "caption": "Small dining area by the glass doors",
           "roomType": null
         },
         {
@@ -876,8 +876,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Bailey Hotel Hue — Phòng với hai giường và điểm nhấn màu đỏ",
-          "caption": "Phòng với hai giường và điểm nhấn màu đỏ",
+          "alt": "Bailey Hotel Hue — Twin room with red accents",
+          "caption": "Twin room with red accents",
           "roomType": null
         }
       ],
@@ -893,8 +893,8 @@
     },
     {
       "id": "ACCOM_H_03",
-      "name": "Lumiere Boutique Vỹ Dạ",
-      "description": "Phòng trong ảnh kết hợp sàn và nội thất gỗ với mảng đầu giường màu cam hoặc khung cửa vòm cao. Không gian ăn uống có bàn ghế gỗ, quầy bar và những ô cửa nhìn ra cây xanh.",
+      "name": "Lumiere Boutique Vy Da",
+      "description": "The rooms pictured feature wooden floors and furniture with orange headboard accents or tall arches. The dining area has wooden tables, a bar and windows looking onto greenery.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_03_01.jpg",
@@ -904,8 +904,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Lumiere Boutique Vỹ Dạ — Phòng với đầu giường màu cam và khu ghế ngồi",
-          "caption": "Phòng với đầu giường màu cam và khu ghế ngồi",
+          "alt": "Lumiere Boutique Vy Da — Room with an orange headboard and seating area",
+          "caption": "Room with an orange headboard and seating area",
           "roomType": null
         },
         {
@@ -916,8 +916,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Lumiere Boutique Vỹ Dạ — Phòng hai giường với khung cửa vòm cao",
-          "caption": "Phòng hai giường với khung cửa vòm cao",
+          "alt": "Lumiere Boutique Vy Da — Twin room with tall arches",
+          "caption": "Twin room with tall arches",
           "roomType": null
         },
         {
@@ -928,8 +928,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Lumiere Boutique Vỹ Dạ — Không gian ăn uống với bàn ghế gỗ và quầy bar",
-          "caption": "Không gian ăn uống với bàn ghế gỗ và quầy bar",
+          "alt": "Lumiere Boutique Vy Da — Dining area with wooden furniture and a bar",
+          "caption": "Dining area with wooden furniture and a bar",
           "roomType": null
         }
       ],
@@ -946,7 +946,7 @@
     {
       "id": "ACCOM_H_04",
       "name": "Century Riverside Hotel Hue",
-      "description": "Phòng trong ảnh có hai giường, sàn gỗ và cửa sổ lớn nhìn về phía mặt nước. Một ảnh ghi lại bàn ăn đặt trên khoảng hiên thoáng, với hàng dừa và sông ở phía trước.",
+      "description": "The photographed room has two beds, wood floors and a large window facing the water. Another photo shows terrace dining with coconut palms and a river view.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_04_01.jpg",
@@ -956,8 +956,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Century Riverside Hotel Hue — Phòng hai giường với cửa sổ lớn",
-          "caption": "Phòng hai giường với cửa sổ lớn",
+          "alt": "Century Riverside Hotel Hue — Twin room with a large window",
+          "caption": "Twin room with a large window",
           "roomType": null
         },
         {
@@ -968,8 +968,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Century Riverside Hotel Hue — Bàn ăn ngoài hiên hướng ra sông",
-          "caption": "Bàn ăn ngoài hiên hướng ra sông",
+          "alt": "Century Riverside Hotel Hue — Terrace dining overlooking the river",
+          "caption": "Terrace dining overlooking the river",
           "roomType": null
         },
         {
@@ -980,8 +980,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Century Riverside Hotel Hue — Góc ngồi và bàn làm việc cạnh cửa sổ",
-          "caption": "Góc ngồi và bàn làm việc cạnh cửa sổ",
+          "alt": "Century Riverside Hotel Hue — Seating area and desk by the window",
+          "caption": "Seating area and desk by the window",
           "roomType": null
         }
       ],
@@ -998,7 +998,7 @@
     {
       "id": "ACCOM_H_05",
       "name": "Deluxe Villa Hue",
-      "description": "Không gian bếp và bàn ăn trong ảnh dùng tông trắng kết hợp tủ tối màu. Sân hiên có cây xanh, bàn ghế ngoài trời; phòng ngủ có giường đôi, cửa kính lớn và góc phòng tắm có vách kính.",
+      "description": "The kitchen and dining area combine light surfaces and dark cabinets. The terrace has greenery and outdoor furniture, while the bedroom features a double bed and large glass doors.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_05_01.jpg",
@@ -1008,8 +1008,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Deluxe Villa Hue — Bếp và bàn ăn với nội thất sáng màu",
-          "caption": "Bếp và bàn ăn với nội thất sáng màu",
+          "alt": "Deluxe Villa Hue — Kitchen and dining area with light-colored furniture",
+          "caption": "Kitchen and dining area with light-colored furniture",
           "roomType": null
         },
         {
@@ -1020,8 +1020,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Deluxe Villa Hue — Sân hiên có bàn ghế và cây xanh",
-          "caption": "Sân hiên có bàn ghế và cây xanh",
+          "alt": "Deluxe Villa Hue — Terrace with seating and greenery",
+          "caption": "Terrace with seating and greenery",
           "roomType": null
         },
         {
@@ -1032,8 +1032,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Deluxe Villa Hue — Phòng giường đôi cạnh cửa kính lớn",
-          "caption": "Phòng giường đôi cạnh cửa kính lớn",
+          "alt": "Deluxe Villa Hue — Double room beside large glass doors",
+          "caption": "Double room beside large glass doors",
           "roomType": null
         }
       ],
@@ -1042,7 +1042,7 @@
         "identityStatus": "name_and_street_address_match",
         "sourceType": "web_search_index",
         "checkedOn": "2026-11-19",
-        "note": "Booking ghi 20 Lý Tự Trọng, Huế, khớp địa chỉ dataset. Không suy ra số phòng ngủ/giường do thông tin listing chưa thống nhất.",
+        "note": "Booking lists 20 Ly Tu Trong Street, Hue, matching the dataset. Room and bed counts are unclear in the listing.",
         "liveAvailabilityVerified": false,
         "quote": null
       }
@@ -1050,7 +1050,7 @@
     {
       "id": "ACCOM_H_06",
       "name": "Sankofa Village Hill Resort & Spa",
-      "description": "Ảnh ghi lại hồ bơi ngoài trời rộng được bao quanh bởi cây dừa và ghế nằm. Phòng dùng nhiều gỗ ở sàn, tường và trần; lối đi ven sông có cây xanh tạo cảm giác gần gũi thiên nhiên.",
+      "description": "The outdoor pool is framed by palms and loungers. The room uses wood across its floor, walls and ceiling, and a green path follows the river.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_06_01.jpg",
@@ -1060,8 +1060,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Sankofa Village Hill Resort & Spa — Hồ bơi ngoài trời với hàng dừa và ghế nằm",
-          "caption": "Hồ bơi ngoài trời với hàng dừa và ghế nằm",
+          "alt": "Sankofa Village Hill Resort & Spa — Outdoor pool with palms and loungers",
+          "caption": "Outdoor pool with palms and loungers",
           "roomType": null
         },
         {
@@ -1072,8 +1072,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Sankofa Village Hill Resort & Spa — Phòng hai giường với sàn tường trần gỗ",
-          "caption": "Phòng hai giường với sàn tường trần gỗ",
+          "alt": "Sankofa Village Hill Resort & Spa — Twin room with wooden floors, walls and ceiling",
+          "caption": "Twin room with wooden floors, walls and ceiling",
           "roomType": null
         },
         {
@@ -1084,8 +1084,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Sankofa Village Hill Resort & Spa — Lối đi ven sông có hàng dừa và cây cảnh",
-          "caption": "Lối đi ven sông có hàng dừa và cây cảnh",
+          "alt": "Sankofa Village Hill Resort & Spa — Riverfront path lined with palms and plants",
+          "caption": "Riverfront path lined with palms and plants",
           "roomType": null
         }
       ],
@@ -1094,7 +1094,7 @@
         "identityStatus": "name_and_street_address_match",
         "sourceType": "web_search_index",
         "checkedOn": "2026-11-19",
-        "note": "Booking ghi 8 Ngoc Ho, Huong Ho, Huong Tra, Hue; khớp số nhà và đường Ngọc Hồ với dataset. Không tự thay tên đơn vị hành chính cũ/mới.",
+        "note": "Booking lists 8 Ngoc Ho, Huong Ho, Huong Tra, Hue, matching the street address. Administrative naming is unchanged.",
         "liveAvailabilityVerified": false,
         "quote": null
       }
@@ -1102,7 +1102,7 @@
     {
       "id": "ACCOM_H_07",
       "name": "La Vela Hue Hotel",
-      "description": "Ảnh phòng cho thấy hai giường, đầu giường bọc đệm và cửa kính lớn mở tầm nhìn ra thành phố. Các ảnh nhà hàng thể hiện quầy buffet cùng không gian bàn ăn tông tối với điểm nhấn màu xanh.",
+      "description": "The room photos show two beds, padded headboards and large city-facing windows. The restaurant photos show a buffet and dark dining decor with green accents.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_07_01.jpg",
@@ -1112,8 +1112,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "La Vela Hue Hotel — Phòng hai giường với cửa kính nhìn ra thành phố",
-          "caption": "Phòng hai giường với cửa kính nhìn ra thành phố",
+          "alt": "La Vela Hue Hotel — Twin room with city-facing windows",
+          "caption": "Twin room with city-facing windows",
           "roomType": null
         },
         {
@@ -1124,8 +1124,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "La Vela Hue Hotel — Quầy buffet với các khay có nắp",
-          "caption": "Quầy buffet với các khay có nắp",
+          "alt": "La Vela Hue Hotel — Buffet counter with covered trays",
+          "caption": "Buffet counter with covered trays",
           "roomType": null
         },
         {
@@ -1136,8 +1136,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "La Vela Hue Hotel — Không gian nhà hàng tông tối với điểm nhấn màu xanh",
-          "caption": "Không gian nhà hàng tông tối với điểm nhấn màu xanh",
+          "alt": "La Vela Hue Hotel — Dark restaurant interior with green accents",
+          "caption": "Dark restaurant interior with green accents",
           "roomType": null
         }
       ],
@@ -1154,7 +1154,7 @@
     {
       "id": "ACCOM_H_08",
       "name": "Indochine Palace",
-      "description": "Phòng có nội thất gỗ, tông vàng kem và giường đôi đặt trong không gian rộng với bàn ghế riêng. Khu nhà hàng trong ảnh dùng ghế gỗ, đèn trang trí và vách ngăn hoa văn, kèm quầy trưng bày nhiều món ăn.",
+      "description": "The spacious room has a double bed, separate seating, wood furniture and cream-gold tones. The restaurant photos show wooden chairs, decorative lighting and a food display.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_08_01.jpg",
@@ -1164,8 +1164,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Indochine Palace — Phòng giường đôi với nội thất gỗ và khu ghế ngồi",
-          "caption": "Phòng giường đôi với nội thất gỗ và khu ghế ngồi",
+          "alt": "Indochine Palace — Double room with wooden furniture and a seating area",
+          "caption": "Double room with wooden furniture and a seating area",
           "roomType": null
         },
         {
@@ -1176,8 +1176,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Indochine Palace — Bàn ăn trong nhà hàng có vách ngăn trang trí",
-          "caption": "Bàn ăn trong nhà hàng có vách ngăn trang trí",
+          "alt": "Indochine Palace — Restaurant table beside a decorative partition",
+          "caption": "Restaurant table beside a decorative partition",
           "roomType": null
         },
         {
@@ -1188,8 +1188,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Indochine Palace — Quầy trưng bày món ăn trong nhà hàng",
-          "caption": "Quầy trưng bày món ăn trong nhà hàng",
+          "alt": "Indochine Palace — Restaurant food display",
+          "caption": "Restaurant food display",
           "roomType": null
         }
       ],
@@ -1206,7 +1206,7 @@
     {
       "id": "ACCOM_H_09",
       "name": "Melia Vinpearl Hue",
-      "description": "Bộ ảnh nổi bật với hồ bơi có mái che, cửa kính lớn và ghế nằm hướng ra thành phố lúc hoàng hôn. Các phòng dùng nội thất hiện đại, thảm hoa văn và những mảng màu xanh, tím hoặc cam làm điểm nhấn.",
+      "description": "A covered pool with large windows and loungers overlooks the city at sunset. The rooms shown feature modern furniture, patterned carpet and bright accents.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_09_01.jpg",
@@ -1216,8 +1216,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Melia Vinpearl Hue — Hồ bơi có mái che và ghế nằm nhìn ra thành phố",
-          "caption": "Hồ bơi có mái che và ghế nằm nhìn ra thành phố",
+          "alt": "Melia Vinpearl Hue — Covered pool with loungers and city views",
+          "caption": "Covered pool with loungers and city views",
           "roomType": null
         },
         {
@@ -1228,8 +1228,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Melia Vinpearl Hue — Phòng giường đôi với thảm hoa văn màu xanh",
-          "caption": "Phòng giường đôi với thảm hoa văn màu xanh",
+          "alt": "Melia Vinpearl Hue — Double room with blue patterned carpeting",
+          "caption": "Double room with blue patterned carpeting",
           "roomType": null
         },
         {
@@ -1240,8 +1240,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Melia Vinpearl Hue — Phòng hai giường với điểm nhấn màu cam",
-          "caption": "Phòng hai giường với điểm nhấn màu cam",
+          "alt": "Melia Vinpearl Hue — Twin room with orange accents",
+          "caption": "Twin room with orange accents",
           "roomType": null
         }
       ],
@@ -1250,7 +1250,7 @@
         "identityStatus": "name_and_street_address_match",
         "sourceType": "web_search_index",
         "checkedOn": "2026-11-19",
-        "note": "Booking: 50A Hùng Vương, khớp số nhà/đường dataset.",
+        "note": "Booking lists 50A Hung Vuong Street, matching the dataset address.",
         "liveAvailabilityVerified": false,
         "quote": null
       }
@@ -1258,7 +1258,7 @@
     {
       "id": "ACCOM_H_10",
       "name": "Azerai La Residence Hue",
-      "description": "Khu nhà sáng màu có mặt đứng uốn cong, ban công và hành lang nhìn ra khu vườn nhiều cây xanh. Ảnh phòng ghi lại giường đôi, nội thất gỗ sẫm và cửa kính ra ban công; ảnh toàn cảnh buổi tối cho thấy mặt sông phía sau khu nhà.",
+      "description": "A light-colored building curves around a leafy garden. The photos show dark wood furnishings and balcony doors, with the river visible behind the property after dark.",
       "images": [
         {
           "url": "/images/accomodation.HUE/ACCOM_H_10_01.jpg",
@@ -1268,8 +1268,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Azerai La Residence Hue — Hồ bơi ngoài trời cạnh khu vườn và nhà sáng màu",
-          "caption": "Hồ bơi ngoài trời cạnh khu vườn và nhà sáng màu",
+          "alt": "Azerai La Residence Hue — Outdoor pool beside a garden and light-colored building",
+          "caption": "Outdoor pool beside a garden and light-colored building",
           "roomType": null
         },
         {
@@ -1280,8 +1280,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Azerai La Residence Hue — Phòng giường đôi với nội thất gỗ và cửa ra ban công",
-          "caption": "Phòng giường đôi với nội thất gỗ và cửa ra ban công",
+          "alt": "Azerai La Residence Hue — Double room with wooden furnishings and balcony doors",
+          "caption": "Double room with wooden furnishings and balcony doors",
           "roomType": null
         },
         {
@@ -1292,8 +1292,8 @@
           "license": null,
           "credit": null,
           "verificationStatus": "missing_source",
-          "alt": "Azerai La Residence Hue — Toàn cảnh khu nhà lên đèn cạnh mặt sông lúc hoàng hôn",
-          "caption": "Toàn cảnh khu nhà lên đèn cạnh mặt sông lúc hoàng hôn",
+          "alt": "Azerai La Residence Hue — Illuminated riverside property at dusk",
+          "caption": "Illuminated riverside property at dusk",
           "roomType": null
         }
       ],
