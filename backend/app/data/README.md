@@ -86,8 +86,10 @@ destination folders, and `travel_matrix.json`. The loader accepts either
 `attractions.json` or the four category files under `attractions/`.
 Restart the backend after changing this setting.
 
-The ten pilot destinations have English display fields alongside the source
-values. Attractions have an English `intro` and `nameEn`; descriptions use
+The ten pilot destinations use English in the primary display fields.
+Vietnamese destination aliases remain available for lookup, and source names
+and URLs are retained for attribution. Attractions have an English `intro`
+and `nameEn`; descriptions use
 `descriptionEn` where available. Other display fields include `cityEn`,
 `addressEn`, `openingHoursEn`, `priceDisplayEn`, `bestTimeToVisitEn`,
 `fromEn` and `toEn`. OpenTripMap introductions for sparsely documented

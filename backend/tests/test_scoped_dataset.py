@@ -128,5 +128,5 @@ def test_generate_evaluate_rank_pipeline_and_place_names_never_read_other_folder
         response = client.post(path, json=payload)
         assert response.status_code == 200, (path, response.json())
     metadata = client.get("/api/v1/places", params={"destination": "H", "ids": "ATTR_H_03"})
-    assert metadata.json()["places"][0]["name"] == "Đại Nội"
+    assert metadata.json()["places"][0]["name"] == "Hue Imperial City"
     assert any(p == "Hue/attractions.json" for p in opened)

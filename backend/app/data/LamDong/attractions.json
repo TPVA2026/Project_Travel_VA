@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_68_N4934722832",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đình",
+    "city": "Lam Dong",
+    "name": "Dinh",
     "source": "OpenTripMap",
     "sourceId": "N4934722832",
     "sourceUrl": "https://opentripmap.com/en/card/N4934722832",
@@ -21,7 +21,7 @@
   {
     "id": "OTM_VN_68_N6308020164",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Forest Floor Lodge Restaurant Terrace",
     "source": "OpenTripMap",
     "sourceId": "N6308020164",
@@ -40,7 +40,7 @@
   {
     "id": "OTM_VN_68_N5798125656",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ben Cu Rapids",
     "source": "OpenTripMap",
     "sourceId": "N5798125656",
@@ -59,7 +59,7 @@
   {
     "id": "OTM_VN_68_N5365987123",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Dao Tien Endangered Primate Species Centre",
     "source": "OpenTripMap",
     "sourceId": "N5365987123",
@@ -78,7 +78,7 @@
   {
     "id": "OTM_VN_68_N5362986721",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Botanical Garden, Trail 3 start",
     "source": "OpenTripMap",
     "sourceId": "N5362986721",
@@ -97,8 +97,8 @@
   {
     "id": "OTM_VN_68_N6344700974",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Khánh Vân",
+    "city": "Lam Dong",
+    "name": "Khanh Van Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6344700974",
     "sourceUrl": "https://opentripmap.com/en/card/N6344700974",
@@ -116,8 +116,8 @@
   {
     "id": "OTM_VN_68_N5853857789",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "chùa phước cát",
+    "city": "Lam Dong",
+    "name": "phuoc cat Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5853857789",
     "sourceUrl": "https://opentripmap.com/en/card/N5853857789",
@@ -135,8 +135,8 @@
   {
     "id": "OTM_VN_68_N4459153112",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà chú Phong",
+    "city": "Lam Dong",
+    "name": "Nha chu Phong",
     "source": "OpenTripMap",
     "sourceId": "N4459153112",
     "sourceUrl": "https://opentripmap.com/en/card/N4459153112",
@@ -154,8 +154,8 @@
   {
     "id": "OTM_VN_68_W448949323",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa trang Đắk Ru",
+    "city": "Lam Dong",
+    "name": "Nghia trang Dak Ru",
     "source": "OpenTripMap",
     "sourceId": "W448949323",
     "sourceUrl": "https://opentripmap.com/en/card/W448949323",
@@ -173,8 +173,8 @@
   {
     "id": "OTM_VN_68_N4459153114",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà ông Nhỡ",
+    "city": "Lam Dong",
+    "name": "Nha ong Nho",
     "source": "OpenTripMap",
     "sourceId": "N4459153114",
     "sourceUrl": "https://opentripmap.com/en/card/N4459153114",
@@ -192,8 +192,8 @@
   {
     "id": "OTM_VN_68_N5853872489",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "ngã 4 phước cát 1",
+    "city": "Lam Dong",
+    "name": "nga 4 phuoc cat 1",
     "source": "OpenTripMap",
     "sourceId": "N5853872489",
     "sourceUrl": "https://opentripmap.com/en/card/N5853872489",
@@ -211,8 +211,8 @@
   {
     "id": "OTM_VN_68_N4934699935",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nha Thờ Đatẻh",
+    "city": "Lam Dong",
+    "name": "Nha Tho Dateh",
     "source": "OpenTripMap",
     "sourceId": "N4934699935",
     "sourceUrl": "https://opentripmap.com/en/card/N4934699935",
@@ -230,8 +230,8 @@
   {
     "id": "OTM_VN_68_N4459153113",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà ông Mận",
+    "city": "Lam Dong",
+    "name": "Nha ong Man",
     "source": "OpenTripMap",
     "sourceId": "N4459153113",
     "sourceUrl": "https://opentripmap.com/en/card/N4459153113",
@@ -249,7 +249,7 @@
   {
     "id": "OTM_VN_68_N765600499",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ke Ga Lighthouse",
     "source": "OpenTripMap",
     "sourceId": "N765600499",
@@ -268,7 +268,7 @@
   {
     "id": "OTM_VN_68_Q2463567",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ta Cu Mount",
     "source": "OpenTripMap",
     "sourceId": "Q2463567",
@@ -287,8 +287,8 @@
   {
     "id": "OTM_VN_68_Q10748598",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tà Cú Pagoda",
+    "city": "Lam Dong",
+    "name": "Ta Cu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748598",
     "sourceUrl": "https://opentripmap.com/en/card/Q10748598",
@@ -306,8 +306,8 @@
   {
     "id": "OTM_VN_68_W666647424",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa trang Giáo xứ Cù Mi",
+    "city": "Lam Dong",
+    "name": "Nghia trang Giao xu Cu Mi",
     "source": "OpenTripMap",
     "sourceId": "W666647424",
     "sourceUrl": "https://opentripmap.com/en/card/W666647424",
@@ -325,8 +325,8 @@
   {
     "id": "OTM_VN_68_W666615498",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo xứ Giuse",
+    "city": "Lam Dong",
+    "name": "Giao xu Giuse",
     "source": "OpenTripMap",
     "sourceId": "W666615498",
     "sourceUrl": "https://opentripmap.com/en/card/W666615498",
@@ -344,7 +344,7 @@
   {
     "id": "OTM_VN_68_N7947339485",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Sand Dunes",
     "source": "OpenTripMap",
     "sourceId": "N7947339485",
@@ -363,8 +363,8 @@
   {
     "id": "OTM_VN_68_N4379938790",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "chợ lagi",
+    "city": "Lam Dong",
+    "name": "lagi Market",
     "source": "OpenTripMap",
     "sourceId": "N4379938790",
     "sourceUrl": "https://opentripmap.com/en/card/N4379938790",
@@ -382,8 +382,8 @@
   {
     "id": "OTM_VN_68_N2403004219",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Pháp Hội",
+    "city": "Lam Dong",
+    "name": "Phap Hoi Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2403004219",
     "sourceUrl": "https://opentripmap.com/en/card/N2403004219",
@@ -401,8 +401,8 @@
   {
     "id": "OTM_VN_68_W688412245",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa trang Giáo xứ Tân Châu",
+    "city": "Lam Dong",
+    "name": "Nghia trang Giao xu Tan Chau",
     "source": "OpenTripMap",
     "sourceId": "W688412245",
     "sourceUrl": "https://opentripmap.com/en/card/W688412245",
@@ -420,7 +420,7 @@
   {
     "id": "OTM_VN_68_W688156963",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Phuc Am 1 Evangelical Church",
     "source": "OpenTripMap",
     "sourceId": "W688156963",
@@ -439,7 +439,7 @@
   {
     "id": "OTM_VN_68_N2128041030",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ta ku mountain park",
     "source": "OpenTripMap",
     "sourceId": "N2128041030",
@@ -458,7 +458,7 @@
   {
     "id": "OTM_VN_68_N4172519489",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ta Cu Moutain",
     "source": "OpenTripMap",
     "sourceId": "N4172519489",
@@ -477,7 +477,7 @@
   {
     "id": "OTM_VN_68_N491586867",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Biggest Buddha Vietnam",
     "source": "OpenTripMap",
     "sourceId": "N491586867",
@@ -496,8 +496,8 @@
   {
     "id": "OTM_VN_68_N4661290789",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bánh xèo bánh canh 20 k",
+    "city": "Lam Dong",
+    "name": "Banh xeo banh canh 20 k",
     "source": "OpenTripMap",
     "sourceId": "N4661290789",
     "sourceUrl": "https://opentripmap.com/en/card/N4661290789",
@@ -515,8 +515,8 @@
   {
     "id": "OTM_VN_68_N4894680023",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đường ra Kê Gà",
+    "city": "Lam Dong",
+    "name": "Duong ra Ke Ga",
     "source": "OpenTripMap",
     "sourceId": "N4894680023",
     "sourceUrl": "https://opentripmap.com/en/card/N4894680023",
@@ -534,7 +534,7 @@
   {
     "id": "OTM_VN_68_N6145233586",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Turt to Lighttower",
     "source": "OpenTripMap",
     "sourceId": "N6145233586",
@@ -553,8 +553,8 @@
   {
     "id": "OTM_VN_68_N4661082495",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bánh căn",
+    "city": "Lam Dong",
+    "name": "Banh can",
     "source": "OpenTripMap",
     "sourceId": "N4661082495",
     "sourceUrl": "https://opentripmap.com/en/card/N4661082495",
@@ -572,8 +572,8 @@
   {
     "id": "OTM_VN_68_W666615492",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đình Thắng Hải",
+    "city": "Lam Dong",
+    "name": "Thang Hai Communal House",
     "source": "OpenTripMap",
     "sourceId": "W666615492",
     "sourceUrl": "https://opentripmap.com/en/card/W666615492",
@@ -591,8 +591,8 @@
   {
     "id": "OTM_VN_68_W666647454",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo xứ Mân Côi",
+    "city": "Lam Dong",
+    "name": "Giao xu Man Coi",
     "source": "OpenTripMap",
     "sourceId": "W666647454",
     "sourceUrl": "https://opentripmap.com/en/card/W666647454",
@@ -610,8 +610,8 @@
   {
     "id": "OTM_VN_68_W666647433",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo xứ Thánh Antôn",
+    "city": "Lam Dong",
+    "name": "Giao xu Thanh Anton",
     "source": "OpenTripMap",
     "sourceId": "W666647433",
     "sourceUrl": "https://opentripmap.com/en/card/W666647433",
@@ -629,7 +629,7 @@
   {
     "id": "OTM_VN_68_W688412252",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Tan Chau Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "W688412252",
@@ -648,8 +648,8 @@
   {
     "id": "OTM_VN_68_W688412271",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Hội thánh Liên hữu Cơ đốc - Chi hội Tân Nghĩa",
+    "city": "Lam Dong",
+    "name": "Hoi thanh Lien huu Co doc - Chi hoi Tan Nghia",
     "source": "OpenTripMap",
     "sourceId": "W688412271",
     "sourceUrl": "https://opentripmap.com/en/card/W688412271",
@@ -667,7 +667,7 @@
   {
     "id": "OTM_VN_68_W688412270",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Tan Nghia Evangelical Church",
     "source": "OpenTripMap",
     "sourceId": "W688412270",
@@ -686,8 +686,8 @@
   {
     "id": "OTM_VN_68_N6452075465",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Hội thánh Tin lành Tân Minh",
+    "city": "Lam Dong",
+    "name": "Hoi thanh Tin lanh Tan Minh",
     "source": "OpenTripMap",
     "sourceId": "N6452075465",
     "sourceUrl": "https://opentripmap.com/en/card/N6452075465",
@@ -705,7 +705,7 @@
   {
     "id": "OTM_VN_68_W688156950",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Phuc Am 2 Evangelical Church",
     "source": "OpenTripMap",
     "sourceId": "W688156950",
@@ -724,8 +724,8 @@
   {
     "id": "OTM_VN_68_W321991600",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo xứ Vinh Tân",
+    "city": "Lam Dong",
+    "name": "Giao xu Vinh Tan",
     "source": "OpenTripMap",
     "sourceId": "W321991600",
     "sourceUrl": "https://opentripmap.com/en/card/W321991600",
@@ -743,7 +743,7 @@
   {
     "id": "OTM_VN_68_W688382470",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Martyrs Memorial",
     "source": "OpenTripMap",
     "sourceId": "W688382470",
@@ -762,8 +762,8 @@
   {
     "id": "OTM_VN_68_N6961182025",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Núi Tà Lộc",
+    "city": "Lam Dong",
+    "name": "Ta Loc Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6961182025",
     "sourceUrl": "https://opentripmap.com/en/card/N6961182025",
@@ -781,8 +781,8 @@
   {
     "id": "OTM_VN_68_N4790035231",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Núi Mây Tào",
+    "city": "Lam Dong",
+    "name": "May Tao Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4790035231",
     "sourceUrl": "https://opentripmap.com/en/card/N4790035231",
@@ -800,8 +800,8 @@
   {
     "id": "OTM_VN_68_W215416207",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Hòn Lan Villas",
+    "city": "Lam Dong",
+    "name": "Hon Lan Villas",
     "source": "OpenTripMap",
     "sourceId": "W215416207",
     "sourceUrl": "https://opentripmap.com/en/card/W215416207",
@@ -819,8 +819,8 @@
   {
     "id": "OTM_VN_68_N4817287024",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Trạm xăng Petrolimex",
+    "city": "Lam Dong",
+    "name": "Tram xang Petrolimex",
     "source": "OpenTripMap",
     "sourceId": "N4817287024",
     "sourceUrl": "https://opentripmap.com/en/card/N4817287024",
@@ -838,7 +838,7 @@
   {
     "id": "OTM_VN_68_N4894698121",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Lagi Town Poplar Hill Beach",
     "source": "OpenTripMap",
     "sourceId": "N4894698121",
@@ -857,8 +857,8 @@
   {
     "id": "OTM_VN_68_W666647396",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo xứ Cù Mi",
+    "city": "Lam Dong",
+    "name": "Giao xu Cu Mi",
     "source": "OpenTripMap",
     "sourceId": "W666647396",
     "sourceUrl": "https://opentripmap.com/en/card/W666647396",
@@ -876,7 +876,7 @@
   {
     "id": "OTM_VN_68_N4172515990",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Linh Son Truong Tho Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4172515990",
@@ -895,8 +895,8 @@
   {
     "id": "OTM_VN_68_W321991603",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo xứ Thanh Xuân",
+    "city": "Lam Dong",
+    "name": "Giao xu Thanh Xuan",
     "source": "OpenTripMap",
     "sourceId": "W321991603",
     "sourceUrl": "https://opentripmap.com/en/card/W321991603",
@@ -914,8 +914,8 @@
   {
     "id": "OTM_VN_68_W688412146",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà thờ Giáo xứ Đông Hà",
+    "city": "Lam Dong",
+    "name": "Giao xu Dong Ha Church",
     "source": "OpenTripMap",
     "sourceId": "W688412146",
     "sourceUrl": "https://opentripmap.com/en/card/W688412146",
@@ -933,8 +933,8 @@
   {
     "id": "OTM_VN_68_W666615487",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Quảng Thắng",
+    "city": "Lam Dong",
+    "name": "Quang Thang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W666615487",
     "sourceUrl": "https://opentripmap.com/en/card/W666615487",
@@ -952,8 +952,8 @@
   {
     "id": "OTM_VN_68_W688412263",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tổ đình Quảng Ân",
+    "city": "Lam Dong",
+    "name": "To dinh Quang An",
     "source": "OpenTripMap",
     "sourceId": "W688412263",
     "sourceUrl": "https://opentripmap.com/en/card/W688412263",
@@ -971,8 +971,8 @@
   {
     "id": "OTM_VN_68_W688157063",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Phước Thiện",
+    "city": "Lam Dong",
+    "name": "Phuoc Thien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W688157063",
     "sourceUrl": "https://opentripmap.com/en/card/W688157063",
@@ -990,8 +990,8 @@
   {
     "id": "OTM_VN_68_W688157029",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Thạch Long",
+    "city": "Lam Dong",
+    "name": "Thach Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W688157029",
     "sourceUrl": "https://opentripmap.com/en/card/W688157029",
@@ -1009,7 +1009,7 @@
   {
     "id": "OTM_VN_68_N6596282240",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Kim Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6596282240",
@@ -1028,8 +1028,8 @@
   {
     "id": "OTM_VN_68_N4792110608",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Núi Ông",
+    "city": "Lam Dong",
+    "name": "Ong Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4792110608",
     "sourceUrl": "https://opentripmap.com/en/card/N4792110608",
@@ -1047,8 +1047,8 @@
   {
     "id": "OTM_VN_68_N6323252855",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà thờ Võ Đất",
+    "city": "Lam Dong",
+    "name": "Vo Dat Church",
     "source": "OpenTripMap",
     "sourceId": "N6323252855",
     "sourceUrl": "https://opentripmap.com/en/card/N6323252855",
@@ -1066,8 +1066,8 @@
   {
     "id": "OTM_VN_68_N4180811902",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Trung Tâm Hành Hương Đức Mẹ TàPao",
+    "city": "Lam Dong",
+    "name": "Trung Tam Hanh Huong Duc Me TaPao",
     "source": "OpenTripMap",
     "sourceId": "N4180811902",
     "sourceUrl": "https://opentripmap.com/en/card/N4180811902",
@@ -1085,7 +1085,7 @@
   {
     "id": "OTM_VN_68_N6404633486",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Quang Duc Temp",
     "source": "OpenTripMap",
     "sourceId": "N6404633486",
@@ -1104,8 +1104,8 @@
   {
     "id": "OTM_VN_68_N1271385413",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thác Bà",
+    "city": "Lam Dong",
+    "name": "Ba Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N1271385413",
     "sourceUrl": "https://opentripmap.com/en/card/N1271385413",
@@ -1123,8 +1123,8 @@
   {
     "id": "OTM_VN_68_W407601487",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Khu du lịch Madagui",
+    "city": "Lam Dong",
+    "name": "Khu du lich Madagui",
     "source": "OpenTripMap",
     "sourceId": "W407601487",
     "sourceUrl": "https://opentripmap.com/en/card/W407601487",
@@ -1142,7 +1142,7 @@
   {
     "id": "OTM_VN_68_N4398735890",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Da Huoai Memorial",
     "source": "OpenTripMap",
     "sourceId": "N4398735890",
@@ -1161,8 +1161,8 @@
   {
     "id": "OTM_VN_68_N5504714222",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Cashewnødde plantage",
+    "city": "Lam Dong",
+    "name": "Cashew Plantation",
     "source": "OpenTripMap",
     "sourceId": "N5504714222",
     "sourceUrl": "https://opentripmap.com/en/card/N5504714222",
@@ -1174,13 +1174,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Cashewnødde plantage",
-    "intro": "Cashewnødde plantage is listed as a point of interest on OpenTripMap."
+    "nameEn": "Cashew Plantation",
+    "intro": "Cashew Plantation is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5805971053",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "memorial victory Bao Loc",
     "source": "OpenTripMap",
     "sourceId": "N5805971053",
@@ -1199,8 +1199,8 @@
   {
     "id": "OTM_VN_68_N5577650721",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Linh Quy Pháp Ấn",
+    "city": "Lam Dong",
+    "name": "Linh Quy Phap An",
     "source": "OpenTripMap",
     "sourceId": "N5577650721",
     "sourceUrl": "https://opentripmap.com/en/card/N5577650721",
@@ -1218,7 +1218,7 @@
   {
     "id": "OTM_VN_68_N6365584085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Our Lady Queen of Peace",
     "source": "OpenTripMap",
     "sourceId": "N6365584085",
@@ -1237,8 +1237,8 @@
   {
     "id": "OTM_VN_68_N4330925790",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Linh Quy Pháp Ấn",
+    "city": "Lam Dong",
+    "name": "Linh Quy Phap An",
     "source": "OpenTripMap",
     "sourceId": "N4330925790",
     "sourceUrl": "https://opentripmap.com/en/card/N4330925790",
@@ -1256,8 +1256,8 @@
   {
     "id": "OTM_VN_68_N4201689590",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "ĐỨC MẸ TÀPAO",
+    "city": "Lam Dong",
+    "name": "DUC ME TAPAO",
     "source": "OpenTripMap",
     "sourceId": "N4201689590",
     "sourceUrl": "https://opentripmap.com/en/card/N4201689590",
@@ -1275,7 +1275,7 @@
   {
     "id": "OTM_VN_68_N6683202385",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Temple Buddha",
     "source": "OpenTripMap",
     "sourceId": "N6683202385",
@@ -1294,8 +1294,8 @@
   {
     "id": "OTM_VN_68_N4986330523",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Linh Quy Pháp Ấn",
+    "city": "Lam Dong",
+    "name": "Linh Quy Phap An",
     "source": "OpenTripMap",
     "sourceId": "N4986330523",
     "sourceUrl": "https://opentripmap.com/en/card/N4986330523",
@@ -1313,8 +1313,8 @@
   {
     "id": "OTM_VN_68_N4398306991",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Linh Quy Pháp Ấn",
+    "city": "Lam Dong",
+    "name": "Linh Quy Phap An",
     "source": "OpenTripMap",
     "sourceId": "N4398306991",
     "sourceUrl": "https://opentripmap.com/en/card/N4398306991",
@@ -1332,8 +1332,8 @@
   {
     "id": "OTM_VN_68_N6259843186",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Прекрасный вид на долину",
+    "city": "Lam Dong",
+    "name": "Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N6259843186",
     "sourceUrl": "https://opentripmap.com/en/card/N6259843186",
@@ -1345,14 +1345,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Прекрасныи вид на долину",
-    "intro": "OpenTripMap lists Прекрасныи вид на долину as a viewpoint."
+    "nameEn": "Valley Viewpoint",
+    "intro": "OpenTripMap lists Valley Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_Q10825642",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đambri falls",
+    "city": "Lam Dong",
+    "name": "Dambri falls",
     "source": "OpenTripMap",
     "sourceId": "Q10825642",
     "sourceUrl": "https://opentripmap.com/en/card/Q10825642",
@@ -1370,7 +1370,7 @@
   {
     "id": "OTM_VN_68_N4211002492",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Dambri waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4211002492",
@@ -1389,7 +1389,7 @@
   {
     "id": "OTM_VN_68_N5564560256",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "M'Bri Dam Wall",
     "source": "OpenTripMap",
     "sourceId": "N5564560256",
@@ -1408,7 +1408,7 @@
   {
     "id": "OTM_VN_68_N5564560226",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "M'Bri Dam",
     "source": "OpenTripMap",
     "sourceId": "N5564560226",
@@ -1427,7 +1427,7 @@
   {
     "id": "OTM_VN_68_N7024709290",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Tam Chau Tea Hill",
     "source": "OpenTripMap",
     "sourceId": "N7024709290",
@@ -1446,8 +1446,8 @@
   {
     "id": "OTM_VN_68_W237494116",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà thờ Giáo xứ Thanh Tâm",
+    "city": "Lam Dong",
+    "name": "Giao xu Thanh Tam Church",
     "source": "OpenTripMap",
     "sourceId": "W237494116",
     "sourceUrl": "https://opentripmap.com/en/card/W237494116",
@@ -1465,8 +1465,8 @@
   {
     "id": "OTM_VN_68_W237494115",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà thờ giáo xứ Tân Hà",
+    "city": "Lam Dong",
+    "name": "giao xu Tan Ha Church",
     "source": "OpenTripMap",
     "sourceId": "W237494115",
     "sourceUrl": "https://opentripmap.com/en/card/W237494115",
@@ -1484,8 +1484,8 @@
   {
     "id": "OTM_VN_68_N7935888885",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "điểm 1",
+    "city": "Lam Dong",
+    "name": "diem 1",
     "source": "OpenTripMap",
     "sourceId": "N7935888885",
     "sourceUrl": "https://opentripmap.com/en/card/N7935888885",
@@ -1503,8 +1503,8 @@
   {
     "id": "OTM_VN_68_W237495797",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Phước Huệ",
+    "city": "Lam Dong",
+    "name": "Phuoc Hue Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W237495797",
     "sourceUrl": "https://opentripmap.com/en/card/W237495797",
@@ -1522,8 +1522,8 @@
   {
     "id": "OTM_VN_68_W508046655",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà thờ Hóa An",
+    "city": "Lam Dong",
+    "name": "Hoa An Church",
     "source": "OpenTripMap",
     "sourceId": "W508046655",
     "sourceUrl": "https://opentripmap.com/en/card/W508046655",
@@ -1541,8 +1541,8 @@
   {
     "id": "OTM_VN_68_N8622822118",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Xóm 4 thôn 1",
+    "city": "Lam Dong",
+    "name": "Xom 4 thon 1",
     "source": "OpenTripMap",
     "sourceId": "N8622822118",
     "sourceUrl": "https://opentripmap.com/en/card/N8622822118",
@@ -1560,8 +1560,8 @@
   {
     "id": "OTM_VN_68_N4689020593",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "nhà thờ Minh Rồng",
+    "city": "Lam Dong",
+    "name": "Minh Rong Church",
     "source": "OpenTripMap",
     "sourceId": "N4689020593",
     "sourceUrl": "https://opentripmap.com/en/card/N4689020593",
@@ -1579,7 +1579,7 @@
   {
     "id": "OTM_VN_68_N5503133625",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Coffee and Tea farm",
     "source": "OpenTripMap",
     "sourceId": "N5503133625",
@@ -1598,7 +1598,7 @@
   {
     "id": "OTM_VN_68_N7283959585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ta Dung Panoramic Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7283959585",
@@ -1617,8 +1617,8 @@
   {
     "id": "OTM_VN_68_W654251725",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Phước Điền",
+    "city": "Lam Dong",
+    "name": "Phuoc Dien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W654251725",
     "sourceUrl": "https://opentripmap.com/en/card/W654251725",
@@ -1636,8 +1636,8 @@
   {
     "id": "OTM_VN_68_W237495798",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà thờ Giáo xứ Bảo Lộc",
+    "city": "Lam Dong",
+    "name": "Giao xu Bao Loc Church",
     "source": "OpenTripMap",
     "sourceId": "W237495798",
     "sourceUrl": "https://opentripmap.com/en/card/W237495798",
@@ -1655,8 +1655,8 @@
   {
     "id": "OTM_VN_68_N4953816290",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà Thờ",
+    "city": "Lam Dong",
+    "name": "Nha Tho",
     "source": "OpenTripMap",
     "sourceId": "N4953816290",
     "sourceUrl": "https://opentripmap.com/en/card/N4953816290",
@@ -1674,7 +1674,7 @@
   {
     "id": "OTM_VN_68_N6683201385",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N6683201385",
@@ -1693,8 +1693,8 @@
   {
     "id": "OTM_VN_68_W237533556",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Lộc Thanh",
+    "city": "Lam Dong",
+    "name": "Loc Thanh",
     "source": "OpenTripMap",
     "sourceId": "W237533556",
     "sourceUrl": "https://opentripmap.com/en/card/W237533556",
@@ -1712,8 +1712,8 @@
   {
     "id": "OTM_VN_68_N6147212485",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Водопад",
+    "city": "Lam Dong",
+    "name": "Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6147212485",
     "sourceUrl": "https://opentripmap.com/en/card/N6147212485",
@@ -1725,14 +1725,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Водопад",
-    "intro": "OpenTripMap lists Водопад as a waterfall."
+    "nameEn": "Waterfall",
+    "intro": "OpenTripMap lists Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N7840044385",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Liêng Nung Waterfall (Thac Liêng Nung)",
+    "city": "Lam Dong",
+    "name": "Lieng Nung Waterfall (Thac Lieng Nung)",
     "source": "OpenTripMap",
     "sourceId": "N7840044385",
     "sourceUrl": "https://opentripmap.com/en/card/N7840044385",
@@ -1750,8 +1750,8 @@
   {
     "id": "OTM_VN_68_N7602091586",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thác Liêng Nung",
+    "city": "Lam Dong",
+    "name": "Lieng Nung Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N7602091586",
     "sourceUrl": "https://opentripmap.com/en/card/N7602091586",
@@ -1769,7 +1769,7 @@
   {
     "id": "OTM_VN_68_N6438221484",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6438221484",
@@ -1788,8 +1788,8 @@
   {
     "id": "OTM_VN_68_W654251642",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà truyền thống LLVT tỉnh Đăk Nông",
+    "city": "Lam Dong",
+    "name": "Nha truyen thong LLVT tinh Dak Nong",
     "source": "OpenTripMap",
     "sourceId": "W654251642",
     "sourceUrl": "https://opentripmap.com/en/card/W654251642",
@@ -1807,8 +1807,8 @@
   {
     "id": "OTM_VN_68_N4748244322",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Hồ đạ tẻh",
+    "city": "Lam Dong",
+    "name": "da teh Lake",
     "source": "OpenTripMap",
     "sourceId": "N4748244322",
     "sourceUrl": "https://opentripmap.com/en/card/N4748244322",
@@ -1826,8 +1826,8 @@
   {
     "id": "OTM_VN_68_W237494136",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa trang Bảo Lộc",
+    "city": "Lam Dong",
+    "name": "Nghia trang Bao Loc",
     "source": "OpenTripMap",
     "sourceId": "W237494136",
     "sourceUrl": "https://opentripmap.com/en/card/W237494136",
@@ -1845,8 +1845,8 @@
   {
     "id": "OTM_VN_68_W654251825",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa trang Đồi Pháo",
+    "city": "Lam Dong",
+    "name": "Nghia trang Doi Phao",
     "source": "OpenTripMap",
     "sourceId": "W654251825",
     "sourceUrl": "https://opentripmap.com/en/card/W654251825",
@@ -1864,8 +1864,8 @@
   {
     "id": "OTM_VN_68_N4831870722",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "chùa pháp ấn",
+    "city": "Lam Dong",
+    "name": "phap an Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4831870722",
     "sourceUrl": "https://opentripmap.com/en/card/N4831870722",
@@ -1883,8 +1883,8 @@
   {
     "id": "OTM_VN_68_W656501346",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo xứ Quảng Phúc",
+    "city": "Lam Dong",
+    "name": "Giao xu Quang Phuc",
     "source": "OpenTripMap",
     "sourceId": "W656501346",
     "sourceUrl": "https://opentripmap.com/en/card/W656501346",
@@ -1902,8 +1902,8 @@
   {
     "id": "OTM_VN_68_W639650648",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Dòng Mến Thánh giá - Đà Lạt",
+    "city": "Lam Dong",
+    "name": "Dong Men Thanh gia - Da Lat",
     "source": "OpenTripMap",
     "sourceId": "W639650648",
     "sourceUrl": "https://opentripmap.com/en/card/W639650648",
@@ -1921,7 +1921,7 @@
   {
     "id": "OTM_VN_68_W333543319",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Building Church",
     "source": "OpenTripMap",
     "sourceId": "W333543319",
@@ -1940,7 +1940,7 @@
   {
     "id": "OTM_VN_68_N7024678196",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Tam Chau Tea Hills",
     "source": "OpenTripMap",
     "sourceId": "N7024678196",
@@ -1959,7 +1959,7 @@
   {
     "id": "OTM_VN_68_N7024678195",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Clearest Water in Vietnam",
     "source": "OpenTripMap",
     "sourceId": "N7024678195",
@@ -1978,8 +1978,8 @@
   {
     "id": "OTM_VN_68_W237491833",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "HDND - UBND Tp.Bảo Lộc",
+    "city": "Lam Dong",
+    "name": "HDND - UBND Tp.Bao Loc",
     "source": "OpenTripMap",
     "sourceId": "W237491833",
     "sourceUrl": "https://opentripmap.com/en/card/W237491833",
@@ -1997,7 +1997,7 @@
   {
     "id": "OTM_VN_68_N3786987971",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Da Nha Church",
     "source": "OpenTripMap",
     "sourceId": "N3786987971",
@@ -2016,8 +2016,8 @@
   {
     "id": "OTM_VN_68_W656501345",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Hội thánh Tin lành Quảng Khê",
+    "city": "Lam Dong",
+    "name": "Hoi thanh Tin lanh Quang Khe",
     "source": "OpenTripMap",
     "sourceId": "W656501345",
     "sourceUrl": "https://opentripmap.com/en/card/W656501345",
@@ -2035,8 +2035,8 @@
   {
     "id": "OTM_VN_68_W654251722",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tịnh thất Thiện Hoa",
+    "city": "Lam Dong",
+    "name": "Tinh that Thien Hoa",
     "source": "OpenTripMap",
     "sourceId": "W654251722",
     "sourceUrl": "https://opentripmap.com/en/card/W654251722",
@@ -2054,7 +2054,7 @@
   {
     "id": "OTM_VN_68_Q20025761",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Krong No volcanic cave system",
     "source": "OpenTripMap",
     "sourceId": "Q20025761",
@@ -2073,8 +2073,8 @@
   {
     "id": "OTM_VN_68_W627556562",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa trang Liệt sĩ tỉnh Đắk Nông",
+    "city": "Lam Dong",
+    "name": "Nghia trang Liet si tinh Dak Nong",
     "source": "OpenTripMap",
     "sourceId": "W627556562",
     "sourceUrl": "https://opentripmap.com/en/card/W627556562",
@@ -2092,8 +2092,8 @@
   {
     "id": "OTM_VN_68_N5924017558",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tổ quốc ghi công",
+    "city": "Lam Dong",
+    "name": "To quoc ghi cong",
     "source": "OpenTripMap",
     "sourceId": "N5924017558",
     "sourceUrl": "https://opentripmap.com/en/card/N5924017558",
@@ -2111,8 +2111,8 @@
   {
     "id": "OTM_VN_68_W627556548",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tịnh xá Ngọc Thiền",
+    "city": "Lam Dong",
+    "name": "Tinh xa Ngoc Thien",
     "source": "OpenTripMap",
     "sourceId": "W627556548",
     "sourceUrl": "https://opentripmap.com/en/card/W627556548",
@@ -2130,8 +2130,8 @@
   {
     "id": "OTM_VN_68_W654251798",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà thờ Giáo xứ Gia Nghĩa",
+    "city": "Lam Dong",
+    "name": "Giao xu Gia Nghia Church",
     "source": "OpenTripMap",
     "sourceId": "W654251798",
     "sourceUrl": "https://opentripmap.com/en/card/W654251798",
@@ -2149,7 +2149,7 @@
   {
     "id": "OTM_VN_68_N7856494585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Giac Nguyen Pagoda (Chua Giac Nguyen)",
     "source": "OpenTripMap",
     "sourceId": "N7856494585",
@@ -2168,8 +2168,8 @@
   {
     "id": "OTM_VN_68_N1738828485",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Du Lịch Hồ Sin Nô",
+    "city": "Lam Dong",
+    "name": "Du Lich Ho Sin No",
     "source": "OpenTripMap",
     "sourceId": "N1738828485",
     "sourceUrl": "https://opentripmap.com/en/card/N1738828485",
@@ -2187,7 +2187,7 @@
   {
     "id": "OTM_VN_68_N4601224690",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "bts thon nam hai",
     "source": "OpenTripMap",
     "sourceId": "N4601224690",
@@ -2206,8 +2206,8 @@
   {
     "id": "OTM_VN_68_N1738878161",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà Thờ Đăk Săk",
+    "city": "Lam Dong",
+    "name": "Dak Sak Church",
     "source": "OpenTripMap",
     "sourceId": "N1738878161",
     "sourceUrl": "https://opentripmap.com/en/card/N1738878161",
@@ -2225,8 +2225,8 @@
   {
     "id": "OTM_VN_68_N1738893059",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Ngục Đăk Mil",
+    "city": "Lam Dong",
+    "name": "Nguc Dak Mil",
     "source": "OpenTripMap",
     "sourceId": "N1738893059",
     "sourceUrl": "https://opentripmap.com/en/card/N1738893059",
@@ -2244,7 +2244,7 @@
   {
     "id": "OTM_VN_68_N6784117487",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bon Dak Pri Church",
     "source": "OpenTripMap",
     "sourceId": "N6784117487",
@@ -2263,7 +2263,7 @@
   {
     "id": "OTM_VN_68_N6419222633",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Thac Luuly waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6419222633",
@@ -2282,7 +2282,7 @@
   {
     "id": "OTM_VN_68_N7349757585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Dakmil homestay & coffee",
     "source": "OpenTripMap",
     "sourceId": "N7349757585",
@@ -2301,7 +2301,7 @@
   {
     "id": "OTM_VN_68_W653946642",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Phap Hoa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W653946642",
@@ -2320,7 +2320,7 @@
   {
     "id": "OTM_VN_68_N7182981999",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Volcanic cave",
     "source": "OpenTripMap",
     "sourceId": "N7182981999",
@@ -2339,7 +2339,7 @@
   {
     "id": "OTM_VN_68_N7141872102",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Passerelle",
     "source": "OpenTripMap",
     "sourceId": "N7141872102",
@@ -2358,7 +2358,7 @@
   {
     "id": "OTM_VN_68_N4839879521",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bridge and waterfall closed with barbwire",
     "source": "OpenTripMap",
     "sourceId": "N4839879521",
@@ -2377,8 +2377,8 @@
   {
     "id": "OTM_VN_68_N1744024145",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà Thờ Phúc Lộc",
+    "city": "Lam Dong",
+    "name": "Phuc Loc Church",
     "source": "OpenTripMap",
     "sourceId": "N1744024145",
     "sourceUrl": "https://opentripmap.com/en/card/N1744024145",
@@ -2396,8 +2396,8 @@
   {
     "id": "OTM_VN_68_N1731350170",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thác Gia Long",
+    "city": "Lam Dong",
+    "name": "Gia Long Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N1731350170",
     "sourceUrl": "https://opentripmap.com/en/card/N1731350170",
@@ -2415,8 +2415,8 @@
   {
     "id": "OTM_VN_68_N4613742375",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Núi lửa Cư Jút",
+    "city": "Lam Dong",
+    "name": "lua Cu Jut Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4613742375",
     "sourceUrl": "https://opentripmap.com/en/card/N4613742375",
@@ -2434,7 +2434,7 @@
   {
     "id": "OTM_VN_68_N7182961142",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Volcanic cave C3",
     "source": "OpenTripMap",
     "sourceId": "N7182961142",
@@ -2453,8 +2453,8 @@
   {
     "id": "OTM_VN_68_N1731350169",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thác Dray Sáp",
+    "city": "Lam Dong",
+    "name": "Dray Sap Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N1731350169",
     "sourceUrl": "https://opentripmap.com/en/card/N1731350169",
@@ -2472,7 +2472,7 @@
   {
     "id": "OTM_VN_68_N5406330129",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Binh Thuan Train Station",
     "source": "OpenTripMap",
     "sourceId": "N5406330129",
@@ -2491,8 +2491,8 @@
   {
     "id": "OTM_VN_68_W261710309",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Trường Dục Thanh",
+    "city": "Lam Dong",
+    "name": "Truong Duc Thanh",
     "source": "OpenTripMap",
     "sourceId": "W261710309",
     "sourceUrl": "https://opentripmap.com/en/card/W261710309",
@@ -2510,7 +2510,7 @@
   {
     "id": "OTM_VN_68_W261710641",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "The Bishop's House of Phan Thiet Diocese",
     "source": "OpenTripMap",
     "sourceId": "W261710641",
@@ -2529,8 +2529,8 @@
   {
     "id": "OTM_VN_68_N491586801",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Lầu Ông Hoàng",
+    "city": "Lam Dong",
+    "name": "Lau Ong Hoang",
     "source": "OpenTripMap",
     "sourceId": "N491586801",
     "sourceUrl": "https://opentripmap.com/en/card/N491586801",
@@ -2548,8 +2548,8 @@
   {
     "id": "OTM_VN_68_W263645931",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa trang Phan Thiết",
+    "city": "Lam Dong",
+    "name": "Nghia trang Phan Thiet",
     "source": "OpenTripMap",
     "sourceId": "W263645931",
     "sourceUrl": "https://opentripmap.com/en/card/W263645931",
@@ -2567,7 +2567,7 @@
   {
     "id": "OTM_VN_68_W261710864",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Saint Nicolas Seminary",
     "source": "OpenTripMap",
     "sourceId": "W261710864",
@@ -2586,8 +2586,8 @@
   {
     "id": "OTM_VN_68_N491586906",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tượng Phật Bà",
+    "city": "Lam Dong",
+    "name": "Tuong Phat Ba",
     "source": "OpenTripMap",
     "sourceId": "N491586906",
     "sourceUrl": "https://opentripmap.com/en/card/N491586906",
@@ -2605,8 +2605,8 @@
   {
     "id": "OTM_VN_68_N2666384178",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tháp nước Phan Thiết",
+    "city": "Lam Dong",
+    "name": "Thap nuoc Phan Thiet",
     "source": "OpenTripMap",
     "sourceId": "N2666384178",
     "sourceUrl": "https://opentripmap.com/en/card/N2666384178",
@@ -2624,8 +2624,8 @@
   {
     "id": "OTM_VN_68_N6816994344",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tượng Bác Hồ và các cháu",
+    "city": "Lam Dong",
+    "name": "Tuong Bac Ho va cac chau",
     "source": "OpenTripMap",
     "sourceId": "N6816994344",
     "sourceUrl": "https://opentripmap.com/en/card/N6816994344",
@@ -2643,8 +2643,8 @@
   {
     "id": "OTM_VN_68_N5676445376",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà gì Loan",
+    "city": "Lam Dong",
+    "name": "Nha gi Loan",
     "source": "OpenTripMap",
     "sourceId": "N5676445376",
     "sourceUrl": "https://opentripmap.com/en/card/N5676445376",
@@ -2662,8 +2662,8 @@
   {
     "id": "OTM_VN_68_N2668133800",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tượng đài Đức Thánh Trần Hưng Đạo",
+    "city": "Lam Dong",
+    "name": "Tuong dai Duc Thanh Tran Hung Dao",
     "source": "OpenTripMap",
     "sourceId": "N2668133800",
     "sourceUrl": "https://opentripmap.com/en/card/N2668133800",
@@ -2681,8 +2681,8 @@
   {
     "id": "OTM_VN_68_N6984111946",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bia Chiến Công",
+    "city": "Lam Dong",
+    "name": "Bia Chien Cong",
     "source": "OpenTripMap",
     "sourceId": "N6984111946",
     "sourceUrl": "https://opentripmap.com/en/card/N6984111946",
@@ -2700,8 +2700,8 @@
   {
     "id": "OTM_VN_68_N4869504324",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Minh Châu",
+    "city": "Lam Dong",
+    "name": "Minh Chau",
     "source": "OpenTripMap",
     "sourceId": "N4869504324",
     "sourceUrl": "https://opentripmap.com/en/card/N4869504324",
@@ -2719,8 +2719,8 @@
   {
     "id": "OTM_VN_68_N6984111947",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo Xứ Thánh Mẫu",
+    "city": "Lam Dong",
+    "name": "Giao Xu Thanh Mau",
     "source": "OpenTripMap",
     "sourceId": "N6984111947",
     "sourceUrl": "https://opentripmap.com/en/card/N6984111947",
@@ -2738,8 +2738,8 @@
   {
     "id": "OTM_VN_68_W261043145",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa trang Đất Thánh Thanh Hải",
+    "city": "Lam Dong",
+    "name": "Nghia trang Dat Thanh Thanh Hai",
     "source": "OpenTripMap",
     "sourceId": "W261043145",
     "sourceUrl": "https://opentripmap.com/en/card/W261043145",
@@ -2757,8 +2757,8 @@
   {
     "id": "OTM_VN_68_N7108799702",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tượng chiến sĩ cách mạng",
+    "city": "Lam Dong",
+    "name": "Tuong chien si cach mang",
     "source": "OpenTripMap",
     "sourceId": "N7108799702",
     "sourceUrl": "https://opentripmap.com/en/card/N7108799702",
@@ -2776,8 +2776,8 @@
   {
     "id": "OTM_VN_68_N6816894525",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Ngũ Hành Miếu",
+    "city": "Lam Dong",
+    "name": "Ngu Hanh Mieu",
     "source": "OpenTripMap",
     "sourceId": "N6816894525",
     "sourceUrl": "https://opentripmap.com/en/card/N6816894525",
@@ -2795,8 +2795,8 @@
   {
     "id": "OTM_VN_68_N6326995199",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thanh Minh Tự",
+    "city": "Lam Dong",
+    "name": "Thanh Minh Tu",
     "source": "OpenTripMap",
     "sourceId": "N6326995199",
     "sourceUrl": "https://opentripmap.com/en/card/N6326995199",
@@ -2814,7 +2814,7 @@
   {
     "id": "OTM_VN_68_N7949434289",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Fishing Boats",
     "source": "OpenTripMap",
     "sourceId": "N7949434289",
@@ -2833,8 +2833,8 @@
   {
     "id": "OTM_VN_68_N2982155234",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Bửu Sơn",
+    "city": "Lam Dong",
+    "name": "Buu Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2982155234",
     "sourceUrl": "https://opentripmap.com/en/card/N2982155234",
@@ -2852,8 +2852,8 @@
   {
     "id": "OTM_VN_68_N491586802",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "The Champa temple of Po Sah Inư",
+    "city": "Lam Dong",
+    "name": "The Champa temple of Po Sah Inu",
     "source": "OpenTripMap",
     "sourceId": "N491586802",
     "sourceUrl": "https://opentripmap.com/en/card/N491586802",
@@ -2871,7 +2871,7 @@
   {
     "id": "OTM_VN_68_N5933150585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Po Sah Inu Cham Towers",
     "source": "OpenTripMap",
     "sourceId": "N5933150585",
@@ -2890,7 +2890,7 @@
   {
     "id": "OTM_VN_68_N5933140085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Forgotten land",
     "source": "OpenTripMap",
     "sourceId": "N5933140085",
@@ -2909,7 +2909,7 @@
   {
     "id": "OTM_VN_68_N5933175885",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Seelinks city Beach",
     "source": "OpenTripMap",
     "sourceId": "N5933175885",
@@ -2928,8 +2928,8 @@
   {
     "id": "OTM_VN_68_N491537831",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Mũi Né harbor",
+    "city": "Lam Dong",
+    "name": "Mui Ne harbor",
     "source": "OpenTripMap",
     "sourceId": "N491537831",
     "sourceUrl": "https://opentripmap.com/en/card/N491537831",
@@ -2947,7 +2947,7 @@
   {
     "id": "OTM_VN_68_N5507108926",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Fiskersted",
     "source": "OpenTripMap",
     "sourceId": "N5507108926",
@@ -2966,7 +2966,7 @@
   {
     "id": "OTM_VN_68_N6002094795",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Entrance to beach",
     "source": "OpenTripMap",
     "sourceId": "N6002094795",
@@ -2985,7 +2985,7 @@
   {
     "id": "OTM_VN_68_N4172512390",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Mui Ne Hot Spring Center",
     "source": "OpenTripMap",
     "sourceId": "N4172512390",
@@ -3004,7 +3004,7 @@
   {
     "id": "OTM_VN_68_N5201427722",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Small plage",
     "source": "OpenTripMap",
     "sourceId": "N5201427722",
@@ -3023,7 +3023,7 @@
   {
     "id": "OTM_VN_68_N5450092725",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "entrance to fairy stream",
     "source": "OpenTripMap",
     "sourceId": "N5450092725",
@@ -3042,7 +3042,7 @@
   {
     "id": "OTM_VN_68_N4210802590",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Fairy Stream",
     "source": "OpenTripMap",
     "sourceId": "N4210802590",
@@ -3061,8 +3061,8 @@
   {
     "id": "OTM_VN_68_N6861461987",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Красный ручей",
+    "city": "Lam Dong",
+    "name": "Red Stream",
     "source": "OpenTripMap",
     "sourceId": "N6861461987",
     "sourceUrl": "https://opentripmap.com/en/card/N6861461987",
@@ -3074,14 +3074,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Красныи ручеи",
-    "intro": "Красныи ручеи is listed as a point of interest on OpenTripMap."
+    "nameEn": "Red Stream",
+    "intro": "Red Stream is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N491537832",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Фабрика рыбного соуса",
+    "city": "Lam Dong",
+    "name": "Fish Sauce Factory",
     "source": "OpenTripMap",
     "sourceId": "N491537832",
     "sourceUrl": "https://opentripmap.com/en/card/N491537832",
@@ -3093,13 +3093,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Фабрика рыбного соуса",
-    "intro": "Фабрика рыбного соуса is listed as a point of interest on OpenTripMap."
+    "nameEn": "Fish Sauce Factory",
+    "intro": "Fish Sauce Factory is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5373858923",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "2 live chickens, sitting in a tyre",
     "source": "OpenTripMap",
     "sourceId": "N5373858923",
@@ -3118,7 +3118,7 @@
   {
     "id": "OTM_VN_68_N8693352417",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "I Love Mui Ne",
     "source": "OpenTripMap",
     "sourceId": "N8693352417",
@@ -3137,7 +3137,7 @@
   {
     "id": "OTM_VN_68_N6231555790",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Free entrance canyon, go down to the sand way",
     "source": "OpenTripMap",
     "sourceId": "N6231555790",
@@ -3156,7 +3156,7 @@
   {
     "id": "OTM_VN_68_N4290667290",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Fairy Stream Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4290667290",
@@ -3175,7 +3175,7 @@
   {
     "id": "OTM_VN_68_N2684686512",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Catholic Church of Mui Ne",
     "source": "OpenTripMap",
     "sourceId": "N2684686512",
@@ -3194,7 +3194,7 @@
   {
     "id": "OTM_VN_68_N4210808689",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Red dunes",
     "source": "OpenTripMap",
     "sourceId": "N4210808689",
@@ -3213,7 +3213,7 @@
   {
     "id": "OTM_VN_68_N4351926193",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Red dunes",
     "source": "OpenTripMap",
     "sourceId": "N4351926193",
@@ -3232,7 +3232,7 @@
   {
     "id": "OTM_VN_68_N4624128289",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Red canyon",
     "source": "OpenTripMap",
     "sourceId": "N4624128289",
@@ -3251,8 +3251,8 @@
   {
     "id": "OTM_VN_68_N8936653317",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Ветряки",
+    "city": "Lam Dong",
+    "name": "Wind Turbines",
     "source": "OpenTripMap",
     "sourceId": "N8936653317",
     "sourceUrl": "https://opentripmap.com/en/card/N8936653317",
@@ -3264,13 +3264,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Ветряки",
-    "intro": "Ветряки is listed as a point of interest on OpenTripMap."
+    "nameEn": "Wind Turbines",
+    "intro": "Wind Turbines is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5933102986",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Fisherman show - Vietnam FM",
     "source": "OpenTripMap",
     "sourceId": "N5933102986",
@@ -3289,7 +3289,7 @@
   {
     "id": "OTM_VN_68_N2673080246",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ho Chi Minh Museum",
     "source": "OpenTripMap",
     "sourceId": "N2673080246",
@@ -3308,8 +3308,8 @@
   {
     "id": "OTM_VN_68_N4869504323",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đạt Ma",
+    "city": "Lam Dong",
+    "name": "Dat Ma",
     "source": "OpenTripMap",
     "sourceId": "N4869504323",
     "sourceUrl": "https://opentripmap.com/en/card/N4869504323",
@@ -3327,8 +3327,8 @@
   {
     "id": "OTM_VN_68_N1612695544",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo xứ Thanh Hải",
+    "city": "Lam Dong",
+    "name": "Giao xu Thanh Hai",
     "source": "OpenTripMap",
     "sourceId": "N1612695544",
     "sourceUrl": "https://opentripmap.com/en/card/N1612695544",
@@ -3346,8 +3346,8 @@
   {
     "id": "OTM_VN_68_N7108856807",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đền Thờ Liệt Sĩ",
+    "city": "Lam Dong",
+    "name": "Tho Liet Si Temple",
     "source": "OpenTripMap",
     "sourceId": "N7108856807",
     "sourceUrl": "https://opentripmap.com/en/card/N7108856807",
@@ -3365,7 +3365,7 @@
   {
     "id": "OTM_VN_68_W75392594",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "W75392594",
@@ -3384,8 +3384,8 @@
   {
     "id": "OTM_VN_68_N7108856820",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thánh Thất Phan Thiết",
+    "city": "Lam Dong",
+    "name": "Thanh That Phan Thiet",
     "source": "OpenTripMap",
     "sourceId": "N7108856820",
     "sourceUrl": "https://opentripmap.com/en/card/N7108856820",
@@ -3403,7 +3403,7 @@
   {
     "id": "OTM_VN_68_N1612954372",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Guan Yu Temple",
     "source": "OpenTripMap",
     "sourceId": "N1612954372",
@@ -3422,7 +3422,7 @@
   {
     "id": "OTM_VN_68_N7016157385",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Fairy Stream Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N7016157385",
@@ -3441,8 +3441,8 @@
   {
     "id": "OTM_VN_68_W75065375",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bãi tắm Hàm Tiến",
+    "city": "Lam Dong",
+    "name": "Bai tam Ham Tien",
     "source": "OpenTripMap",
     "sourceId": "W75065375",
     "sourceUrl": "https://opentripmap.com/en/card/W75065375",
@@ -3460,7 +3460,7 @@
   {
     "id": "OTM_VN_68_N2673095809",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Binh Thuan Museum",
     "source": "OpenTripMap",
     "sourceId": "N2673095809",
@@ -3479,7 +3479,7 @@
   {
     "id": "OTM_VN_68_N2673097160",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Military Museum",
     "source": "OpenTripMap",
     "sourceId": "N2673097160",
@@ -3498,8 +3498,8 @@
   {
     "id": "OTM_VN_68_W541543886",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bảo Tàng Hồ Chí Minh",
+    "city": "Lam Dong",
+    "name": "Ho Chi Minh Museum",
     "source": "OpenTripMap",
     "sourceId": "W541543886",
     "sourceUrl": "https://opentripmap.com/en/card/W541543886",
@@ -3517,8 +3517,8 @@
   {
     "id": "OTM_VN_68_W541543856",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bảo tàng lực lượng vũ trang",
+    "city": "Lam Dong",
+    "name": "luc luong vu trang Museum",
     "source": "OpenTripMap",
     "sourceId": "W541543856",
     "sourceUrl": "https://opentripmap.com/en/card/W541543856",
@@ -3536,7 +3536,7 @@
   {
     "id": "OTM_VN_68_N3852310928",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Vita Garden Mini-Zoo",
     "source": "OpenTripMap",
     "sourceId": "N3852310928",
@@ -3555,7 +3555,7 @@
   {
     "id": "OTM_VN_68_N3852310929",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Vita Garden Mini-Zoo",
     "source": "OpenTripMap",
     "sourceId": "N3852310929",
@@ -3574,8 +3574,8 @@
   {
     "id": "OTM_VN_68_N4792626022",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "TDC Phan Thiết",
+    "city": "Lam Dong",
+    "name": "TDC Phan Thiet",
     "source": "OpenTripMap",
     "sourceId": "N4792626022",
     "sourceUrl": "https://opentripmap.com/en/card/N4792626022",
@@ -3593,7 +3593,7 @@
   {
     "id": "OTM_VN_68_N5512160926",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bo Ke Mui Ne Center - Food, Drink, Nightlife",
     "source": "OpenTripMap",
     "sourceId": "N5512160926",
@@ -3612,8 +3612,8 @@
   {
     "id": "OTM_VN_68_N4831840921",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Năm Châu",
+    "city": "Lam Dong",
+    "name": "Nam Chau",
     "source": "OpenTripMap",
     "sourceId": "N4831840921",
     "sourceUrl": "https://opentripmap.com/en/card/N4831840921",
@@ -3631,7 +3631,7 @@
   {
     "id": "OTM_VN_68_N2673139139",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "The Victory Monument",
     "source": "OpenTripMap",
     "sourceId": "N2673139139",
@@ -3650,8 +3650,8 @@
   {
     "id": "OTM_VN_68_N6984111945",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bia tưởng niệm liệt sĩ",
+    "city": "Lam Dong",
+    "name": "Bia tuong niem liet si",
     "source": "OpenTripMap",
     "sourceId": "N6984111945",
     "sourceUrl": "https://opentripmap.com/en/card/N6984111945",
@@ -3669,8 +3669,8 @@
   {
     "id": "OTM_VN_68_N7108856813",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bia tưởng niệm",
+    "city": "Lam Dong",
+    "name": "Bia tuong niem",
     "source": "OpenTripMap",
     "sourceId": "N7108856813",
     "sourceUrl": "https://opentripmap.com/en/card/N7108856813",
@@ -3688,7 +3688,7 @@
   {
     "id": "OTM_VN_68_W261709585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Sacred Heart Cathedral",
     "source": "OpenTripMap",
     "sourceId": "W261709585",
@@ -3707,7 +3707,7 @@
   {
     "id": "OTM_VN_68_N6076365085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "linh long",
     "source": "OpenTripMap",
     "sourceId": "N6076365085",
@@ -3726,7 +3726,7 @@
   {
     "id": "OTM_VN_68_W260062342",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "The Catholic Church of Vinh Thuy",
     "source": "OpenTripMap",
     "sourceId": "W260062342",
@@ -3745,8 +3745,8 @@
   {
     "id": "OTM_VN_68_W261716651",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Vạn Thiện",
+    "city": "Lam Dong",
+    "name": "Van Thien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W261716651",
     "sourceUrl": "https://opentripmap.com/en/card/W261716651",
@@ -3764,7 +3764,7 @@
   {
     "id": "OTM_VN_68_W218688456",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Wine Castle",
     "source": "OpenTripMap",
     "sourceId": "W218688456",
@@ -3783,7 +3783,7 @@
   {
     "id": "OTM_VN_68_N491586898",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Thuy Tu Temple",
     "source": "OpenTripMap",
     "sourceId": "N491586898",
@@ -3802,7 +3802,7 @@
   {
     "id": "OTM_VN_68_N6305519885",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Amazing International Food Court",
     "source": "OpenTripMap",
     "sourceId": "N6305519885",
@@ -3821,8 +3821,8 @@
   {
     "id": "OTM_VN_68_N6861462287",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Рыбацкая гавань",
+    "city": "Lam Dong",
+    "name": "Fishing Harbor",
     "source": "OpenTripMap",
     "sourceId": "N6861462287",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462287",
@@ -3834,13 +3834,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Рыбацкая гавань",
-    "intro": "Рыбацкая гавань is listed as a point of interest on OpenTripMap."
+    "nameEn": "Fishing Harbor",
+    "intro": "Fishing Harbor is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W168455398",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Mui Ne Sand dunes",
     "source": "OpenTripMap",
     "sourceId": "W168455398",
@@ -3859,7 +3859,7 @@
   {
     "id": "OTM_VN_68_N4717545493",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bussttop",
     "source": "OpenTripMap",
     "sourceId": "N4717545493",
@@ -3878,7 +3878,7 @@
   {
     "id": "OTM_VN_68_N4494173589",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Red Canyon",
     "source": "OpenTripMap",
     "sourceId": "N4494173589",
@@ -3897,8 +3897,8 @@
   {
     "id": "OTM_VN_68_N7108856826",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Phật Học",
+    "city": "Lam Dong",
+    "name": "Phat Hoc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7108856826",
     "sourceUrl": "https://opentripmap.com/en/card/N7108856826",
@@ -3916,8 +3916,8 @@
   {
     "id": "OTM_VN_68_N6328264150",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Phúc Kiến",
+    "city": "Lam Dong",
+    "name": "Phuc Kien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6328264150",
     "sourceUrl": "https://opentripmap.com/en/card/N6328264150",
@@ -3935,7 +3935,7 @@
   {
     "id": "OTM_VN_68_N5507108924",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Dragon Fruit Plantage",
     "source": "OpenTripMap",
     "sourceId": "N5507108924",
@@ -3954,7 +3954,7 @@
   {
     "id": "OTM_VN_68_W141722609",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Lotus Lake",
     "source": "OpenTripMap",
     "sourceId": "W141722609",
@@ -3973,7 +3973,7 @@
   {
     "id": "OTM_VN_68_N6618208585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Sunrise view",
     "source": "OpenTripMap",
     "sourceId": "N6618208585",
@@ -3992,7 +3992,7 @@
   {
     "id": "OTM_VN_68_N7950397085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Red and White Sand Dune Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7950397085",
@@ -4011,7 +4011,7 @@
   {
     "id": "OTM_VN_68_N5918784290",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Strand",
     "source": "OpenTripMap",
     "sourceId": "N5918784290",
@@ -4030,8 +4030,8 @@
   {
     "id": "OTM_VN_68_N4502353093",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "bàu trắng",
+    "city": "Lam Dong",
+    "name": "bau trang",
     "source": "OpenTripMap",
     "sourceId": "N4502353093",
     "sourceUrl": "https://opentripmap.com/en/card/N4502353093",
@@ -4049,7 +4049,7 @@
   {
     "id": "OTM_VN_68_N7123701586",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Dunes & lakes",
     "source": "OpenTripMap",
     "sourceId": "N7123701586",
@@ -4068,8 +4068,8 @@
   {
     "id": "OTM_VN_68_N6246457386",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Песчаные дюны",
+    "city": "Lam Dong",
+    "name": "Sand Dunes",
     "source": "OpenTripMap",
     "sourceId": "N6246457386",
     "sourceUrl": "https://opentripmap.com/en/card/N6246457386",
@@ -4081,13 +4081,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Песчаные дюны",
-    "intro": "Песчаные дюны is listed as a point of interest on OpenTripMap."
+    "nameEn": "Sand Dunes",
+    "intro": "Sand Dunes is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7229023085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "White Sand",
     "source": "OpenTripMap",
     "sourceId": "N7229023085",
@@ -4106,7 +4106,7 @@
   {
     "id": "OTM_VN_68_N6975273586",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Reisfelder",
     "source": "OpenTripMap",
     "sourceId": "N6975273586",
@@ -4125,7 +4125,7 @@
   {
     "id": "OTM_VN_68_N7954050985",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Dam and Viewpoint of the Lake and Mountains",
     "source": "OpenTripMap",
     "sourceId": "N7954050985",
@@ -4144,7 +4144,7 @@
   {
     "id": "OTM_VN_68_N6830429186",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Thac Cau waterfall. So beautiful, no peopel, good for camping.",
     "source": "OpenTripMap",
     "sourceId": "N6830429186",
@@ -4163,8 +4163,8 @@
   {
     "id": "OTM_VN_68_N4654861890",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "nhà Tuyền",
+    "city": "Lam Dong",
+    "name": "nha Tuyen",
     "source": "OpenTripMap",
     "sourceId": "N4654861890",
     "sourceUrl": "https://opentripmap.com/en/card/N4654861890",
@@ -4182,8 +4182,8 @@
   {
     "id": "OTM_VN_68_N4290667291",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bình Nhơn Temple",
+    "city": "Lam Dong",
+    "name": "Binh Nhon Temple",
     "source": "OpenTripMap",
     "sourceId": "N4290667291",
     "sourceUrl": "https://opentripmap.com/en/card/N4290667291",
@@ -4201,7 +4201,7 @@
   {
     "id": "OTM_VN_68_N7954050986",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Mountain and Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7954050986",
@@ -4220,7 +4220,7 @@
   {
     "id": "OTM_VN_68_N7950397185",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Industrial Yet Beautiful Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7950397185",
@@ -4239,8 +4239,8 @@
   {
     "id": "OTM_VN_68_N5918762286",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Sehr schöner strand",
+    "city": "Lam Dong",
+    "name": "Sehr schoner strand",
     "source": "OpenTripMap",
     "sourceId": "N5918762286",
     "sourceUrl": "https://opentripmap.com/en/card/N5918762286",
@@ -4258,7 +4258,7 @@
   {
     "id": "OTM_VN_68_N4752378024",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Policecontrol",
     "source": "OpenTripMap",
     "sourceId": "N4752378024",
@@ -4277,7 +4277,7 @@
   {
     "id": "OTM_VN_68_N491587048",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Red Canyon",
     "source": "OpenTripMap",
     "sourceId": "N491587048",
@@ -4296,7 +4296,7 @@
   {
     "id": "OTM_VN_68_N6612876595",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "whit sand dunes",
     "source": "OpenTripMap",
     "sourceId": "N6612876595",
@@ -4315,7 +4315,7 @@
   {
     "id": "OTM_VN_68_N6271586785",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "White Sand Dunes",
     "source": "OpenTripMap",
     "sourceId": "N6271586785",
@@ -4334,7 +4334,7 @@
   {
     "id": "OTM_VN_68_N491587036",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "White Dunes",
     "source": "OpenTripMap",
     "sourceId": "N491587036",
@@ -4353,8 +4353,8 @@
   {
     "id": "OTM_VN_68_N6861462385",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Озеро лотосов",
+    "city": "Lam Dong",
+    "name": "Lotus Lake",
     "source": "OpenTripMap",
     "sourceId": "N6861462385",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462385",
@@ -4366,13 +4366,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Озеро лотосов",
-    "intro": "Озеро лотосов is listed as a point of interest on OpenTripMap."
+    "nameEn": "Lotus Lake",
+    "intro": "Lotus Lake is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N669359968",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Domain de Marie",
     "source": "OpenTripMap",
     "sourceId": "N669359968",
@@ -4391,7 +4391,7 @@
   {
     "id": "OTM_VN_68_N1152350935",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Thien Vuong Co Sat",
     "source": "OpenTripMap",
     "sourceId": "N1152350935",
@@ -4410,7 +4410,7 @@
   {
     "id": "OTM_VN_68_N1492323130",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Hang Nga Crazy House",
     "source": "OpenTripMap",
     "sourceId": "N1492323130",
@@ -4429,7 +4429,7 @@
   {
     "id": "OTM_VN_68_N669403184",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Pongour Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N669403184",
@@ -4448,7 +4448,7 @@
   {
     "id": "OTM_VN_68_N2706917665",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Elephant waterfall",
     "source": "OpenTripMap",
     "sourceId": "N2706917665",
@@ -4467,7 +4467,7 @@
   {
     "id": "OTM_VN_68_N4502225092",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Datanla waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4502225092",
@@ -4486,7 +4486,7 @@
   {
     "id": "OTM_VN_68_N1152347611",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Linh Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1152347611",
@@ -4505,7 +4505,7 @@
   {
     "id": "OTM_VN_68_N7131393585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Linh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7131393585",
@@ -4524,7 +4524,7 @@
   {
     "id": "OTM_VN_68_N5268216622",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Linh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5268216622",
@@ -4543,7 +4543,7 @@
   {
     "id": "OTM_VN_68_N4096525696",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Prenn Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4096525696",
@@ -4562,7 +4562,7 @@
   {
     "id": "OTM_VN_68_N4004067949",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Linh Phuoc",
     "source": "OpenTripMap",
     "sourceId": "N4004067949",
@@ -4581,7 +4581,7 @@
   {
     "id": "OTM_VN_68_N1160978725",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Truc Lam Zen Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1160978725",
@@ -4600,7 +4600,7 @@
   {
     "id": "OTM_VN_68_N1152350044",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "St. Nicholas Cathedral",
     "source": "OpenTripMap",
     "sourceId": "N1152350044",
@@ -4619,7 +4619,7 @@
   {
     "id": "OTM_VN_68_W263418651",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Da Lat Railway Station",
     "source": "OpenTripMap",
     "sourceId": "W263418651",
@@ -4638,7 +4638,7 @@
   {
     "id": "OTM_VN_68_W473771564",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "The Love Valley",
     "source": "OpenTripMap",
     "sourceId": "W473771564",
@@ -4657,7 +4657,7 @@
   {
     "id": "OTM_VN_68_Q73524",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Roman Catholic Diocese of Da Lat",
     "source": "OpenTripMap",
     "sourceId": "Q73524",
@@ -4676,7 +4676,7 @@
   {
     "id": "OTM_VN_68_Q10825223",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Van Hanh Zen Monastery",
     "source": "OpenTripMap",
     "sourceId": "Q10825223",
@@ -4695,8 +4695,8 @@
   {
     "id": "OTM_VN_68_Q10752061",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đà Lạt flower park",
+    "city": "Lam Dong",
+    "name": "Da Lat flower park",
     "source": "OpenTripMap",
     "sourceId": "Q10752061",
     "sourceUrl": "https://opentripmap.com/en/card/Q10752061",
@@ -4714,7 +4714,7 @@
   {
     "id": "OTM_VN_68_Q74903337",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Southern Annamites montane rain forests",
     "source": "OpenTripMap",
     "sourceId": "Q74903337",
@@ -4733,7 +4733,7 @@
   {
     "id": "OTM_VN_68_W473088090",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Biological Institute",
     "source": "OpenTripMap",
     "sourceId": "W473088090",
@@ -4752,7 +4752,7 @@
   {
     "id": "OTM_VN_68_N5274759821",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Dinh III",
     "source": "OpenTripMap",
     "sourceId": "N5274759821",
@@ -4771,8 +4771,8 @@
   {
     "id": "OTM_VN_68_N7004037185",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "nhà thờ Camly",
+    "city": "Lam Dong",
+    "name": "Camly Church",
     "source": "OpenTripMap",
     "sourceId": "N7004037185",
     "sourceUrl": "https://opentripmap.com/en/card/N7004037185",
@@ -4790,7 +4790,7 @@
   {
     "id": "OTM_VN_68_N1152350875",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Lam Dong Museum",
     "source": "OpenTripMap",
     "sourceId": "N1152350875",
@@ -4809,8 +4809,8 @@
   {
     "id": "OTM_VN_68_N5801773753",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thác Bo Bla",
+    "city": "Lam Dong",
+    "name": "Thac Bo Bla",
     "source": "OpenTripMap",
     "sourceId": "N5801773753",
     "sourceUrl": "https://opentripmap.com/en/card/N5801773753",
@@ -4828,7 +4828,7 @@
   {
     "id": "OTM_VN_68_N4696601293",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Kala lake",
     "source": "OpenTripMap",
     "sourceId": "N4696601293",
@@ -4847,8 +4847,8 @@
   {
     "id": "OTM_VN_68_N4961718824",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thác Pongour",
+    "city": "Lam Dong",
+    "name": "Pongour Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4961718824",
     "sourceUrl": "https://opentripmap.com/en/card/N4961718824",
@@ -4866,7 +4866,7 @@
   {
     "id": "OTM_VN_68_N7954051285",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7954051285",
@@ -4885,8 +4885,8 @@
   {
     "id": "OTM_VN_68_N4155758292",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "ngã 3 Tà Hine",
+    "city": "Lam Dong",
+    "name": "nga 3 Ta Hine",
     "source": "OpenTripMap",
     "sourceId": "N4155758292",
     "sourceUrl": "https://opentripmap.com/en/card/N4155758292",
@@ -4904,8 +4904,8 @@
   {
     "id": "OTM_VN_68_N4155758293",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "ngã 3 Tà Hine",
+    "city": "Lam Dong",
+    "name": "nga 3 Ta Hine",
     "source": "OpenTripMap",
     "sourceId": "N4155758293",
     "sourceUrl": "https://opentripmap.com/en/card/N4155758293",
@@ -4923,8 +4923,8 @@
   {
     "id": "OTM_VN_68_N6283737386",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "красиво когда сброс воды",
+    "city": "Lam Dong",
+    "name": "Water Release Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N6283737386",
     "sourceUrl": "https://opentripmap.com/en/card/N6283737386",
@@ -4936,13 +4936,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "красиво когда сброс воды",
-    "intro": "OpenTripMap lists красиво когда сброс воды as a viewpoint."
+    "nameEn": "Water Release Viewpoint",
+    "intro": "OpenTripMap lists Water Release Viewpoint as a viewpoint."
   },
   {
     "id": "OTM_VN_68_N5501444922",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Noc Ninh, Garden",
     "source": "OpenTripMap",
     "sourceId": "N5501444922",
@@ -4961,7 +4961,7 @@
   {
     "id": "OTM_VN_68_N6623499186",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Loan Anh lake",
     "source": "OpenTripMap",
     "sourceId": "N6623499186",
@@ -4980,8 +4980,8 @@
   {
     "id": "OTM_VN_68_N6364086685",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Cf - Cafe Trứng Cá - - Cầu Pre - Phú Hội - Đức Trọng - Lâm Đồng",
+    "city": "Lam Dong",
+    "name": "Cf - Cafe Trung Ca - - Cau Pre - Phu Hoi - Duc Trong - Lam Dong",
     "source": "OpenTripMap",
     "sourceId": "N6364086685",
     "sourceUrl": "https://opentripmap.com/en/card/N6364086685",
@@ -4999,7 +4999,7 @@
   {
     "id": "OTM_VN_68_N4426151489",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Dalat Milk",
     "source": "OpenTripMap",
     "sourceId": "N4426151489",
@@ -5018,8 +5018,8 @@
   {
     "id": "OTM_VN_68_N5825064153",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thác Liên Khương",
+    "city": "Lam Dong",
+    "name": "Lien Khuong Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N5825064153",
     "sourceUrl": "https://opentripmap.com/en/card/N5825064153",
@@ -5037,7 +5037,7 @@
   {
     "id": "OTM_VN_68_N5423887723",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Linh An Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5423887723",
@@ -5056,7 +5056,7 @@
   {
     "id": "OTM_VN_68_N5063378727",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5063378727",
@@ -5075,7 +5075,7 @@
   {
     "id": "OTM_VN_68_N5147403125",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Entrance to Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5147403125",
@@ -5094,7 +5094,7 @@
   {
     "id": "OTM_VN_68_N4564900090",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Cuong Han Silk Factory",
     "source": "OpenTripMap",
     "sourceId": "N4564900090",
@@ -5113,7 +5113,7 @@
   {
     "id": "OTM_VN_68_N4830024121",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Statue",
     "source": "OpenTripMap",
     "sourceId": "N4830024121",
@@ -5132,8 +5132,8 @@
   {
     "id": "OTM_VN_68_N5666385422",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Vườn Hoa Tam Giác Mạch, Hoa Cải",
+    "city": "Lam Dong",
+    "name": "Vuon Hoa Tam Giac Mach, Hoa Cai",
     "source": "OpenTripMap",
     "sourceId": "N5666385422",
     "sourceUrl": "https://opentripmap.com/en/card/N5666385422",
@@ -5151,7 +5151,7 @@
   {
     "id": "OTM_VN_68_N7202547685",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "samson peak",
     "source": "OpenTripMap",
     "sourceId": "N7202547685",
@@ -5170,7 +5170,7 @@
   {
     "id": "OTM_VN_68_N4176791789",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Me Linh Coffee Garden",
     "source": "OpenTripMap",
     "sourceId": "N4176791789",
@@ -5189,7 +5189,7 @@
   {
     "id": "OTM_VN_68_N5726280821",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Everything is happening RIGHT NOW",
     "source": "OpenTripMap",
     "sourceId": "N5726280821",
@@ -5208,7 +5208,7 @@
   {
     "id": "OTM_VN_68_N5064283723",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Old hotel ruins",
     "source": "OpenTripMap",
     "sourceId": "N5064283723",
@@ -5227,7 +5227,7 @@
   {
     "id": "OTM_VN_68_N1160978736",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Tuyen Lam Lake",
     "source": "OpenTripMap",
     "sourceId": "N1160978736",
@@ -5246,7 +5246,7 @@
   {
     "id": "OTM_VN_68_N6193892886",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Lavander Dalat Garden",
     "source": "OpenTripMap",
     "sourceId": "N6193892886",
@@ -5265,7 +5265,7 @@
   {
     "id": "OTM_VN_68_N1164597191",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Datanla Fall",
     "source": "OpenTripMap",
     "sourceId": "N1164597191",
@@ -5284,7 +5284,7 @@
   {
     "id": "OTM_VN_68_N4144220200",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "View point",
     "source": "OpenTripMap",
     "sourceId": "N4144220200",
@@ -5303,7 +5303,7 @@
   {
     "id": "OTM_VN_68_N5500159021",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "New Alpine Coaster;New Alpine Coaster entrance",
     "source": "OpenTripMap",
     "sourceId": "N5500159021",
@@ -5322,7 +5322,7 @@
   {
     "id": "OTM_VN_68_N5595997722",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Nice park area",
     "source": "OpenTripMap",
     "sourceId": "N5595997722",
@@ -5341,7 +5341,7 @@
   {
     "id": "OTM_VN_68_N1492409613",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Flower farm",
     "source": "OpenTripMap",
     "sourceId": "N1492409613",
@@ -5360,7 +5360,7 @@
   {
     "id": "OTM_VN_68_N6322222686",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Garnet Cellar Farden",
     "source": "OpenTripMap",
     "sourceId": "N6322222686",
@@ -5379,7 +5379,7 @@
   {
     "id": "OTM_VN_68_N357447237",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Da Lat Cable Car",
     "source": "OpenTripMap",
     "sourceId": "N357447237",
@@ -5398,8 +5398,8 @@
   {
     "id": "OTM_VN_68_N6165224585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Khu du lịch Lá Phong",
+    "city": "Lam Dong",
+    "name": "Khu du lich La Phong",
     "source": "OpenTripMap",
     "sourceId": "N6165224585",
     "sourceUrl": "https://opentripmap.com/en/card/N6165224585",
@@ -5417,8 +5417,8 @@
   {
     "id": "OTM_VN_68_N7368312544",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đài Đức Mẹ",
+    "city": "Lam Dong",
+    "name": "Dai Duc Me",
     "source": "OpenTripMap",
     "sourceId": "N7368312544",
     "sourceUrl": "https://opentripmap.com/en/card/N7368312544",
@@ -5436,7 +5436,7 @@
   {
     "id": "OTM_VN_68_N1152350177",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Cam Ly Fall",
     "source": "OpenTripMap",
     "sourceId": "N1152350177",
@@ -5455,7 +5455,7 @@
   {
     "id": "OTM_VN_68_N7081709185",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Maple Leaf Art Garden",
     "source": "OpenTripMap",
     "sourceId": "N7081709185",
@@ -5474,8 +5474,8 @@
   {
     "id": "OTM_VN_68_N5707858322",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "tượng mẹ quan âm",
+    "city": "Lam Dong",
+    "name": "tuong me quan am",
     "source": "OpenTripMap",
     "sourceId": "N5707858322",
     "sourceUrl": "https://opentripmap.com/en/card/N5707858322",
@@ -5493,8 +5493,8 @@
   {
     "id": "OTM_VN_68_N7004004495",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "củi khô",
+    "city": "Lam Dong",
+    "name": "cui kho",
     "source": "OpenTripMap",
     "sourceId": "N7004004495",
     "sourceUrl": "https://opentripmap.com/en/card/N7004004495",
@@ -5512,8 +5512,8 @@
   {
     "id": "OTM_VN_68_N7004004494",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "củi khô",
+    "city": "Lam Dong",
+    "name": "cui kho",
     "source": "OpenTripMap",
     "sourceId": "N7004004494",
     "sourceUrl": "https://opentripmap.com/en/card/N7004004494",
@@ -5531,7 +5531,7 @@
   {
     "id": "OTM_VN_68_N5532420621",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Crazy House (work in progress) 60 000 VND entrance fee",
     "source": "OpenTripMap",
     "sourceId": "N5532420621",
@@ -5550,7 +5550,7 @@
   {
     "id": "OTM_VN_68_N4281629703",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Narsinghpur",
     "source": "OpenTripMap",
     "sourceId": "N4281629703",
@@ -5569,7 +5569,7 @@
   {
     "id": "OTM_VN_68_N4281671795",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Alleyway for hotel entrance",
     "source": "OpenTripMap",
     "sourceId": "N4281671795",
@@ -5588,7 +5588,7 @@
   {
     "id": "OTM_VN_68_N4791226321",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Yamaha Motorcycle Dealership",
     "source": "OpenTripMap",
     "sourceId": "N4791226321",
@@ -5607,7 +5607,7 @@
   {
     "id": "OTM_VN_68_N4791576322",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Shortcut Up Hill",
     "source": "OpenTripMap",
     "sourceId": "N4791576322",
@@ -5626,8 +5626,8 @@
   {
     "id": "OTM_VN_68_N4961720922",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Café Cô Bông",
+    "city": "Lam Dong",
+    "name": "Cafe Co Bong",
     "source": "OpenTripMap",
     "sourceId": "N4961720922",
     "sourceUrl": "https://opentripmap.com/en/card/N4961720922",
@@ -5645,7 +5645,7 @@
   {
     "id": "OTM_VN_68_N1152313894",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Le Lai Palace Area",
     "source": "OpenTripMap",
     "sourceId": "N1152313894",
@@ -5664,8 +5664,8 @@
   {
     "id": "OTM_VN_68_N4444199589",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Flower Farm Van Thành",
+    "city": "Lam Dong",
+    "name": "Flower Farm Van Thanh",
     "source": "OpenTripMap",
     "sourceId": "N4444199589",
     "sourceUrl": "https://opentripmap.com/en/card/N4444199589",
@@ -5683,7 +5683,7 @@
   {
     "id": "OTM_VN_68_N8378314517",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "villa",
     "source": "OpenTripMap",
     "sourceId": "N8378314517",
@@ -5702,7 +5702,7 @@
   {
     "id": "OTM_VN_68_N1152316975",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Natioan Storage Center 4",
     "source": "OpenTripMap",
     "sourceId": "N1152316975",
@@ -5721,7 +5721,7 @@
   {
     "id": "OTM_VN_68_N4285738191",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Le Ky Tea & Coffee",
     "source": "OpenTripMap",
     "sourceId": "N4285738191",
@@ -5740,7 +5740,7 @@
   {
     "id": "OTM_VN_68_N4650370092",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Langfarm",
     "source": "OpenTripMap",
     "sourceId": "N4650370092",
@@ -5759,7 +5759,7 @@
   {
     "id": "OTM_VN_68_N1152347054",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bao Dai Palace 2",
     "source": "OpenTripMap",
     "sourceId": "N1152347054",
@@ -5778,7 +5778,7 @@
   {
     "id": "OTM_VN_68_N4602678191",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Paddle Boat Rental",
     "source": "OpenTripMap",
     "sourceId": "N4602678191",
@@ -5797,7 +5797,7 @@
   {
     "id": "OTM_VN_68_N7149817185",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "French Quarter",
     "source": "OpenTripMap",
     "sourceId": "N7149817185",
@@ -5816,7 +5816,7 @@
   {
     "id": "OTM_VN_68_N5367408923",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Da Lat",
     "source": "OpenTripMap",
     "sourceId": "N5367408923",
@@ -5835,7 +5835,7 @@
   {
     "id": "OTM_VN_68_N5661470624",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Old Train & Carriages",
     "source": "OpenTripMap",
     "sourceId": "N5661470624",
@@ -5854,8 +5854,8 @@
   {
     "id": "OTM_VN_68_N6543877402",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Quan Thế Âm",
+    "city": "Lam Dong",
+    "name": "Quan The Am Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6543877402",
     "sourceUrl": "https://opentripmap.com/en/card/N6543877402",
@@ -5873,7 +5873,7 @@
   {
     "id": "OTM_VN_68_N1152313117",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Linh Phong",
     "source": "OpenTripMap",
     "sourceId": "N1152313117",
@@ -5892,7 +5892,7 @@
   {
     "id": "OTM_VN_68_N6296989885",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Da Lat Highland Strawberry",
     "source": "OpenTripMap",
     "sourceId": "N6296989885",
@@ -5911,7 +5911,7 @@
   {
     "id": "OTM_VN_68_W407607923",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Prenn Tourist Attraction",
     "source": "OpenTripMap",
     "sourceId": "W407607923",
@@ -5930,7 +5930,7 @@
   {
     "id": "OTM_VN_68_N5041204522",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Home ipad Cko?",
     "source": "OpenTripMap",
     "sourceId": "N5041204522",
@@ -5949,7 +5949,7 @@
   {
     "id": "OTM_VN_68_N4299365893",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "coffee weasels plantation",
     "source": "OpenTripMap",
     "sourceId": "N4299365893",
@@ -5968,7 +5968,7 @@
   {
     "id": "OTM_VN_68_N1152345096",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bao Dai Palace 1",
     "source": "OpenTripMap",
     "sourceId": "N1152345096",
@@ -5987,7 +5987,7 @@
   {
     "id": "OTM_VN_68_N6296990088",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "DL Nature",
     "source": "OpenTripMap",
     "sourceId": "N6296990088",
@@ -6006,7 +6006,7 @@
   {
     "id": "OTM_VN_68_N7156369085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Viewpoint (20k vnd entry)",
     "source": "OpenTripMap",
     "sourceId": "N7156369085",
@@ -6025,8 +6025,8 @@
   {
     "id": "OTM_VN_68_W473551461",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà thờ Thánh Mẫu",
+    "city": "Lam Dong",
+    "name": "Thanh Mau Church",
     "source": "OpenTripMap",
     "sourceId": "W473551461",
     "sourceUrl": "https://opentripmap.com/en/card/W473551461",
@@ -6044,8 +6044,8 @@
   {
     "id": "OTM_VN_68_N5156725623",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đập thủy điện Ankroet",
+    "city": "Lam Dong",
+    "name": "Dap thuy dien Ankroet",
     "source": "OpenTripMap",
     "sourceId": "N5156725623",
     "sourceUrl": "https://opentripmap.com/en/card/N5156725623",
@@ -6063,8 +6063,8 @@
   {
     "id": "OTM_VN_68_W473551454",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Khu du lịch Đồi Mộng Mơ",
+    "city": "Lam Dong",
+    "name": "Khu du lich Doi Mong Mo",
     "source": "OpenTripMap",
     "sourceId": "W473551454",
     "sourceUrl": "https://opentripmap.com/en/card/W473551454",
@@ -6082,7 +6082,7 @@
   {
     "id": "OTM_VN_68_N5478294951",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Mom House Da Lat",
     "source": "OpenTripMap",
     "sourceId": "N5478294951",
@@ -6101,7 +6101,7 @@
   {
     "id": "OTM_VN_68_N5287638924",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "la viet coffee",
     "source": "OpenTripMap",
     "sourceId": "N5287638924",
@@ -6120,7 +6120,7 @@
   {
     "id": "OTM_VN_68_N4599933336",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Statue of Golden Buddha",
     "source": "OpenTripMap",
     "sourceId": "N4599933336",
@@ -6139,8 +6139,8 @@
   {
     "id": "OTM_VN_68_N6543860758",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà Thờ Thiện Lâm",
+    "city": "Lam Dong",
+    "name": "Thien Lam Church",
     "source": "OpenTripMap",
     "sourceId": "N6543860758",
     "sourceUrl": "https://opentripmap.com/en/card/N6543860758",
@@ -6158,7 +6158,7 @@
   {
     "id": "OTM_VN_68_N1160978742",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Valley of Love",
     "source": "OpenTripMap",
     "sourceId": "N1160978742",
@@ -6177,7 +6177,7 @@
   {
     "id": "OTM_VN_68_N4699135201",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Golden Buddha",
     "source": "OpenTripMap",
     "sourceId": "N4699135201",
@@ -6196,8 +6196,8 @@
   {
     "id": "OTM_VN_68_N6265499185",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Архитектурные памятники мира в миниатюре",
+    "city": "Lam Dong",
+    "name": "Miniature World Architecture",
     "source": "OpenTripMap",
     "sourceId": "N6265499185",
     "sourceUrl": "https://opentripmap.com/en/card/N6265499185",
@@ -6209,14 +6209,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Архитектурные памятники мира в миниатюре",
-    "intro": "OpenTripMap lists Архитектурные памятники мира в миниатюре as a cultural site."
+    "nameEn": "Miniature World Architecture",
+    "intro": "OpenTripMap lists Miniature World Architecture as a cultural site."
   },
   {
     "id": "OTM_VN_68_N6259080085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Достопримечательности мира в миниатюре",
+    "city": "Lam Dong",
+    "name": "Miniature World Landmarks",
     "source": "OpenTripMap",
     "sourceId": "N6259080085",
     "sourceUrl": "https://opentripmap.com/en/card/N6259080085",
@@ -6228,14 +6228,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Достопримечательности мира в миниатюре",
-    "intro": "Достопримечательности мира в миниатюре is listed as a point of interest on OpenTripMap."
+    "nameEn": "Miniature World Landmarks",
+    "intro": "Miniature World Landmarks is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6228532185",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thịt nướng ngon",
+    "city": "Lam Dong",
+    "name": "Thit nuong ngon",
     "source": "OpenTripMap",
     "sourceId": "N6228532185",
     "sourceUrl": "https://opentripmap.com/en/card/N6228532185",
@@ -6253,8 +6253,8 @@
   {
     "id": "OTM_VN_68_N4438550789",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "đà lạt Milk",
+    "city": "Lam Dong",
+    "name": "da lat Milk",
     "source": "OpenTripMap",
     "sourceId": "N4438550789",
     "sourceUrl": "https://opentripmap.com/en/card/N4438550789",
@@ -6272,7 +6272,7 @@
   {
     "id": "OTM_VN_68_N1152349765",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Don Basco",
     "source": "OpenTripMap",
     "sourceId": "N1152349765",
@@ -6291,7 +6291,7 @@
   {
     "id": "OTM_VN_68_N6521809485",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Dominican Sisters of Saint Rosa of Lima Congregation - St. Catherine Residence House for College Students",
     "source": "OpenTripMap",
     "sourceId": "N6521809485",
@@ -6310,7 +6310,7 @@
   {
     "id": "OTM_VN_68_N6259346286",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Pagoda (under construction)",
     "source": "OpenTripMap",
     "sourceId": "N6259346286",
@@ -6329,7 +6329,7 @@
   {
     "id": "OTM_VN_68_W618049068",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Hoi Thanh Tin Lanh Viet Nam Chi Hoi Da Lat",
     "source": "OpenTripMap",
     "sourceId": "W618049068",
@@ -6348,8 +6348,8 @@
   {
     "id": "OTM_VN_68_N6861462486",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Озеро Туен Лам",
+    "city": "Lam Dong",
+    "name": "Tuyen Lam Lake",
     "source": "OpenTripMap",
     "sourceId": "N6861462486",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462486",
@@ -6361,14 +6361,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Озеро Туен Лам",
-    "intro": "Озеро Туен Лам is listed as a point of interest on OpenTripMap."
+    "nameEn": "Tuyen Lam Lake",
+    "intro": "Tuyen Lam Lake is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N6987067786",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "пангур",
+    "city": "Lam Dong",
+    "name": "Pangour",
     "source": "OpenTripMap",
     "sourceId": "N6987067786",
     "sourceUrl": "https://opentripmap.com/en/card/N6987067786",
@@ -6380,13 +6380,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "пангур",
-    "intro": "OpenTripMap lists пангур as a waterfall."
+    "nameEn": "Pangour",
+    "intro": "OpenTripMap lists Pangour as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4620468191",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bao dai",
     "source": "OpenTripMap",
     "sourceId": "N4620468191",
@@ -6405,8 +6405,8 @@
   {
     "id": "OTM_VN_68_N4644080689",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thác Bảo Đại",
+    "city": "Lam Dong",
+    "name": "Bao Dai Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4644080689",
     "sourceUrl": "https://opentripmap.com/en/card/N4644080689",
@@ -6424,7 +6424,7 @@
   {
     "id": "OTM_VN_68_N7019446388",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Spill Way",
     "source": "OpenTripMap",
     "sourceId": "N7019446388",
@@ -6443,7 +6443,7 @@
   {
     "id": "OTM_VN_68_N6344633685",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Waterfall?",
     "source": "OpenTripMap",
     "sourceId": "N6344633685",
@@ -6462,7 +6462,7 @@
   {
     "id": "OTM_VN_68_N7958857687",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Mountain Ridge Trail to Datanla Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N7958857687",
@@ -6481,8 +6481,8 @@
   {
     "id": "OTM_VN_68_N6546925785",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Thác bảo đại ; làng xì trum",
+    "city": "Lam Dong",
+    "name": "bao dai ; lang xi trum Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6546925785",
     "sourceUrl": "https://opentripmap.com/en/card/N6546925785",
@@ -6500,8 +6500,8 @@
   {
     "id": "OTM_VN_68_N6861462191",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Водопад Кам Ли",
+    "city": "Lam Dong",
+    "name": "Cam Ly Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6861462191",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462191",
@@ -6513,13 +6513,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Водопад Кам Ли",
-    "intro": "OpenTripMap lists Водопад Кам Ли as a waterfall."
+    "nameEn": "Cam Ly Waterfall",
+    "intro": "OpenTripMap lists Cam Ly Waterfall as a waterfall."
   },
   {
     "id": "OTM_VN_68_N4701301589",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Cam Ly Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4701301589",
@@ -6538,8 +6538,8 @@
   {
     "id": "OTM_VN_68_N7260055485",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Прен",
+    "city": "Lam Dong",
+    "name": "Prenn",
     "source": "OpenTripMap",
     "sourceId": "N7260055485",
     "sourceUrl": "https://opentripmap.com/en/card/N7260055485",
@@ -6551,13 +6551,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Прен",
-    "intro": "OpenTripMap lists Прен as a waterfall."
+    "nameEn": "Prenn",
+    "intro": "OpenTripMap lists Prenn as a waterfall."
   },
   {
     "id": "OTM_VN_68_N6228532186",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Hotel Lam Phan",
     "source": "OpenTripMap",
     "sourceId": "N6228532186",
@@ -6576,8 +6576,8 @@
   {
     "id": "OTM_VN_68_N4956619833",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tiệm ăn gia hoàng",
+    "city": "Lam Dong",
+    "name": "Tiem an gia hoang",
     "source": "OpenTripMap",
     "sourceId": "N4956619833",
     "sourceUrl": "https://opentripmap.com/en/card/N4956619833",
@@ -6595,8 +6595,8 @@
   {
     "id": "OTM_VN_68_N4961719222",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bánh tráng nướng vị lạ 17k",
+    "city": "Lam Dong",
+    "name": "Banh trang nuong vi la 17k",
     "source": "OpenTripMap",
     "sourceId": "N4961719222",
     "sourceUrl": "https://opentripmap.com/en/card/N4961719222",
@@ -6614,8 +6614,8 @@
   {
     "id": "OTM_VN_68_N4961718923",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Sữa Đậu xanh ngon",
+    "city": "Lam Dong",
+    "name": "Sua Dau xanh ngon",
     "source": "OpenTripMap",
     "sourceId": "N4961718923",
     "sourceUrl": "https://opentripmap.com/en/card/N4961718923",
@@ -6633,8 +6633,8 @@
   {
     "id": "OTM_VN_68_N4956621222",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Ngộ quán",
+    "city": "Lam Dong",
+    "name": "Ngo quan",
     "source": "OpenTripMap",
     "sourceId": "N4956621222",
     "sourceUrl": "https://opentripmap.com/en/card/N4956621222",
@@ -6652,8 +6652,8 @@
   {
     "id": "OTM_VN_68_N4961719022",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bánh mỳ chảo 27",
+    "city": "Lam Dong",
+    "name": "Banh my chao 27",
     "source": "OpenTripMap",
     "sourceId": "N4961719022",
     "sourceUrl": "https://opentripmap.com/en/card/N4961719022",
@@ -6671,8 +6671,8 @@
   {
     "id": "OTM_VN_68_N4961718922",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà Pháp gần tu viện bỏ hoang",
+    "city": "Lam Dong",
+    "name": "Nha Phap gan tu vien bo hoang",
     "source": "OpenTripMap",
     "sourceId": "N4961718922",
     "sourceUrl": "https://opentripmap.com/en/card/N4961718922",
@@ -6690,7 +6690,7 @@
   {
     "id": "OTM_VN_68_N4961720921",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Biological museum",
     "source": "OpenTripMap",
     "sourceId": "N4961720921",
@@ -6709,7 +6709,7 @@
   {
     "id": "OTM_VN_68_N6085697085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Cinestar",
     "source": "OpenTripMap",
     "sourceId": "N6085697085",
@@ -6728,7 +6728,7 @@
   {
     "id": "OTM_VN_68_N1152347882",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "3-4",
     "source": "OpenTripMap",
     "sourceId": "N1152347882",
@@ -6747,8 +6747,8 @@
   {
     "id": "OTM_VN_68_N6149286485",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "chỗ làm",
+    "city": "Lam Dong",
+    "name": "cho lam",
     "source": "OpenTripMap",
     "sourceId": "N6149286485",
     "sourceUrl": "https://opentripmap.com/en/card/N6149286485",
@@ -6766,8 +6766,8 @@
   {
     "id": "OTM_VN_68_N6547332885",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đường hầm điêu khắc-du lịch",
+    "city": "Lam Dong",
+    "name": "Duong ham dieu khac-du lich",
     "source": "OpenTripMap",
     "sourceId": "N6547332885",
     "sourceUrl": "https://opentripmap.com/en/card/N6547332885",
@@ -6785,8 +6785,8 @@
   {
     "id": "OTM_VN_68_N6548795185",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "làng hoa vạn thành mới",
+    "city": "Lam Dong",
+    "name": "lang hoa van thanh moi",
     "source": "OpenTripMap",
     "sourceId": "N6548795185",
     "sourceUrl": "https://opentripmap.com/en/card/N6548795185",
@@ -6804,8 +6804,8 @@
   {
     "id": "OTM_VN_68_N6547426285",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "hầm rượu du lịch",
+    "city": "Lam Dong",
+    "name": "ham ruou du lich",
     "source": "OpenTripMap",
     "sourceId": "N6547426285",
     "sourceUrl": "https://opentripmap.com/en/card/N6547426285",
@@ -6823,8 +6823,8 @@
   {
     "id": "OTM_VN_68_N4330865724",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Vườn hoa đào10 lời",
+    "city": "Lam Dong",
+    "name": "Vuon hoa dao10 loi",
     "source": "OpenTripMap",
     "sourceId": "N4330865724",
     "sourceUrl": "https://opentripmap.com/en/card/N4330865724",
@@ -6842,8 +6842,8 @@
   {
     "id": "OTM_VN_68_N4960234431",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đà Lạt",
+    "city": "Lam Dong",
+    "name": "Da Lat",
     "source": "OpenTripMap",
     "sourceId": "N4960234431",
     "sourceUrl": "https://opentripmap.com/en/card/N4960234431",
@@ -6861,7 +6861,7 @@
   {
     "id": "OTM_VN_68_N5004024422",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Nguyen Tattoo Studio",
     "source": "OpenTripMap",
     "sourceId": "N5004024422",
@@ -6880,7 +6880,7 @@
   {
     "id": "OTM_VN_68_N7079436287",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Laneway with flower murals",
     "source": "OpenTripMap",
     "sourceId": "N7079436287",
@@ -6899,7 +6899,7 @@
   {
     "id": "OTM_VN_68_N4880374421",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Nguyen Tattoo Studio",
     "source": "OpenTripMap",
     "sourceId": "N4880374421",
@@ -6918,7 +6918,7 @@
   {
     "id": "OTM_VN_68_N4746797222",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Viet Challenge Tours",
     "source": "OpenTripMap",
     "sourceId": "N4746797222",
@@ -6937,8 +6937,8 @@
   {
     "id": "OTM_VN_68_N4426136289",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà Văn Hoá Thiếu Nhi",
+    "city": "Lam Dong",
+    "name": "Nha Van Hoa Thieu Nhi",
     "source": "OpenTripMap",
     "sourceId": "N4426136289",
     "sourceUrl": "https://opentripmap.com/en/card/N4426136289",
@@ -6956,7 +6956,7 @@
   {
     "id": "OTM_VN_68_N5423884722",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Me And U homestay",
     "source": "OpenTripMap",
     "sourceId": "N5423884722",
@@ -6975,7 +6975,7 @@
   {
     "id": "OTM_VN_68_N5811546454",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "strawberry 88",
     "source": "OpenTripMap",
     "sourceId": "N5811546454",
@@ -6994,8 +6994,8 @@
   {
     "id": "OTM_VN_68_N5707915421",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "view đẹp",
+    "city": "Lam Dong",
+    "name": "view dep",
     "source": "OpenTripMap",
     "sourceId": "N5707915421",
     "sourceUrl": "https://opentripmap.com/en/card/N5707915421",
@@ -7013,8 +7013,8 @@
   {
     "id": "OTM_VN_68_W689473170",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa Trang An Hiệp",
+    "city": "Lam Dong",
+    "name": "Nghia Trang An Hiep",
     "source": "OpenTripMap",
     "sourceId": "W689473170",
     "sourceUrl": "https://opentripmap.com/en/card/W689473170",
@@ -7032,8 +7032,8 @@
   {
     "id": "OTM_VN_68_W473755163",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa trang Du Sinh - Đài Hỏa Táng Đà Lạt",
+    "city": "Lam Dong",
+    "name": "Nghia trang Du Sinh - Dai Hoa Tang Da Lat",
     "source": "OpenTripMap",
     "sourceId": "W473755163",
     "sourceUrl": "https://opentripmap.com/en/card/W473755163",
@@ -7051,8 +7051,8 @@
   {
     "id": "OTM_VN_68_N4821934521",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Vạn Dừc",
+    "city": "Lam Dong",
+    "name": "Van Duc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4821934521",
     "sourceUrl": "https://opentripmap.com/en/card/N4821934521",
@@ -7070,7 +7070,7 @@
   {
     "id": "OTM_VN_68_N1152344714",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Tao Tac",
     "source": "OpenTripMap",
     "sourceId": "N1152344714",
@@ -7089,8 +7089,8 @@
   {
     "id": "OTM_VN_68_W542486131",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà nguyện Mân côi",
+    "city": "Lam Dong",
+    "name": "Nha nguyen Man coi",
     "source": "OpenTripMap",
     "sourceId": "W542486131",
     "sourceUrl": "https://opentripmap.com/en/card/W542486131",
@@ -7108,7 +7108,7 @@
   {
     "id": "OTM_VN_68_W542486117",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Couvent des Oiseaux",
     "source": "OpenTripMap",
     "sourceId": "W542486117",
@@ -7127,7 +7127,7 @@
   {
     "id": "OTM_VN_68_N1152319884",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Gia Hoa",
     "source": "OpenTripMap",
     "sourceId": "N1152319884",
@@ -7146,8 +7146,8 @@
   {
     "id": "OTM_VN_68_W463866440",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà thờ An Bình",
+    "city": "Lam Dong",
+    "name": "An Binh Church",
     "source": "OpenTripMap",
     "sourceId": "W463866440",
     "sourceUrl": "https://opentripmap.com/en/card/W463866440",
@@ -7165,7 +7165,7 @@
   {
     "id": "OTM_VN_68_N1152318438",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Minh Nguyet",
     "source": "OpenTripMap",
     "sourceId": "N1152318438",
@@ -7184,7 +7184,7 @@
   {
     "id": "OTM_VN_68_N1152312963",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Truc Lam",
     "source": "OpenTripMap",
     "sourceId": "N1152312963",
@@ -7203,7 +7203,7 @@
   {
     "id": "OTM_VN_68_N1152347449",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Tue Quang",
     "source": "OpenTripMap",
     "sourceId": "N1152347449",
@@ -7222,7 +7222,7 @@
   {
     "id": "OTM_VN_68_N1152349231",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ky Vien",
     "source": "OpenTripMap",
     "sourceId": "N1152349231",
@@ -7241,7 +7241,7 @@
   {
     "id": "OTM_VN_68_N4259838689",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ngoc Da Monastery",
     "source": "OpenTripMap",
     "sourceId": "N4259838689",
@@ -7260,8 +7260,8 @@
   {
     "id": "OTM_VN_68_W475032481",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Linh Bảo",
+    "city": "Lam Dong",
+    "name": "Linh Bao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W475032481",
     "sourceUrl": "https://opentripmap.com/en/card/W475032481",
@@ -7279,7 +7279,7 @@
   {
     "id": "OTM_VN_68_N7142369187",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Amazing wiev",
     "source": "OpenTripMap",
     "sourceId": "N7142369187",
@@ -7298,7 +7298,7 @@
   {
     "id": "OTM_VN_68_N7954051085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Lake and Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7954051085",
@@ -7317,7 +7317,7 @@
   {
     "id": "OTM_VN_68_N7883592585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Stone cross",
     "source": "OpenTripMap",
     "sourceId": "N7883592585",
@@ -7336,7 +7336,7 @@
   {
     "id": "OTM_VN_68_N5614812721",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bee Garden",
     "source": "OpenTripMap",
     "sourceId": "N5614812721",
@@ -7355,7 +7355,7 @@
   {
     "id": "OTM_VN_68_N4539465399",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Big Blue Buda",
     "source": "OpenTripMap",
     "sourceId": "N4539465399",
@@ -7374,8 +7374,8 @@
   {
     "id": "OTM_VN_68_N5500442225",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Kæmpe Buddistisk tempel",
+    "city": "Lam Dong",
+    "name": "Large Buddhist Temple",
     "source": "OpenTripMap",
     "sourceId": "N5500442225",
     "sourceUrl": "https://opentripmap.com/en/card/N5500442225",
@@ -7387,13 +7387,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Kæmpe Buddistisk tempel",
-    "intro": "Kæmpe Buddistisk tempel is listed as a point of interest on OpenTripMap."
+    "nameEn": "Large Buddhist Temple",
+    "intro": "Large Buddhist Temple is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5419832526",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Big Chicken Statue",
     "source": "OpenTripMap",
     "sourceId": "N5419832526",
@@ -7412,7 +7412,7 @@
   {
     "id": "OTM_VN_68_N6398597585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Mountain Peak",
     "source": "OpenTripMap",
     "sourceId": "N6398597585",
@@ -7431,8 +7431,8 @@
   {
     "id": "OTM_VN_68_N6861462190",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Озеро Сюан Хыонг",
+    "city": "Lam Dong",
+    "name": "Xuan Huong Lake",
     "source": "OpenTripMap",
     "sourceId": "N6861462190",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462190",
@@ -7444,13 +7444,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Озеро Сюан Хыонг",
-    "intro": "Озеро Сюан Хыонг is listed as a point of interest on OpenTripMap."
+    "nameEn": "Xuan Huong Lake",
+    "intro": "Xuan Huong Lake is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5872808085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Xuan Huong Lake",
     "source": "OpenTripMap",
     "sourceId": "N5872808085",
@@ -7469,7 +7469,7 @@
   {
     "id": "OTM_VN_68_N5462633521",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "King palace (lonely planet)",
     "source": "OpenTripMap",
     "sourceId": "N5462633521",
@@ -7488,7 +7488,7 @@
   {
     "id": "OTM_VN_68_N4752125323",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bao Dai Palace 1 - entrance",
     "source": "OpenTripMap",
     "sourceId": "N4752125323",
@@ -7507,7 +7507,7 @@
   {
     "id": "OTM_VN_68_N6938756966",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Miso Villa",
     "source": "OpenTripMap",
     "sourceId": "N6938756966",
@@ -7526,7 +7526,7 @@
   {
     "id": "OTM_VN_68_N5500479422",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Kaffe plantage",
     "source": "OpenTripMap",
     "sourceId": "N5500479422",
@@ -7545,7 +7545,7 @@
   {
     "id": "OTM_VN_68_N4912364521",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Kho",
     "source": "OpenTripMap",
     "sourceId": "N4912364521",
@@ -7564,7 +7564,7 @@
   {
     "id": "OTM_VN_68_N4368051989",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Clay Tunnels - Dalat Star",
     "source": "OpenTripMap",
     "sourceId": "N4368051989",
@@ -7583,7 +7583,7 @@
   {
     "id": "OTM_VN_68_N6452250287",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Flower Garden",
     "source": "OpenTripMap",
     "sourceId": "N6452250287",
@@ -7602,7 +7602,7 @@
   {
     "id": "OTM_VN_68_N4391504389",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Ride elephants",
     "source": "OpenTripMap",
     "sourceId": "N4391504389",
@@ -7621,8 +7621,8 @@
   {
     "id": "OTM_VN_68_N7200684585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Тропа в Храм",
+    "city": "Lam Dong",
+    "name": "Temple Path",
     "source": "OpenTripMap",
     "sourceId": "N7200684585",
     "sourceUrl": "https://opentripmap.com/en/card/N7200684585",
@@ -7634,14 +7634,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Тропа в Храм",
-    "intro": "Тропа в Храм is listed as a point of interest on OpenTripMap."
+    "nameEn": "Temple Path",
+    "intro": "Temple Path is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N7200616186",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Тротуар вдоль канала",
+    "city": "Lam Dong",
+    "name": "Canal-Side Walkway",
     "source": "OpenTripMap",
     "sourceId": "N7200616186",
     "sourceUrl": "https://opentripmap.com/en/card/N7200616186",
@@ -7653,13 +7653,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Тротуар вдоль канала",
-    "intro": "Тротуар вдоль канала is listed as a point of interest on OpenTripMap."
+    "nameEn": "Canal-Side Walkway",
+    "intro": "Canal-Side Walkway is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_W407704132",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Da Lat Night Market",
     "source": "OpenTripMap",
     "sourceId": "W407704132",
@@ -7678,7 +7678,7 @@
   {
     "id": "OTM_VN_68_N4644382089",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Coffee plantation",
     "source": "OpenTripMap",
     "sourceId": "N4644382089",
@@ -7697,8 +7697,8 @@
   {
     "id": "OTM_VN_68_N6475590461",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Khu Du Lịch Prenn",
+    "city": "Lam Dong",
+    "name": "Khu Du Lich Prenn",
     "source": "OpenTripMap",
     "sourceId": "N6475590461",
     "sourceUrl": "https://opentripmap.com/en/card/N6475590461",
@@ -7716,7 +7716,7 @@
   {
     "id": "OTM_VN_68_N6650055385",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "No entry - just a fence",
     "source": "OpenTripMap",
     "sourceId": "N6650055385",
@@ -7735,7 +7735,7 @@
   {
     "id": "OTM_VN_68_N4135863789",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "XQ Da Lat Historical Village",
     "source": "OpenTripMap",
     "sourceId": "N4135863789",
@@ -7754,7 +7754,7 @@
   {
     "id": "OTM_VN_68_N4198641897",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Centre historique de la broderie",
     "source": "OpenTripMap",
     "sourceId": "N4198641897",
@@ -7773,7 +7773,7 @@
   {
     "id": "OTM_VN_68_N4670435890",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "adam_utit",
     "source": "OpenTripMap",
     "sourceId": "N4670435890",
@@ -7792,8 +7792,8 @@
   {
     "id": "OTM_VN_68_W689473836",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nghĩa Trang Giáo Xứ An Hòa",
+    "city": "Lam Dong",
+    "name": "Nghia Trang Giao Xu An Hoa",
     "source": "OpenTripMap",
     "sourceId": "W689473836",
     "sourceUrl": "https://opentripmap.com/en/card/W689473836",
@@ -7811,8 +7811,8 @@
   {
     "id": "OTM_VN_68_W689474175",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Giáo Xứ An Hòa",
+    "city": "Lam Dong",
+    "name": "Giao Xu An Hoa",
     "source": "OpenTripMap",
     "sourceId": "W689474175",
     "sourceUrl": "https://opentripmap.com/en/card/W689474175",
@@ -7830,7 +7830,7 @@
   {
     "id": "OTM_VN_68_N4620475793",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Golden valley",
     "source": "OpenTripMap",
     "sourceId": "N4620475793",
@@ -7849,8 +7849,8 @@
   {
     "id": "OTM_VN_68_N5666324924",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đồi Cỏ Hồng",
+    "city": "Lam Dong",
+    "name": "Doi Co Hong",
     "source": "OpenTripMap",
     "sourceId": "N5666324924",
     "sourceUrl": "https://opentripmap.com/en/card/N5666324924",
@@ -7868,7 +7868,7 @@
   {
     "id": "OTM_VN_68_N4272525590",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Art Market",
     "source": "OpenTripMap",
     "sourceId": "N4272525590",
@@ -7887,7 +7887,7 @@
   {
     "id": "OTM_VN_68_N7293713085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Greenhouses",
     "source": "OpenTripMap",
     "sourceId": "N7293713085",
@@ -7906,7 +7906,7 @@
   {
     "id": "OTM_VN_68_Q23925858",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Haut Dong Nai",
     "source": "OpenTripMap",
     "sourceId": "Q23925858",
@@ -7925,7 +7925,7 @@
   {
     "id": "OTM_VN_68_N4293297115",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Golden Valley",
     "source": "OpenTripMap",
     "sourceId": "N4293297115",
@@ -7944,7 +7944,7 @@
   {
     "id": "OTM_VN_68_N2688028631",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Lang Biang",
     "source": "OpenTripMap",
     "sourceId": "N2688028631",
@@ -7963,7 +7963,7 @@
   {
     "id": "OTM_VN_68_Q3217169",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Lang Bian",
     "source": "OpenTripMap",
     "sourceId": "Q3217169",
@@ -7982,7 +7982,7 @@
   {
     "id": "OTM_VN_68_Q22680821",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Langbiang",
     "source": "OpenTripMap",
     "sourceId": "Q22680821",
@@ -8001,8 +8001,8 @@
   {
     "id": "OTM_VN_68_N6152535085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Làng Cù Lần",
+    "city": "Lam Dong",
+    "name": "Lang Cu Lan",
     "source": "OpenTripMap",
     "sourceId": "N6152535085",
     "sourceUrl": "https://opentripmap.com/en/card/N6152535085",
@@ -8020,8 +8020,8 @@
   {
     "id": "OTM_VN_68_N6267254693",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà Thờ Tin Lành B’Nơr C",
+    "city": "Lam Dong",
+    "name": "Tin Lanh B’Nor C Church",
     "source": "OpenTripMap",
     "sourceId": "N6267254693",
     "sourceUrl": "https://opentripmap.com/en/card/N6267254693",
@@ -8039,8 +8039,8 @@
   {
     "id": "OTM_VN_68_N5666387521",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "cây thông Cô Đơn",
+    "city": "Lam Dong",
+    "name": "cay thong Co Don",
     "source": "OpenTripMap",
     "sourceId": "N5666387521",
     "sourceUrl": "https://opentripmap.com/en/card/N5666387521",
@@ -8058,7 +8058,7 @@
   {
     "id": "OTM_VN_68_N7959462165",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Trail to Mount Lang Biang",
     "source": "OpenTripMap",
     "sourceId": "N7959462165",
@@ -8077,7 +8077,7 @@
   {
     "id": "OTM_VN_68_N6341135085",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Blue lake",
     "source": "OpenTripMap",
     "sourceId": "N6341135085",
@@ -8096,8 +8096,8 @@
   {
     "id": "OTM_VN_68_N2090212777",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Mont Lang Biang belvédère",
+    "city": "Lam Dong",
+    "name": "Mont Lang Biang belvedere",
     "source": "OpenTripMap",
     "sourceId": "N2090212777",
     "sourceUrl": "https://opentripmap.com/en/card/N2090212777",
@@ -8115,8 +8115,8 @@
   {
     "id": "OTM_VN_68_N6267330581",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Núi Ông",
+    "city": "Lam Dong",
+    "name": "Ong Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6267330581",
     "sourceUrl": "https://opentripmap.com/en/card/N6267330581",
@@ -8134,7 +8134,7 @@
   {
     "id": "OTM_VN_68_N4798005122",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "K'ho Coffee",
     "source": "OpenTripMap",
     "sourceId": "N4798005122",
@@ -8153,7 +8153,7 @@
   {
     "id": "OTM_VN_68_N5276928222",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "cay thong co don",
     "source": "OpenTripMap",
     "sourceId": "N5276928222",
@@ -8172,8 +8172,8 @@
   {
     "id": "OTM_VN_68_N6861462585",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Плато Лангбиан",
+    "city": "Lam Dong",
+    "name": "Langbiang Plateau",
     "source": "OpenTripMap",
     "sourceId": "N6861462585",
     "sourceUrl": "https://opentripmap.com/en/card/N6861462585",
@@ -8185,13 +8185,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lam Dong",
-    "nameEn": "Плато Лангбиан",
-    "intro": "Плато Лангбиан is listed as a point of interest on OpenTripMap."
+    "nameEn": "Langbiang Plateau",
+    "intro": "Langbiang Plateau is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_68_N5514520623",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Entry to mountain, 30k dong, march 2018",
     "source": "OpenTripMap",
     "sourceId": "N5514520623",
@@ -8210,8 +8210,8 @@
   {
     "id": "OTM_VN_68_N6267330582",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Bảng hiệu Langbiang",
+    "city": "Lam Dong",
+    "name": "Bang hieu Langbiang",
     "source": "OpenTripMap",
     "sourceId": "N6267330582",
     "sourceUrl": "https://opentripmap.com/en/card/N6267330582",
@@ -8229,8 +8229,8 @@
   {
     "id": "OTM_VN_68_N4330922989",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Ma Rừng Lữ Quán",
+    "city": "Lam Dong",
+    "name": "Ma Rung Lu Quan",
     "source": "OpenTripMap",
     "sourceId": "N4330922989",
     "sourceUrl": "https://opentripmap.com/en/card/N4330922989",
@@ -8248,7 +8248,7 @@
   {
     "id": "OTM_VN_68_W875450495",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Linh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W875450495",
@@ -8267,7 +8267,7 @@
   {
     "id": "OTM_VN_68_N5406330127",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Vinh Hoa Train Station",
     "source": "OpenTripMap",
     "sourceId": "N5406330127",
@@ -8286,7 +8286,7 @@
   {
     "id": "OTM_VN_68_N5406330128",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Song Long Song Train Station",
     "source": "OpenTripMap",
     "sourceId": "N5406330128",
@@ -8305,8 +8305,8 @@
   {
     "id": "OTM_VN_68_Q10748415",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Hang, Bình Thuận",
+    "city": "Lam Dong",
+    "name": "Hang, Binh Thuan Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748415",
     "sourceUrl": "https://opentripmap.com/en/card/Q10748415",
@@ -8324,7 +8324,7 @@
   {
     "id": "OTM_VN_68_N4472648589",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "White sand dunes",
     "source": "OpenTripMap",
     "sourceId": "N4472648589",
@@ -8343,8 +8343,8 @@
   {
     "id": "OTM_VN_68_N4661290790",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đạt Hải",
+    "city": "Lam Dong",
+    "name": "Dat Hai",
     "source": "OpenTripMap",
     "sourceId": "N4661290790",
     "sourceUrl": "https://opentripmap.com/en/card/N4661290790",
@@ -8362,8 +8362,8 @@
   {
     "id": "OTM_VN_68_N3304098646",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đài Tưởng niệm Bắc Bình",
+    "city": "Lam Dong",
+    "name": "Dai Tuong niem Bac Binh",
     "source": "OpenTripMap",
     "sourceId": "N3304098646",
     "sourceUrl": "https://opentripmap.com/en/card/N3304098646",
@@ -8381,8 +8381,8 @@
   {
     "id": "OTM_VN_68_N3305270302",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Tổ quốc Ghi công",
+    "city": "Lam Dong",
+    "name": "To quoc Ghi cong",
     "source": "OpenTripMap",
     "sourceId": "N3305270302",
     "sourceUrl": "https://opentripmap.com/en/card/N3305270302",
@@ -8400,8 +8400,8 @@
   {
     "id": "OTM_VN_68_N4249974605",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Cổ Thạch",
+    "city": "Lam Dong",
+    "name": "Co Thach",
     "source": "OpenTripMap",
     "sourceId": "N4249974605",
     "sourceUrl": "https://opentripmap.com/en/card/N4249974605",
@@ -8419,8 +8419,8 @@
   {
     "id": "OTM_VN_68_N4920678826",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa hang cổ thạch",
+    "city": "Lam Dong",
+    "name": "hang co thach Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4920678826",
     "sourceUrl": "https://opentripmap.com/en/card/N4920678826",
@@ -8438,7 +8438,7 @@
   {
     "id": "OTM_VN_68_N4607152591",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Market Place",
     "source": "OpenTripMap",
     "sourceId": "N4607152591",
@@ -8457,8 +8457,8 @@
   {
     "id": "OTM_VN_68_N4595604991",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Chùa Thiên Tường",
+    "city": "Lam Dong",
+    "name": "Chua Thien Tuong",
     "source": "OpenTripMap",
     "sourceId": "N4595604991",
     "sourceUrl": "https://opentripmap.com/en/card/N4595604991",
@@ -8476,7 +8476,7 @@
   {
     "id": "OTM_VN_68_N5663132923",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Stop 8",
     "source": "OpenTripMap",
     "sourceId": "N5663132923",
@@ -8495,8 +8495,8 @@
   {
     "id": "OTM_VN_68_N4661921812",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Cửa biển Phan Rí Cửa",
+    "city": "Lam Dong",
+    "name": "Cua bien Phan Ri Cua",
     "source": "OpenTripMap",
     "sourceId": "N4661921812",
     "sourceUrl": "https://opentripmap.com/en/card/N4661921812",
@@ -8514,8 +8514,8 @@
   {
     "id": "OTM_VN_68_N4663120294",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà cổ giống tiệm tạp hóa",
+    "city": "Lam Dong",
+    "name": "Nha co giong tiem tap hoa",
     "source": "OpenTripMap",
     "sourceId": "N4663120294",
     "sourceUrl": "https://opentripmap.com/en/card/N4663120294",
@@ -8533,8 +8533,8 @@
   {
     "id": "OTM_VN_68_N4663175790",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Nhà cổ nhà may Trâm",
+    "city": "Lam Dong",
+    "name": "Nha co nha may Tram",
     "source": "OpenTripMap",
     "sourceId": "N4663175790",
     "sourceUrl": "https://opentripmap.com/en/card/N4663175790",
@@ -8552,8 +8552,8 @@
   {
     "id": "OTM_VN_68_N4663147093",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Quyên-100k",
+    "city": "Lam Dong",
+    "name": "Quyen-100k",
     "source": "OpenTripMap",
     "sourceId": "N4663147093",
     "sourceUrl": "https://opentripmap.com/en/card/N4663147093",
@@ -8571,8 +8571,8 @@
   {
     "id": "OTM_VN_68_N4605141689",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đài Liệt sĩ",
+    "city": "Lam Dong",
+    "name": "Dai Liet si",
     "source": "OpenTripMap",
     "sourceId": "N4605141689",
     "sourceUrl": "https://opentripmap.com/en/card/N4605141689",
@@ -8590,8 +8590,8 @@
   {
     "id": "OTM_VN_68_N4609665795",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Miếu Thạnh Minh",
+    "city": "Lam Dong",
+    "name": "Mieu Thanh Minh",
     "source": "OpenTripMap",
     "sourceId": "N4609665795",
     "sourceUrl": "https://opentripmap.com/en/card/N4609665795",
@@ -8609,8 +8609,8 @@
   {
     "id": "OTM_VN_68_N5663001624",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Stop bờ suối",
+    "city": "Lam Dong",
+    "name": "Stop bo suoi",
     "source": "OpenTripMap",
     "sourceId": "N5663001624",
     "sourceUrl": "https://opentripmap.com/en/card/N5663001624",
@@ -8628,7 +8628,7 @@
   {
     "id": "OTM_VN_68_N5662987525",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Stop 7",
     "source": "OpenTripMap",
     "sourceId": "N5662987525",
@@ -8647,7 +8647,7 @@
   {
     "id": "OTM_VN_68_N5662987524",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Campus 6 night",
     "source": "OpenTripMap",
     "sourceId": "N5662987524",
@@ -8666,7 +8666,7 @@
   {
     "id": "OTM_VN_68_N5663001821",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Stop 5",
     "source": "OpenTripMap",
     "sourceId": "N5663001821",
@@ -8685,8 +8685,8 @@
   {
     "id": "OTM_VN_68_Q42293656",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đan Viện Thánh Mẫu Châu Sơn Đơn Dương",
+    "city": "Lam Dong",
+    "name": "Dan Vien Thanh Mau Chau Son Don Duong",
     "source": "OpenTripMap",
     "sourceId": "Q42293656",
     "sourceUrl": "https://opentripmap.com/en/card/Q42293656",
@@ -8704,7 +8704,7 @@
   {
     "id": "OTM_VN_68_N5663001622",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Stop 2 TN - PD",
     "source": "OpenTripMap",
     "sourceId": "N5663001622",
@@ -8723,7 +8723,7 @@
   {
     "id": "OTM_VN_68_N7019446389",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Flower Gardens View",
     "source": "OpenTripMap",
     "sourceId": "N7019446389",
@@ -8742,8 +8742,8 @@
   {
     "id": "OTM_VN_68_N3377418953",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đơn Dương (Dran) Train Station",
+    "city": "Lam Dong",
+    "name": "Don Duong (Dran) Train Station",
     "source": "OpenTripMap",
     "sourceId": "N3377418953",
     "sourceUrl": "https://opentripmap.com/en/card/N3377418953",
@@ -8761,8 +8761,8 @@
   {
     "id": "OTM_VN_68_N6546337786",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "đồi chè cầu đất",
+    "city": "Lam Dong",
+    "name": "doi che cau dat",
     "source": "OpenTripMap",
     "sourceId": "N6546337786",
     "sourceUrl": "https://opentripmap.com/en/card/N6546337786",
@@ -8780,7 +8780,7 @@
   {
     "id": "OTM_VN_68_N4698647291",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Decent sized place on hill",
     "source": "OpenTripMap",
     "sourceId": "N4698647291",
@@ -8799,7 +8799,7 @@
   {
     "id": "OTM_VN_68_N3377407366",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Le Bosquet Rail Station",
     "source": "OpenTripMap",
     "sourceId": "N3377407366",
@@ -8818,8 +8818,8 @@
   {
     "id": "OTM_VN_68_N5666385423",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Vườn Hoa Cẩm Tú Cầu",
+    "city": "Lam Dong",
+    "name": "Vuon Hoa Cam Tu Cau",
     "source": "OpenTripMap",
     "sourceId": "N5666385423",
     "sourceUrl": "https://opentripmap.com/en/card/N5666385423",
@@ -8837,7 +8837,7 @@
   {
     "id": "OTM_VN_68_N5661583321",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Da Lat Railway Tour Turnaround",
     "source": "OpenTripMap",
     "sourceId": "N5661583321",
@@ -8856,7 +8856,7 @@
   {
     "id": "OTM_VN_68_W908997107",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Eo Gio Rail Station",
     "source": "OpenTripMap",
     "sourceId": "W908997107",
@@ -8875,7 +8875,7 @@
   {
     "id": "OTM_VN_68_N3816819309",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Tiger Waterfall (temporarily closed)",
     "source": "OpenTripMap",
     "sourceId": "N3816819309",
@@ -8894,7 +8894,7 @@
   {
     "id": "OTM_VN_68_N4380328692",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Railway Tunnel no. 4",
     "source": "OpenTripMap",
     "sourceId": "N4380328692",
@@ -8913,7 +8913,7 @@
   {
     "id": "OTM_VN_68_N7019446390",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Railway tunnel no.4",
     "source": "OpenTripMap",
     "sourceId": "N7019446390",
@@ -8932,7 +8932,7 @@
   {
     "id": "OTM_VN_68_N4380328291",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Railway Tunnel no.5",
     "source": "OpenTripMap",
     "sourceId": "N4380328291",
@@ -8951,7 +8951,7 @@
   {
     "id": "OTM_VN_68_N5065340922",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Cau Dat Tea hill",
     "source": "OpenTripMap",
     "sourceId": "N5065340922",
@@ -8970,7 +8970,7 @@
   {
     "id": "OTM_VN_68_N5662987522",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Stop 3",
     "source": "OpenTripMap",
     "sourceId": "N5662987522",
@@ -8989,7 +8989,7 @@
   {
     "id": "OTM_VN_68_N5663001623",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Stop 4 lunch",
     "source": "OpenTripMap",
     "sourceId": "N5663001623",
@@ -9008,8 +9008,8 @@
   {
     "id": "OTM_VN_68_N5662987523",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Mốc 3 tỉnh Lâm đồng - Ninh thuận - Bình thuận 1701m",
+    "city": "Lam Dong",
+    "name": "Moc 3 tinh Lam dong - Ninh thuan - Binh thuan 1701m",
     "source": "OpenTripMap",
     "sourceId": "N5662987523",
     "sourceUrl": "https://opentripmap.com/en/card/N5662987523",
@@ -9027,7 +9027,7 @@
   {
     "id": "OTM_VN_68_R7143312",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bidoup Nui Ba National Park",
     "source": "OpenTripMap",
     "sourceId": "R7143312",
@@ -9046,7 +9046,7 @@
   {
     "id": "OTM_VN_68_N4744498924",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Thien Thai Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4744498924",
@@ -9065,7 +9065,7 @@
   {
     "id": "OTM_VN_68_N7003724695",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "adante farm",
     "source": "OpenTripMap",
     "sourceId": "N7003724695",
@@ -9084,7 +9084,7 @@
   {
     "id": "OTM_VN_68_N7962958685",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Mountain and Woodland Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7962958685",
@@ -9103,7 +9103,7 @@
   {
     "id": "OTM_VN_68_N7962958785",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Mountain and Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7962958785",
@@ -9122,7 +9122,7 @@
   {
     "id": "OTM_VN_68_N7962958586",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "Bidoup Nui Ba NP Hon Giao Biodiversity Trail",
     "source": "OpenTripMap",
     "sourceId": "N7962958586",
@@ -9141,8 +9141,8 @@
   {
     "id": "OTM_VN_68_N4782699320",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
-    "name": "Đỉnh Hòn Giao",
+    "city": "Lam Dong",
+    "name": "Dinh Hon Giao",
     "source": "OpenTripMap",
     "sourceId": "N4782699320",
     "sourceUrl": "https://opentripmap.com/en/card/N4782699320",
@@ -9160,7 +9160,7 @@
   {
     "id": "OTM_VN_68_N7962958985",
     "destinationId": "VN_68",
-    "city": "Lâm Đồng",
+    "city": "Lam Dong",
     "name": "River Crossing",
     "source": "OpenTripMap",
     "sourceId": "N7962958985",

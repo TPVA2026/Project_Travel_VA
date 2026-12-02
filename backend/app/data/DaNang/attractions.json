@@ -2,7 +2,7 @@
   {
     "id": "OTM_VN_48_N8422540928",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ktu Sacred Dog",
     "source": "OpenTripMap",
     "sourceId": "N8422540928",
@@ -21,7 +21,7 @@
   {
     "id": "OTM_VN_48_N5747015021",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Vn",
     "source": "OpenTripMap",
     "sourceId": "N5747015021",
@@ -40,8 +40,8 @@
   {
     "id": "OTM_VN_48_N8422512000",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Tượng đài anh hùng dân tộc Tây Giang",
+    "city": "Da Nang",
+    "name": "Tuong dai anh hung dan toc Tay Giang",
     "source": "OpenTripMap",
     "sourceId": "N8422512000",
     "sourceUrl": "https://opentripmap.com/en/card/N8422512000",
@@ -59,8 +59,8 @@
   {
     "id": "OTM_VN_48_W622734394",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đền thờ anh hùng dân tộc Tây Giang",
+    "city": "Da Nang",
+    "name": "tho anh hung dan toc Tay Giang Temple",
     "source": "OpenTripMap",
     "sourceId": "W622734394",
     "sourceUrl": "https://opentripmap.com/en/card/W622734394",
@@ -78,8 +78,8 @@
   {
     "id": "OTM_VN_48_N5899363276",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đỉnh Quế",
+    "city": "Da Nang",
+    "name": "Dinh Que",
     "source": "OpenTripMap",
     "sourceId": "N5899363276",
     "sourceUrl": "https://opentripmap.com/en/card/N5899363276",
@@ -97,7 +97,7 @@
   {
     "id": "OTM_VN_48_N5899363279",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Arung",
     "source": "OpenTripMap",
     "sourceId": "N5899363279",
@@ -116,7 +116,7 @@
   {
     "id": "OTM_VN_48_W622734399",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Traditional Village of the Katu",
     "source": "OpenTripMap",
     "sourceId": "W622734399",
@@ -135,8 +135,8 @@
   {
     "id": "OTM_VN_48_N5881751878",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bánh xe nước",
+    "city": "Da Nang",
+    "name": "Banh xe nuoc",
     "source": "OpenTripMap",
     "sourceId": "N5881751878",
     "sourceUrl": "https://opentripmap.com/en/card/N5881751878",
@@ -154,8 +154,8 @@
   {
     "id": "OTM_VN_48_N5881751362",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Cây nêu",
+    "city": "Da Nang",
+    "name": "Cay neu",
     "source": "OpenTripMap",
     "sourceId": "N5881751362",
     "sourceUrl": "https://opentripmap.com/en/card/N5881751362",
@@ -173,7 +173,7 @@
   {
     "id": "OTM_VN_48_Q3381209",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Battle of Kham Duc",
     "source": "OpenTripMap",
     "sourceId": "Q3381209",
@@ -192,7 +192,7 @@
   {
     "id": "OTM_VN_48_N6052877571",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ngoc Linh",
     "source": "OpenTripMap",
     "sourceId": "N6052877571",
@@ -211,7 +211,7 @@
   {
     "id": "OTM_VN_48_N6660364585",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Viewpoint lake",
     "source": "OpenTripMap",
     "sourceId": "N6660364585",
@@ -230,7 +230,7 @@
   {
     "id": "OTM_VN_48_W683416736",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Golden Brdige",
     "source": "OpenTripMap",
     "sourceId": "W683416736",
@@ -249,8 +249,8 @@
   {
     "id": "OTM_VN_48_N4122433690",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bà Nà Hills",
+    "city": "Da Nang",
+    "name": "Ba Na Hills",
     "source": "OpenTripMap",
     "sourceId": "N4122433690",
     "sourceUrl": "https://opentripmap.com/en/card/N4122433690",
@@ -268,8 +268,8 @@
   {
     "id": "OTM_VN_48_Q18737237",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Battle of Thường Đức",
+    "city": "Da Nang",
+    "name": "Battle of Thuong Duc",
     "source": "OpenTripMap",
     "sourceId": "Q18737237",
     "sourceUrl": "https://opentripmap.com/en/card/Q18737237",
@@ -287,8 +287,8 @@
   {
     "id": "OTM_VN_48_Q65071508",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Battle of Thượng Đức",
+    "city": "Da Nang",
+    "name": "Battle of Thuong Duc",
     "source": "OpenTripMap",
     "sourceId": "Q65071508",
     "sourceUrl": "https://opentripmap.com/en/card/Q65071508",
@@ -306,7 +306,7 @@
   {
     "id": "OTM_VN_48_N8659162917",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Mountain Views",
     "source": "OpenTripMap",
     "sourceId": "N8659162917",
@@ -325,7 +325,7 @@
   {
     "id": "OTM_VN_48_N6813411886",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "N6813411886",
@@ -344,7 +344,7 @@
   {
     "id": "OTM_VN_48_N6175974886",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "current end of Truong Son Dong Road. Jan 2019.",
     "source": "OpenTripMap",
     "sourceId": "N6175974886",
@@ -363,7 +363,7 @@
   {
     "id": "OTM_VN_48_N8493370417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Valley and Rapids Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8493370417",
@@ -382,7 +382,7 @@
   {
     "id": "OTM_VN_48_N8493370517",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dam and A Vuong River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8493370517",
@@ -401,7 +401,7 @@
   {
     "id": "OTM_VN_48_N6679964285",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N6679964285",
@@ -420,7 +420,7 @@
   {
     "id": "OTM_VN_48_N8493370317",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A Vuong River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8493370317",
@@ -439,8 +439,8 @@
   {
     "id": "OTM_VN_48_W624217666",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Hội thánh Tin lành Achôm 2",
+    "city": "Da Nang",
+    "name": "Hoi thanh Tin lanh Achom 2",
     "source": "OpenTripMap",
     "sourceId": "W624217666",
     "sourceUrl": "https://opentripmap.com/en/card/W624217666",
@@ -458,7 +458,7 @@
   {
     "id": "OTM_VN_48_N8338185618",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cot Buom Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8338185618",
@@ -477,7 +477,7 @@
   {
     "id": "OTM_VN_48_N8338185617",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Viewpoint of Vu Gia River",
     "source": "OpenTripMap",
     "sourceId": "N8338185617",
@@ -496,7 +496,7 @@
   {
     "id": "OTM_VN_48_N8634096418",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Mountain Views on Uphill Path",
     "source": "OpenTripMap",
     "sourceId": "N8634096418",
@@ -515,7 +515,7 @@
   {
     "id": "OTM_VN_48_N8634096417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Bana Hills",
     "source": "OpenTripMap",
     "sourceId": "N8634096417",
@@ -534,7 +534,7 @@
   {
     "id": "OTM_VN_48_N7723153585",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Secluded Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N7723153585",
@@ -553,7 +553,7 @@
   {
     "id": "OTM_VN_48_N6527988586",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Golden bridge",
     "source": "OpenTripMap",
     "sourceId": "N6527988586",
@@ -572,7 +572,7 @@
   {
     "id": "OTM_VN_48_N6401160570",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Buddha",
     "source": "OpenTripMap",
     "sourceId": "N6401160570",
@@ -591,7 +591,7 @@
   {
     "id": "OTM_VN_48_N6483993489",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Linh Ung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6483993489",
@@ -610,7 +610,7 @@
   {
     "id": "OTM_VN_48_N5085066725",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Rafting,",
     "source": "OpenTripMap",
     "sourceId": "N5085066725",
@@ -629,7 +629,7 @@
   {
     "id": "OTM_VN_48_N8213632717",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Graveyard and Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8213632717",
@@ -648,7 +648,7 @@
   {
     "id": "OTM_VN_48_N4652894090",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Thanh Mhan waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4652894090",
@@ -667,7 +667,7 @@
   {
     "id": "OTM_VN_48_N4828408623",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Golden loop - Most beautiful part by motorbike",
     "source": "OpenTripMap",
     "sourceId": "N4828408623",
@@ -686,7 +686,7 @@
   {
     "id": "OTM_VN_48_N8659145820",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Mountain Views",
     "source": "OpenTripMap",
     "sourceId": "N8659145820",
@@ -705,7 +705,7 @@
   {
     "id": "OTM_VN_48_N8659162418",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Lake and Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8659162418",
@@ -724,7 +724,7 @@
   {
     "id": "OTM_VN_48_N8338185717",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of the Kon River and “Restricted Arena”",
     "source": "OpenTripMap",
     "sourceId": "N8338185717",
@@ -743,7 +743,7 @@
   {
     "id": "OTM_VN_48_N8338185817",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Disused Bunker",
     "source": "OpenTripMap",
     "sourceId": "N8338185817",
@@ -762,7 +762,7 @@
   {
     "id": "OTM_VN_48_N8338185917",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dam and Reservoir",
     "source": "OpenTripMap",
     "sourceId": "N8338185917",
@@ -781,7 +781,7 @@
   {
     "id": "OTM_VN_48_N8841737718",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of the Back of Bana Hills",
     "source": "OpenTripMap",
     "sourceId": "N8841737718",
@@ -800,7 +800,7 @@
   {
     "id": "OTM_VN_48_N8841737717",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Stepping Stones Across the River",
     "source": "OpenTripMap",
     "sourceId": "N8841737717",
@@ -819,8 +819,8 @@
   {
     "id": "OTM_VN_48_N4766128024",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Núi Bạch Mã",
+    "city": "Da Nang",
+    "name": "Bach Ma Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4766128024",
     "sourceUrl": "https://opentripmap.com/en/card/N4766128024",
@@ -838,8 +838,8 @@
   {
     "id": "OTM_VN_48_N4854713721",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bà nà hills",
+    "city": "Da Nang",
+    "name": "Ba na hills",
     "source": "OpenTripMap",
     "sourceId": "N4854713721",
     "sourceUrl": "https://opentripmap.com/en/card/N4854713721",
@@ -857,7 +857,7 @@
   {
     "id": "OTM_VN_48_Q1678423",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Battle of FSB Mary Ann",
     "source": "OpenTripMap",
     "sourceId": "Q1678423",
@@ -876,7 +876,7 @@
   {
     "id": "OTM_VN_48_N7733881086",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Waterfall by the Road",
     "source": "OpenTripMap",
     "sourceId": "N7733881086",
@@ -895,7 +895,7 @@
   {
     "id": "OTM_VN_48_N7733956885",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "5 Tiered Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N7733956885",
@@ -914,7 +914,7 @@
   {
     "id": "OTM_VN_48_N7733956985",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tranh River Dam",
     "source": "OpenTripMap",
     "sourceId": "N7733956985",
@@ -933,7 +933,7 @@
   {
     "id": "OTM_VN_48_N5431621223",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "The Duong Yen Evangelical Church",
     "source": "OpenTripMap",
     "sourceId": "N5431621223",
@@ -952,8 +952,8 @@
   {
     "id": "OTM_VN_48_Q391406",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Mỹ Sơn",
+    "city": "Da Nang",
+    "name": "My Son",
     "source": "OpenTripMap",
     "sourceId": "Q391406",
     "sourceUrl": "https://opentripmap.com/en/card/Q391406",
@@ -971,8 +971,8 @@
   {
     "id": "OTM_VN_48_Q36160",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Hội An",
+    "city": "Da Nang",
+    "name": "Hoi An",
     "source": "OpenTripMap",
     "sourceId": "Q36160",
     "sourceUrl": "https://opentripmap.com/en/card/Q36160",
@@ -990,7 +990,7 @@
   {
     "id": "OTM_VN_48_N2076856032",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "The Museum of Trading Ceramics",
     "source": "OpenTripMap",
     "sourceId": "N2076856032",
@@ -1009,7 +1009,7 @@
   {
     "id": "OTM_VN_48_N2617007574",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Kazimierz Kwiatkowski",
     "source": "OpenTripMap",
     "sourceId": "N2617007574",
@@ -1028,8 +1028,8 @@
   {
     "id": "OTM_VN_48_Q1091054",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Cầu",
+    "city": "Da Nang",
+    "name": "Cau Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q1091054",
     "sourceUrl": "https://opentripmap.com/en/card/Q1091054",
@@ -1047,8 +1047,8 @@
   {
     "id": "OTM_VN_48_Q10825862",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đồng Dương",
+    "city": "Da Nang",
+    "name": "Dong Duong",
     "source": "OpenTripMap",
     "sourceId": "Q10825862",
     "sourceUrl": "https://opentripmap.com/en/card/Q10825862",
@@ -1066,8 +1066,8 @@
   {
     "id": "OTM_VN_48_W198804483",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Mỹ Sơn Ruins",
+    "city": "Da Nang",
+    "name": "My Son Ruins",
     "source": "OpenTripMap",
     "sourceId": "W198804483",
     "sourceUrl": "https://opentripmap.com/en/card/W198804483",
@@ -1085,7 +1085,7 @@
   {
     "id": "OTM_VN_48_Q5965459",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoi An Ancient Town",
     "source": "OpenTripMap",
     "sourceId": "Q5965459",
@@ -1104,8 +1104,8 @@
   {
     "id": "OTM_VN_48_N4359751695",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Điện Thắng Trung",
+    "city": "Da Nang",
+    "name": "Dien Thang Trung",
     "source": "OpenTripMap",
     "sourceId": "N4359751695",
     "sourceUrl": "https://opentripmap.com/en/card/N4359751695",
@@ -1123,7 +1123,7 @@
   {
     "id": "OTM_VN_48_N6593962485",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoi An",
     "source": "OpenTripMap",
     "sourceId": "N6593962485",
@@ -1142,7 +1142,7 @@
   {
     "id": "OTM_VN_48_N5406339221",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Le Trach Train Station",
     "source": "OpenTripMap",
     "sourceId": "N5406339221",
@@ -1161,7 +1161,7 @@
   {
     "id": "OTM_VN_48_W700296880",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "North–South Express Railway",
     "source": "OpenTripMap",
     "sourceId": "W700296880",
@@ -1180,7 +1180,7 @@
   {
     "id": "OTM_VN_48_W39268284",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Japanese Bridge",
     "source": "OpenTripMap",
     "sourceId": "W39268284",
@@ -1199,7 +1199,7 @@
   {
     "id": "OTM_VN_48_Q60524394",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Battle of Duc Duc",
     "source": "OpenTripMap",
     "sourceId": "Q60524394",
@@ -1218,8 +1218,8 @@
   {
     "id": "OTM_VN_48_Q2163750",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Martelarenmonument van Quế Phú",
+    "city": "Da Nang",
+    "name": "Martelarenmonument van Que Phu",
     "source": "OpenTripMap",
     "sourceId": "Q2163750",
     "sourceUrl": "https://opentripmap.com/en/card/Q2163750",
@@ -1237,7 +1237,7 @@
   {
     "id": "OTM_VN_48_Q3798365",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Indrapura",
     "source": "OpenTripMap",
     "sourceId": "Q3798365",
@@ -1256,7 +1256,7 @@
   {
     "id": "OTM_VN_48_R7062070",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoi An",
     "source": "OpenTripMap",
     "sourceId": "R7062070",
@@ -1275,7 +1275,7 @@
   {
     "id": "OTM_VN_48_N2088919733",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "F1",
     "source": "OpenTripMap",
     "sourceId": "N2088919733",
@@ -1294,7 +1294,7 @@
   {
     "id": "OTM_VN_48_N1037737181",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Group A",
     "source": "OpenTripMap",
     "sourceId": "N1037737181",
@@ -1313,7 +1313,7 @@
   {
     "id": "OTM_VN_48_W198804453",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "D1",
     "source": "OpenTripMap",
     "sourceId": "W198804453",
@@ -1332,7 +1332,7 @@
   {
     "id": "OTM_VN_48_N2088919736",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Group D",
     "source": "OpenTripMap",
     "sourceId": "N2088919736",
@@ -1351,7 +1351,7 @@
   {
     "id": "OTM_VN_48_N2088919725",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "C3",
     "source": "OpenTripMap",
     "sourceId": "N2088919725",
@@ -1370,7 +1370,7 @@
   {
     "id": "OTM_VN_48_N2088919722",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "C1",
     "source": "OpenTripMap",
     "sourceId": "N2088919722",
@@ -1389,7 +1389,7 @@
   {
     "id": "OTM_VN_48_N1037737395",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Group C",
     "source": "OpenTripMap",
     "sourceId": "N1037737395",
@@ -1408,7 +1408,7 @@
   {
     "id": "OTM_VN_48_N2088919723",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "C2",
     "source": "OpenTripMap",
     "sourceId": "N2088919723",
@@ -1427,7 +1427,7 @@
   {
     "id": "OTM_VN_48_N2088919726",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "C4",
     "source": "OpenTripMap",
     "sourceId": "N2088919726",
@@ -1446,7 +1446,7 @@
   {
     "id": "OTM_VN_48_N2088919730",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "D4",
     "source": "OpenTripMap",
     "sourceId": "N2088919730",
@@ -1465,7 +1465,7 @@
   {
     "id": "OTM_VN_48_W198804455",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "D2",
     "source": "OpenTripMap",
     "sourceId": "W198804455",
@@ -1484,7 +1484,7 @@
   {
     "id": "OTM_VN_48_N2088919731",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "D5",
     "source": "OpenTripMap",
     "sourceId": "N2088919731",
@@ -1503,7 +1503,7 @@
   {
     "id": "OTM_VN_48_N2088919719",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "B4",
     "source": "OpenTripMap",
     "sourceId": "N2088919719",
@@ -1522,7 +1522,7 @@
   {
     "id": "OTM_VN_48_N2088919718",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "B3",
     "source": "OpenTripMap",
     "sourceId": "N2088919718",
@@ -1541,7 +1541,7 @@
   {
     "id": "OTM_VN_48_N2088919716",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "B1",
     "source": "OpenTripMap",
     "sourceId": "N2088919716",
@@ -1560,7 +1560,7 @@
   {
     "id": "OTM_VN_48_N2088919709",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A3",
     "source": "OpenTripMap",
     "sourceId": "N2088919709",
@@ -1579,7 +1579,7 @@
   {
     "id": "OTM_VN_48_N1037737163",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Group B",
     "source": "OpenTripMap",
     "sourceId": "N1037737163",
@@ -1598,7 +1598,7 @@
   {
     "id": "OTM_VN_48_W198804451",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A10",
     "source": "OpenTripMap",
     "sourceId": "W198804451",
@@ -1617,7 +1617,7 @@
   {
     "id": "OTM_VN_48_N2088919717",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "B2",
     "source": "OpenTripMap",
     "sourceId": "N2088919717",
@@ -1636,7 +1636,7 @@
   {
     "id": "OTM_VN_48_W198804448",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A1",
     "source": "OpenTripMap",
     "sourceId": "W198804448",
@@ -1655,7 +1655,7 @@
   {
     "id": "OTM_VN_48_W198804459",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "G1",
     "source": "OpenTripMap",
     "sourceId": "W198804459",
@@ -1674,7 +1674,7 @@
   {
     "id": "OTM_VN_48_N2088919707",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A11",
     "source": "OpenTripMap",
     "sourceId": "N2088919707",
@@ -1693,7 +1693,7 @@
   {
     "id": "OTM_VN_48_N2088919715",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A8",
     "source": "OpenTripMap",
     "sourceId": "N2088919715",
@@ -1712,7 +1712,7 @@
   {
     "id": "OTM_VN_48_N2088919708",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A2",
     "source": "OpenTripMap",
     "sourceId": "N2088919708",
@@ -1731,8 +1731,8 @@
   {
     "id": "OTM_VN_48_N5512742621",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà thờ Tộc Nguyễn Văn",
+    "city": "Da Nang",
+    "name": "Toc Nguyen Van Church",
     "source": "OpenTripMap",
     "sourceId": "N5512742621",
     "sourceUrl": "https://opentripmap.com/en/card/N5512742621",
@@ -1750,8 +1750,8 @@
   {
     "id": "OTM_VN_48_N4380411290",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "khu du lịch nước mát",
+    "city": "Da Nang",
+    "name": "khu du lich nuoc mat",
     "source": "OpenTripMap",
     "sourceId": "N4380411290",
     "sourceUrl": "https://opentripmap.com/en/card/N4380411290",
@@ -1769,7 +1769,7 @@
   {
     "id": "OTM_VN_48_N1037737131",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Group H",
     "source": "OpenTripMap",
     "sourceId": "N1037737131",
@@ -1788,7 +1788,7 @@
   {
     "id": "OTM_VN_48_N2088919729",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "C7",
     "source": "OpenTripMap",
     "sourceId": "N2088919729",
@@ -1807,7 +1807,7 @@
   {
     "id": "OTM_VN_48_N4206756079",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "My Son",
     "source": "OpenTripMap",
     "sourceId": "N4206756079",
@@ -1826,7 +1826,7 @@
   {
     "id": "OTM_VN_48_N2088919728",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "C6",
     "source": "OpenTripMap",
     "sourceId": "N2088919728",
@@ -1845,7 +1845,7 @@
   {
     "id": "OTM_VN_48_N1037737078",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Group G",
     "source": "OpenTripMap",
     "sourceId": "N1037737078",
@@ -1864,7 +1864,7 @@
   {
     "id": "OTM_VN_48_N1037736905",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Group E",
     "source": "OpenTripMap",
     "sourceId": "N1037736905",
@@ -1883,7 +1883,7 @@
   {
     "id": "OTM_VN_48_N2088919710",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A4",
     "source": "OpenTripMap",
     "sourceId": "N2088919710",
@@ -1902,7 +1902,7 @@
   {
     "id": "OTM_VN_48_N2088919714",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A7",
     "source": "OpenTripMap",
     "sourceId": "N2088919714",
@@ -1921,7 +1921,7 @@
   {
     "id": "OTM_VN_48_N7012562887",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "My Son Temple",
     "source": "OpenTripMap",
     "sourceId": "N7012562887",
@@ -1940,7 +1940,7 @@
   {
     "id": "OTM_VN_48_N5286977425",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Than Tai water park",
     "source": "OpenTripMap",
     "sourceId": "N5286977425",
@@ -1959,7 +1959,7 @@
   {
     "id": "OTM_VN_48_N8754882120",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "New Path Across the River May 2021",
     "source": "OpenTripMap",
     "sourceId": "N8754882120",
@@ -1978,7 +1978,7 @@
   {
     "id": "OTM_VN_48_N8454596418",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Dong Xanh Lake",
     "source": "OpenTripMap",
     "sourceId": "N8454596418",
@@ -1997,8 +1997,8 @@
   {
     "id": "OTM_VN_48_N4845297821",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Gần núi thần tài",
+    "city": "Da Nang",
+    "name": "Gan nui than tai",
     "source": "OpenTripMap",
     "sourceId": "N4845297821",
     "sourceUrl": "https://opentripmap.com/en/card/N4845297821",
@@ -2016,7 +2016,7 @@
   {
     "id": "OTM_VN_48_N8459986817",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dam and Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8459986817",
@@ -2035,7 +2035,7 @@
   {
     "id": "OTM_VN_48_N8459986717",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Mountain and Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8459986717",
@@ -2054,7 +2054,7 @@
   {
     "id": "OTM_VN_48_N4725196792",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Thu's house",
     "source": "OpenTripMap",
     "sourceId": "N4725196792",
@@ -2073,8 +2073,8 @@
   {
     "id": "OTM_VN_48_N7298327487",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "ĐứcMẹTràKiệu",
+    "city": "Da Nang",
+    "name": "DucMeTraKieu",
     "source": "OpenTripMap",
     "sourceId": "N7298327487",
     "sourceUrl": "https://opentripmap.com/en/card/N7298327487",
@@ -2092,8 +2092,8 @@
   {
     "id": "OTM_VN_48_N7836461885",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đức Mẹ Trà kiệu",
+    "city": "Da Nang",
+    "name": "Duc Me Tra kieu",
     "source": "OpenTripMap",
     "sourceId": "N7836461885",
     "sourceUrl": "https://opentripmap.com/en/card/N7836461885",
@@ -2111,7 +2111,7 @@
   {
     "id": "OTM_VN_48_N6366523385",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Catholic Church Tra Kieu",
     "source": "OpenTripMap",
     "sourceId": "N6366523385",
@@ -2130,8 +2130,8 @@
   {
     "id": "OTM_VN_48_N7300993186",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "ĐứcMẹTràKiệu",
+    "city": "Da Nang",
+    "name": "DucMeTraKieu",
     "source": "OpenTripMap",
     "sourceId": "N7300993186",
     "sourceUrl": "https://opentripmap.com/en/card/N7300993186",
@@ -2149,7 +2149,7 @@
   {
     "id": "OTM_VN_48_N7526588985",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Nha Tho Nui (Mountain Church)",
     "source": "OpenTripMap",
     "sourceId": "N7526588985",
@@ -2168,7 +2168,7 @@
   {
     "id": "OTM_VN_48_N7526598685",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Nha Tho Tra Kieu (Tra Kieu Church)",
     "source": "OpenTripMap",
     "sourceId": "N7526598685",
@@ -2187,7 +2187,7 @@
   {
     "id": "OTM_VN_48_N7012563086",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "5 scooter",
     "source": "OpenTripMap",
     "sourceId": "N7012563086",
@@ -2206,7 +2206,7 @@
   {
     "id": "OTM_VN_48_N7012563185",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "1 back scooter",
     "source": "OpenTripMap",
     "sourceId": "N7012563185",
@@ -2225,8 +2225,8 @@
   {
     "id": "OTM_VN_48_N8616526722",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bến du thuyền Tiệm Rượu Chợ Củi Kẻ Thá",
+    "city": "Da Nang",
+    "name": "Ben du thuyen Tiem Ruou Cho Cui Ke Tha",
     "source": "OpenTripMap",
     "sourceId": "N8616526722",
     "sourceUrl": "https://opentripmap.com/en/card/N8616526722",
@@ -2244,8 +2244,8 @@
   {
     "id": "OTM_VN_48_N8616526723",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Cầu Gò Nổi mới",
+    "city": "Da Nang",
+    "name": "Go Noi moi Bridge",
     "source": "OpenTripMap",
     "sourceId": "N8616526723",
     "sourceUrl": "https://opentripmap.com/en/card/N8616526723",
@@ -2263,8 +2263,8 @@
   {
     "id": "OTM_VN_48_N8616536620",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà Thờ Bình An",
+    "city": "Da Nang",
+    "name": "Binh An Church",
     "source": "OpenTripMap",
     "sourceId": "N8616536620",
     "sourceUrl": "https://opentripmap.com/en/card/N8616536620",
@@ -2282,7 +2282,7 @@
   {
     "id": "OTM_VN_48_N5409994221",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "No bridge at this location.",
     "source": "OpenTripMap",
     "sourceId": "N5409994221",
@@ -2301,7 +2301,7 @@
   {
     "id": "OTM_VN_48_N7520818185",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Thap Bang An (Bang An Cham Tower)",
     "source": "OpenTripMap",
     "sourceId": "N7520818185",
@@ -2320,8 +2320,8 @@
   {
     "id": "OTM_VN_48_N4755620153",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Vĩnh Gia đường ái nghĩa.",
+    "city": "Da Nang",
+    "name": "Vinh Gia duong ai nghia. Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4755620153",
     "sourceUrl": "https://opentripmap.com/en/card/N4755620153",
@@ -2339,8 +2339,8 @@
   {
     "id": "OTM_VN_48_N4360186898",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Miếu Bà thái dương, điện minh, điện bàn",
+    "city": "Da Nang",
+    "name": "Mieu Ba thai duong, dien minh, dien ban",
     "source": "OpenTripMap",
     "sourceId": "N4360186898",
     "sourceUrl": "https://opentripmap.com/en/card/N4360186898",
@@ -2358,7 +2358,7 @@
   {
     "id": "OTM_VN_48_N8456423917",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Graveyard",
     "source": "OpenTripMap",
     "sourceId": "N8456423917",
@@ -2377,8 +2377,8 @@
   {
     "id": "OTM_VN_48_N4360186897",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "miếu bà thiên y, thanh quýt 4, điện bàn",
+    "city": "Da Nang",
+    "name": "mieu ba thien y, thanh quyt 4, dien ban",
     "source": "OpenTripMap",
     "sourceId": "N4360186897",
     "sourceUrl": "https://opentripmap.com/en/card/N4360186897",
@@ -2396,8 +2396,8 @@
   {
     "id": "OTM_VN_48_W531683729",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nghĩa trang Liệt sĩ Hòa Quý",
+    "city": "Da Nang",
+    "name": "Nghia trang Liet si Hoa Quy",
     "source": "OpenTripMap",
     "sourceId": "W531683729",
     "sourceUrl": "https://opentripmap.com/en/card/W531683729",
@@ -2415,8 +2415,8 @@
   {
     "id": "OTM_VN_48_N5600384025",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Lễ Tân FPT Software",
+    "city": "Da Nang",
+    "name": "Le Tan FPT Software",
     "source": "OpenTripMap",
     "sourceId": "N5600384025",
     "sourceUrl": "https://opentripmap.com/en/card/N5600384025",
@@ -2434,8 +2434,8 @@
   {
     "id": "OTM_VN_48_N4795986221",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "ĐẠI VIỆT CỔ SHOP",
+    "city": "Da Nang",
+    "name": "DAI VIET CO SHOP",
     "source": "OpenTripMap",
     "sourceId": "N4795986221",
     "sourceUrl": "https://opentripmap.com/en/card/N4795986221",
@@ -2453,8 +2453,8 @@
   {
     "id": "OTM_VN_48_N8474743417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bảo tàng Phật giáo",
+    "city": "Da Nang",
+    "name": "Bao tang Phat giao",
     "source": "OpenTripMap",
     "sourceId": "N8474743417",
     "sourceUrl": "https://opentripmap.com/en/card/N8474743417",
@@ -2472,7 +2472,7 @@
   {
     "id": "OTM_VN_48_N2093848428",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Quang Am Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2093848428",
@@ -2491,7 +2491,7 @@
   {
     "id": "OTM_VN_48_N2093848425",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Pho Da Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2093848425",
@@ -2510,7 +2510,7 @@
   {
     "id": "OTM_VN_48_N4537530289",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Chien Dan",
     "source": "OpenTripMap",
     "sourceId": "N4537530289",
@@ -2529,8 +2529,8 @@
   {
     "id": "OTM_VN_48_N3775971223",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Trại gà Đông Tảo - 2 Lúa",
+    "city": "Da Nang",
+    "name": "Trai ga Dong Tao - 2 Lua",
     "source": "OpenTripMap",
     "sourceId": "N3775971223",
     "sourceUrl": "https://opentripmap.com/en/card/N3775971223",
@@ -2548,8 +2548,8 @@
   {
     "id": "OTM_VN_48_N4000306508",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Từ đường tộc Lương Phú Trà",
+    "city": "Da Nang",
+    "name": "Tu duong toc Luong Phu Tra",
     "source": "OpenTripMap",
     "sourceId": "N4000306508",
     "sourceUrl": "https://opentripmap.com/en/card/N4000306508",
@@ -2567,8 +2567,8 @@
   {
     "id": "OTM_VN_48_W532520404",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Kỳ Viên",
+    "city": "Da Nang",
+    "name": "Ky Vien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W532520404",
     "sourceUrl": "https://opentripmap.com/en/card/W532520404",
@@ -2586,8 +2586,8 @@
   {
     "id": "OTM_VN_48_N3775980911",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Xã Bình Phú",
+    "city": "Da Nang",
+    "name": "Xa Binh Phu",
     "source": "OpenTripMap",
     "sourceId": "N3775980911",
     "sourceUrl": "https://opentripmap.com/en/card/N3775980911",
@@ -2605,7 +2605,7 @@
   {
     "id": "OTM_VN_48_N4452884989",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Bamboo bridge",
     "source": "OpenTripMap",
     "sourceId": "N4452884989",
@@ -2624,7 +2624,7 @@
   {
     "id": "OTM_VN_48_N7012562886",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "4 scooter",
     "source": "OpenTripMap",
     "sourceId": "N7012562886",
@@ -2643,7 +2643,7 @@
   {
     "id": "OTM_VN_48_N4719575094",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "duong lua",
     "source": "OpenTripMap",
     "sourceId": "N4719575094",
@@ -2662,7 +2662,7 @@
   {
     "id": "OTM_VN_48_N6372734486",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Duy vinh",
     "source": "OpenTripMap",
     "sourceId": "N6372734486",
@@ -2681,7 +2681,7 @@
   {
     "id": "OTM_VN_48_N7012563085",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "3 scooter",
     "source": "OpenTripMap",
     "sourceId": "N7012563085",
@@ -2700,7 +2700,7 @@
   {
     "id": "OTM_VN_48_N5507239821",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Boat Building",
     "source": "OpenTripMap",
     "sourceId": "N5507239821",
@@ -2719,7 +2719,7 @@
   {
     "id": "OTM_VN_48_N7012562985",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "2 scooter",
     "source": "OpenTripMap",
     "sourceId": "N7012562985",
@@ -2738,7 +2738,7 @@
   {
     "id": "OTM_VN_48_N5470167821",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Bamboo bridge coconut forest",
     "source": "OpenTripMap",
     "sourceId": "N5470167821",
@@ -2757,7 +2757,7 @@
   {
     "id": "OTM_VN_48_N5470188921",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Abandoned Community eco tourism building",
     "source": "OpenTripMap",
     "sourceId": "N5470188921",
@@ -2776,7 +2776,7 @@
   {
     "id": "OTM_VN_48_N7012562885",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "1 scooter",
     "source": "OpenTripMap",
     "sourceId": "N7012562885",
@@ -2795,7 +2795,7 @@
   {
     "id": "OTM_VN_48_N5825158353",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Sunset spot",
     "source": "OpenTripMap",
     "sourceId": "N5825158353",
@@ -2814,7 +2814,7 @@
   {
     "id": "OTM_VN_48_N4171964390",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Thanh Ha Pottery Village",
     "source": "OpenTripMap",
     "sourceId": "N4171964390",
@@ -2833,7 +2833,7 @@
   {
     "id": "OTM_VN_48_N4517387589",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Triem Tay Village",
     "source": "OpenTripMap",
     "sourceId": "N4517387589",
@@ -2852,8 +2852,8 @@
   {
     "id": "OTM_VN_48_N4359539593",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Miếu Lùm Bà dàng, thanh hà, hội an",
+    "city": "Da Nang",
+    "name": "Mieu Lum Ba dang, thanh ha, hoi an",
     "source": "OpenTripMap",
     "sourceId": "N4359539593",
     "sourceUrl": "https://opentripmap.com/en/card/N4359539593",
@@ -2871,7 +2871,7 @@
   {
     "id": "OTM_VN_48_N4706062895",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Bridge",
     "source": "OpenTripMap",
     "sourceId": "N4706062895",
@@ -2890,7 +2890,7 @@
   {
     "id": "OTM_VN_48_N6873081193",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Old house of Tan Ky",
     "source": "OpenTripMap",
     "sourceId": "N6873081193",
@@ -2909,7 +2909,7 @@
   {
     "id": "OTM_VN_48_N4955662821",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "War memorial",
     "source": "OpenTripMap",
     "sourceId": "N4955662821",
@@ -2928,7 +2928,7 @@
   {
     "id": "OTM_VN_48_N4456960030",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Long Tuyen Tu",
     "source": "OpenTripMap",
     "sourceId": "N4456960030",
@@ -2947,8 +2947,8 @@
   {
     "id": "OTM_VN_48_W474383101",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Phước Lâm",
+    "city": "Da Nang",
+    "name": "Phuoc Lam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W474383101",
     "sourceUrl": "https://opentripmap.com/en/card/W474383101",
@@ -2966,7 +2966,7 @@
   {
     "id": "OTM_VN_48_N7004587286",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "10 cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004587286",
@@ -2985,7 +2985,7 @@
   {
     "id": "OTM_VN_48_N7004580312",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "9 cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004580312",
@@ -3004,7 +3004,7 @@
   {
     "id": "OTM_VN_48_N2091401445",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Chua Long Tho",
     "source": "OpenTripMap",
     "sourceId": "N2091401445",
@@ -3023,7 +3023,7 @@
   {
     "id": "OTM_VN_48_N4171971289",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Kim Bong Carpentry Village",
     "source": "OpenTripMap",
     "sourceId": "N4171971289",
@@ -3042,7 +3042,7 @@
   {
     "id": "OTM_VN_48_N6935956485",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Night market",
     "source": "OpenTripMap",
     "sourceId": "N6935956485",
@@ -3061,7 +3061,7 @@
   {
     "id": "OTM_VN_48_W35952591",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Market",
     "source": "OpenTripMap",
     "sourceId": "W35952591",
@@ -3080,7 +3080,7 @@
   {
     "id": "OTM_VN_48_N6099308589",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Night Market",
     "source": "OpenTripMap",
     "sourceId": "N6099308589",
@@ -3099,7 +3099,7 @@
   {
     "id": "OTM_VN_48_N6627739386",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Casa Tan my",
     "source": "OpenTripMap",
     "sourceId": "N6627739386",
@@ -3118,7 +3118,7 @@
   {
     "id": "OTM_VN_48_N7112591685",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Old House of Tan Ky",
     "source": "OpenTripMap",
     "sourceId": "N7112591685",
@@ -3137,7 +3137,7 @@
   {
     "id": "OTM_VN_48_N6482020184",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Shrine to Bac De",
     "source": "OpenTripMap",
     "sourceId": "N6482020184",
@@ -3156,7 +3156,7 @@
   {
     "id": "OTM_VN_48_N7528369390",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Japanese Bridge",
     "source": "OpenTripMap",
     "sourceId": "N7528369390",
@@ -3175,7 +3175,7 @@
   {
     "id": "OTM_VN_48_N5153761923",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Phung Hung Anciente House",
     "source": "OpenTripMap",
     "sourceId": "N5153761923",
@@ -3194,7 +3194,7 @@
   {
     "id": "OTM_VN_48_N2076855877",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Quang Trieu (Cantonese) Assembly Hall",
     "source": "OpenTripMap",
     "sourceId": "N2076855877",
@@ -3213,7 +3213,7 @@
   {
     "id": "OTM_VN_48_N6669881588",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "House of Duc An",
     "source": "OpenTripMap",
     "sourceId": "N6669881588",
@@ -3232,7 +3232,7 @@
   {
     "id": "OTM_VN_48_N4517387190",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Duc An Ancient House",
     "source": "OpenTripMap",
     "sourceId": "N4517387190",
@@ -3251,7 +3251,7 @@
   {
     "id": "OTM_VN_48_N6151083387",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Art Hand Embroidery",
     "source": "OpenTripMap",
     "sourceId": "N6151083387",
@@ -3270,7 +3270,7 @@
   {
     "id": "OTM_VN_48_N4226251492",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Artbook",
     "source": "OpenTripMap",
     "sourceId": "N4226251492",
@@ -3289,7 +3289,7 @@
   {
     "id": "OTM_VN_48_N4601279489",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Old Town",
     "source": "OpenTripMap",
     "sourceId": "N4601279489",
@@ -3308,7 +3308,7 @@
   {
     "id": "OTM_VN_48_N6151083386",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Fine Arts Handicrafts Workshop",
     "source": "OpenTripMap",
     "sourceId": "N6151083386",
@@ -3327,7 +3327,7 @@
   {
     "id": "OTM_VN_48_N5208154631",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Art Gallery Alley",
     "source": "OpenTripMap",
     "sourceId": "N5208154631",
@@ -3346,7 +3346,7 @@
   {
     "id": "OTM_VN_48_N6151138385",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoa Van Le Nghia",
     "source": "OpenTripMap",
     "sourceId": "N6151138385",
@@ -3365,7 +3365,7 @@
   {
     "id": "OTM_VN_48_N4585008696",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Souvenir Market",
     "source": "OpenTripMap",
     "sourceId": "N4585008696",
@@ -3384,7 +3384,7 @@
   {
     "id": "OTM_VN_48_N5668392447",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoian vibes only wall",
     "source": "OpenTripMap",
     "sourceId": "N5668392447",
@@ -3403,7 +3403,7 @@
   {
     "id": "OTM_VN_48_N5107802323",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Blue House",
     "source": "OpenTripMap",
     "sourceId": "N5107802323",
@@ -3422,7 +3422,7 @@
   {
     "id": "OTM_VN_48_N4485163690",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoi An Ancient Town",
     "source": "OpenTripMap",
     "sourceId": "N4485163690",
@@ -3441,7 +3441,7 @@
   {
     "id": "OTM_VN_48_N6151124588",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N6151124588",
@@ -3460,7 +3460,7 @@
   {
     "id": "OTM_VN_48_N4582592213",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tran Family Chapel",
     "source": "OpenTripMap",
     "sourceId": "N4582592213",
@@ -3479,7 +3479,7 @@
   {
     "id": "OTM_VN_48_N6720427585",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Black Sesame Soup Demonstration",
     "source": "OpenTripMap",
     "sourceId": "N6720427585",
@@ -3498,7 +3498,7 @@
   {
     "id": "OTM_VN_48_N4722003391",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tourism information center",
     "source": "OpenTripMap",
     "sourceId": "N4722003391",
@@ -3517,7 +3517,7 @@
   {
     "id": "OTM_VN_48_N5404054321",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Handicraft Workshop",
     "source": "OpenTripMap",
     "sourceId": "N5404054321",
@@ -3536,7 +3536,7 @@
   {
     "id": "OTM_VN_48_N2092582315",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Quan Cong Temple",
     "source": "OpenTripMap",
     "sourceId": "N2092582315",
@@ -3555,7 +3555,7 @@
   {
     "id": "OTM_VN_48_N2987273564",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Minh Huong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2987273564",
@@ -3574,7 +3574,7 @@
   {
     "id": "OTM_VN_48_N2092582385",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Assembly Hall of the Hainan Chinese Congregation",
     "source": "OpenTripMap",
     "sourceId": "N2092582385",
@@ -3593,7 +3593,7 @@
   {
     "id": "OTM_VN_48_N5450133724",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "lantern making course $4",
     "source": "OpenTripMap",
     "sourceId": "N5450133724",
@@ -3612,7 +3612,7 @@
   {
     "id": "OTM_VN_48_N5404053922",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tran Duong House",
     "source": "OpenTripMap",
     "sourceId": "N5404053922",
@@ -3631,7 +3631,7 @@
   {
     "id": "OTM_VN_48_N7182097389",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "The Lantern Lady",
     "source": "OpenTripMap",
     "sourceId": "N7182097389",
@@ -3650,7 +3650,7 @@
   {
     "id": "OTM_VN_48_W209492808",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Catholic Cathedral",
     "source": "OpenTripMap",
     "sourceId": "W209492808",
@@ -3669,7 +3669,7 @@
   {
     "id": "OTM_VN_48_N6151642485",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ancient House Free Visit",
     "source": "OpenTripMap",
     "sourceId": "N6151642485",
@@ -3688,7 +3688,7 @@
   {
     "id": "OTM_VN_48_N6937785185",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Natura Spa",
     "source": "OpenTripMap",
     "sourceId": "N6937785185",
@@ -3707,7 +3707,7 @@
   {
     "id": "OTM_VN_48_N5472110621",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Fruit Market",
     "source": "OpenTripMap",
     "sourceId": "N5472110621",
@@ -3726,7 +3726,7 @@
   {
     "id": "OTM_VN_48_N4171971589",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Thanh Ha Pottery Village",
     "source": "OpenTripMap",
     "sourceId": "N4171971589",
@@ -3745,7 +3745,7 @@
   {
     "id": "OTM_VN_48_N4394718612",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Gioan Cookery School",
     "source": "OpenTripMap",
     "sourceId": "N4394718612",
@@ -3764,8 +3764,8 @@
   {
     "id": "OTM_VN_48_N4142676393",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nam Quang Tự",
+    "city": "Da Nang",
+    "name": "Nam Quang Tu",
     "source": "OpenTripMap",
     "sourceId": "N4142676393",
     "sourceUrl": "https://opentripmap.com/en/card/N4142676393",
@@ -3783,7 +3783,7 @@
   {
     "id": "OTM_VN_48_N7004580454",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004580454",
@@ -3802,7 +3802,7 @@
   {
     "id": "OTM_VN_48_N4171925609",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Thuan Tinh Island",
     "source": "OpenTripMap",
     "sourceId": "N4171925609",
@@ -3821,8 +3821,8 @@
   {
     "id": "OTM_VN_48_N5676445380",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đất 513m",
+    "city": "Da Nang",
+    "name": "Dat 513m",
     "source": "OpenTripMap",
     "sourceId": "N5676445380",
     "sourceUrl": "https://opentripmap.com/en/card/N5676445380",
@@ -3840,7 +3840,7 @@
   {
     "id": "OTM_VN_48_N7015601087",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Back scooter",
     "source": "OpenTripMap",
     "sourceId": "N7015601087",
@@ -3859,7 +3859,7 @@
   {
     "id": "OTM_VN_48_N7015615987",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Back scooter",
     "source": "OpenTripMap",
     "sourceId": "N7015615987",
@@ -3878,7 +3878,7 @@
   {
     "id": "OTM_VN_48_W815814551",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Grave Tam Yajirohei",
     "source": "OpenTripMap",
     "sourceId": "W815814551",
@@ -3897,7 +3897,7 @@
   {
     "id": "OTM_VN_48_N6937820985",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Golden Rose spa",
     "source": "OpenTripMap",
     "sourceId": "N6937820985",
@@ -3916,7 +3916,7 @@
   {
     "id": "OTM_VN_48_N7004580457",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "7 Cycling route1",
     "source": "OpenTripMap",
     "sourceId": "N7004580457",
@@ -3935,8 +3935,8 @@
   {
     "id": "OTM_VN_48_N4359528394",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Lăng ngũ hành, Trà Quế, Cẩm Hà, Hội An",
+    "city": "Da Nang",
+    "name": "ngu hanh, Tra Que, Cam Ha, Hoi An Tomb",
     "source": "OpenTripMap",
     "sourceId": "N4359528394",
     "sourceUrl": "https://opentripmap.com/en/card/N4359528394",
@@ -3954,7 +3954,7 @@
   {
     "id": "OTM_VN_48_N7004581891",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004581891",
@@ -3973,7 +3973,7 @@
   {
     "id": "OTM_VN_48_N7004580456",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "6 Cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004580456",
@@ -3992,8 +3992,8 @@
   {
     "id": "OTM_VN_48_N4359542691",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Miếu bà chúa Ngọc",
+    "city": "Da Nang",
+    "name": "Mieu ba chua Ngoc",
     "source": "OpenTripMap",
     "sourceId": "N4359542691",
     "sourceUrl": "https://opentripmap.com/en/card/N4359542691",
@@ -4011,7 +4011,7 @@
   {
     "id": "OTM_VN_48_N7015615988",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Back scooter",
     "source": "OpenTripMap",
     "sourceId": "N7015615988",
@@ -4030,7 +4030,7 @@
   {
     "id": "OTM_VN_48_N7004756385",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "14 cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004756385",
@@ -4049,7 +4049,7 @@
   {
     "id": "OTM_VN_48_N7040034087",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tony cocking class",
     "source": "OpenTripMap",
     "sourceId": "N7040034087",
@@ -4068,7 +4068,7 @@
   {
     "id": "OTM_VN_48_N7015622485",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Back scooter",
     "source": "OpenTripMap",
     "sourceId": "N7015622485",
@@ -4087,7 +4087,7 @@
   {
     "id": "OTM_VN_48_W595363417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "AN Villa",
     "source": "OpenTripMap",
     "sourceId": "W595363417",
@@ -4106,8 +4106,8 @@
   {
     "id": "OTM_VN_48_N4359542692",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Lăng Ngũ hành, An mỹ, Cẩm An, Hội An",
+    "city": "Da Nang",
+    "name": "Ngu hanh, An my, Cam An, Hoi An Tomb",
     "source": "OpenTripMap",
     "sourceId": "N4359542692",
     "sourceUrl": "https://opentripmap.com/en/card/N4359542692",
@@ -4125,7 +4125,7 @@
   {
     "id": "OTM_VN_48_N7076272985",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hidden beach",
     "source": "OpenTripMap",
     "sourceId": "N7076272985",
@@ -4144,7 +4144,7 @@
   {
     "id": "OTM_VN_48_N5040415529",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Fish spot",
     "source": "OpenTripMap",
     "sourceId": "N5040415529",
@@ -4163,7 +4163,7 @@
   {
     "id": "OTM_VN_48_N7012618085",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "1 back scooter",
     "source": "OpenTripMap",
     "sourceId": "N7012618085",
@@ -4182,7 +4182,7 @@
   {
     "id": "OTM_VN_48_N7259793385",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Sauce Nuoc Mam",
     "source": "OpenTripMap",
     "sourceId": "N7259793385",
@@ -4201,7 +4201,7 @@
   {
     "id": "OTM_VN_48_N6280152485",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Water Coconut Palms forest",
     "source": "OpenTripMap",
     "sourceId": "N6280152485",
@@ -4220,7 +4220,7 @@
   {
     "id": "OTM_VN_48_N5761194023",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "taboo bamboo workshop",
     "source": "OpenTripMap",
     "sourceId": "N5761194023",
@@ -4239,7 +4239,7 @@
   {
     "id": "OTM_VN_48_N4345808394",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Fishing Boat",
     "source": "OpenTripMap",
     "sourceId": "N4345808394",
@@ -4258,7 +4258,7 @@
   {
     "id": "OTM_VN_48_N6938328986",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Boat owners",
     "source": "OpenTripMap",
     "sourceId": "N6938328986",
@@ -4277,7 +4277,7 @@
   {
     "id": "OTM_VN_48_N4714454489",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Bamboo boat",
     "source": "OpenTripMap",
     "sourceId": "N4714454489",
@@ -4296,8 +4296,8 @@
   {
     "id": "OTM_VN_48_W531448701",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Khu đất Nghĩa trang",
+    "city": "Da Nang",
+    "name": "Khu dat Nghia trang",
     "source": "OpenTripMap",
     "sourceId": "W531448701",
     "sourceUrl": "https://opentripmap.com/en/card/W531448701",
@@ -4315,7 +4315,7 @@
   {
     "id": "OTM_VN_48_W531448690",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Trung Duc Caodai Temple",
     "source": "OpenTripMap",
     "sourceId": "W531448690",
@@ -4334,8 +4334,8 @@
   {
     "id": "OTM_VN_48_N4727717789",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà chú Dũng",
+    "city": "Da Nang",
+    "name": "Nha chu Dung",
     "source": "OpenTripMap",
     "sourceId": "N4727717789",
     "sourceUrl": "https://opentripmap.com/en/card/N4727717789",
@@ -4353,7 +4353,7 @@
   {
     "id": "OTM_VN_48_N7004581892",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "11 cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004581892",
@@ -4372,7 +4372,7 @@
   {
     "id": "OTM_VN_48_N7004756285",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "13 cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004756285",
@@ -4391,8 +4391,8 @@
   {
     "id": "OTM_VN_48_W902966818",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bảo tàng Quân đội tỉnh Quảng Nam",
+    "city": "Da Nang",
+    "name": "Quan doi tinh Quang Nam Museum",
     "source": "OpenTripMap",
     "sourceId": "W902966818",
     "sourceUrl": "https://opentripmap.com/en/card/W902966818",
@@ -4410,7 +4410,7 @@
   {
     "id": "OTM_VN_48_N5513474821",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Terracotta Park",
     "source": "OpenTripMap",
     "sourceId": "N5513474821",
@@ -4429,7 +4429,7 @@
   {
     "id": "OTM_VN_48_N4625032590",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Precious Heritage Art Gallery Museum",
     "source": "OpenTripMap",
     "sourceId": "N4625032590",
@@ -4448,7 +4448,7 @@
   {
     "id": "OTM_VN_48_N4794992422",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Art Gallery Museum",
     "source": "OpenTripMap",
     "sourceId": "N4794992422",
@@ -4467,7 +4467,7 @@
   {
     "id": "OTM_VN_48_N8883385553",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "TASY STUDIO",
     "source": "OpenTripMap",
     "sourceId": "N8883385553",
@@ -4486,7 +4486,7 @@
   {
     "id": "OTM_VN_48_N7127442985",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoi An Traditional Art Performance House",
     "source": "OpenTripMap",
     "sourceId": "N7127442985",
@@ -4505,7 +4505,7 @@
   {
     "id": "OTM_VN_48_N4524503392",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ba Le well",
     "source": "OpenTripMap",
     "sourceId": "N4524503392",
@@ -4524,8 +4524,8 @@
   {
     "id": "OTM_VN_48_N5600384033",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Sân bóng đá Fcomplex",
+    "city": "Da Nang",
+    "name": "San bong da Fcomplex",
     "source": "OpenTripMap",
     "sourceId": "N5600384033",
     "sourceUrl": "https://opentripmap.com/en/card/N5600384033",
@@ -4543,8 +4543,8 @@
   {
     "id": "OTM_VN_48_N4005611262",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đền thờ Tiền Hiền làng Lổ Giang",
+    "city": "Da Nang",
+    "name": "tho Tien Hien lang Lo Giang Temple",
     "source": "OpenTripMap",
     "sourceId": "N4005611262",
     "sourceUrl": "https://opentripmap.com/en/card/N4005611262",
@@ -4562,7 +4562,7 @@
   {
     "id": "OTM_VN_48_N5400946422",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Confucian Temple",
     "source": "OpenTripMap",
     "sourceId": "N5400946422",
@@ -4581,7 +4581,7 @@
   {
     "id": "OTM_VN_48_N6151459487",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "The Ba Mu Temple Gate",
     "source": "OpenTripMap",
     "sourceId": "N6151459487",
@@ -4600,8 +4600,8 @@
   {
     "id": "OTM_VN_48_N5668292422",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà thờ Họ Phan",
+    "city": "Da Nang",
+    "name": "Ho Phan Church",
     "source": "OpenTripMap",
     "sourceId": "N5668292422",
     "sourceUrl": "https://opentripmap.com/en/card/N5668292422",
@@ -4619,7 +4619,7 @@
   {
     "id": "OTM_VN_48_N2076855890",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ho Hoa Temple",
     "source": "OpenTripMap",
     "sourceId": "N2076855890",
@@ -4638,7 +4638,7 @@
   {
     "id": "OTM_VN_48_N2093848430",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Thai Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2093848430",
@@ -4657,8 +4657,8 @@
   {
     "id": "OTM_VN_48_W559969180",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà tu Phước Huệ Đan",
+    "city": "Da Nang",
+    "name": "Nha tu Phuoc Hue Dan",
     "source": "OpenTripMap",
     "sourceId": "W559969180",
     "sourceUrl": "https://opentripmap.com/en/card/W559969180",
@@ -4676,7 +4676,7 @@
   {
     "id": "OTM_VN_48_W448044645",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Trieu Chau (Chaozhou) Assembly Hall",
     "source": "OpenTripMap",
     "sourceId": "W448044645",
@@ -4695,7 +4695,7 @@
   {
     "id": "OTM_VN_48_W210966819",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Nguyen Tuong Clan Ancestral Hall",
     "source": "OpenTripMap",
     "sourceId": "W210966819",
@@ -4714,7 +4714,7 @@
   {
     "id": "OTM_VN_48_R2836882",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Chuc Thanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "R2836882",
@@ -4733,8 +4733,8 @@
   {
     "id": "OTM_VN_48_W595471597",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bảo tàng tỉnh Quảng Nam",
+    "city": "Da Nang",
+    "name": "tinh Quang Nam Museum",
     "source": "OpenTripMap",
     "sourceId": "W595471597",
     "sourceUrl": "https://opentripmap.com/en/card/W595471597",
@@ -4752,7 +4752,7 @@
   {
     "id": "OTM_VN_48_N2088919734",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "F2",
     "source": "OpenTripMap",
     "sourceId": "N2088919734",
@@ -4771,7 +4771,7 @@
   {
     "id": "OTM_VN_48_N2093848429",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Mountain of Metal",
     "source": "OpenTripMap",
     "sourceId": "N2093848429",
@@ -4790,7 +4790,7 @@
   {
     "id": "OTM_VN_48_N2093848427",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Mountain of Fire",
     "source": "OpenTripMap",
     "sourceId": "N2093848427",
@@ -4809,7 +4809,7 @@
   {
     "id": "OTM_VN_48_N8454603117",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Waterfall Feeding into the Lake",
     "source": "OpenTripMap",
     "sourceId": "N8454603117",
@@ -4828,7 +4828,7 @@
   {
     "id": "OTM_VN_48_N2076856022",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tan Ky",
     "source": "OpenTripMap",
     "sourceId": "N2076856022",
@@ -4847,7 +4847,7 @@
   {
     "id": "OTM_VN_48_N4279640089",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Phung Hung Old House",
     "source": "OpenTripMap",
     "sourceId": "N4279640089",
@@ -4866,7 +4866,7 @@
   {
     "id": "OTM_VN_48_N3189923484",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Sa Huynh",
     "source": "OpenTripMap",
     "sourceId": "N3189923484",
@@ -4885,7 +4885,7 @@
   {
     "id": "OTM_VN_48_N2076855979",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Museum of Folklore",
     "source": "OpenTripMap",
     "sourceId": "N2076855979",
@@ -4904,7 +4904,7 @@
   {
     "id": "OTM_VN_48_N5674096859",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Diep Dong Nguyen House",
     "source": "OpenTripMap",
     "sourceId": "N5674096859",
@@ -4923,7 +4923,7 @@
   {
     "id": "OTM_VN_48_N2076855954",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Quan Thang House",
     "source": "OpenTripMap",
     "sourceId": "N2076855954",
@@ -4942,7 +4942,7 @@
   {
     "id": "OTM_VN_48_N7127464285",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoi An Museum of Traditional Medecine",
     "source": "OpenTripMap",
     "sourceId": "N7127464285",
@@ -4961,7 +4961,7 @@
   {
     "id": "OTM_VN_48_N6605579988",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Abcd",
     "source": "OpenTripMap",
     "sourceId": "N6605579988",
@@ -4980,7 +4980,7 @@
   {
     "id": "OTM_VN_48_N4162477389",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoi An Museum",
     "source": "OpenTripMap",
     "sourceId": "N4162477389",
@@ -4999,8 +4999,8 @@
   {
     "id": "OTM_VN_48_N6315393285",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Réhahn Gallery",
+    "city": "Da Nang",
+    "name": "Rehahn Gallery",
     "source": "OpenTripMap",
     "sourceId": "N6315393285",
     "sourceUrl": "https://opentripmap.com/en/card/N6315393285",
@@ -5018,7 +5018,7 @@
   {
     "id": "OTM_VN_48_N2076855866",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Duc An Ancient House",
     "source": "OpenTripMap",
     "sourceId": "N2076855866",
@@ -5037,7 +5037,7 @@
   {
     "id": "OTM_VN_48_N6091196615",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Phan Kim Chi Art Gallery",
     "source": "OpenTripMap",
     "sourceId": "N6091196615",
@@ -5056,7 +5056,7 @@
   {
     "id": "OTM_VN_48_N4542951414",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cinema",
     "source": "OpenTripMap",
     "sourceId": "N4542951414",
@@ -5075,8 +5075,8 @@
   {
     "id": "OTM_VN_48_N4673859991",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà chị Lan",
+    "city": "Da Nang",
+    "name": "Nha chi Lan",
     "source": "OpenTripMap",
     "sourceId": "N4673859991",
     "sourceUrl": "https://opentripmap.com/en/card/N4673859991",
@@ -5094,7 +5094,7 @@
   {
     "id": "OTM_VN_48_N4611306993",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hoi An Old Town",
     "source": "OpenTripMap",
     "sourceId": "N4611306993",
@@ -5113,8 +5113,8 @@
   {
     "id": "OTM_VN_48_N6151083389",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Historical Relationship between Viêt Nam and Nagasaki",
+    "city": "Da Nang",
+    "name": "Historical Relationship between Viet Nam and Nagasaki",
     "source": "OpenTripMap",
     "sourceId": "N6151083389",
     "sourceUrl": "https://opentripmap.com/en/card/N6151083389",
@@ -5132,7 +5132,7 @@
   {
     "id": "OTM_VN_48_N6937320685",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ha Ha Art Shop",
     "source": "OpenTripMap",
     "sourceId": "N6937320685",
@@ -5151,7 +5151,7 @@
   {
     "id": "OTM_VN_48_N4271278991",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Reaching Out Arts and Crafts",
     "source": "OpenTripMap",
     "sourceId": "N4271278991",
@@ -5170,7 +5170,7 @@
   {
     "id": "OTM_VN_48_N5403436124",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Au Lac Wood Art gallery",
     "source": "OpenTripMap",
     "sourceId": "N5403436124",
@@ -5189,7 +5189,7 @@
   {
     "id": "OTM_VN_48_N6152914785",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Lantern Making Workshop",
     "source": "OpenTripMap",
     "sourceId": "N6152914785",
@@ -5208,8 +5208,8 @@
   {
     "id": "OTM_VN_48_N4822079922",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "bến cảng cửa đại",
+    "city": "Da Nang",
+    "name": "ben cang cua dai",
     "source": "OpenTripMap",
     "sourceId": "N4822079922",
     "sourceUrl": "https://opentripmap.com/en/card/N4822079922",
@@ -5227,8 +5227,8 @@
   {
     "id": "OTM_VN_48_N5444978923",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nghĩa trang Liệt Sĩ",
+    "city": "Da Nang",
+    "name": "Nghia trang Liet Si",
     "source": "OpenTripMap",
     "sourceId": "N5444978923",
     "sourceUrl": "https://opentripmap.com/en/card/N5444978923",
@@ -5246,8 +5246,8 @@
   {
     "id": "OTM_VN_48_N6873078790",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Cầu An Hội",
+    "city": "Da Nang",
+    "name": "An Hoi Bridge",
     "source": "OpenTripMap",
     "sourceId": "N6873078790",
     "sourceUrl": "https://opentripmap.com/en/card/N6873078790",
@@ -5265,7 +5265,7 @@
   {
     "id": "OTM_VN_48_N5276546923",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Nguyen Duy Hieu",
     "source": "OpenTripMap",
     "sourceId": "N5276546923",
@@ -5284,7 +5284,7 @@
   {
     "id": "OTM_VN_48_N4142676298",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "National martyr cemetery",
     "source": "OpenTripMap",
     "sourceId": "N4142676298",
@@ -5303,7 +5303,7 @@
   {
     "id": "OTM_VN_48_N1037737215",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Group F",
     "source": "OpenTripMap",
     "sourceId": "N1037737215",
@@ -5322,7 +5322,7 @@
   {
     "id": "OTM_VN_48_N2088919737",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Group K",
     "source": "OpenTripMap",
     "sourceId": "N2088919737",
@@ -5341,8 +5341,8 @@
   {
     "id": "OTM_VN_48_W531448646",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nghĩa trang Nhân dân Thành phố Hội An",
+    "city": "Da Nang",
+    "name": "Nghia trang Nhan dan Thanh pho Hoi An",
     "source": "OpenTripMap",
     "sourceId": "W531448646",
     "sourceUrl": "https://opentripmap.com/en/card/W531448646",
@@ -5360,8 +5360,8 @@
   {
     "id": "OTM_VN_48_W531448728",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nghĩa trang Liệt sĩ Điện Dương",
+    "city": "Da Nang",
+    "name": "Nghia trang Liet si Dien Duong",
     "source": "OpenTripMap",
     "sourceId": "W531448728",
     "sourceUrl": "https://opentripmap.com/en/card/W531448728",
@@ -5379,8 +5379,8 @@
   {
     "id": "OTM_VN_48_N4005611263",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đình Lổ Giáng",
+    "city": "Da Nang",
+    "name": "Lo Giang Communal House",
     "source": "OpenTripMap",
     "sourceId": "N4005611263",
     "sourceUrl": "https://opentripmap.com/en/card/N4005611263",
@@ -5398,8 +5398,8 @@
   {
     "id": "OTM_VN_48_N4359773990",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Miếu Lục Vị (lăng cô), khối Thanh Chiếm, Thanh Hà, Hội An",
+    "city": "Da Nang",
+    "name": "Mieu Luc Vi (lang co), khoi Thanh Chiem, Thanh Ha, Hoi An",
     "source": "OpenTripMap",
     "sourceId": "N4359773990",
     "sourceUrl": "https://opentripmap.com/en/card/N4359773990",
@@ -5417,8 +5417,8 @@
   {
     "id": "OTM_VN_48_W594132349",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "NHÀ THỜ HỌ VŨ ĐÌNH",
+    "city": "Da Nang",
+    "name": "HO VU DINH Church",
     "source": "OpenTripMap",
     "sourceId": "W594132349",
     "sourceUrl": "https://opentripmap.com/en/card/W594132349",
@@ -5436,8 +5436,8 @@
   {
     "id": "OTM_VN_48_W565186618",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đình Cẩm Phô",
+    "city": "Da Nang",
+    "name": "Cam Pho Communal House",
     "source": "OpenTripMap",
     "sourceId": "W565186618",
     "sourceUrl": "https://opentripmap.com/en/card/W565186618",
@@ -5455,8 +5455,8 @@
   {
     "id": "OTM_VN_48_W565201327",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà thờ tộc",
+    "city": "Da Nang",
+    "name": "toc Church",
     "source": "OpenTripMap",
     "sourceId": "W565201327",
     "sourceUrl": "https://opentripmap.com/en/card/W565201327",
@@ -5474,7 +5474,7 @@
   {
     "id": "OTM_VN_48_W565300448",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Chinese Assembly Hall",
     "source": "OpenTripMap",
     "sourceId": "W565300448",
@@ -5493,7 +5493,7 @@
   {
     "id": "OTM_VN_48_N2093848426",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Linh Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2093848426",
@@ -5512,7 +5512,7 @@
   {
     "id": "OTM_VN_48_N2091401473",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cam Pho Temple",
     "source": "OpenTripMap",
     "sourceId": "N2091401473",
@@ -5531,7 +5531,7 @@
   {
     "id": "OTM_VN_48_W565593787",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ngoc Cam",
     "source": "OpenTripMap",
     "sourceId": "W565593787",
@@ -5550,7 +5550,7 @@
   {
     "id": "OTM_VN_48_N4452491752",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Phap Bao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4452491752",
@@ -5569,7 +5569,7 @@
   {
     "id": "OTM_VN_48_N2092582318",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Minh Huong Communal House",
     "source": "OpenTripMap",
     "sourceId": "N2092582318",
@@ -5588,7 +5588,7 @@
   {
     "id": "OTM_VN_48_W320722329",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Assembly Hall of the Fujian Chinese Congregation",
     "source": "OpenTripMap",
     "sourceId": "W320722329",
@@ -5607,8 +5607,8 @@
   {
     "id": "OTM_VN_48_W594131472",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa An Lạc",
+    "city": "Da Nang",
+    "name": "An Lac Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W594131472",
     "sourceUrl": "https://opentripmap.com/en/card/W594131472",
@@ -5626,7 +5626,7 @@
   {
     "id": "OTM_VN_48_W565276813",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Thanh That Cao Dai",
     "source": "OpenTripMap",
     "sourceId": "W565276813",
@@ -5645,7 +5645,7 @@
   {
     "id": "OTM_VN_48_W565583657",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ngoc Cam",
     "source": "OpenTripMap",
     "sourceId": "W565583657",
@@ -5664,7 +5664,7 @@
   {
     "id": "OTM_VN_48_N2088919727",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "C5",
     "source": "OpenTripMap",
     "sourceId": "N2088919727",
@@ -5683,7 +5683,7 @@
   {
     "id": "OTM_VN_48_W198804463",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "G4",
     "source": "OpenTripMap",
     "sourceId": "W198804463",
@@ -5702,7 +5702,7 @@
   {
     "id": "OTM_VN_48_W198804461",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "G3",
     "source": "OpenTripMap",
     "sourceId": "W198804461",
@@ -5721,7 +5721,7 @@
   {
     "id": "OTM_VN_48_N2088919713",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A6",
     "source": "OpenTripMap",
     "sourceId": "N2088919713",
@@ -5740,7 +5740,7 @@
   {
     "id": "OTM_VN_48_N2088919712",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A5",
     "source": "OpenTripMap",
     "sourceId": "N2088919712",
@@ -5759,7 +5759,7 @@
   {
     "id": "OTM_VN_48_W198804465",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "G5",
     "source": "OpenTripMap",
     "sourceId": "W198804465",
@@ -5778,7 +5778,7 @@
   {
     "id": "OTM_VN_48_N2088919735",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "G2",
     "source": "OpenTripMap",
     "sourceId": "N2088919735",
@@ -5797,7 +5797,7 @@
   {
     "id": "OTM_VN_48_N2088919732",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "E4",
     "source": "OpenTripMap",
     "sourceId": "N2088919732",
@@ -5816,7 +5816,7 @@
   {
     "id": "OTM_VN_48_N8880291417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dam Across the Lake",
     "source": "OpenTripMap",
     "sourceId": "N8880291417",
@@ -5835,7 +5835,7 @@
   {
     "id": "OTM_VN_48_N4259716789",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cam Kim Island",
     "source": "OpenTripMap",
     "sourceId": "N4259716789",
@@ -5854,7 +5854,7 @@
   {
     "id": "OTM_VN_48_N6073028285",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Rice Paper & Noodle Making",
     "source": "OpenTripMap",
     "sourceId": "N6073028285",
@@ -5873,8 +5873,8 @@
   {
     "id": "OTM_VN_48_N4683196289",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Làng mộc Kim Bồng",
+    "city": "Da Nang",
+    "name": "Lang moc Kim Bong",
     "source": "OpenTripMap",
     "sourceId": "N4683196289",
     "sourceUrl": "https://opentripmap.com/en/card/N4683196289",
@@ -5892,7 +5892,7 @@
   {
     "id": "OTM_VN_48_N7109127690",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Old Town",
     "source": "OpenTripMap",
     "sourceId": "N7109127690",
@@ -5911,7 +5911,7 @@
   {
     "id": "OTM_VN_48_N4588606789",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Central Market",
     "source": "OpenTripMap",
     "sourceId": "N4588606789",
@@ -5930,7 +5930,7 @@
   {
     "id": "OTM_VN_48_N7004580455",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004580455",
@@ -5949,7 +5949,7 @@
   {
     "id": "OTM_VN_48_N5918784289",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Lantern workshop",
     "source": "OpenTripMap",
     "sourceId": "N5918784289",
@@ -5968,7 +5968,7 @@
   {
     "id": "OTM_VN_48_N5768007753",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Welcome To Hoi An Landscape",
     "source": "OpenTripMap",
     "sourceId": "N5768007753",
@@ -5987,7 +5987,7 @@
   {
     "id": "OTM_VN_48_N7004589286",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cycling route1",
     "source": "OpenTripMap",
     "sourceId": "N7004589286",
@@ -6006,7 +6006,7 @@
   {
     "id": "OTM_VN_48_N6296990486",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tin Basket Boat Tour",
     "source": "OpenTripMap",
     "sourceId": "N6296990486",
@@ -6025,7 +6025,7 @@
   {
     "id": "OTM_VN_48_N4522637889",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dua Bay Mau Coconut Island Boat Tour",
     "source": "OpenTripMap",
     "sourceId": "N4522637889",
@@ -6044,7 +6044,7 @@
   {
     "id": "OTM_VN_48_N4228474195",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Coconut boat tour",
     "source": "OpenTripMap",
     "sourceId": "N4228474195",
@@ -6063,7 +6063,7 @@
   {
     "id": "OTM_VN_48_N7004581893",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "12 cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004581893",
@@ -6082,8 +6082,8 @@
   {
     "id": "OTM_VN_48_N4322936691",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Làng Bích Hoạ",
+    "city": "Da Nang",
+    "name": "Lang Bich Hoa",
     "source": "OpenTripMap",
     "sourceId": "N4322936691",
     "sourceUrl": "https://opentripmap.com/en/card/N4322936691",
@@ -6101,7 +6101,7 @@
   {
     "id": "OTM_VN_48_N7012563087",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "2 back scooter",
     "source": "OpenTripMap",
     "sourceId": "N7012563087",
@@ -6120,7 +6120,7 @@
   {
     "id": "OTM_VN_48_N7004580458",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "8 cycling route 1",
     "source": "OpenTripMap",
     "sourceId": "N7004580458",
@@ -6139,7 +6139,7 @@
   {
     "id": "OTM_VN_48_N5397722195",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "ASIA-VIETNAM PMU",
     "source": "OpenTripMap",
     "sourceId": "N5397722195",
@@ -6158,7 +6158,7 @@
   {
     "id": "OTM_VN_48_W627379348",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "B5",
     "source": "OpenTripMap",
     "sourceId": "W627379348",
@@ -6177,7 +6177,7 @@
   {
     "id": "OTM_VN_48_N2088919721",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "B6",
     "source": "OpenTripMap",
     "sourceId": "N2088919721",
@@ -6196,7 +6196,7 @@
   {
     "id": "OTM_VN_48_N6543121863",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Bao Tang My Son Museum",
     "source": "OpenTripMap",
     "sourceId": "N6543121863",
@@ -6215,7 +6215,7 @@
   {
     "id": "OTM_VN_48_W627379326",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "My Son Museum",
     "source": "OpenTripMap",
     "sourceId": "W627379326",
@@ -6234,7 +6234,7 @@
   {
     "id": "OTM_VN_48_W694831926",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dragon Bridge",
     "source": "OpenTripMap",
     "sourceId": "W694831926",
@@ -6253,7 +6253,7 @@
   {
     "id": "OTM_VN_48_N8260988017",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Marble Mountain (Ngu Hanh Son)",
     "source": "OpenTripMap",
     "sourceId": "N8260988017",
@@ -6272,7 +6272,7 @@
   {
     "id": "OTM_VN_48_N5273998822",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tien Son Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5273998822",
@@ -6291,7 +6291,7 @@
   {
     "id": "OTM_VN_48_N5273998823",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "New River Crossing Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5273998823",
@@ -6310,7 +6310,7 @@
   {
     "id": "OTM_VN_48_N5276547123",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Old River Crossing Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5276547123",
@@ -6329,7 +6329,7 @@
   {
     "id": "OTM_VN_48_N1538331409",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Lady Buddha",
     "source": "OpenTripMap",
     "sourceId": "N1538331409",
@@ -6348,7 +6348,7 @@
   {
     "id": "OTM_VN_48_N1623183649",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Son Tra Mountain;army base",
     "source": "OpenTripMap",
     "sourceId": "N1623183649",
@@ -6367,7 +6367,7 @@
   {
     "id": "OTM_VN_48_N5406339122",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Danang Train Station",
     "source": "OpenTripMap",
     "sourceId": "N5406339122",
@@ -6386,7 +6386,7 @@
   {
     "id": "OTM_VN_48_N5273998821",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Han River Swinging Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5273998821",
@@ -6405,7 +6405,7 @@
   {
     "id": "OTM_VN_48_N7276380289",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Han Bridge",
     "source": "OpenTripMap",
     "sourceId": "N7276380289",
@@ -6424,7 +6424,7 @@
   {
     "id": "OTM_VN_48_R8552348",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Marble Mountains",
     "source": "OpenTripMap",
     "sourceId": "R8552348",
@@ -6443,7 +6443,7 @@
   {
     "id": "OTM_VN_48_N4423177890",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "hai van hill",
     "source": "OpenTripMap",
     "sourceId": "N4423177890",
@@ -6462,7 +6462,7 @@
   {
     "id": "OTM_VN_48_N4944327526",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Linh Ung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4944327526",
@@ -6481,7 +6481,7 @@
   {
     "id": "OTM_VN_48_N4417049692",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hai Van Pass",
     "source": "OpenTripMap",
     "sourceId": "N4417049692",
@@ -6500,7 +6500,7 @@
   {
     "id": "OTM_VN_48_W302872188",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Museum of Cham Sculpture",
     "source": "OpenTripMap",
     "sourceId": "W302872188",
@@ -6519,7 +6519,7 @@
   {
     "id": "OTM_VN_48_Q74723",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Roman Catholic Diocese of Da Nang",
     "source": "OpenTripMap",
     "sourceId": "Q74723",
@@ -6538,7 +6538,7 @@
   {
     "id": "OTM_VN_48_Q18164670",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Zone 5 Military Museum",
     "source": "OpenTripMap",
     "sourceId": "Q18164670",
@@ -6557,8 +6557,8 @@
   {
     "id": "OTM_VN_48_Q7798648",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Thuận Phước Bridge",
+    "city": "Da Nang",
+    "name": "Thuan Phuoc Bridge",
     "source": "OpenTripMap",
     "sourceId": "Q7798648",
     "sourceUrl": "https://opentripmap.com/en/card/Q7798648",
@@ -6576,7 +6576,7 @@
   {
     "id": "OTM_VN_48_W118609193",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dien Hai Citadel",
     "source": "OpenTripMap",
     "sourceId": "W118609193",
@@ -6595,8 +6595,8 @@
   {
     "id": "OTM_VN_48_W404717623",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nghĩa trang Công giáo Hòa Sơn",
+    "city": "Da Nang",
+    "name": "Nghia trang Cong giao Hoa Son",
     "source": "OpenTripMap",
     "sourceId": "W404717623",
     "sourceUrl": "https://opentripmap.com/en/card/W404717623",
@@ -6614,8 +6614,8 @@
   {
     "id": "OTM_VN_48_W599975307",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nghĩa trang Thành Phố Đà Nẵng",
+    "city": "Da Nang",
+    "name": "Nghia trang Thanh Pho Da Nang",
     "source": "OpenTripMap",
     "sourceId": "W599975307",
     "sourceUrl": "https://opentripmap.com/en/card/W599975307",
@@ -6633,7 +6633,7 @@
   {
     "id": "OTM_VN_48_N8625661017",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Misty Mountains",
     "source": "OpenTripMap",
     "sourceId": "N8625661017",
@@ -6652,7 +6652,7 @@
   {
     "id": "OTM_VN_48_N8344961818",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Amazing Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8344961818",
@@ -6671,7 +6671,7 @@
   {
     "id": "OTM_VN_48_N8345051017",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Amazing Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8345051017",
@@ -6690,7 +6690,7 @@
   {
     "id": "OTM_VN_48_N8680939217",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Closed War Bunker",
     "source": "OpenTripMap",
     "sourceId": "N8680939217",
@@ -6709,8 +6709,8 @@
   {
     "id": "OTM_VN_48_N4294167889",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "nhà thờ Tùng Sơn",
+    "city": "Da Nang",
+    "name": "Tung Son Church",
     "source": "OpenTripMap",
     "sourceId": "N4294167889",
     "sourceUrl": "https://opentripmap.com/en/card/N4294167889",
@@ -6728,7 +6728,7 @@
   {
     "id": "OTM_VN_48_N8715425518",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8715425518",
@@ -6747,7 +6747,7 @@
   {
     "id": "OTM_VN_48_N8715429217",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Amazing Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8715429217",
@@ -6766,7 +6766,7 @@
   {
     "id": "OTM_VN_48_N8385783219",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of Son Tra and Da Nang Bay",
     "source": "OpenTripMap",
     "sourceId": "N8385783219",
@@ -6785,7 +6785,7 @@
   {
     "id": "OTM_VN_48_N6941451388",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Graveyard with Great Views",
     "source": "OpenTripMap",
     "sourceId": "N6941451388",
@@ -6804,8 +6804,8 @@
   {
     "id": "OTM_VN_48_N4294135790",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "nhà thờ Phú Thượng",
+    "city": "Da Nang",
+    "name": "Phu Thuong Church",
     "source": "OpenTripMap",
     "sourceId": "N4294135790",
     "sourceUrl": "https://opentripmap.com/en/card/N4294135790",
@@ -6823,8 +6823,8 @@
   {
     "id": "OTM_VN_48_N4294139091",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "nhà thờ An Ngãi Tây",
+    "city": "Da Nang",
+    "name": "An Ngai Tay Church",
     "source": "OpenTripMap",
     "sourceId": "N4294139091",
     "sourceUrl": "https://opentripmap.com/en/card/N4294139091",
@@ -6842,7 +6842,7 @@
   {
     "id": "OTM_VN_48_N8841058418",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View Looking Towards Hoa Trung",
     "source": "OpenTripMap",
     "sourceId": "N8841058418",
@@ -6861,7 +6861,7 @@
   {
     "id": "OTM_VN_48_N8757278219",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Valley View",
     "source": "OpenTripMap",
     "sourceId": "N8757278219",
@@ -6880,7 +6880,7 @@
   {
     "id": "OTM_VN_48_N8740267117",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Mountain Stream and Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N8740267117",
@@ -6899,7 +6899,7 @@
   {
     "id": "OTM_VN_48_N8848902317",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Panorama of Hoa Phat, Ba Na Hills, Hai Van and Da Nang Bay",
     "source": "OpenTripMap",
     "sourceId": "N8848902317",
@@ -6918,7 +6918,7 @@
   {
     "id": "OTM_VN_48_N8841060117",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Views of Son Tra and Da Nang Graveyard",
     "source": "OpenTripMap",
     "sourceId": "N8841060117",
@@ -6937,8 +6937,8 @@
   {
     "id": "OTM_VN_48_N4294143690",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "đèo Đại La - xã Hòa Sơn",
+    "city": "Da Nang",
+    "name": "deo Dai La - xa Hoa Son",
     "source": "OpenTripMap",
     "sourceId": "N4294143690",
     "sourceUrl": "https://opentripmap.com/en/card/N4294143690",
@@ -6956,7 +6956,7 @@
   {
     "id": "OTM_VN_48_N8018411385",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Da Nang",
     "source": "OpenTripMap",
     "sourceId": "N8018411385",
@@ -6975,7 +6975,7 @@
   {
     "id": "OTM_VN_48_N8018411485",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Da Nang",
     "source": "OpenTripMap",
     "sourceId": "N8018411485",
@@ -6994,7 +6994,7 @@
   {
     "id": "OTM_VN_48_N8670521333",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Valley and Quarry Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8670521333",
@@ -7013,7 +7013,7 @@
   {
     "id": "OTM_VN_48_N7656839986",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7656839986",
@@ -7032,7 +7032,7 @@
   {
     "id": "OTM_VN_48_N8483041852",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Quarry and Son Tra",
     "source": "OpenTripMap",
     "sourceId": "N8483041852",
@@ -7051,8 +7051,8 @@
   {
     "id": "OTM_VN_48_N1723947785",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nghĩa trang Hòa Khánh",
+    "city": "Da Nang",
+    "name": "Nghia trang Hoa Khanh",
     "source": "OpenTripMap",
     "sourceId": "N1723947785",
     "sourceUrl": "https://opentripmap.com/en/card/N1723947785",
@@ -7070,7 +7070,7 @@
   {
     "id": "OTM_VN_48_N8348252917",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Da Nang Bay and Son Tra",
     "source": "OpenTripMap",
     "sourceId": "N8348252917",
@@ -7089,7 +7089,7 @@
   {
     "id": "OTM_VN_48_N8348252918",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Hai Van Mountains and Son Tra",
     "source": "OpenTripMap",
     "sourceId": "N8348252918",
@@ -7108,7 +7108,7 @@
   {
     "id": "OTM_VN_48_N4278085690",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Bridge",
     "source": "OpenTripMap",
     "sourceId": "N4278085690",
@@ -7127,7 +7127,7 @@
   {
     "id": "OTM_VN_48_N5319399622",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Giant Lady Buddha",
     "source": "OpenTripMap",
     "sourceId": "N5319399622",
@@ -7146,8 +7146,8 @@
   {
     "id": "OTM_VN_48_W372298770",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nghĩa Trũng Hòa Vang",
+    "city": "Da Nang",
+    "name": "Nghia Trung Hoa Vang",
     "source": "OpenTripMap",
     "sourceId": "W372298770",
     "sourceUrl": "https://opentripmap.com/en/card/W372298770",
@@ -7165,7 +7165,7 @@
   {
     "id": "OTM_VN_48_N8260978117",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Son Tra and Asia Park",
     "source": "OpenTripMap",
     "sourceId": "N8260978117",
@@ -7184,8 +7184,8 @@
   {
     "id": "OTM_VN_48_N6528451001",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Cây đa Đò Xu",
+    "city": "Da Nang",
+    "name": "Cay da Do Xu",
     "source": "OpenTripMap",
     "sourceId": "N6528451001",
     "sourceUrl": "https://opentripmap.com/en/card/N6528451001",
@@ -7203,7 +7203,7 @@
   {
     "id": "OTM_VN_48_N4867581022",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Asean park",
     "source": "OpenTripMap",
     "sourceId": "N4867581022",
@@ -7222,7 +7222,7 @@
   {
     "id": "OTM_VN_48_N6369465691",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Nai Nam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6369465691",
@@ -7241,7 +7241,7 @@
   {
     "id": "OTM_VN_48_N5647717224",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Buddha Tower",
     "source": "OpenTripMap",
     "sourceId": "N5647717224",
@@ -7260,7 +7260,7 @@
   {
     "id": "OTM_VN_48_N345547140",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Marble Mountain",
     "source": "OpenTripMap",
     "sourceId": "N345547140",
@@ -7279,7 +7279,7 @@
   {
     "id": "OTM_VN_48_N2093848434",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Linh Nham Cave",
     "source": "OpenTripMap",
     "sourceId": "N2093848434",
@@ -7298,7 +7298,7 @@
   {
     "id": "OTM_VN_48_N5922491536",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Buddha",
     "source": "OpenTripMap",
     "sourceId": "N5922491536",
@@ -7317,7 +7317,7 @@
   {
     "id": "OTM_VN_48_W627383449",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Xa Loi Temple",
     "source": "OpenTripMap",
     "sourceId": "W627383449",
@@ -7336,7 +7336,7 @@
   {
     "id": "OTM_VN_48_N6908318585",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Elevator 15.000d oneway",
     "source": "OpenTripMap",
     "sourceId": "N6908318585",
@@ -7355,7 +7355,7 @@
   {
     "id": "OTM_VN_48_N6053932385",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Xa Loi Tower",
     "source": "OpenTripMap",
     "sourceId": "N6053932385",
@@ -7374,7 +7374,7 @@
   {
     "id": "OTM_VN_48_N4706189292",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Temple 2505",
     "source": "OpenTripMap",
     "sourceId": "N4706189292",
@@ -7393,7 +7393,7 @@
   {
     "id": "OTM_VN_48_N7068514188",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ba Da pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7068514188",
@@ -7412,8 +7412,8 @@
   {
     "id": "OTM_VN_48_N5201999954",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "chùa báo ân",
+    "city": "Da Nang",
+    "name": "bao an Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5201999954",
     "sourceUrl": "https://opentripmap.com/en/card/N5201999954",
@@ -7431,8 +7431,8 @@
   {
     "id": "OTM_VN_48_N4730360591",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "TRƯƠNG Dan",
+    "city": "Da Nang",
+    "name": "TRUONG Dan",
     "source": "OpenTripMap",
     "sourceId": "N4730360591",
     "sourceUrl": "https://opentripmap.com/en/card/N4730360591",
@@ -7450,8 +7450,8 @@
   {
     "id": "OTM_VN_48_W118672773",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Tượng đài 2 Tháng 9",
+    "city": "Da Nang",
+    "name": "Tuong dai 2 Thang 9",
     "source": "OpenTripMap",
     "sourceId": "W118672773",
     "sourceUrl": "https://opentripmap.com/en/card/W118672773",
@@ -7469,7 +7469,7 @@
   {
     "id": "OTM_VN_48_N6369465978",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Vietnamese Mother Statue",
     "source": "OpenTripMap",
     "sourceId": "N6369465978",
@@ -7488,7 +7488,7 @@
   {
     "id": "OTM_VN_48_N3760271537",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "An Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3760271537",
@@ -7507,7 +7507,7 @@
   {
     "id": "OTM_VN_48_N4474515205",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Protestantic Church",
     "source": "OpenTripMap",
     "sourceId": "N4474515205",
@@ -7526,7 +7526,7 @@
   {
     "id": "OTM_VN_48_N5272117924",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dragon Bridge West Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5272117924",
@@ -7545,7 +7545,7 @@
   {
     "id": "OTM_VN_48_N5072875821",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Love Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5072875821",
@@ -7564,7 +7564,7 @@
   {
     "id": "OTM_VN_48_N5273998830",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Day & Night Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5273998830",
@@ -7583,7 +7583,7 @@
   {
     "id": "OTM_VN_48_N5272119321",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dragon Bridge East Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5272119321",
@@ -7602,7 +7602,7 @@
   {
     "id": "OTM_VN_48_N5273999622",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Fishing Boats",
     "source": "OpenTripMap",
     "sourceId": "N5273999622",
@@ -7621,7 +7621,7 @@
   {
     "id": "OTM_VN_48_N6679908458",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Son Tra Night Market",
     "source": "OpenTripMap",
     "sourceId": "N6679908458",
@@ -7640,7 +7640,7 @@
   {
     "id": "OTM_VN_48_N8170053817",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Side Entrance to 29th of March Park",
     "source": "OpenTripMap",
     "sourceId": "N8170053817",
@@ -7659,7 +7659,7 @@
   {
     "id": "OTM_VN_48_N5277195125",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Old Steam Locomotive Train",
     "source": "OpenTripMap",
     "sourceId": "N5277195125",
@@ -7678,8 +7678,8 @@
   {
     "id": "OTM_VN_48_N4306102392",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "신투어",
+    "city": "Da Nang",
+    "name": "Sintu-eo",
     "source": "OpenTripMap",
     "sourceId": "N4306102392",
     "sourceUrl": "https://opentripmap.com/en/card/N4306102392",
@@ -7691,14 +7691,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Da Nang",
-    "nameEn": "신투어",
-    "intro": "신투어 is listed as a point of interest on OpenTripMap."
+    "nameEn": "Sintu-eo",
+    "intro": "Sintu-eo is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_48_N4782540521",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Trung Hung Buu Tôa",
+    "city": "Da Nang",
+    "name": "Trung Hung Buu Toa",
     "source": "OpenTripMap",
     "sourceId": "N4782540521",
     "sourceUrl": "https://opentripmap.com/en/card/N4782540521",
@@ -7716,7 +7716,7 @@
   {
     "id": "OTM_VN_48_N5272091026",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Indoor Market",
     "source": "OpenTripMap",
     "sourceId": "N5272091026",
@@ -7735,8 +7735,8 @@
   {
     "id": "OTM_VN_48_N5421670780",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa An Phước",
+    "city": "Da Nang",
+    "name": "An Phuoc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5421670780",
     "sourceUrl": "https://opentripmap.com/en/card/N5421670780",
@@ -7754,7 +7754,7 @@
   {
     "id": "OTM_VN_48_N5272119221",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dragon Carp Fountain Statue",
     "source": "OpenTripMap",
     "sourceId": "N5272119221",
@@ -7773,7 +7773,7 @@
   {
     "id": "OTM_VN_48_N7027625985",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Love Bridge",
     "source": "OpenTripMap",
     "sourceId": "N7027625985",
@@ -7792,7 +7792,7 @@
   {
     "id": "OTM_VN_48_N5273999821",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Day Market",
     "source": "OpenTripMap",
     "sourceId": "N5273999821",
@@ -7811,7 +7811,7 @@
   {
     "id": "OTM_VN_48_N5272117925",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Fishing Boats",
     "source": "OpenTripMap",
     "sourceId": "N5272117925",
@@ -7830,7 +7830,7 @@
   {
     "id": "OTM_VN_48_N5273999125",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5273999125",
@@ -7849,7 +7849,7 @@
   {
     "id": "OTM_VN_48_N5273999621",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Giant Egg Plants",
     "source": "OpenTripMap",
     "sourceId": "N5273999621",
@@ -7868,7 +7868,7 @@
   {
     "id": "OTM_VN_48_N5273999521",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Giant Egg Plants",
     "source": "OpenTripMap",
     "sourceId": "N5273999521",
@@ -7887,7 +7887,7 @@
   {
     "id": "OTM_VN_48_N5273999122",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Gherkin Tower",
     "source": "OpenTripMap",
     "sourceId": "N5273999122",
@@ -7906,7 +7906,7 @@
   {
     "id": "OTM_VN_48_N5273998826",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "River Cruise Boats",
     "source": "OpenTripMap",
     "sourceId": "N5273998826",
@@ -7925,7 +7925,7 @@
   {
     "id": "OTM_VN_48_N5272119721",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Chu Dai Bi Statue",
     "source": "OpenTripMap",
     "sourceId": "N5272119721",
@@ -7944,8 +7944,8 @@
   {
     "id": "OTM_VN_48_N4470114692",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà ông bà nội Nhím- Sóc",
+    "city": "Da Nang",
+    "name": "Nha ong ba noi Nhim- Soc",
     "source": "OpenTripMap",
     "sourceId": "N4470114692",
     "sourceUrl": "https://opentripmap.com/en/card/N4470114692",
@@ -7963,7 +7963,7 @@
   {
     "id": "OTM_VN_48_N8382814417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of Da Nang Bay",
     "source": "OpenTripMap",
     "sourceId": "N8382814417",
@@ -7982,8 +7982,8 @@
   {
     "id": "OTM_VN_48_N5383428522",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Khu Du Lịch Sinh Thái Suối Lương",
+    "city": "Da Nang",
+    "name": "Khu Du Lich Sinh Thai Suoi Luong",
     "source": "OpenTripMap",
     "sourceId": "N5383428522",
     "sourceUrl": "https://opentripmap.com/en/card/N5383428522",
@@ -8001,7 +8001,7 @@
   {
     "id": "OTM_VN_48_N8686502617",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of Da Nang Bay and Son Tra",
     "source": "OpenTripMap",
     "sourceId": "N8686502617",
@@ -8020,7 +8020,7 @@
   {
     "id": "OTM_VN_48_N7505801985",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7505801985",
@@ -8039,7 +8039,7 @@
   {
     "id": "OTM_VN_48_N5273999121",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cau Thuan Phuoc Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5273999121",
@@ -8058,8 +8058,8 @@
   {
     "id": "OTM_VN_48_N4301384195",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà hàng sinh thái Chân Trời Góc Bể",
+    "city": "Da Nang",
+    "name": "Nha hang sinh thai Chan Troi Goc Be",
     "source": "OpenTripMap",
     "sourceId": "N4301384195",
     "sourceUrl": "https://opentripmap.com/en/card/N4301384195",
@@ -8077,7 +8077,7 @@
   {
     "id": "OTM_VN_48_N6512888885",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Y Pha Nho cemetery - French-Spanish fallen soldiers",
     "source": "OpenTripMap",
     "sourceId": "N6512888885",
@@ -8096,7 +8096,7 @@
   {
     "id": "OTM_VN_48_N8300346317",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Guard Entrance to Son Tra- No Automatic Bikes",
     "source": "OpenTripMap",
     "sourceId": "N8300346317",
@@ -8115,7 +8115,7 @@
   {
     "id": "OTM_VN_48_N5281441021",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "3D Art in Paradise DaNang",
     "source": "OpenTripMap",
     "sourceId": "N5281441021",
@@ -8134,7 +8134,7 @@
   {
     "id": "OTM_VN_48_N5281439724",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Old Water Tower",
     "source": "OpenTripMap",
     "sourceId": "N5281439724",
@@ -8153,7 +8153,7 @@
   {
     "id": "OTM_VN_48_N7142248286",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Green Lake",
     "source": "OpenTripMap",
     "sourceId": "N7142248286",
@@ -8172,7 +8172,7 @@
   {
     "id": "OTM_VN_48_N6124331691",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Deserted Road full of Monkeys",
     "source": "OpenTripMap",
     "sourceId": "N6124331691",
@@ -8191,7 +8191,7 @@
   {
     "id": "OTM_VN_48_N6290544486",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Da Nang view",
     "source": "OpenTripMap",
     "sourceId": "N6290544486",
@@ -8210,7 +8210,7 @@
   {
     "id": "OTM_VN_48_N1538334281",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ban Co Peak",
     "source": "OpenTripMap",
     "sourceId": "N1538334281",
@@ -8229,7 +8229,7 @@
   {
     "id": "OTM_VN_48_N8041992686",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Sunken Ship",
     "source": "OpenTripMap",
     "sourceId": "N8041992686",
@@ -8248,7 +8248,7 @@
   {
     "id": "OTM_VN_48_N8041992785",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of the Bay and Sunken Ship",
     "source": "OpenTripMap",
     "sourceId": "N8041992785",
@@ -8267,7 +8267,7 @@
   {
     "id": "OTM_VN_48_N5611194222",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View on Danang",
     "source": "OpenTripMap",
     "sourceId": "N5611194222",
@@ -8286,7 +8286,7 @@
   {
     "id": "OTM_VN_48_N8009821885",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N8009821885",
@@ -8305,7 +8305,7 @@
   {
     "id": "OTM_VN_48_N8032215985",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Bay and Hai Van Mountains",
     "source": "OpenTripMap",
     "sourceId": "N8032215985",
@@ -8324,7 +8324,7 @@
   {
     "id": "OTM_VN_48_N8032205986",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Headland and View of Hai Van Mountains",
     "source": "OpenTripMap",
     "sourceId": "N8032205986",
@@ -8343,7 +8343,7 @@
   {
     "id": "OTM_VN_48_N8713712417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N8713712417",
@@ -8362,7 +8362,7 @@
   {
     "id": "OTM_VN_48_W508243732",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Bunker",
     "source": "OpenTripMap",
     "sourceId": "W508243732",
@@ -8381,7 +8381,7 @@
   {
     "id": "OTM_VN_48_N4828410623",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Van Hoi Pass - most beautiful in Vietnam",
     "source": "OpenTripMap",
     "sourceId": "N4828410623",
@@ -8400,7 +8400,7 @@
   {
     "id": "OTM_VN_48_N8357325517",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dirt Track Meets Road Here",
     "source": "OpenTripMap",
     "sourceId": "N8357325517",
@@ -8419,7 +8419,7 @@
   {
     "id": "OTM_VN_48_N8357325617",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Junction Going to Northeast and East of Hai Van",
     "source": "OpenTripMap",
     "sourceId": "N8357325617",
@@ -8438,7 +8438,7 @@
   {
     "id": "OTM_VN_48_W217463413",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Son Tra",
     "source": "OpenTripMap",
     "sourceId": "W217463413",
@@ -8457,7 +8457,7 @@
   {
     "id": "OTM_VN_48_N4222784590",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Saturday Option",
     "source": "OpenTripMap",
     "sourceId": "N4222784590",
@@ -8476,7 +8476,7 @@
   {
     "id": "OTM_VN_48_N8748386520",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Series of Waterfalls",
     "source": "OpenTripMap",
     "sourceId": "N8748386520",
@@ -8495,8 +8495,8 @@
   {
     "id": "OTM_VN_48_W295178327",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà hát Trưng Vương",
+    "city": "Da Nang",
+    "name": "Nha hat Trung Vuong",
     "source": "OpenTripMap",
     "sourceId": "W295178327",
     "sourceUrl": "https://opentripmap.com/en/card/W295178327",
@@ -8514,7 +8514,7 @@
   {
     "id": "OTM_VN_48_N6520986632",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Starlight",
     "source": "OpenTripMap",
     "sourceId": "N6520986632",
@@ -8533,8 +8533,8 @@
   {
     "id": "OTM_VN_48_N2148666607",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "CGV Vĩnh Trung Đà Nẵng",
+    "city": "Da Nang",
+    "name": "CGV Vinh Trung Da Nang",
     "source": "OpenTripMap",
     "sourceId": "N2148666607",
     "sourceUrl": "https://opentripmap.com/en/card/N2148666607",
@@ -8552,7 +8552,7 @@
   {
     "id": "OTM_VN_48_N5542427121",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "CGV",
     "source": "OpenTripMap",
     "sourceId": "N5542427121",
@@ -8571,8 +8571,8 @@
   {
     "id": "OTM_VN_48_N6513792708",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đình Phục Đán",
+    "city": "Da Nang",
+    "name": "Phuc Dan Communal House",
     "source": "OpenTripMap",
     "sourceId": "N6513792708",
     "sourceUrl": "https://opentripmap.com/en/card/N6513792708",
@@ -8590,7 +8590,7 @@
   {
     "id": "OTM_VN_48_N8616526724",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Perform Mountain pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8616526724",
@@ -8609,8 +8609,8 @@
   {
     "id": "OTM_VN_48_N4280016689",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Giác Hoàng Viên",
+    "city": "Da Nang",
+    "name": "Giac Hoang Vien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4280016689",
     "sourceUrl": "https://opentripmap.com/en/card/N4280016689",
@@ -8628,7 +8628,7 @@
   {
     "id": "OTM_VN_48_N4706198391",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Small temple built 2002",
     "source": "OpenTripMap",
     "sourceId": "N4706198391",
@@ -8647,7 +8647,7 @@
   {
     "id": "OTM_VN_48_N4706189592",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Temple ok",
     "source": "OpenTripMap",
     "sourceId": "N4706189592",
@@ -8666,7 +8666,7 @@
   {
     "id": "OTM_VN_48_N7521814285",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ba Da Pagoda (Chua Ba Da)",
     "source": "OpenTripMap",
     "sourceId": "N7521814285",
@@ -8685,8 +8685,8 @@
   {
     "id": "OTM_VN_48_N5432701004",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà thờ Hoà Cường",
+    "city": "Da Nang",
+    "name": "Hoa Cuong Church",
     "source": "OpenTripMap",
     "sourceId": "N5432701004",
     "sourceUrl": "https://opentripmap.com/en/card/N5432701004",
@@ -8704,8 +8704,8 @@
   {
     "id": "OTM_VN_48_N3760272162",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Tam Bảo",
+    "city": "Da Nang",
+    "name": "Tam Bao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3760272162",
     "sourceUrl": "https://opentripmap.com/en/card/N3760272162",
@@ -8723,7 +8723,7 @@
   {
     "id": "OTM_VN_48_N6341129020",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Da Nang Cathedral",
     "source": "OpenTripMap",
     "sourceId": "N6341129020",
@@ -8742,8 +8742,8 @@
   {
     "id": "OTM_VN_48_N5216168822",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Thánh thất Cao Đài",
+    "city": "Da Nang",
+    "name": "Thanh that Cao Dai",
     "source": "OpenTripMap",
     "sourceId": "N5216168822",
     "sourceUrl": "https://opentripmap.com/en/card/N5216168822",
@@ -8761,7 +8761,7 @@
   {
     "id": "OTM_VN_48_N6332518185",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "An Hai Church",
     "source": "OpenTripMap",
     "sourceId": "N6332518185",
@@ -8780,8 +8780,8 @@
   {
     "id": "OTM_VN_48_N6679469026",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà thờ Tin Lành An Hải",
+    "city": "Da Nang",
+    "name": "Tin Lanh An Hai Church",
     "source": "OpenTripMap",
     "sourceId": "N6679469026",
     "sourceUrl": "https://opentripmap.com/en/card/N6679469026",
@@ -8799,8 +8799,8 @@
   {
     "id": "OTM_VN_48_W694479625",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Thời Đại Số",
+    "city": "Da Nang",
+    "name": "Thoi Dai So",
     "source": "OpenTripMap",
     "sourceId": "W694479625",
     "sourceUrl": "https://opentripmap.com/en/card/W694479625",
@@ -8818,8 +8818,8 @@
   {
     "id": "OTM_VN_48_N3760304059",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà thờ Tam Tòa",
+    "city": "Da Nang",
+    "name": "Tam Toa Church",
     "source": "OpenTripMap",
     "sourceId": "N3760304059",
     "sourceUrl": "https://opentripmap.com/en/card/N3760304059",
@@ -8837,7 +8837,7 @@
   {
     "id": "OTM_VN_48_N6099308590",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Buddhist Temple",
     "source": "OpenTripMap",
     "sourceId": "N6099308590",
@@ -8856,8 +8856,8 @@
   {
     "id": "OTM_VN_48_W694479626",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Quán Chay Phở 30",
+    "city": "Da Nang",
+    "name": "Quan Chay Pho 30",
     "source": "OpenTripMap",
     "sourceId": "W694479626",
     "sourceUrl": "https://opentripmap.com/en/card/W694479626",
@@ -8877,7 +8877,7 @@
   {
     "id": "OTM_VN_48_N4782520523",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tan Ninh",
     "source": "OpenTripMap",
     "sourceId": "N4782520523",
@@ -8896,8 +8896,8 @@
   {
     "id": "OTM_VN_48_N4294143691",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "nhà thờ An Thượng",
+    "city": "Da Nang",
+    "name": "An Thuong Church",
     "source": "OpenTripMap",
     "sourceId": "N4294143691",
     "sourceUrl": "https://opentripmap.com/en/card/N4294143691",
@@ -8915,7 +8915,7 @@
   {
     "id": "OTM_VN_48_N7596600285",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Nam Thanh Pagoda (Chua Nam Thanh)",
     "source": "OpenTripMap",
     "sourceId": "N7596600285",
@@ -8934,8 +8934,8 @@
   {
     "id": "OTM_VN_48_W372311082",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Bồ Đề",
+    "city": "Da Nang",
+    "name": "Bo De Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W372311082",
     "sourceUrl": "https://opentripmap.com/en/card/W372311082",
@@ -8953,7 +8953,7 @@
   {
     "id": "OTM_VN_48_N2092582382",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Linh Ung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2092582382",
@@ -8972,8 +8972,8 @@
   {
     "id": "OTM_VN_48_N3760247201",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "chùa Vu Lan",
+    "city": "Da Nang",
+    "name": "Vu Lan Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3760247201",
     "sourceUrl": "https://opentripmap.com/en/card/N3760247201",
@@ -8991,8 +8991,8 @@
   {
     "id": "OTM_VN_48_N3760247202",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "chùa Sư Nữ",
+    "city": "Da Nang",
+    "name": "Su Nu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N3760247202",
     "sourceUrl": "https://opentripmap.com/en/card/N3760247202",
@@ -9010,8 +9010,8 @@
   {
     "id": "OTM_VN_48_W302944359",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Trung Lương",
+    "city": "Da Nang",
+    "name": "Trung Luong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W302944359",
     "sourceUrl": "https://opentripmap.com/en/card/W302944359",
@@ -9029,7 +9029,7 @@
   {
     "id": "OTM_VN_48_W695008783",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Shrine to the Banyan Tree of Do Xu",
     "source": "OpenTripMap",
     "sourceId": "W695008783",
@@ -9048,7 +9048,7 @@
   {
     "id": "OTM_VN_48_W627383451",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tam Thai Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W627383451",
@@ -9067,8 +9067,8 @@
   {
     "id": "OTM_VN_48_W760601272",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Long Thơ",
+    "city": "Da Nang",
+    "name": "Long Tho Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W760601272",
     "sourceUrl": "https://opentripmap.com/en/card/W760601272",
@@ -9086,7 +9086,7 @@
   {
     "id": "OTM_VN_48_W404714309",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Da Nang Cathedral",
     "source": "OpenTripMap",
     "sourceId": "W404714309",
@@ -9105,7 +9105,7 @@
   {
     "id": "OTM_VN_48_N8687405219",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Views of Son Tra and Da Nang Bay Even Higher Up!",
     "source": "OpenTripMap",
     "sourceId": "N8687405219",
@@ -9124,7 +9124,7 @@
   {
     "id": "OTM_VN_48_N4706197490",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Nha Truyen Thong K20",
     "source": "OpenTripMap",
     "sourceId": "N4706197490",
@@ -9143,7 +9143,7 @@
   {
     "id": "OTM_VN_48_N4706198392",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Mrs Nguyen thi hai house",
     "source": "OpenTripMap",
     "sourceId": "N4706198392",
@@ -9162,7 +9162,7 @@
   {
     "id": "OTM_VN_48_N5952340574",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "335m",
     "source": "OpenTripMap",
     "sourceId": "N5952340574",
@@ -9181,7 +9181,7 @@
   {
     "id": "OTM_VN_48_N5952340407",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "260m",
     "source": "OpenTripMap",
     "sourceId": "N5952340407",
@@ -9200,7 +9200,7 @@
   {
     "id": "OTM_VN_48_N2093848443",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Mountain of Earth",
     "source": "OpenTripMap",
     "sourceId": "N2093848443",
@@ -9219,7 +9219,7 @@
   {
     "id": "OTM_VN_48_N2093848431",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Mountain of Wood",
     "source": "OpenTripMap",
     "sourceId": "N2093848431",
@@ -9238,7 +9238,7 @@
   {
     "id": "OTM_VN_48_N1758586662",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Mountain of Water",
     "source": "OpenTripMap",
     "sourceId": "N1758586662",
@@ -9257,8 +9257,8 @@
   {
     "id": "OTM_VN_48_N5197259714",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bàn Cờ",
+    "city": "Da Nang",
+    "name": "Ban Co",
     "source": "OpenTripMap",
     "sourceId": "N5197259714",
     "sourceUrl": "https://opentripmap.com/en/card/N5197259714",
@@ -9276,7 +9276,7 @@
   {
     "id": "OTM_VN_48_N1758586757",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Huyen Khong Cave",
     "source": "OpenTripMap",
     "sourceId": "N1758586757",
@@ -9295,7 +9295,7 @@
   {
     "id": "OTM_VN_48_N1758586688",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Am Phu Cave",
     "source": "OpenTripMap",
     "sourceId": "N1758586688",
@@ -9314,7 +9314,7 @@
   {
     "id": "OTM_VN_48_N1758586686",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Am Phu Cave",
     "source": "OpenTripMap",
     "sourceId": "N1758586686",
@@ -9333,7 +9333,7 @@
   {
     "id": "OTM_VN_48_N1758586716",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Van Thong Cave",
     "source": "OpenTripMap",
     "sourceId": "N1758586716",
@@ -9352,7 +9352,7 @@
   {
     "id": "OTM_VN_48_N5922491535",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dong Tang Chon",
     "source": "OpenTripMap",
     "sourceId": "N5922491535",
@@ -9371,7 +9371,7 @@
   {
     "id": "OTM_VN_48_N8345051117",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Waterfalls Across the Path",
     "source": "OpenTripMap",
     "sourceId": "N8345051117",
@@ -9390,7 +9390,7 @@
   {
     "id": "OTM_VN_48_N8675474617",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Series of Small Waterfalls",
     "source": "OpenTripMap",
     "sourceId": "N8675474617",
@@ -9409,7 +9409,7 @@
   {
     "id": "OTM_VN_48_W630377259",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tien Sa Beach",
     "source": "OpenTripMap",
     "sourceId": "W630377259",
@@ -9428,8 +9428,8 @@
   {
     "id": "OTM_VN_48_N3076962095",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bảo tàng Quân khu 5",
+    "city": "Da Nang",
+    "name": "Quan khu 5 Museum",
     "source": "OpenTripMap",
     "sourceId": "N3076962095",
     "sourceUrl": "https://opentripmap.com/en/card/N3076962095",
@@ -9447,7 +9447,7 @@
   {
     "id": "OTM_VN_48_N4782520524",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Museum of Da Nang",
     "source": "OpenTripMap",
     "sourceId": "N4782520524",
@@ -9466,7 +9466,7 @@
   {
     "id": "OTM_VN_48_N5817580453",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Art in Paradise Da Nang 3D Museum",
     "source": "OpenTripMap",
     "sourceId": "N5817580453",
@@ -9485,8 +9485,8 @@
   {
     "id": "OTM_VN_48_W303341669",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bảo tàng Hồ Chí Minh",
+    "city": "Da Nang",
+    "name": "Ho Chi Minh Museum",
     "source": "OpenTripMap",
     "sourceId": "W303341669",
     "sourceUrl": "https://opentripmap.com/en/card/W303341669",
@@ -9504,7 +9504,7 @@
   {
     "id": "OTM_VN_48_N7095169367",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Art Gallery",
     "source": "OpenTripMap",
     "sourceId": "N7095169367",
@@ -9523,8 +9523,8 @@
   {
     "id": "OTM_VN_48_N4294056397",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "nhà thờ Phú Hạ",
+    "city": "Da Nang",
+    "name": "Phu Ha Church",
     "source": "OpenTripMap",
     "sourceId": "N4294056397",
     "sourceUrl": "https://opentripmap.com/en/card/N4294056397",
@@ -9542,8 +9542,8 @@
   {
     "id": "OTM_VN_48_N4294119391",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "ngã tư Phú Hạ",
+    "city": "Da Nang",
+    "name": "nga tu Phu Ha",
     "source": "OpenTripMap",
     "sourceId": "N4294119391",
     "sourceUrl": "https://opentripmap.com/en/card/N4294119391",
@@ -9561,8 +9561,8 @@
   {
     "id": "OTM_VN_48_N4294147089",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "khách sạn Xanh - đường Hoàng văn Thái",
+    "city": "Da Nang",
+    "name": "khach san Xanh - duong Hoang van Thai",
     "source": "OpenTripMap",
     "sourceId": "N4294147089",
     "sourceUrl": "https://opentripmap.com/en/card/N4294147089",
@@ -9580,8 +9580,8 @@
   {
     "id": "OTM_VN_48_N4294060393",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "bến xe Đà Nẵng",
+    "city": "Da Nang",
+    "name": "ben xe Da Nang",
     "source": "OpenTripMap",
     "sourceId": "N4294060393",
     "sourceUrl": "https://opentripmap.com/en/card/N4294060393",
@@ -9599,8 +9599,8 @@
   {
     "id": "OTM_VN_48_N4294060394",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "cầu vượt Ngã Ba Huế",
+    "city": "Da Nang",
+    "name": "vuot Nga Ba Hue Bridge",
     "source": "OpenTripMap",
     "sourceId": "N4294060394",
     "sourceUrl": "https://opentripmap.com/en/card/N4294060394",
@@ -9618,8 +9618,8 @@
   {
     "id": "OTM_VN_48_N4674226290",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà cậu Hồng",
+    "city": "Da Nang",
+    "name": "Nha cau Hong",
     "source": "OpenTripMap",
     "sourceId": "N4674226290",
     "sourceUrl": "https://opentripmap.com/en/card/N4674226290",
@@ -9637,8 +9637,8 @@
   {
     "id": "OTM_VN_48_N4294143991",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Tượng Mẹ Nhu",
+    "city": "Da Nang",
+    "name": "Tuong Me Nhu",
     "source": "OpenTripMap",
     "sourceId": "N4294143991",
     "sourceUrl": "https://opentripmap.com/en/card/N4294143991",
@@ -9656,7 +9656,7 @@
   {
     "id": "OTM_VN_48_N4326118127",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "milano cafe 233 nguyen van linh",
     "source": "OpenTripMap",
     "sourceId": "N4326118127",
@@ -9675,8 +9675,8 @@
   {
     "id": "OTM_VN_48_N4297498393",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Ngã tư Quân Đoàn",
+    "city": "Da Nang",
+    "name": "Nga tu Quan Doan",
     "source": "OpenTripMap",
     "sourceId": "N4297498393",
     "sourceUrl": "https://opentripmap.com/en/card/N4297498393",
@@ -9694,7 +9694,7 @@
   {
     "id": "OTM_VN_48_N4717753291",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cat Viet Travel & Media",
     "source": "OpenTripMap",
     "sourceId": "N4717753291",
@@ -9713,8 +9713,8 @@
   {
     "id": "OTM_VN_48_N4294056395",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "công viên 29/3",
+    "city": "Da Nang",
+    "name": "29/3 Park",
     "source": "OpenTripMap",
     "sourceId": "N4294056395",
     "sourceUrl": "https://opentripmap.com/en/card/N4294056395",
@@ -9732,7 +9732,7 @@
   {
     "id": "OTM_VN_48_N5282058922",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Various Statues",
     "source": "OpenTripMap",
     "sourceId": "N5282058922",
@@ -9751,8 +9751,8 @@
   {
     "id": "OTM_VN_48_N4675903989",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "BHXH quận Hải Châu",
+    "city": "Da Nang",
+    "name": "BHXH quan Hai Chau",
     "source": "OpenTripMap",
     "sourceId": "N4675903989",
     "sourceUrl": "https://opentripmap.com/en/card/N4675903989",
@@ -9770,7 +9770,7 @@
   {
     "id": "OTM_VN_48_N4294056396",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "DaNang Fine Arts Museum",
     "source": "OpenTripMap",
     "sourceId": "N4294056396",
@@ -9789,7 +9789,7 @@
   {
     "id": "OTM_VN_48_N4692968491",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cong an My An",
     "source": "OpenTripMap",
     "sourceId": "N4692968491",
@@ -9808,8 +9808,8 @@
   {
     "id": "OTM_VN_48_N4294143994",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "chi nhánh Travel Indochina tại Đà nẵng",
+    "city": "Da Nang",
+    "name": "chi nhanh Travel Indochina tai Da nang",
     "source": "OpenTripMap",
     "sourceId": "N4294143994",
     "sourceUrl": "https://opentripmap.com/en/card/N4294143994",
@@ -9827,7 +9827,7 @@
   {
     "id": "OTM_VN_48_N4326140517",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "obama beach - son tra, danang",
     "source": "OpenTripMap",
     "sourceId": "N4326140517",
@@ -9846,8 +9846,8 @@
   {
     "id": "OTM_VN_48_N4262535789",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Mẹ nhu",
+    "city": "Da Nang",
+    "name": "Me nhu",
     "source": "OpenTripMap",
     "sourceId": "N4262535789",
     "sourceUrl": "https://opentripmap.com/en/card/N4262535789",
@@ -9865,7 +9865,7 @@
   {
     "id": "OTM_VN_48_N4706189591",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "To Quoc Ghi Cong",
     "source": "OpenTripMap",
     "sourceId": "N4706189591",
@@ -9884,8 +9884,8 @@
   {
     "id": "OTM_VN_48_W554812139",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Tượng Bồ Câu",
+    "city": "Da Nang",
+    "name": "Tuong Bo Cau",
     "source": "OpenTripMap",
     "sourceId": "W554812139",
     "sourceUrl": "https://opentripmap.com/en/card/W554812139",
@@ -9903,8 +9903,8 @@
   {
     "id": "OTM_VN_48_W495579103",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nghĩa trang Liệt sỹ Xã Hòa Phát",
+    "city": "Da Nang",
+    "name": "Nghia trang Liet sy Xa Hoa Phat",
     "source": "OpenTripMap",
     "sourceId": "W495579103",
     "sourceUrl": "https://opentripmap.com/en/card/W495579103",
@@ -9922,8 +9922,8 @@
   {
     "id": "OTM_VN_48_W834483808",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Giáo xứ Hoà Minh",
+    "city": "Da Nang",
+    "name": "Giao xu Hoa Minh",
     "source": "OpenTripMap",
     "sourceId": "W834483808",
     "sourceUrl": "https://opentripmap.com/en/card/W834483808",
@@ -9941,8 +9941,8 @@
   {
     "id": "OTM_VN_48_W303499553",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đình làng Nại Nam",
+    "city": "Da Nang",
+    "name": "lang Nai Nam Communal House",
     "source": "OpenTripMap",
     "sourceId": "W303499553",
     "sourceUrl": "https://opentripmap.com/en/card/W303499553",
@@ -9960,8 +9960,8 @@
   {
     "id": "OTM_VN_48_W693441028",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Đình Mỹ Khê",
+    "city": "Da Nang",
+    "name": "My Khe Communal House",
     "source": "OpenTripMap",
     "sourceId": "W693441028",
     "sourceUrl": "https://opentripmap.com/en/card/W693441028",
@@ -9979,7 +9979,7 @@
   {
     "id": "OTM_VN_48_W694479627",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Vietjetair",
     "source": "OpenTripMap",
     "sourceId": "W694479627",
@@ -9998,8 +9998,8 @@
   {
     "id": "OTM_VN_48_W976030642",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Vĩnh An",
+    "city": "Da Nang",
+    "name": "Vinh An Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W976030642",
     "sourceUrl": "https://opentripmap.com/en/card/W976030642",
@@ -10017,8 +10017,8 @@
   {
     "id": "OTM_VN_48_W372196690",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà thờ Tin Lành",
+    "city": "Da Nang",
+    "name": "Tin Lanh Church",
     "source": "OpenTripMap",
     "sourceId": "W372196690",
     "sourceUrl": "https://opentripmap.com/en/card/W372196690",
@@ -10036,8 +10036,8 @@
   {
     "id": "OTM_VN_48_W694479601",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà thờ Tin lành Tân An",
+    "city": "Da Nang",
+    "name": "Tin lanh Tan An Church",
     "source": "OpenTripMap",
     "sourceId": "W694479601",
     "sourceUrl": "https://opentripmap.com/en/card/W694479601",
@@ -10055,7 +10055,7 @@
   {
     "id": "OTM_VN_48_N2093848444",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Long Hoa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2093848444",
@@ -10074,7 +10074,7 @@
   {
     "id": "OTM_VN_48_N5922491411",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "River Watching Tower",
     "source": "OpenTripMap",
     "sourceId": "N5922491411",
@@ -10093,7 +10093,7 @@
   {
     "id": "OTM_VN_48_N2092582312",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Sea Watching Tower",
     "source": "OpenTripMap",
     "sourceId": "N2092582312",
@@ -10112,8 +10112,8 @@
   {
     "id": "OTM_VN_48_W372172907",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Tịnh xá Ngọc Giáng",
+    "city": "Da Nang",
+    "name": "Tinh xa Ngoc Giang",
     "source": "OpenTripMap",
     "sourceId": "W372172907",
     "sourceUrl": "https://opentripmap.com/en/card/W372172907",
@@ -10131,7 +10131,7 @@
   {
     "id": "OTM_VN_48_N3763846156",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Chua Phap Lam",
     "source": "OpenTripMap",
     "sourceId": "N3763846156",
@@ -10150,7 +10150,7 @@
   {
     "id": "OTM_VN_48_N3110591694",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Golden Buddha",
     "source": "OpenTripMap",
     "sourceId": "N3110591694",
@@ -10169,8 +10169,8 @@
   {
     "id": "OTM_VN_48_W843007161",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Phục Đán",
+    "city": "Da Nang",
+    "name": "Phuc Dan Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W843007161",
     "sourceUrl": "https://opentripmap.com/en/card/W843007161",
@@ -10188,8 +10188,8 @@
   {
     "id": "OTM_VN_48_W118618108",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Chùa Mỹ Khê",
+    "city": "Da Nang",
+    "name": "My Khe Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W118618108",
     "sourceUrl": "https://opentripmap.com/en/card/W118618108",
@@ -10207,7 +10207,7 @@
   {
     "id": "OTM_VN_48_W696279971",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tower",
     "source": "OpenTripMap",
     "sourceId": "W696279971",
@@ -10226,7 +10226,7 @@
   {
     "id": "OTM_VN_48_N8678722617",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Beginning of Uphill Trail",
     "source": "OpenTripMap",
     "sourceId": "N8678722617",
@@ -10245,7 +10245,7 @@
   {
     "id": "OTM_VN_48_N8702003818",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Lovely View of the Valley",
     "source": "OpenTripMap",
     "sourceId": "N8702003818",
@@ -10264,7 +10264,7 @@
   {
     "id": "OTM_VN_48_N8639646817",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of Hoa Trung Reservoir and Son Tra",
     "source": "OpenTripMap",
     "sourceId": "N8639646817",
@@ -10283,7 +10283,7 @@
   {
     "id": "OTM_VN_48_N8700412519",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Road Ends and Footpath Begins Here",
     "source": "OpenTripMap",
     "sourceId": "N8700412519",
@@ -10302,7 +10302,7 @@
   {
     "id": "OTM_VN_48_N8524837017",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8524837017",
@@ -10321,7 +10321,7 @@
   {
     "id": "OTM_VN_48_N8639646917",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of Son Tra, Hoa Trung Reservoir and Da Nang Graveyard",
     "source": "OpenTripMap",
     "sourceId": "N8639646917",
@@ -10340,7 +10340,7 @@
   {
     "id": "OTM_VN_48_N8680939218",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Beautiful View of Hoa Trung Reservoir and Son Tra",
     "source": "OpenTripMap",
     "sourceId": "N8680939218",
@@ -10359,7 +10359,7 @@
   {
     "id": "OTM_VN_48_N8841060218",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View Looking Towards Hai Van",
     "source": "OpenTripMap",
     "sourceId": "N8841060218",
@@ -10378,7 +10378,7 @@
   {
     "id": "OTM_VN_48_N8727034718",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View Looking Towards Hai Van Mountains",
     "source": "OpenTripMap",
     "sourceId": "N8727034718",
@@ -10397,7 +10397,7 @@
   {
     "id": "OTM_VN_48_N8757287117",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Valley View at the Top of the Mountain",
     "source": "OpenTripMap",
     "sourceId": "N8757287117",
@@ -10416,7 +10416,7 @@
   {
     "id": "OTM_VN_48_N8520834017",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "A Couple of Fjords to Cross Here",
     "source": "OpenTripMap",
     "sourceId": "N8520834017",
@@ -10435,7 +10435,7 @@
   {
     "id": "OTM_VN_48_N8757287217",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Woodland Path on Mountain Ridge with Trenches",
     "source": "OpenTripMap",
     "sourceId": "N8757287217",
@@ -10454,7 +10454,7 @@
   {
     "id": "OTM_VN_48_N8520779619",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Valley and Cu De River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8520779619",
@@ -10473,7 +10473,7 @@
   {
     "id": "OTM_VN_48_N8520784818",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Upper Path Ends Here",
     "source": "OpenTripMap",
     "sourceId": "N8520784818",
@@ -10492,7 +10492,7 @@
   {
     "id": "OTM_VN_48_N8757287218",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Trail Continues From Here",
     "source": "OpenTripMap",
     "sourceId": "N8757287218",
@@ -10511,7 +10511,7 @@
   {
     "id": "OTM_VN_48_N8911532617",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Western Path to the Top and View of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N8911532617",
@@ -10530,7 +10530,7 @@
   {
     "id": "OTM_VN_48_N8874361417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Steeper Central Path to Climb Up",
     "source": "OpenTripMap",
     "sourceId": "N8874361417",
@@ -10549,7 +10549,7 @@
   {
     "id": "OTM_VN_48_N8785078417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of the Valley and the Bay",
     "source": "OpenTripMap",
     "sourceId": "N8785078417",
@@ -10568,7 +10568,7 @@
   {
     "id": "OTM_VN_48_N8785078517",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of the Valley and Cu De River",
     "source": "OpenTripMap",
     "sourceId": "N8785078517",
@@ -10587,7 +10587,7 @@
   {
     "id": "OTM_VN_48_N8740267017",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of the Valley",
     "source": "OpenTripMap",
     "sourceId": "N8740267017",
@@ -10606,7 +10606,7 @@
   {
     "id": "OTM_VN_48_N8771291917",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Amazing Valley and River View",
     "source": "OpenTripMap",
     "sourceId": "N8771291917",
@@ -10625,7 +10625,7 @@
   {
     "id": "OTM_VN_48_N8715429117",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great Valley Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N8715429117",
@@ -10644,7 +10644,7 @@
   {
     "id": "OTM_VN_48_N8715429118",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N8715429118",
@@ -10663,7 +10663,7 @@
   {
     "id": "OTM_VN_48_N8771249618",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Trenches Up a Mountain Ridge",
     "source": "OpenTripMap",
     "sourceId": "N8771249618",
@@ -10682,7 +10682,7 @@
   {
     "id": "OTM_VN_48_N8696741317",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of Mountains and the Valley Looking Towards Da Nang Bay",
     "source": "OpenTripMap",
     "sourceId": "N8696741317",
@@ -10701,7 +10701,7 @@
   {
     "id": "OTM_VN_48_N8686623717",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Numerous War Bunkers and Gun Placements",
     "source": "OpenTripMap",
     "sourceId": "N8686623717",
@@ -10720,7 +10720,7 @@
   {
     "id": "OTM_VN_48_N8687432017",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "End of Path and View of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N8687432017",
@@ -10739,7 +10739,7 @@
   {
     "id": "OTM_VN_48_N8041992687",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Cat Vang Beach (Bai Cat Vang)",
     "source": "OpenTripMap",
     "sourceId": "N8041992687",
@@ -10758,7 +10758,7 @@
   {
     "id": "OTM_VN_48_N8041992688",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great of Hai Van Mountains",
     "source": "OpenTripMap",
     "sourceId": "N8041992688",
@@ -10777,7 +10777,7 @@
   {
     "id": "OTM_VN_48_N8041992585",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N8041992585",
@@ -10796,7 +10796,7 @@
   {
     "id": "OTM_VN_48_N8385783218",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Valley Viewpoint Looking to the Top of Hai Van",
     "source": "OpenTripMap",
     "sourceId": "N8385783218",
@@ -10815,7 +10815,7 @@
   {
     "id": "OTM_VN_48_N8397068517",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Highest Point of the Hai Van Road",
     "source": "OpenTripMap",
     "sourceId": "N8397068517",
@@ -10834,7 +10834,7 @@
   {
     "id": "OTM_VN_48_N4436290892",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Danang and sea viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4436290892",
@@ -10853,7 +10853,7 @@
   {
     "id": "OTM_VN_48_N8705250717",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of Da Nang Bay",
     "source": "OpenTripMap",
     "sourceId": "N8705250717",
@@ -10872,7 +10872,7 @@
   {
     "id": "OTM_VN_48_N8360387617",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Junction Going East and Southeast",
     "source": "OpenTripMap",
     "sourceId": "N8360387617",
@@ -10891,7 +10891,7 @@
   {
     "id": "OTM_VN_48_N8735478717",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of Son Tra and the Bay",
     "source": "OpenTripMap",
     "sourceId": "N8735478717",
@@ -10910,7 +10910,7 @@
   {
     "id": "OTM_VN_48_N8735478217",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Junction Going East and South",
     "source": "OpenTripMap",
     "sourceId": "N8735478217",
@@ -10929,7 +10929,7 @@
   {
     "id": "OTM_VN_48_N8360364818",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Ignore Google Maps- Path Continues East to the end of the Peninsula!",
     "source": "OpenTripMap",
     "sourceId": "N8360364818",
@@ -10948,7 +10948,7 @@
   {
     "id": "OTM_VN_48_N8360387718",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of Hon Son Cha and Son Tra",
     "source": "OpenTripMap",
     "sourceId": "N8360387718",
@@ -10967,7 +10967,7 @@
   {
     "id": "OTM_VN_48_N8720516734",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Proper Road Continues Here- No Dirt Track!",
     "source": "OpenTripMap",
     "sourceId": "N8720516734",
@@ -10986,7 +10986,7 @@
   {
     "id": "OTM_VN_48_N8009821785",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of the Bay and Intercontinental Beach",
     "source": "OpenTripMap",
     "sourceId": "N8009821785",
@@ -11005,7 +11005,7 @@
   {
     "id": "OTM_VN_48_N8259224117",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "This is Actually a Dead End! Jungle Trekking From Here!!!",
     "source": "OpenTripMap",
     "sourceId": "N8259224117",
@@ -11024,8 +11024,8 @@
   {
     "id": "OTM_VN_48_N2177056870",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Thác Tóc Tiên",
+    "city": "Da Nang",
+    "name": "Toc Tien Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N2177056870",
     "sourceUrl": "https://opentripmap.com/en/card/N2177056870",
@@ -11043,7 +11043,7 @@
   {
     "id": "OTM_VN_48_N4401369591",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "dinh deo hai van",
     "source": "OpenTripMap",
     "sourceId": "N4401369591",
@@ -11062,7 +11062,7 @@
   {
     "id": "OTM_VN_48_N6346486685",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "The Heritage Banyan Tree",
     "source": "OpenTripMap",
     "sourceId": "N6346486685",
@@ -11081,7 +11081,7 @@
   {
     "id": "OTM_VN_48_N4195694489",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "cay da dai thu (800 years ficus)",
     "source": "OpenTripMap",
     "sourceId": "N4195694489",
@@ -11100,7 +11100,7 @@
   {
     "id": "OTM_VN_48_N8841060217",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Gravel Road and Ford Across the Road",
     "source": "OpenTripMap",
     "sourceId": "N8841060217",
@@ -11119,7 +11119,7 @@
   {
     "id": "OTM_VN_48_N8841056618",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Crossroads Going West and South West",
     "source": "OpenTripMap",
     "sourceId": "N8841056618",
@@ -11138,7 +11138,7 @@
   {
     "id": "OTM_VN_48_N8730209417",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Great View of the Bay",
     "source": "OpenTripMap",
     "sourceId": "N8730209417",
@@ -11157,7 +11157,7 @@
   {
     "id": "OTM_VN_48_N8599255217",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Hon Cua",
     "source": "OpenTripMap",
     "sourceId": "N8599255217",
@@ -11176,7 +11176,7 @@
   {
     "id": "OTM_VN_48_N8345051317",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "End of the Proper Road",
     "source": "OpenTripMap",
     "sourceId": "N8345051317",
@@ -11195,7 +11195,7 @@
   {
     "id": "OTM_VN_48_N5488828868",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "An Hai",
     "source": "OpenTripMap",
     "sourceId": "N5488828868",
@@ -11214,7 +11214,7 @@
   {
     "id": "OTM_VN_48_N7980962385",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "View of Tam Hai",
     "source": "OpenTripMap",
     "sourceId": "N7980962385",
@@ -11233,8 +11233,8 @@
   {
     "id": "OTM_VN_48_N5498088124",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bến phà Tam Quang",
+    "city": "Da Nang",
+    "name": "Ben pha Tam Quang",
     "source": "OpenTripMap",
     "sourceId": "N5498088124",
     "sourceUrl": "https://opentripmap.com/en/card/N5498088124",
@@ -11252,7 +11252,7 @@
   {
     "id": "OTM_VN_48_N5558149723",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Dien Khanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5558149723",
@@ -11271,8 +11271,8 @@
   {
     "id": "OTM_VN_48_N5824328953",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Điểm luồng phà chạy",
+    "city": "Da Nang",
+    "name": "Diem luong pha chay",
     "source": "OpenTripMap",
     "sourceId": "N5824328953",
     "sourceUrl": "https://opentripmap.com/en/card/N5824328953",
@@ -11290,7 +11290,7 @@
   {
     "id": "OTM_VN_48_N5558154722",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "motorcycle ferry landing",
     "source": "OpenTripMap",
     "sourceId": "N5558154722",
@@ -11309,7 +11309,7 @@
   {
     "id": "OTM_VN_48_N4569818203",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "My home",
     "source": "OpenTripMap",
     "sourceId": "N4569818203",
@@ -11328,8 +11328,8 @@
   {
     "id": "OTM_VN_48_N5500378521",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Bến phà Tam Hải",
+    "city": "Da Nang",
+    "name": "Ben pha Tam Hai",
     "source": "OpenTripMap",
     "sourceId": "N5500378521",
     "sourceUrl": "https://opentripmap.com/en/card/N5500378521",
@@ -11347,7 +11347,7 @@
   {
     "id": "OTM_VN_48_N5558159021",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Tam Hai Island",
     "source": "OpenTripMap",
     "sourceId": "N5558159021",
@@ -11366,7 +11366,7 @@
   {
     "id": "OTM_VN_48_N7523625285",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Thap Cham Khuong My",
     "source": "OpenTripMap",
     "sourceId": "N7523625285",
@@ -11385,8 +11385,8 @@
   {
     "id": "OTM_VN_48_W532520453",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Nhà thờ Tam Kỳ",
+    "city": "Da Nang",
+    "name": "Tam Ky Church",
     "source": "OpenTripMap",
     "sourceId": "W532520453",
     "sourceUrl": "https://opentripmap.com/en/card/W532520453",
@@ -11404,8 +11404,8 @@
   {
     "id": "OTM_VN_48_N5599601722",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Du lịch bốn phương",
+    "city": "Da Nang",
+    "name": "Du lich bon phuong",
     "source": "OpenTripMap",
     "sourceId": "N5599601722",
     "sourceUrl": "https://opentripmap.com/en/card/N5599601722",
@@ -11423,8 +11423,8 @@
   {
     "id": "OTM_VN_48_N5167300323",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Tượng đài Bà Mẹ Việt Nam Anh Hùng",
+    "city": "Da Nang",
+    "name": "Tuong dai Ba Me Viet Nam Anh Hung",
     "source": "OpenTripMap",
     "sourceId": "N5167300323",
     "sourceUrl": "https://opentripmap.com/en/card/N5167300323",
@@ -11442,7 +11442,7 @@
   {
     "id": "OTM_VN_48_N7328902486",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Graffiti village",
     "source": "OpenTripMap",
     "sourceId": "N7328902486",
@@ -11461,7 +11461,7 @@
   {
     "id": "OTM_VN_48_W279353637",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "Bai Bim",
     "source": "OpenTripMap",
     "sourceId": "W279353637",
@@ -11480,8 +11480,8 @@
   {
     "id": "OTM_VN_48_N6873081191",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "Snorkeling sur île de Cham",
+    "city": "Da Nang",
+    "name": "Snorkeling sur ile de Cham",
     "source": "OpenTripMap",
     "sourceId": "N6873081191",
     "sourceUrl": "https://opentripmap.com/en/card/N6873081191",
@@ -11499,7 +11499,7 @@
   {
     "id": "OTM_VN_48_N8130228724",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
+    "city": "Da Nang",
     "name": "TV House",
     "source": "OpenTripMap",
     "sourceId": "N8130228724",
@@ -11518,8 +11518,8 @@
   {
     "id": "OTM_VN_48_N7447597007",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "三沙永乐龙洞标志牌",
+    "city": "Da Nang",
+    "name": "Sansha Yongle Blue Hole Sign",
     "source": "OpenTripMap",
     "sourceId": "N7447597007",
     "sourceUrl": "https://opentripmap.com/en/card/N7447597007",
@@ -11531,14 +11531,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Da Nang",
-    "nameEn": "三沙永乐龙洞标志牌",
-    "intro": "OpenTripMap lists 三沙永乐龙洞标志牌 as a memorial."
+    "nameEn": "Sansha Yongle Blue Hole Sign",
+    "intro": "OpenTripMap lists Sansha Yongle Blue Hole Sign as a memorial."
   },
   {
     "id": "OTM_VN_48_N7436339895",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "银屿岛石",
+    "city": "Da Nang",
+    "name": "Yinyu Island Rock",
     "source": "OpenTripMap",
     "sourceId": "N7436339895",
     "sourceUrl": "https://opentripmap.com/en/card/N7436339895",
@@ -11550,14 +11550,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Da Nang",
-    "nameEn": "银屿岛石",
-    "intro": "OpenTripMap lists 银屿岛石 as a memorial."
+    "nameEn": "Yinyu Island Rock",
+    "intro": "OpenTripMap lists Yinyu Island Rock as a memorial."
   },
   {
     "id": "OTM_VN_48_N7436339896",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "银屿岛主权碑",
+    "city": "Da Nang",
+    "name": "Yinyu Island Sovereignty Marker",
     "source": "OpenTripMap",
     "sourceId": "N7436339896",
     "sourceUrl": "https://opentripmap.com/en/card/N7436339896",
@@ -11569,14 +11569,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Da Nang",
-    "nameEn": "银屿岛主权碑",
-    "intro": "OpenTripMap lists 银屿岛主权碑 as a memorial."
+    "nameEn": "Yinyu Island Sovereignty Marker",
+    "intro": "OpenTripMap lists Yinyu Island Sovereignty Marker as a memorial."
   },
   {
     "id": "OTM_VN_48_W969469321",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "108兄弟公庙",
+    "city": "Da Nang",
+    "name": "108 Brothers Temple",
     "source": "OpenTripMap",
     "sourceId": "W969469321",
     "sourceUrl": "https://opentripmap.com/en/card/W969469321",
@@ -11588,14 +11588,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Da Nang",
-    "nameEn": "108兄弟公庙",
-    "intro": "OpenTripMap lists 108兄弟公庙 as a place of worship."
+    "nameEn": "108 Brothers Temple",
+    "intro": "OpenTripMap lists 108 Brothers Temple as a place of worship."
   },
   {
     "id": "OTM_VN_48_N7619077694",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "中华人民共和国西沙洲主权碑",
+    "city": "Da Nang",
+    "name": "PRC Sovereignty Marker on Xisha Sandbank",
     "source": "OpenTripMap",
     "sourceId": "N7619077694",
     "sourceUrl": "https://opentripmap.com/en/card/N7619077694",
@@ -11607,14 +11607,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Da Nang",
-    "nameEn": "中华人民共和国西沙洲主权碑",
-    "intro": "OpenTripMap lists 中华人民共和国西沙洲主权碑 as a memorial."
+    "nameEn": "PRC Sovereignty Marker on Xisha Sandbank",
+    "intro": "OpenTripMap lists PRC Sovereignty Marker on Xisha Sandbank as a memorial."
   },
   {
     "id": "OTM_VN_48_W796356786",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "西沙东岛海域国家级水产种质资源保护区核心区",
+    "city": "Da Nang",
+    "name": "East Island Marine Genetic Resources Reserve Core Zone",
     "source": "OpenTripMap",
     "sourceId": "W796356786",
     "sourceUrl": "https://opentripmap.com/en/card/W796356786",
@@ -11626,14 +11626,14 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Da Nang",
-    "nameEn": "西沙东岛海域国家级水产种质资源保护区核心区",
-    "intro": "OpenTripMap lists 西沙东岛海域国家级水产种质资源保护区核心区 as a nature reserve."
+    "nameEn": "East Island Marine Genetic Resources Reserve Core Zone",
+    "intro": "OpenTripMap lists East Island Marine Genetic Resources Reserve Core Zone as a nature reserve."
   },
   {
     "id": "OTM_VN_48_W846161685",
     "destinationId": "VN_48",
-    "city": "Đà Nẵng",
-    "name": "西沙东岛海域国家级水产种质资源保护区实验区",
+    "city": "Da Nang",
+    "name": "East Island Marine Genetic Resources Reserve Experimental Zone",
     "source": "OpenTripMap",
     "sourceId": "W846161685",
     "sourceUrl": "https://opentripmap.com/en/card/W846161685",
@@ -11645,7 +11645,7 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Da Nang",
-    "nameEn": "西沙东岛海域国家级水产种质资源保护区实验区",
-    "intro": "OpenTripMap lists 西沙东岛海域国家级水产种质资源保护区实验区 as a nature reserve."
+    "nameEn": "East Island Marine Genetic Resources Reserve Experimental Zone",
+    "intro": "OpenTripMap lists East Island Marine Genetic Resources Reserve Experimental Zone as a nature reserve."
   }
 ]

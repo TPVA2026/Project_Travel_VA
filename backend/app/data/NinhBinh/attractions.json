@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_37_Q10810559",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Tràng An",
+    "city": "Ninh Binh",
+    "name": "Trang An",
     "source": "OpenTripMap",
     "sourceId": "Q10810559",
     "sourceUrl": "https://opentripmap.com/en/card/Q10810559",
@@ -21,7 +21,7 @@
   {
     "id": "OTM_VN_37_W39624452",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Cuc Phuong National Park",
     "source": "OpenTripMap",
     "sourceId": "W39624452",
@@ -40,7 +40,7 @@
   {
     "id": "OTM_VN_37_N1540779110",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Bich Dong",
     "source": "OpenTripMap",
     "sourceId": "N1540779110",
@@ -59,7 +59,7 @@
   {
     "id": "OTM_VN_37_Q16481025",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Chau Son Holy Mother Monastery",
     "source": "OpenTripMap",
     "sourceId": "Q16481025",
@@ -78,8 +78,8 @@
   {
     "id": "OTM_VN_37_Q1406000",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Tam Cốc-Bích Động",
+    "city": "Ninh Binh",
+    "name": "Tam Coc-Bich Dong",
     "source": "OpenTripMap",
     "sourceId": "Q1406000",
     "sourceUrl": "https://opentripmap.com/en/card/Q1406000",
@@ -97,7 +97,7 @@
   {
     "id": "OTM_VN_37_N5973661787",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "An Tien Cave",
     "source": "OpenTripMap",
     "sourceId": "N5973661787",
@@ -116,8 +116,8 @@
   {
     "id": "OTM_VN_37_Q10748618",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Địch Lộng",
+    "city": "Ninh Binh",
+    "name": "Dich Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748618",
     "sourceUrl": "https://opentripmap.com/en/card/Q10748618",
@@ -135,8 +135,8 @@
   {
     "id": "OTM_VN_37_Q10842301",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Động Thiên Tôn",
+    "city": "Ninh Binh",
+    "name": "Dong Thien Ton",
     "source": "OpenTripMap",
     "sourceId": "Q10842301",
     "sourceUrl": "https://opentripmap.com/en/card/Q10842301",
@@ -154,8 +154,8 @@
   {
     "id": "OTM_VN_37_Q3360468",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Bái Đính Temple",
+    "city": "Ninh Binh",
+    "name": "Bai Dinh Temple",
     "source": "OpenTripMap",
     "sourceId": "Q3360468",
     "sourceUrl": "https://opentripmap.com/en/card/Q3360468",
@@ -173,7 +173,7 @@
   {
     "id": "OTM_VN_37_N5250159922",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Ancient tree",
     "source": "OpenTripMap",
     "sourceId": "N5250159922",
@@ -192,7 +192,7 @@
   {
     "id": "OTM_VN_37_N5261541823",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "1000 Year Old Tree",
     "source": "OpenTripMap",
     "sourceId": "N5261541823",
@@ -211,7 +211,7 @@
   {
     "id": "OTM_VN_37_N5354274324",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "N5354274324",
@@ -230,8 +230,8 @@
   {
     "id": "OTM_VN_37_N4347622398",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đền dâu",
+    "city": "Ninh Binh",
+    "name": "dau Temple",
     "source": "OpenTripMap",
     "sourceId": "N4347622398",
     "sourceUrl": "https://opentripmap.com/en/card/N4347622398",
@@ -249,8 +249,8 @@
   {
     "id": "OTM_VN_37_W677781152",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nghĩa trang liệt sỹ thành phố Tam Điệp",
+    "city": "Ninh Binh",
+    "name": "Nghia trang liet sy thanh pho Tam Diep",
     "source": "OpenTripMap",
     "sourceId": "W677781152",
     "sourceUrl": "https://opentripmap.com/en/card/W677781152",
@@ -268,8 +268,8 @@
   {
     "id": "OTM_VN_37_N8716485457",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nghĩa địa xóm Đồi",
+    "city": "Ninh Binh",
+    "name": "Nghia dia xom Doi",
     "source": "OpenTripMap",
     "sourceId": "N8716485457",
     "sourceUrl": "https://opentripmap.com/en/card/N8716485457",
@@ -287,8 +287,8 @@
   {
     "id": "OTM_VN_37_N5481675894",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Quang Hiển",
+    "city": "Ninh Binh",
+    "name": "Quang Hien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5481675894",
     "sourceUrl": "https://opentripmap.com/en/card/N5481675894",
@@ -306,8 +306,8 @@
   {
     "id": "OTM_VN_37_N4049605100",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đình Quang Hiển",
+    "city": "Ninh Binh",
+    "name": "Quang Hien Communal House",
     "source": "OpenTripMap",
     "sourceId": "N4049605100",
     "sourceUrl": "https://opentripmap.com/en/card/N4049605100",
@@ -325,8 +325,8 @@
   {
     "id": "OTM_VN_37_N4386893975",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đình Đông",
+    "city": "Ninh Binh",
+    "name": "Dong Communal House",
     "source": "OpenTripMap",
     "sourceId": "N4386893975",
     "sourceUrl": "https://opentripmap.com/en/card/N4386893975",
@@ -344,7 +344,7 @@
   {
     "id": "OTM_VN_37_N5350977622",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Local Produce Night Market",
     "source": "OpenTripMap",
     "sourceId": "N5350977622",
@@ -363,7 +363,7 @@
   {
     "id": "OTM_VN_37_N2455467654",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Galaxy Grotto",
     "source": "OpenTripMap",
     "sourceId": "N2455467654",
@@ -382,7 +382,7 @@
   {
     "id": "OTM_VN_37_N2455467653",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Buddha Cave",
     "source": "OpenTripMap",
     "sourceId": "N2455467653",
@@ -401,7 +401,7 @@
   {
     "id": "OTM_VN_37_N5573919622",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "BIRD'S HOUSE (4:30 to 6pm)",
     "source": "OpenTripMap",
     "sourceId": "N5573919622",
@@ -420,8 +420,8 @@
   {
     "id": "OTM_VN_37_N4501702190",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Пещера",
+    "city": "Ninh Binh",
+    "name": "Cave",
     "source": "OpenTripMap",
     "sourceId": "N4501702190",
     "sourceUrl": "https://opentripmap.com/en/card/N4501702190",
@@ -433,13 +433,13 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Ninh Binh",
-    "nameEn": "Пещера",
-    "intro": "Пещера is listed as a point of interest on OpenTripMap."
+    "nameEn": "Cave",
+    "intro": "Cave is listed as a point of interest on OpenTripMap."
   },
   {
     "id": "OTM_VN_37_N6487330857",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Suoi Tien Temple",
     "source": "OpenTripMap",
     "sourceId": "N6487330857",
@@ -458,7 +458,7 @@
   {
     "id": "OTM_VN_37_N5303305522",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Moving Banyan Tree",
     "source": "OpenTripMap",
     "sourceId": "N5303305522",
@@ -477,7 +477,7 @@
   {
     "id": "OTM_VN_37_N5303306022",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Thousand Year Old Tree",
     "source": "OpenTripMap",
     "sourceId": "N5303306022",
@@ -496,8 +496,8 @@
   {
     "id": "OTM_VN_37_N2088310444",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Bái Đính Cave",
+    "city": "Ninh Binh",
+    "name": "Bai Dinh Cave",
     "source": "OpenTripMap",
     "sourceId": "N2088310444",
     "sourceUrl": "https://opentripmap.com/en/card/N2088310444",
@@ -515,7 +515,7 @@
   {
     "id": "OTM_VN_37_N5544886521",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Bai Dinh cave",
     "source": "OpenTripMap",
     "sourceId": "N5544886521",
@@ -534,7 +534,7 @@
   {
     "id": "OTM_VN_37_N5354274231",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Amazing Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5354274231",
@@ -553,7 +553,7 @@
   {
     "id": "OTM_VN_37_N5354274227",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Lake Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5354274227",
@@ -572,7 +572,7 @@
   {
     "id": "OTM_VN_37_N5765863353",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "International Convention Center",
     "source": "OpenTripMap",
     "sourceId": "N5765863353",
@@ -591,7 +591,7 @@
   {
     "id": "OTM_VN_37_N5490603821",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Tomb Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5490603821",
@@ -610,7 +610,7 @@
   {
     "id": "OTM_VN_37_N5354281321",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Internal Three Gates",
     "source": "OpenTripMap",
     "sourceId": "N5354281321",
@@ -629,7 +629,7 @@
   {
     "id": "OTM_VN_37_N7056289885",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Bai Dinh Pagoda Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N7056289885",
@@ -648,7 +648,7 @@
   {
     "id": "OTM_VN_37_W449263545",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Three Gates",
     "source": "OpenTripMap",
     "sourceId": "W449263545",
@@ -667,7 +667,7 @@
   {
     "id": "OTM_VN_37_N6355906590",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Nhat Tru Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6355906590",
@@ -686,7 +686,7 @@
   {
     "id": "OTM_VN_37_N5346893021",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Nice, quiet, field",
     "source": "OpenTripMap",
     "sourceId": "N5346893021",
@@ -705,7 +705,7 @@
   {
     "id": "OTM_VN_37_N4367499201",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Linh Coc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4367499201",
@@ -724,7 +724,7 @@
   {
     "id": "OTM_VN_37_N5615035822",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Cave viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5615035822",
@@ -743,7 +743,7 @@
   {
     "id": "OTM_VN_37_N5424181221",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Boat trip",
     "source": "OpenTripMap",
     "sourceId": "N5424181221",
@@ -762,7 +762,7 @@
   {
     "id": "OTM_VN_37_N5350591721",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Memorial",
     "source": "OpenTripMap",
     "sourceId": "N5350591721",
@@ -781,7 +781,7 @@
   {
     "id": "OTM_VN_37_N4567308091",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Tam Coc Boat Ride",
     "source": "OpenTripMap",
     "sourceId": "N4567308091",
@@ -800,7 +800,7 @@
   {
     "id": "OTM_VN_37_N3393595444",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Ca Grotto Cave",
     "source": "OpenTripMap",
     "sourceId": "N3393595444",
@@ -819,7 +819,7 @@
   {
     "id": "OTM_VN_37_N6487262685",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Hanh Cung Vu Lam",
     "source": "OpenTripMap",
     "sourceId": "N6487262685",
@@ -838,7 +838,7 @@
   {
     "id": "OTM_VN_37_N7043079085",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Kim Quy Mountain",
     "source": "OpenTripMap",
     "sourceId": "N7043079085",
@@ -857,8 +857,8 @@
   {
     "id": "OTM_VN_37_N4496262791",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chua bán long pagoda",
+    "city": "Ninh Binh",
+    "name": "Chua ban long pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4496262791",
     "sourceUrl": "https://opentripmap.com/en/card/N4496262791",
@@ -876,7 +876,7 @@
   {
     "id": "OTM_VN_37_N6627231185",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Nice pic point",
     "source": "OpenTripMap",
     "sourceId": "N6627231185",
@@ -895,7 +895,7 @@
   {
     "id": "OTM_VN_37_N7057639785",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "nice little crater",
     "source": "OpenTripMap",
     "sourceId": "N7057639785",
@@ -914,7 +914,7 @@
   {
     "id": "OTM_VN_37_N5026356121",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Promenade montagne lac",
     "source": "OpenTripMap",
     "sourceId": "N5026356121",
@@ -933,7 +933,7 @@
   {
     "id": "OTM_VN_37_N6669331487",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "King Kong Island",
     "source": "OpenTripMap",
     "sourceId": "N6669331487",
@@ -952,7 +952,7 @@
   {
     "id": "OTM_VN_37_N5873101885",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Duck Pond and Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5873101885",
@@ -971,7 +971,7 @@
   {
     "id": "OTM_VN_37_N5765863553",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Tiny building in the rock",
     "source": "OpenTripMap",
     "sourceId": "N5765863553",
@@ -990,7 +990,7 @@
   {
     "id": "OTM_VN_37_N7037505785",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "N7037505785",
@@ -1009,7 +1009,7 @@
   {
     "id": "OTM_VN_37_N5354281323",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Local Market",
     "source": "OpenTripMap",
     "sourceId": "N5354281323",
@@ -1028,8 +1028,8 @@
   {
     "id": "OTM_VN_37_W237370552",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà Thờ Giáo xứ Ninh Bình",
+    "city": "Ninh Binh",
+    "name": "Giao xu Ninh Binh Church",
     "source": "OpenTripMap",
     "sourceId": "W237370552",
     "sourceUrl": "https://opentripmap.com/en/card/W237370552",
@@ -1047,7 +1047,7 @@
   {
     "id": "OTM_VN_37_N5325374423",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Lim Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5325374423",
@@ -1066,7 +1066,7 @@
   {
     "id": "OTM_VN_37_N5358502322",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Market Stalls",
     "source": "OpenTripMap",
     "sourceId": "N5358502322",
@@ -1085,7 +1085,7 @@
   {
     "id": "OTM_VN_37_N4169111190",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Old Trang An Tour",
     "source": "OpenTripMap",
     "sourceId": "N4169111190",
@@ -1104,7 +1104,7 @@
   {
     "id": "OTM_VN_37_N5352416126",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 9 Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5352416126",
@@ -1123,8 +1123,8 @@
   {
     "id": "OTM_VN_37_N5213893921",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa vàng",
+    "city": "Ninh Binh",
+    "name": "vang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5213893921",
     "sourceUrl": "https://opentripmap.com/en/card/N5213893921",
@@ -1142,7 +1142,7 @@
   {
     "id": "OTM_VN_37_N7222461185",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Dong am tiem.",
     "source": "OpenTripMap",
     "sourceId": "N7222461185",
@@ -1161,8 +1161,8 @@
   {
     "id": "OTM_VN_37_N6305170385",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đền vua Đinh",
+    "city": "Ninh Binh",
+    "name": "vua Dinh Temple",
     "source": "OpenTripMap",
     "sourceId": "N6305170385",
     "sourceUrl": "https://opentripmap.com/en/card/N6305170385",
@@ -1180,8 +1180,8 @@
   {
     "id": "OTM_VN_37_N7852340985",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Bạc",
+    "city": "Ninh Binh",
+    "name": "Bac Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7852340985",
     "sourceUrl": "https://opentripmap.com/en/card/N7852340985",
@@ -1199,7 +1199,7 @@
   {
     "id": "OTM_VN_37_N5358515323",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Dau Long Temple",
     "source": "OpenTripMap",
     "sourceId": "N5358515323",
@@ -1218,7 +1218,7 @@
   {
     "id": "OTM_VN_37_N5352541935",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Ky Lan Mountain - 'Green Pearl'",
     "source": "OpenTripMap",
     "sourceId": "N5352541935",
@@ -1237,7 +1237,7 @@
   {
     "id": "OTM_VN_37_N4491874789",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N4491874789",
@@ -1256,7 +1256,7 @@
   {
     "id": "OTM_VN_37_N6518162188",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Bia Hoi",
     "source": "OpenTripMap",
     "sourceId": "N6518162188",
@@ -1275,7 +1275,7 @@
   {
     "id": "OTM_VN_37_N5358516921",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N5358516921",
@@ -1294,7 +1294,7 @@
   {
     "id": "OTM_VN_37_N4169146889",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Ponte Flutuante",
     "source": "OpenTripMap",
     "sourceId": "N4169146889",
@@ -1313,7 +1313,7 @@
   {
     "id": "OTM_VN_37_N2392676523",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Kenh Ga Hot Spring",
     "source": "OpenTripMap",
     "sourceId": "N2392676523",
@@ -1332,8 +1332,8 @@
   {
     "id": "OTM_VN_37_N4504835990",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Mắm Tép Trang Quyết",
+    "city": "Ninh Binh",
+    "name": "Mam Tep Trang Quyet",
     "source": "OpenTripMap",
     "sourceId": "N4504835990",
     "sourceUrl": "https://opentripmap.com/en/card/N4504835990",
@@ -1351,8 +1351,8 @@
   {
     "id": "OTM_VN_37_N7160088485",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Núi trầu",
+    "city": "Ninh Binh",
+    "name": "trau Mountain",
     "source": "OpenTripMap",
     "sourceId": "N7160088485",
     "sourceUrl": "https://opentripmap.com/en/card/N7160088485",
@@ -1370,7 +1370,7 @@
   {
     "id": "OTM_VN_37_N2088273012",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Van Long Wetland Nature Reserve",
     "source": "OpenTripMap",
     "sourceId": "N2088273012",
@@ -1389,7 +1389,7 @@
   {
     "id": "OTM_VN_37_N5294753328",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Boat Trip - Start and Finish",
     "source": "OpenTripMap",
     "sourceId": "N5294753328",
@@ -1408,7 +1408,7 @@
   {
     "id": "OTM_VN_37_N5354274427",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Old Cathedral",
     "source": "OpenTripMap",
     "sourceId": "N5354274427",
@@ -1427,7 +1427,7 @@
   {
     "id": "OTM_VN_37_N937741359",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Mua cave",
     "source": "OpenTripMap",
     "sourceId": "N937741359",
@@ -1446,7 +1446,7 @@
   {
     "id": "OTM_VN_37_N2198389436",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Turtle Conservation Center",
     "source": "OpenTripMap",
     "sourceId": "N2198389436",
@@ -1465,7 +1465,7 @@
   {
     "id": "OTM_VN_37_N2198389433",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Endangered Primate Rescue Center",
     "source": "OpenTripMap",
     "sourceId": "N2198389433",
@@ -1484,7 +1484,7 @@
   {
     "id": "OTM_VN_37_N6669331486",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N6669331486",
@@ -1503,7 +1503,7 @@
   {
     "id": "OTM_VN_37_N4496334589",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Sang Temple",
     "source": "OpenTripMap",
     "sourceId": "N4496334589",
@@ -1522,7 +1522,7 @@
   {
     "id": "OTM_VN_37_N7041289053",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7041289053",
@@ -1541,7 +1541,7 @@
   {
     "id": "OTM_VN_37_N7041290607",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7041290607",
@@ -1560,7 +1560,7 @@
   {
     "id": "OTM_VN_37_N5358515322",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N5358515322",
@@ -1579,8 +1579,8 @@
   {
     "id": "OTM_VN_37_N5481677762",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đình Phú Lăng",
+    "city": "Ninh Binh",
+    "name": "Phu Lang Communal House",
     "source": "OpenTripMap",
     "sourceId": "N5481677762",
     "sourceUrl": "https://opentripmap.com/en/card/N5481677762",
@@ -1598,7 +1598,7 @@
   {
     "id": "OTM_VN_37_N4273127089",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Vuc Vong temple",
     "source": "OpenTripMap",
     "sourceId": "N4273127089",
@@ -1617,8 +1617,8 @@
   {
     "id": "OTM_VN_37_W772041801",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đền vua Lê Đại Hành",
+    "city": "Ninh Binh",
+    "name": "vua Le Dai Hanh Temple",
     "source": "OpenTripMap",
     "sourceId": "W772041801",
     "sourceUrl": "https://opentripmap.com/en/card/W772041801",
@@ -1636,7 +1636,7 @@
   {
     "id": "OTM_VN_37_W449263547",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Three Periods Hall and Temple",
     "source": "OpenTripMap",
     "sourceId": "W449263547",
@@ -1655,7 +1655,7 @@
   {
     "id": "OTM_VN_37_N5358515624",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Head Bust",
     "source": "OpenTripMap",
     "sourceId": "N5358515624",
@@ -1674,7 +1674,7 @@
   {
     "id": "OTM_VN_37_N1995508763",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Palace Cave",
     "source": "OpenTripMap",
     "sourceId": "N1995508763",
@@ -1693,7 +1693,7 @@
   {
     "id": "OTM_VN_37_N1725481657",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Cave Of Prehistoric Man",
     "source": "OpenTripMap",
     "sourceId": "N1725481657",
@@ -1712,7 +1712,7 @@
   {
     "id": "OTM_VN_37_N6366200005",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Entry of Mermaid Cave",
     "source": "OpenTripMap",
     "sourceId": "N6366200005",
@@ -1731,7 +1731,7 @@
   {
     "id": "OTM_VN_37_N4414778348",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Exit of Mermaid Cave",
     "source": "OpenTripMap",
     "sourceId": "N4414778348",
@@ -1750,7 +1750,7 @@
   {
     "id": "OTM_VN_37_N3189545835",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Tien Grotto",
     "source": "OpenTripMap",
     "sourceId": "N3189545835",
@@ -1769,7 +1769,7 @@
   {
     "id": "OTM_VN_37_N3189559920",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Ba Grotto Cave",
     "source": "OpenTripMap",
     "sourceId": "N3189559920",
@@ -1788,7 +1788,7 @@
   {
     "id": "OTM_VN_37_N3189559919",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Hai Grotto Cave",
     "source": "OpenTripMap",
     "sourceId": "N3189559919",
@@ -1807,7 +1807,7 @@
   {
     "id": "OTM_VN_37_N5305531028",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Buddha cave",
     "source": "OpenTripMap",
     "sourceId": "N5305531028",
@@ -1826,7 +1826,7 @@
   {
     "id": "OTM_VN_37_N4414728330",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Thanh Truot Cave",
     "source": "OpenTripMap",
     "sourceId": "N4414728330",
@@ -1845,7 +1845,7 @@
   {
     "id": "OTM_VN_37_N6487229758",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Vang Cave",
     "source": "OpenTripMap",
     "sourceId": "N6487229758",
@@ -1864,7 +1864,7 @@
   {
     "id": "OTM_VN_37_N4738240051",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Lam Cave",
     "source": "OpenTripMap",
     "sourceId": "N4738240051",
@@ -1883,7 +1883,7 @@
   {
     "id": "OTM_VN_37_N4539362110",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Cuc Phuong Visitors Centre",
     "source": "OpenTripMap",
     "sourceId": "N4539362110",
@@ -1902,7 +1902,7 @@
   {
     "id": "OTM_VN_37_N7179065385",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Vietnamese Ancient Village",
     "source": "OpenTripMap",
     "sourceId": "N7179065385",
@@ -1921,8 +1921,8 @@
   {
     "id": "OTM_VN_37_N6123730486",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "QUÁN DÊ CHÍNH THƯ",
+    "city": "Ninh Binh",
+    "name": "QUAN DE CHINH THU",
     "source": "OpenTripMap",
     "sourceId": "N6123730486",
     "sourceUrl": "https://opentripmap.com/en/card/N6123730486",
@@ -1940,8 +1940,8 @@
   {
     "id": "OTM_VN_37_W842069729",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Tượng Đinh Tiên Hoàng",
+    "city": "Ninh Binh",
+    "name": "Tuong Dinh Tien Hoang",
     "source": "OpenTripMap",
     "sourceId": "W842069729",
     "sourceUrl": "https://opentripmap.com/en/card/W842069729",
@@ -1959,7 +1959,7 @@
   {
     "id": "OTM_VN_37_N5358516721",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Monument",
     "source": "OpenTripMap",
     "sourceId": "N5358516721",
@@ -1978,8 +1978,8 @@
   {
     "id": "OTM_VN_37_N8716485454",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nghĩa địa Quang Hiển",
+    "city": "Ninh Binh",
+    "name": "Nghia dia Quang Hien",
     "source": "OpenTripMap",
     "sourceId": "N8716485454",
     "sourceUrl": "https://opentripmap.com/en/card/N8716485454",
@@ -1997,8 +1997,8 @@
   {
     "id": "OTM_VN_37_W841600005",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đài Tưởng Niệm Liệt Sĩ phường Bích Đào",
+    "city": "Ninh Binh",
+    "name": "Dai Tuong Niem Liet Si phuong Bich Dao",
     "source": "OpenTripMap",
     "sourceId": "W841600005",
     "sourceUrl": "https://opentripmap.com/en/card/W841600005",
@@ -2016,7 +2016,7 @@
   {
     "id": "OTM_VN_37_N4424766405",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "One Pillar Temple",
     "source": "OpenTripMap",
     "sourceId": "N4424766405",
@@ -2035,7 +2035,7 @@
   {
     "id": "OTM_VN_37_N6401688195",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Chua Thuong",
     "source": "OpenTripMap",
     "sourceId": "N6401688195",
@@ -2054,7 +2054,7 @@
   {
     "id": "OTM_VN_37_W772057039",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Thai Vi",
     "source": "OpenTripMap",
     "sourceId": "W772057039",
@@ -2073,7 +2073,7 @@
   {
     "id": "OTM_VN_37_N6487192857",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Cao Son Temple",
     "source": "OpenTripMap",
     "sourceId": "N6487192857",
@@ -2092,8 +2092,8 @@
   {
     "id": "OTM_VN_37_N5481677763",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Phú Lăng",
+    "city": "Ninh Binh",
+    "name": "Phu Lang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5481677763",
     "sourceUrl": "https://opentripmap.com/en/card/N5481677763",
@@ -2111,8 +2111,8 @@
   {
     "id": "OTM_VN_37_N5481678715",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đền Quan Nghè",
+    "city": "Ninh Binh",
+    "name": "Quan Nghe Temple",
     "source": "OpenTripMap",
     "sourceId": "N5481678715",
     "sourceUrl": "https://opentripmap.com/en/card/N5481678715",
@@ -2130,8 +2130,8 @@
   {
     "id": "OTM_VN_37_W237134528",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Hỏi Phát Giao Thông Nhất Việt Năm - Trữ Số - Chỉ Hỏi Ninh Bình",
+    "city": "Ninh Binh",
+    "name": "Hoi Phat Giao Thong Nhat Viet Nam - Tru So - Chi Hoi Ninh Binh",
     "source": "OpenTripMap",
     "sourceId": "W237134528",
     "sourceUrl": "https://opentripmap.com/en/card/W237134528",
@@ -2149,7 +2149,7 @@
   {
     "id": "OTM_VN_37_N936706068",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Mua Cave",
     "source": "OpenTripMap",
     "sourceId": "N936706068",
@@ -2168,7 +2168,7 @@
   {
     "id": "OTM_VN_37_W449263543",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Buddha Sakyamuni Hall - Buddha Dharma Lord Temple",
     "source": "OpenTripMap",
     "sourceId": "W449263543",
@@ -2187,7 +2187,7 @@
   {
     "id": "OTM_VN_37_W449266754",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Kuan-Yin Hall",
     "source": "OpenTripMap",
     "sourceId": "W449266754",
@@ -2206,7 +2206,7 @@
   {
     "id": "OTM_VN_37_W449263544",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Bell Tower",
     "source": "OpenTripMap",
     "sourceId": "W449263544",
@@ -2225,7 +2225,7 @@
   {
     "id": "OTM_VN_37_W772041809",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "King Dinh temple",
     "source": "OpenTripMap",
     "sourceId": "W772041809",
@@ -2244,8 +2244,8 @@
   {
     "id": "OTM_VN_37_N936706040",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Thien Huống Dong",
+    "city": "Ninh Binh",
+    "name": "Thien Huong Dong",
     "source": "OpenTripMap",
     "sourceId": "N936706040",
     "sourceUrl": "https://opentripmap.com/en/card/N936706040",
@@ -2263,8 +2263,8 @@
   {
     "id": "OTM_VN_37_W237128728",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Bệnh viện Sản Nhi tỉnh Ninh Bình cũ",
+    "city": "Ninh Binh",
+    "name": "Benh vien San Nhi tinh Ninh Binh cu",
     "source": "OpenTripMap",
     "sourceId": "W237128728",
     "sourceUrl": "https://opentripmap.com/en/card/W237128728",
@@ -2282,7 +2282,7 @@
   {
     "id": "OTM_VN_37_N7145783285",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "1000 year old tree",
     "source": "OpenTripMap",
     "sourceId": "N7145783285",
@@ -2301,7 +2301,7 @@
   {
     "id": "OTM_VN_37_N6296921285",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Ui Valley",
     "source": "OpenTripMap",
     "sourceId": "N6296921285",
@@ -2320,7 +2320,7 @@
   {
     "id": "OTM_VN_37_N6296919785",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "zu Valley",
     "source": "OpenTripMap",
     "sourceId": "N6296919785",
@@ -2339,7 +2339,7 @@
   {
     "id": "OTM_VN_37_N6649958886",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "view point-mountains, river",
     "source": "OpenTripMap",
     "sourceId": "N6649958886",
@@ -2358,7 +2358,7 @@
   {
     "id": "OTM_VN_37_N7060605287",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "BEAR SANCTUARY Ninh Binh",
     "source": "OpenTripMap",
     "sourceId": "N7060605287",
@@ -2377,7 +2377,7 @@
   {
     "id": "OTM_VN_37_N5294733035",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "5 big trees",
     "source": "OpenTripMap",
     "sourceId": "N5294733035",
@@ -2396,7 +2396,7 @@
   {
     "id": "OTM_VN_37_N5303306021",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Bird Park viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5303306021",
@@ -2415,7 +2415,7 @@
   {
     "id": "OTM_VN_37_W474584441",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Stupa",
     "source": "OpenTripMap",
     "sourceId": "W474584441",
@@ -2434,7 +2434,7 @@
   {
     "id": "OTM_VN_37_N5354310121",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Electric Car Ticket",
     "source": "OpenTripMap",
     "sourceId": "N5354310121",
@@ -2453,7 +2453,7 @@
   {
     "id": "OTM_VN_37_N5354274235",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Stupa",
     "source": "OpenTripMap",
     "sourceId": "N5354274235",
@@ -2472,7 +2472,7 @@
   {
     "id": "OTM_VN_37_N4593703591",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Hoa Lu",
     "source": "OpenTripMap",
     "sourceId": "N4593703591",
@@ -2491,7 +2491,7 @@
   {
     "id": "OTM_VN_37_N6251103487",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Rise fields",
     "source": "OpenTripMap",
     "sourceId": "N6251103487",
@@ -2510,7 +2510,7 @@
   {
     "id": "OTM_VN_37_N7043053487",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Vu Lam Royal Steps",
     "source": "OpenTripMap",
     "sourceId": "N7043053487",
@@ -2529,7 +2529,7 @@
   {
     "id": "OTM_VN_37_N6487523970",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Ship Wreck",
     "source": "OpenTripMap",
     "sourceId": "N6487523970",
@@ -2548,7 +2548,7 @@
   {
     "id": "OTM_VN_37_N5358515623",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Local Market",
     "source": "OpenTripMap",
     "sourceId": "N5358515623",
@@ -2567,7 +2567,7 @@
   {
     "id": "OTM_VN_37_N5570892121",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Museum Ninh Binh",
     "source": "OpenTripMap",
     "sourceId": "N5570892121",
@@ -2586,7 +2586,7 @@
   {
     "id": "OTM_VN_37_N5358516722",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Caged Monkeys and Birfs",
     "source": "OpenTripMap",
     "sourceId": "N5358516722",
@@ -2605,7 +2605,7 @@
   {
     "id": "OTM_VN_37_N5544433324",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Quy Hau cave (100m)",
     "source": "OpenTripMap",
     "sourceId": "N5544433324",
@@ -2624,7 +2624,7 @@
   {
     "id": "OTM_VN_37_N5544434321",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Tran cave (250m)",
     "source": "OpenTripMap",
     "sourceId": "N5544434321",
@@ -2643,7 +2643,7 @@
   {
     "id": "OTM_VN_37_N5352427122",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 8 Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5352427122",
@@ -2662,7 +2662,7 @@
   {
     "id": "OTM_VN_37_N5392629123",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Vai Gioi Cave",
     "source": "OpenTripMap",
     "sourceId": "N5392629123",
@@ -2681,7 +2681,7 @@
   {
     "id": "OTM_VN_37_N7043053486",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Exit Vang Cave",
     "source": "OpenTripMap",
     "sourceId": "N7043053486",
@@ -2700,7 +2700,7 @@
   {
     "id": "OTM_VN_37_N5522475921",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Entrance Vang Cave",
     "source": "OpenTripMap",
     "sourceId": "N5522475921",
@@ -2719,7 +2719,7 @@
   {
     "id": "OTM_VN_37_N5352403322",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Lots of Stairs to the Temples",
     "source": "OpenTripMap",
     "sourceId": "N5352403322",
@@ -2738,7 +2738,7 @@
   {
     "id": "OTM_VN_37_N5294753622",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "FREE Entrance by Foot",
     "source": "OpenTripMap",
     "sourceId": "N5294753622",
@@ -2757,7 +2757,7 @@
   {
     "id": "OTM_VN_37_N4929630921",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Entrance to Bai Dinh Parking",
     "source": "OpenTripMap",
     "sourceId": "N4929630921",
@@ -2776,7 +2776,7 @@
   {
     "id": "OTM_VN_37_N5354274233",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Maitreya Buddha Statue and Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5354274233",
@@ -2795,7 +2795,7 @@
   {
     "id": "OTM_VN_37_N5352416123",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 3 Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5352416123",
@@ -2814,7 +2814,7 @@
   {
     "id": "OTM_VN_37_N5352416122",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 2 Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5352416122",
@@ -2833,7 +2833,7 @@
   {
     "id": "OTM_VN_37_N5352426821",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 1 Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5352426821",
@@ -2852,7 +2852,7 @@
   {
     "id": "OTM_VN_37_N5544365521",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Bat Gio cave (200m)",
     "source": "OpenTripMap",
     "sourceId": "N5544365521",
@@ -2871,7 +2871,7 @@
   {
     "id": "OTM_VN_37_N5352403323",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 4 Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5352403323",
@@ -2890,7 +2890,7 @@
   {
     "id": "OTM_VN_37_N5352416124",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 5 Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5352416124",
@@ -2909,7 +2909,7 @@
   {
     "id": "OTM_VN_37_N5352403324",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 4 Exit",
     "source": "OpenTripMap",
     "sourceId": "N5352403324",
@@ -2928,7 +2928,7 @@
   {
     "id": "OTM_VN_37_N5544345722",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Seo cave (100m)",
     "source": "OpenTripMap",
     "sourceId": "N5544345722",
@@ -2947,7 +2947,7 @@
   {
     "id": "OTM_VN_37_N5352427021",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 5 Exit",
     "source": "OpenTripMap",
     "sourceId": "N5352427021",
@@ -2966,7 +2966,7 @@
   {
     "id": "OTM_VN_37_N5544427526",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Son Duong cave (250m)",
     "source": "OpenTripMap",
     "sourceId": "N5544427526",
@@ -2985,7 +2985,7 @@
   {
     "id": "OTM_VN_37_N5352426921",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 6 Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5352426921",
@@ -3004,7 +3004,7 @@
   {
     "id": "OTM_VN_37_N5352427121",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 6 Exit",
     "source": "OpenTripMap",
     "sourceId": "N5352427121",
@@ -3023,7 +3023,7 @@
   {
     "id": "OTM_VN_37_N5352416125",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 1 - Cave 7 Entrance - Walk over this Cave",
     "source": "OpenTripMap",
     "sourceId": "N5352416125",
@@ -3042,7 +3042,7 @@
   {
     "id": "OTM_VN_37_N5352367223",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Cave 7 Boat Pickup Point",
     "source": "OpenTripMap",
     "sourceId": "N5352367223",
@@ -3061,7 +3061,7 @@
   {
     "id": "OTM_VN_37_N5423777421",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Old village of Kong Skull Island",
     "source": "OpenTripMap",
     "sourceId": "N5423777421",
@@ -3080,7 +3080,7 @@
   {
     "id": "OTM_VN_37_N5352367222",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Trang An Boat Tours Finish",
     "source": "OpenTripMap",
     "sourceId": "N5352367222",
@@ -3099,7 +3099,7 @@
   {
     "id": "OTM_VN_37_N5313984045",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Trang An Boat Tour Tickets - 200,000₫. Feb.2018",
     "source": "OpenTripMap",
     "sourceId": "N5313984045",
@@ -3118,7 +3118,7 @@
   {
     "id": "OTM_VN_37_N5951023685",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Trang An",
     "source": "OpenTripMap",
     "sourceId": "N5951023685",
@@ -3137,7 +3137,7 @@
   {
     "id": "OTM_VN_37_N4496262792",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Trang An Boat Tour Start - Route 1 and 2",
     "source": "OpenTripMap",
     "sourceId": "N4496262792",
@@ -3156,7 +3156,7 @@
   {
     "id": "OTM_VN_37_N5352416127",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Route 2 - Cave 1 Entrance",
     "source": "OpenTripMap",
     "sourceId": "N5352416127",
@@ -3175,7 +3175,7 @@
   {
     "id": "OTM_VN_37_N5607343522",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "close road 2018",
     "source": "OpenTripMap",
     "sourceId": "N5607343522",
@@ -3194,7 +3194,7 @@
   {
     "id": "OTM_VN_37_N5358515921",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Arched Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5358515921",
@@ -3213,7 +3213,7 @@
   {
     "id": "OTM_VN_37_N5358515621",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Bell and Shrine",
     "source": "OpenTripMap",
     "sourceId": "N5358515621",
@@ -3232,7 +3232,7 @@
   {
     "id": "OTM_VN_37_N5358515622",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Foot Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5358515622",
@@ -3251,7 +3251,7 @@
   {
     "id": "OTM_VN_37_N5358515625",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Old Fortress",
     "source": "OpenTripMap",
     "sourceId": "N5358515625",
@@ -3270,7 +3270,7 @@
   {
     "id": "OTM_VN_37_N5662152123",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Floating Pontoon - 3,000₫ Crossing Fee",
     "source": "OpenTripMap",
     "sourceId": "N5662152123",
@@ -3289,7 +3289,7 @@
   {
     "id": "OTM_VN_37_N5354274428",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Van Long Wetlands Nature Reserve",
     "source": "OpenTripMap",
     "sourceId": "N5354274428",
@@ -3308,7 +3308,7 @@
   {
     "id": "OTM_VN_37_N7147741585",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Amazing BenOnTrack scenic road on the rice fields",
     "source": "OpenTripMap",
     "sourceId": "N7147741585",
@@ -3327,7 +3327,7 @@
   {
     "id": "OTM_VN_37_N7178586085",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7178586085",
@@ -3346,7 +3346,7 @@
   {
     "id": "OTM_VN_37_N6707397387",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Three Periods Hall",
     "source": "OpenTripMap",
     "sourceId": "N6707397387",
@@ -3365,7 +3365,7 @@
   {
     "id": "OTM_VN_37_N6707397287",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Tam Chuc Pagoda (main gate)",
     "source": "OpenTripMap",
     "sourceId": "N6707397287",
@@ -3384,7 +3384,7 @@
   {
     "id": "OTM_VN_37_W693878907",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Duc Thanh Ca Temple",
     "source": "OpenTripMap",
     "sourceId": "W693878907",
@@ -3403,8 +3403,8 @@
   {
     "id": "OTM_VN_37_W425239211",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đình Ngọc Động",
+    "city": "Ninh Binh",
+    "name": "Ngoc Dong Communal House",
     "source": "OpenTripMap",
     "sourceId": "W425239211",
     "sourceUrl": "https://opentripmap.com/en/card/W425239211",
@@ -3422,8 +3422,8 @@
   {
     "id": "OTM_VN_37_W511615572",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà thờ Tân Lang",
+    "city": "Ninh Binh",
+    "name": "Nha tho Tan Lang",
     "source": "OpenTripMap",
     "sourceId": "W511615572",
     "sourceUrl": "https://opentripmap.com/en/card/W511615572",
@@ -3441,8 +3441,8 @@
   {
     "id": "OTM_VN_37_W804545969",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Parish Church of Phủ Lý",
+    "city": "Ninh Binh",
+    "name": "Parish Church of Phu Ly",
     "source": "OpenTripMap",
     "sourceId": "W804545969",
     "sourceUrl": "https://opentripmap.com/en/card/W804545969",
@@ -3460,8 +3460,8 @@
   {
     "id": "OTM_VN_37_N6307426385",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Tháp chùa tam trúc",
+    "city": "Ninh Binh",
+    "name": "Thap chua tam truc",
     "source": "OpenTripMap",
     "sourceId": "N6307426385",
     "sourceUrl": "https://opentripmap.com/en/card/N6307426385",
@@ -3479,7 +3479,7 @@
   {
     "id": "OTM_VN_37_N6707397288",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Buddha Sakyamuni Hall",
     "source": "OpenTripMap",
     "sourceId": "N6707397288",
@@ -3498,8 +3498,8 @@
   {
     "id": "OTM_VN_37_N6707397289",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Trung tâm Hội nghị Tam Chúc",
+    "city": "Ninh Binh",
+    "name": "Trung tam Hoi nghi Tam Chuc",
     "source": "OpenTripMap",
     "sourceId": "N6707397289",
     "sourceUrl": "https://opentripmap.com/en/card/N6707397289",
@@ -3517,7 +3517,7 @@
   {
     "id": "OTM_VN_37_W161664822",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Phat Diem Cathedral",
     "source": "OpenTripMap",
     "sourceId": "W161664822",
@@ -3536,7 +3536,7 @@
   {
     "id": "OTM_VN_37_Q73529",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Roman Catholic Diocese of Bui Chu",
     "source": "OpenTripMap",
     "sourceId": "Q73529",
@@ -3555,7 +3555,7 @@
   {
     "id": "OTM_VN_37_Q73481",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Roman Catholic Diocese of Phat Diem",
     "source": "OpenTripMap",
     "sourceId": "Q73481",
@@ -3574,7 +3574,7 @@
   {
     "id": "OTM_VN_37_Q10834009",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Basilica of Immaculate Conception, Phu Nhai",
     "source": "OpenTripMap",
     "sourceId": "Q10834009",
@@ -3593,7 +3593,7 @@
   {
     "id": "OTM_VN_37_Q10748515",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Pho Minh Temple",
     "source": "OpenTripMap",
     "sourceId": "Q10748515",
@@ -3612,7 +3612,7 @@
   {
     "id": "OTM_VN_37_N5348532724",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Kim Son Covered Wooden Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5348532724",
@@ -3631,8 +3631,8 @@
   {
     "id": "OTM_VN_37_Q10748441",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Keo Hành Thiện",
+    "city": "Ninh Binh",
+    "name": "Keo Hanh Thien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748441",
     "sourceUrl": "https://opentripmap.com/en/card/Q10748441",
@@ -3650,8 +3650,8 @@
   {
     "id": "OTM_VN_37_N5281436822",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Kim Sơn, Ninh Bình",
+    "city": "Ninh Binh",
+    "name": "Kim Son, Ninh Binh",
     "source": "OpenTripMap",
     "sourceId": "N5281436822",
     "sourceUrl": "https://opentripmap.com/en/card/N5281436822",
@@ -3669,7 +3669,7 @@
   {
     "id": "OTM_VN_37_W297876178",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Sacred Heart Chapel",
     "source": "OpenTripMap",
     "sourceId": "W297876178",
@@ -3688,7 +3688,7 @@
   {
     "id": "OTM_VN_37_W161671244",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Bell Tower",
     "source": "OpenTripMap",
     "sourceId": "W161671244",
@@ -3707,7 +3707,7 @@
   {
     "id": "OTM_VN_37_N5348990923",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Lourdes Grotto",
     "source": "OpenTripMap",
     "sourceId": "N5348990923",
@@ -3726,8 +3726,8 @@
   {
     "id": "OTM_VN_37_N4888868574",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà thờ Họ Phạm",
+    "city": "Ninh Binh",
+    "name": "Ho Pham Church",
     "source": "OpenTripMap",
     "sourceId": "N4888868574",
     "sourceUrl": "https://opentripmap.com/en/card/N4888868574",
@@ -3745,7 +3745,7 @@
   {
     "id": "OTM_VN_37_N5350260625",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Church",
     "source": "OpenTripMap",
     "sourceId": "N5350260625",
@@ -3764,8 +3764,8 @@
   {
     "id": "OTM_VN_37_N1726872065",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Lạc Thiện",
+    "city": "Ninh Binh",
+    "name": "Lac Thien Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1726872065",
     "sourceUrl": "https://opentripmap.com/en/card/N1726872065",
@@ -3783,7 +3783,7 @@
   {
     "id": "OTM_VN_37_N5348990925",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Men at War Statue",
     "source": "OpenTripMap",
     "sourceId": "N5348990925",
@@ -3802,7 +3802,7 @@
   {
     "id": "OTM_VN_37_N5348990926",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Local Market",
     "source": "OpenTripMap",
     "sourceId": "N5348990926",
@@ -3821,8 +3821,8 @@
   {
     "id": "OTM_VN_37_N4049621016",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Ân Quang",
+    "city": "Ninh Binh",
+    "name": "An Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4049621016",
     "sourceUrl": "https://opentripmap.com/en/card/N4049621016",
@@ -3840,8 +3840,8 @@
   {
     "id": "OTM_VN_37_W161659397",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Đồng Đắc",
+    "city": "Ninh Binh",
+    "name": "Dong Dac Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W161659397",
     "sourceUrl": "https://opentripmap.com/en/card/W161659397",
@@ -3859,7 +3859,7 @@
   {
     "id": "OTM_VN_37_N5358515324",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Ferry Crossing - 8,000₫. One way. Feb.2018",
     "source": "OpenTripMap",
     "sourceId": "N5358515324",
@@ -3878,8 +3878,8 @@
   {
     "id": "OTM_VN_37_W163105323",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Phủ Vân Cát",
+    "city": "Ninh Binh",
+    "name": "Phu Van Cat",
     "source": "OpenTripMap",
     "sourceId": "W163105323",
     "sourceUrl": "https://opentripmap.com/en/card/W163105323",
@@ -3897,8 +3897,8 @@
   {
     "id": "OTM_VN_37_W163105324",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Phủ Vân Cát",
+    "city": "Ninh Binh",
+    "name": "Phu Van Cat",
     "source": "OpenTripMap",
     "sourceId": "W163105324",
     "sourceUrl": "https://opentripmap.com/en/card/W163105324",
@@ -3916,8 +3916,8 @@
   {
     "id": "OTM_VN_37_N4443409292",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đồng lạng - kháng cường- yên khánh- ninh bình",
+    "city": "Ninh Binh",
+    "name": "Dong lang - khang cuong- yen khanh- ninh binh",
     "source": "OpenTripMap",
     "sourceId": "N4443409292",
     "sourceUrl": "https://opentripmap.com/en/card/N4443409292",
@@ -3935,7 +3935,7 @@
   {
     "id": "OTM_VN_37_N8789675753",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "An Thinh Temple",
     "source": "OpenTripMap",
     "sourceId": "N8789675753",
@@ -3954,8 +3954,8 @@
   {
     "id": "OTM_VN_37_N1749150841",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Lăng Mẫu",
+    "city": "Ninh Binh",
+    "name": "Mau Tomb",
     "source": "OpenTripMap",
     "sourceId": "N1749150841",
     "sourceUrl": "https://opentripmap.com/en/card/N1749150841",
@@ -3973,7 +3973,7 @@
   {
     "id": "OTM_VN_37_N5358515326",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Old Church",
     "source": "OpenTripMap",
     "sourceId": "N5358515326",
@@ -3992,7 +3992,7 @@
   {
     "id": "OTM_VN_37_N5358502323",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Large Cathedral",
     "source": "OpenTripMap",
     "sourceId": "N5358502323",
@@ -4011,7 +4011,7 @@
   {
     "id": "OTM_VN_37_N5358515922",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Ferry Crossing - 7,000₫. One way. Feb.2018",
     "source": "OpenTripMap",
     "sourceId": "N5358515922",
@@ -4030,8 +4030,8 @@
   {
     "id": "OTM_VN_37_W886895055",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nghĩa trang Trà Thủy",
+    "city": "Ninh Binh",
+    "name": "Nghia trang Tra Thuy",
     "source": "OpenTripMap",
     "sourceId": "W886895055",
     "sourceUrl": "https://opentripmap.com/en/card/W886895055",
@@ -4049,7 +4049,7 @@
   {
     "id": "OTM_VN_37_N5358515327",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Luong Pagoda Covered Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5358515327",
@@ -4068,8 +4068,8 @@
   {
     "id": "OTM_VN_37_W886905149",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Khu tưởng niệm cố TBT Trường Chinh",
+    "city": "Ninh Binh",
+    "name": "Khu tuong niem co TBT Truong Chinh",
     "source": "OpenTripMap",
     "sourceId": "W886905149",
     "sourceUrl": "https://opentripmap.com/en/card/W886905149",
@@ -4087,8 +4087,8 @@
   {
     "id": "OTM_VN_37_N4530874190",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "an ninh thôn",
+    "city": "Ninh Binh",
+    "name": "an ninh thon",
     "source": "OpenTripMap",
     "sourceId": "N4530874190",
     "sourceUrl": "https://opentripmap.com/en/card/N4530874190",
@@ -4106,8 +4106,8 @@
   {
     "id": "OTM_VN_37_N8318512812",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Đông",
+    "city": "Ninh Binh",
+    "name": "Dong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8318512812",
     "sourceUrl": "https://opentripmap.com/en/card/N8318512812",
@@ -4125,8 +4125,8 @@
   {
     "id": "OTM_VN_37_W772876622",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nghĩa Trang liệt sĩ xã Thọ Nghiệp",
+    "city": "Ninh Binh",
+    "name": "Nghia Trang liet si xa Tho Nghiep",
     "source": "OpenTripMap",
     "sourceId": "W772876622",
     "sourceUrl": "https://opentripmap.com/en/card/W772876622",
@@ -4144,8 +4144,8 @@
   {
     "id": "OTM_VN_37_W886897748",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nghĩa trang Quần Cống",
+    "city": "Ninh Binh",
+    "name": "Nghia trang Quan Cong",
     "source": "OpenTripMap",
     "sourceId": "W886897748",
     "sourceUrl": "https://opentripmap.com/en/card/W886897748",
@@ -4163,8 +4163,8 @@
   {
     "id": "OTM_VN_37_N1749371775",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "UBND Giao Lạc",
+    "city": "Ninh Binh",
+    "name": "UBND Giao Lac",
     "source": "OpenTripMap",
     "sourceId": "N1749371775",
     "sourceUrl": "https://opentripmap.com/en/card/N1749371775",
@@ -4182,8 +4182,8 @@
   {
     "id": "OTM_VN_37_W886895053",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà thờ tổ họ Phạm",
+    "city": "Ninh Binh",
+    "name": "to ho Pham Church",
     "source": "OpenTripMap",
     "sourceId": "W886895053",
     "sourceUrl": "https://opentripmap.com/en/card/W886895053",
@@ -4201,7 +4201,7 @@
   {
     "id": "OTM_VN_37_N7236153086",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Lotte Cinema",
     "source": "OpenTripMap",
     "sourceId": "N7236153086",
@@ -4220,7 +4220,7 @@
   {
     "id": "OTM_VN_37_W752018075",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Olympiastadion",
     "source": "OpenTripMap",
     "sourceId": "W752018075",
@@ -4239,8 +4239,8 @@
   {
     "id": "OTM_VN_37_N5065270751",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà thờ lớn",
+    "city": "Ninh Binh",
+    "name": "lon Church",
     "source": "OpenTripMap",
     "sourceId": "N5065270751",
     "sourceUrl": "https://opentripmap.com/en/card/N5065270751",
@@ -4258,8 +4258,8 @@
   {
     "id": "OTM_VN_37_N5059604715",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Mộ nhà thơ Trần Tế Xương",
+    "city": "Ninh Binh",
+    "name": "Mo nha tho Tran Te Xuong",
     "source": "OpenTripMap",
     "sourceId": "N5059604715",
     "sourceUrl": "https://opentripmap.com/en/card/N5059604715",
@@ -4277,8 +4277,8 @@
   {
     "id": "OTM_VN_37_N8512657017",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Cả",
+    "city": "Ninh Binh",
+    "name": "Ca Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8512657017",
     "sourceUrl": "https://opentripmap.com/en/card/N8512657017",
@@ -4296,8 +4296,8 @@
   {
     "id": "OTM_VN_37_W918137535",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nghĩa trang liệt sỹ Lộc Hạ",
+    "city": "Ninh Binh",
+    "name": "Nghia trang liet sy Loc Ha",
     "source": "OpenTripMap",
     "sourceId": "W918137535",
     "sourceUrl": "https://opentripmap.com/en/card/W918137535",
@@ -4315,7 +4315,7 @@
   {
     "id": "OTM_VN_37_N7236288185",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Shrine and View of Red River",
     "source": "OpenTripMap",
     "sourceId": "N7236288185",
@@ -4334,8 +4334,8 @@
   {
     "id": "OTM_VN_37_W770242604",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Bảo tàng tỉnh Nam Đinh",
+    "city": "Ninh Binh",
+    "name": "tinh Nam Dinh Museum",
     "source": "OpenTripMap",
     "sourceId": "W770242604",
     "sourceUrl": "https://opentripmap.com/en/card/W770242604",
@@ -4353,7 +4353,7 @@
   {
     "id": "OTM_VN_37_W161668643",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Nam Thanh Theatre",
     "source": "OpenTripMap",
     "sourceId": "W161668643",
@@ -4372,7 +4372,7 @@
   {
     "id": "OTM_VN_37_N5061218090",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "3-2",
     "source": "OpenTripMap",
     "sourceId": "N5061218090",
@@ -4391,8 +4391,8 @@
   {
     "id": "OTM_VN_37_N5059636986",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Trung tâm điện ảnh sinh viên",
+    "city": "Ninh Binh",
+    "name": "Trung tam dien anh sinh vien",
     "source": "OpenTripMap",
     "sourceId": "N5059636986",
     "sourceUrl": "https://opentripmap.com/en/card/N5059636986",
@@ -4410,7 +4410,7 @@
   {
     "id": "OTM_VN_37_N3017769609",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "St Peter's statue",
     "source": "OpenTripMap",
     "sourceId": "N3017769609",
@@ -4429,7 +4429,7 @@
   {
     "id": "OTM_VN_37_W297876176",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Saint Peter Chapel",
     "source": "OpenTripMap",
     "sourceId": "W297876176",
@@ -4448,7 +4448,7 @@
   {
     "id": "OTM_VN_37_W297876177",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Saint Roch Chapel",
     "source": "OpenTripMap",
     "sourceId": "W297876177",
@@ -4467,8 +4467,8 @@
   {
     "id": "OTM_VN_37_W160544890",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đền Nguyễn Công Trứ",
+    "city": "Ninh Binh",
+    "name": "Nguyen Cong Tru Temple",
     "source": "OpenTripMap",
     "sourceId": "W160544890",
     "sourceUrl": "https://opentripmap.com/en/card/W160544890",
@@ -4486,8 +4486,8 @@
   {
     "id": "OTM_VN_37_N2593665548",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà Thờ Trung Linh",
+    "city": "Ninh Binh",
+    "name": "Trung Linh Church",
     "source": "OpenTripMap",
     "sourceId": "N2593665548",
     "sourceUrl": "https://opentripmap.com/en/card/N2593665548",
@@ -4505,8 +4505,8 @@
   {
     "id": "OTM_VN_37_W773078223",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đền - Chùa Tự Lạc",
+    "city": "Ninh Binh",
+    "name": "- Chua Tu Lac Temple",
     "source": "OpenTripMap",
     "sourceId": "W773078223",
     "sourceUrl": "https://opentripmap.com/en/card/W773078223",
@@ -4524,8 +4524,8 @@
   {
     "id": "OTM_VN_37_W773078222",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đền làng Lạc Nghiệp",
+    "city": "Ninh Binh",
+    "name": "lang Lac Nghiep Temple",
     "source": "OpenTripMap",
     "sourceId": "W773078222",
     "sourceUrl": "https://opentripmap.com/en/card/W773078222",
@@ -4543,8 +4543,8 @@
   {
     "id": "OTM_VN_37_W886897750",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà thờ tổ họ Ngô",
+    "city": "Ninh Binh",
+    "name": "to ho Ngo Church",
     "source": "OpenTripMap",
     "sourceId": "W886897750",
     "sourceUrl": "https://opentripmap.com/en/card/W886897750",
@@ -4562,8 +4562,8 @@
   {
     "id": "OTM_VN_37_W886895052",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Trà Thủy",
+    "city": "Ninh Binh",
+    "name": "Tra Thuy Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W886895052",
     "sourceUrl": "https://opentripmap.com/en/card/W886895052",
@@ -4581,8 +4581,8 @@
   {
     "id": "OTM_VN_37_W917223595",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà thờ Khoái Đồng",
+    "city": "Ninh Binh",
+    "name": "Khoai Dong Church",
     "source": "OpenTripMap",
     "sourceId": "W917223595",
     "sourceUrl": "https://opentripmap.com/en/card/W917223595",
@@ -4600,8 +4600,8 @@
   {
     "id": "OTM_VN_37_W918491414",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Phù Nghĩa",
+    "city": "Ninh Binh",
+    "name": "Phu Nghia Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W918491414",
     "sourceUrl": "https://opentripmap.com/en/card/W918491414",
@@ -4619,8 +4619,8 @@
   {
     "id": "OTM_VN_37_W770242605",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Bảo tàng dệt may Việt Nam",
+    "city": "Ninh Binh",
+    "name": "det may Viet Nam Museum",
     "source": "OpenTripMap",
     "sourceId": "W770242605",
     "sourceUrl": "https://opentripmap.com/en/card/W770242605",
@@ -4638,8 +4638,8 @@
   {
     "id": "OTM_VN_37_W297876179",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà truyền thống",
+    "city": "Ninh Binh",
+    "name": "Nha truyen thong",
     "source": "OpenTripMap",
     "sourceId": "W297876179",
     "sourceUrl": "https://opentripmap.com/en/card/W297876179",
@@ -4657,8 +4657,8 @@
   {
     "id": "OTM_VN_37_N6338351682",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "nhà văn hóa - Bảo Tàng xã Liên Minh",
+    "city": "Ninh Binh",
+    "name": "nha van hoa - Bao Tang xa Lien Minh",
     "source": "OpenTripMap",
     "sourceId": "N6338351682",
     "sourceUrl": "https://opentripmap.com/en/card/N6338351682",
@@ -4676,8 +4676,8 @@
   {
     "id": "OTM_VN_37_W161870867",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Rạp chiếu bóng Kim Mâu",
+    "city": "Ninh Binh",
+    "name": "Rap chieu bong Kim Mau",
     "source": "OpenTripMap",
     "sourceId": "W161870867",
     "sourceUrl": "https://opentripmap.com/en/card/W161870867",
@@ -4695,7 +4695,7 @@
   {
     "id": "OTM_VN_37_N4285695789",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Big C. Lotteria, Lotte Cinema",
     "source": "OpenTripMap",
     "sourceId": "N4285695789",
@@ -4714,7 +4714,7 @@
   {
     "id": "OTM_VN_37_N3017769605",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Statue of Christ",
     "source": "OpenTripMap",
     "sourceId": "N3017769605",
@@ -4733,7 +4733,7 @@
   {
     "id": "OTM_VN_37_N3017769608",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "St Paul's statue",
     "source": "OpenTripMap",
     "sourceId": "N3017769608",
@@ -4752,7 +4752,7 @@
   {
     "id": "OTM_VN_37_N3017769607",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Calvary",
     "source": "OpenTripMap",
     "sourceId": "N3017769607",
@@ -4771,8 +4771,8 @@
   {
     "id": "OTM_VN_37_N3017769606",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Núi Lộ Đức",
+    "city": "Ninh Binh",
+    "name": "Lo Duc Mountain",
     "source": "OpenTripMap",
     "sourceId": "N3017769606",
     "sourceUrl": "https://opentripmap.com/en/card/N3017769606",
@@ -4790,8 +4790,8 @@
   {
     "id": "OTM_VN_37_N8789672620",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nghĩa trang liệt sĩ Xã Nghĩa Thái",
+    "city": "Ninh Binh",
+    "name": "Nghia trang liet si Xa Nghia Thai",
     "source": "OpenTripMap",
     "sourceId": "N8789672620",
     "sourceUrl": "https://opentripmap.com/en/card/N8789672620",
@@ -4809,8 +4809,8 @@
   {
     "id": "OTM_VN_37_W886904068",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Khu tưởng niệm liệt sĩ huyện Xuân Trường",
+    "city": "Ninh Binh",
+    "name": "Khu tuong niem liet si huyen Xuan Truong",
     "source": "OpenTripMap",
     "sourceId": "W886904068",
     "sourceUrl": "https://opentripmap.com/en/card/W886904068",
@@ -4828,8 +4828,8 @@
   {
     "id": "OTM_VN_37_N1274538648",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Tượng TBT Trường Chinh",
+    "city": "Ninh Binh",
+    "name": "Tuong TBT Truong Chinh",
     "source": "OpenTripMap",
     "sourceId": "N1274538648",
     "sourceUrl": "https://opentripmap.com/en/card/N1274538648",
@@ -4847,8 +4847,8 @@
   {
     "id": "OTM_VN_37_N5059604711",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Tượng đài Trần Hưng Đạo",
+    "city": "Ninh Binh",
+    "name": "Tuong dai Tran Hung Dao",
     "source": "OpenTripMap",
     "sourceId": "N5059604711",
     "sourceUrl": "https://opentripmap.com/en/card/N5059604711",
@@ -4866,8 +4866,8 @@
   {
     "id": "OTM_VN_37_W886897749",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nghĩa trang Quần Cống",
+    "city": "Ninh Binh",
+    "name": "Nghia trang Quan Cong",
     "source": "OpenTripMap",
     "sourceId": "W886897749",
     "sourceUrl": "https://opentripmap.com/en/card/W886897749",
@@ -4885,7 +4885,7 @@
   {
     "id": "OTM_VN_37_W297876175",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Saint Joseph Chapel",
     "source": "OpenTripMap",
     "sourceId": "W297876175",
@@ -4904,7 +4904,7 @@
   {
     "id": "OTM_VN_37_N8789672821",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Tran Khe Temple",
     "source": "OpenTripMap",
     "sourceId": "N8789672821",
@@ -4923,7 +4923,7 @@
   {
     "id": "OTM_VN_37_N8789675821",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Thuong Ky Temple",
     "source": "OpenTripMap",
     "sourceId": "N8789675821",
@@ -4942,7 +4942,7 @@
   {
     "id": "OTM_VN_37_N8789672718",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Thuong Ky pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8789672718",
@@ -4961,8 +4961,8 @@
   {
     "id": "OTM_VN_37_W773731956",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà thờ Quần Cống",
+    "city": "Ninh Binh",
+    "name": "Quan Cong Church",
     "source": "OpenTripMap",
     "sourceId": "W773731956",
     "sourceUrl": "https://opentripmap.com/en/card/W773731956",
@@ -4980,8 +4980,8 @@
   {
     "id": "OTM_VN_37_W917303370",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Phụ Long",
+    "city": "Ninh Binh",
+    "name": "Phu Long",
     "source": "OpenTripMap",
     "sourceId": "W917303370",
     "sourceUrl": "https://opentripmap.com/en/card/W917303370",
@@ -4999,7 +4999,7 @@
   {
     "id": "OTM_VN_37_W297876180",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Phat Diem Rock Church",
     "source": "OpenTripMap",
     "sourceId": "W297876180",
@@ -5018,8 +5018,8 @@
   {
     "id": "OTM_VN_37_W773737996",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Cát Tường",
+    "city": "Ninh Binh",
+    "name": "Cat Tuong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W773737996",
     "sourceUrl": "https://opentripmap.com/en/card/W773737996",
@@ -5037,8 +5037,8 @@
   {
     "id": "OTM_VN_37_W163105543",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Phủ Tiên Hương",
+    "city": "Ninh Binh",
+    "name": "Phu Tien Huong",
     "source": "OpenTripMap",
     "sourceId": "W163105543",
     "sourceUrl": "https://opentripmap.com/en/card/W163105543",
@@ -5056,8 +5056,8 @@
   {
     "id": "OTM_VN_37_N8512652021",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Phụ Long",
+    "city": "Ninh Binh",
+    "name": "Phu Long Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8512652021",
     "sourceUrl": "https://opentripmap.com/en/card/N8512652021",
@@ -5075,8 +5075,8 @@
   {
     "id": "OTM_VN_37_W916865965",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Vọng Cung",
+    "city": "Ninh Binh",
+    "name": "Vong Cung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W916865965",
     "sourceUrl": "https://opentripmap.com/en/card/W916865965",
@@ -5094,8 +5094,8 @@
   {
     "id": "OTM_VN_37_W773738026",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Lạc Nghiệp",
+    "city": "Ninh Binh",
+    "name": "Lac Nghiep Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W773738026",
     "sourceUrl": "https://opentripmap.com/en/card/W773738026",
@@ -5113,7 +5113,7 @@
   {
     "id": "OTM_VN_37_N5349009821",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Luu Phuong Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5349009821",
@@ -5132,7 +5132,7 @@
   {
     "id": "OTM_VN_37_N5348990924",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Father Six Tomb",
     "source": "OpenTripMap",
     "sourceId": "N5348990924",
@@ -5151,7 +5151,7 @@
   {
     "id": "OTM_VN_37_N5348989126",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "The Lake",
     "source": "OpenTripMap",
     "sourceId": "N5348989126",
@@ -5170,7 +5170,7 @@
   {
     "id": "OTM_VN_37_N5361240624",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Luong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5361240624",
@@ -5189,7 +5189,7 @@
   {
     "id": "OTM_VN_37_N3017769604",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Bethlehem Grotto",
     "source": "OpenTripMap",
     "sourceId": "N3017769604",
@@ -5208,8 +5208,8 @@
   {
     "id": "OTM_VN_37_N2593687528",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Phúc Lâm",
+    "city": "Ninh Binh",
+    "name": "Phuc Lam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2593687528",
     "sourceUrl": "https://opentripmap.com/en/card/N2593687528",
@@ -5227,7 +5227,7 @@
   {
     "id": "OTM_VN_37_N4712948589",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Bo Xa pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4712948589",
@@ -5246,8 +5246,8 @@
   {
     "id": "OTM_VN_37_N4900690486",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đền Trần Thương",
+    "city": "Ninh Binh",
+    "name": "Tran Thuong Temple",
     "source": "OpenTripMap",
     "sourceId": "N4900690486",
     "sourceUrl": "https://opentripmap.com/en/card/N4900690486",
@@ -5265,8 +5265,8 @@
   {
     "id": "OTM_VN_37_N4886978066",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa làng Đồng Yên",
+    "city": "Ninh Binh",
+    "name": "lang Dong Yen Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4886978066",
     "sourceUrl": "https://opentripmap.com/en/card/N4886978066",
@@ -5284,8 +5284,8 @@
   {
     "id": "OTM_VN_37_N4900690923",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Chùa Thông",
+    "city": "Ninh Binh",
+    "name": "Thong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4900690923",
     "sourceUrl": "https://opentripmap.com/en/card/N4900690923",
@@ -5303,8 +5303,8 @@
   {
     "id": "OTM_VN_37_N4886977396",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Đình làng Đồng Yên",
+    "city": "Ninh Binh",
+    "name": "lang Dong Yen Communal House",
     "source": "OpenTripMap",
     "sourceId": "N4886977396",
     "sourceUrl": "https://opentripmap.com/en/card/N4886977396",
@@ -5322,8 +5322,8 @@
   {
     "id": "OTM_VN_37_N4886972160",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
-    "name": "Nhà thờ họ Trần Duy tộc",
+    "city": "Ninh Binh",
+    "name": "ho Tran Duy toc Church",
     "source": "OpenTripMap",
     "sourceId": "N4886972160",
     "sourceUrl": "https://opentripmap.com/en/card/N4886972160",
@@ -5341,7 +5341,7 @@
   {
     "id": "OTM_VN_37_R7128004",
     "destinationId": "VN_37",
-    "city": "Ninh Bình",
+    "city": "Ninh Binh",
     "name": "Xuan Thuy National Park",
     "source": "OpenTripMap",
     "sourceId": "R7128004",

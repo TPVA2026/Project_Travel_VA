@@ -1,7 +1,7 @@
 [
   {
-    "from": "Hà Nội",
-    "to": "Huế",
+    "from": "Ha Noi",
+    "to": "Hue",
     "kindOfTransport": "bus",
     "price": 400000,
     "id": "TRANSPORT_H_01",
@@ -22,8 +22,8 @@
     "toEn": "Hue"
   },
   {
-    "from": "Hà Nội",
-    "to": "Huế",
+    "from": "Ha Noi",
+    "to": "Hue",
     "kindOfTransport": "train",
     "price": 455000,
     "id": "TRANSPORT_H_02",
@@ -44,8 +44,8 @@
     "toEn": "Hue"
   },
   {
-    "from": "Hà Nội",
-    "to": "Huế",
+    "from": "Ha Noi",
+    "to": "Hue",
     "kindOfTransport": "flight",
     "price": 949781,
     "id": "TRANSPORT_H_03",
@@ -66,8 +66,8 @@
     "toEn": "Hue"
   },
   {
-    "from": "Thành phố Hồ Chí Minh",
-    "to": "Huế",
+    "from": "Ho Chi Minh City",
+    "to": "Hue",
     "kindOfTransport": "bus",
     "price": 500000,
     "id": "TRANSPORT_H_04",
@@ -88,8 +88,8 @@
     "toEn": "Hue"
   },
   {
-    "from": "Thành phố Hồ Chí Minh",
-    "to": "Huế",
+    "from": "Ho Chi Minh City",
+    "to": "Hue",
     "kindOfTransport": "train",
     "price": 694000,
     "id": "TRANSPORT_H_05",
@@ -110,8 +110,8 @@
     "toEn": "Hue"
   },
   {
-    "from": "Thành phố Hồ Chí Minh",
-    "to": "Huế",
+    "from": "Ho Chi Minh City",
+    "to": "Hue",
     "kindOfTransport": "flight",
     "price": 1165781,
     "id": "TRANSPORT_H_06",
@@ -132,8 +132,8 @@
     "toEn": "Hue"
   },
   {
-    "from": "Đà Nẵng",
-    "to": "Huế",
+    "from": "Da Nang",
+    "to": "Hue",
     "kindOfTransport": "bus",
     "price": 180000,
     "id": "TRANSPORT_H_07",
@@ -154,8 +154,8 @@
     "toEn": "Hue"
   },
   {
-    "from": "Đà Nẵng",
-    "to": "Huế",
+    "from": "Da Nang",
+    "to": "Hue",
     "kindOfTransport": "train",
     "price": 77000,
     "id": "TRANSPORT_H_08",
@@ -177,7 +177,7 @@
   },
   {
     "from": "Nha Trang",
-    "to": "Huế",
+    "to": "Hue",
     "kindOfTransport": "train",
     "price": 457000,
     "id": "TRANSPORT_H_09",
