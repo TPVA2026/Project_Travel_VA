@@ -4,7 +4,10 @@ function decodeClaims(token) {
   try {
     const encoded = token.split('.')[1]
     const normalized = encoded.replace(/-/g, '+').replace(/_/g, '/')
-    return JSON.parse(atob(normalized))
+    const padded = normalized.padEnd(normalized.length + ((4 - (normalized.length % 4)) % 4), '=')
+    const binary = atob(padded)
+    const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0))
+    return JSON.parse(new TextDecoder().decode(bytes))
   } catch {
     return null
   }

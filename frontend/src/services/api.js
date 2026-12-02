@@ -248,7 +248,7 @@ export async function fetchDestinations() {
 export async function fetchDestinationPlaceCatalog(destination) {
   if (!destination) return [];
   const query = new URLSearchParams({ destination, catalog: 'true' });
-  const response = await fetch(apiUrl(`/api/v1/places?${query}`));
+  const response = await fetch(apiUrl(`/api/v1/places?${query}`), { cache: "no-store" });
   if (!response.ok) throw new Error('Could not load places for this destination.');
   const body = await response.json();
   if (!Array.isArray(body.places)) throw new Error('The place catalog is invalid.');
@@ -263,7 +263,7 @@ export async function fetchPlaceCatalog({ ids, destination } = {}) {
     const query = new URLSearchParams();
     if (destination) query.set('destination', destination);
     uniqueIds.slice(offset, offset + 100).forEach((id) => query.append('ids', id));
-    const response = await fetch(apiUrl(`/api/v1/places?${query}`));
+    const response = await fetch(apiUrl(`/api/v1/places?${query}`), { cache: "no-store" });
     if (!response.ok) throw new Error('Could not load the place name catalog.');
     const body = await response.json();
     if (!Array.isArray(body.places)) throw new Error('The place catalog is invalid.');

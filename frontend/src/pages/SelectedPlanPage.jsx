@@ -22,11 +22,11 @@ import {
 } from '../services/tripEstimate.js'
 import { applyStopChange, getValidAlternatives } from '../services/itineraryEdit.js'
 import ItineraryTimeline from '../components/itinerary/ItineraryTimeline.jsx'
+import PlacesQuickView from '../components/itinerary/PlacesQuickView.jsx'
 import StopAlternativesDialog from '../components/itinerary/StopAlternativesDialog.jsx'
 import EstimatedTripTotal from '../components/itinerary/EstimatedTripTotal.jsx'
 import EstimateDetails from '../components/itinerary/EstimateDetails.jsx'
 import TripServices from '../components/itinerary/TripServices.jsx'
-import RouteOverview from '../components/itinerary/RouteOverview.jsx'
 import TripChecklist from '../components/itinerary/TripChecklist.jsx'
 import TripProgress from '../components/TripProgress.jsx'
 import Loading from '../components/common/Loading.jsx'
@@ -80,7 +80,6 @@ export default function SelectedPlanPage() {
   const [checkedChecklist, setCheckedChecklist] = useState({})
   const checklistRef = useRef(null)
 
-  const [editMode, setEditMode] = useState(false)
   const [editTarget, setEditTarget] = useState(null)
   const [editStatus, setEditStatus] = useState('idle')
   const [editError, setEditError] = useState('')
@@ -420,19 +419,6 @@ export default function SelectedPlanPage() {
   const dayCount = plan?.days?.length || 0
   const activityCount =
     plan?.days?.reduce((count, day) => count + (day.activities?.length || 0), 0) || 0
-  const editableStopCount =
-    plan?.days?.reduce(
-      (count, day) =>
-        count +
-        (day.activities || []).filter(
-          (activity) =>
-            activity.type === 'sightseeing' ||
-            activity.type === 'attraction' ||
-            activity.type === 'dining' ||
-            activity.type === 'meal'
-        ).length,
-      0
-    ) || 0
   const scheduleDays = orderScheduleDays(plan?.days)
   const scheduleDayNumbers = scheduleDays.map((_, index) => index + 1)
   const selectedScheduleDay = scheduleDayNumbers.includes(activeScheduleDay)
@@ -586,6 +572,8 @@ export default function SelectedPlanPage() {
             </div>
           )}
 
+          <EstimatedTripTotal estimate={estimate} dayCount={dayCount} resolveName={resolveName} />
+
           <section
             className="selected-itinerary selected-wide"
             aria-label="Trip overview and daily schedule"
@@ -704,40 +692,10 @@ export default function SelectedPlanPage() {
                     <div>
                       <h3 className="itinerary-heading">Daily schedule</h3>
                       <p className="muted small">
-                        {editMode
-                          ? 'Pick “Change stop” on a card to swap it for a valid alternative.'
-                          : 'Choose a day to focus on its stops.'}
+                        Tap <strong>Change</strong> on any stop to swap it for a nearby alternative.
                       </p>
                     </div>
                     <div className="schedule-header-actions no-print">
-                      <button
-                        type="button"
-                        className={`action-chip action-chip--primary edit-mode-btn${editMode ? ' is-active' : ''}`}
-                        aria-pressed={editMode}
-                        title={
-                          editMode
-                            ? 'Finish editing and keep your changes'
-                            : 'Swap any stop for a valid alternative'
-                        }
-                        onClick={() => {
-                          setEditTarget(null)
-                          setEditError('')
-                          setEditStatus('idle')
-                          setEditMode((value) => !value)
-                        }}
-                      >
-                        <span className="action-chip-icon" aria-hidden="true">
-                          <Icon name={editMode ? 'check' : 'edit'} size={16} />
-                        </span>
-                        <span className="action-chip-text">
-                          <strong>{editMode ? 'Done editing' : 'Edit stops'}</strong>
-                          <small>
-                            {editMode
-                              ? 'Tap “Change stop” on a card'
-                              : `${editableStopCount} ${editableStopCount === 1 ? 'stop' : 'stops'} you can change`}
-                          </small>
-                        </span>
-                      </button>
                       <button
                         type="button"
                         className="action-chip print-schedule-btn"
@@ -810,7 +768,6 @@ export default function SelectedPlanPage() {
                     placesById={placesById}
                     activitySources={activitySources}
                     destinationLabel={destinationLabel}
-                    editMode={editMode}
                     onEditStop={handleEditStop}
                   />
                 </div>
@@ -818,10 +775,15 @@ export default function SelectedPlanPage() {
             </div>
           </section>
 
-          <EstimatedTripTotal estimate={estimate} dayCount={dayCount} resolveName={resolveName} />
+          <PlacesQuickView
+            days={scheduleDays}
+            placesById={placesById}
+            resolveName={resolveName}
+            destinationId={plan.destinationId}
+          />
+
           <EstimateDetails plan={plan} estimate={estimate} resolveName={resolveName} />
           <TripServices plan={plan} />
-          <RouteOverview plan={plan} placesById={placesById} />
 
           {checklistItems.length > 0 && (
             <TripChecklist
