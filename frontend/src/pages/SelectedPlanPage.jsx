@@ -54,7 +54,7 @@ function orderScheduleDays(days) {
 }
 
 export default function SelectedPlanPage() {
-  const { user, isGoogleConfigured } = useAuth()
+  const { user } = useAuth()
   const navigate = useNavigate()
   const [params] = useSearchParams()
   const queryId = params.get('id')
@@ -85,6 +85,7 @@ export default function SelectedPlanPage() {
   const [editError, setEditError] = useState('')
   const [editToast, setEditToast] = useState(null)
   const editTimerRef = useRef(null)
+  const redirectTimerRef = useRef(null)
 
   const estimate = useMemo(() => getPlanEstimate(plan), [plan])
   const checklistItems = useMemo(() => getTripChecklistItems(plan), [plan])
@@ -181,18 +182,27 @@ export default function SelectedPlanPage() {
   useEffect(
     () => () => {
       if (editTimerRef.current) window.clearTimeout(editTimerRef.current)
+      if (redirectTimerRef.current) window.clearTimeout(redirectTimerRef.current)
     },
     []
   )
+
+  const scheduleRedirect = useCallback((to, options) => {
+    if (redirectTimerRef.current) window.clearTimeout(redirectTimerRef.current)
+    redirectTimerRef.current = window.setTimeout(() => {
+      redirectTimerRef.current = null
+      navigate(to, options)
+    }, 2000)
+  }, [navigate])
 
   const handleToggleChoose = async () => {
     if (!plan) return
     setActionMessage('')
     if (!user) {
-      setSelectedPlan(plan)
-      setIsChosen(true)
-      setCelebrate(true)
-      setBanner({ kind: 'saved', localOnly: true })
+      const returnId = plan.planId || plan.id || activePlanId
+      const returnTo = returnId ? `/selected?id=${encodeURIComponent(returnId)}` : '/selected'
+      setBanner({ kind: 'auth' })
+      scheduleRedirect('/signin', { state: { from: returnTo } })
       return
     }
     try {
@@ -535,39 +545,39 @@ export default function SelectedPlanPage() {
         <>
           {banner && (
             <div className="trip-toast">
-              <div className={`chosen-header-banner${banner.kind === 'removed' ? ' is-removed' : ''}`} role="status">
+              <div
+                className={`chosen-header-banner${banner.kind === 'removed' ? ' is-removed' : ''}${banner.kind === 'auth' ? ' is-auth' : ''}`}
+                role="status"
+              >
                 <div className="chosen-header-content">
                   <span className="chosen-badge-icon" aria-hidden="true">
-                    <Icon name={banner.kind === 'removed' ? 'info' : 'star'} size={22} />
+                    <Icon name={banner.kind === 'saved' ? 'star' : 'info'} size={22} />
                   </span>
                   <div>
                     <strong className="chosen-header-title">
-                      {banner.kind === 'removed' ? 'Removed from your trip' : 'Saved to your trip'}
+                      {banner.kind === 'removed'
+                        ? 'Removed from your trip'
+                        : banner.kind === 'auth'
+                          ? 'Sign in to save this trip'
+                          : 'Saved to your trip'}
                     </strong>
                     <p className="chosen-header-sub">
                       {banner.kind === 'removed'
                         ? 'You can add this plan again from the trip card.'
-                        : banner.localOnly
-                          ? 'Saved in this browser. Sign in when you want to sync to My Trips.'
+                        : banner.kind === 'auth'
+                          ? 'Taking you to sign in…'
                           : 'Saved to My Trips. Compare other plans whenever you like.'}
                     </p>
                   </div>
                 </div>
-                <div className="chosen-header-actions">
-                  {banner.localOnly && isGoogleConfigured && (
-                    <Link
-                      to="/signin"
-                      state={{ from: `/selected?id=${encodeURIComponent(plan?.planId || plan?.id || '')}` }}
-                      className="btn btn-primary"
-                    >
-                      Sign in
+                {banner.kind !== 'auth' && (
+                  <div className="chosen-header-actions">
+                    <Link to="/results" className="btn btn-outline chosen-compare-link">
+                      <Icon name="swap" size={16} />
+                      Compare plans
                     </Link>
-                  )}
-                  <Link to="/results" className="btn btn-outline chosen-compare-link">
-                    <Icon name="swap" size={16} />
-                    Compare plans
-                  </Link>
-                </div>
+                  </div>
+                )}
               </div>
             </div>
           )}
