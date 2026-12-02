@@ -4905,26 +4905,31 @@ textarea {
 }
 
 /* Removed state: keep the warm paper look with dark text. */
-.chosen-header-banner.is-removed {
+.chosen-header-banner.is-removed,
+.chosen-header-banner.is-auth {
   border-color: #f0dfb8;
   background: #fff4d9;
   color: var(--rv-ink);
 }
 
-.chosen-header-banner.is-removed .chosen-header-title {
+.chosen-header-banner.is-removed .chosen-header-title,
+.chosen-header-banner.is-auth .chosen-header-title {
   color: var(--rv-ink);
 }
 
-.chosen-header-banner.is-removed .chosen-header-sub {
+.chosen-header-banner.is-removed .chosen-header-sub,
+.chosen-header-banner.is-auth .chosen-header-sub {
   color: var(--rv-ink-soft);
 }
 
-.chosen-header-banner.is-removed .chosen-badge-icon {
+.chosen-header-banner.is-removed .chosen-badge-icon,
+.chosen-header-banner.is-auth .chosen-badge-icon {
   background: #fffaf0;
   color: var(--rv-ink);
 }
 
-.chosen-header-banner.is-removed .chosen-compare-link {
+.chosen-header-banner.is-removed .chosen-compare-link,
+.chosen-header-banner.is-auth .chosen-compare-link {
   border-color: #e8d8ba;
   background: rgba(255, 255, 255, 0.62);
   color: var(--rv-ink);
