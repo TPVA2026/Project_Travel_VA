@@ -54,7 +54,7 @@ function buildStops(days, placesById, resolveName) {
         typeLabel: TYPE_LABEL[type] || 'Sightseeing',
         timeLabel: `Day ${dayNumber} · ${formatStopTime(activity)}`,
         hours: hours ? `Open ${hours}` : 'Opening hours unknown',
-        description: place?.description || place?.descriptionEn || place?.intro || activity?.reason || 'A memorable stop on your itinerary.',
+        description: place?.intro || place?.description || place?.descriptionEn || activity?.reason || 'A memorable stop on your itinerary.',
         image,
       })
     })
