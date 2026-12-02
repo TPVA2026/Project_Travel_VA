@@ -4847,11 +4847,17 @@ textarea {
 
 .activity-name-row {
   position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
 }
 
 .activity-name-anchor {
   position: relative;
   display: inline-flex;
+  flex: 1 1 auto;
+  min-width: 0;
   max-width: 100%;
 }
 
@@ -10922,39 +10928,60 @@ body {
   }
 }
 
-.activity-card.is-editable {
-  border-color: var(--rv-terra-soft);
-  box-shadow: 0 0 0 1px var(--rv-terra-soft);
-}
-
-.activity-edit-row {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 10px;
-}
-
 .activity-edit-btn {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 5px 11px;
+  flex: none;
+  min-height: 34px;
+  padding: 6px 12px;
   border: 1px solid var(--rv-terra);
   border-radius: 999px;
   background: var(--rv-paper);
   color: var(--rv-terra-dark);
   font-size: 0.76rem;
   font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
   cursor: pointer;
-  transition: background 0.15s ease, color 0.15s ease;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease,
+    box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.activity-edit-btn .icon {
+  transition: transform 0.2s ease;
 }
 
 .activity-edit-btn:hover {
-  background: var(--rv-terra-soft);
+  background: var(--rv-terra);
+  border-color: var(--rv-terra-dark);
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(164, 91, 40, 0.24);
+}
+
+.activity-edit-btn:hover .icon {
+  transform: rotate(180deg);
+}
+
+.activity-edit-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
 }
 
 .activity-edit-btn:focus-visible {
   outline: 2px solid var(--rv-terra);
   outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .activity-name-row {
+    flex-wrap: wrap;
+  }
+
+  .activity-edit-btn {
+    margin-left: auto;
+  }
 }
 
 .stop-dialog-backdrop {
@@ -11274,7 +11301,7 @@ body {
 @media print {
   .stop-dialog-backdrop,
   .edit-toast,
-  .activity-edit-row,
+  .activity-edit-btn,
   .edit-mode-btn {
     display: none !important;
   }
@@ -12905,5 +12932,359 @@ body {
   .selected-disclosure-body,
   .compare-disclosure-body {
     padding: 14px;
+  }
+}
+
+/* ==========================================================================
+   Selected itinerary — activity card (Figma "Hue 2 day trip" layout)
+   ========================================================================== */
+
+.activity-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 16px 14px;
+  border: 1px solid var(--rv-line);
+  border-radius: 14px;
+  background: #ffffff;
+  gap: 12px;
+}
+
+.activity-card:hover {
+  border-color: var(--rv-line-strong);
+  box-shadow: 0 6px 18px rgba(23, 47, 73, 0.08);
+}
+
+.activity-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.activity-thumb {
+  position: relative;
+  flex: none;
+  width: 56px;
+  height: 56px;
+}
+
+.activity-thumb-media {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #dde4ec;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #eef2f6;
+  transition: box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.activity-thumb:hover .activity-thumb-media {
+  border-color: var(--rv-terra);
+  box-shadow: 0 0 0 3px rgba(164, 91, 40, 0.16);
+}
+
+.activity-thumb-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.activity-thumb:hover .activity-thumb-media img {
+  transform: scale(1.08);
+}
+
+.activity-thumb-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #8ba0b3;
+}
+
+.activity-thumb-preview {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  z-index: 40;
+  width: 260px;
+  padding: 6px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 18px 44px rgba(23, 47, 73, 0.2);
+  pointer-events: none;
+  animation: activity-preview-in 0.16s ease both;
+}
+
+.activity-thumb-preview.is-above {
+  top: auto;
+  bottom: calc(100% + 10px);
+}
+
+@keyframes activity-preview-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.activity-thumb-preview img {
+  display: block;
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--rv-sand);
+}
+
+.activity-thumb-preview-name {
+  display: block;
+  padding: 7px 5px 2px;
+  color: var(--rv-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+@media (max-width: 560px) {
+  .activity-thumb-preview {
+    width: 220px;
+  }
+
+  .activity-thumb-preview img {
+    height: 140px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .activity-thumb-media,
+  .activity-thumb-media img,
+  .activity-thumb-preview {
+    animation: none;
+    transition: none;
+  }
+}
+
+.activity-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.activity-kind {
+  color: #25607f;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.activity-kind-dining {
+  color: var(--rv-amber);
+}
+
+.activity-kind-sightseeing {
+  color: #25607f;
+}
+
+.activity-card .activity-name {
+  color: #0f172a;
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.activity-time-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.activity-time-row .icon {
+  flex: none;
+  color: var(--rv-terra);
+}
+
+.activity-time {
+  color: var(--rv-ink);
+  font-size: 0.81rem;
+  font-weight: 700;
+}
+
+.activity-duration {
+  color: var(--rv-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.activity-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex: none;
+  text-align: right;
+}
+
+.activity-price-amount {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.activity-price-value {
+  color: var(--rv-ink);
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.activity-price-unit {
+  color: var(--rv-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.activity-price-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 999px;
+  background: var(--rv-sand);
+  color: var(--rv-muted);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.activity-price-status.cost-status--known {
+  border-color: #bfe0c8;
+  background: #eaf7ee;
+  color: #256b3a;
+}
+
+.activity-price-status.cost-status--unverified {
+  border-color: #f0d7a8;
+  background: var(--rv-amber-soft);
+  color: var(--rv-amber);
+}
+
+.activity-price-status.cost-status--no-data {
+  border-color: var(--rv-line-strong);
+  background: var(--rv-sand-deep);
+  color: var(--rv-muted);
+}
+
+.activity-card .activity-desc {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.activity-divider {
+  height: 1px;
+  margin: 0;
+  background: #eee9df;
+}
+
+.activity-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.activity-hours {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+  color: var(--rv-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.activity-hours .icon {
+  flex: none;
+  color: var(--rv-terra);
+}
+
+.activity-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.activity-card .activity-maps-link {
+  margin-left: 0;
+  padding: 7px 12px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 999px;
+  background: var(--rv-sand);
+  color: var(--rv-ink);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.activity-card .activity-maps-link:hover {
+  border-color: var(--rv-terra);
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+}
+
+.activity-card .activity-edit-btn {
+  padding: 7px 13px;
+  border: 1px solid var(--rv-terra);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--rv-terra-dark);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.activity-card .activity-edit-btn:hover {
+  background: var(--rv-terra);
+  border-color: var(--rv-terra-dark);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(164, 91, 40, 0.24);
+}
+
+@media (max-width: 560px) {
+  .activity-price {
+    flex-basis: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 4px;
+    text-align: left;
+  }
+
+  .activity-footer {
+    align-items: flex-start;
+  }
+
+  .activity-actions {
+    width: 100%;
+    justify-content: flex-end;
   }
 }

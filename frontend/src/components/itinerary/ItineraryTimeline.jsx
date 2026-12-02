@@ -17,7 +17,6 @@ export default function ItineraryTimeline({
   placesById,
   activitySources,
   destinationLabel,
-  editMode,
   onEditStop,
 }) {
   if (!days || days.length === 0) {
@@ -116,7 +115,6 @@ export default function ItineraryTimeline({
                         showConnector={idx > 0}
                         destinationLabel={destinationLabel}
                         source={source}
-                        editMode={editMode}
                         onEditStop={
                           onEditStop
                             ? (activity) => onEditStop(dayNumber, activity)
