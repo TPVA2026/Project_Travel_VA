@@ -5,7 +5,11 @@
     "description": "Trực thuộc tỉnh Thừa Thiên Huế, từng là kinh đô dưới thời Tây Sơn (1788-1801) và triều Nguyễn (1802 - 1945). Đây là thành phố nằm ở trên trục Bắc – Nam của các tuyến đường bộ, được sắt, đường biển và đường hàng không. Huế được coi là một trong những thành phố có bề dày lịch sử, văn hóa lâu đời nhất ở nước ta.",
     "best_time_to_visit": "Khoảng thời gian đầu năm từ tháng 1 đến tháng 4 được xem là mùa đẹp nhất để du lịch Cố đô. Ngoài ra, nếu muốn trải nghiệm nhịp sống dịu dàng đặc trưng, giai đoạn tháng 8 đến tháng 9.",
     "administrativeLevel": "province",
-    "dataFolder": "Hue"
+    "dataFolder": "Hue",
+    "nameEn": "Hue",
+    "cityEn": "Hue",
+    "descriptionEn": "Hue was the capital under the Tay Son (1788–1801) and Nguyen (1802–1945) dynasties. It lies on Vietnam's north–south road, rail, sea and air corridors and is known for its long history and cultural heritage.",
+    "bestTimeToVisitEn": "January to April is generally the most pleasant time to visit. August and September offer a quieter pace."
   },
   {
     "id": "NT",
@@ -38,14 +42,20 @@
     "description": "Là một trong những đô thị lớn và sầm uất bậc nhất miền Nam. Không chỉ ghi dấu ấn bởi bề dày lịch sử phong phú và vị thế trung tâm kinh tế sôi động, nơi đây còn là điểm đến du lịch đầy cuốn hút - nơi giao thoa tuyệt vời giữa nét đẹp hoài cổ và hơi thở hiện đại, hứa hẹn mang đến những trải nghiệm đa sắc màu cho du khách.",
     "best_time_to_visit": "Ghé thăm vào mùa khô (Tháng 12 - 4) để có thể có những trải nghiệm thoải mái hơn so với mùa mưa ẩm ướt.",
     "administrativeLevel": "province",
-    "dataFolder": "HoChiMinh"
+    "dataFolder": "HoChiMinh",
+    "nameEn": "Ho Chi Minh City",
+    "cityEn": "Ho Chi Minh City",
+    "descriptionEn": "One of southern Vietnam's largest and busiest cities, Ho Chi Minh City combines a rich history and a lively economy with old and modern streetscapes.",
+    "bestTimeToVisitEn": "Visit during the dry season from December to April for more comfortable conditions."
   },
   {
     "id": "VN_01",
     "city": "Hà Nội",
     "source": "Vietnamese Provinces Database",
     "administrativeLevel": "province",
-    "dataFolder": "HaNoi"
+    "dataFolder": "HaNoi",
+    "nameEn": "Hanoi",
+    "cityEn": "Hanoi"
   },
   {
     "id": "VN_04",
@@ -87,7 +97,9 @@
     "city": "Lào Cai",
     "source": "Vietnamese Provinces Database",
     "administrativeLevel": "province",
-    "dataFolder": "LaoCai"
+    "dataFolder": "LaoCai",
+    "nameEn": "Lao Cai",
+    "cityEn": "Lao Cai"
   },
   {
     "id": "VN_19",
@@ -108,7 +120,9 @@
     "city": "Quảng Ninh",
     "source": "Vietnamese Provinces Database",
     "administrativeLevel": "province",
-    "dataFolder": "QuangNinh"
+    "dataFolder": "QuangNinh",
+    "nameEn": "Quang Ninh",
+    "cityEn": "Quang Ninh"
   },
   {
     "id": "VN_24",
@@ -143,7 +157,9 @@
     "city": "Ninh Bình",
     "source": "Vietnamese Provinces Database",
     "administrativeLevel": "province",
-    "dataFolder": "NinhBinh"
+    "dataFolder": "NinhBinh",
+    "nameEn": "Ninh Binh",
+    "cityEn": "Ninh Binh"
   },
   {
     "id": "VN_38",
@@ -171,14 +187,18 @@
     "city": "Quảng Trị",
     "source": "Vietnamese Provinces Database",
     "administrativeLevel": "province",
-    "dataFolder": "QuangTri"
+    "dataFolder": "QuangTri",
+    "nameEn": "Quang Tri",
+    "cityEn": "Quang Tri"
   },
   {
     "id": "VN_48",
     "city": "Đà Nẵng",
     "source": "Vietnamese Provinces Database",
     "administrativeLevel": "province",
-    "dataFolder": "DaNang"
+    "dataFolder": "DaNang",
+    "nameEn": "Da Nang",
+    "cityEn": "Da Nang"
   },
   {
     "id": "VN_51",
@@ -206,7 +226,9 @@
     "city": "Lâm Đồng",
     "source": "Vietnamese Provinces Database",
     "administrativeLevel": "province",
-    "dataFolder": "LamDong"
+    "dataFolder": "LamDong",
+    "nameEn": "Lam Dong",
+    "cityEn": "Lam Dong"
   },
   {
     "id": "VN_75",
@@ -241,7 +263,9 @@
     "city": "An Giang",
     "source": "Vietnamese Provinces Database",
     "administrativeLevel": "province",
-    "dataFolder": "AnGiang"
+    "dataFolder": "AnGiang",
+    "nameEn": "An Giang",
+    "cityEn": "An Giang"
   },
   {
     "id": "VN_92",

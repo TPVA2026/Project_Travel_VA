@@ -17,7 +17,9 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_01"
+    "fromDestinationId": "VN_01",
+    "fromEn": "Hanoi",
+    "toEn": "Hue"
   },
   {
     "from": "Hà Nội",
@@ -37,7 +39,9 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_01"
+    "fromDestinationId": "VN_01",
+    "fromEn": "Hanoi",
+    "toEn": "Hue"
   },
   {
     "from": "Hà Nội",
@@ -57,7 +61,9 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_01"
+    "fromDestinationId": "VN_01",
+    "fromEn": "Hanoi",
+    "toEn": "Hue"
   },
   {
     "from": "Thành phố Hồ Chí Minh",
@@ -77,7 +83,9 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "HCM"
+    "fromDestinationId": "HCM",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Hue"
   },
   {
     "from": "Thành phố Hồ Chí Minh",
@@ -97,7 +105,9 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "HCM"
+    "fromDestinationId": "HCM",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Hue"
   },
   {
     "from": "Thành phố Hồ Chí Minh",
@@ -117,7 +127,9 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "HCM"
+    "fromDestinationId": "HCM",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Hue"
   },
   {
     "from": "Đà Nẵng",
@@ -137,7 +149,9 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_48"
+    "fromDestinationId": "VN_48",
+    "fromEn": "Da Nang",
+    "toEn": "Hue"
   },
   {
     "from": "Đà Nẵng",
@@ -157,7 +171,9 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "VN_48"
+    "fromDestinationId": "VN_48",
+    "fromEn": "Da Nang",
+    "toEn": "Hue"
   },
   {
     "from": "Nha Trang",
@@ -177,6 +193,8 @@
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "fromDestinationId": "NT"
+    "fromDestinationId": "NT",
+    "fromEn": "Nha Trang",
+    "toEn": "Hue"
   }
 ]

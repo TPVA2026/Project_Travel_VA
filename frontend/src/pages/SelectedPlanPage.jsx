@@ -11,7 +11,7 @@ import {
   collectPlaceIds,
   collectActivitySources,
   fetchPlaceCatalog,
-  getPlaceCatalog,
+  fetchDestinationPlaceCatalog,
   indexPlaces,
   createNameResolver,
 } from '../services/api.js'
@@ -291,24 +291,29 @@ export default function SelectedPlanPage() {
     })
   }
 
-  const handleEditStop = (dayNumber, activity) => {
+  const handleEditStop = async (dayNumber, activity) => {
     if (!plan || !activity) return
     const currentName = resolveName?.(activity.placeId) || activity.name || 'Unknown place'
-    const alternatives = getValidAlternatives(
-      plan,
-      dayNumber,
-      activity.activityId,
-      getPlaceCatalog()
-    )
     setEditError('')
     setEditStatus('idle')
-    setEditTarget({
+    const target = {
       dayNumber,
       activityId: activity.activityId,
       activity,
       currentName,
-      alternatives,
-    })
+      alternatives: [],
+      loading: true,
+    }
+    setEditTarget(target)
+    try {
+      const catalog = await fetchDestinationPlaceCatalog(plan.destinationId)
+      const alternatives = getValidAlternatives(plan, dayNumber, activity.activityId, catalog)
+      setEditTarget((current) => current === target ? { ...target, alternatives, loading: false } : current)
+    } catch {
+      setEditTarget((current) => current === target
+        ? { ...target, loading: false, loadError: 'Could not load places for this destination.' }
+        : current)
+    }
   }
 
   const handleCloseEdit = () => {
@@ -814,7 +819,8 @@ export default function SelectedPlanPage() {
               currentName={editTarget.currentName}
               alternatives={editTarget.alternatives}
               status={editStatus}
-              error={editError}
+              loading={editTarget.loading}
+              error={editError || editTarget.loadError}
               onConfirm={handleConfirmStopChange}
               onClose={handleCloseEdit}
             />

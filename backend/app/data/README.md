@@ -80,6 +80,19 @@ totals. TRAVEL_DATASET_PROFILE is no longer used by the loader.
 
 ## Destination folders
 
+Set `TRAVEL_DATA_DIR` in `backend/.env` to load the dataset from another
+checkout. The directory should contain `destinations.json`, the matching
+destination folders, and `travel_matrix.json`. The loader accepts either
+`attractions.json` or the four category files under `attractions/`.
+Restart the backend after changing this setting.
+
+The ten pilot destinations have English display fields alongside the source
+values. Attractions have an English `intro` and `nameEn`; descriptions use
+`descriptionEn` where available. Other display fields include `cityEn`,
+`addressEn`, `openingHoursEn`, `priceDisplayEn`, `bestTimeToVisitEn`,
+`fromEn` and `toEn`. OpenTripMap introductions for sparsely documented
+places use the recorded name and classification.
+
 | ID | Destination | Folder |
 | --- | --- | --- |
 | H | Huế | `Hue/` |

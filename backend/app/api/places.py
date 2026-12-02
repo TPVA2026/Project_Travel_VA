@@ -5,6 +5,7 @@ from urllib.parse import urlparse
 from fastapi import APIRouter, HTTPException, Query
 
 from app.services.data_service import load_dataset
+from app.services.price_evidence import price_evidence_status
 
 router = APIRouter(prefix="/api/v1/places", tags=["Places"])
 
@@ -58,8 +59,11 @@ def _source_metadata(place: dict) -> dict:
 
 
 @router.get("")
-def list_places(ids: list[str] = Query(default=[], max_length=500), destination: str | None = None):
-    if not ids:
+def list_places(ids: list[str] = Query(default=[], max_length=500), destination: str | None = None,
+                catalog: bool = False):
+    if catalog and (not destination or not destination.strip()):
+        raise HTTPException(status_code=422, detail="A destination is required for the place catalog.")
+    if not ids and not catalog:
         return {"places": []}
     try:
         dataset = load_dataset(destination=destination)
@@ -70,11 +74,19 @@ def list_places(ids: list[str] = Query(default=[], max_length=500), destination:
     places = []
     for collection, kind in (("attractions", "sightseeing"), ("dining", "dining"), ("hotels", "accommodation")):
         for place in dataset.get(collection, []):
-            if place["id"] in wanted:
+            if (catalog and not ids) or place["id"] in wanted:
+                details = {}
+                if catalog:
+                    dining = kind == "dining"
+                    details = {
+                        "priceVnd": place.get("avgPricePerPersonVnd" if dining else "priceVnd"),
+                        "costStatus": price_evidence_status(place, dining=dining),
+                    }
                 places.append(
                     {
                         **{key: place.get(key) for key in fields},
                         **_source_metadata(place),
+                        **details,
                         "type": kind,
                     }
                 )

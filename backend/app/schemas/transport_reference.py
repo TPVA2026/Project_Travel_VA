@@ -15,6 +15,8 @@ class TransportReference(BaseModel):
     fromDestinationId: Text
     from_: Text = Field(alias="from")
     to: Text
+    fromEn: Text | None = None
+    toEn: Text | None = None
     kindOfTransport: Literal["bus", "train", "flight"]
     price: Annotated[StrictInt, Field(ge=0)]
     currency: Literal["VND"]
