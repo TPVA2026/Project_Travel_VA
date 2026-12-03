@@ -60,7 +60,6 @@ def test_canonical_dataset_evaluate_api_returns_lodging_projection(monkeypatch):
     from fastapi.testclient import TestClient
     from app.main import app
 
-    monkeypatch.setenv("OSRM_ROUTING_ENABLED", "false")
     fixture = json.loads((Path(__file__).parent / "fixtures/acceptance/hue_scenarios.json").read_text(encoding="utf-8"))
     body = deepcopy(next(s for s in fixture["scenarios"] if s["id"] == "S03_valid_3day_evaluate")["body"])
     dataset = load_dataset()

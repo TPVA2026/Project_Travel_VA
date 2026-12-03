@@ -8,7 +8,7 @@ import pytest
 from jsonschema import Draft202012Validator
 
 from app.schemas.candidate_plan import Activity, CandidatePlan, Day, TravelLeg
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import CANDIDATE_PLAN_SCHEMA, check_grounding, generate_candidate, validate_schema
 from app.services.ai.prompt_templates import SYSTEM_PROMPT
 from m3_fakes import ok
@@ -141,14 +141,13 @@ def test_pydantic_rejects_impossible_date_and_duplicate_activity_ids():
 
 
 def test_ai_extra_fields_never_reach_the_caller(monkeypatch):
-    monkeypatch.setenv("AI_PROVIDER", "gemini")
     smuggled = copy.deepcopy(sample)
     smuggled["feasible"] = True
     dataset = load("sample_dataset.json")
     # Explicit single-destination fixture relationships; never applied to curated data.
     for place in dataset["attractions"] + dataset["dining"]:
         place["destinationId"] = "DN"
-    with pytest.raises(GeminiError) as e:
+    with pytest.raises(AIError) as e:
         generate_candidate(request, dataset, api_key="k", client=ok(smuggled))
     assert e.value.code == "INVALID_PLAN" and e.value.status == 422
     assert any("feasible" in x for x in e.value.details)
@@ -189,16 +188,14 @@ def test_grounding_rejects_unknown_destination():
 
 
 def test_generate_rejects_fabricated_cost_end_to_end(monkeypatch):
-    monkeypatch.setenv("AI_PROVIDER", "gemini")
     bad = copy.deepcopy(GOOD)
     bad["days"][0]["activities"][0]["estimatedCostVnd"] = 1
-    with pytest.raises(GeminiError) as e:
+    with pytest.raises(AIError) as e:
         generate_candidate(request, PRICED, api_key="k", client=ok(bad))
     assert e.value.code == "INVALID_PLAN" and any("dataset price" in x for x in e.value.details)
 
 
 def test_generate_returns_valid_grounded_plan_unchanged(monkeypatch):
-    monkeypatch.setenv("AI_PROVIDER", "gemini")
     assert generate_candidate(request, PRICED, api_key="k", client=ok(GOOD)) == GOOD
 
 

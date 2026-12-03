@@ -31,7 +31,6 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 │   │   │   │   └── transport.json
 │   │   │   ├── NhaTrang/              # Same four files, including empty []
 │   │   │   ├── DaNang/
-│   │   │   ├── routing_points.json
 │   │   │   └── travel_matrix.json
 │   │   ├── schemas/                  # Pydantic schemas & JSON validation schemas
 │   │   │   ├── candidate_plan.py
@@ -44,7 +43,7 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 │   │   ├── services/                 # Business logic & LLM services
 │   │   │   ├── ai/
 │   │   │   │   ├── context_builder.py
-│   │   │   │   ├── gemini_client.py
+│   │   │   │   ├── freemodel_client.py
 │   │   │   │   ├── itinerary_generator.py
 │   │   │   │   └── prompt_templates.py
 │   │   │   ├── data_service.py
@@ -52,7 +51,6 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 │   │   │   └── planning_service.py
 │   │   └── main.py                   # FastAPI application entrypoint
 │   ├── scripts/
-│   │   └── gemini_demo.py
 │   ├── tests/                        # Unit and integration test suite
 │   │   ├── fixtures/
 │   │   ├── m3_fakes.py
@@ -70,7 +68,7 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 │   ├── api_contract.md
 │   ├── architecture.md
 │   ├── feasibility_rules.md
-│   ├── m3-gemini.md
+│   ├── m3-freemodel.md
 │   ├── m3-llm-comparison.md
 │   ├── m3-test-output.txt
 │   ├── problem_formulation.md
@@ -128,8 +126,9 @@ Place data is grouped by destination. `destinations.json` maps each destination
 ID to a readable `dataFolder` such as `Hue`, `NhaTrang` or `DaNang`. Each folder
 contains `attractions.json`, `restaurants.json`, `accomodation.json` and
 `transport.json` (reference fares). See
-[dataset management](backend/app/data/README.md). Former OpenTripMap/Hue
-snapshots are archived for provenance and are not loaded separately.
+[dataset management](backend/app/data/README.md). Many attractions were
+originally imported from OpenTripMap; those snapshots are archived for
+provenance and the import tooling has been removed.
 
 Requires Python 3.11+ (backend) and Node 20+ (frontend only).
 
@@ -144,19 +143,10 @@ python -m pytest
 python -m uvicorn app.main:app --reload --port 3001
 ```
 
-Set `FREEMODEL_API_KEY` in `backend/.env` to use the default FreeModel provider, then restart the backend.
-For the Codex proxy, fill `CODEX_API_KEY` in `backend/.env` (server only, never commit).
-To use Khoa's FIT HCMUS API, set `AI_PROVIDER=fitai` and fill `FITAI_API_KEY`
-in `backend/.env`. Its default endpoint is `https://api-fit.hcmus.edu.vn/v1`
-and its default model is `Qwen-27B`.
-The `AI_PROVIDER=codex` option uses `CODEX_MODEL=gpt-6-luna` and
-`CODEX_BASE_URL=https://api.ccpro.cn/v1`. For direct OpenAI access, set
-`AI_PROVIDER=openai`, `OPENAI_API_KEY`, `OPENAI_MODEL=gpt-6-luna`, and
-`OPENAI_TIMEOUT_MS=120000` instead. Direct OpenAI uses the Responses API with
-a strict CandidatePlan JSON schema; local schema and dataset grounding still run
-afterwards. Direct OpenAI calls are not automatically retried, including on HTTP 429.
-The other providers are `gemini` (`GEMINI_API_KEY`) and `freemodel`
-(`FREEMODEL_API_KEY`).
+Set `FREEMODEL_API_KEY` in `backend/.env`, then restart the backend. FreeModel
+(`https://freemodel.in/v1`, model `gpt-6-luna`) is the only AI provider.
+Travel times come from the dataset's `travel_matrix.json`; there is no external
+routing service.
 Health check: http://localhost:3001/health, API docs: http://localhost:3001/docs
 
 ```bash

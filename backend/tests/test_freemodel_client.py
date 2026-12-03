@@ -8,9 +8,9 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.main import app
-from app.services.ai import gemini_client, itinerary_generator as generator
+from app.services.ai import itinerary_generator as generator
 from app.services.ai.freemodel_client import request_text
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 
 FIXTURES = Path(__file__).parent / "fixtures"
 SECRET = "test-credential-do-not-leak"
@@ -20,7 +20,6 @@ SECRET = "test-credential-do-not-leak"
 def provider_environment(monkeypatch):
     for name in ("FREEMODEL_API_KEY", "FREEMODEL_MODEL", "FREEMODEL_TIMEOUT_MS", "FREEMODEL_MAX_RETRIES", "FREEMODEL_BASE_URL"):
         monkeypatch.delenv(name, raising=False)
-    monkeypatch.setenv("AI_PROVIDER", "freemodel")
 
 
 @pytest.fixture
@@ -64,7 +63,7 @@ def test_function_request_and_return_contract(sample):
         assert http_request.headers["Authorization"] == "Bearer " + SECRET
         assert http_request.extensions["timeout"]["read"] == 30
         body = json.loads(http_request.content)
-        assert body["model"] == "gemini-3.7-flash"
+        assert body["model"] == "gpt-6-luna"
         assert body["tool_choice"] == {"type": "function", "function": {"name": "submit_itinerary"}}
         assert "response_format" not in body
         assert "max_tokens" not in body
@@ -83,7 +82,7 @@ def test_function_request_and_return_contract(sample):
 
 
 @pytest.mark.parametrize("explicit,configured,expected", [
-    (None, None, "gemini-3.7-flash"), (None, "configured-model", "configured-model"),
+    (None, None, "gpt-6-luna"), (None, "configured-model", "configured-model"),
     ("explicit-model", "configured-model", "explicit-model"),
 ])
 def test_model_precedence(monkeypatch, explicit, configured, expected):
@@ -96,61 +95,20 @@ def test_model_precedence(monkeypatch, explicit, configured, expected):
         assert json.loads(request_text("prompt", {}, api_key=SECRET, model=explicit, client=client)) == {}
 
 
-@pytest.mark.parametrize("provider", [None, "freemodel"])
-def test_server_environment_and_provider_dispatch(monkeypatch, provider):
-    if provider is None:
-        monkeypatch.delenv("AI_PROVIDER")
+def test_server_environment_base_url_and_default_model(monkeypatch):
     monkeypatch.setenv("FREEMODEL_API_KEY", SECRET)
     monkeypatch.setenv("FREEMODEL_BASE_URL", "https://example.test/v1/")
     def handler(request):
         assert str(request.url) == "https://example.test/v1/chat/completions"
         assert request.headers["authorization"] == "Bearer " + SECRET
-        return httpx.Response(200, json=response('{}'))
-    with transport(handler) as client:
-        assert json.loads(gemini_client.request_text("prompt", {}, client=client)) == {}
-
-
-def test_codex_provider_defaults_to_ccpro_and_gpt_6_luna(monkeypatch):
-    monkeypatch.setenv("AI_PROVIDER", "codex")
-    monkeypatch.setenv("CODEX_API_KEY", "codex-secret")
-    monkeypatch.delenv("CODEX_MODEL", raising=False)
-    monkeypatch.delenv("CODEX_BASE_URL", raising=False)
-    def handler(request):
-        assert str(request.url) == "https://api.ccpro.cn/v1/chat/completions"
-        assert request.headers["authorization"] == "Bearer codex-secret"
         assert json.loads(request.content)["model"] == "gpt-6-luna"
         return httpx.Response(200, json=response('{}'))
     with transport(handler) as client:
-        assert json.loads(gemini_client.request_text("prompt", {}, client=client)) == {}
-
-
-def test_fitai_provider_uses_its_own_key_model_and_base_url(monkeypatch):
-    monkeypatch.setenv("AI_PROVIDER", "fitai")
-    monkeypatch.setenv("FITAI_API_KEY", "fitai-secret")
-    monkeypatch.setenv("FITAI_MODEL", "Qwen-27B")
-    monkeypatch.setenv("FITAI_BASE_URL", "https://api-fit.hcmus.edu.vn/v1")
-    def handler(request):
-        assert str(request.url) == "https://api-fit.hcmus.edu.vn/v1/chat/completions"
-        assert request.headers["authorization"] == "Bearer fitai-secret"
-        assert json.loads(request.content)["model"] == "Qwen-27B"
-        return httpx.Response(200, json=response('{}'))
-    with transport(handler) as client:
-        assert json.loads(gemini_client.request_text("prompt", {}, client=client)) == {}
-    monkeypatch.delenv("FITAI_API_KEY")
-    with pytest.raises(GeminiError, match="FITAI_API_KEY"):
-        gemini_client.request_text("prompt", {}, client=client)
-
-
-@pytest.mark.parametrize("provider", ["", "not-a-provider"])
-def test_unknown_provider_is_configuration_error(monkeypatch, provider):
-    monkeypatch.setenv("AI_PROVIDER", provider)
-    with pytest.raises(GeminiError) as caught:
-        gemini_client.request_text("prompt", {}, api_key=SECRET)
-    assert caught.value.code == "CONFIG"
+        assert json.loads(request_text("prompt", {}, client=client)) == {}
 
 
 def test_missing_key():
-    with pytest.raises(GeminiError, match="FREEMODEL_API_KEY"):
+    with pytest.raises(AIError, match="FREEMODEL_API_KEY"):
         request_text("prompt", {})
 
 
@@ -160,7 +118,7 @@ def test_only_one_transient_http_retry(status):
     def handler(request):
         calls.append(request)
         return httpx.Response(status, text=SECRET)
-    with transport(handler) as client, pytest.raises(GeminiError) as caught:
+    with transport(handler) as client, pytest.raises(AIError) as caught:
         request_text("prompt", {}, api_key=SECRET, client=client, max_retries=9, sleep=sleeps.append)
     assert len(calls) == 2
     assert sleeps == [1]
@@ -185,7 +143,7 @@ def test_nonretryable_http_errors_and_redirects(status):
     def handler(request):
         calls.append(request)
         return httpx.Response(status, headers={"Location": "https://elsewhere.test/"}, text=SECRET)
-    with transport(handler) as client, pytest.raises(GeminiError) as caught:
+    with transport(handler) as client, pytest.raises(AIError) as caught:
         request_text("prompt", {}, api_key=SECRET, client=client)
     assert len(calls) == 1
     assert caught.value.status == status
@@ -198,7 +156,7 @@ def test_respects_retry_after_without_long_wait(header, expected_calls, delay):
     def handler(request):
         calls.append(request)
         return httpx.Response(429, headers={"Retry-After": header})
-    with transport(handler) as client, pytest.raises(GeminiError):
+    with transport(handler) as client, pytest.raises(AIError):
         request_text("prompt", {}, api_key=SECRET, client=client, sleep=sleeps.append)
     assert len(calls) == expected_calls
     assert sleeps == ([] if delay is None else [delay])
@@ -210,7 +168,7 @@ def test_no_retry_for_timeouts_or_ambiguous_network_failures(exception):
     def handler(request):
         calls.append(request)
         raise exception(SECRET, request=request)
-    with transport(handler) as client, pytest.raises(GeminiError) as caught:
+    with transport(handler) as client, pytest.raises(AIError) as caught:
         request_text("prompt", {}, api_key=SECRET, client=client, max_retries=3)
     assert len(calls) == 1
     assert caught.value.code == ("TIMEOUT" if issubclass(exception, httpx.TimeoutException) else "NETWORK")
@@ -223,7 +181,7 @@ def test_invalid_arguments_are_not_retried(arguments):
     def handler(request):
         calls.append(request)
         return httpx.Response(200, json=response(arguments))
-    with transport(handler) as client, pytest.raises(GeminiError) as caught:
+    with transport(handler) as client, pytest.raises(AIError) as caught:
         request_text("prompt", {}, api_key=SECRET, client=client)
     assert caught.value.code == "MALFORMED"
     assert len(calls) == 1
@@ -243,14 +201,14 @@ def test_invalid_response_shape_is_sanitized(body):
     def handler(request):
         calls.append(request)
         return httpx.Response(200, content=json.dumps(body))
-    with transport(handler) as client, pytest.raises(GeminiError) as caught:
+    with transport(handler) as client, pytest.raises(AIError) as caught:
         request_text("prompt", {}, api_key=SECRET, client=client)
     assert caught.value.code == "MALFORMED"
     assert len(calls) == 1
 
 
 def test_invalid_http_response_json():
-    with transport(lambda _: httpx.Response(200, text=SECRET)) as client, pytest.raises(GeminiError) as caught:
+    with transport(lambda _: httpx.Response(200, text=SECRET)) as client, pytest.raises(AIError) as caught:
         request_text("prompt", {}, api_key=SECRET, client=client)
     assert caught.value.details == {"reason": "invalid_response_json"}
     assert SECRET not in str(caught.value)
@@ -296,6 +254,6 @@ def test_public_generation_success_preserves_unverified_contract(monkeypatch, sa
 
 @pytest.mark.parametrize("timeout,retries", [(0, 1), (float("nan"), 1), (30, -1), (30, True), (30, 1.5)])
 def test_invalid_settings_are_sanitized(timeout, retries):
-    with pytest.raises(GeminiError) as caught:
+    with pytest.raises(AIError) as caught:
         request_text("prompt", {}, api_key=SECRET, timeout_s=timeout, max_retries=retries)
     assert caught.value.code == "CONFIG"

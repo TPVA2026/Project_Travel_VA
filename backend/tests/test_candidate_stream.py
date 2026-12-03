@@ -35,8 +35,8 @@ def test_streams_complete_candidates_before_final(monkeypatch):
     assert events[-1]['result']['pipelineStatus'] == 'COMPLETE'
 
 
-def test_stream_keeps_first_candidate_on_gemini_error(monkeypatch):
-    from app.services.ai.gemini_client import GeminiError
+def test_stream_keeps_first_candidate_on_ai_error(monkeypatch):
+    from app.services.ai.freemodel_client import AIError
     request = {'durationDays': 2}
     monkeypatch.setattr(itineraries, 'validate_travel_request', lambda x: type('R', (), {'model_dump': lambda self, **kwargs: request})())
     monkeypatch.setattr('app.services.planning_service._load_planning_dataset', lambda req: {})
@@ -48,7 +48,7 @@ def test_stream_keeps_first_candidate_on_gemini_error(monkeypatch):
             calls.append(1)
             i = len(calls)
         if i > 1:
-            raise GeminiError('API_ERROR', 'Gemini returned HTTP 503')
+            raise AIError('API_ERROR', 'FreeModel returned HTTP 503')
         return {'planId': 'p1', 'days': [{'dayNumber': 1}, {'dayNumber': 2}]}
     monkeypatch.setattr(itineraries, 'generate_candidate', generate)
     monkeypatch.setattr('app.services.ai.itinerary_generator._candidate_signature', lambda plan: plan['planId'])
@@ -132,7 +132,7 @@ def test_stream_limits_duplicate_attempts(monkeypatch):
 
 
 def test_stream_provider_error_stops_new_calls(monkeypatch):
-    from app.services.ai.gemini_client import GeminiError
+    from app.services.ai.freemodel_client import AIError
 
     request = {"durationDays": 3}
 
@@ -159,8 +159,8 @@ def test_stream_provider_error_stops_new_calls(monkeypatch):
         with lock:
             calls.append(1)
 
-        raise GeminiError(
-            "API_ERROR", "Gemini returned HTTP 503", 503
+        raise AIError(
+            "API_ERROR", "FreeModel returned HTTP 503", 503
         )
 
     monkeypatch.setattr(
@@ -289,7 +289,7 @@ def test_first_candidate_emitted_while_second_generates(
 
 
 def test_stream_provider_error_stops_new_calls_additional_2(monkeypatch):
-    from app.services.ai.gemini_client import GeminiError
+    from app.services.ai.freemodel_client import AIError
 
     request = {"durationDays": 3}
 
@@ -316,8 +316,8 @@ def test_stream_provider_error_stops_new_calls_additional_2(monkeypatch):
         with lock:
             calls.append(1)
 
-        raise GeminiError(
-            "API_ERROR", "Gemini returned HTTP 503", 503
+        raise AIError(
+            "API_ERROR", "FreeModel returned HTTP 503", 503
         )
 
     monkeypatch.setattr(
@@ -446,7 +446,7 @@ def test_first_candidate_emitted_while_second_generates_additional_2(
 
 
 def test_stream_recovers_after_transient_503(monkeypatch):
-    from app.services.ai.gemini_client import GeminiError
+    from app.services.ai.freemodel_client import AIError
 
     request = {"durationDays": 3}
 
@@ -475,9 +475,9 @@ def test_stream_recovers_after_transient_503(monkeypatch):
             index = len(calls)
 
         if index == 1:
-            raise GeminiError(
+            raise AIError(
                 "API_ERROR",
-                "Gemini returned HTTP 503",
+                "FreeModel returned HTTP 503",
                 503
             )
 

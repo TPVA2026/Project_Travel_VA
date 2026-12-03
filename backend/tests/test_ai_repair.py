@@ -211,7 +211,7 @@ def test_feedback_does_not_invent_evidence():
 
 @pytest.mark.parametrize("code", ["MALFORMED", "INVALID_PLAN"])
 def test_invalid_repair_keeps_last_evaluated_plan(monkeypatch, code):
-    from app.services.ai.gemini_client import GeminiError
+    from app.services.ai.freemodel_client import AIError
 
     monkeypatch.setattr(
         repair_service,
@@ -225,7 +225,7 @@ def test_invalid_repair_keeps_last_evaluated_plan(monkeypatch, code):
     )
 
     def fake_repair(*args, **kwargs):
-        raise GeminiError(code, "Invalid repair output", 422)
+        raise AIError(code, "Invalid repair output", 422)
 
     monkeypatch.setattr(
         repair_service,
@@ -242,7 +242,7 @@ def test_invalid_repair_keeps_last_evaluated_plan(monkeypatch, code):
 
 
 def test_repair_timeout_propagates_safely(monkeypatch):
-    from app.services.ai.gemini_client import GeminiError
+    from app.services.ai.freemodel_client import AIError
 
     monkeypatch.setattr(
         repair_service,
@@ -256,7 +256,7 @@ def test_repair_timeout_propagates_safely(monkeypatch):
     )
 
     def fake_repair(*args, **kwargs):
-        raise GeminiError("TIMEOUT", "Gemini request timed out")
+        raise AIError("TIMEOUT", "AI request timed out")
 
     monkeypatch.setattr(
         repair_service,
@@ -264,7 +264,7 @@ def test_repair_timeout_propagates_safely(monkeypatch):
         fake_repair,
     )
 
-    with pytest.raises(GeminiError) as exc:
+    with pytest.raises(AIError) as exc:
         repair_service.generate_with_repair({})
 
     assert exc.value.code == "TIMEOUT"

@@ -1,4 +1,8 @@
-"""FreeModel Chat Completions transport; CandidatePlan validation stays in M3."""
+"""FreeModel Chat Completions transport (model gpt-6-luna); CandidatePlan validation stays in M3.
+
+This is the only AI provider. The API key is read from the server environment only and
+error messages never include the key or raw upstream bodies.
+"""
 import copy
 import json
 import math
@@ -8,13 +12,23 @@ from collections.abc import Callable
 
 import httpx
 
-from app.services.ai.gemini_client import GeminiError
 from app.services.ai.prompt_templates import SYSTEM_PROMPT
 
-DEFAULT_MODEL = "gemini-3.7-flash"
+DEFAULT_MODEL = "gpt-6-luna"
 BASE_URL = "https://freemodel.in/v1"
 FUNCTION_NAME = "submit_itinerary"
 RETRY_STATUS = {429, 500, 502, 503, 504}
+
+
+class AIError(Exception):
+    """code: CONFIG | TIMEOUT | NETWORK | API_ERROR | EMPTY | MALFORMED | INVALID_PLAN | NO_DATA"""
+
+    def __init__(self, code: str, message: str, status: int | None = None, details=None):
+        super().__init__(message)
+        self.code = code
+        self.message = message
+        self.status = status
+        self.details = details
 
 
 def _settings(timeout_s, max_retries):
@@ -25,7 +39,7 @@ def _settings(timeout_s, max_retries):
                 or isinstance(retries, bool) or not isinstance(retries, int) or retries < 0):
             raise ValueError
     except (ValueError, TypeError, OverflowError):
-        raise GeminiError("CONFIG", "FreeModel timeout must be positive and retries must be a non-negative integer") from None
+        raise AIError("CONFIG", "FreeModel timeout must be positive and retries must be a non-negative integer") from None
     # Existing consumers can pass their retry setting, but FreeModel never retries twice.
     return timeout_s, min(retries, 1)
 
@@ -53,7 +67,7 @@ def _parse_arguments(body) -> str:
             raise ValueError
         choice = choices[0]
         if choice.get("finish_reason") == "length":
-            raise GeminiError("MALFORMED", "FreeModel function arguments were truncated", details={"reason": "truncated"})
+            raise AIError("MALFORMED", "FreeModel function arguments were truncated", details={"reason": "truncated"})
         calls = choice["message"]["tool_calls"]
         if not isinstance(calls, list) or len(calls) != 1:
             raise ValueError
@@ -65,17 +79,17 @@ def _parse_arguments(body) -> str:
         if not isinstance(arguments, str) or not arguments.strip():
             raise ValueError
     except (KeyError, IndexError, TypeError, ValueError):
-        raise GeminiError("MALFORMED", "FreeModel must return exactly one submit_itinerary function call with JSON arguments", details={"reason": "invalid_function_call"}) from None
+        raise AIError("MALFORMED", "FreeModel must return exactly one submit_itinerary function call with JSON arguments", details={"reason": "invalid_function_call"}) from None
     try:
         value = json.loads(arguments, parse_constant=_invalid_constant)
     except json.JSONDecodeError as exc:
-        raise GeminiError("MALFORMED", "FreeModel function arguments are not valid JSON", details={
+        raise AIError("MALFORMED", "FreeModel function arguments are not valid JSON", details={
             "reason": "invalid_arguments_json", "line": exc.lineno, "column": exc.colno,
         }) from None
     except ValueError:
-        raise GeminiError("MALFORMED", "FreeModel function arguments contain a non-finite number", details={"reason": "non_finite_number"}) from None
+        raise AIError("MALFORMED", "FreeModel function arguments contain a non-finite number", details={"reason": "non_finite_number"}) from None
     if not isinstance(value, dict):
-        raise GeminiError("MALFORMED", "FreeModel function arguments must be a JSON object", details={"reason": "arguments_not_object"})
+        raise AIError("MALFORMED", "FreeModel function arguments must be a JSON object", details={"reason": "arguments_not_object"})
     # Return the existing request_text contract. Pydantic and grounding run next.
     return json.dumps(value, ensure_ascii=False, allow_nan=False)
 
@@ -84,16 +98,15 @@ def request_text(
     prompt: str, schema: dict, *, api_key: str | None = None,
     model: str | None = None, timeout_s: float | None = None,
     max_retries: int | None = None, client=None,
-    base_url: str | None = None,
-    provider_name: str = "FreeModel",
     sleep: Callable[[float], None] = time.sleep,
 ) -> str:
     api_key = os.getenv("FREEMODEL_API_KEY") if api_key is None else api_key
     if not isinstance(api_key, str) or not api_key.strip():
-        raise GeminiError("CONFIG", "FREEMODEL_API_KEY is not set on the server")
+        raise AIError("CONFIG", "FREEMODEL_API_KEY is not set on the server")
     model = model or os.getenv("FREEMODEL_MODEL") or DEFAULT_MODEL
     timeout_s, max_retries = _settings(timeout_s, max_retries)
-    base_url = (base_url or os.getenv("FREEMODEL_BASE_URL") or BASE_URL).rstrip("/")
+    base_url = (os.getenv("FREEMODEL_BASE_URL") or BASE_URL).rstrip("/")
+    provider_name = "FreeModel"
     parameters = copy.deepcopy(schema)
     for key in ("$schema", "title", "description"):
         parameters.pop(key, None)
@@ -123,18 +136,18 @@ def request_text(
                 )
             except httpx.TimeoutException as exc:
                 # An upstream POST may still be running/billed. Never repeat it.
-                raise GeminiError("TIMEOUT", f"{provider_name} request timed out; it was not retried", details={
+                raise AIError("TIMEOUT", f"{provider_name} request timed out; it was not retried", details={
                     "phase": type(exc).__name__, "timeout_seconds": timeout_s,
                 }) from None
             except httpx.HTTPError:
-                raise GeminiError("NETWORK", f"{provider_name} request failed; it was not retried") from None
+                raise AIError("NETWORK", f"{provider_name} request failed; it was not retried") from None
             if response.is_success:
                 try:
                     body = response.json()
                 except ValueError:
-                    raise GeminiError("MALFORMED", f"{provider_name} returned an invalid JSON response", details={"reason": "invalid_response_json"}) from None
+                    raise AIError("MALFORMED", f"{provider_name} returned an invalid JSON response", details={"reason": "invalid_response_json"}) from None
                 return _parse_arguments(body)
-            failure = GeminiError("API_ERROR", f"{provider_name} returned HTTP {response.status_code}", response.status_code)
+            failure = AIError("API_ERROR", f"{provider_name} returned HTTP {response.status_code}", response.status_code)
             # Never echo raw response bodies/headers; they may contain credentials.
             if response.status_code not in RETRY_STATUS or attempt >= max_retries:
                 raise failure

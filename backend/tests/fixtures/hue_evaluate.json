@@ -11,8 +11,8 @@
     }
   },
   "plan": {
-    "planId": "manual-hue-osrm",
-    "title": "Small Huế OSRM check",
+    "planId": "manual-hue",
+    "title": "Small Huế evaluation check",
     "destinationId": "H",
     "missingData": ["prices", "opening hours"],
     "assumptions": [],

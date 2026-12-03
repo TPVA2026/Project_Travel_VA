@@ -1,4 +1,4 @@
-"""Real schema/grounding/M4, using synthetic fixtures and no Gemini."""
+"""Real schema/grounding/M4, using synthetic fixtures and no AI."""
 from copy import deepcopy
 from unittest.mock import Mock
 
@@ -21,7 +21,7 @@ def case(m4_case, monkeypatch):
         place["destinationId"] = "HUE"
     loader = Mock(return_value=dataset)
     monkeypatch.setattr(planning, "load_dataset", loader)
-    monkeypatch.setattr(itinerary_generator, "request_text", Mock(side_effect=AssertionError("No Gemini")))
+    monkeypatch.setattr(itinerary_generator, "request_text", Mock(side_effect=AssertionError("No AI")))
     return {"request": request, "plan": plan}, dataset, loader
 
 

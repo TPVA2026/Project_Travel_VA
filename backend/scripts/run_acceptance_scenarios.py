@@ -2,7 +2,7 @@
 
 Usage (from backend/):
     python -m scripts.run_acceptance_scenarios --base-url http://localhost:3001 \
-        [--osrm-timeout-base-url http://localhost:3002] --out ../docs/evidence/tpva-54
+        --out ../docs/evidence/tpva-54
 
 Each scenario's request and raw JSON response is saved, then compared with the
 expected result in tests/fixtures/acceptance/hue_scenarios.json. A scenario that
@@ -127,10 +127,9 @@ def run(base_urls, out_dir):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-url", default="http://localhost:3001")
-    parser.add_argument("--osrm-timeout-base-url", default=None)
     parser.add_argument("--out", default="../docs/evidence/tpva-54")
     args = parser.parse_args()
-    summary = run({"default": args.base_url, "osrm_timeout": args.osrm_timeout_base_url}, Path(args.out))
+    summary = run({"default": args.base_url}, Path(args.out))
     for row in summary["results"]:
         print(f"{row['verdict']:8} {row['id']:40} HTTP {row['httpStatus']} {row['actualStatus'] or row['actualError'] or ''} {'; '.join(row['notes'] or [])}")
     print(summary["counts"])

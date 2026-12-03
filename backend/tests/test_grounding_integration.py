@@ -1,4 +1,4 @@
-"""Real schema and grounding gates; Gemini is mocked at request_text."""
+"""Real schema and grounding gates; AI is mocked at request_text."""
 import copy
 import json
 from pathlib import Path
@@ -10,7 +10,7 @@ from fastapi.testclient import TestClient
 from app.main import app
 from app.services.ai.context_builder import build_context, supported_place_ids
 from app.services.ai import itinerary_generator as generator
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.data_service import load_dataset
 
 FIX = Path(__file__).parent / "fixtures"
@@ -61,10 +61,10 @@ def test_membership_is_not_inferred_from_prefix(data):
 @pytest.mark.parametrize("destinations", [[], [{"name": "No ID"}], [{"id": None}], [{"id": "bad id"}]])
 def test_missing_destination_ids_fail_closed(data, plan, destinations, monkeypatch):
     data["destinations"] = destinations
-    text = Mock(side_effect=AssertionError("Gemini must not run"))
+    text = Mock(side_effect=AssertionError("AI must not run"))
     monkeypatch.setattr(generator, "request_text", text)
     assert generator.check_grounding(plan, data)
-    with pytest.raises(GeminiError) as exc:
+    with pytest.raises(AIError) as exc:
         generator.generate_candidate({}, data)
     assert (exc.value.code, exc.value.status) == ("NO_DATA", 422)
     text.assert_not_called()
@@ -87,10 +87,10 @@ def test_destination_name_normalization_is_unambiguous(name):
 
 
 @pytest.mark.parametrize("selection", ["unsupported", "", 123])
-def test_unsupported_selection_does_not_call_gemini(data, selection, monkeypatch):
-    text = Mock(side_effect=AssertionError("Gemini must not run"))
+def test_unsupported_selection_does_not_call_ai(data, selection, monkeypatch):
+    text = Mock(side_effect=AssertionError("AI must not run"))
     monkeypatch.setattr(generator, "request_text", text)
-    with pytest.raises(GeminiError) as exc:
+    with pytest.raises(AIError) as exc:
         generator.generate_candidate({"preferences": {"destination": selection}}, data)
     assert (exc.value.code, exc.value.status) == ("NO_DATA", 422)
     text.assert_not_called()
@@ -145,7 +145,7 @@ def test_api_runs_schema_and_grounding(data, plan, monkeypatch, failure):
         assert "plan" not in response.json()
 
 
-def test_gemini_rejects_place_outside_filtered_context():
+def test_ai_rejects_place_outside_filtered_context():
     dataset = load_dataset()
     context = build_context(
         {"preferences": {"destination": "Huế"}},
@@ -201,7 +201,7 @@ def test_generate_candidate_rejects_excluded_place(monkeypatch, data, plan):
         lambda *args, **kwargs: json.dumps(excluded_plan),
     )
 
-    with pytest.raises(GeminiError) as exc:
+    with pytest.raises(AIError) as exc:
         generator.generate_candidate(
             {"preferredDestination": "DN"},
             data,
