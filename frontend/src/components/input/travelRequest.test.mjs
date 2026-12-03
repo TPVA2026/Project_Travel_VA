@@ -323,9 +323,63 @@ assert.equal(isSoloTravelerCount("1.5"), false);
   const relaxed = buildPayload(form({ ...valid, tripPace: "relaxed" }));
   assert.match(relaxed.additionalRequirements, /^Trip pace: Relaxed/);
   const packed = buildPayload(form({ ...valid, tripPace: "packed", additionalRequirements: "Prefer morning museums." }));
-  assert.equal(packed.additionalRequirements, "Trip pace: Packed (fit more sights per day).\nPrefer morning museums.");
+  assert.equal(packed.additionalRequirements, "Trip pace: Packed (prefer 5-6 distinct sightseeing places per day when feasible, never fewer than 4).\nPrefer morning museums.");
   assert.deepEqual(extractPaceFromRequirements(packed.additionalRequirements), {
     pace: "packed",
     cleanedText: "Prefer morning museums.",
   });
+}
+
+
+// Travel Style x Trip Pace: 48 combinations.
+{
+  const styles = [
+    "sightseeing",
+    "culture",
+    "nature",
+    "relaxation",
+  ];
+
+  let count = 0;
+
+  for (let mask = 0; mask < 16; mask++) {
+    const selected = styles.filter(
+      (_, index) => (mask & (1 << index)) !== 0
+    );
+
+    for (const pace of TRIP_PACES) {
+      const data = buildPayload(form({
+        ...valid,
+        interest: selected,
+        sightseeingPriority: "",
+        tripPace: pace.value,
+        additionalRequirements: "Prefer local food.",
+      }));
+
+      const actual = (
+        data.preferences?.interests ?? []
+      ).map(item => item.type);
+
+      assert.deepEqual(actual, selected);
+
+      const extracted = extractPaceFromRequirements(
+        data.additionalRequirements ?? ""
+      );
+
+      assert.equal(extracted.pace, pace.value);
+      assert.equal(
+        extracted.cleanedText,
+        "Prefer local food."
+      );
+
+      assert.equal(data.durationDays, MAX_TRIP_DAYS);
+      assert.equal(data.budget.currency, "VND");
+      assert.equal(Object.hasOwn(data, "tripPace"), false);
+
+      count++;
+    }
+  }
+
+  assert.equal(count, 48);
+  console.log("PASS: 48 Travel Style x Trip Pace combinations.");
 }
