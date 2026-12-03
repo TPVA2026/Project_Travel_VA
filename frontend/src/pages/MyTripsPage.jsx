@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth/AuthContext.jsx'
-import { fetchMyTrips } from '../services/api.js'
+import { deleteSavedTrip, fetchMyTrips } from '../services/api.js'
 import Icon from '../components/common/Icon.jsx'
 import Loading from '../components/common/Loading.jsx'
 import ErrorMessage from '../components/common/ErrorMessage.jsx'
@@ -65,6 +65,9 @@ export default function MyTripsPage() {
   const [trips, setTrips] = useState([])
   const [loading, setLoading] = useState(Boolean(user))
   const [error, setError] = useState(null)
+  const [confirmingId, setConfirmingId] = useState(null)
+  const [deletingId, setDeletingId] = useState(null)
+  const [deleteError, setDeleteError] = useState(null)
 
   const loadTrips = useCallback(async () => {
     if (!user) {
@@ -85,6 +88,25 @@ export default function MyTripsPage() {
   }, [user])
 
   useEffect(() => { loadTrips() }, [loadTrips])
+
+  const removeTrip = async (tripId) => {
+    setDeletingId(tripId)
+    setDeleteError(null)
+    try {
+      await deleteSavedTrip(tripId)
+      setTrips((current) => current.filter((trip) => trip.id !== tripId))
+      setConfirmingId(null)
+    } catch (err) {
+      if (err?.status === 404) {
+        setTrips((current) => current.filter((trip) => trip.id !== tripId))
+        setConfirmingId(null)
+      } else {
+        setDeleteError({ id: tripId, message: err?.message || 'Could not delete this trip.' })
+      }
+    } finally {
+      setDeletingId(null)
+    }
+  }
 
   const startNewTrip = () => {
     resetCurrentTrip()
@@ -202,10 +224,47 @@ export default function MyTripsPage() {
                     <Icon name="clock" size={14} />
                     Updated {formatSavedAt(trip.updatedAt)}
                   </p>
-                  <Link className="my-trip-open" to={`/selected?trip=${encodeURIComponent(trip.id)}`}>
-                    Open trip
-                    <Icon name="arrowRight" size={16} />
-                  </Link>
+                  {confirmingId === trip.id ? (
+                    <div className="my-trip-confirm" role="group" aria-label={`Delete ${trip.title}?`}>
+                      <p>Delete this trip? This cannot be undone.</p>
+                      {deleteError?.id === trip.id && <p className="my-trip-confirm-error" role="alert">{deleteError.message}</p>}
+                      <div className="my-trip-confirm-actions">
+                        <button
+                          type="button"
+                          className="my-trip-confirm-cancel"
+                          onClick={() => { setConfirmingId(null); setDeleteError(null) }}
+                          disabled={deletingId === trip.id}
+                        >
+                          Cancel
+                        </button>
+                        <button
+                          type="button"
+                          className="my-trip-confirm-delete"
+                          onClick={() => removeTrip(trip.id)}
+                          disabled={deletingId === trip.id}
+                        >
+                          <Icon name="trash" size={15} />
+                          {deletingId === trip.id ? 'Deleting…' : 'Delete'}
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="my-trip-actions">
+                      <Link className="my-trip-open" to={`/selected?trip=${encodeURIComponent(trip.id)}`}>
+                        Open trip
+                        <Icon name="arrowRight" size={16} />
+                      </Link>
+                      <button
+                        type="button"
+                        className="my-trip-delete"
+                        onClick={() => { setConfirmingId(trip.id); setDeleteError(null) }}
+                        aria-label={`Delete ${trip.title}`}
+                        title="Delete trip"
+                      >
+                        <Icon name="trash" size={16} />
+                      </button>
+                    </div>
+                  )}
                 </div>
               </article>
             )

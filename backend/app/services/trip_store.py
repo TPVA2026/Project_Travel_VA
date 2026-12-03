@@ -108,3 +108,13 @@ def update_trip(owner_id: str, trip_id: str, itinerary: dict[str, Any]) -> dict[
             return None
         row = connection.execute("SELECT * FROM saved_trips WHERE id = ?", (trip_id,)).fetchone()
     return _serialize(row)
+
+
+def delete_trip(owner_id: str, trip_id: str) -> bool:
+    with closing(_connect()) as connection:
+        cursor = connection.execute(
+            "DELETE FROM saved_trips WHERE id = ? AND owner_id = ?",
+            (trip_id, owner_id),
+        )
+        connection.commit()
+    return cursor.rowcount > 0

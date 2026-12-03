@@ -88,6 +88,12 @@ export async function fetchSavedTrip(id) {
   return body.trip;
 }
 
+export async function deleteSavedTrip(id) {
+  await authenticatedRequest(`/api/trips/${encodeURIComponent(id)}`, { method: 'DELETE' });
+  const current = getSelectedPlan();
+  if (current?.savedTripId === id) clearSelectedPlan();
+}
+
 export async function updateSavedTrip(id, itinerary) {
   const body = await authenticatedRequest(`/api/trips/${encodeURIComponent(id)}`, {
     method: 'PUT',

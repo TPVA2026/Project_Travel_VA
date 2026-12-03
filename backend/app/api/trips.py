@@ -1,10 +1,16 @@
 from typing import Any
 
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, Response, status
 from pydantic import BaseModel, ConfigDict
 
 from app.auth import AuthenticatedUser, get_current_user
-from app.services.trip_store import create_trip, get_trip, list_trips, update_trip
+from app.services.trip_store import (
+    create_trip,
+    delete_trip,
+    get_trip,
+    list_trips,
+    update_trip,
+)
 
 router = APIRouter(prefix="/api/trips", tags=["trips"])
 
@@ -42,3 +48,10 @@ def trips_update(
     if trip is None:
         raise HTTPException(status_code=404, detail="Trip not found")
     return {"trip": trip}
+
+
+@router.delete("/{trip_id}", status_code=status.HTTP_204_NO_CONTENT)
+def trips_delete(trip_id: str, user: AuthenticatedUser = Depends(get_current_user)):
+    if not delete_trip(user.id, trip_id):
+        raise HTTPException(status_code=404, detail="Trip not found")
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
