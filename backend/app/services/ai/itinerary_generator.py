@@ -12,7 +12,7 @@ from pydantic import ValidationError
 from app.algorithms.validation_common import route_reference
 from app.schemas.candidate_plan import CandidatePlan
 from app.services.ai.context_builder import build_context, supported_place_ids, valid_destination_ids
-from app.services.ai.gemini_client import GeminiError, request_text
+from app.services.ai.freemodel_client import AIError, request_text
 from app.services.ai.opening_hours import check_activity_hours
 from app.services.ai.prompt_templates import build_prompt
 from app.services.data_service import load_dataset
@@ -20,7 +20,7 @@ from app.services.price_evidence import price_evidence_status
 
 SCHEMA_PATH = Path(__file__).resolve().parents[2] / "schemas" / "candidate_plan.schema.json"
 with open(SCHEMA_PATH, encoding="utf-8") as _f:
-    CANDIDATE_PLAN_SCHEMA = json.load(_f)  # sent to Gemini; the Pydantic CandidatePlan model is the gate
+    CANDIDATE_PLAN_SCHEMA = json.load(_f)  # sent to AI; the Pydantic CandidatePlan model is the gate
 
 
 def _format_errors(exc: ValidationError) -> list[str]:
@@ -172,17 +172,17 @@ def generate_candidate(
     ) -> dict:
     """Return a schema-valid, dataset-grounded candidate plan (still UNVERIFIED).
 
-    `dataset` defaults to the M2 repository. `client_kwargs` go to gemini_client.request_text
+    `dataset` defaults to the M2 repository. `client_kwargs` go to freemodel_client.request_text
     (api_key, model, timeout_s, max_retries, client, sleep) - `client` is used by tests.
     """
     dataset = load_dataset(request=request) if dataset is None else dataset
     context = build_context(request, dataset)
     if not valid_destination_ids(context):
-        raise GeminiError(
+        raise AIError(
             "NO_DATA", "The selected destination is not supported by the current dataset.", 422
         )
     if not supported_place_ids(context):  # never ask the LLM to plan without real places: it would invent them
-        raise GeminiError("NO_DATA", "No supported places in the curated dataset for this request", 422)
+        raise AIError("NO_DATA", "No supported places in the curated dataset for this request", 422)
     if trip_history:
         allowed_ids = supported_place_ids(context)
         filtered_history = []
@@ -219,7 +219,7 @@ def generate_candidate(
     try:
         raw = json.loads(text)
     except ValueError:
-        raise GeminiError("MALFORMED", "Model output is not valid JSON") from None
+        raise AIError("MALFORMED", "Model output is not valid JSON") from None
 
     try:
         plan = CandidatePlan.model_validate(raw).model_dump()
@@ -257,7 +257,7 @@ def generate_candidate(
             remaining.extend(check_daily_places(repaired))
 
             if remaining:
-                raise GeminiError(
+                raise AIError(
                     "INVALID_PLAN",
                     "Repair failed validation",
                     422,
@@ -266,7 +266,7 @@ def generate_candidate(
 
             return repaired
 
-        raise GeminiError(
+        raise AIError(
             "INVALID_PLAN",
             "Plan failed schema/grounding checks",
             422,
@@ -345,7 +345,7 @@ def generate_candidates(
                 previous_plans=candidates.copy(),
                 **client_kwargs,
             )
-        except GeminiError as exc:
+        except AIError as exc:
             if candidates and exc.code in ("MALFORMED", "INVALID_PLAN", "EMPTY"):
                 if warnings is not None:
                     warnings.append(f"Candidate generation stopped: {exc.code}")
@@ -385,7 +385,7 @@ def generate_repaired_candidate(
     context = build_context(request, dataset)
 
     if not valid_destination_ids(context) or not supported_place_ids(context):
-        raise GeminiError("NO_DATA", "No supported planning data for repair", 422)
+        raise AIError("NO_DATA", "No supported planning data for repair", 422)
 
     text = request_text(
         build_prompt(
@@ -401,12 +401,12 @@ def generate_repaired_candidate(
     try:
         raw = json.loads(text)
     except ValueError:
-        raise GeminiError("MALFORMED", "Repair output is not valid JSON") from None
+        raise AIError("MALFORMED", "Repair output is not valid JSON") from None
 
     try:
         plan = CandidatePlan.model_validate(raw).model_dump()
     except ValidationError as exc:
-        raise GeminiError(
+        raise AIError(
             "INVALID_PLAN",
             "Repaired plan failed schema checks",
             422,
@@ -415,7 +415,7 @@ def generate_repaired_candidate(
 
     errors = check_grounding(plan, context, check_hours=False)
     if errors:
-        raise GeminiError(
+        raise AIError(
             "INVALID_PLAN",
             "Repaired plan failed grounding checks",
             422,
@@ -432,19 +432,19 @@ def generate_revised_candidate(
     dataset: dict | None = None,
     **client_kwargs,
 ) -> dict:
-    """Revise an existing itinerary using Gemini; result remains UNVERIFIED."""
+    """Revise an existing itinerary using AI; result remains UNVERIFIED."""
     dataset = load_dataset(request=request) if dataset is None else dataset
     context = build_context(request, dataset)
 
     if not valid_destination_ids(context) or not supported_place_ids(context):
-        raise GeminiError(
+        raise AIError(
             "NO_DATA", "No supported planning data for revision", 422
         )
 
     try:
         original = CandidatePlan.model_validate(previous_plan).model_dump()
     except ValidationError as exc:
-        raise GeminiError(
+        raise AIError(
             "INVALID_PLAN", "Original plan failed schema checks",
             422, _format_errors(exc),
         ) from None
@@ -463,14 +463,14 @@ def generate_revised_candidate(
     try:
         raw = json.loads(text)
     except ValueError:
-        raise GeminiError(
+        raise AIError(
             "MALFORMED", "Revision output is not valid JSON"
         ) from None
 
     try:
         plan = CandidatePlan.model_validate(raw).model_dump()
     except ValidationError as exc:
-        raise GeminiError(
+        raise AIError(
             "INVALID_PLAN", "Revised plan failed schema checks",
             422, _format_errors(exc),
         ) from None
@@ -478,7 +478,7 @@ def generate_revised_candidate(
     errors = check_grounding(plan, context)
 
     if errors:
-        raise GeminiError(
+        raise AIError(
             "INVALID_PLAN", "Revised plan failed grounding checks",
             422, errors,
         )

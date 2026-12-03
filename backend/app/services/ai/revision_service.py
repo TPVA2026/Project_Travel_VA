@@ -1,4 +1,4 @@
-"""Gemini-based itinerary revision with deterministic revalidation."""
+"""AI-based itinerary revision with deterministic revalidation."""
 
 from pydantic import ValidationError
 
@@ -11,7 +11,7 @@ from app.services.planning_service import (
 )
 
 
-def revise_with_gemini(
+def revise_with_ai(
     request: dict,
     plan: dict,
     revision: dict,
@@ -19,7 +19,7 @@ def revise_with_gemini(
     dataset: dict | None = None,
     **client_kwargs,
 ) -> dict:
-    """Revise a candidate with Gemini, then revalidate using M4."""
+    """Revise a candidate with AI, then revalidate using M4."""
 
     try:
         original_plan = CandidatePlan.model_validate(plan).model_dump(mode="json")

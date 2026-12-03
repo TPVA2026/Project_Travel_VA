@@ -358,7 +358,7 @@ def rank_candidates(request: dict, plans: list, dataset: dict | None = None,
 
     supplemental_costs_by_plan ánh xạ planId -> chi phí cả chuyến đã xác nhận.
     evaluations_by_plan_id chỉ dành cho kết quả M4 do planning service vừa tạo;
-    API không nhận trường này từ client hoặc Gemini.
+    API không nhận trường này từ client hoặc AI.
     selected_history chứa các lịch đã chọn và tag đã kiểm chứng của đúng user.
     trip_time_limit_minutes là giới hạn cho cả chuyến; không tự biến giới hạn
     daily/betweenActivities/fromDeparture thành giới hạn cả chuyến.

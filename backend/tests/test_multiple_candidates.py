@@ -3,7 +3,7 @@ from unittest.mock import patch
 
 import pytest
 
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import generate_candidates
 
 
@@ -103,13 +103,13 @@ def test_invalid_candidate_count(count):
     ["TIMEOUT", "NETWORK", "API_ERROR", "EMPTY", "MALFORMED", "INVALID_PLAN"],
 )
 def test_generate_candidates_propagates_errors(error_code):
-    error = GeminiError(error_code, "Gemini generation failed")
+    error = AIError(error_code, "AI generation failed")
 
     with patch(
         "app.services.ai.itinerary_generator.generate_candidate",
         side_effect=error,
     ) as mock_generate:
-        with pytest.raises(GeminiError) as exc:
+        with pytest.raises(AIError) as exc:
             generate_candidates(
                 request={},
                 dataset={},
@@ -122,13 +122,13 @@ def test_generate_candidates_propagates_errors(error_code):
 
 def test_no_partial_candidates_on_failure():
     first_plan = make_plan("place-a")
-    error = GeminiError("TIMEOUT", "Gemini request timed out")
+    error = AIError("TIMEOUT", "AI request timed out")
 
     with patch(
         "app.services.ai.itinerary_generator.generate_candidate",
         side_effect=[first_plan, error],
     ) as mock_generate:
-        with pytest.raises(GeminiError) as exc:
+        with pytest.raises(AIError) as exc:
             generate_candidates(
                 request={},
                 dataset={},

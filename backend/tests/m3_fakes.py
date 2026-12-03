@@ -1,50 +1,30 @@
-"""Fake Google Gen AI SDK client for M3 tests (no network, no real key)."""
+"""Fake FreeModel Chat Completions transport for M3 tests (no network, no real key)."""
 import json
-from types import SimpleNamespace
 
 import httpx
-from google.genai import errors as genai_errors
 
 
 def wrap(obj):
-    """A Gemini-shaped REST body holding `obj` as JSON text."""
-    return {"candidates": [{"content": {"parts": [{"text": json.dumps(obj)}]}}]}
+    """A FreeModel-shaped response body holding `obj` as submit_itinerary arguments."""
+    return {"choices": [{"finish_reason": "tool_calls", "message": {
+        "content": None,
+        "tool_calls": [{"type": "function", "function": {
+            "name": "submit_itinerary", "arguments": json.dumps(obj),
+        }}],
+    }}]}
 
 
-class FakeAPIError(genai_errors.APIError):
-    """APIError with only what the client reads (`code`, `message`), independent of SDK constructor changes."""
+class FakeClient(httpx.Client):
+    """httpx client whose requests go to `handler`; each request is recorded in `calls`."""
 
-    def __init__(self, code, message):
-        Exception.__init__(self, f"{code} {message}")
-        self.code = code
-        self.message = message
-
-
-class FakeModels:
     def __init__(self, handler):
-        self.handler = handler
-        self.calls = []  # [{"model", "contents", "config"}]
+        self.calls = []
 
-    def generate_content(self, *, model, contents, config):
-        call = {"model": model, "contents": contents, "config": config}
-        self.calls.append(call)
-        res = self.handler(call)  # an httpx.Response, or raises (httpx errors propagate like in the SDK)
-        if not res.is_success:
-            try:
-                message = (res.json().get("error") or {}).get("message", "")
-            except ValueError:
-                message = ""
-            raise FakeAPIError(res.status_code, message)
-        try:
-            text = "".join(p.get("text", "") for p in res.json()["candidates"][0]["content"]["parts"])
-        except (KeyError, IndexError, TypeError):
-            text = None
-        return SimpleNamespace(text=text or None)
+        def record(request):
+            self.calls.append(request)
+            return handler(request)
 
-
-class FakeClient:
-    def __init__(self, handler):
-        self.models = FakeModels(handler)
+        super().__init__(transport=httpx.MockTransport(record))
 
 
 def transport(handler):
@@ -52,4 +32,4 @@ def transport(handler):
 
 
 def ok(obj):
-    return transport(lambda call: httpx.Response(200, json=wrap(obj)))
+    return transport(lambda request: httpx.Response(200, json=wrap(obj)))

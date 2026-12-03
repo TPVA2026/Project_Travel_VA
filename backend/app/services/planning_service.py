@@ -14,7 +14,7 @@ from app.algorithms.validation_common import result_from_checks
 from app.schemas.candidate_plan import CandidatePlan
 from app.schemas.revision import RevisionRequest
 from app.services.ai.context_builder import build_context, supported_place_ids, valid_destination_ids
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import _candidate_signature, _unique_plan_id, check_grounding, generate_candidate
 from app.services.data_service import load_dataset
 from app.services.input_service import (
@@ -22,8 +22,6 @@ from app.services.input_service import (
     validate_revision_request,
     validate_travel_request,
 )
-from app.services.routing_enrichment import enrich_routes
-from app.services.routing_service import RoutingService, get_default_routing_service
 
 
 class PlanningError(Exception):
@@ -109,29 +107,18 @@ def _prepare_evaluation_inputs(
 
 
 def _evaluate_candidate(
-    request: dict, plan: dict, dataset: dict, service: RoutingService,
+    request: dict, plan: dict, dataset: dict,
     supplemental_costs: dict | None = None,
 ) -> dict:
-    """Apply the shared trusted-routing and deterministic M4 policy."""
-    evaluation_dataset, routes = enrich_routes(request, plan, dataset, service)
+    """Apply the deterministic M4 policy using the dataset's travel matrix."""
     if supplemental_costs is None:
         supplemental_costs = trusted_supplemental_costs(request, plan, dataset)
     if supplemental_costs:
-        result = evaluate_feasibility(
-            request, plan, evaluation_dataset, supplemental_costs
-        )
-    else:
-        result = evaluate_feasibility(request, plan, evaluation_dataset)
-    if service.config.enabled:
-        result.setdefault("components", {})["routing"] = {
-            "enabled": True,
-            "routes": routes,
-        }
-    return result
+        return evaluate_feasibility(request, plan, dataset, supplemental_costs)
+    return evaluate_feasibility(request, plan, dataset)
 
 
-def evaluate_plan(request: dict, plan: dict, *,
-                  routing_service: RoutingService | None = None) -> dict:
+def evaluate_plan(request: dict, plan: dict) -> dict:
     """Evaluate a submitted pair without AI, inferred data, or ranking.
 
     The destination dataset is passed to M4 to retain opening hours, price scopes and
@@ -141,11 +128,7 @@ def evaluate_plan(request: dict, plan: dict, *,
     normalized_request, validated_plans, dataset = _prepare_evaluation_inputs(
         request, [plan], single=True
     )
-    validated_plan = validated_plans[0]
-    service = routing_service or get_default_routing_service()
-    return _evaluate_candidate(
-        normalized_request, validated_plan, dataset, service
-    )
+    return _evaluate_candidate(normalized_request, validated_plans[0], dataset)
 
 
 def apply_revision(request: dict, revision: dict) -> dict:
@@ -265,7 +248,6 @@ def revalidate_revision(request: dict, original_plan: dict, revision: dict, *,
 
 def rank_candidate_plans(
     request: dict, plans: list[dict], limit: int = 3, *,
-    routing_service: RoutingService | None = None,
     supplemental_costs_by_plan: dict | None = None,
 ) -> dict:
     """Validate, ground and re-evaluate candidates before using Sand's ranking."""
@@ -285,10 +267,9 @@ def rank_candidate_plans(
             quote = trusted_supplemental_costs(normalized_request, plan, dataset)
             if quote:
                 resolved_costs_by_plan[plan_id] = quote
-    service = routing_service or get_default_routing_service()
     evaluations_by_plan_id = {
         plan["planId"]: _evaluate_candidate(
-            normalized_request, plan, dataset, service,
+            normalized_request, plan, dataset,
             resolved_costs_by_plan.get(plan["planId"]),
         )
         for plan in validated_plans
@@ -310,8 +291,6 @@ def rank_candidate_plans(
 def run_itinerary_pipeline(
     request: dict,
     count: int = 3,
-    *,
-    routing_service: RoutingService | None = None,
 ) -> dict:
     """Generate distinct candidates, evaluate them, and rank eligible plans."""
     if not isinstance(count, int) or isinstance(count, bool) or not 1 <= count <= 3:
@@ -346,7 +325,7 @@ def run_itinerary_pipeline(
                 dataset,
                 previous_plans=plans.copy(),
             )
-        except GeminiError as exc:
+        except AIError as exc:
             generation_error = exc
             if exc.code in {"MALFORMED", "INVALID_PLAN", "EMPTY"} and consecutive_failures < 2:
                 consecutive_failures += 1
@@ -354,7 +333,7 @@ def run_itinerary_pipeline(
             break
 
         if not any(day.get("activities") for day in plan.get("days", [])):
-            generation_error = GeminiError(
+            generation_error = AIError(
                 "INVALID_PLAN", "Plan has no activities", 422
             )
             if consecutive_failures < 2:
@@ -373,7 +352,7 @@ def run_itinerary_pipeline(
     if not plans and generation_error:
         raise generation_error
     if not plans:
-        raise GeminiError(
+        raise AIError(
             "INSUFFICIENT_CANDIDATES",
             "No distinct candidate itineraries could be generated.",
         )
@@ -388,16 +367,11 @@ def run_itinerary_pipeline(
             "message": f"Only {len(plans)} distinct candidate(s) generated; requested {count}.",
         })
 
-    service = routing_service or get_default_routing_service()
     candidates = []
     rankable_plans = []
     for plan in plans:
         try:
-            evaluation = evaluate_plan(
-                normalized_request,
-                plan,
-                routing_service=service,
-            )
+            evaluation = evaluate_plan(normalized_request, plan)
             status = evaluation.get("status")
             if status not in {"FEASIBLE", "UNVERIFIED", "INFEASIBLE"}:
                 status = "UNVERIFIED"
@@ -420,11 +394,7 @@ def run_itinerary_pipeline(
     ranking = {"ranked": [], "unscored": [], "excluded": []}
     if rankable_plans:
         try:
-            ranking = rank_candidate_plans(
-                normalized_request,
-                rankable_plans,
-                routing_service=service,
-            )
+            ranking = rank_candidate_plans(normalized_request, rankable_plans)
         except PlanningError as exc:
             warnings.append({
                 "code": "RANKING_UNAVAILABLE",

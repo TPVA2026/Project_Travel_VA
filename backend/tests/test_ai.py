@@ -1,4 +1,4 @@
-"""M3 tests: Gemini client, schema, grounding, and secret hygiene. Gemini is always mocked."""
+"""M3 tests: AI client, schema, grounding, and secret hygiene. FreeModel is always mocked."""
 import copy
 import json
 import re
@@ -10,14 +10,13 @@ from fastapi.testclient import TestClient
 
 from app.main import app
 from app.api import itineraries
-from app.services.ai import gemini_client
 from app.services.ai import itinerary_generator as generator
 from app.services.ai.context_builder import build_context, supported_place_ids
 from app.services.data_service import load_dataset
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import check_grounding, generate_candidate, validate_schema
 
-from m3_fakes import FakeClient, ok, transport, wrap  # fake Google Gen AI SDK client
+from m3_fakes import FakeClient, ok, transport, wrap  # fake FreeModel HTTP client
 
 ROOT = Path(__file__).resolve().parents[2]
 FIX = Path(__file__).parent / "fixtures"
@@ -31,11 +30,6 @@ for fixture_place in [*dataset["attractions"], *dataset["dining"]]:
 request = load(FIX / "travel_request.json")
 plan = load(FIX / "generation_response.json")["plan"]
 NOSLEEP = lambda _s: None
-
-
-@pytest.fixture(autouse=True)
-def use_mocked_gemini_provider(monkeypatch):
-    monkeypatch.setenv("AI_PROVIDER", "gemini")
 
 
 def test_sample_plan_matches_schema_and_is_grounded():
@@ -92,28 +86,22 @@ def test_estimated_dining_price_cannot_be_marked_known():
     assert not any("must be UNVERIFIED" in error for error in errs)
 
 
-def test_key_stays_server_side_and_structured_output_is_requested(monkeypatch):
-    made = {}
+def test_key_stays_server_side_and_structured_output_is_requested():
     fake = FakeClient(lambda call: httpx.Response(200, json=wrap(plan)))
-
-    def fake_make_client(api_key, timeout_s):
-        made.update(api_key=api_key, timeout_s=timeout_s)
-        return fake
-
-    monkeypatch.setattr(gemini_client, "_make_client", fake_make_client)
-    out = generate_candidate(request, dataset, api_key="TEST_KEY_123", timeout_s=7)
+    out = generate_candidate(request, dataset, api_key="TEST_KEY_123", timeout_s=7, client=fake)
     assert out == plan
-    assert made == {"api_key": "TEST_KEY_123", "timeout_s": 7}  # key only goes to the SDK client constructor
-    call = fake.models.calls[0]
-    assert "TEST_KEY_123" not in f"{call['contents']} {call['config']}"
-    cfg = call["config"]
-    assert cfg.response_mime_type == "application/json"
-    assert cfg.response_json_schema["required"]
-    assert "$schema" not in cfg.response_json_schema
+    call = fake.calls[0]
+    assert call.headers["authorization"] == "Bearer TEST_KEY_123"  # key only travels in the auth header
+    body = json.loads(call.content)
+    assert "TEST_KEY_123" not in call.content.decode()
+    parameters = body["tools"][0]["function"]["parameters"]
+    assert body["tool_choice"]["function"]["name"] == "submit_itinerary"
+    assert parameters["required"]
+    assert "$schema" not in parameters
 
 
 def code_of(**kw):
-    with pytest.raises(GeminiError) as e:
+    with pytest.raises(AIError) as e:
         generate_candidate(request, dataset, sleep=NOSLEEP, **kw)
     return e.value
 
@@ -121,9 +109,9 @@ def code_of(**kw):
 def test_error_handling():
     assert code_of(api_key="", client=ok({})).code == "CONFIG"
     assert code_of(api_key="k", max_retries=0, client=transport(lambda r: httpx.Response(429))).code == "API_ERROR"
-    bad_json = transport(lambda r: httpx.Response(200, json={"candidates": [{"content": {"parts": [{"text": "not json"}]}}]}))
+    bad_json = transport(lambda r: httpx.Response(200, content=b"not json"))
     assert code_of(api_key="k", client=bad_json).code == "MALFORMED"
-    assert code_of(api_key="k", client=transport(lambda r: httpx.Response(200, json={}))).code == "EMPTY"
+    assert code_of(api_key="k", client=transport(lambda r: httpx.Response(200, json={}))).code == "MALFORMED"
     assert code_of(api_key="k", client=ok({"planId": "x"})).code == "INVALID_PLAN"
 
     def timeout(req):
@@ -137,18 +125,17 @@ def test_error_handling():
     assert code_of(api_key="k", max_retries=0, client=transport(netdown)).code == "NETWORK"
 
 
-def test_retries_transient_503_then_succeeds_no_retry_on_400_gives_up(monkeypatch):
-    monkeypatch.setenv("GEMINI_MAX_RETRIES", "3")
+def test_retries_transient_503_then_succeeds_no_retry_on_400_gives_up():
     n = {"v": 0}
 
     def flaky(req):
         n["v"] += 1
-        if n["v"] <= 2:
+        if n["v"] <= 1:
             return httpx.Response(503, json={"error": {"message": "overloaded"}})
         return httpx.Response(200, json=wrap(plan))
 
     assert generate_candidate(request, dataset, api_key="k", client=transport(flaky), sleep=NOSLEEP) == plan
-    assert n["v"] == 3
+    assert n["v"] == 2
 
     m = {"v": 0}
 
@@ -157,7 +144,7 @@ def test_retries_transient_503_then_succeeds_no_retry_on_400_gives_up(monkeypatc
         return httpx.Response(400, json={"error": {"message": "bad schema"}})
 
     e = code_of(api_key="k", client=transport(bad_request))
-    assert (e.code, e.status, e.details, m["v"]) == ("API_ERROR", 400, "bad schema", 1)
+    assert (e.code, e.status, m["v"]) == ("API_ERROR", 400, 1)
 
     k = {"v": 0}
 
@@ -166,7 +153,7 @@ def test_retries_transient_503_then_succeeds_no_retry_on_400_gives_up(monkeypatc
         return httpx.Response(503, json={})
 
     e = code_of(api_key="k", max_retries=3, client=transport(always_503))
-    assert e.status == 503 and k["v"] == 4
+    assert e.status == 503 and k["v"] == 2  # FreeModel never retries more than once
 
 
 def test_error_does_not_leak_key_or_upstream_body():
@@ -175,7 +162,7 @@ def test_error_does_not_leak_key_or_upstream_body():
     assert "SECRET_KEY_ABC" not in f"{e.message} {e.details}"
 
 
-# ---- HTTP endpoint (Gemini mocked) ----
+# ---- HTTP endpoint (AI mocked) ----
 client = TestClient(app)
 # HTTP generation accepts the shared TravelRequest contract. The legacy M3
 # request fixture above remains in use for generator-level tests.
@@ -198,7 +185,7 @@ def test_endpoint_returns_unverified_plan(monkeypatch):
 
 
 def test_endpoint_without_server_key_is_500_config(monkeypatch):
-    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("FREEMODEL_API_KEY", raising=False)
     monkeypatch.setattr(generator, "load_dataset", lambda **kwargs: dataset)  # real curated JSON is still empty
     res = client.post("/itineraries/generate", json=endpoint_request)
     assert res.status_code == 500
@@ -208,7 +195,7 @@ def test_endpoint_without_server_key_is_500_config(monkeypatch):
 @pytest.mark.parametrize("code,status,http", [("TIMEOUT", None, 504), ("INVALID_PLAN", 422, 422), ("API_ERROR", 503, 502)])
 def test_endpoint_maps_errors(monkeypatch, code, status, http):
     def boom(body):
-        raise GeminiError(code, "m", status)
+        raise AIError(code, "m", status)
 
     monkeypatch.setattr(itineraries, "generate_candidate", boom)
     assert client.post("/itineraries/generate", json=endpoint_request).status_code == http
@@ -223,7 +210,7 @@ def test_no_secret_committed_and_none_in_client():
         text = f.read_text(encoding="utf-8", errors="ignore")
         assert not re.search(r"AIza[0-9A-Za-z_-]{30,}", text), f"key-like string in {f}"
         if "frontend" in f.relative_to(ROOT).parts[:1]:
-            assert "GEMINI_API_KEY" not in text, f"frontend file references the key: {f}"
+            assert "FREEMODEL_API_KEY" not in text, f"frontend file references the key: {f}"
 
 
 # ---- context_builder: only supported ids, no fabricated costs/times/ids ----
@@ -363,7 +350,7 @@ def test_prompt_contains_only_supported_ids():
     seen = {}
 
     def handler(req):
-        seen["prompt"] = req["contents"]
+        seen["prompt"] = json.loads(req.content)["messages"][-1]["content"]
         return httpx.Response(200, json=wrap(plan))
 
     generate_candidate(request, {**dataset, "attractions": [*dataset["attractions"], attraction("HN-ATT-001", destinationId="HN")]},
@@ -375,17 +362,17 @@ def test_plan_using_id_outside_context_is_rejected():
     bad = copy.deepcopy(plan)
     bad["days"][0]["activities"][0]["placeId"] = "HN-ATT-001"
     ds = {**dataset, "attractions": [*dataset["attractions"], attraction("HN-ATT-001", destinationId="HN")]}
-    with pytest.raises(GeminiError) as e:
+    with pytest.raises(AIError) as e:
         generate_candidate(request, ds, api_key="k", client=ok(bad), sleep=NOSLEEP)
     assert e.value.code == "INVALID_PLAN" and any("unknown placeId HN-ATT-001" in x for x in e.value.details)
 
 
-def test_no_supported_places_never_calls_gemini():
+def test_no_supported_places_never_calls_ai():
     calls = []
     t = transport(lambda r: calls.append(r) or httpx.Response(200, json=wrap(plan)))
     for ds in ({"destinations": [], "attractions": [], "dining": [], "travel_matrix": []}, dataset):
         req = {**request, "preferredDestination": "XX"} if ds is dataset else request
-        with pytest.raises(GeminiError) as e:
+        with pytest.raises(AIError) as e:
             generate_candidate(req, ds, api_key="k", client=t)
         assert (e.value.code, e.value.status) == ("NO_DATA", 422)
     assert calls == []
@@ -393,7 +380,7 @@ def test_no_supported_places_never_calls_gemini():
 
 def test_endpoint_no_data_is_422(monkeypatch):
     monkeypatch.setattr(generator, "load_dataset", lambda **kwargs: {"destinations": [], "attractions": [], "dining": [], "travel_matrix": []})
-    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setenv("FREEMODEL_API_KEY", "k")
     res = client.post("/itineraries/generate", json=endpoint_request)
     assert res.status_code == 422 and res.json()["error"] == "NO_DATA"
 
@@ -467,7 +454,7 @@ def test_m3_additional_requirements_cannot_override_form():
     assert "Structured request fields always take priority" in SYSTEM_PROMPT
 
 
-def test_m3_additional_requirements_mocked_gemini(monkeypatch):
+def test_m3_additional_requirements_mocked_ai(monkeypatch):
     import json
     from app.services.ai import itinerary_generator as generator
 
@@ -601,9 +588,9 @@ def test_m3_explicit_247_hours():
     assert hours["scheduleType"] == "ALWAYS"
 
 
-def test_m3_rejects_gemini_plan_before_opening_hours(monkeypatch):
+def test_m3_rejects_ai_plan_before_opening_hours(monkeypatch):
     from app.services.ai import itinerary_generator as generator
-    from app.services.ai.gemini_client import GeminiError
+    from app.services.ai.freemodel_client import AIError
     from app.services.ai.context_builder import build_context
     from app.services.ai.opening_hours import check_activity_hours
 
@@ -654,7 +641,7 @@ def test_m3_rejects_gemini_plan_before_opening_hours(monkeypatch):
         lambda *args, **kwargs: json.dumps(fake_plan),
     )
 
-    with pytest.raises(GeminiError) as exc:
+    with pytest.raises(AIError) as exc:
         generator.generate_candidate(req, hue_dataset)
 
     assert exc.value.code == "INVALID_PLAN"

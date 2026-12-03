@@ -165,35 +165,6 @@ def normalize_dataset(raw: dict) -> dict:
     }
 
 
-def _apply_routing_points(dataset: dict, raw: object, *, scoped: bool = False) -> dict:
-    """Attach reviewed routing points to the normalized copy, never snapshots."""
-    if not isinstance(raw, dict) or not isinstance(raw.get("points"), list):
-        raise ValueError("Invalid reviewed routing point overlay")
-    points: dict[str, dict] = {}
-    loaded_ids = {p["id"] for key in ("attractions", "dining") for p in dataset.get(key, [])}
-    for item in raw["points"]:
-        if (not isinstance(item, dict) or not isinstance(item.get("placeId"), str)
-                or item.get("reviewed") is not True):
-            raise ValueError("Invalid reviewed routing point")
-        place_id = item["placeId"]
-        if scoped and place_id not in loaded_ids:
-            continue
-        if place_id in points:
-            raise ValueError("Duplicate reviewed routing point")
-        points[place_id] = {
-            key: deepcopy(value) for key, value in item.items() if key != "placeId"
-        }
-    found: set[str] = set()
-    for collection in ("attractions", "dining"):
-        for place in dataset.get(collection, []):
-            if isinstance(place, dict) and place.get("id") in points:
-                place["routingPoint"] = deepcopy(points[place["id"]])
-                found.add(place["id"])
-    if found != set(points):
-        raise ValueError("Reviewed routing point references an unknown place")
-    return dataset
-
-
 def _load_destination_collections(destinations: list[dict]) -> dict:
     """Read place collections and transport references, rejecting misplaced data."""
     collections = {"attractions": [], "dining": [], "hotels": [], "transport": []}
@@ -264,10 +235,6 @@ def load_dataset(destination: str | None = None, *, request: dict | None = None)
     normalized["transport"] = collections["transport"]
     if any(h.get("demoDefault") for h in collections["hotels"]):
         normalized["demoCostPolicy"] = {"status": "ESTIMATED", "nights": "durationDays - 1"}
-    routing_points = DATA_DIR / "routing_points.json"
-    if routing_points.exists():
-        with routing_points.open(encoding="utf-8") as file:
-            normalized = _apply_routing_points(normalized, json.load(file), scoped=scoped)
     return normalized
 
 

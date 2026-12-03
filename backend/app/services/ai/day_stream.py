@@ -6,7 +6,7 @@ from pydantic import ValidationError
 
 from app.schemas.candidate_plan import CandidatePlan
 from app.services.ai.context_builder import build_context, supported_place_ids, valid_destination_ids
-from app.services.ai.gemini_client import GeminiError, request_text
+from app.services.ai.freemodel_client import AIError, request_text
 from app.services.ai.itinerary_generator import CANDIDATE_PLAN_SCHEMA, check_grounding
 from app.services.ai.prompt_templates import build_prompt
 
@@ -15,7 +15,7 @@ def generate_days(request, dataset, previous_plans=None, **client_kwargs):
     """Yield (dayNumber, partial plan). Each LLM call returns exactly one day."""
     context = build_context(request, dataset)
     if not valid_destination_ids(context) or not supported_place_ids(context):
-        raise GeminiError('NO_DATA', 'No supported places for this destination', 422)
+        raise AIError('NO_DATA', 'No supported places for this destination', 422)
     total = request['durationDays']
     period = request.get('travelPeriod') or {}
     start = date.fromisoformat(period['startDate']) if period.get('startDate') else None
@@ -40,19 +40,19 @@ def generate_days(request, dataset, previous_plans=None, **client_kwargs):
         try:
             partial = CandidatePlan.model_validate(json.loads(raw_text)).model_dump()
         except (ValueError, ValidationError) as exc:
-            raise GeminiError('INVALID_PLAN', 'Invalid incremental day output', 422) from exc
+            raise AIError('INVALID_PLAN', 'Invalid incremental day output', 422) from exc
         if len(partial['days']) != 1 or partial['days'][0]['dayNumber'] != day_number:
-            raise GeminiError('INVALID_PLAN', 'AI returned the wrong day', 422)
+            raise AIError('INVALID_PLAN', 'AI returned the wrong day', 422)
         day = partial['days'][0]
         if expected_date and day['date'] != expected_date:
-            raise GeminiError('INVALID_PLAN', 'AI returned the wrong date', 422)
+            raise AIError('INVALID_PLAN', 'AI returned the wrong date', 422)
         if destination_id is not None and partial['destinationId'] != destination_id:
-            raise GeminiError('INVALID_PLAN', 'Destination changed between days', 422)
+            raise AIError('INVALID_PLAN', 'Destination changed between days', 422)
         if any(a['activityId'] in {old['activityId'] for d in accumulated for old in d['activities']} for a in day['activities']):
-            raise GeminiError('INVALID_PLAN', 'Duplicate activityId between days', 422)
+            raise AIError('INVALID_PLAN', 'Duplicate activityId between days', 422)
         errors = check_grounding(partial, context)
         if errors:
-            raise GeminiError('INVALID_PLAN', 'Incremental day failed grounding', 422, errors)
+            raise AIError('INVALID_PLAN', 'Incremental day failed grounding', 422, errors)
         if plan_id is None:
             plan_id = partial['planId']
             title = partial['title']

@@ -4,7 +4,7 @@ from app.services.ai.itinerary_generator import (
     generate_candidate,
     generate_repaired_candidate,
 )
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.planning_service import evaluate_plan
 
 
@@ -42,7 +42,7 @@ def generate_with_repair(
                 feedback=feedback,
                 **client_kwargs,
             )
-        except GeminiError as exc:
+        except AIError as exc:
             if exc.code in ("MALFORMED", "INVALID_PLAN"):
                 break
             raise
@@ -139,7 +139,7 @@ def generate_candidates_with_repair(
                 check_hours=False,
                 **client_kwargs,
             )
-        except GeminiError as exc:
+        except AIError as exc:
             if results and exc.code in ("MALFORMED", "INVALID_PLAN", "EMPTY"):
                 warnings.append(f"Candidate generation stopped: {exc.code}")
                 break
@@ -168,7 +168,7 @@ def generate_candidates_with_repair(
                     dataset=dataset,
                     **client_kwargs,
                 )
-            except GeminiError as exc:
+            except AIError as exc:
                 if exc.code in ("MALFORMED", "INVALID_PLAN"):
                     warnings.append(
                         f"Candidate repair stopped: {exc.code}"

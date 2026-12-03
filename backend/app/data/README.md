@@ -48,13 +48,8 @@ price with an unverified price field or scope must be treated as UNVERIFIED by
 the candidate generator and cost evaluator. A missing price stays NO_DATA,
 not zero.
 
-As of the 2026-11-12 snapshot, no curated Hue routing point has been
-reviewed and no directed route is accepted as verified. Route verification
-requires an approved, profile-specific point for each endpoint and a successful
-OSRM response within the snap-distance limit; do not promote seed matrix values
-or copy a POI coordinate into the reviewed overlay to satisfy this check.
-
-travel_matrix.json and routing_points.json are supporting route evidence.
+travel_matrix.json is the only source of route evidence; there is no external
+routing service.
 They are not substitutes for exact visitor hours or booking quotes.
 
 `Hue/transport.json` preserves the nine reference transport fares imported from
@@ -70,8 +65,8 @@ not treat these estimates as confirmed spend.
 
 archive/legacy-20261112 holds the exact pre-migration source snapshots, including
 the former OpenTripMap and Hue enrichment files. They are not read at runtime.
-Future import commands write staging snapshots into archive/imports for review;
-they do not silently overwrite curated canonical data.
+The OpenTripMap import tooling has been removed; curated canonical data is
+edited directly.
 
 Backend compatibility: per-destination restaurants.json is combined as dining and
 accomodation.json as hotels. The date-independent demo cost projection still

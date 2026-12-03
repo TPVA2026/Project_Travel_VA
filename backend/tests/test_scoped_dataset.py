@@ -114,7 +114,6 @@ def test_generate_evaluate_rank_pipeline_and_place_names_never_read_other_folder
                 })
 
     monkeypatch.setattr(itinerary_generator, "request_text", Mock(return_value=json.dumps(body["plan"])))
-    monkeypatch.setenv("OSRM_ROUTING_ENABLED", "false")
     opened = watch_hue_files(monkeypatch)
     client = TestClient(app)
     assert client.post("/api/v1/requests/validate", json=body["request"]).status_code == 200

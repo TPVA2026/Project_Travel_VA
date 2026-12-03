@@ -766,7 +766,7 @@ function clampCandidateCount(value) {
 
 /**
  * Identity of a candidate by its ordered place visits per day. Times may vary
- * between otherwise-identical Gemini answers, so they are not part of the
+ * between otherwise-identical AI answers, so they are not part of the
  * identity used to avoid showing the same itinerary twice.
  */
 export function planSignature(plan) {

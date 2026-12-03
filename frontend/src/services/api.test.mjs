@@ -199,13 +199,13 @@ test('runItineraryPipeline surfaces zero candidates and never falls back to mock
   const calls = []
   globalThis.fetch = async (url) => {
     calls.push(url)
-    return jsonResponse({ error: 'NO_CANDIDATES', message: 'Gemini returned no candidates' }, 502)
+    return jsonResponse({ error: 'NO_CANDIDATES', message: 'AI returned no candidates' }, 502)
   }
 
   await assert.rejects(() => runItineraryPipeline(request, { count: 3 }), (error) => {
     assert.equal(error.status, 502)
     assert.equal(error.code, 'NO_CANDIDATES')
-    assert.equal(error.message, 'Gemini returned no candidates')
+    assert.equal(error.message, 'AI returned no candidates')
     return true
   })
   assert.deepEqual(calls, ['/itineraries/pipeline'])
@@ -224,7 +224,7 @@ test('runItineraryPipeline maps a timeout to a retryable TIMEOUT code', async ()
 
 test('runItineraryPipeline preserves the provider rate-limit code', async () => {
   globalThis.fetch = async () =>
-    jsonResponse({ error: 'RATE_LIMIT', message: 'Gemini rate limit reached' }, 429)
+    jsonResponse({ error: 'RATE_LIMIT', message: 'AI rate limit reached' }, 429)
 
   await assert.rejects(() => runItineraryPipeline(request), (error) => {
     assert.equal(error.code, 'RATE_LIMIT')

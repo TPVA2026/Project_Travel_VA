@@ -8,7 +8,7 @@ from fastapi.testclient import TestClient
 
 from app.main import app
 from app.services import planning_service as planning
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.ai import itinerary_generator as generator
 
 client = TestClient(app)
@@ -137,8 +137,8 @@ def test_pipeline_endpoint_returns_zero_to_three_candidates(
             return result
         calls += 1
         if candidate_count == 0:
-            raise GeminiError("EMPTY", "No candidate was generated.")
-        raise GeminiError("API_ERROR", "Generation stopped.")
+            raise AIError("EMPTY", "No candidate was generated.")
+        raise AIError("API_ERROR", "Generation stopped.")
 
     monkeypatch.setattr(planning, "generate_candidate", generate)
     monkeypatch.setattr(
@@ -242,7 +242,7 @@ def test_pipeline_preserves_upstream_rate_limit_status(pipeline, monkeypatch):
     monkeypatch.setattr(
         planning,
         "generate_candidate",
-        Mock(side_effect=GeminiError("API_ERROR", "Gemini returned HTTP 429", 429)),
+        Mock(side_effect=AIError("API_ERROR", "FreeModel returned HTTP 429", 429)),
     )
 
     response = client.post(

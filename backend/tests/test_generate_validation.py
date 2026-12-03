@@ -7,7 +7,7 @@ from fastapi.testclient import TestClient
 
 import app.api.itineraries as itineraries_api
 from app.main import app
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 
 client = TestClient(app)
 URL = "/itineraries/generate"
@@ -35,7 +35,7 @@ def generate_mock(monkeypatch):
 
 
 @pytest.mark.parametrize("case", ["missing", "duration", "dates", "non_object", "null"])
-def test_invalid_request_does_not_call_gemini(valid_request, generate_mock, case):
+def test_invalid_request_does_not_call_ai(valid_request, generate_mock, case):
     if case == "missing":
         del valid_request["budget"]
     elif case == "duration":
@@ -54,7 +54,7 @@ def test_invalid_request_does_not_call_gemini(valid_request, generate_mock, case
     generate_mock.assert_not_called()
 
 
-def test_valid_request_is_normalized_before_gemini(valid_request, generate_mock):
+def test_valid_request_is_normalized_before_ai(valid_request, generate_mock):
     response = client.post(URL, json=valid_request)
 
     assert response.status_code == 200
@@ -83,8 +83,8 @@ def test_valid_request_is_normalized_before_gemini(valid_request, generate_mock)
     ("TIMEOUT", 422, 504),
     ("CONFIG", 422, 500),
 ])
-def test_gemini_error_mapping(valid_request, generate_mock, code, status, expected_http):
-    generate_mock.side_effect = GeminiError(code, "Safe public message", status, ["Safe detail"])
+def test_ai_error_mapping(valid_request, generate_mock, code, status, expected_http):
+    generate_mock.side_effect = AIError(code, "Safe public message", status, ["Safe detail"])
 
     response = client.post(URL, json=valid_request)
 

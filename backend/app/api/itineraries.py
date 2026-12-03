@@ -4,10 +4,10 @@ from app.services.ai.trip_history import get_trip_history
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import generate_candidate
 from app.services.ai.repair_service import generate_with_repair
-from app.services.ai.revision_service import revise_with_gemini
+from app.services.ai.revision_service import revise_with_ai
 from app.services.input_service import request_problems, validate_travel_request
 
 from app.services.planning_service import (
@@ -56,7 +56,7 @@ def generate(body: dict):
         else:
             plan = generate_candidate(normalized_body)
 
-    except GeminiError as exc:
+    except AIError as exc:
         if exc.status == 429:
             http = 429
             code = "RATE_LIMIT"
@@ -154,7 +154,7 @@ class PipelineBody(BaseModel):
 def pipeline(body: PipelineBody):
     try:
         return run_itinerary_pipeline(body.request, body.count)
-    except GeminiError as exc:
+    except AIError as exc:
         if exc.status == 429:
             http = 429
             code = "RATE_LIMIT"
@@ -199,14 +199,14 @@ class ReviseBody(BaseModel):
 def revise(body: ReviseBody):
     try:
         if body.autoRegenerate:
-            return revise_with_gemini(body.request, body.plan, body.revision)
+            return revise_with_ai(body.request, body.plan, body.revision)
         return revise_and_evaluate(body.request, body.plan, body.revision)
     except PlanningError as exc:
         return JSONResponse(
             {"error": exc.code, "message": exc.message, "details": exc.details},
             status_code=exc.status_code,
         )
-    except GeminiError as exc:
+    except AIError as exc:
         if exc.code == "TIMEOUT":
             http = 504
         elif exc.code == "CONFIG":
@@ -343,7 +343,7 @@ def pipeline_stream(
                     yield emit('candidate', candidateIndex=len(candidates), requestedCount=body.count, candidate=candidate)
                     if len(candidates) < body.count and (pending or (not stop_generation and attempts < max_attempts)):
                         yield emit('progress', candidateIndex=len(candidates) + 1, requestedCount=body.count)
-                except GeminiError as exc:
+                except AIError as exc:
                     error_code = (
                         'RATE_LIMIT' if exc.status == 429
                         else exc.code

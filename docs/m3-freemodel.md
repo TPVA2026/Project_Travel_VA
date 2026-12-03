@@ -1,18 +1,17 @@
 # FreeModel provider integration (M3)
 
-FreeModel is the default provider for itinerary generation.
+FreeModel, with the free model `gpt-6-luna`, is the only provider for itinerary generation.
 The existing `request_text` function still returns JSON text and raises the same
-`GeminiError` codes consumed by the routes and planning services.
+`AIError` codes consumed by the routes and planning services.
 
 ## Configuration
 
 Copy the server-only variables from `backend/.env.example` into `backend/.env`:
 
 ```dotenv
-AI_PROVIDER=freemodel
 FREEMODEL_BASE_URL=https://freemodel.in/v1
 FREEMODEL_API_KEY=
-FREEMODEL_MODEL=gemini-3.7-flash
+FREEMODEL_MODEL=gpt-6-luna
 FREEMODEL_TIMEOUT_MS=180000
 FREEMODEL_MAX_RETRIES=1
 ```
@@ -20,21 +19,9 @@ FREEMODEL_MAX_RETRIES=1
 Set the key locally and restart the backend. Never commit `.env` or expose the
 key to the frontend. Existing process variables take precedence over `.env`.
 An explicit `model`/`api_key` argument overrides the corresponding provider
-variable. Missing model configuration falls back to `gemini-3.7-flash`.
+variable. Missing model configuration falls back to `gpt-6-luna`.
 
-When `AI_PROVIDER` is unset, the backend uses FreeModel. Set `AI_PROVIDER=gemini` to use the existing Google SDK
-and its `GEMINI_*` settings. Set `AI_PROVIDER=codex` to use the same chat
-completions client against the CCPro gateway:
-
-```dotenv
-AI_PROVIDER=codex
-CODEX_BASE_URL=https://api.ccpro.cn/v1
-CODEX_MODEL=gpt-5.6-sol
-CODEX_API_KEY=
-```
-
-Put that key in `backend/.env` only. Unknown providers fail with `CONFIG`; a failed
-FreeModel request never silently switches providers or generates sample data.
+A failed FreeModel request never silently switches providers or generates sample data.
 
 Each FreeModel call waits up to `FREEMODEL_TIMEOUT_MS` (180 seconds in the
 example env). The results page waits 10 minutes for the whole pipeline, which

@@ -1,4 +1,4 @@
-"""Tests for TPVA-21 Gemini itinerary revision."""
+"""Tests for TPVA-21 AI itinerary revision."""
 
 from copy import deepcopy
 
@@ -7,7 +7,7 @@ from fastapi.testclient import TestClient
 
 from app.main import app
 from app.services.ai import revision_service
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 
 
 def test_revision_uses_updated_request_and_revalidates(monkeypatch):
@@ -38,7 +38,7 @@ def test_revision_uses_updated_request_and_revalidates(monkeypatch):
         return {"budget": {"amount": 5000000}}
 
     def fake_generate(request, previous_plan, revision_change, **kwargs):
-        received["gemini_request"] = request
+        received["ai_request"] = request
         received["previous_plan"] = previous_plan
         received["change"] = revision_change
         return revised
@@ -64,13 +64,13 @@ def test_revision_uses_updated_request_and_revalidates(monkeypatch):
         "budget": {"amount": 5000000},
     }
 
-    result = revision_service.revise_with_gemini(
+    result = revision_service.revise_with_ai(
         {"budget": {"amount": 8000000}},
         original,
         change,
     )
 
-    assert received["gemini_request"]["budget"]["amount"] == 5000000
+    assert received["ai_request"]["budget"]["amount"] == 5000000
     assert received["previous_plan"] == original
     assert received["change"] == change
     assert received["evaluated_plan"] == revised
@@ -88,14 +88,14 @@ def test_revision_uses_updated_request_and_revalidates(monkeypatch):
         ("API_ERROR", 503, 502),
     ],
 )
-def test_revision_api_handles_gemini_errors(
+def test_revision_api_handles_ai_errors(
     monkeypatch, code, status, expected_http
 ):
     def fake_revision(*args, **kwargs):
-        raise GeminiError(code, "Gemini revision failed", status)
+        raise AIError(code, "AI revision failed", status)
 
     monkeypatch.setattr(
-        "app.api.itineraries.revise_with_gemini",
+        "app.api.itineraries.revise_with_ai",
         fake_revision,
     )
 
@@ -113,11 +113,11 @@ def test_revision_api_handles_gemini_errors(
     assert response.json()["error"] == code
 
 
-def test_revision_api_uses_gemini_when_enabled(monkeypatch):
+def test_revision_api_uses_ai_when_enabled(monkeypatch):
     calls = []
 
     def fake_revision(request, plan, revision):
-        calls.append("gemini")
+        calls.append("ai")
         return {
             "request": request,
             "plan": plan,
@@ -125,7 +125,7 @@ def test_revision_api_uses_gemini_when_enabled(monkeypatch):
         }
 
     monkeypatch.setattr(
-        "app.api.itineraries.revise_with_gemini",
+        "app.api.itineraries.revise_with_ai",
         fake_revision,
     )
 
@@ -140,7 +140,7 @@ def test_revision_api_uses_gemini_when_enabled(monkeypatch):
     )
 
     assert response.status_code == 200
-    assert calls == ["gemini"]
+    assert calls == ["ai"]
 
 
 def test_revision_api_legacy_mode(monkeypatch):
@@ -186,7 +186,7 @@ def test_revised_candidate_rejects_unknown_place(monkeypatch, m4_case):
         lambda *args, **kwargs: json.dumps(invalid),
     )
 
-    with pytest.raises(GeminiError) as exc:
+    with pytest.raises(AIError) as exc:
         generator.generate_revised_candidate(
             request,
             plan,
@@ -209,7 +209,7 @@ def test_revised_candidate_rejects_malformed_json(monkeypatch, m4_case):
         lambda *args, **kwargs: "{invalid json",
     )
 
-    with pytest.raises(GeminiError) as exc:
+    with pytest.raises(AIError) as exc:
         generator.generate_revised_candidate(
             request,
             plan,

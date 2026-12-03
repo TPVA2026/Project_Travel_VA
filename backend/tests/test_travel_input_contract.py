@@ -53,8 +53,8 @@ def test_validate_does_not_mutate_input():
 
 
 def test_generate_without_destination_never_picks_a_city(monkeypatch):
-    """Skipped destination: generation stops before Gemini and returns no plan."""
-    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    """Skipped destination: generation stops before AI and returns no plan."""
+    monkeypatch.delenv("FREEMODEL_API_KEY", raising=False)
     case = next(c for c in CASES["cases"] if c["id"] == "destination-omitted")
     resp = client.post("/itineraries/generate", json=case["body"])
     assert resp.status_code == 422
@@ -64,7 +64,7 @@ def test_generate_without_destination_never_picks_a_city(monkeypatch):
 
 def test_unknown_trip_costs_stay_unverified_not_zero():
     """Missing cost: with no price and no transport/lodging cost the budget is UNVERIFIED."""
-    fixture = json.loads((FIXTURES / "hue_osrm_evaluate.json").read_text(encoding="utf-8"))
+    fixture = json.loads((FIXTURES / "hue_evaluate.json").read_text(encoding="utf-8"))
     resp = client.post("/itineraries/evaluate", json=fixture)
     assert resp.status_code == 200
     result = resp.json()
