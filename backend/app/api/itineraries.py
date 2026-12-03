@@ -281,8 +281,9 @@ def pipeline_stream(
         plans, candidates, warnings, seen = [], [], [], set()
         seen_ids = set()
         attempts = 0
-        max_attempts = body.count * 2
+        max_attempts = body.count * 3
         concurrency = min(2, body.count)
+        transient_failures = 0
         stop_generation = False
         last_generation_error = None
         pool = ThreadPoolExecutor(max_workers=concurrency)
@@ -354,7 +355,21 @@ def pipeline_stream(
                         'details': exc.details,
                     }
 
-                    if exc.code not in {
+                    transient = (
+                        exc.status in {429, 500, 502, 503, 504}
+                        or exc.code in {'TIMEOUT', 'NETWORK'}
+                    )
+
+                    if transient:
+                        transient_failures += 1
+                        concurrency = 1
+
+                        # Preserve completed candidates and retry only
+                        # the missing candidates within max_attempts.
+                        if transient_failures >= 3:
+                            stop_generation = True
+
+                    elif exc.code not in {
                         'MALFORMED', 'INVALID_PLAN', 'EMPTY'
                     }:
                         stop_generation = True
@@ -380,6 +395,15 @@ def pipeline_stream(
             pool.shutdown(wait=False, cancel_futures=True)
 
         if len(candidates) < body.count:
+            if last_generation_error and not any(
+                w['code'] == last_generation_error['code']
+                for w in warnings
+            ):
+                warnings.append({
+                    'code': last_generation_error['code'],
+                    'message': last_generation_error['message'],
+                })
+
             warnings.append({'code': 'INSUFFICIENT_CANDIDATES',
                              'message': f'Only {len(candidates)} distinct candidate(s) generated; requested {body.count}.'})
         if not candidates:

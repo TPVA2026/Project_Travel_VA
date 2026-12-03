@@ -160,8 +160,14 @@ def _rank_places(places: list, request: dict) -> list:
     if not isinstance(interests, list):
         interests = []
 
-    terms = [value.casefold().strip() for value in interests
-             if isinstance(value, str) and value.strip()]
+    terms = []
+
+    for value in interests:
+        if isinstance(value, dict):
+            value = value.get("type")
+
+        if isinstance(value, str) and value.strip():
+            terms.append(value.casefold().strip())
 
     dining_preferences = request.get("dining") or {}
     if isinstance(dining_preferences, dict):
@@ -178,7 +184,10 @@ def _rank_places(places: list, request: dict) -> list:
         data = place.model_dump(by_alias=True)
         searchable = " ".join(
             str(data.get(key) or "")
-            for key in ("name", "category", "description", "tags")
+            for key in (
+                "name", "category", "description", "tags",
+                "interestTags", "interests", "kinds"
+            )
         ).casefold()
 
         matches = sum(term in searchable for term in terms)

@@ -8,6 +8,7 @@ _PROMPT_DEST_KEYS = ("id", "city", "name")
 _PROMPT_PLACE_KEYS = (
     "id", "name", "city", "destinationId", "category", "durationMin",
     "openingHours", "source", "priceVnd", "avgPricePerPersonVnd",
+    "interestTags",
 )
 _PROMPT_HOTEL_KEYS = (
     "id", "name", "destinationId", "roomType",
