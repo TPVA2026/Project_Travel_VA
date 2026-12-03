@@ -82,6 +82,16 @@ RULES:
 - Never repeat a place just to meet the minimum requirement.
 - Respect opening hours, activity durations, travel times and the user's budget.
 - Never invent places to satisfy the minimum requirement.
+- TRAVEL STYLE AND PACE POLICY:
+- Travel interests are soft preferences, not exclusive filters.
+- Prefer matching attractions, but include other supported attractions when needed.
+- Relaxed: target 4 distinct sightseeing places per day, with nearby stops and more rest.
+- Balanced or unspecified: target 4-5 distinct sightseeing places per day.
+- Packed: target 5-6 distinct sightseeing places per day when feasible; 4 is acceptable.
+- Pace targets are preferences, not additional hard constraints.
+- All travel styles must satisfy the mandatory daily minimum.
+- Never sacrifice opening hours, realistic durations, travel limits or budget to reach a preferred pace.
+- Distinctness is required within each day.
 - Prioritize places matching the traveler's interests, dining preferences and additionalRequirements.
 - Prefer curated places with useful evidence over incomplete OpenTripMap records.
 - Do not invent opening hours, travel times, prices, place IDs or source evidence.

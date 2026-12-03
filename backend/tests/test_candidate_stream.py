@@ -13,7 +13,7 @@ def test_streams_complete_candidates_before_final(monkeypatch):
     lock = Lock()
     barrier = Barrier(2, timeout=5)
     def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False):
-        assert max_retries == 0
+        assert max_retries == 1
         with lock:
             calls.append(len(previous_plans or []))
             i = len(calls)
@@ -43,7 +43,7 @@ def test_stream_keeps_first_candidate_on_gemini_error(monkeypatch):
     calls = []
     lock = Lock()
     def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False):
-        assert max_retries == 0
+        assert max_retries == 1
         with lock:
             calls.append(1)
             i = len(calls)
@@ -80,7 +80,7 @@ def test_stream_limits_duplicate_attempts(monkeypatch):
     lock = Lock()
 
     def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False):
-        assert max_retries == 0
+        assert max_retries == 1
         with lock:
             calls.append(1)
         return {
@@ -154,7 +154,7 @@ def test_stream_provider_error_stops_new_calls(monkeypatch):
 
     def generate(req, ds, previous_plans=None,
                  max_retries=None, repair_invalid=False):
-        assert max_retries == 0
+        assert max_retries == 1
 
         with lock:
             calls.append(1)
@@ -212,7 +212,7 @@ def test_first_candidate_emitted_while_second_generates(
 
     def generate(req, ds, previous_plans=None,
                  max_retries=None, repair_invalid=False):
-        assert max_retries == 0
+        assert max_retries == 1
 
         with lock:
             calls.append(1)
@@ -311,7 +311,7 @@ def test_stream_provider_error_stops_new_calls_additional_2(monkeypatch):
 
     def generate(req, ds, previous_plans=None,
                  max_retries=None, repair_invalid=False):
-        assert max_retries == 0
+        assert max_retries == 1
 
         with lock:
             calls.append(1)
@@ -369,7 +369,7 @@ def test_first_candidate_emitted_while_second_generates_additional_2(
 
     def generate(req, ds, previous_plans=None,
                  max_retries=None, repair_invalid=False):
-        assert max_retries == 0
+        assert max_retries == 1
 
         with lock:
             calls.append(1)

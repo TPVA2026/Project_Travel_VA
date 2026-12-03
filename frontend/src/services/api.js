@@ -741,6 +741,7 @@ export function normalizePipelineError(error, stage = "pipeline") {
   else if (status === 429 || serverCode === "RATE_LIMIT") code = "RATE_LIMIT"
   else if (status === 503) code = "AI_BUSY"
   else if (status === 502 || (status === 500 && serverCode === "CONFIG")) code = "AI_UNAVAILABLE"
+  else if (["INVALID_PLAN", "MALFORMED", "EMPTY"].includes(serverCode)) code = serverCode
   else if (status === 422) code = "INVALID_REQUEST"
   else if (!status) code = "AI_UNAVAILABLE"
   const wrapped = new Error(error?.message || "The assistant could not complete the request.")

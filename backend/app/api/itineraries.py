@@ -284,6 +284,7 @@ def pipeline_stream(
         max_attempts = body.count * 2
         concurrency = min(2, body.count)
         stop_generation = False
+        last_generation_error = None
         pool = ThreadPoolExecutor(max_workers=concurrency)
         pending = set()
 
@@ -299,7 +300,7 @@ def pipeline_stream(
                                         previous_plans=plans.copy(),
                                         repair_invalid=True,
                                         **({"trip_history": history} if history else {}),
-                                        max_retries=0))
+                                        max_retries=1))
                 attempts += 1
 
         try:
@@ -342,13 +343,24 @@ def pipeline_stream(
                     if len(candidates) < body.count and (pending or (not stop_generation and attempts < max_attempts)):
                         yield emit('progress', candidateIndex=len(candidates) + 1, requestedCount=body.count)
                 except GeminiError as exc:
+                    error_code = (
+                        'RATE_LIMIT' if exc.status == 429
+                        else exc.code
+                    )
+
+                    last_generation_error = {
+                        'code': error_code,
+                        'message': exc.message,
+                        'details': exc.details,
+                    }
+
                     if exc.code not in {
                         'MALFORMED', 'INVALID_PLAN', 'EMPTY'
                     }:
                         stop_generation = True
                         warnings.append({
-                            'code': 'PARTIAL_GENERATION',
-                            'message': str(exc.message)
+                            'code': error_code,
+                            'message': exc.message
                         })
 
                 except PlanningError as exc:
@@ -371,8 +383,26 @@ def pipeline_stream(
             warnings.append({'code': 'INSUFFICIENT_CANDIDATES',
                              'message': f'Only {len(candidates)} distinct candidate(s) generated; requested {body.count}.'})
         if not candidates:
-            yield emit('error', code=warnings[0]['code'] if warnings else 'NO_CANDIDATES',
-                       message=warnings[0]['message'] if warnings else 'No usable candidates')
+            fatal_error = next(
+                (
+                    warning for warning in warnings
+                    if warning['code'] != 'INSUFFICIENT_CANDIDATES'
+                ),
+                None
+            )
+
+            error = fatal_error or last_generation_error or {
+                'code': 'NO_CANDIDATES',
+                'message': 'No usable candidates'
+            }
+
+            if (
+                last_generation_error
+                and error['code'] == last_generation_error['code']
+            ):
+                error = last_generation_error
+
+            yield emit('error', **error)
             return
         try:
             rankable = [c['plan'] for c in candidates if c['evaluation'] is not None]

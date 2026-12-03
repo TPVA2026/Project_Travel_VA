@@ -8,9 +8,9 @@ export const INTERESTS = [
 export const DEFAULT_TRIP_PACE = "balanced";
 
 export const TRIP_PACES = [
-  { value: "relaxed", label: "Relaxed", description: "Fewer stops, slower mornings" },
-  { value: "balanced", label: "Balanced", description: "Steady mix of sights & rest" },
-  { value: "packed", label: "Packed", description: "Fit more sights per day" },
+  { value: "relaxed", label: "Relaxed", description: "4 sights, slower pace and more rest" },
+  { value: "balanced", label: "Balanced", description: "4-5 sights with balanced rest" },
+  { value: "packed", label: "Packed", description: "5-6 sights when feasible" },
 ];
 
 const PACE_NOTE_PREFIX = /^Trip pace:\s*(Relaxed|Balanced|Packed)(?:\s*\([^)]*\))?\.?\s*/i;
@@ -27,8 +27,8 @@ export function paceLabel(value) {
 
 export function formatPaceNote(value) {
   const normalized = normalizeTripPace(value);
-  if (normalized === "relaxed") return "Trip pace: Relaxed (fewer stops, slower mornings).";
-  if (normalized === "packed") return "Trip pace: Packed (fit more sights per day).";
+  if (normalized === "relaxed") return "Trip pace: Relaxed (4 distinct sightseeing places per day, nearby stops and more rest).";
+  if (normalized === "packed") return "Trip pace: Packed (prefer 5-6 distinct sightseeing places per day when feasible, never fewer than 4).";
   return "";
 }
 

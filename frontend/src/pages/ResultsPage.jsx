@@ -58,6 +58,27 @@ function periodLabel(period) {
 
 function aiErrorCopy(error) {
   const code = error?.code
+  if (code === 'INVALID_PLAN') {
+    return {
+      title: 'The itinerary could not be validated',
+      message:
+        'The AI could not create an itinerary that satisfies the trip requirements. Try again or adjust your preferences.',
+    }
+  }
+  if (code === 'MALFORMED') {
+    return {
+      title: 'The AI returned an invalid response',
+      message:
+        'The itinerary response could not be processed. Please try again.',
+    }
+  }
+  if (code === 'EMPTY') {
+    return {
+      title: 'The AI returned no itinerary',
+      message:
+        'No itinerary was returned by the AI provider. Please try again.',
+    }
+  }
   if (code === 'NO_CANDIDATES') {
     return {
       title: 'No itinerary was created',
