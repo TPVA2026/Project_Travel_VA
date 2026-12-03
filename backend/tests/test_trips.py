@@ -95,3 +95,23 @@ def test_account_cannot_list_read_or_update_another_accounts_trips(trip_client):
     authenticate_as("account-a")
     original = trip_client.get(f"/api/trips/{trip_id}").json()["trip"]["itinerary"]
     assert original["title"] == "Private"
+
+
+def test_delete_trip_removes_only_own_trip(trip_client):
+    authenticate_as("account-a")
+    keep = trip_client.post("/api/trips", json={"itinerary": itinerary("Keep", "p1")}).json()["trip"]["id"]
+    drop = trip_client.post("/api/trips", json={"itinerary": itinerary("Drop", "p2")}).json()["trip"]["id"]
+
+    authenticate_as("account-b")
+    assert trip_client.delete(f"/api/trips/{drop}").status_code == 404
+
+    authenticate_as("account-a")
+    response = trip_client.delete(f"/api/trips/{drop}")
+    assert response.status_code == 204
+    assert trip_client.get(f"/api/trips/{drop}").status_code == 404
+    assert [item["id"] for item in trip_client.get("/api/trips").json()["trips"]] == [keep]
+    assert trip_client.delete(f"/api/trips/{drop}").status_code == 404
+
+
+def test_delete_trip_requires_authentication(trip_client):
+    assert trip_client.delete("/api/trips/anything").status_code == 401

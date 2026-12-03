@@ -2207,6 +2207,78 @@ textarea {
 .my-trip-open:hover svg { transform: translateX(3px); }
 .my-trip-open:focus-visible { outline: 2px solid var(--rv-terra); outline-offset: 3px; border-radius: 3px; }
 
+.my-trip-actions {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.my-trip-actions .my-trip-open { flex: 1; }
+
+.my-trip-delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  padding: 0;
+  border: 1px solid var(--rv-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--rv-muted);
+  cursor: pointer;
+  transition: color 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.my-trip-delete:hover { color: #b42318; border-color: #f1b8b2; background: #fdf1f0; }
+.my-trip-delete:focus-visible { outline: 2px solid #b42318; outline-offset: 2px; }
+
+.my-trip-confirm {
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid var(--rv-line);
+}
+
+.my-trip-confirm p {
+  margin: 0 0 10px;
+  color: var(--rv-ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.my-trip-confirm .my-trip-confirm-error { color: #b42318; font-weight: 500; }
+
+.my-trip-confirm-actions { display: flex; justify-content: flex-end; gap: 8px; }
+
+.my-trip-confirm-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.my-trip-confirm-actions button:disabled { opacity: 0.6; cursor: progress; }
+
+.my-trip-confirm-cancel {
+  border: 1px solid var(--rv-line);
+  background: transparent;
+  color: var(--rv-ink);
+}
+
+.my-trip-confirm-delete {
+  border: 1px solid #b42318;
+  background: #b42318;
+  color: #fff;
+}
+
+.my-trip-confirm-delete:hover:not(:disabled) { background: #912018; }
+
 .my-trips-empty {
   display: flex;
   align-items: center;
