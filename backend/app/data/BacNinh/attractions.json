@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_24_W576742563",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Bảng communal house",
+    "city": "Bac Ninh",
+    "name": "Dinh Bang communal house",
     "source": "OpenTripMap",
     "sourceId": "W576742563",
     "sourceUrl": "https://opentripmap.com/en/card/W576742563",
@@ -13,12 +13,14 @@
     "longitude": 105.9517593383789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dinh Bang communal house",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W576742550",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Ly Bat De Temple",
     "source": "OpenTripMap",
     "sourceId": "W576742550",
@@ -29,13 +31,15 @@
     "longitude": 105.95977020263672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ly Bat De Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649534747",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Lăng Thủ Sơn",
+    "city": "Bac Ninh",
+    "name": "Thu Son Tomb",
     "source": "OpenTripMap",
     "sourceId": "W649534747",
     "sourceUrl": "https://opentripmap.com/en/card/W649534747",
@@ -45,13 +49,15 @@
     "longitude": 105.94548034667969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thu Son Tomb",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649534649",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Lăng Cửa Mả",
+    "city": "Bac Ninh",
+    "name": "Cua Ma Tomb",
     "source": "OpenTripMap",
     "sourceId": "W649534649",
     "sourceUrl": "https://opentripmap.com/en/card/W649534649",
@@ -61,13 +67,15 @@
     "longitude": 105.94036102294922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cua Ma Tomb",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W653161787",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Liệt sĩ xã Phù Chẩn",
+    "city": "Bac Ninh",
+    "name": "Phu Chan Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W653161787",
     "sourceUrl": "https://opentripmap.com/en/card/W653161787",
@@ -77,13 +85,15 @@
     "longitude": 105.96715545654297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Chan Commune Martyrs' Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W653161697",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Hưng Giao",
+    "city": "Bac Ninh",
+    "name": "Hung Giao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W653161697",
     "sourceUrl": "https://opentripmap.com/en/card/W653161697",
@@ -93,13 +103,15 @@
     "longitude": 105.9705581665039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung Giao Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W653161595",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang thôn Phù Lộc",
+    "city": "Bac Ninh",
+    "name": "Phu Loc Hamlet Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W653161595",
     "sourceUrl": "https://opentripmap.com/en/card/W653161595",
@@ -109,13 +121,15 @@
     "longitude": 105.98115539550781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Loc Hamlet Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451740",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Đại Thượng",
+    "city": "Bac Ninh",
+    "name": "Dai Thuong Communal House",
     "source": "OpenTripMap",
     "sourceId": "W661451740",
     "sourceUrl": "https://opentripmap.com/en/card/W661451740",
@@ -125,13 +139,15 @@
     "longitude": 105.98826599121094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Thuong Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W577155257",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Liệt sĩ phường Đình Bảng",
+    "city": "Bac Ninh",
+    "name": "Dinh Bang Ward Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W577155257",
     "sourceUrl": "https://opentripmap.com/en/card/W577155257",
@@ -141,13 +157,15 @@
     "longitude": 105.94721221923828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dinh Bang Ward Martyrs' Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W650062444",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình chùa Nghĩa Lập",
+    "city": "Bac Ninh",
+    "name": "Nghia Lap Communal House and Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W650062444",
     "sourceUrl": "https://opentripmap.com/en/card/W650062444",
@@ -157,13 +175,15 @@
     "longitude": 105.93004608154297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nghia Lap Communal House and Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649534742",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Lăng Long Trì",
+    "city": "Bac Ninh",
+    "name": "Long Tri Tomb",
     "source": "OpenTripMap",
     "sourceId": "W649534742",
     "sourceUrl": "https://opentripmap.com/en/card/W649534742",
@@ -173,13 +193,15 @@
     "longitude": 105.93983459472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Tri Tomb",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W902641923",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang An Lạc Viên",
+    "city": "Bac Ninh",
+    "name": "An Lac Vien Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W902641923",
     "sourceUrl": "https://opentripmap.com/en/card/W902641923",
@@ -189,12 +211,14 @@
     "longitude": 105.94576263427734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Lac Vien Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W577155268",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Kim Dai Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W577155268",
@@ -205,13 +229,15 @@
     "longitude": 105.94776153564453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Dai Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W648461410",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Bính Hạ",
+    "city": "Bac Ninh",
+    "name": "Binh Ha Communal House",
     "source": "OpenTripMap",
     "sourceId": "W648461410",
     "sourceUrl": "https://opentripmap.com/en/card/W648461410",
@@ -221,13 +247,15 @@
     "longitude": 105.95039367675781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Ha Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W576742545",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang khu phố Phù Lưu",
+    "city": "Bac Ninh",
+    "name": "Phu Luu Quarter Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W576742545",
     "sourceUrl": "https://opentripmap.com/en/card/W576742545",
@@ -237,13 +265,15 @@
     "longitude": 105.9605712890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Luu Quarter Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W577203333",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình chùa làng Xuân Thụ",
+    "city": "Bac Ninh",
+    "name": "Xuan Thu Village Communal House and Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W577203333",
     "sourceUrl": "https://opentripmap.com/en/card/W577203333",
@@ -253,13 +283,15 @@
     "longitude": 105.96720123291016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan Thu Village Communal House and Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W577203288",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Cổ Pháp",
+    "city": "Bac Ninh",
+    "name": "Co Phap Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W577203288",
     "sourceUrl": "https://opentripmap.com/en/card/W577203288",
@@ -269,13 +301,15 @@
     "longitude": 105.96288299560547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Phap Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W648729035",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang làng Nội Trì",
+    "city": "Bac Ninh",
+    "name": "Noi Tri Village Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W648729035",
     "sourceUrl": "https://opentripmap.com/en/card/W648729035",
@@ -285,13 +319,15 @@
     "longitude": 105.97366333007812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Noi Tri Village Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W653161619",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Thiên Khánh",
+    "city": "Bac Ninh",
+    "name": "Thien Khanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W653161619",
     "sourceUrl": "https://opentripmap.com/en/card/W653161619",
@@ -301,13 +337,15 @@
     "longitude": 105.9761734008789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien Khanh Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649534593",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Lăng Đường Gio",
+    "city": "Bac Ninh",
+    "name": "Duong Gio Tomb",
     "source": "OpenTripMap",
     "sourceId": "W649534593",
     "sourceUrl": "https://opentripmap.com/en/card/W649534593",
@@ -317,13 +355,15 @@
     "longitude": 105.95576477050781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Gio Tomb",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6095474435",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Lăng Hai",
+    "city": "Bac Ninh",
+    "name": "Hai Tomb",
     "source": "OpenTripMap",
     "sourceId": "N6095474435",
     "sourceUrl": "https://opentripmap.com/en/card/N6095474435",
@@ -333,13 +373,15 @@
     "longitude": 105.96012878417969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hai Tomb",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W576742547",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Đình Bảng",
+    "city": "Bac Ninh",
+    "name": "Dinh Bang Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W576742547",
     "sourceUrl": "https://opentripmap.com/en/card/W576742547",
@@ -349,13 +391,15 @@
     "longitude": 105.96065521240234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dinh Bang Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W653161603",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Xóm Nội",
+    "city": "Bac Ninh",
+    "name": "Xom Noi Temple",
     "source": "OpenTripMap",
     "sourceId": "W653161603",
     "sourceUrl": "https://opentripmap.com/en/card/W653161603",
@@ -365,12 +409,14 @@
     "longitude": 105.97118377685547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xom Noi Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W576742616",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Quang Do Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W576742616",
@@ -381,13 +427,15 @@
     "longitude": 105.95591735839844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quang Do Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W576742782",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Liệt sĩ phường Tân Hồng",
+    "city": "Bac Ninh",
+    "name": "Tan Hong Ward Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W576742782",
     "sourceUrl": "https://opentripmap.com/en/card/W576742782",
@@ -397,13 +445,15 @@
     "longitude": 105.96610260009766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Hong Ward Martyrs' Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W577203381",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Phù Lưu",
+    "city": "Bac Ninh",
+    "name": "Phu Luu Communal House",
     "source": "OpenTripMap",
     "sourceId": "W577203381",
     "sourceUrl": "https://opentripmap.com/en/card/W577203381",
@@ -413,13 +463,15 @@
     "longitude": 105.96200561523438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Luu Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451883",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang thôn Dương Húc",
+    "city": "Bac Ninh",
+    "name": "Duong Huc Hamlet Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W661451883",
     "sourceUrl": "https://opentripmap.com/en/card/W661451883",
@@ -429,13 +481,15 @@
     "longitude": 105.98667907714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Huc Hamlet Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W685091209",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa địa thôn Dương Lôi",
+    "city": "Bac Ninh",
+    "name": "Duong Loi Hamlet Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W685091209",
     "sourceUrl": "https://opentripmap.com/en/card/W685091209",
@@ -445,13 +499,15 @@
     "longitude": 105.97862243652344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Loi Hamlet Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W653161612",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng thôn Phù Lộc",
+    "city": "Bac Ninh",
+    "name": "Phu Loc Hamlet Communal House",
     "source": "OpenTripMap",
     "sourceId": "W653161612",
     "sourceUrl": "https://opentripmap.com/en/card/W653161612",
@@ -461,13 +517,15 @@
     "longitude": 105.97698211669922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Loc Hamlet Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451824",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa thôn Dương Húc",
+    "city": "Bac Ninh",
+    "name": "Duong Huc Hamlet Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W661451824",
     "sourceUrl": "https://opentripmap.com/en/card/W661451824",
@@ -477,13 +535,15 @@
     "longitude": 105.98435974121094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Huc Hamlet Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W484579382",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa địa thôn Yên Lã",
+    "city": "Bac Ninh",
+    "name": "Yen La Hamlet Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W484579382",
     "sourceUrl": "https://opentripmap.com/en/card/W484579382",
@@ -493,13 +553,15 @@
     "longitude": 105.967041015625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Yen La Hamlet Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649534590",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Dương Lôi",
+    "city": "Bac Ninh",
+    "name": "Duong Loi Communal House",
     "source": "OpenTripMap",
     "sourceId": "W649534590",
     "sourceUrl": "https://opentripmap.com/en/card/W649534590",
@@ -509,13 +571,15 @@
     "longitude": 105.97830963134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Loi Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451886",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Yên Lã",
+    "city": "Bac Ninh",
+    "name": "Yen La Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W661451886",
     "sourceUrl": "https://opentripmap.com/en/card/W661451886",
@@ -525,13 +589,15 @@
     "longitude": 105.97288513183594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Yen La Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451894",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Làng Xuân Thụ",
+    "city": "Bac Ninh",
+    "name": "Xuan Thu Village Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W661451894",
     "sourceUrl": "https://opentripmap.com/en/card/W661451894",
@@ -541,13 +607,15 @@
     "longitude": 105.96855163574219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan Thu Village Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451890",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Liệt sĩ phường Đồng Nguyên",
+    "city": "Bac Ninh",
+    "name": "Dong Nguyen Ward Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W661451890",
     "sourceUrl": "https://opentripmap.com/en/card/W661451890",
@@ -557,13 +625,15 @@
     "longitude": 105.9736557006836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Nguyen Ward Martyrs' Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4037219389",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Làng Thụ",
+    "city": "Bac Ninh",
+    "name": "Thu Communal House",
     "source": "OpenTripMap",
     "sourceId": "N4037219389",
     "sourceUrl": "https://opentripmap.com/en/card/N4037219389",
@@ -573,13 +643,15 @@
     "longitude": 105.96708679199219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thu Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4037183852",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Xuân Thụ",
+    "city": "Bac Ninh",
+    "name": "Xuan Thu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4037183852",
     "sourceUrl": "https://opentripmap.com/en/card/N4037183852",
@@ -589,13 +661,15 @@
     "longitude": 105.96736145019531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuan Thu Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451887",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Giáo xứ Cẩm Giang",
+    "city": "Bac Ninh",
+    "name": "Cam Giang Parish Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W661451887",
     "sourceUrl": "https://opentripmap.com/en/card/W661451887",
@@ -605,13 +679,15 @@
     "longitude": 105.974853515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cam Giang Parish Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647396916",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình chùa Tam Lư",
+    "city": "Bac Ninh",
+    "name": "Tam Lu Communal House and Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W647396916",
     "sourceUrl": "https://opentripmap.com/en/card/W647396916",
@@ -621,13 +697,15 @@
     "longitude": 105.98152160644531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Lu Communal House and Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647396994",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Vĩnh Kiều",
+    "city": "Bac Ninh",
+    "name": "Vinh Kieu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W647396994",
     "sourceUrl": "https://opentripmap.com/en/card/W647396994",
@@ -637,13 +715,15 @@
     "longitude": 105.98091888427734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Kieu Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520362",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Liệt sĩ xã Tương Giang",
+    "city": "Bac Ninh",
+    "name": "Tuong Giang Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W651520362",
     "sourceUrl": "https://opentripmap.com/en/card/W651520362",
@@ -653,13 +733,15 @@
     "longitude": 105.9890365600586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tuong Giang Commune Martyrs' Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647396800",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Tiêu Long",
+    "city": "Bac Ninh",
+    "name": "Tieu Long Communal House",
     "source": "OpenTripMap",
     "sourceId": "W647396800",
     "sourceUrl": "https://opentripmap.com/en/card/W647396800",
@@ -669,13 +751,15 @@
     "longitude": 105.98612213134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tieu Long Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520357",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Miếu Tiêu Sơn",
+    "city": "Bac Ninh",
+    "name": "Tieu Son Shrine",
     "source": "OpenTripMap",
     "sourceId": "W651520357",
     "sourceUrl": "https://opentripmap.com/en/card/W651520357",
@@ -685,13 +769,15 @@
     "longitude": 105.99085998535156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tieu Son Shrine",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520358",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Tiêu Sơn",
+    "city": "Bac Ninh",
+    "name": "Tieu Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W651520358",
     "sourceUrl": "https://opentripmap.com/en/card/W651520358",
@@ -701,13 +787,15 @@
     "longitude": 105.99285888671875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tieu Son Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647253473",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Mai Động",
+    "city": "Bac Ninh",
+    "name": "Mai Dong Communal House",
     "source": "OpenTripMap",
     "sourceId": "W647253473",
     "sourceUrl": "https://opentripmap.com/en/card/W647253473",
@@ -717,13 +805,15 @@
     "longitude": 105.94303131103516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mai Dong Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647253619",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình chùa làng Kim Thiều",
+    "city": "Bac Ninh",
+    "name": "Kim Thieu Village Communal House and Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W647253619",
     "sourceUrl": "https://opentripmap.com/en/card/W647253619",
@@ -733,13 +823,15 @@
     "longitude": 105.9277114868164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Thieu Village Communal House and Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161573",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Miếu",
+    "city": "Bac Ninh",
+    "name": "Shrine",
     "source": "OpenTripMap",
     "sourceId": "W661161573",
     "sourceUrl": "https://opentripmap.com/en/card/W661161573",
@@ -749,13 +841,15 @@
     "longitude": 105.92850494384766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Shrine",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161549",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang thôn Kim Bảng",
+    "city": "Bac Ninh",
+    "name": "Kim Bang Hamlet Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W661161549",
     "sourceUrl": "https://opentripmap.com/en/card/W661161549",
@@ -765,13 +859,15 @@
     "longitude": 105.93965911865234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Bang Hamlet Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161546",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang thôn Vĩnh Thọ",
+    "city": "Bac Ninh",
+    "name": "Vinh Tho Hamlet Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W661161546",
     "sourceUrl": "https://opentripmap.com/en/card/W661161546",
@@ -781,13 +877,15 @@
     "longitude": 105.92725372314453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Tho Hamlet Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647253426",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Đồng Hương",
+    "city": "Bac Ninh",
+    "name": "Dong Huong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W647253426",
     "sourceUrl": "https://opentripmap.com/en/card/W647253426",
@@ -797,13 +895,15 @@
     "longitude": 105.94344329833984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Huong Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4339647263",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Quan Độ",
+    "city": "Bac Ninh",
+    "name": "Do District Communal House",
     "source": "OpenTripMap",
     "sourceId": "N4339647263",
     "sourceUrl": "https://opentripmap.com/en/card/N4339647263",
@@ -813,13 +913,15 @@
     "longitude": 105.92455291748047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Do District Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4339606318",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Đại Tư Mã",
+    "city": "Bac Ninh",
+    "name": "Dai Tu Ma Temple",
     "source": "OpenTripMap",
     "sourceId": "N4339606318",
     "sourceUrl": "https://opentripmap.com/en/card/N4339606318",
@@ -829,12 +931,14 @@
     "longitude": 105.927734375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Tu Ma Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4339606319",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Vinh Phuc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4339606319",
@@ -845,13 +949,15 @@
     "longitude": 105.92478942871094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Phuc Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6079920791",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Tượng thiền sư Lý Vạn Hạnh",
+    "city": "Bac Ninh",
+    "name": "Thien su Ly Van Hanh Statue",
     "source": "OpenTripMap",
     "sourceId": "N6079920791",
     "sourceUrl": "https://opentripmap.com/en/card/N6079920791",
@@ -861,13 +967,15 @@
     "longitude": 105.98291778564453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thien su Ly Van Hanh Statue",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647397065",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Phúc Tinh",
+    "city": "Bac Ninh",
+    "name": "Phuc Tinh Communal House",
     "source": "OpenTripMap",
     "sourceId": "W647397065",
     "sourceUrl": "https://opentripmap.com/en/card/W647397065",
@@ -877,13 +985,15 @@
     "longitude": 105.98104095458984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuc Tinh Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647397138",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Phúc Tinh",
+    "city": "Bac Ninh",
+    "name": "Phuc Tinh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W647397138",
     "sourceUrl": "https://opentripmap.com/en/card/W647397138",
@@ -893,13 +1003,15 @@
     "longitude": 105.98136901855469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuc Tinh Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520321",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Tạ Xá",
+    "city": "Bac Ninh",
+    "name": "Ta Xa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W651520321",
     "sourceUrl": "https://opentripmap.com/en/card/W651520321",
@@ -909,13 +1021,15 @@
     "longitude": 105.99571990966797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta Xa Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5618029543",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa làng Vọng Nguyệt",
+    "city": "Bac Ninh",
+    "name": "Vong Nguyet Village Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5618029543",
     "sourceUrl": "https://opentripmap.com/en/card/N5618029543",
@@ -925,13 +1039,15 @@
     "longitude": 105.9474868774414,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vong Nguyet Village Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5618016195",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Vọng",
+    "city": "Bac Ninh",
+    "name": "Vong Communal House",
     "source": "OpenTripMap",
     "sourceId": "N5618016195",
     "sourceUrl": "https://opentripmap.com/en/card/N5618016195",
@@ -941,13 +1057,15 @@
     "longitude": 105.95123291015625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vong Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5618021596",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Vọng Nguyệt",
+    "city": "Bac Ninh",
+    "name": "Vong Nguyet Temple",
     "source": "OpenTripMap",
     "sourceId": "N5618021596",
     "sourceUrl": "https://opentripmap.com/en/card/N5618021596",
@@ -957,13 +1075,15 @@
     "longitude": 105.95254516601562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vong Nguyet Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520264",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình thôn Duệ Nam",
+    "city": "Bac Ninh",
+    "name": "Due Nam Hamlet Communal House",
     "source": "OpenTripMap",
     "sourceId": "W651520264",
     "sourceUrl": "https://opentripmap.com/en/card/W651520264",
@@ -973,13 +1093,15 @@
     "longitude": 105.99950408935547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Due Nam Hamlet Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161561",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Khu tưởng niệm Cố tổng bí thư Nguyễn Văn Cừ",
+    "city": "Bac Ninh",
+    "name": "Co tong bi thu Nguyen Van Cu Memorial Site",
     "source": "OpenTripMap",
     "sourceId": "W661161561",
     "sourceUrl": "https://opentripmap.com/en/card/W661161561",
@@ -989,13 +1111,15 @@
     "longitude": 105.93154907226562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co tong bi thu Nguyen Van Cu Memorial Site",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649534652",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Rồng",
+    "city": "Bac Ninh",
+    "name": "Rong Temple",
     "source": "OpenTripMap",
     "sourceId": "W649534652",
     "sourceUrl": "https://opentripmap.com/en/card/W649534652",
@@ -1005,13 +1129,15 @@
     "longitude": 105.93917846679688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rong Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W577155261",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Tháp mộ Lý Khánh Văn",
+    "city": "Bac Ninh",
+    "name": "Mo Ly Khanh Van Tower",
     "source": "OpenTripMap",
     "sourceId": "W577155261",
     "sourceUrl": "https://opentripmap.com/en/card/W577155261",
@@ -1021,13 +1147,15 @@
     "longitude": 105.94725036621094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mo Ly Khanh Van Tower",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161633",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Làng Đa Hội",
+    "city": "Bac Ninh",
+    "name": "Da Hoi Communal House",
     "source": "OpenTripMap",
     "sourceId": "W661161633",
     "sourceUrl": "https://opentripmap.com/en/card/W661161633",
@@ -1037,13 +1165,15 @@
     "longitude": 105.92066192626953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Da Hoi Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649176326",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Mẫu Đồng Phúc",
+    "city": "Bac Ninh",
+    "name": "Dong Phuc Mother Goddess Temple",
     "source": "OpenTripMap",
     "sourceId": "W649176326",
     "sourceUrl": "https://opentripmap.com/en/card/W649176326",
@@ -1053,13 +1183,15 @@
     "longitude": 105.93687438964844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Phuc Mother Goddess Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W648461441",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Trang Liệt",
+    "city": "Bac Ninh",
+    "name": "Trang Liet Temple",
     "source": "OpenTripMap",
     "sourceId": "W648461441",
     "sourceUrl": "https://opentripmap.com/en/card/W648461441",
@@ -1069,13 +1201,15 @@
     "longitude": 105.9500732421875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trang Liet Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W648461444",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Trang Liệt",
+    "city": "Bac Ninh",
+    "name": "Trang Liet Communal House",
     "source": "OpenTripMap",
     "sourceId": "W648461444",
     "sourceUrl": "https://opentripmap.com/en/card/W648461444",
@@ -1085,13 +1219,15 @@
     "longitude": 105.94933319091797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trang Liet Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W648729066",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Nội Trì",
+    "city": "Bac Ninh",
+    "name": "Noi Tri Communal House",
     "source": "OpenTripMap",
     "sourceId": "W648729066",
     "sourceUrl": "https://opentripmap.com/en/card/W648729066",
@@ -1101,13 +1237,15 @@
     "longitude": 105.97102355957031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Noi Tri Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W648729040",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền làng Nội Trì",
+    "city": "Bac Ninh",
+    "name": "Noi Tri Village Temple",
     "source": "OpenTripMap",
     "sourceId": "W648729040",
     "sourceUrl": "https://opentripmap.com/en/card/W648729040",
@@ -1117,13 +1255,15 @@
     "longitude": 105.97183990478516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Noi Tri Village Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W576742792",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Đầm",
+    "city": "Bac Ninh",
+    "name": "Dam Temple",
     "source": "OpenTripMap",
     "sourceId": "W576742792",
     "sourceUrl": "https://opentripmap.com/en/card/W576742792",
@@ -1133,13 +1273,15 @@
     "longitude": 105.96482849121094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dam Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451833",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Dương Húc",
+    "city": "Bac Ninh",
+    "name": "Duong Huc Communal House",
     "source": "OpenTripMap",
     "sourceId": "W661451833",
     "sourceUrl": "https://opentripmap.com/en/card/W661451833",
@@ -1149,13 +1291,15 @@
     "longitude": 105.98778533935547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Huc Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451716",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Lý triều Thánh Mẫu",
+    "city": "Bac Ninh",
+    "name": "Ly trieu Thanh Mau Temple",
     "source": "OpenTripMap",
     "sourceId": "W661451716",
     "sourceUrl": "https://opentripmap.com/en/card/W661451716",
@@ -1165,13 +1309,15 @@
     "longitude": 105.9829330444336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ly trieu Thanh Mau Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W576742756",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Yên La",
+    "city": "Bac Ninh",
+    "name": "Yen La Communal House",
     "source": "OpenTripMap",
     "sourceId": "W576742756",
     "sourceUrl": "https://opentripmap.com/en/card/W576742756",
@@ -1181,13 +1327,15 @@
     "longitude": 105.9698486328125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Yen La Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647397059",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình chùa Lễ Xuyên",
+    "city": "Bac Ninh",
+    "name": "Le Xuyen Communal House and Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W647397059",
     "sourceUrl": "https://opentripmap.com/en/card/W647397059",
@@ -1197,13 +1345,15 @@
     "longitude": 105.97587585449219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Le Xuyen Communal House and Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161582",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Me",
+    "city": "Bac Ninh",
+    "name": "Me Communal House",
     "source": "OpenTripMap",
     "sourceId": "W661161582",
     "sourceUrl": "https://opentripmap.com/en/card/W661161582",
@@ -1213,13 +1363,15 @@
     "longitude": 105.92865753173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Me Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651503563",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Tiêu Thượng",
+    "city": "Bac Ninh",
+    "name": "Tieu Thuong Communal House",
     "source": "OpenTripMap",
     "sourceId": "W651503563",
     "sourceUrl": "https://opentripmap.com/en/card/W651503563",
@@ -1229,13 +1381,15 @@
     "longitude": 105.98190307617188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tieu Thuong Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W576742752",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Yên La",
+    "city": "Bac Ninh",
+    "name": "Yen La Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W576742752",
     "sourceUrl": "https://opentripmap.com/en/card/W576742752",
@@ -1245,13 +1399,15 @@
     "longitude": 105.97026824951172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Yen La Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647253547",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà thờ tổ nghề mộc",
+    "city": "Bac Ninh",
+    "name": "To nghe moc Church",
     "source": "OpenTripMap",
     "sourceId": "W647253547",
     "sourceUrl": "https://opentripmap.com/en/card/W647253547",
@@ -1261,13 +1417,15 @@
     "longitude": 105.93437957763672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "To nghe moc Church",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647253530",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Kim Bảng",
+    "city": "Bac Ninh",
+    "name": "Kim Bang Communal House",
     "source": "OpenTripMap",
     "sourceId": "W647253530",
     "sourceUrl": "https://opentripmap.com/en/card/W647253530",
@@ -1277,13 +1435,15 @@
     "longitude": 105.93842315673828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kim Bang Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W650062754",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Đồng Kỵ",
+    "city": "Bac Ninh",
+    "name": "Dong Ky Temple",
     "source": "OpenTripMap",
     "sourceId": "W650062754",
     "sourceUrl": "https://opentripmap.com/en/card/W650062754",
@@ -1293,13 +1453,15 @@
     "longitude": 105.944091796875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Ky Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647397167",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Tam Sơn",
+    "city": "Bac Ninh",
+    "name": "Tam Son Communal House",
     "source": "OpenTripMap",
     "sourceId": "W647397167",
     "sourceUrl": "https://opentripmap.com/en/card/W647397167",
@@ -1309,13 +1471,15 @@
     "longitude": 105.97695922851562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Son Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6079924441",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà thờ họ Ngô Sách",
+    "city": "Bac Ninh",
+    "name": "Ngo Sach Ancestral House",
     "source": "OpenTripMap",
     "sourceId": "N6079924441",
     "sourceUrl": "https://opentripmap.com/en/card/N6079924441",
@@ -1325,13 +1489,15 @@
     "longitude": 105.97850799560547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngo Sach Ancestral House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520225",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Hồi Quan",
+    "city": "Bac Ninh",
+    "name": "Hoi Quan Communal House",
     "source": "OpenTripMap",
     "sourceId": "W651520225",
     "sourceUrl": "https://opentripmap.com/en/card/W651520225",
@@ -1341,13 +1507,15 @@
     "longitude": 105.9931869506836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoi Quan Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6095474436",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Lăng Cả",
+    "city": "Bac Ninh",
+    "name": "Ca Tomb",
     "source": "OpenTripMap",
     "sourceId": "N6095474436",
     "sourceUrl": "https://opentripmap.com/en/card/N6095474436",
@@ -1357,13 +1525,15 @@
     "longitude": 105.96080017089844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ca Tomb",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W577203378",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Phù Lưu",
+    "city": "Bac Ninh",
+    "name": "Phu Luu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W577203378",
     "sourceUrl": "https://opentripmap.com/en/card/W577203378",
@@ -1373,13 +1543,15 @@
     "longitude": 105.96243286132812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Luu Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6079923667",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Tam Sơn",
+    "city": "Bac Ninh",
+    "name": "Tam Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6079923667",
     "sourceUrl": "https://opentripmap.com/en/card/N6079923667",
@@ -1389,12 +1561,14 @@
     "longitude": 105.9770278930664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Son Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4532962090",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "NUTRECO Company Limited.",
     "source": "OpenTripMap",
     "sourceId": "N4532962090",
@@ -1405,13 +1579,15 @@
     "longitude": 105.99842071533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "NUTRECO Company Limited.",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6595248685",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "huyện lục ye",
+    "city": "Bac Ninh",
+    "name": "huyen luc ye",
     "source": "OpenTripMap",
     "sourceId": "N6595248685",
     "sourceUrl": "https://opentripmap.com/en/card/N6595248685",
@@ -1421,13 +1597,15 @@
     "longitude": 105.99883270263672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "huyen luc ye",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451763",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Liệt sĩ xã Đại Đồng",
+    "city": "Bac Ninh",
+    "name": "Dai Dong Commune Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W661451763",
     "sourceUrl": "https://opentripmap.com/en/card/W661451763",
@@ -1437,13 +1615,15 @@
     "longitude": 105.98704528808594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Dong Commune Martyrs' Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161547",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang thôn Hương Mạc",
+    "city": "Bac Ninh",
+    "name": "Huong Mac Hamlet Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W661161547",
     "sourceUrl": "https://opentripmap.com/en/card/W661161547",
@@ -1453,13 +1633,15 @@
     "longitude": 105.92537689208984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huong Mac Hamlet Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649534648",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Lăng Lòng Chảo",
+    "city": "Bac Ninh",
+    "name": "Long Chao Tomb",
     "source": "OpenTripMap",
     "sourceId": "W649534648",
     "sourceUrl": "https://opentripmap.com/en/card/W649534648",
@@ -1469,13 +1651,15 @@
     "longitude": 105.95455169677734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Chao Tomb",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W653161701",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Keo",
+    "city": "Bac Ninh",
+    "name": "Keo Communal House",
     "source": "OpenTripMap",
     "sourceId": "W653161701",
     "sourceUrl": "https://opentripmap.com/en/card/W653161701",
@@ -1485,13 +1669,15 @@
     "longitude": 105.96973419189453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Keo Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649534759",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Lăng Phát Tích",
+    "city": "Bac Ninh",
+    "name": "Phat Tich Tomb",
     "source": "OpenTripMap",
     "sourceId": "W649534759",
     "sourceUrl": "https://opentripmap.com/en/card/W649534759",
@@ -1501,13 +1687,15 @@
     "longitude": 105.94335174560547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat Tich Tomb",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W649534603",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Lăng Nguyên Phi Ỷ Lan",
+    "city": "Bac Ninh",
+    "name": "Nguyen Phi Y Lan Tomb",
     "source": "OpenTripMap",
     "sourceId": "W649534603",
     "sourceUrl": "https://opentripmap.com/en/card/W649534603",
@@ -1517,13 +1705,15 @@
     "longitude": 105.96177673339844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nguyen Phi Y Lan Tomb",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647397136",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà thờ Trạng nguyên Ngô Miễn Thiệu",
+    "city": "Bac Ninh",
+    "name": "Trang nguyen Ngo Mien Thieu Church",
     "source": "OpenTripMap",
     "sourceId": "W647397136",
     "sourceUrl": "https://opentripmap.com/en/card/W647397136",
@@ -1533,13 +1723,15 @@
     "longitude": 105.97875213623047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trang nguyen Ngo Mien Thieu Church",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W650062380",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Đa Vạn",
+    "city": "Bac Ninh",
+    "name": "Da Van Communal House",
     "source": "OpenTripMap",
     "sourceId": "W650062380",
     "sourceUrl": "https://opentripmap.com/en/card/W650062380",
@@ -1549,13 +1741,15 @@
     "longitude": 105.92736053466797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Da Van Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W650062593",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Tiến Bào",
+    "city": "Bac Ninh",
+    "name": "Tien Bao Communal House",
     "source": "OpenTripMap",
     "sourceId": "W650062593",
     "sourceUrl": "https://opentripmap.com/en/card/W650062593",
@@ -1565,13 +1759,15 @@
     "longitude": 105.93610382080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tien Bao Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647253543",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Vĩnh Lại",
+    "city": "Bac Ninh",
+    "name": "Vinh Lai Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W647253543",
     "sourceUrl": "https://opentripmap.com/en/card/W647253543",
@@ -1581,13 +1777,15 @@
     "longitude": 105.93463897705078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Lai Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161551",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Phù Khê Dưới",
+    "city": "Bac Ninh",
+    "name": "Phu Khe Duoi Communal House",
     "source": "OpenTripMap",
     "sourceId": "W661161551",
     "sourceUrl": "https://opentripmap.com/en/card/W661161551",
@@ -1597,13 +1795,15 @@
     "longitude": 105.93423461914062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Khe Duoi Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161552",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Phù Khê Trên",
+    "city": "Bac Ninh",
+    "name": "Phu Khe Tren Communal House",
     "source": "OpenTripMap",
     "sourceId": "W661161552",
     "sourceUrl": "https://opentripmap.com/en/card/W661161552",
@@ -1613,13 +1813,15 @@
     "longitude": 105.93412780761719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Khe Tren Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W650062714",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Đồng Kỵ",
+    "city": "Bac Ninh",
+    "name": "Dong Ky Communal House",
     "source": "OpenTripMap",
     "sourceId": "W650062714",
     "sourceUrl": "https://opentripmap.com/en/card/W650062714",
@@ -1629,13 +1831,15 @@
     "longitude": 105.94166564941406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Ky Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W577155065",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà thờ Giáo xứ Cẩm Giang",
+    "city": "Bac Ninh",
+    "name": "Cam Giang Parish Church",
     "source": "OpenTripMap",
     "sourceId": "W577155065",
     "sourceUrl": "https://opentripmap.com/en/card/W577155065",
@@ -1645,13 +1849,15 @@
     "longitude": 105.96853637695312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cam Giang Parish Church",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6079920439",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Tiêu",
+    "city": "Bac Ninh",
+    "name": "Tieu Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6079920439",
     "sourceUrl": "https://opentripmap.com/en/card/N6079920439",
@@ -1661,13 +1867,15 @@
     "longitude": 105.9825668334961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tieu Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520266",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Duệ Nam",
+    "city": "Bac Ninh",
+    "name": "Due Nam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W651520266",
     "sourceUrl": "https://opentripmap.com/en/card/W651520266",
@@ -1677,13 +1885,15 @@
     "longitude": 105.99993896484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Due Nam Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647397133",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Tam Thanh",
+    "city": "Bac Ninh",
+    "name": "Tam Thanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W647397133",
     "sourceUrl": "https://opentripmap.com/en/card/W647397133",
@@ -1693,13 +1903,15 @@
     "longitude": 105.97274780273438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tam Thanh Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W653161799",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Thôn Doi Sóc",
+    "city": "Bac Ninh",
+    "name": "Doi Soc Hamlet Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W653161799",
     "sourceUrl": "https://opentripmap.com/en/card/W653161799",
@@ -1709,13 +1921,15 @@
     "longitude": 105.96795654296875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Doi Soc Hamlet Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661451739",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa thôn Đại Thượng",
+    "city": "Bac Ninh",
+    "name": "Dai Thuong Hamlet Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W661451739",
     "sourceUrl": "https://opentripmap.com/en/card/W661451739",
@@ -1725,12 +1939,14 @@
     "longitude": 105.98750305175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai Thuong Hamlet Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W577155250",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Co Phap Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W577155250",
@@ -1741,13 +1957,15 @@
     "longitude": 105.9423599243164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Phap Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W648461409",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Bính Hạ",
+    "city": "Bac Ninh",
+    "name": "Binh Ha Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W648461409",
     "sourceUrl": "https://opentripmap.com/en/card/W648461409",
@@ -1757,13 +1975,15 @@
     "longitude": 105.94993591308594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Ha Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W650062371",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Cổ Linh",
+    "city": "Bac Ninh",
+    "name": "Co Linh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W650062371",
     "sourceUrl": "https://opentripmap.com/en/card/W650062371",
@@ -1773,13 +1993,15 @@
     "longitude": 105.92701721191406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Linh Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W650062383",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Song Tháp",
+    "city": "Bac Ninh",
+    "name": "Song Thap Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W650062383",
     "sourceUrl": "https://opentripmap.com/en/card/W650062383",
@@ -1789,13 +2011,15 @@
     "longitude": 105.9280776977539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Song Thap Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161629",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Sùng Khánh",
+    "city": "Bac Ninh",
+    "name": "Sung Khanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W661161629",
     "sourceUrl": "https://opentripmap.com/en/card/W661161629",
@@ -1805,13 +2029,15 @@
     "longitude": 105.92029571533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sung Khanh Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W648461424",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Làng Trang Liệt",
+    "city": "Bac Ninh",
+    "name": "Trang Liet Village Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W648461424",
     "sourceUrl": "https://opentripmap.com/en/card/W648461424",
@@ -1821,13 +2047,15 @@
     "longitude": 105.9444808959961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trang Liet Village Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W650062567",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Tiến Bào",
+    "city": "Bac Ninh",
+    "name": "Tien Bao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W650062567",
     "sourceUrl": "https://opentripmap.com/en/card/W650062567",
@@ -1837,13 +2065,15 @@
     "longitude": 105.93505096435547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tien Bao Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W648729042",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Làng Nội Trì",
+    "city": "Bac Ninh",
+    "name": "Noi Tri Village Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W648729042",
     "sourceUrl": "https://opentripmap.com/en/card/W648729042",
@@ -1853,13 +2083,15 @@
     "longitude": 105.97206115722656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Noi Tri Village Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W661161575",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa làng Me",
+    "city": "Bac Ninh",
+    "name": "Me Village Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W661161575",
     "sourceUrl": "https://opentripmap.com/en/card/W661161575",
@@ -1869,13 +2101,15 @@
     "longitude": 105.9277572631836,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Me Village Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W646860264",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Phù Khê Thượng",
+    "city": "Bac Ninh",
+    "name": "Phu Khe Thuong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W646860264",
     "sourceUrl": "https://opentripmap.com/en/card/W646860264",
@@ -1885,13 +2119,15 @@
     "longitude": 105.93151092529297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Khe Thuong Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W647253480",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Mai Động",
+    "city": "Bac Ninh",
+    "name": "Mai Dong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W647253480",
     "sourceUrl": "https://opentripmap.com/en/card/W647253480",
@@ -1901,13 +2137,15 @@
     "longitude": 105.94269561767578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mai Dong Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W840622638",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Miễu",
+    "city": "Bac Ninh",
+    "name": "Shrine",
     "source": "OpenTripMap",
     "sourceId": "W840622638",
     "sourceUrl": "https://opentripmap.com/en/card/W840622638",
@@ -1917,13 +2155,15 @@
     "longitude": 105.92782592773438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Shrine",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W840622637",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà thờ Họ",
+    "city": "Bac Ninh",
+    "name": "Ancestral House",
     "source": "OpenTripMap",
     "sourceId": "W840622637",
     "sourceUrl": "https://opentripmap.com/en/card/W840622637",
@@ -1933,13 +2173,15 @@
     "longitude": 105.92520141601562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ancestral House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6543821003",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Dương Lôi",
+    "city": "Bac Ninh",
+    "name": "Duong Loi Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6543821003",
     "sourceUrl": "https://opentripmap.com/en/card/N6543821003",
@@ -1949,13 +2191,15 @@
     "longitude": 105.97516632080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duong Loi Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6099551308",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Đồng Kỵ",
+    "city": "Bac Ninh",
+    "name": "Dong Ky Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6099551308",
     "sourceUrl": "https://opentripmap.com/en/card/N6099551308",
@@ -1965,13 +2209,15 @@
     "longitude": 105.941650390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Ky Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W500751368",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Bút Tháp Temple",
+    "city": "Bac Ninh",
+    "name": "But Thap Temple",
     "source": "OpenTripMap",
     "sourceId": "W500751368",
     "sourceUrl": "https://opentripmap.com/en/card/W500751368",
@@ -1981,12 +2227,14 @@
     "longitude": 106.0221939086914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "But Thap Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_Q73963",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Roman Catholic Diocese of Bac Ninh",
     "source": "OpenTripMap",
     "sourceId": "Q73963",
@@ -1997,13 +2245,15 @@
     "longitude": 106.06199645996094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Roman Catholic Diocese of Bac Ninh",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_Q10748589",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Vĩnh Nghiêm",
+    "city": "Bac Ninh",
+    "name": "Vinh Nghiem Pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748589",
     "sourceUrl": "https://opentripmap.com/en/card/Q10748589",
@@ -2013,12 +2263,14 @@
     "longitude": 106.3236083984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Nghiem Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_Q66092478",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Ham Long Buddhist temple",
     "source": "OpenTripMap",
     "sourceId": "Q66092478",
@@ -2029,13 +2281,15 @@
     "longitude": 106.10519409179688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ham Long Buddhist temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4172408414",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Phật Tích Temple",
+    "city": "Bac Ninh",
+    "name": "Phat Tich Temple",
     "source": "OpenTripMap",
     "sourceId": "N4172408414",
     "sourceUrl": "https://opentripmap.com/en/card/N4172408414",
@@ -2045,13 +2299,15 @@
     "longitude": 106.02617645263672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phat Tich Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_Q2857598",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Dâu pagoda",
+    "city": "Bac Ninh",
+    "name": "Dau pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q2857598",
     "sourceUrl": "https://opentripmap.com/en/card/Q2857598",
@@ -2061,12 +2317,14 @@
     "longitude": 106.04161834716797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dau pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_Q10748387",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Bo Da pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748387",
@@ -2077,12 +2335,14 @@
     "longitude": 106.0522232055664,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bo Da pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_Q10748508",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Phuc Lam pagoda",
     "source": "OpenTripMap",
     "sourceId": "Q10748508",
@@ -2093,12 +2353,14 @@
     "longitude": 106.0022201538086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuc Lam pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4712782090",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Estampes",
     "source": "OpenTripMap",
     "sourceId": "N4712782090",
@@ -2109,12 +2371,14 @@
     "longitude": 106.07798767089844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Estampes",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7140198186",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Tho Ha Village",
     "source": "OpenTripMap",
     "sourceId": "N7140198186",
@@ -2125,13 +2389,15 @@
     "longitude": 106.03215026855469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tho Ha Village",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W652818886",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Làng Móng",
+    "city": "Bac Ninh",
+    "name": "Mong Communal House",
     "source": "OpenTripMap",
     "sourceId": "W652818886",
     "sourceUrl": "https://opentripmap.com/en/card/W652818886",
@@ -2141,13 +2407,15 @@
     "longitude": 106.0018081665039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mong Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651694256",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Lim",
+    "city": "Bac Ninh",
+    "name": "Lim Communal House",
     "source": "OpenTripMap",
     "sourceId": "W651694256",
     "sourceUrl": "https://opentripmap.com/en/card/W651694256",
@@ -2157,13 +2425,15 @@
     "longitude": 106.01856231689453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lim Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520237",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Cổ Lũng",
+    "city": "Bac Ninh",
+    "name": "Co Lung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W651520237",
     "sourceUrl": "https://opentripmap.com/en/card/W651520237",
@@ -2173,13 +2443,15 @@
     "longitude": 106.00210571289062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Lung Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520243",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Cổ Châu",
+    "city": "Bac Ninh",
+    "name": "Co Chau Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W651520243",
     "sourceUrl": "https://opentripmap.com/en/card/W651520243",
@@ -2189,13 +2461,15 @@
     "longitude": 106.00633239746094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Chau Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6546579571",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Hồng Ân",
+    "city": "Bac Ninh",
+    "name": "Hong An Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6546579571",
     "sourceUrl": "https://opentripmap.com/en/card/N6546579571",
@@ -2205,13 +2479,15 @@
     "longitude": 106.0318374633789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hong An Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6546579569",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Đống Cao",
+    "city": "Bac Ninh",
+    "name": "Dong Cao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6546579569",
     "sourceUrl": "https://opentripmap.com/en/card/N6546579569",
@@ -2221,13 +2497,15 @@
     "longitude": 106.03153991699219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Cao Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6546579570",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Đào Xá",
+    "city": "Bac Ninh",
+    "name": "Dao Xa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6546579570",
     "sourceUrl": "https://opentripmap.com/en/card/N6546579570",
@@ -2237,13 +2515,15 @@
     "longitude": 106.03361511230469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dao Xa Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6545871111",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Thờ Đô Thống Lê Phụng Hiểu",
+    "city": "Bac Ninh",
+    "name": "Do Thong Le Phung Hieu Temple",
     "source": "OpenTripMap",
     "sourceId": "N6545871111",
     "sourceUrl": "https://opentripmap.com/en/card/N6545871111",
@@ -2253,13 +2533,15 @@
     "longitude": 106.04719543457031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Do Thong Le Phung Hieu Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6545871112",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Hòa Đình",
+    "city": "Bac Ninh",
+    "name": "Hoa Dinh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6545871112",
     "sourceUrl": "https://opentripmap.com/en/card/N6545871112",
@@ -2269,13 +2551,15 @@
     "longitude": 106.04756164550781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoa Dinh Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6545240614",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà Thờ Chính Tòa Giáo Phận Bắc Ninh",
+    "city": "Bac Ninh",
+    "name": "Giao Phan Bac Ninh Cathedral",
     "source": "OpenTripMap",
     "sourceId": "N6545240614",
     "sourceUrl": "https://opentripmap.com/en/card/N6545240614",
@@ -2285,13 +2569,15 @@
     "longitude": 106.0562973022461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giao Phan Bac Ninh Cathedral",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5209662743",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Tháp đồng hồ trung tâm",
+    "city": "Bac Ninh",
+    "name": "Dong ho trung tam Tower",
     "source": "OpenTripMap",
     "sourceId": "N5209662743",
     "sourceUrl": "https://opentripmap.com/en/card/N5209662743",
@@ -2301,13 +2587,15 @@
     "longitude": 106.06201934814453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong ho trung tam Tower",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6926502985",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "2mc Sóc ở",
+    "city": "Bac Ninh",
+    "name": "2mc Soc o",
     "source": "OpenTripMap",
     "sourceId": "N6926502985",
     "sourceUrl": "https://opentripmap.com/en/card/N6926502985",
@@ -2317,13 +2605,15 @@
     "longitude": 106.07099151611328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "2mc Soc o",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6545871181",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Linh Quang",
+    "city": "Bac Ninh",
+    "name": "Linh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6545871181",
     "sourceUrl": "https://opentripmap.com/en/card/N6545871181",
@@ -2333,13 +2623,15 @@
     "longitude": 106.04637908935547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Quang Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N8905199659",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà tưởng niệm đồng chí Hoàng Quốc Việt",
+    "city": "Bac Ninh",
+    "name": "Dong chi Hoang Quoc Viet Memorial House",
     "source": "OpenTripMap",
     "sourceId": "N8905199659",
     "sourceUrl": "https://opentripmap.com/en/card/N8905199659",
@@ -2349,13 +2641,15 @@
     "longitude": 106.10200500488281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong chi Hoang Quoc Viet Memorial House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W480702434",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Tượng đài Lý Thái Tổ",
+    "city": "Bac Ninh",
+    "name": "Ly Thai To Monument",
     "source": "OpenTripMap",
     "sourceId": "W480702434",
     "sourceUrl": "https://opentripmap.com/en/card/W480702434",
@@ -2365,13 +2659,15 @@
     "longitude": 106.07640838623047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ly Thai To Monument",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W964418107",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Quan",
+    "city": "Bac Ninh",
+    "name": "Quan Temple",
     "source": "OpenTripMap",
     "sourceId": "W964418107",
     "sourceUrl": "https://opentripmap.com/en/card/W964418107",
@@ -2381,13 +2677,15 @@
     "longitude": 106.08325958251953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quan Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N8905207086",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Đáp Cầu",
+    "city": "Bac Ninh",
+    "name": "Dap Cau Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8905207086",
     "sourceUrl": "https://opentripmap.com/en/card/N8905207086",
@@ -2397,13 +2695,15 @@
     "longitude": 106.10208129882812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dap Cau Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W969291320",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Cao",
+    "city": "Bac Ninh",
+    "name": "Cao Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W969291320",
     "sourceUrl": "https://opentripmap.com/en/card/W969291320",
@@ -2413,13 +2713,15 @@
     "longitude": 106.08790588378906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cao Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W964415366",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà tưởng niệm liệt sĩ Thị Cầu",
+    "city": "Bac Ninh",
+    "name": "Liet si Thi Cau Memorial House",
     "source": "OpenTripMap",
     "sourceId": "W964415366",
     "sourceUrl": "https://opentripmap.com/en/card/W964415366",
@@ -2429,13 +2731,15 @@
     "longitude": 106.08820343017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Liet si Thi Cau Memorial House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W969292705",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nghĩa trang Thanh Sơn",
+    "city": "Bac Ninh",
+    "name": "Thanh Son Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W969292705",
     "sourceUrl": "https://opentripmap.com/en/card/W969292705",
@@ -2445,13 +2749,15 @@
     "longitude": 106.09024047851562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Son Cemetery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N8904960654",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà thờ họ Vũ ĐÌnh",
+    "city": "Bac Ninh",
+    "name": "Vu DInh Ancestral House",
     "source": "OpenTripMap",
     "sourceId": "N8904960654",
     "sourceUrl": "https://opentripmap.com/en/card/N8904960654",
@@ -2461,13 +2767,15 @@
     "longitude": 106.0943832397461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vu DInh Ancestral House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N8904991172",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà thờ họ Ngô",
+    "city": "Bac Ninh",
+    "name": "Ngo Ancestral House",
     "source": "OpenTripMap",
     "sourceId": "N8904991172",
     "sourceUrl": "https://opentripmap.com/en/card/N8904991172",
@@ -2477,12 +2785,14 @@
     "longitude": 106.09408569335938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngo Ancestral House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7104502885",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Den Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7104502885",
@@ -2493,12 +2803,14 @@
     "longitude": 106.20109558105469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Den Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7578148686",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Vinh Nghiem Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7578148686",
@@ -2509,12 +2821,14 @@
     "longitude": 106.32433319091797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Nghiem Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7104495585",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Xuong Giang Temple",
     "source": "OpenTripMap",
     "sourceId": "N7104495585",
@@ -2525,13 +2839,15 @@
     "longitude": 106.21378326416016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Xuong Giang Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5209662745",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Bảo tàng Bắc Ninh",
+    "city": "Bac Ninh",
+    "name": "Bac Ninh Museum",
     "source": "OpenTripMap",
     "sourceId": "N5209662745",
     "sourceUrl": "https://opentripmap.com/en/card/N5209662745",
@@ -2541,12 +2857,14 @@
     "longitude": 106.07462310791016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bac Ninh Museum",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4379976889",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "ATK",
     "source": "OpenTripMap",
     "sourceId": "N4379976889",
@@ -2557,13 +2875,15 @@
     "longitude": 106.19513702392578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "ATK",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520261",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình làng Đình Cả",
+    "city": "Bac Ninh",
+    "name": "Dinh Ca Communal House",
     "source": "OpenTripMap",
     "sourceId": "W651520261",
     "sourceUrl": "https://opentripmap.com/en/card/W651520261",
@@ -2573,12 +2893,14 @@
     "longitude": 106.00611114501953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dinh Ca Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7104507004",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Danh Temple (Den Danh)",
     "source": "OpenTripMap",
     "sourceId": "N7104507004",
@@ -2589,12 +2911,14 @@
     "longitude": 106.1684799194336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Danh Temple (Den Danh)",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W683663737",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Handicapped Center",
     "source": "OpenTripMap",
     "sourceId": "W683663737",
@@ -2605,13 +2929,15 @@
     "longitude": 106.25686645507812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Handicapped Center",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6119149104",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Núi Móng",
+    "city": "Bac Ninh",
+    "name": "Mong Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6119149104",
     "sourceUrl": "https://opentripmap.com/en/card/N6119149104",
@@ -2621,12 +2947,14 @@
     "longitude": 106.00315856933594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mong Mountain",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5935726907",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "206m",
     "source": "OpenTripMap",
     "sourceId": "N5935726907",
@@ -2637,12 +2965,14 @@
     "longitude": 106.18293762207031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "206m",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5935726738",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "232m",
     "source": "OpenTripMap",
     "sourceId": "N5935726738",
@@ -2653,12 +2983,14 @@
     "longitude": 106.23536682128906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "232m",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4904317954",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Kinh Bac Cultural Center",
     "source": "OpenTripMap",
     "sourceId": "N4904317954",
@@ -2669,13 +3001,15 @@
     "longitude": 106.07948303222656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Kinh Bac Cultural Center",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W964405042",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Bảo tàng Bắc ninh",
+    "city": "Bac Ninh",
+    "name": "Bac ninh Museum",
     "source": "OpenTripMap",
     "sourceId": "W964405042",
     "sourceUrl": "https://opentripmap.com/en/card/W964405042",
@@ -2685,13 +3019,15 @@
     "longitude": 106.07490539550781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bac ninh Museum",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6546585245",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Trung tâm Chiếu phim Bắc Ninh",
+    "city": "Bac Ninh",
+    "name": "Trung tam Chieu phim Bac Ninh",
     "source": "OpenTripMap",
     "sourceId": "N6546585245",
     "sourceUrl": "https://opentripmap.com/en/card/N6546585245",
@@ -2701,13 +3037,15 @@
     "longitude": 106.059326171875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trung tam Chieu phim Bac Ninh",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N8905113971",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Hội Đồng",
+    "city": "Bac Ninh",
+    "name": "Hoi Dong Temple",
     "source": "OpenTripMap",
     "sourceId": "N8905113971",
     "sourceUrl": "https://opentripmap.com/en/card/N8905113971",
@@ -2717,13 +3055,15 @@
     "longitude": 106.09648895263672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoi Dong Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W651520251",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đình Duệ Khánh",
+    "city": "Bac Ninh",
+    "name": "Due Khanh Communal House",
     "source": "OpenTripMap",
     "sourceId": "W651520251",
     "sourceUrl": "https://opentripmap.com/en/card/W651520251",
@@ -2733,13 +3073,15 @@
     "longitude": 106.00645446777344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Due Khanh Communal House",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_W652322502",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Bắc Hợp",
+    "city": "Bac Ninh",
+    "name": "Bac Hop Temple",
     "source": "OpenTripMap",
     "sourceId": "W652322502",
     "sourceUrl": "https://opentripmap.com/en/card/W652322502",
@@ -2749,13 +3091,15 @@
     "longitude": 106.01556396484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bac Hop Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4713519694",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Đền Bà Chúa kho",
+    "city": "Bac Ninh",
+    "name": "Ba Chua kho Temple",
     "source": "OpenTripMap",
     "sourceId": "N4713519694",
     "sourceUrl": "https://opentripmap.com/en/card/N4713519694",
@@ -2765,12 +3109,14 @@
     "longitude": 106.08514404296875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Chua kho Temple",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5935726911",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "130m",
     "source": "OpenTripMap",
     "sourceId": "N5935726911",
@@ -2781,12 +3127,14 @@
     "longitude": 106.13983154296875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "130m",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7104506985",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Dau Pagoda (Chua Dau)",
     "source": "OpenTripMap",
     "sourceId": "N7104506985",
@@ -2797,12 +3145,14 @@
     "longitude": 106.16179656982422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dau Pagoda (Chua Dau)",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7104495586",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Truc Lam Phuong Hoang Zen Monastery",
     "source": "OpenTripMap",
     "sourceId": "N7104495586",
@@ -2813,12 +3163,14 @@
     "longitude": 106.18574523925781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truc Lam Phuong Hoang Zen Monastery",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7104497585",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Ngo Gia Tu Park (Cong Vien Ngo Gia Tu)",
     "source": "OpenTripMap",
     "sourceId": "N7104497585",
@@ -2829,13 +3181,15 @@
     "longitude": 106.19306182861328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngo Gia Tu Park (Cong Vien Ngo Gia Tu)",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N8904987165",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Nhà thờ Thị Đáp Cầu",
+    "city": "Bac Ninh",
+    "name": "Thi Dap Cau Church",
     "source": "OpenTripMap",
     "sourceId": "N8904987165",
     "sourceUrl": "https://opentripmap.com/en/card/N8904987165",
@@ -2845,13 +3199,15 @@
     "longitude": 106.09300994873047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thi Dap Cau Church",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N4573262427",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Chùa Lim",
+    "city": "Bac Ninh",
+    "name": "Lim Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N4573262427",
     "sourceUrl": "https://opentripmap.com/en/card/N4573262427",
@@ -2861,12 +3217,14 @@
     "longitude": 106.01995849609375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lim Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5369764333",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5369764333",
@@ -2877,12 +3235,14 @@
     "longitude": 106.85204315185547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5370281524",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Monument",
     "source": "OpenTripMap",
     "sourceId": "N5370281524",
@@ -2893,12 +3253,14 @@
     "longitude": 106.84998321533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Monument",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5421890221",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Panorama",
     "source": "OpenTripMap",
     "sourceId": "N5421890221",
@@ -2909,12 +3271,14 @@
     "longitude": 106.87025451660156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Panorama",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5370281522",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Local Market",
     "source": "OpenTripMap",
     "sourceId": "N5370281522",
@@ -2925,12 +3289,14 @@
     "longitude": 106.85016632080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Local Market",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7578096690",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Am Vai Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7578096690",
@@ -2941,12 +3307,14 @@
     "longitude": 106.61509704589844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Am Vai Pagoda",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5372010221",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Stunning Valley Road",
     "source": "OpenTripMap",
     "sourceId": "N5372010221",
@@ -2957,12 +3325,14 @@
     "longitude": 106.69084930419922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Stunning Valley Road",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5369764335",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5369764335",
@@ -2973,12 +3343,14 @@
     "longitude": 106.88977813720703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5369776023",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "River Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5369776023",
@@ -2989,12 +3361,14 @@
     "longitude": 106.88545989990234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "River Viewpoint",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7216615998",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "khe tua",
     "source": "OpenTripMap",
     "sourceId": "N7216615998",
@@ -3005,13 +3379,15 @@
     "longitude": 106.94954681396484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "khe tua",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N6992654311",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
-    "name": "Local culture museum - Nhà văn hoá địa phương",
+    "city": "Bac Ninh",
+    "name": "Local culture museum - Nha van hoa dia phuong",
     "source": "OpenTripMap",
     "sourceId": "N6992654311",
     "sourceUrl": "https://opentripmap.com/en/card/N6992654311",
@@ -3021,12 +3397,14 @@
     "longitude": 106.95840454101562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Local culture museum - Nha van hoa dia phuong",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5370322022",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Fountain",
     "source": "OpenTripMap",
     "sourceId": "N5370322022",
@@ -3037,12 +3415,14 @@
     "longitude": 106.84870147705078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fountain",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5369764334",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5369764334",
@@ -3053,12 +3433,14 @@
     "longitude": 106.85295867919922,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5372010121",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Mountain Viewpoint",
     "source": "OpenTripMap",
     "sourceId": "N5372010121",
@@ -3069,12 +3451,14 @@
     "longitude": 106.81414794921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mountain Viewpoint",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5370360032",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Stunning Mountain Road",
     "source": "OpenTripMap",
     "sourceId": "N5370360032",
@@ -3085,12 +3469,14 @@
     "longitude": 106.88524627685547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Stunning Mountain Road",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N7104513388",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Khe Ro Forest",
     "source": "OpenTripMap",
     "sourceId": "N7104513388",
@@ -3101,12 +3487,14 @@
     "longitude": 106.96417999267578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khe Ro Forest",
+    "cityEn": "Bac Ninh"
   },
   {
     "id": "OTM_VN_24_N5370321721",
     "destinationId": "VN_24",
-    "city": "Bắc Ninh",
+    "city": "Bac Ninh",
     "name": "Clock Tower",
     "source": "OpenTripMap",
     "sourceId": "N5370321721",
@@ -3117,6 +3505,8 @@
     "longitude": 106.84982299804688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Clock Tower",
+    "cityEn": "Bac Ninh"
   }
 ]

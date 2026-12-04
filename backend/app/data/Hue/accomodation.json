@@ -2,7 +2,7 @@
   {
     "id": "HOTEL_H_EMM_DELUXE",
     "destinationId": "H",
-    "name": "ÊMM Hotel Hue",
+    "name": "EMM Hotel Hue",
     "address": "15 Ly Thuong Kiet, Hue",
     "roomType": "Deluxe",
     "capacityAdults": 2,
@@ -32,8 +32,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "ÊMM Hotel Hue — Hồ bơi ngoài trời với cây xanh và ghế nằm",
-        "caption": "Hồ bơi ngoài trời với cây xanh và ghế nằm",
+        "alt": "EMM Hotel Hue — Outdoor pool with greenery and loungers",
+        "caption": "Outdoor pool with greenery and loungers",
         "roomType": null
       },
       {
@@ -44,8 +44,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "ÊMM Hotel Hue — Không gian nhà hàng với bàn ăn và cửa kính lớn",
-        "caption": "Không gian nhà hàng với bàn ăn và cửa kính lớn",
+        "alt": "EMM Hotel Hue — Restaurant dining area with large windows",
+        "caption": "Restaurant dining area with large windows",
         "roomType": null
       },
       {
@@ -56,12 +56,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "ÊMM Hotel Hue — Khu vực sảnh với ghế ngồi tông tím",
-        "caption": "Khu vực sảnh với ghế ngồi tông tím",
+        "alt": "EMM Hotel Hue — Lobby seating with purple accents",
+        "caption": "Lobby seating with purple accents",
         "roomType": null
       }
     ],
-    "description": "Ảnh cho thấy hồ bơi ngoài trời được bao quanh bởi cây xanh và ghế nằm. Không gian nhà hàng và sảnh dùng tông sáng điểm màu tím, với cửa kính lớn và nhiều chỗ ngồi.",
+    "description": "The photos show an outdoor pool with greenery and loungers. The restaurant and lobby feature bright interiors, purple accents and large windows.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -70,12 +70,16 @@
         "/images/accomodation.HUE/HOTEL_H_EMM_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "EMM Hotel Hue",
+    "descriptionEn": "The photos show an outdoor pool with greenery and loungers. The restaurant and lobby feature bright interiors, purple accents and large windows.",
+    "addressEn": "15 Ly Thuong Kiet, Hue"
   },
   {
     "id": "HOTEL_H_EMM_FAMILY",
     "destinationId": "H",
-    "name": "ÊMM Hotel Hue",
+    "name": "EMM Hotel Hue",
     "address": "15 Ly Thuong Kiet, Hue",
     "roomType": "Family",
     "capacityAdults": 4,
@@ -105,8 +109,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "ÊMM Hotel Hue — Hồ bơi ngoài trời với cây xanh và ghế nằm",
-        "caption": "Hồ bơi ngoài trời với cây xanh và ghế nằm",
+        "alt": "EMM Hotel Hue — Outdoor pool with greenery and loungers",
+        "caption": "Outdoor pool with greenery and loungers",
         "roomType": null
       },
       {
@@ -117,8 +121,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "ÊMM Hotel Hue — Không gian nhà hàng với bàn ăn và cửa kính lớn",
-        "caption": "Không gian nhà hàng với bàn ăn và cửa kính lớn",
+        "alt": "EMM Hotel Hue — Restaurant dining area with large windows",
+        "caption": "Restaurant dining area with large windows",
         "roomType": null
       },
       {
@@ -129,12 +133,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "ÊMM Hotel Hue — Khu vực sảnh với ghế ngồi tông tím",
-        "caption": "Khu vực sảnh với ghế ngồi tông tím",
+        "alt": "EMM Hotel Hue — Lobby seating with purple accents",
+        "caption": "Lobby seating with purple accents",
         "roomType": null
       }
     ],
-    "description": "Ảnh cho thấy hồ bơi ngoài trời được bao quanh bởi cây xanh và ghế nằm. Không gian nhà hàng và sảnh dùng tông sáng điểm màu tím, với cửa kính lớn và nhiều chỗ ngồi.",
+    "description": "The photos show an outdoor pool with greenery and loungers. The restaurant and lobby feature bright interiors, purple accents and large windows.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -143,7 +147,11 @@
         "/images/accomodation.HUE/HOTEL_H_EMM_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "EMM Hotel Hue",
+    "descriptionEn": "The photos show an outdoor pool with greenery and loungers. The restaurant and lobby feature bright interiors, purple accents and large windows.",
+    "addressEn": "15 Ly Thuong Kiet, Hue"
   },
   {
     "id": "HOTEL_H_ROSALEEN_SUPERIOR",
@@ -177,8 +185,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Rosaleen Boutique Hotel — Phòng ngủ với giường đôi và cửa sổ",
-        "caption": "Phòng ngủ với giường đôi và cửa sổ",
+        "alt": "Rosaleen Boutique Hotel — Bedroom with a double bed and window",
+        "caption": "Bedroom with a double bed and window",
         "roomType": null
       },
       {
@@ -189,8 +197,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Rosaleen Boutique Hotel — Quầy trưng bày các món ăn",
-        "caption": "Quầy trưng bày các món ăn",
+        "alt": "Rosaleen Boutique Hotel — Food display counter",
+        "caption": "Food display counter",
         "roomType": null
       },
       {
@@ -201,12 +209,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Rosaleen Boutique Hotel — Hồ bơi ngoài trời với ghế nằm và ô che nắng",
-        "caption": "Hồ bơi ngoài trời với ghế nằm và ô che nắng",
+        "alt": "Rosaleen Boutique Hotel — Outdoor pool with loungers and umbrellas",
+        "caption": "Outdoor pool with loungers and umbrellas",
         "roomType": null
       }
     ],
-    "description": "Phòng trong ảnh dùng tông màu kem và gỗ, với giường đôi, rèm lớn và bàn trang điểm. Các ảnh khác ghi lại quầy đồ ăn và hồ bơi ngoài trời có ghế nằm, ô che nắng.",
+    "description": "A photographed room combines cream tones and wood with a double bed, large curtains and a vanity. Other views show a food counter and an outdoor pool with loungers and umbrellas.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -215,28 +223,32 @@
         "/images/accomodation.HUE/HOTEL_H_ROSALEEN_SUPERIOR_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Rosaleen Boutique Hotel",
+    "descriptionEn": "A photographed room combines cream tones and wood with a double bed, large curtains and a vanity. Other views show a food counter and an outdoor pool with loungers and umbrellas.",
+    "addressEn": "34–36 Chu Van An, Hue"
   },
   {
     "id": "ACCOM_H_01",
     "destinationId": "H",
-    "city": "Huế",
+    "city": "Hue",
     "name": "Magnolia Boutique Hotel",
     "propertyType": "hotel",
-    "address": "10 Trần Hữu Dực, Huế",
+    "address": "10 Tran Huu Duc, Hue",
     "checkInFrom": "14:00",
     "amenities": [
       "WiFi",
-      "Bãi đậu xe",
-      "Thang máy",
-      "Dịch vụ giặt ủi",
-      "Giữ hành lý",
-      "Lễ tân 24h"
+      "Parking",
+      "Elevator",
+      "Laundry service",
+      "Luggage storage",
+      "24-hour front desk"
     ],
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.9000007008288.Magnolia%20Boutique%20Hotel.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881573654803803361&priceDisplay=NIGHTNOTAX&iuid=ffa0a402-f36a-4224-b13f-615137c24021",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -253,7 +265,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/magnolia-boutique-hotel-9000007008288",
@@ -270,22 +282,22 @@
         "reportedValues": {
           "name": "Magnolia Boutique Hotel",
           "propertyType": "hotel",
-          "address": "10 Trần Hữu Dục, phường Xuân Phú, Huế",
+          "address": "10 Tran Huu Duc Street, Xuan Phu Ward, Hue",
           "checkInFrom": "14:00",
           "amenities": [
             "WiFi",
-            "Bãi đậu xe",
-            "Thang máy",
-            "Dịch vụ giặt ủi",
-            "Giữ hành lý",
-            "Lễ tân 24h"
+            "Parking",
+            "Elevator",
+            "Laundry service",
+            "Luggage storage",
+            "24-hour front desk"
           ],
           "checkOutByConflictingValues": [
             "14:00",
             "12:00"
           ]
         },
-        "notes": "Trang có mâu thuẫn nội bộ: mục chính sách ghi trả phòng 14:00, bảng thông tin chung/FAQ ghi 12:00. Chưa chọn giờ trả phòng cho dữ liệu chính."
+        "notes": "The policy lists 14:00 checkout, while the information table and FAQ say 12:00. No checkout time was selected for the dataset."
       }
     ],
     "missingFields": [
@@ -303,13 +315,13 @@
     "preferredSourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/magnolia-boutique-hotel-9000007008288",
     "checkOutVerificationStatus": "source_conflict",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Magnolia%20Boutique%20Hotel%2010%20Tr%E1%BA%A7n%20H%E1%BB%AFu%20D%E1%BB%A5c%2C%20ph%C6%B0%E1%BB%9Dng%20Xu%C3%A2n%20Ph%C3%BA%2C%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/magnolia-boutique-hue.vi.html",
       "identityStatus": "user_confirmed_identity",
       "sourceType": "web_search_and_user_confirmation",
       "checkedOn": "2026-11-19",
-      "note": "Người dùng xác nhận đúng cơ sở Magnolia tại số 10 Trần Hữu Dực, Huế. Giữ khác biệt địa chỉ hiển thị trên Booking (2 Hoàng Văn Thụ 22) làm ghi chú nguồn; không coi là địa chỉ thay thế đã xác minh.",
+      "note": "The user confirmed the Magnolia property at 10 Tran Huu Duc Street, Hue. Booking shows 2 Hoang Van Thu 22, which is recorded as a source discrepancy.",
       "liveAvailabilityVerified": false,
       "quote": null
     },
@@ -322,8 +334,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Magnolia Boutique Hotel — Phòng giường đôi với cửa ra ban công và gạch hoa văn",
-        "caption": "Phòng giường đôi với cửa ra ban công và gạch hoa văn",
+        "alt": "Magnolia Boutique Hotel — Double room with balcony doors and patterned tiles",
+        "caption": "Double room with balcony doors and patterned tiles",
         "roomType": null
       },
       {
@@ -334,8 +346,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Magnolia Boutique Hotel — Khu ghế sofa với kệ gỗ và tivi",
-        "caption": "Khu ghế sofa với kệ gỗ và tivi",
+        "alt": "Magnolia Boutique Hotel — Sofa area with wooden shelving and a television",
+        "caption": "Sofa area with wooden shelving and a television",
         "roomType": null
       },
       {
@@ -346,16 +358,16 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Magnolia Boutique Hotel — Phòng tắm có vách kính và gạch tông xanh",
-        "caption": "Phòng tắm có vách kính và gạch tông xanh",
+        "alt": "Magnolia Boutique Hotel — Bathroom with a glass partition and blue-toned tiles",
+        "caption": "Bathroom with a glass partition and blue-toned tiles",
         "roomType": null
       }
     ],
-    "description": "Ảnh phòng cho thấy giường đôi, nội thất gỗ và nền gạch hoa văn xanh trắng, với cửa mở ra ban công. Khu ngồi riêng có ghế sofa; phòng tắm dùng vách kính và mảng tường xanh làm điểm nhấn.",
+    "description": "The photos show a double bed, wooden furniture and patterned floor tiles, with doors opening onto a balcony. A separate sitting area has a sofa, and the bathroom has a glass partition.",
     "addressProvenance": {
-      "previousValue": "10 Trần Hữu Dục, phường Xuân Phú, Huế",
+      "previousValue": "10 Tran Huu Duc Street, Xuan Phu Ward, Hue",
       "sourceType": "user_confirmation",
-      "note": "Địa chỉ do người dùng xác nhận trong hội thoại."
+      "note": "The user confirmed the address in conversation."
     },
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
@@ -365,30 +377,34 @@
         "/images/accomodation.HUE/ACCOM_H_01_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Magnolia Boutique Hotel",
+    "descriptionEn": "The photos show a double bed, wooden furniture and patterned floor tiles, with doors opening onto a balcony. A separate sitting area has a sofa, and the bathroom has a glass partition.",
+    "addressEn": "10 Tran Huu Duc, Hue"
   },
   {
     "id": "ACCOM_H_02",
     "destinationId": "H",
-    "city": "Huế",
+    "city": "Hue",
     "name": "Bailey Hotel Hue",
     "propertyType": "hotel",
-    "address": "5/28 Võ Thị Sáu, Phú Hội, Huế",
+    "address": "5/28 Vo Thi Sau, Phu Hoi, Hue",
     "checkInFrom": "14:00",
     "amenities": [
-      "Máy lạnh",
-      "Hồ bơi",
-      "Nhà hàng",
-      "Lễ tân 24h",
-      "Chỗ đậu xe",
-      "Thang máy",
+      "Air conditioning",
+      "Swimming pool",
+      "Restaurant",
+      "24-hour front desk",
+      "Parking",
+      "Elevator",
       "WiFi"
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.9000007989809.Bailey%20Hotel%20Hue.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881573654803803361&priceDisplay=NIGHTNOTAX&iuid=1cdd9aad-b399-4fa8-a607-3e76af6c58a3",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -405,7 +421,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/bailey-hotel-hue-9000007989809",
@@ -423,15 +439,15 @@
         "reportedValues": {
           "name": "Bailey Hotel Hue",
           "propertyType": "hotel",
-          "address": "5/28 Võ Thị Sáu, Phú Hội, Huế",
+          "address": "5/28 Vo Thi Sau, Phu Hoi, Hue",
           "checkInFrom": "14:00",
           "amenities": [
-            "Máy lạnh",
-            "Hồ bơi",
-            "Nhà hàng",
-            "Lễ tân 24h",
-            "Chỗ đậu xe",
-            "Thang máy",
+            "Air conditioning",
+            "Swimming pool",
+            "Restaurant",
+            "24-hour front desk",
+            "Parking",
+            "Elevator",
             "WiFi"
           ],
           "checkOutBy": "12:00"
@@ -449,7 +465,7 @@
     "sourceAlignmentStatus": "partial",
     "preferredSourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/bailey-hotel-hue-9000007989809",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bailey%20Hotel%20Hue%205%2F28%20V%C3%B5%20Th%E1%BB%8B%20S%C3%A1u%2C%20Ph%C3%BA%20H%E1%BB%99i%2C%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/bailey-hue.pt-br.html",
       "identityStatus": "name_match_address_review_required",
@@ -468,8 +484,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Bailey Hotel Hue — Hồ bơi dài trong không gian có mái che",
-        "caption": "Hồ bơi dài trong không gian có mái che",
+        "alt": "Bailey Hotel Hue — Long pool in a covered area",
+        "caption": "Long pool in a covered area",
         "roomType": null
       },
       {
@@ -480,8 +496,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Bailey Hotel Hue — Khu bàn ăn nhỏ cạnh cửa kính",
-        "caption": "Khu bàn ăn nhỏ cạnh cửa kính",
+        "alt": "Bailey Hotel Hue — Small dining area by the glass doors",
+        "caption": "Small dining area by the glass doors",
         "roomType": null
       },
       {
@@ -492,12 +508,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Bailey Hotel Hue — Phòng với hai giường và điểm nhấn màu đỏ",
-        "caption": "Phòng với hai giường và điểm nhấn màu đỏ",
+        "alt": "Bailey Hotel Hue — Twin room with red accents",
+        "caption": "Twin room with red accents",
         "roomType": null
       }
     ],
-    "description": "Bộ ảnh cho thấy hồ bơi dạng dài trong không gian có mái che và cửa kính. Nội thất phòng có tông sáng, chi tiết vàng và đỏ; một ảnh khác thể hiện khu bàn ăn nhỏ cạnh cửa kính.",
+    "description": "The photos show a long covered pool beside glass doors. The rooms use light colors with gold and red accents, and another view shows a small dining area by the windows.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -506,29 +522,33 @@
         "/images/accomodation.HUE/ACCOM_H_02_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Bailey Hotel Hue",
+    "descriptionEn": "The photos show a long covered pool beside glass doors. The rooms use light colors with gold and red accents, and another view shows a small dining area by the windows.",
+    "addressEn": "5/28 Vo Thi Sau, Phu Hoi, Hue"
   },
   {
     "id": "ACCOM_H_03",
     "destinationId": "H",
-    "city": "Huế",
-    "name": "Lumiere Boutique Vỹ Dạ",
+    "city": "Hue",
+    "name": "Lumiere Boutique Vy Da",
     "propertyType": "hotel",
-    "address": "98 Phạm Văn Đồng, Vỹ Dạ, Huế",
+    "address": "98 Pham Van Dong, Vy Da, Hue",
     "checkInFrom": "14:00",
     "amenities": [
-      "Máy lạnh",
-      "Nhà hàng",
-      "Lễ tân 24h",
-      "Chỗ đậu xe",
-      "Thang máy",
+      "Air conditioning",
+      "Restaurant",
+      "24-hour front desk",
+      "Parking",
+      "Elevator",
       "WiFi"
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.9000007890397.Lumiere%20Boutique%20V%E1%BB%B9%20D%E1%BA%A1.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881573949571099577&priceDisplay=NIGHTNOTAX&iuid=07b1ae98-e596-4763-a1f9-80ab72e6556d",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -545,7 +565,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/lumiere-boutique-vy-da--9000007890397",
@@ -561,16 +581,16 @@
           "checkOutBy"
         ],
         "reportedValues": {
-          "name": "Lumiere Boutique Vỹ Dạ",
+          "name": "Lumiere Boutique Vy Da",
           "propertyType": "hotel",
-          "address": "98 Phạm Văn Đồng, Vỹ Dạ, Huế",
+          "address": "98 Pham Van Dong, Vy Da, Hue",
           "checkInFrom": "14:00",
           "amenities": [
-            "Máy lạnh",
-            "Nhà hàng",
-            "Lễ tân 24h",
-            "Chỗ đậu xe",
-            "Thang máy",
+            "Air conditioning",
+            "Restaurant",
+            "24-hour front desk",
+            "Parking",
+            "Elevator",
             "WiFi"
           ],
           "checkOutBy": "12:00"
@@ -588,7 +608,7 @@
     "sourceAlignmentStatus": "partial",
     "preferredSourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/lumiere-boutique-vy-da--9000007890397",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lumiere%20Boutique%20V%E1%BB%B9%20D%E1%BA%A1%2098%20Ph%E1%BA%A1m%20V%C4%83n%20%C4%90%E1%BB%93ng%2C%20V%E1%BB%B9%20D%E1%BA%A1%2C%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/lumiere-boutique-vy-da.fr.html",
       "identityStatus": "name_match_address_review_required",
@@ -607,8 +627,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Lumiere Boutique Vỹ Dạ — Phòng với đầu giường màu cam và khu ghế ngồi",
-        "caption": "Phòng với đầu giường màu cam và khu ghế ngồi",
+        "alt": "Lumiere Boutique Vy Da — Room with an orange headboard and seating area",
+        "caption": "Room with an orange headboard and seating area",
         "roomType": null
       },
       {
@@ -619,8 +639,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Lumiere Boutique Vỹ Dạ — Phòng hai giường với khung cửa vòm cao",
-        "caption": "Phòng hai giường với khung cửa vòm cao",
+        "alt": "Lumiere Boutique Vy Da — Twin room with tall arches",
+        "caption": "Twin room with tall arches",
         "roomType": null
       },
       {
@@ -631,12 +651,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Lumiere Boutique Vỹ Dạ — Không gian ăn uống với bàn ghế gỗ và quầy bar",
-        "caption": "Không gian ăn uống với bàn ghế gỗ và quầy bar",
+        "alt": "Lumiere Boutique Vy Da — Dining area with wooden furniture and a bar",
+        "caption": "Dining area with wooden furniture and a bar",
         "roomType": null
       }
     ],
-    "description": "Phòng trong ảnh kết hợp sàn và nội thất gỗ với mảng đầu giường màu cam hoặc khung cửa vòm cao. Không gian ăn uống có bàn ghế gỗ, quầy bar và những ô cửa nhìn ra cây xanh.",
+    "description": "The rooms pictured feature wooden floors and furniture with orange headboard accents or tall arches. The dining area has wooden tables, a bar and windows looking onto greenery.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -645,30 +665,35 @@
         "/images/accomodation.HUE/ACCOM_H_03_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Lumiere Boutique Vy Da",
+    "descriptionEn": "The rooms pictured feature wooden floors and furniture with orange headboard accents or tall arches. The dining area has wooden tables, a bar and windows looking onto greenery.",
+    "addressEn": "98 Pham Van Dong, Vy Da, Hue",
+    "sourceAlignmentNote": "The property name and type come from the label of the supplied URL. Page details and similarly named Codo properties have not been matched."
   },
   {
     "id": "ACCOM_H_04",
     "destinationId": "H",
-    "city": "Huế",
+    "city": "Hue",
     "name": "Century Riverside Hotel Hue",
     "propertyType": "hotel",
-    "address": "49 Lê Lợi, Phú Hội, Huế",
+    "address": "49 Le Loi, Phu Hoi, Hue",
     "checkInFrom": "14:00",
     "amenities": [
-      "Máy lạnh",
-      "Hồ bơi",
-      "Nhà hàng",
-      "Lễ tân 24h",
-      "Chỗ đậu xe",
-      "Thang máy",
+      "Air conditioning",
+      "Swimming pool",
+      "Restaurant",
+      "24-hour front desk",
+      "Parking",
+      "Elevator",
       "WiFi"
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.1000000170888.Century%20Riverside%20Hotel%20Hue.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881573949571099577&priceDisplay=NIGHTNOTAX&iuid=97e069cf-c990-4ab4-be86-372b495752f4",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -685,7 +710,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/century-riverside-hotel-hue-1000000170888",
@@ -703,15 +728,15 @@
         "reportedValues": {
           "name": "Century Riverside Hotel Hue",
           "propertyType": "hotel",
-          "address": "49 Lê Lợi, Phú Hội, Huế",
+          "address": "49 Le Loi, Phu Hoi, Hue",
           "checkInFrom": "14:00",
           "amenities": [
-            "Máy lạnh",
-            "Hồ bơi",
-            "Nhà hàng",
-            "Lễ tân 24h",
-            "Chỗ đậu xe",
-            "Thang máy",
+            "Air conditioning",
+            "Swimming pool",
+            "Restaurant",
+            "24-hour front desk",
+            "Parking",
+            "Elevator",
             "WiFi"
           ],
           "checkOutBy": "12:00"
@@ -729,7 +754,7 @@
     "sourceAlignmentStatus": "partial",
     "preferredSourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/century-riverside-hotel-hue-1000000170888",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Century%20Riverside%20Hotel%20Hue%2049%20L%C3%AA%20L%E1%BB%A3i%2C%20Ph%C3%BA%20H%E1%BB%99i%2C%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/century-riverside-hue.id.html",
       "identityStatus": "name_match_address_review_required",
@@ -748,8 +773,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Century Riverside Hotel Hue — Phòng hai giường với cửa sổ lớn",
-        "caption": "Phòng hai giường với cửa sổ lớn",
+        "alt": "Century Riverside Hotel Hue — Twin room with a large window",
+        "caption": "Twin room with a large window",
         "roomType": null
       },
       {
@@ -760,8 +785,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Century Riverside Hotel Hue — Bàn ăn ngoài hiên hướng ra sông",
-        "caption": "Bàn ăn ngoài hiên hướng ra sông",
+        "alt": "Century Riverside Hotel Hue — Terrace dining overlooking the river",
+        "caption": "Terrace dining overlooking the river",
         "roomType": null
       },
       {
@@ -772,12 +797,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Century Riverside Hotel Hue — Góc ngồi và bàn làm việc cạnh cửa sổ",
-        "caption": "Góc ngồi và bàn làm việc cạnh cửa sổ",
+        "alt": "Century Riverside Hotel Hue — Seating area and desk by the window",
+        "caption": "Seating area and desk by the window",
         "roomType": null
       }
     ],
-    "description": "Phòng trong ảnh có hai giường, sàn gỗ và cửa sổ lớn nhìn về phía mặt nước. Một ảnh ghi lại bàn ăn đặt trên khoảng hiên thoáng, với hàng dừa và sông ở phía trước.",
+    "description": "The photographed room has two beds, wood floors and a large window facing the water. Another photo shows terrace dining with coconut palms and a river view.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -786,29 +811,33 @@
         "/images/accomodation.HUE/ACCOM_H_04_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Century Riverside Hotel Hue",
+    "descriptionEn": "The photographed room has two beds, wood floors and a large window facing the water. Another photo shows terrace dining with coconut palms and a river view.",
+    "addressEn": "49 Le Loi, Phu Hoi, Hue"
   },
   {
     "id": "ACCOM_H_05",
     "destinationId": "H",
-    "city": "Huế",
+    "city": "Hue",
     "name": "Deluxe Villa Hue",
     "propertyType": "villa",
-    "address": "20 Lý Tự Trọng, Xuân Phú, Huế",
+    "address": "20 Ly Tu Trong, Xuan Phu, Hue",
     "checkInFrom": "14:00",
     "amenities": [
-      "Máy lạnh",
-      "Hồ bơi",
-      "Nhà hàng",
-      "Lễ tân 24h",
-      "Chỗ đậu xe",
+      "Air conditioning",
+      "Swimming pool",
+      "Restaurant",
+      "24-hour front desk",
+      "Parking",
       "WiFi"
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.agoda.com/vi-vn/deluxe-villa-hue-h49389055/hotel/hue-vn.html?countryId=38&finalPriceView=1&isShowMobileAppPrice=false&cid=1922896&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2026-11-20&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=VND&isFreeOccSearch=false&tag=428762ec-5187-4bca-a1d2-edfbd6779536&flightSearchCriteria=%5Bobject+Object%5D&tspTypes=17%2C1%2C8&filterRoomAmenities=50&los=1&searchrequestid=c5fdbb81-e872-4272-bbc4-b68ae8740e4e&ds=irDXIqrWEoVbGTPg",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -828,7 +857,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/deluxe-villa--9000003361780",
@@ -846,19 +875,19 @@
         "reportedValues": {
           "name": "Deluxe Villa Hue",
           "propertyType": "villa",
-          "address": "20 Lý Tự Trọng, Xuân Phú, Huế",
+          "address": "20 Ly Tu Trong, Xuan Phu, Hue",
           "checkInFrom": "14:00",
           "amenities": [
-            "Máy lạnh",
-            "Hồ bơi",
-            "Nhà hàng",
-            "Lễ tân 24h",
-            "Chỗ đậu xe",
+            "Air conditioning",
+            "Swimming pool",
+            "Restaurant",
+            "24-hour front desk",
+            "Parking",
             "WiFi"
           ],
           "checkOutBy": "12:00"
         },
-        "notes": "Nguồn bổ sung cùng tên; chưa xác nhận khớp mã cơ sở Agoda. Không dùng mô tả Orchard Road/Singapore trên trang vì mâu thuẫn với địa chỉ Huế."
+        "notes": "The supplementary source uses the same name, but the Agoda property code is unconfirmed. Its Orchard Road description conflicts with the Hue address and was excluded."
       },
       {
         "url": "https://en.planetofhotels.com/vietnam/hue/deluxe-villa-hue-6584830",
@@ -871,11 +900,11 @@
           "checkOutBy"
         ],
         "reportedValues": {
-          "address": "20 Lý Tự Trọng, Huế",
+          "address": "20 Ly Tu Trong, Hue",
           "checkInFrom": "12:00",
           "checkOutBy": "14:00"
         },
-        "notes": "Kết quả tìm kiếm nêu giờ khác Traveloka. Giữ làm bằng chứng xung đột; thời gian chính tạm theo Traveloka, cần cơ sở xác nhận."
+        "notes": "Search results give different times from Traveloka. The conflict is retained and the property should confirm the provisional Traveloka times."
       }
     ],
     "missingFields": [
@@ -894,16 +923,16 @@
     "sourceAlignmentStatus": "partial",
     "preferredSourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/deluxe-villa--9000003361780",
     "identityVerificationStatus": "needs_cross_platform_confirmation",
-    "sourceAlignmentNote": "Dữ liệu bổ sung từ DELUXE VILLA trên Traveloka; chưa đối chiếu độc lập với mã cơ sở Agoda h49389055. Cần xác nhận cùng cơ sở trước khi dùng để đặt phòng.",
+    "sourceAlignmentNote": "Supplementary information is from Traveloka's Deluxe Villa listing. Confirm that Agoda property h49389055 refers to the same property before booking.",
     "checkInOutVerificationStatus": "source_conflict",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Deluxe%20Villa%20Hue%2020%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Xu%C3%A2n%20Ph%C3%BA%2C%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/deluxe-villa-thanh-pho-hue.vi.html",
       "identityStatus": "name_and_street_address_match",
       "sourceType": "web_search_index",
       "checkedOn": "2026-11-19",
-      "note": "Booking ghi 20 Lý Tự Trọng, Huế, khớp địa chỉ dataset. Không suy ra số phòng ngủ/giường do thông tin listing chưa thống nhất.",
+      "note": "Booking lists 20 Ly Tu Trong Street, Hue, matching the dataset. Room and bed counts are unclear in the listing.",
       "liveAvailabilityVerified": false,
       "quote": null
     },
@@ -916,8 +945,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Deluxe Villa Hue — Bếp và bàn ăn với nội thất sáng màu",
-        "caption": "Bếp và bàn ăn với nội thất sáng màu",
+        "alt": "Deluxe Villa Hue — Kitchen and dining area with light-colored furniture",
+        "caption": "Kitchen and dining area with light-colored furniture",
         "roomType": null
       },
       {
@@ -928,8 +957,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Deluxe Villa Hue — Sân hiên có bàn ghế và cây xanh",
-        "caption": "Sân hiên có bàn ghế và cây xanh",
+        "alt": "Deluxe Villa Hue — Terrace with seating and greenery",
+        "caption": "Terrace with seating and greenery",
         "roomType": null
       },
       {
@@ -940,12 +969,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Deluxe Villa Hue — Phòng giường đôi cạnh cửa kính lớn",
-        "caption": "Phòng giường đôi cạnh cửa kính lớn",
+        "alt": "Deluxe Villa Hue — Double room beside large glass doors",
+        "caption": "Double room beside large glass doors",
         "roomType": null
       }
     ],
-    "description": "Không gian bếp và bàn ăn trong ảnh dùng tông trắng kết hợp tủ tối màu. Sân hiên có cây xanh, bàn ghế ngoài trời; phòng ngủ có giường đôi, cửa kính lớn và góc phòng tắm có vách kính.",
+    "description": "The kitchen and dining area combine light surfaces and dark cabinets. The terrace has greenery and outdoor furniture, while the bedroom features a double bed and large glass doors.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -954,29 +983,33 @@
         "/images/accomodation.HUE/ACCOM_H_05_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Deluxe Villa Hue",
+    "descriptionEn": "The kitchen and dining area combine light surfaces and dark cabinets. The terrace has greenery and outdoor furniture, while the bedroom features a double bed and large glass doors.",
+    "addressEn": "20 Ly Tu Trong, Xuan Phu, Hue"
   },
   {
     "id": "ACCOM_H_06",
     "destinationId": "H",
-    "city": "Huế",
+    "city": "Hue",
     "name": "Sankofa Village Hill Resort & Spa",
     "propertyType": "resort",
-    "address": "08 Ngọc Hồ, phường Kim Long, thành phố Huế",
+    "address": "08 Ngoc Ho, Kim Long Ward, Hue",
     "checkInFrom": "14:00",
     "amenities": [
-      "Hồ bơi ngoài trời",
+      "Outdoor pool",
       "Spa",
-      "Phòng tập thể dục",
-      "Bãi đậu xe",
-      "Nhà hàng",
-      "Quầy bar"
+      "Fitness center",
+      "Parking",
+      "Restaurant",
+      "Bar"
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.agoda.com/vi-vn/sankofa-village-hill-resort-and-spa_2/hotel/hue-vn.html?countryId=38&finalPriceView=1&isShowMobileAppPrice=false&cid=1922896&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2026-11-20&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=VND&isFreeOccSearch=false&tag=428762ec-5187-4bca-a1d2-edfbd6779536&flightSearchCriteria=%5Bobject+Object%5D&tspTypes=1&filterRoomAmenities=50&los=1&searchrequestid=c5fdbb81-e872-4272-bbc4-b68ae8740e4e&ds=irDXIqrWEoVbGTPg",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -996,7 +1029,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://www.sankofavillage.com.vn/vi/ve-chung-toi/",
@@ -1009,9 +1042,9 @@
         ],
         "reportedValues": {
           "name": "Sankofa Village Hill Resort & Spa",
-          "address": "08 Ngọc Hồ, phường Kim Long, thành phố Huế"
+          "address": "08 Ngoc Ho, Kim Long Ward, Hue"
         },
-        "notes": "Đọc trích đoạn chỉ mục trang chính thức; lần mở trực tiếp bị timeout."
+        "notes": "The official site was read through its search excerpt. The direct request timed out."
       },
       {
         "url": "https://www.trip.com/hotels/hue-hotel-detail-15312272/sankofa-village-hill-resort-and-spa/",
@@ -1029,12 +1062,12 @@
           "checkInFrom": "14:00",
           "checkOutBy": "12:00",
           "amenities": [
-            "Hồ bơi ngoài trời",
+            "Outdoor pool",
             "Spa",
-            "Phòng tập thể dục",
-            "Bãi đậu xe",
-            "Nhà hàng",
-            "Quầy bar"
+            "Fitness center",
+            "Parking",
+            "Restaurant",
+            "Bar"
           ]
         }
       },
@@ -1051,7 +1084,7 @@
           "checkInFrom": "10:00",
           "checkOutBy": "14:00"
         },
-        "notes": "Giờ khác Trip.com; giữ để đối chiếu, chính sách giờ cần cơ sở xác nhận."
+        "notes": "Hours differ from Trip.com. Both sources are retained pending confirmation from the property."
       }
     ],
     "missingFields": [
@@ -1070,13 +1103,13 @@
     "preferredSourceUrl": "https://www.sankofavillage.com.vn/vi/ve-chung-toi/",
     "checkInOutVerificationStatus": "source_conflict",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sankofa%20Village%20Hill%20Resort%20%26%20Spa%2008%20Ng%E1%BB%8Dc%20H%E1%BB%93%2C%20ph%C6%B0%E1%BB%9Dng%20Kim%20Long%2C%20th%C3%A0nh%20ph%E1%BB%91%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/sankofa-village-hill-resort-spa.html",
       "identityStatus": "name_and_street_address_match",
       "sourceType": "web_search_index",
       "checkedOn": "2026-11-19",
-      "note": "Booking ghi 8 Ngoc Ho, Huong Ho, Huong Tra, Hue; khớp số nhà và đường Ngọc Hồ với dataset. Không tự thay tên đơn vị hành chính cũ/mới.",
+      "note": "Booking lists 8 Ngoc Ho, Huong Ho, Huong Tra, Hue, matching the street address. Administrative naming is unchanged.",
       "liveAvailabilityVerified": false,
       "quote": null
     },
@@ -1089,8 +1122,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Sankofa Village Hill Resort & Spa — Hồ bơi ngoài trời với hàng dừa và ghế nằm",
-        "caption": "Hồ bơi ngoài trời với hàng dừa và ghế nằm",
+        "alt": "Sankofa Village Hill Resort & Spa — Outdoor pool with palms and loungers",
+        "caption": "Outdoor pool with palms and loungers",
         "roomType": null
       },
       {
@@ -1101,8 +1134,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Sankofa Village Hill Resort & Spa — Phòng hai giường với sàn tường trần gỗ",
-        "caption": "Phòng hai giường với sàn tường trần gỗ",
+        "alt": "Sankofa Village Hill Resort & Spa — Twin room with wooden floors, walls and ceiling",
+        "caption": "Twin room with wooden floors, walls and ceiling",
         "roomType": null
       },
       {
@@ -1113,12 +1146,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Sankofa Village Hill Resort & Spa — Lối đi ven sông có hàng dừa và cây cảnh",
-        "caption": "Lối đi ven sông có hàng dừa và cây cảnh",
+        "alt": "Sankofa Village Hill Resort & Spa — Riverfront path lined with palms and plants",
+        "caption": "Riverfront path lined with palms and plants",
         "roomType": null
       }
     ],
-    "description": "Ảnh ghi lại hồ bơi ngoài trời rộng được bao quanh bởi cây dừa và ghế nằm. Phòng dùng nhiều gỗ ở sàn, tường và trần; lối đi ven sông có cây xanh tạo cảm giác gần gũi thiên nhiên.",
+    "description": "The outdoor pool is framed by palms and loungers. The room uses wood across its floor, walls and ceiling, and a green path follows the river.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -1127,30 +1160,35 @@
         "/images/accomodation.HUE/ACCOM_H_06_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Sankofa Village Hill Resort & Spa",
+    "descriptionEn": "The outdoor pool is framed by palms and loungers. The room uses wood across its floor, walls and ceiling, and a green path follows the river.",
+    "addressEn": "08 Ngoc Ho, Kim Long Ward, Hue",
+    "sourceAlignmentNote": "Supplementary information is from Traveloka's Deluxe Villa listing. Confirm that Agoda property h49389055 refers to the same property before booking."
   },
   {
     "id": "ACCOM_H_07",
     "destinationId": "H",
-    "city": "Huế",
+    "city": "Hue",
     "name": "La Vela Hue Hotel",
     "propertyType": "hotel",
-    "address": "17, đường số 22, Đông Nam Thủy An, phường Thanh Thủy, thành phố Huế",
+    "address": "17, Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue",
     "checkInFrom": "14:00",
     "amenities": [
-      "Máy lạnh",
-      "Hồ bơi",
-      "Nhà hàng",
-      "Lễ tân 24h",
-      "Chỗ đậu xe",
-      "Thang máy",
+      "Air conditioning",
+      "Swimming pool",
+      "Restaurant",
+      "24-hour front desk",
+      "Parking",
+      "Elevator",
       "WiFi"
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.agoda.com/vi-vn/la-vela-hue-hotel/hotel/hue-vn.html?countryId=38&finalPriceView=1&isShowMobileAppPrice=false&cid=1922896&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2026-11-20&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=VND&isFreeOccSearch=false&tag=428762ec-5187-4bca-a1d2-edfbd6779536&flightSearchCriteria=%5Bobject+Object%5D&tspTypes=15%2C8%2C-1&los=1&searchrequestid=5a96edfc-6fd7-4523-9625-756a4b7e30fa&ds=irDXIqrWEoVbGTPg",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1170,7 +1208,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://lavelahuehotel.com/contact/",
@@ -1183,7 +1221,7 @@
         ],
         "reportedValues": {
           "name": "La Vela Hue Hotel",
-          "address": "17, đường số 22, Đông Nam Thủy An, phường Thanh Thủy, thành phố Huế"
+          "address": "17, Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue"
         }
       },
       {
@@ -1204,12 +1242,12 @@
           "checkInFrom": "14:00",
           "checkOutBy": "12:00",
           "amenities": [
-            "Máy lạnh",
-            "Hồ bơi",
-            "Nhà hàng",
-            "Lễ tân 24h",
-            "Chỗ đậu xe",
-            "Thang máy",
+            "Air conditioning",
+            "Swimming pool",
+            "Restaurant",
+            "24-hour front desk",
+            "Parking",
+            "Elevator",
             "WiFi"
           ]
         }
@@ -1226,7 +1264,7 @@
     "sourceAlignmentStatus": "partial",
     "preferredSourceUrl": "https://lavelahuehotel.com/contact/",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=La%20Vela%20Hue%20Hotel%2017%2C%20%C4%91%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2022%2C%20%C4%90%C3%B4ng%20Nam%20Th%E1%BB%A7y%20An%2C%20ph%C6%B0%E1%BB%9Dng%20Thanh%20Th%E1%BB%A7y%2C%20th%C3%A0nh%20ph%E1%BB%91%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/la-vela-hue.vi.html",
       "identityStatus": "name_match_address_review_required",
@@ -1245,8 +1283,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "La Vela Hue Hotel — Phòng hai giường với cửa kính nhìn ra thành phố",
-        "caption": "Phòng hai giường với cửa kính nhìn ra thành phố",
+        "alt": "La Vela Hue Hotel — Twin room with city-facing windows",
+        "caption": "Twin room with city-facing windows",
         "roomType": null
       },
       {
@@ -1257,8 +1295,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "La Vela Hue Hotel — Quầy buffet với các khay có nắp",
-        "caption": "Quầy buffet với các khay có nắp",
+        "alt": "La Vela Hue Hotel — Buffet counter with covered trays",
+        "caption": "Buffet counter with covered trays",
         "roomType": null
       },
       {
@@ -1269,12 +1307,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "La Vela Hue Hotel — Không gian nhà hàng tông tối với điểm nhấn màu xanh",
-        "caption": "Không gian nhà hàng tông tối với điểm nhấn màu xanh",
+        "alt": "La Vela Hue Hotel — Dark restaurant interior with green accents",
+        "caption": "Dark restaurant interior with green accents",
         "roomType": null
       }
     ],
-    "description": "Ảnh phòng cho thấy hai giường, đầu giường bọc đệm và cửa kính lớn mở tầm nhìn ra thành phố. Các ảnh nhà hàng thể hiện quầy buffet cùng không gian bàn ăn tông tối với điểm nhấn màu xanh.",
+    "description": "The room photos show two beds, padded headboards and large city-facing windows. The restaurant photos show a buffet and dark dining decor with green accents.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -1283,27 +1321,31 @@
         "/images/accomodation.HUE/ACCOM_H_07_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "La Vela Hue Hotel",
+    "descriptionEn": "The room photos show two beds, padded headboards and large city-facing windows. The restaurant photos show a buffet and dark dining decor with green accents.",
+    "addressEn": "17, Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue"
   },
   {
     "id": "ACCOM_H_08",
     "destinationId": "H",
-    "city": "Huế",
+    "city": "Hue",
     "name": "Indochine Palace",
     "propertyType": "hotel",
-    "address": "105A Hùng Vương, phường Thuận Hóa, thành phố Huế",
+    "address": "105A Hung Vuong, Thuan Hoa Ward, Hue",
     "checkInFrom": "14:00",
     "amenities": [
-      "Hồ bơi",
-      "Nhà hàng",
+      "Swimming pool",
+      "Restaurant",
       "Spa",
-      "Phòng tập thể dục"
+      "Fitness center"
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.agoda.com/vi-vn/indochine-palace-hotel/hotel/hue-vn.html?countryId=38&finalPriceView=1&isShowMobileAppPrice=false&cid=1922896&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2026-11-20&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=VND&isFreeOccSearch=false&tag=428762ec-5187-4bca-a1d2-edfbd6779536&flightSearchCriteria=%5Bobject+Object%5D&tspTypes=8%2C-1&los=1&searchrequestid=5a96edfc-6fd7-4523-9625-756a4b7e30fa&ds=irDXIqrWEoVbGTPg",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1323,7 +1365,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://www.indochinepalace.com/en",
@@ -1339,12 +1381,12 @@
         "reportedValues": {
           "name": "Indochine Palace",
           "propertyType": "hotel",
-          "address": "105A Hùng Vương, phường Thuận Hóa, thành phố Huế",
+          "address": "105A Hung Vuong, Thuan Hoa Ward, Hue",
           "amenities": [
-            "Hồ bơi",
-            "Nhà hàng",
+            "Swimming pool",
+            "Restaurant",
             "Spa",
-            "Phòng tập thể dục"
+            "Fitness center"
           ]
         }
       },
@@ -1361,7 +1403,7 @@
           "checkInFrom": "14:00",
           "checkOutBy": "12:00"
         },
-        "notes": "Giá phụ thuộc thời điểm, thuế và phí dịch vụ; không có giá phòng cụ thể để nhập số."
+        "notes": "Rates depend on dates, taxes and fees. No specific room rate could be recorded."
       }
     ],
     "missingFields": [
@@ -1375,7 +1417,7 @@
     "sourceAlignmentStatus": "partial",
     "preferredSourceUrl": "https://www.indochinepalace.com/en",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Indochine%20Palace%20105A%20H%C3%B9ng%20V%C6%B0%C6%A1ng%2C%20ph%C6%B0%E1%BB%9Dng%20Thu%E1%BA%ADn%20H%C3%B3a%2C%20th%C3%A0nh%20ph%E1%BB%91%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/indochine-palace.fr.html",
       "identityStatus": "name_match_address_review_required",
@@ -1394,8 +1436,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Indochine Palace — Phòng giường đôi với nội thất gỗ và khu ghế ngồi",
-        "caption": "Phòng giường đôi với nội thất gỗ và khu ghế ngồi",
+        "alt": "Indochine Palace — Double room with wooden furniture and a seating area",
+        "caption": "Double room with wooden furniture and a seating area",
         "roomType": null
       },
       {
@@ -1406,8 +1448,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Indochine Palace — Bàn ăn trong nhà hàng có vách ngăn trang trí",
-        "caption": "Bàn ăn trong nhà hàng có vách ngăn trang trí",
+        "alt": "Indochine Palace — Restaurant table beside a decorative partition",
+        "caption": "Restaurant table beside a decorative partition",
         "roomType": null
       },
       {
@@ -1418,12 +1460,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Indochine Palace — Quầy trưng bày món ăn trong nhà hàng",
-        "caption": "Quầy trưng bày món ăn trong nhà hàng",
+        "alt": "Indochine Palace — Restaurant food display",
+        "caption": "Restaurant food display",
         "roomType": null
       }
     ],
-    "description": "Phòng có nội thất gỗ, tông vàng kem và giường đôi đặt trong không gian rộng với bàn ghế riêng. Khu nhà hàng trong ảnh dùng ghế gỗ, đèn trang trí và vách ngăn hoa văn, kèm quầy trưng bày nhiều món ăn.",
+    "description": "The spacious room has a double bed, separate seating, wood furniture and cream-gold tones. The restaurant photos show wooden chairs, decorative lighting and a food display.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -1432,29 +1474,33 @@
         "/images/accomodation.HUE/ACCOM_H_08_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Indochine Palace",
+    "descriptionEn": "The spacious room has a double bed, separate seating, wood furniture and cream-gold tones. The restaurant photos show wooden chairs, decorative lighting and a food display.",
+    "addressEn": "105A Hung Vuong, Thuan Hoa Ward, Hue"
   },
   {
     "id": "ACCOM_H_09",
     "destinationId": "H",
-    "city": "Huế",
+    "city": "Hue",
     "name": "Melia Vinpearl Hue",
     "propertyType": "hotel",
-    "address": "50A Hùng Vương, Phú Nhuận, Huế",
+    "address": "50A Hung Vuong, Phu Nhuan, Hue",
     "checkInFrom": "14:00",
     "amenities": [
-      "Máy lạnh",
-      "Hồ bơi",
-      "Nhà hàng",
-      "Lễ tân 24h",
-      "Thang máy",
+      "Air conditioning",
+      "Swimming pool",
+      "Restaurant",
+      "24-hour front desk",
+      "Elevator",
       "WiFi"
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.3000020017508.Melia%20Vinpearl%20Hue.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881574351207157999&priceDisplay=NIGHTNOTAX&iuid=d07a94c4-0e43-47d9-8ab5-fa38735704ed",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1471,7 +1517,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/melia-vinpearl-hue-3000020017508",
@@ -1489,14 +1535,14 @@
         "reportedValues": {
           "name": "Melia Vinpearl Hue",
           "propertyType": "hotel",
-          "address": "50A Hùng Vương, Phú Nhuận, Huế",
+          "address": "50A Hung Vuong, Phu Nhuan, Hue",
           "checkInFrom": "14:00",
           "amenities": [
-            "Máy lạnh",
-            "Hồ bơi",
-            "Nhà hàng",
-            "Lễ tân 24h",
-            "Thang máy",
+            "Air conditioning",
+            "Swimming pool",
+            "Restaurant",
+            "24-hour front desk",
+            "Elevator",
             "WiFi"
           ],
           "checkOutBy": "12:00"
@@ -1514,13 +1560,13 @@
     "sourceAlignmentStatus": "partial",
     "preferredSourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/melia-vinpearl-hue-3000020017508",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Melia%20Vinpearl%20Hue%2050A%20H%C3%B9ng%20V%C6%B0%C6%A1ng%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/melia-vinpearl-hue-hotel.en-gb.html",
       "identityStatus": "name_and_street_address_match",
       "sourceType": "web_search_index",
       "checkedOn": "2026-11-19",
-      "note": "Booking: 50A Hùng Vương, khớp số nhà/đường dataset.",
+      "note": "Booking lists 50A Hung Vuong Street, matching the dataset address.",
       "liveAvailabilityVerified": false,
       "quote": null
     },
@@ -1533,8 +1579,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Melia Vinpearl Hue — Hồ bơi có mái che và ghế nằm nhìn ra thành phố",
-        "caption": "Hồ bơi có mái che và ghế nằm nhìn ra thành phố",
+        "alt": "Melia Vinpearl Hue — Covered pool with loungers and city views",
+        "caption": "Covered pool with loungers and city views",
         "roomType": null
       },
       {
@@ -1545,8 +1591,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Melia Vinpearl Hue — Phòng giường đôi với thảm hoa văn màu xanh",
-        "caption": "Phòng giường đôi với thảm hoa văn màu xanh",
+        "alt": "Melia Vinpearl Hue — Double room with blue patterned carpeting",
+        "caption": "Double room with blue patterned carpeting",
         "roomType": null
       },
       {
@@ -1557,12 +1603,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Melia Vinpearl Hue — Phòng hai giường với điểm nhấn màu cam",
-        "caption": "Phòng hai giường với điểm nhấn màu cam",
+        "alt": "Melia Vinpearl Hue — Twin room with orange accents",
+        "caption": "Twin room with orange accents",
         "roomType": null
       }
     ],
-    "description": "Bộ ảnh nổi bật với hồ bơi có mái che, cửa kính lớn và ghế nằm hướng ra thành phố lúc hoàng hôn. Các phòng dùng nội thất hiện đại, thảm hoa văn và những mảng màu xanh, tím hoặc cam làm điểm nhấn.",
+    "description": "A covered pool with large windows and loungers overlooks the city at sunset. The rooms shown feature modern furniture, patterned carpet and bright accents.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -1571,30 +1617,34 @@
         "/images/accomodation.HUE/ACCOM_H_09_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Melia Vinpearl Hue",
+    "descriptionEn": "A covered pool with large windows and loungers overlooks the city at sunset. The rooms shown feature modern furniture, patterned carpet and bright accents.",
+    "addressEn": "50A Hung Vuong, Phu Nhuan, Hue"
   },
   {
     "id": "ACCOM_H_10",
     "destinationId": "H",
-    "city": "Huế",
+    "city": "Hue",
     "name": "Azerai La Residence Hue",
     "propertyType": "hotel",
-    "address": "05 Lê Lợi, Vĩnh Ninh, Huế",
+    "address": "05 Le Loi, Vinh Ninh, Hue",
     "checkInFrom": "14:00",
     "amenities": [
-      "Máy lạnh",
-      "Hồ bơi",
-      "Nhà hàng",
-      "Lễ tân 24h",
-      "Chỗ đậu xe",
-      "Thang máy",
+      "Air conditioning",
+      "Swimming pool",
+      "Restaurant",
+      "24-hour front desk",
+      "Parking",
+      "Elevator",
       "WiFi"
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
     "priceScope": "unspecified",
     "priceVerificationStatus": "missing_quote",
-    "priceNotes": "Chưa có báo giá VND xác định loại phòng/căn, ngày ở, số khách, thuế/phí và điều kiện đặt phòng. Không dùng giá 0 hoặc giá ngày khác thay thế.",
+    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.1000000235126.Azerai%20La%20Residence%20Hue.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881574351207157999&priceDisplay=NIGHTNOTAX&iuid=d7738d10-74ae-404d-a156-e0e8ce3fa571",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1611,7 +1661,7 @@
         "accessAttemptedOn": "2026-11-11",
         "accessStatus": "unavailable",
         "fields": [],
-        "notes": "Đã thử mở URL gốc nhưng không đọc được nội dung cơ sở hoặc báo giá theo ngày. Tham số URL là ngữ cảnh tìm kiếm, không xác nhận còn phòng hay giá."
+        "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
         "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/azerai-la-residence-hue-1000000235126",
@@ -1629,15 +1679,15 @@
         "reportedValues": {
           "name": "Azerai La Residence Hue",
           "propertyType": "hotel",
-          "address": "05 Lê Lợi, Vĩnh Ninh, Huế",
+          "address": "05 Le Loi, Vinh Ninh, Hue",
           "checkInFrom": "14:00",
           "amenities": [
-            "Máy lạnh",
-            "Hồ bơi",
-            "Nhà hàng",
-            "Lễ tân 24h",
-            "Chỗ đậu xe",
-            "Thang máy",
+            "Air conditioning",
+            "Swimming pool",
+            "Restaurant",
+            "24-hour front desk",
+            "Parking",
+            "Elevator",
             "WiFi"
           ],
           "checkOutBy": "12:00"
@@ -1655,7 +1705,7 @@
     "sourceAlignmentStatus": "partial",
     "preferredSourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/azerai-la-residence-hue-1000000235126",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Azerai%20La%20Residence%20Hue%2005%20L%C3%AA%20L%E1%BB%A3i%2C%20V%C4%A9nh%20Ninh%2C%20Hu%E1%BA%BF",
-    "notes": "Giờ nhận/trả phòng dùng định dạng 24h, không phải giờ mở cửa tham quan. Tiện ích có thể phát sinh phụ phí. Chưa có số liệu chặng đi từ/đến nơi lưu trú.",
+    "notes": "Check-in and checkout use a 24-hour clock. Amenities may incur charges. Routes to and from the property are unverified.",
     "bookingComReference": {
       "url": "https://www.booking.com/hotel/vn/azerai-la-residence-hue.vi.html",
       "identityStatus": "name_match_address_review_required",
@@ -1674,8 +1724,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Azerai La Residence Hue — Hồ bơi ngoài trời cạnh khu vườn và nhà sáng màu",
-        "caption": "Hồ bơi ngoài trời cạnh khu vườn và nhà sáng màu",
+        "alt": "Azerai La Residence Hue — Outdoor pool beside a garden and light-colored building",
+        "caption": "Outdoor pool beside a garden and light-colored building",
         "roomType": null
       },
       {
@@ -1686,8 +1736,8 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Azerai La Residence Hue — Phòng giường đôi với nội thất gỗ và cửa ra ban công",
-        "caption": "Phòng giường đôi với nội thất gỗ và cửa ra ban công",
+        "alt": "Azerai La Residence Hue — Double room with wooden furnishings and balcony doors",
+        "caption": "Double room with wooden furnishings and balcony doors",
         "roomType": null
       },
       {
@@ -1698,12 +1748,12 @@
         "license": null,
         "credit": null,
         "verificationStatus": "missing_source",
-        "alt": "Azerai La Residence Hue — Toàn cảnh khu nhà lên đèn cạnh mặt sông lúc hoàng hôn",
-        "caption": "Toàn cảnh khu nhà lên đèn cạnh mặt sông lúc hoàng hôn",
+        "alt": "Azerai La Residence Hue — Illuminated riverside property at dusk",
+        "caption": "Illuminated riverside property at dusk",
         "roomType": null
       }
     ],
-    "description": "Khu nhà sáng màu có mặt đứng uốn cong, ban công và hành lang nhìn ra khu vườn nhiều cây xanh. Ảnh phòng ghi lại giường đôi, nội thất gỗ sẫm và cửa kính ra ban công; ảnh toàn cảnh buổi tối cho thấy mặt sông phía sau khu nhà.",
+    "description": "A light-colored building curves around a leafy garden. The photos show dark wood furnishings and balcony doors, with the river visible behind the property after dark.",
     "descriptionProvenance": {
       "method": "visual_observation_of_user_supplied_images",
       "images": [
@@ -1712,6 +1762,10 @@
         "/images/accomodation.HUE/ACCOM_H_10_03.jpg"
       ]
     },
-    "descriptionReviewStatus": "draft_visual_description"
+    "descriptionReviewStatus": "draft_visual_description",
+    "cityEn": "Hue",
+    "nameEn": "Azerai La Residence Hue",
+    "descriptionEn": "A light-colored building curves around a leafy garden. The photos show dark wood furnishings and balcony doors, with the river visible behind the property after dark.",
+    "addressEn": "05 Le Loi, Vinh Ninh, Hue"
   }
 ]

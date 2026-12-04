@@ -12,7 +12,13 @@ function formatDate(value) {
   })
 }
 
-export default function ItineraryTimeline({ days, placesById, activitySources }) {
+export default function ItineraryTimeline({
+  days,
+  placesById,
+  activitySources,
+  destinationLabel,
+  onEditStop,
+}) {
   if (!days || days.length === 0) {
     return (
       <div className="empty-timeline-box">
@@ -36,7 +42,12 @@ export default function ItineraryTimeline({ days, placesById, activitySources })
           const dateLabel = formatDate(d.date)
 
           return (
-            <div key={dayNumber} className="timeline-day-group">
+            <div
+              key={dayNumber}
+              className="timeline-day-group"
+              id={`trip-day-${dayNumber}`}
+              data-day-number={dayNumber}
+            >
               <div className="timeline-node" aria-hidden="true" />
 
               <div className="timeline-day-header">
@@ -91,13 +102,24 @@ export default function ItineraryTimeline({ days, placesById, activitySources })
                     const source =
                       placeSource || activitySources?.get?.(String(act.activityId)) || null
 
+                    const prevAct = idx > 0 ? activities[idx - 1] : null
+                    const prevEndTime = prevAct?.end || prevAct?.endTime || null
+
                     return (
                       <ActivityCard
                         key={act.activityId || `${dayNumber}-${idx}`}
                         activity={act}
                         place={place}
                         travelLeg={idx > 0 ? leg : null}
+                        prevEndTime={prevEndTime}
+                        showConnector={idx > 0}
+                        destinationLabel={destinationLabel}
                         source={source}
+                        onEditStop={
+                          onEditStop
+                            ? (activity) => onEditStop(dayNumber, activity)
+                            : undefined
+                        }
                       />
                     )
                   })

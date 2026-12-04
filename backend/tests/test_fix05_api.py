@@ -64,14 +64,14 @@ def test_generate_rejects_invalid_auto_repair(monkeypatch):
 
 
 def test_auto_repair_timeout_returns_504(monkeypatch):
-    from app.services.ai.gemini_client import GeminiError
+    from app.services.ai.freemodel_client import AIError
 
     request, _ = load_hue_request()
 
     monkeypatch.setattr(
         itineraries,
         "generate_with_repair",
-        Mock(side_effect=GeminiError("TIMEOUT", "Gemini timed out")),
+        Mock(side_effect=AIError("TIMEOUT", "AI timed out")),
     )
 
     response = client.post(
@@ -84,14 +84,14 @@ def test_auto_repair_timeout_returns_504(monkeypatch):
 
 
 def test_auto_repair_invalid_plan_returns_422(monkeypatch):
-    from app.services.ai.gemini_client import GeminiError
+    from app.services.ai.freemodel_client import AIError
 
     request, _ = load_hue_request()
 
     monkeypatch.setattr(
         itineraries,
         "generate_with_repair",
-        Mock(side_effect=GeminiError(
+        Mock(side_effect=AIError(
             "INVALID_PLAN",
             "Plan failed schema checks",
             422,

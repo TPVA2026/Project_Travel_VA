@@ -4,7 +4,8 @@ import Icon from './Icon.jsx'
 const TRIP_LINKS = [
   { to: '/', label: 'Plan a trip' },
   { to: '/results', label: 'Compare plans' },
-  { to: '/selected', label: 'Review your trip' },
+  { to: '/selected', label: 'Your itinerary' },
+  { to: '/my-trips', label: 'My Trips' },
 ]
 
 const NOTES = [
@@ -14,7 +15,7 @@ const NOTES = [
   },
   {
     icon: 'check',
-    text: 'Your trip stays in this browser. No account or sign-in is needed.',
+    text: 'Sign in to keep selected itineraries in My Trips across sessions.',
   },
   {
     icon: 'clock',

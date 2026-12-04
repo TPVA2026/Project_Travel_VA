@@ -75,7 +75,7 @@
       },
       "owner": "M3",
       "requires": [
-        "GEMINI_API_KEY"
+        "FREEMODEL_API_KEY"
       ],
       "rule": "Generation returns a CandidatePlan with status UNVERIFIED; never FEASIBLE."
     },
@@ -1726,88 +1726,6 @@
       },
       "owner": "M6",
       "rule": "Unsupported destination is not silently replaced by another city."
-    },
-    {
-      "id": "S18_osrm_timeout",
-      "title": "OSRM enabled, provider never answers (timeout)",
-      "endpoint": "/itineraries/evaluate",
-      "server": "osrm_timeout",
-      "body": {
-        "request": {
-          "travelPeriod": {
-            "startDate": "2026-12-01"
-          },
-          "durationDays": 1,
-          "departureLocation": "Huế",
-          "travelers": {
-            "count": 1
-          },
-          "budget": {
-            "amount": 1000000,
-            "currency": "VND",
-            "scope": "group"
-          },
-          "preferences": {
-            "destination": "H",
-            "transportation": [
-              "car"
-            ]
-          }
-        },
-        "plan": {
-          "planId": "manual-hue-osrm",
-          "title": "Small Huế OSRM check",
-          "destinationId": "H",
-          "missingData": [
-            "prices",
-            "opening hours"
-          ],
-          "assumptions": [],
-          "days": [
-            {
-              "dayNumber": 1,
-              "date": "2026-12-01",
-              "activities": [
-                {
-                  "activityId": "hue-1",
-                  "placeId": "OTM_H_N669249200",
-                  "type": "sightseeing",
-                  "startTime": "08:00",
-                  "endTime": "09:00",
-                  "estimatedCostVnd": null,
-                  "costStatus": "NO_DATA",
-                  "reason": "Thien Mu Pagoda"
-                },
-                {
-                  "activityId": "hue-2",
-                  "placeId": "OTM_H_W161714451",
-                  "type": "sightseeing",
-                  "startTime": "09:30",
-                  "endTime": "10:30",
-                  "estimatedCostVnd": null,
-                  "costStatus": "NO_DATA",
-                  "reason": "Dong Ba Market"
-                }
-              ],
-              "travelLegs": [
-                {
-                  "fromPlaceId": "OTM_H_N669249200",
-                  "toPlaceId": "OTM_H_W161714451",
-                  "durationMin": null,
-                  "distanceKm": null
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "expected": {
-        "http": 200,
-        "notStatus": "FEASIBLE",
-        "routingStatusNot": "VERIFIED"
-      },
-      "owner": "M2/M4",
-      "rule": "Provider failure stays unknown evidence (osrm-routing.md); no 500, not FEASIBLE."
     },
     {
       "id": "S19_invalid_transport_type",

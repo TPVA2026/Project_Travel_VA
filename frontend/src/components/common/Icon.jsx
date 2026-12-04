@@ -81,6 +81,11 @@ const PATHS = {
       <path d="M6 14h12v7H6z" />
     </>
   ),
+  trash: (
+    <>
+      <path d="M4 7h16M9 7V4h6v3M7 7l1 13h8l1-13M10 11v5M14 11v5" />
+    </>
+  ),
   copy: (
     <>
       <rect x="9" y="9" width="12" height="12" rx="2" />
@@ -133,6 +138,7 @@ const PATHS = {
       <path d="M20 4v7h-7" />
     </>
   ),
+  bookmark: <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />,
 }
 
 export default function Icon({ name, size = 18, className = '', strokeWidth = 1.8, ...rest }) {

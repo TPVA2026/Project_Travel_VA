@@ -1,0 +1,69 @@
+{
+  "commit": "d5e13d8",
+  "request": {
+    "travelPeriod": {
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01"
+    },
+    "durationDays": 1,
+    "departureLocation": "Ha Noi",
+    "travelers": {
+      "count": 2
+    },
+    "budget": {
+      "amount": 3000000,
+      "currency": "VND",
+      "scope": "group"
+    },
+    "preferences": {
+      "destination": "Huế",
+      "interests": [
+        {
+          "type": "culture",
+          "priority": 1
+        }
+      ],
+      "transportation": [
+        "bus"
+      ]
+    }
+  },
+  "checks": {
+    "frontend": 200,
+    "destinations": 200,
+    "inputValidation": 200
+  },
+  "httpStatus": 429,
+  "elapsedSeconds": 0.68,
+  "response": {
+    "error": "RATE_LIMIT",
+    "message": "FreeModel returned HTTP 429",
+    "details": null
+  },
+  "fixtureVerification": {
+    "source": "Existing acceptance fixture, not a live AI result",
+    "evaluateHttpStatus": 200,
+    "evaluationStatus": "UNVERIFIED",
+    "rankHttpStatus": 200,
+    "placeNamesResolved": 6,
+    "transportProjection": {
+      "category": "transport",
+      "name": "Hà Nội → Huế (bus)",
+      "amountVnd": 800000,
+      "perPersonVnd": 400000,
+      "travelers": 2,
+      "tripType": "oneWay",
+      "passengerType": "adult",
+      "serviceFeesIncluded": true,
+      "status": "ESTIMATED",
+      "sourceUrl": null,
+      "sourceStatus": "PENDING",
+      "referenceId": "TRANSPORT_H_01",
+      "selectionPolicy": "lowest_reference_fare",
+      "excludedCosts": [
+        "terminalTransfers"
+      ],
+      "note": "Giá cố định MVP, một chiều/người lớn, gồm phí dịch vụ; chưa bổ sung nguồn. Chọn giá tham khảo thấp nhất trong các phương tiện phù hợp. Không gồm chiều về và trung chuyển đến/rời sân bay, ga, bến xe."
+    }
+  }
+}

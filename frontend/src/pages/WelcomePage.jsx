@@ -96,7 +96,7 @@ export default function WelcomePage() {
         <div className="welcome-stage">
           <Link to="/" className="welcome-plan-card" onClick={handleStartPlanning}>
             <div className="welcome-plan-media">
-              <img src={previewImage} alt="Huế landscape" />
+              <img src={previewImage} alt="Huế landscape" decoding="async" />
               <span className="welcome-plan-badge">
                 <Icon name="check" size={13} />
                 Backend checked

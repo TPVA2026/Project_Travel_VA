@@ -2,7 +2,7 @@
   {
     "id": "OTM_VN_12_N6515867262",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "18(2)",
     "source": "OpenTripMap",
     "sourceId": "N6515867262",
@@ -13,12 +13,14 @@
     "longitude": 102.355712890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "18(2)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7786833733",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "16 (3)",
     "source": "OpenTripMap",
     "sourceId": "N7786833733",
@@ -29,12 +31,14 @@
     "longitude": 102.32133483886719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "16 (3)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7786833731",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "16 (1)",
     "source": "OpenTripMap",
     "sourceId": "N7786833731",
@@ -45,12 +49,14 @@
     "longitude": 102.3215560913086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "16 (1)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7786833732",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "16 (2)",
     "source": "OpenTripMap",
     "sourceId": "N7786833732",
@@ -61,12 +67,14 @@
     "longitude": 102.32205963134766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "16 (2)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N2124740174",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "20",
     "source": "OpenTripMap",
     "sourceId": "N2124740174",
@@ -77,12 +85,14 @@
     "longitude": 102.40357208251953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "20",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N4225195802",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "19",
     "source": "OpenTripMap",
     "sourceId": "N4225195802",
@@ -93,12 +103,14 @@
     "longitude": 102.40655517578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "19",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7787533910",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "28",
     "source": "OpenTripMap",
     "sourceId": "N7787533910",
@@ -109,12 +121,14 @@
     "longitude": 102.4813003540039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "28",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6508961292",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "29",
     "source": "OpenTripMap",
     "sourceId": "N6508961292",
@@ -125,12 +139,14 @@
     "longitude": 102.49690246582031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "29",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7786942885",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "22",
     "source": "OpenTripMap",
     "sourceId": "N7786942885",
@@ -141,12 +157,14 @@
     "longitude": 102.40777587890625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "22",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7786942886",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "23",
     "source": "OpenTripMap",
     "sourceId": "N7786942886",
@@ -157,12 +175,14 @@
     "longitude": 102.41710662841797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "23",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7786942887",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "24",
     "source": "OpenTripMap",
     "sourceId": "N7786942887",
@@ -173,12 +193,14 @@
     "longitude": 102.42083740234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "24",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N2124741111",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "25",
     "source": "OpenTripMap",
     "sourceId": "N2124741111",
@@ -189,13 +211,15 @@
     "longitude": 102.43658447265625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "25",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6513385826",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Hòn đá trắng",
+    "city": "Lai Chau",
+    "name": "Hon da trang",
     "source": "OpenTripMap",
     "sourceId": "N6513385826",
     "sourceUrl": "https://opentripmap.com/en/card/N6513385826",
@@ -205,12 +229,14 @@
     "longitude": 102.42633819580078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hon da trang",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N2124741287",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "26",
     "source": "OpenTripMap",
     "sourceId": "N2124741287",
@@ -221,12 +247,14 @@
     "longitude": 102.44174194335938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "26",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N2124741465",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "27",
     "source": "OpenTripMap",
     "sourceId": "N2124741465",
@@ -237,13 +265,15 @@
     "longitude": 102.45648956298828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "27",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6515153343",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Cò Cú",
+    "city": "Lai Chau",
+    "name": "Co Cu Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6515153343",
     "sourceUrl": "https://opentripmap.com/en/card/N6515153343",
@@ -253,13 +283,15 @@
     "longitude": 102.41282653808594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co Cu Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6515153346",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Khú Tú Thu Lũm",
+    "city": "Lai Chau",
+    "name": "Khu Tu Thu Lum Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6515153346",
     "sourceUrl": "https://opentripmap.com/en/card/N6515153346",
@@ -269,13 +301,15 @@
     "longitude": 102.45416259765625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khu Tu Thu Lum Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6515153347",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi La Phơ",
+    "city": "Lai Chau",
+    "name": "La Pho Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6515153347",
     "sourceUrl": "https://opentripmap.com/en/card/N6515153347",
@@ -285,13 +319,15 @@
     "longitude": 102.47785186767578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "La Pho Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6511330395",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "各马山",
+    "city": "Lai Chau",
+    "name": "Gema Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6511330395",
     "sourceUrl": "https://opentripmap.com/en/card/N6511330395",
@@ -301,12 +337,14 @@
     "longitude": 102.48020935058594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Gema Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6515867266",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "17(2)",
     "source": "OpenTripMap",
     "sourceId": "N6515867266",
@@ -317,12 +355,14 @@
     "longitude": 102.3209457397461,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "17(2)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6515867265",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "17(1)",
     "source": "OpenTripMap",
     "sourceId": "N6515867265",
@@ -333,12 +373,14 @@
     "longitude": 102.32186126708984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "17(1)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6515867264",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "17(3)",
     "source": "OpenTripMap",
     "sourceId": "N6515867264",
@@ -349,12 +391,14 @@
     "longitude": 102.32168579101562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "17(3)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6515867261",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "18(3)",
     "source": "OpenTripMap",
     "sourceId": "N6515867261",
@@ -365,12 +409,14 @@
     "longitude": 102.35542297363281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "18(3)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6515867263",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "18(1)",
     "source": "OpenTripMap",
     "sourceId": "N6515867263",
@@ -381,13 +427,15 @@
     "longitude": 102.35453033447266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "18(1)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W706980973",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Di chỉ Khảo cổ Bản Cáu",
+    "city": "Lai Chau",
+    "name": "Di chi Khao co Ban Cau",
     "source": "OpenTripMap",
     "sourceId": "W706980973",
     "sourceUrl": "https://opentripmap.com/en/card/W706980973",
@@ -397,12 +445,14 @@
     "longitude": 102.61180114746094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Di chi Khao co Ban Cau",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W706980974",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Phieng Khang Archaeological Site",
     "source": "OpenTripMap",
     "sourceId": "W706980974",
@@ -413,13 +463,15 @@
     "longitude": 102.61188507080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phieng Khang Archaeological Site",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N4234130207",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Ban Si Ngài",
+    "city": "Lai Chau",
+    "name": "Si Ngai Village Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4234130207",
     "sourceUrl": "https://opentripmap.com/en/card/N4234130207",
@@ -429,13 +481,15 @@
     "longitude": 102.51478576660156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Si Ngai Village Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7293551350",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Phu Lùm",
+    "city": "Lai Chau",
+    "name": "Phu Lum",
     "source": "OpenTripMap",
     "sourceId": "N7293551350",
     "sourceUrl": "https://opentripmap.com/en/card/N7293551350",
@@ -445,13 +499,15 @@
     "longitude": 102.62670135498047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Lum",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7832869523",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Rạng Hạ",
+    "city": "Lai Chau",
+    "name": "Rang Ha Mountain",
     "source": "OpenTripMap",
     "sourceId": "N7832869523",
     "sourceUrl": "https://opentripmap.com/en/card/N7832869523",
@@ -461,12 +517,14 @@
     "longitude": 102.68244171142578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rang Ha Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6655053893",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Pu Chi",
     "source": "OpenTripMap",
     "sourceId": "N6655053893",
@@ -477,13 +535,15 @@
     "longitude": 102.65706634521484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pu Chi",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6654506893",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Khao",
+    "city": "Lai Chau",
+    "name": "Khao Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6654506893",
     "sourceUrl": "https://opentripmap.com/en/card/N6654506893",
@@ -493,13 +553,15 @@
     "longitude": 102.72694396972656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khao Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6654440750",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Huổi Đúng",
+    "city": "Lai Chau",
+    "name": "Huoi Dung",
     "source": "OpenTripMap",
     "sourceId": "N6654440750",
     "sourceUrl": "https://opentripmap.com/en/card/N6654440750",
@@ -509,13 +571,15 @@
     "longitude": 102.74187469482422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huoi Dung",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6652719195",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Li Pô Ta",
+    "city": "Lai Chau",
+    "name": "Li Po Ta",
     "source": "OpenTripMap",
     "sourceId": "N6652719195",
     "sourceUrl": "https://opentripmap.com/en/card/N6652719195",
@@ -525,13 +589,15 @@
     "longitude": 102.77928924560547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Li Po Ta",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6652719197",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Huổi Phà",
+    "city": "Lai Chau",
+    "name": "Huoi Pha",
     "source": "OpenTripMap",
     "sourceId": "N6652719197",
     "sourceUrl": "https://opentripmap.com/en/card/N6652719197",
@@ -541,12 +607,14 @@
     "longitude": 102.89929962158203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Huoi Pha",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6654467044",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Phu Can Sang",
     "source": "OpenTripMap",
     "sourceId": "N6654467044",
@@ -557,13 +625,15 @@
     "longitude": 102.84498596191406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Can Sang",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6652719196",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Tạo Tang",
+    "city": "Lai Chau",
+    "name": "Tao Tang",
     "source": "OpenTripMap",
     "sourceId": "N6652719196",
     "sourceUrl": "https://opentripmap.com/en/card/N6652719196",
@@ -573,13 +643,15 @@
     "longitude": 102.9139175415039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tao Tang",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6654469392",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "A Mại",
+    "city": "Lai Chau",
+    "name": "A Mai",
     "source": "OpenTripMap",
     "sourceId": "N6654469392",
     "sourceUrl": "https://opentripmap.com/en/card/N6654469392",
@@ -589,12 +661,14 @@
     "longitude": 102.8882827758789,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "A Mai",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6533337485",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Phu Si Lung",
     "source": "OpenTripMap",
     "sourceId": "N6533337485",
@@ -605,12 +679,14 @@
     "longitude": 102.78767395019531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Si Lung",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6655051591",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Pu Ma",
     "source": "OpenTripMap",
     "sourceId": "N6655051591",
@@ -621,12 +697,14 @@
     "longitude": 102.64586639404297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pu Ma",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7787533911",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "30",
     "source": "OpenTripMap",
     "sourceId": "N7787533911",
@@ -637,13 +715,15 @@
     "longitude": 102.503662109375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "30",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6655050069",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Pu Tạng Thủm",
+    "city": "Lai Chau",
+    "name": "Pu Tang Thum",
     "source": "OpenTripMap",
     "sourceId": "N6655050069",
     "sourceUrl": "https://opentripmap.com/en/card/N6655050069",
@@ -653,12 +733,14 @@
     "longitude": 102.60863494873047,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pu Tang Thum",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6655050071",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Pu Ta Na",
     "source": "OpenTripMap",
     "sourceId": "N6655050071",
@@ -669,13 +751,15 @@
     "longitude": 102.5750961303711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pu Ta Na",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6515153345",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Là Si",
+    "city": "Lai Chau",
+    "name": "La Si Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6515153345",
     "sourceUrl": "https://opentripmap.com/en/card/N6515153345",
@@ -685,13 +769,15 @@
     "longitude": 102.53666687011719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "La Si Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6502046987",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Di tích Đèo Văn Long",
+    "city": "Lai Chau",
+    "name": "Deo Van Long Historic Site",
     "source": "OpenTripMap",
     "sourceId": "N6502046987",
     "sourceUrl": "https://opentripmap.com/en/card/N6502046987",
@@ -701,13 +787,15 @@
     "longitude": 103.16041564941406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Deo Van Long Historic Site",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N4170056090",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Y Tý",
+    "city": "Lai Chau",
+    "name": "Y Ty",
     "source": "OpenTripMap",
     "sourceId": "N4170056090",
     "sourceUrl": "https://opentripmap.com/en/card/N4170056090",
@@ -717,12 +805,14 @@
     "longitude": 103.1689224243164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Y Ty",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7284943085",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Beautiful View of Black River (Song Da)",
     "source": "OpenTripMap",
     "sourceId": "N7284943085",
@@ -733,12 +823,14 @@
     "longitude": 103.3974609375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beautiful View of Black River (Song Da)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7284943185",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Where Nam Ma Reservoir and the Black River (Song Da) Meet",
     "source": "OpenTripMap",
     "sourceId": "N7284943185",
@@ -749,13 +841,15 @@
     "longitude": 103.38751983642578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Where Nam Ma Reservoir and the Black River (Song Da) Meet",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W705986993",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Nghĩa trang Liệt sĩ tỉnh Lai Châu",
+    "city": "Lai Chau",
+    "name": "Tinh Lai Chau Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W705986993",
     "sourceUrl": "https://opentripmap.com/en/card/W705986993",
@@ -765,12 +859,14 @@
     "longitude": 103.43315124511719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh Lai Chau Martyrs' Cemetery",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7265258085",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Pusamcap Cave Park (Cong Vien Hang Dong Pusamcap)",
     "source": "OpenTripMap",
     "sourceId": "N7265258085",
@@ -781,12 +877,14 @@
     "longitude": 103.41062927246094,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pusamcap Cave Park (Cong Vien Hang Dong Pusamcap)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W705445514",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Temple to Le Loi",
     "source": "OpenTripMap",
     "sourceId": "W705445514",
@@ -797,13 +895,15 @@
     "longitude": 103.45738983154297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Temple to Le Loi",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6630705592",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Đại hồng chung",
+    "city": "Lai Chau",
+    "name": "Dai hong chung",
     "source": "OpenTripMap",
     "sourceId": "N6630705592",
     "sourceUrl": "https://opentripmap.com/en/card/N6630705592",
@@ -813,13 +913,15 @@
     "longitude": 103.46223449707031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dai hong chung",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7284942985",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Chua Linh Ung",
+    "city": "Lai Chau",
+    "name": "Linh Ung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7284942985",
     "sourceUrl": "https://opentripmap.com/en/card/N7284942985",
@@ -829,12 +931,14 @@
     "longitude": 103.46216583251953,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Ung Pagoda",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W705960777",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Linh Son Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W705960777",
@@ -845,12 +949,14 @@
     "longitude": 103.46576690673828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Son Pagoda",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6621347673",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "President Ho Chi Minh and people of Lai Chau",
     "source": "OpenTripMap",
     "sourceId": "N6621347673",
@@ -861,12 +967,14 @@
     "longitude": 103.47269439697266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "President Ho Chi Minh and people of Lai Chau",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W705675062",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Linh Ung Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W705675062",
@@ -877,12 +985,14 @@
     "longitude": 103.4625244140625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Linh Ung Pagoda",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W705445555",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Lai Chau Province Museum of Ethnic Groups",
     "source": "OpenTripMap",
     "sourceId": "W705445555",
@@ -893,13 +1003,15 @@
     "longitude": 103.47161865234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lai Chau Province Museum of Ethnic Groups",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6700415165",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Nùng Nàng",
+    "city": "Lai Chau",
+    "name": "Nung Nang Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6700415165",
     "sourceUrl": "https://opentripmap.com/en/card/N6700415165",
@@ -909,13 +1021,15 @@
     "longitude": 103.42805480957031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nung Nang Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N4747025455",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Ta Ya Cao",
+    "city": "Lai Chau",
+    "name": "Ta Ya Cao Mountain",
     "source": "OpenTripMap",
     "sourceId": "N4747025455",
     "sourceUrl": "https://opentripmap.com/en/card/N4747025455",
@@ -925,13 +1039,15 @@
     "longitude": 103.37089538574219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta Ya Cao Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6630705664",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Long Tỷ Phùng",
+    "city": "Lai Chau",
+    "name": "Long Ty Phung",
     "source": "OpenTripMap",
     "sourceId": "N6630705664",
     "sourceUrl": "https://opentripmap.com/en/card/N6630705664",
@@ -941,12 +1057,14 @@
     "longitude": 103.46353912353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Ty Phung",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N4378102398",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Water Fall",
     "source": "OpenTripMap",
     "sourceId": "N4378102398",
@@ -957,12 +1075,14 @@
     "longitude": 103.20030975341797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Water Fall",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_R8133037",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "People's Square",
     "source": "OpenTripMap",
     "sourceId": "R8133037",
@@ -973,12 +1093,14 @@
     "longitude": 103.474365234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "People's Square",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N4909020925",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Pusamcap cave",
     "source": "OpenTripMap",
     "sourceId": "N4909020925",
@@ -989,12 +1111,14 @@
     "longitude": 103.40998077392578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pusamcap cave",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7284942986",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Viewpoint of Lai Chau",
     "source": "OpenTripMap",
     "sourceId": "N7284942986",
@@ -1005,13 +1129,15 @@
     "longitude": 103.46223449707031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Viewpoint of Lai Chau",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N5147712825",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Cột mốc 66 (2)",
+    "city": "Lai Chau",
+    "name": "Cot moc 66 (2)",
     "source": "OpenTripMap",
     "sourceId": "N5147712825",
     "sourceUrl": "https://opentripmap.com/en/card/N5147712825",
@@ -1021,13 +1147,15 @@
     "longitude": 103.16565704345703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cot moc 66 (2)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W714979124",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Đền Nàng Han",
+    "city": "Lai Chau",
+    "name": "Nang Han Temple",
     "source": "OpenTripMap",
     "sourceId": "W714979124",
     "sourceUrl": "https://opentripmap.com/en/card/W714979124",
@@ -1037,13 +1165,15 @@
     "longitude": 103.36054229736328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nang Han Temple",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6720307382",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Hang Dơi",
+    "city": "Lai Chau",
+    "name": "Hang Doi Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6720307382",
     "sourceUrl": "https://opentripmap.com/en/card/N6720307382",
@@ -1053,13 +1183,15 @@
     "longitude": 103.3316650390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hang Doi Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6630908343",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Nà Ngào",
+    "city": "Lai Chau",
+    "name": "Na Ngao",
     "source": "OpenTripMap",
     "sourceId": "N6630908343",
     "sourceUrl": "https://opentripmap.com/en/card/N6630908343",
@@ -1069,13 +1201,15 @@
     "longitude": 103.32844543457031,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Na Ngao",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6735481349",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Mù Sang",
+    "city": "Lai Chau",
+    "name": "Mu Sang Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6735481349",
     "sourceUrl": "https://opentripmap.com/en/card/N6735481349",
@@ -1085,13 +1219,15 @@
     "longitude": 103.2657699584961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mu Sang Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6735476566",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Hồ Sao Chải",
+    "city": "Lai Chau",
+    "name": "Ho Sao Chai Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6735476566",
     "sourceUrl": "https://opentripmap.com/en/card/N6735476566",
@@ -1101,13 +1237,15 @@
     "longitude": 103.35382080078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho Sao Chai Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6735481625",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Núi Lý Chải",
+    "city": "Lai Chau",
+    "name": "Ly Chai Mountain",
     "source": "OpenTripMap",
     "sourceId": "N6735481625",
     "sourceUrl": "https://opentripmap.com/en/card/N6735481625",
@@ -1117,12 +1255,14 @@
     "longitude": 103.37117767333984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ly Chai Mountain",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N2027796451",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Fansipan",
     "source": "OpenTripMap",
     "sourceId": "N2027796451",
@@ -1133,12 +1273,14 @@
     "longitude": 103.7755126953125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fansipan",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7311764885",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Tea Plantations on Rolling Hills",
     "source": "OpenTripMap",
     "sourceId": "N7311764885",
@@ -1149,12 +1291,14 @@
     "longitude": 103.78460693359375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tea Plantations on Rolling Hills",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7292418687",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Ho So Flower Hmong Village",
     "source": "OpenTripMap",
     "sourceId": "N7292418687",
@@ -1165,12 +1309,14 @@
     "longitude": 103.63164520263672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ho So Flower Hmong Village",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7311764886",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Lao Chai Hmong Village",
     "source": "OpenTripMap",
     "sourceId": "N7311764886",
@@ -1181,12 +1327,14 @@
     "longitude": 103.57115936279297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lao Chai Hmong Village",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7311765085",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Khun Ha Village",
     "source": "OpenTripMap",
     "sourceId": "N7311765085",
@@ -1197,12 +1345,14 @@
     "longitude": 103.60625457763672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khun Ha Village",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6283933996",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Point of view over the tea fields",
     "source": "OpenTripMap",
     "sourceId": "N6283933996",
@@ -1213,12 +1363,14 @@
     "longitude": 103.69804382324219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Point of view over the tea fields",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7292418686",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Dong Tien Son Shrine",
     "source": "OpenTripMap",
     "sourceId": "N7292418686",
@@ -1229,12 +1381,14 @@
     "longitude": 103.65410614013672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Tien Son Shrine",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7273851085",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Trai Tim Waterfall (Thac Trai Tim)",
     "source": "OpenTripMap",
     "sourceId": "N7273851085",
@@ -1245,12 +1399,14 @@
     "longitude": 103.524169921875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trai Tim Waterfall (Thac Trai Tim)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7265253085",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Doi Chong Chong Lai Chau",
     "source": "OpenTripMap",
     "sourceId": "N7265253085",
@@ -1261,12 +1417,14 @@
     "longitude": 103.52185821533203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Doi Chong Chong Lai Chau",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7273851185",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Tinh Yeu Waterfall (Thac Tinh Yeu)",
     "source": "OpenTripMap",
     "sourceId": "N7273851185",
@@ -1277,13 +1435,15 @@
     "longitude": 103.52664184570312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh Yeu Waterfall (Thac Tinh Yeu)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6709995293",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Đài tưởng niệm Liệt sĩ",
+    "city": "Lai Chau",
+    "name": "Martyrs' Memorial",
     "source": "OpenTripMap",
     "sourceId": "N6709995293",
     "sourceUrl": "https://opentripmap.com/en/card/N6709995293",
@@ -1293,13 +1453,15 @@
     "longitude": 103.61862182617188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Martyrs' Memorial",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W718039405",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Vân Phong Pagoda",
+    "city": "Lai Chau",
+    "name": "Van Phong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W718039405",
     "sourceUrl": "https://opentripmap.com/en/card/W718039405",
@@ -1309,12 +1471,14 @@
     "longitude": 103.77603912353516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Phong Pagoda",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N5417774921",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Grand Buddha Statue",
     "source": "OpenTripMap",
     "sourceId": "N5417774921",
@@ -1325,12 +1489,14 @@
     "longitude": 103.775390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Grand Buddha Statue",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N5552264122",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Bridge",
     "source": "OpenTripMap",
     "sourceId": "N5552264122",
@@ -1341,12 +1507,14 @@
     "longitude": 103.66956329345703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bridge",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N4370771787",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Heaven's Gate",
     "source": "OpenTripMap",
     "sourceId": "N4370771787",
@@ -1357,12 +1525,14 @@
     "longitude": 103.76480865478516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Heaven's Gate",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N2440165326",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Tram Ton pass",
     "source": "OpenTripMap",
     "sourceId": "N2440165326",
@@ -1373,12 +1543,14 @@
     "longitude": 103.7607192993164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tram Ton pass",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W217532058",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Fansipan",
     "source": "OpenTripMap",
     "sourceId": "W217532058",
@@ -1389,12 +1561,14 @@
     "longitude": 103.7559814453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Fansipan",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6743366780",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Guan Yin Statue",
     "source": "OpenTripMap",
     "sourceId": "N6743366780",
@@ -1405,13 +1579,15 @@
     "longitude": 103.77730560302734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Guan Yin Statue",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_W705485503",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Nhà nguyện Duy Phong",
+    "city": "Lai Chau",
+    "name": "Duy Phong Chapel",
     "source": "OpenTripMap",
     "sourceId": "W705485503",
     "sourceUrl": "https://opentripmap.com/en/card/W705485503",
@@ -1421,13 +1597,15 @@
     "longitude": 103.5006103515625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duy Phong Chapel",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6718378795",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Phìn Hồ",
+    "city": "Lai Chau",
+    "name": "Phin Ho",
     "source": "OpenTripMap",
     "sourceId": "N6718378795",
     "sourceUrl": "https://opentripmap.com/en/card/N6718378795",
@@ -1437,12 +1615,14 @@
     "longitude": 103.55667114257812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phin Ho",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7265256785",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Trai Tim Waterfall (Thac Trai Tim)",
     "source": "OpenTripMap",
     "sourceId": "N7265256785",
@@ -1453,13 +1633,15 @@
     "longitude": 103.52366638183594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Trai Tim Waterfall (Thac Trai Tim)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N6712202605",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
-    "name": "Tác Tình Waterfall",
+    "city": "Lai Chau",
+    "name": "Tac Tinh Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6712202605",
     "sourceUrl": "https://opentripmap.com/en/card/N6712202605",
@@ -1469,12 +1651,14 @@
     "longitude": 103.61345672607422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tac Tinh Waterfall",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N2440165325",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Love Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N2440165325",
@@ -1485,12 +1669,14 @@
     "longitude": 103.77243041992188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Love Waterfall",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7292418685",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Dong Cave (Hang Dong)",
     "source": "OpenTripMap",
     "sourceId": "N7292418685",
@@ -1501,12 +1687,14 @@
     "longitude": 103.65458679199219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Cave (Hang Dong)",
+    "cityEn": "Lai Chau"
   },
   {
     "id": "OTM_VN_12_N7265262885",
     "destinationId": "VN_12",
-    "city": "Lai Châu",
+    "city": "Lai Chau",
     "name": "Ta Lien Mountain (Pu Ta Lien)",
     "source": "OpenTripMap",
     "sourceId": "N7265262885",
@@ -1517,6 +1705,8 @@
     "longitude": 103.5403823852539,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ta Lien Mountain (Pu Ta Lien)",
+    "cityEn": "Lai Chau"
   }
 ]

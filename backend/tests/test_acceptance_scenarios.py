@@ -17,8 +17,7 @@ from scripts.run_acceptance_scenarios import judge, load_scenarios
 client = TestClient(app)
 
 LIVE_ONLY = {
-    "S02_valid_3day_generate": "needs GEMINI_API_KEY and network; run scripts/run_acceptance_scenarios.py",
-    "S18_osrm_timeout": "needs a separately configured OSRM server profile; see docs/evidence/tpva-54",
+    "S02_valid_3day_generate": "needs FREEMODEL_API_KEY and network; run scripts/run_acceptance_scenarios.py",
 }
 KNOWN_GAPS = {
     "S12_duplicate_stop": "M4/M3: no rule flags a repeated stop (A -> A leg is accepted by grounding and evaluation)",
@@ -31,8 +30,7 @@ KNOWN_GAPS = {
 def test_acceptance_scenario(scenario, monkeypatch):
     if scenario["id"] in LIVE_ONLY:
         pytest.skip(LIVE_ONLY[scenario["id"]])
-    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
-    monkeypatch.setenv("OSRM_ROUTING_ENABLED", "false")
+    monkeypatch.delenv("FREEMODEL_API_KEY", raising=False)
     if "raw" in scenario:
         resp = client.post(scenario["endpoint"], content=scenario["raw"], headers={"Content-Type": "application/json"})
     else:
@@ -67,7 +65,6 @@ def test_unverified_seed_route_with_numeric_values_is_rejected(monkeypatch):
     leg = body["plan"]["days"][0]["travelLegs"][0]
     assert leg["durationMin"] is None and leg["distanceKm"] is None
     leg.update(durationMin=7, distanceKm=2.1)
-    monkeypatch.setenv("OSRM_ROUTING_ENABLED", "false")
 
     response = client.post("/itineraries/evaluate", json=body)
 

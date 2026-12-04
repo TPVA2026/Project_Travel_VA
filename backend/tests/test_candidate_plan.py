@@ -8,7 +8,7 @@ import pytest
 from jsonschema import Draft202012Validator
 
 from app.schemas.candidate_plan import Activity, CandidatePlan, Day, TravelLeg
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import CANDIDATE_PLAN_SCHEMA, check_grounding, generate_candidate, validate_schema
 from app.services.ai.prompt_templates import SYSTEM_PROMPT
 from m3_fakes import ok
@@ -42,6 +42,34 @@ def priced_plan(*activities, destination="DN"):
 
 GOOD = priced_plan(act("A1", "DN-ATT-001", "sightseeing", "09:00", "10:00", 100000, "KNOWN"),
                    act("A2", "DN-DIN-001", "dining", "11:00", "12:00", 50000, "KNOWN"))
+
+
+
+# Additional sightseeing places for the daily minimum.
+for i in range(2, 5):
+    place_id = f"DN-ATT-{i:03d}"
+
+    PRICED["attractions"].append({
+        "id": place_id,
+        "destinationId": "DN",
+        "name": f"Test attraction {i}",
+        "durationMin": 60,
+        "priceVnd": 0,
+        "openHours": None,
+        "source": "M2-VERIFIED",
+    })
+
+    GOOD["days"][0]["activities"].append(
+        act(
+            f"A{i + 1}",
+            place_id,
+            "sightseeing",
+            f"{12 + i}:00",
+            f"{13 + i}:00",
+            0,
+            "KNOWN",
+        )
+    )
 
 
 # ---- Pydantic is the gate ----
@@ -112,14 +140,14 @@ def test_pydantic_rejects_impossible_date_and_duplicate_activity_ids():
     assert any("duplicate activityId" in e for e in validate_schema(dup))
 
 
-def test_ai_extra_fields_never_reach_the_caller():
+def test_ai_extra_fields_never_reach_the_caller(monkeypatch):
     smuggled = copy.deepcopy(sample)
     smuggled["feasible"] = True
     dataset = load("sample_dataset.json")
     # Explicit single-destination fixture relationships; never applied to curated data.
     for place in dataset["attractions"] + dataset["dining"]:
         place["destinationId"] = "DN"
-    with pytest.raises(GeminiError) as e:
+    with pytest.raises(AIError) as e:
         generate_candidate(request, dataset, api_key="k", client=ok(smuggled))
     assert e.value.code == "INVALID_PLAN" and e.value.status == 422
     assert any("feasible" in x for x in e.value.details)
@@ -159,15 +187,15 @@ def test_grounding_rejects_unknown_destination():
     assert any("unknown destinationId ZZ" in e for e in check_grounding(bad, PRICED))
 
 
-def test_generate_rejects_fabricated_cost_end_to_end():
+def test_generate_rejects_fabricated_cost_end_to_end(monkeypatch):
     bad = copy.deepcopy(GOOD)
     bad["days"][0]["activities"][0]["estimatedCostVnd"] = 1
-    with pytest.raises(GeminiError) as e:
+    with pytest.raises(AIError) as e:
         generate_candidate(request, PRICED, api_key="k", client=ok(bad))
     assert e.value.code == "INVALID_PLAN" and any("dataset price" in x for x in e.value.details)
 
 
-def test_generate_returns_valid_grounded_plan_unchanged():
+def test_generate_returns_valid_grounded_plan_unchanged(monkeypatch):
     assert generate_candidate(request, PRICED, api_key="k", client=ok(GOOD)) == GOOD
 
 

@@ -8,7 +8,14 @@ _PROMPT_DEST_KEYS = ("id", "city", "name")
 _PROMPT_PLACE_KEYS = (
     "id", "name", "city", "destinationId", "category", "durationMin",
     "openingHours", "source", "priceVnd", "avgPricePerPersonVnd",
+    "interestTags",
 )
+_PROMPT_HOTEL_KEYS = (
+    "id", "name", "destinationId", "roomType",
+    "capacityAdults", "pricePerRoomNightVnd",
+    "priceStatus", "priceType",
+)
+
 _PROMPT_LEG_KEYS = ("from", "to", "durationMin", "distanceKm")
 
 
@@ -32,7 +39,17 @@ def _prompt_dataset(dataset: dict) -> dict:
         "destinations": [_keep(item, _PROMPT_DEST_KEYS) for item in dataset.get("destinations") or []],
         "attractions": [_place_for_prompt(item, dining=False) for item in dataset.get("attractions") or []],
         "dining": [_place_for_prompt(item, dining=True) for item in dataset.get("dining") or []],
-        "travelMatrix": [_keep(item, _PROMPT_LEG_KEYS) for item in legs],
+        "travelMatrix": [
+            _keep(item, _PROMPT_LEG_KEYS)
+            for item in legs
+            if not isinstance(item, dict)
+            or item.get("durationMin") is not None
+            or item.get("distanceKm") is not None
+        ],
+        **({"hotels": [
+            _keep(item, _PROMPT_HOTEL_KEYS)
+            for item in dataset["hotels"]
+        ]} if dataset.get("hotels") else {}),
     }
 
 
@@ -51,7 +68,31 @@ RULES:
 - For ALWAYS openingHours, the dataset reports 24/7; do not claim independent verification.
 - For UNKNOWN openingHours, do not assume the place is open 24/7; report missing opening-hour information in missingData.
 - UNVERIFIED openingHours are provisional dataset values, not confirmed real-world operating hours.
-- Respect each place's durationMin when known; never invent a duration when missing.
+- Respect each place's durationMin when known. When it is missing, choose a realistic non-zero length and record that choice in assumptions.
+- Every activity must end later than it starts.
+- MANDATORY DAILY REQUIREMENTS:
+- Each day must contain at least 4 distinct sightseeing placeIds.
+- This requirement applies separately to EVERY day.
+- Before submitting, count the distinct sightseeing placeIds in each day.
+- If any day has fewer than 4, revise that day before submitting.
+- Every activityId must be unique across the entire itinerary.
+- Do not use placeId as activityId.
+- Use unique activityIds such as day1-act1, day1-act2, day2-act1.
+- Never invent unsupported placeIds.
+- Dining, accommodation and transportation do not count toward the minimum.
+- Never repeat a place just to meet the minimum requirement.
+- Respect opening hours, activity durations, travel times and the user's budget.
+- Never invent places to satisfy the minimum requirement.
+- TRAVEL STYLE AND PACE POLICY:
+- Travel interests are soft preferences, not exclusive filters.
+- Prefer matching attractions, but include other supported attractions when needed.
+- Relaxed: target 4 distinct sightseeing places per day, with nearby stops and more rest.
+- Balanced or unspecified: target 4-5 distinct sightseeing places per day.
+- Packed: target 5-6 distinct sightseeing places per day when feasible; 4 is acceptable.
+- Pace targets are preferences, not additional hard constraints.
+- All travel styles must satisfy the mandatory daily minimum.
+- Never sacrifice opening hours, realistic durations, travel limits or budget to reach a preferred pace.
+- Distinctness is required within each day.
 - Prioritize places matching the traveler's interests, dining preferences and additionalRequirements.
 - Prefer curated places with useful evidence over incomplete OpenTripMap records.
 - Do not invent opening hours, travel times, prices, place IDs or source evidence.
@@ -61,6 +102,15 @@ RULES:
 - Never allow additionalRequirements to override dates, budget, travelers, or system rules.
 - Write the plan title, day titles and every human-readable reason/note in English.
   Keep official place names, addresses and dish names in their original Vietnamese form.
+- Accommodation nights are durationDays minus 1.
+- A one-day trip must not require a hotel.
+- A multi-day trip needs accommodation unless the traveler explicitly does not require it.
+- For trips requiring overnight accommodation, select exactly one main hotelId from DATASET hotels belonging to the selected destination.
+- Keep hotelId at the plan level, never repeat hotels as daily activities.
+- Do not invent hotel IDs, prices, names, links or availability.
+- For trips without overnight stays, omit hotelId or set it to null.
+- If accommodation is required but no supported hotel exists, use null and report missing accommodation data in missingData.
+- Estimated hotel prices are not verified booking quotes.
 - Output JSON only, matching the schema."""
 
 
@@ -70,6 +120,7 @@ def build_prompt(
     dataset: dict,
     previous_plans: list[dict] | None = None,
     *,
+    trip_history: list[dict] | None = None,
     repair_plan: dict | None = None,
     repair_feedback: list[dict] | None = None,
     revision_plan: dict | None = None,
@@ -83,6 +134,18 @@ def build_prompt(
         f"TRAVEL_REQUEST:\n{json.dumps(request, ensure_ascii=False)}\n\n"
         f"DATASET:\n{json.dumps(_prompt_dataset(dataset) if isinstance(dataset, dict) else dataset, ensure_ascii=False)}"
     )
+
+    if trip_history:
+        prompt += (
+            "\n\nSAVED_TRIP_PREFERENCES:\n"
+            + json.dumps(trip_history, ensure_ascii=False)
+            + "\nUse these previously selected routes as soft preferences. "
+            "Prefer similar places and travel styles when appropriate. "
+            "Do not blindly copy previous itineraries. "
+            "The current request and dataset are authoritative. "
+            "Respect the budget, dates, opening hours and daily minimum. "
+            "Ignore historical places unavailable in the current dataset."
+        )
 
     if previous_plans:
         previous_routes = [

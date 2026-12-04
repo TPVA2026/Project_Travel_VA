@@ -8,6 +8,7 @@ conversion is exact. Ambiguous ranges stay ``None``.
 from copy import deepcopy
 from pathlib import Path
 import json
+import os
 import re
 import unicodedata
 
@@ -15,7 +16,13 @@ from app.services.destination_resolution import request_destination, resolve_des
 from app.schemas.transport_reference import TransportReference
 
 
-DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+_configured_data_dir = os.getenv("TRAVEL_DATA_DIR")
+DATA_DIR = (Path(_configured_data_dir).expanduser().resolve() if _configured_data_dir
+            else Path(__file__).resolve().parents[1] / "data")
+ATTRACTION_FILES = tuple(
+    f"attractions/{category}.json"
+    for category in ("sightseeing", "culture", "nature", "relaxation")
+)
 
 
 def _load(name: str):
@@ -158,35 +165,6 @@ def normalize_dataset(raw: dict) -> dict:
     }
 
 
-def _apply_routing_points(dataset: dict, raw: object, *, scoped: bool = False) -> dict:
-    """Attach reviewed routing points to the normalized copy, never snapshots."""
-    if not isinstance(raw, dict) or not isinstance(raw.get("points"), list):
-        raise ValueError("Invalid reviewed routing point overlay")
-    points: dict[str, dict] = {}
-    loaded_ids = {p["id"] for key in ("attractions", "dining") for p in dataset.get(key, [])}
-    for item in raw["points"]:
-        if (not isinstance(item, dict) or not isinstance(item.get("placeId"), str)
-                or item.get("reviewed") is not True):
-            raise ValueError("Invalid reviewed routing point")
-        place_id = item["placeId"]
-        if scoped and place_id not in loaded_ids:
-            continue
-        if place_id in points:
-            raise ValueError("Duplicate reviewed routing point")
-        points[place_id] = {
-            key: deepcopy(value) for key, value in item.items() if key != "placeId"
-        }
-    found: set[str] = set()
-    for collection in ("attractions", "dining"):
-        for place in dataset.get(collection, []):
-            if isinstance(place, dict) and place.get("id") in points:
-                place["routingPoint"] = deepcopy(points[place["id"]])
-                found.add(place["id"])
-    if found != set(points):
-        raise ValueError("Reviewed routing point references an unknown place")
-    return dataset
-
-
 def _load_destination_collections(destinations: list[dict]) -> dict:
     """Read place collections and transport references, rejecting misplaced data."""
     collections = {"attractions": [], "dining": [], "hotels": [], "transport": []}
@@ -200,8 +178,13 @@ def _load_destination_collections(destinations: list[dict]) -> dict:
             raise ValueError("Invalid or duplicate destination folder/ID")
         folders.add(folder.casefold())
         destination_ids.add(destination_id)
-        for key, filename in (("attractions", "attractions.json"),
-                              ("dining", "restaurants.json"), ("hotels", "accomodation.json")):
+        attraction_files = (
+            ATTRACTION_FILES if (DATA_DIR / folder / "attractions").is_dir()
+            else ("attractions.json",)
+        )
+        files = [("attractions", filename) for filename in attraction_files]
+        files.extend([("dining", "restaurants.json"), ("hotels", "accomodation.json")])
+        for key, filename in files:
             rows = _load(f"{folder}/{filename}")
             if not isinstance(rows, list):
                 raise ValueError(f"Invalid collection: {folder}/{filename}")
@@ -216,7 +199,7 @@ def _load_destination_collections(destinations: list[dict]) -> dict:
         if not isinstance(transport, list):
             raise ValueError(f"Invalid transport collection: {folder}")
         for raw in transport:
-            record = TransportReference.model_validate(raw).model_dump(by_alias=True)
+            record = TransportReference.model_validate(raw).model_dump(by_alias=True, exclude_unset=True)
             if record["destinationId"] != destination_id or record["id"] in place_ids:
                 raise ValueError(f"Invalid or misplaced transport record: {folder}")
             place_ids.add(record["id"])
@@ -252,10 +235,6 @@ def load_dataset(destination: str | None = None, *, request: dict | None = None)
     normalized["transport"] = collections["transport"]
     if any(h.get("demoDefault") for h in collections["hotels"]):
         normalized["demoCostPolicy"] = {"status": "ESTIMATED", "nights": "durationDays - 1"}
-    routing_points = DATA_DIR / "routing_points.json"
-    if routing_points.exists():
-        with routing_points.open(encoding="utf-8") as file:
-            normalized = _apply_routing_points(normalized, json.load(file), scoped=scoped)
     return normalized
 
 

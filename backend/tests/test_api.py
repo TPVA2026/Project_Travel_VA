@@ -43,7 +43,7 @@ def test_validate_request_rejects_destination_outside_dataset():
     assert response.status_code == 422
     detail = response.json()["detail"]
     assert detail["errors"][0]["loc"] == ["preferences", "destination"]
-    assert "Khánh Hoà" in detail["messages"][0]
+    assert "Khanh Hoa" in detail["messages"][0]
 
 def test_invalid_duration():
     response = client.post(

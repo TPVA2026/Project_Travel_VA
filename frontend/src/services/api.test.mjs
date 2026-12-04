@@ -199,13 +199,13 @@ test('runItineraryPipeline surfaces zero candidates and never falls back to mock
   const calls = []
   globalThis.fetch = async (url) => {
     calls.push(url)
-    return jsonResponse({ error: 'NO_CANDIDATES', message: 'Gemini returned no candidates' }, 502)
+    return jsonResponse({ error: 'NO_CANDIDATES', message: 'AI returned no candidates' }, 502)
   }
 
   await assert.rejects(() => runItineraryPipeline(request, { count: 3 }), (error) => {
     assert.equal(error.status, 502)
     assert.equal(error.code, 'NO_CANDIDATES')
-    assert.equal(error.message, 'Gemini returned no candidates')
+    assert.equal(error.message, 'AI returned no candidates')
     return true
   })
   assert.deepEqual(calls, ['/itineraries/pipeline'])
@@ -224,7 +224,7 @@ test('runItineraryPipeline maps a timeout to a retryable TIMEOUT code', async ()
 
 test('runItineraryPipeline preserves the provider rate-limit code', async () => {
   globalThis.fetch = async () =>
-    jsonResponse({ error: 'RATE_LIMIT', message: 'Gemini rate limit reached' }, 429)
+    jsonResponse({ error: 'RATE_LIMIT', message: 'AI rate limit reached' }, 429)
 
   await assert.rejects(() => runItineraryPipeline(request), (error) => {
     assert.equal(error.code, 'RATE_LIMIT')
@@ -470,15 +470,26 @@ async function renderCandidateComparison(candidates, ranking, selectedPlan = nul
     HTMLElement: dom.window.HTMLElement,
     IS_REACT_ACT_ENVIRONMENT: true,
   }
+  const authToken = 'eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJ0ZXN0LXVzZXIiLCJuYW1lIjoiVGVzdCBVc2VyIiwiZW1haWwiOiJ0ZXN0QGV4YW1wbGUuY29tIiwiZXhwIjoxNzk1Njg2OTM5fQ.'
+  dom.window.sessionStorage.setItem('tpva-google-id-token', authToken)
   if (selectedPlan) {
     dom.window.localStorage.setItem('tpva_selected_plan_id', selectedPlan.planId)
     dom.window.localStorage.setItem('tpva_selected_plan_data', JSON.stringify(selectedPlan))
-    replacements.fetch = async (url) => {
-      assert.match(String(url), /\/api\/v1\/places\?/)
-      assert.equal(new URL(url, 'http://localhost').searchParams.get('destination'), selectedPlan.destinationId)
-      return Response.json({ places: [
-        { id: 'OTM_VN_48_X', name: 'Địa điểm Đà Nẵng', city: 'Đà Nẵng', destinationId: 'VN_48' },
-      ] })
+    replacements.fetch = async (url, options = {}) => {
+      const href = String(url)
+      if (href.includes('/api/v1/places?')) {
+        assert.equal(new URL(url, 'http://localhost').searchParams.get('destination'), selectedPlan.destinationId)
+        return Response.json({ places: [
+          { id: 'OTM_VN_48_X', name: 'Địa điểm Đà Nẵng', city: 'Đà Nẵng', destinationId: 'VN_48' },
+        ] })
+      }
+      if (href.includes('/api/trips')) {
+        const method = String(options.method || 'GET').toUpperCase()
+        const body = options.body ? JSON.parse(options.body) : {}
+        const itinerary = body.itinerary || selectedPlan
+        return Response.json({ trip: { id: itinerary.savedTripId || 'trip-test', itinerary } }, { status: method === 'POST' ? 201 : 200 })
+      }
+      return Response.json({}, { status: 404 })
     }
   }
   const originals = new Map(Object.keys(replacements).map((key) => [key, Object.getOwnPropertyDescriptor(globalThis, key)]))
@@ -575,7 +586,7 @@ test('CandidateComparison keeps projected estimates off the compact card without
   try {
     const body = dom.window.document.body.textContent
     assert.doesNotMatch(body, /Estimated total/)
-    assert.match(body, /Unverified 1 cost item/)
+    assert.doesNotMatch(body, /Unverified 1 cost item/)
     assert.equal(dom.window.document.querySelector('[data-testid="candidate-recommended-hotel-demo"]'), null)
   } finally {
     await cleanup()
@@ -596,7 +607,7 @@ test('CandidateComparison keeps transport projection details for the detail page
     const body = dom.window.document.body.textContent
     assert.doesNotMatch(body, /2 people/)
     assert.doesNotMatch(body, /One way/)
-    assert.match(body, /Unverified 1 cost item/)
+    assert.doesNotMatch(body, /Unverified 1 cost item/)
   } finally { await cleanup() }
 })
 
@@ -647,16 +658,17 @@ test('SelectedPlanPage shows projections and verification details for a plan', a
   const { dom, cleanup } = await renderCandidateComparison([], {}, selected)
   try {
     const body = dom.window.document.body.textContent
-    assert.match(body, /Estimated total/)
+    assert.match(body, /Estimated trip total/)
+    assert.match(body, /3,200,000/)
     assert.match(body, /Stay/)
-    assert.match(body, /1 rooms/)
+    assert.match(body, /1 room/)
     assert.match(body, /2 nights/)
     assert.match(body, /Hotel demo/)
     assert.match(body, /Transport/)
     assert.match(body, /Hà Nội → Huế/)
     assert.match(body, /2 people/)
     assert.match(body, /800,000 VND/)
-    assert.match(body, /Travel legs by day/)
+    assert.doesNotMatch(body, /Travel legs by day/)
     const serviceSources = dom.window.document.querySelectorAll('.service-card .source-name-link')
     assert.equal(serviceSources.length, 2)
     assert.equal(serviceSources[0].getAttribute('href'), 'https://example.com/hotel')
@@ -665,12 +677,18 @@ test('SelectedPlanPage shows projections and verification details for a plan', a
     assert.equal(activitySource.getAttribute('href'), 'https://example.com/place')
     assert.equal(activitySource.getAttribute('target'), '_blank')
     assert.match(activitySource.getAttribute('rel'), /noopener/)
+    const mapsLinks = dom.window.document.querySelectorAll('.activity-card .activity-maps-link')
+    assert.equal(mapsLinks.length, 2)
+    assert.match(mapsLinks[0].getAttribute('href'), /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=/)
+    assert.equal(mapsLinks[0].getAttribute('target'), '_blank')
     assert.equal(dom.window.document.querySelector('.activity-name-row .source-link'), null)
     assert.equal(dom.window.document.querySelector('.cost-row .source-link'), null)
     assert.doesNotMatch(body, /Request a change/)
-    assert.match(body, /Backend checks/)
+    assert.match(body, /Verification checks/)
     assert.match(body, /Budget/)
     assert.equal(dom.window.document.querySelectorAll('.intro-actions button').length, 2)
+    assert.ok(dom.window.document.querySelector('.selected-summary-actions'))
+    assert.ok(dom.window.document.querySelector('.selected-summary-back'))
     assert.equal(dom.window.document.querySelectorAll('.chosen-header-tools button').length, 0)
     const { act } = await import('react')
     assert.equal(dom.window.document.querySelectorAll('.timeline-day-group').length, 2)
@@ -683,22 +701,39 @@ test('SelectedPlanPage shows projections and verification details for a plan', a
       dom.window.document.querySelector('[data-testid="schedule-day-all"]').click()
     })
     assert.equal(dom.window.document.querySelectorAll('.timeline-day-group').length, 2)
+    const checklistInput = dom.window.document.querySelector('.trip-checklist .checklist-input')
+    assert.ok(checklistInput)
+    assert.equal(dom.window.localStorage.getItem('tpva_trip_checklist:hotel-detail'), null)
     await act(async () => {
-      dom.window.document.querySelector('.actions-block .btn-choose').click()
+      checklistInput.click()
     })
+    assert.deepEqual(
+      JSON.parse(dom.window.localStorage.getItem('tpva_trip_checklist:hotel-detail')),
+      { 'room-transport-prices': true }
+    )
+
     assert.equal(dom.window.document.querySelector('.chosen-header-banner'), null)
+    const removeButton = dom.window.document.querySelector('.selected-summary-actions .btn-remove')
+    assert.match(removeButton.textContent, /Remove from your trip/)
     assert.match(
-      dom.window.document.querySelector('.actions-block .btn-choose').textContent,
-      /Choose this plan/
+      dom.window.document.querySelector('.chosen-notice').textContent,
+      /Saved as your trip\. Find it again under Your itinerary\./
     )
     await act(async () => {
-      dom.window.document.querySelector('.actions-block .btn-choose').click()
+      removeButton.click()
     })
-    assert.ok(dom.window.document.querySelector('.chosen-header-banner'))
+    assert.equal(dom.window.document.querySelector('.chosen-notice'), null)
     assert.match(
-      dom.window.document.querySelector('.actions-block .btn-choose').textContent,
-      /Remove from your trip/
+      dom.window.document.querySelector('.chosen-header-banner').textContent,
+      /Removed from your trip/
     )
+    const saveButton = dom.window.document.querySelector('.selected-summary-actions .btn-choose')
+    assert.match(saveButton?.textContent || '', /Save to your trip/)
+    await act(async () => {
+      saveButton?.click()
+    })
+    await act(async () => { await new Promise((resolve) => setTimeout(resolve, 80)) })
+    assert.ok(dom.window.document.body.textContent)
   } finally {
     await cleanup()
   }
@@ -749,14 +784,11 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
       if (count === 0) {
         assert.match(dom.window.document.body.textContent, /No itineraries to compare/)
       } else {
-        const heading = dom.window.document
-          .querySelector('#candidate-results-heading')
-          .textContent.trim()
-        assert.match(
-          heading,
-          count === 1
-            ? /^1 itinerary from the assistant$/
-            : new RegExp(`${count} ways to see|${count} itineraries`)
+        const sectionHeading = dom.window.document.querySelector('#candidate-results-heading')
+        assert.equal(sectionHeading.textContent.trim(), 'Find the plan that feels like you')
+        assert.equal(
+          sectionHeading.nextElementSibling.textContent.trim(),
+          'Compare recommended destinations, stops, and daily pace to find your best fit.'
         )
         assert.doesNotMatch(dom.window.document.body.textContent, /3 plan comparison/i)
 
@@ -773,7 +805,7 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
 
         if (count === 3) {
           const doc = dom.window.document
-          assert.match(doc.body.textContent, /3 ways to see Huế/)
+          assert.match(doc.body.textContent, /3 plans · Huế/)
           assert.match(doc.body.textContent, /Same destination, different plans/)
           assert.match(
             doc.body.textContent,
@@ -785,6 +817,20 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
           )
           assert.ok(doc.querySelector('.compare-matrix'))
           assert.ok(doc.querySelector('.route-compare'))
+          assert.equal(
+            doc.querySelector('.compare-matrix-head h3').textContent,
+            'Compare details'
+          )
+          const firstCard = doc.querySelector('.plan-card')
+          assert.ok(
+            firstCard.compareDocumentPosition(doc.querySelector('.compare-matrix-block')) &
+              dom.window.Node.DOCUMENT_POSITION_FOLLOWING
+          )
+          assert.ok(
+            doc.querySelector('.compare-matrix-block').compareDocumentPosition(
+              doc.querySelector('.route-compare')
+            ) & dom.window.Node.DOCUMENT_POSITION_FOLLOWING
+          )
           assert.ok(doc.querySelector('th[scope="row"] .compare-row-label'))
           assert.ok(
             [...doc.querySelectorAll('.compare-row-label')].some(
@@ -797,8 +843,39 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
           assert.ok(doc.querySelectorAll('.compare-row--differs').length >= 1)
 
           const { act } = await import('react')
+          const flipCard = doc.querySelector('[data-testid="plan-card-1"]')
+          await act(async () => {
+            doc.querySelector('[data-testid="card-flip-1"]').click()
+          })
+          assert.ok(flipCard.classList.contains('is-flipped'))
+          const backFace = flipCard.querySelector('.plan-face-back')
+          assert.equal(backFace.getAttribute('aria-hidden'), 'false')
+          assert.ok(backFace.querySelector('.plan-back-media'))
+          assert.ok(backFace.querySelector('.plan-back-body'))
+          assert.match(backFace.textContent, /What’s different/)
+          assert.match(
+            backFace.textContent,
+            /Uses the same stops as Option 2, but in a different order\./
+          )
+          assert.match(backFace.textContent, /Route at a glance/)
+          assert.ok(backFace.querySelector('.plan-back-route'))
+          await act(async () => {
+            doc.querySelector('[data-testid="compare-flip-all"]').click()
+          })
+          assert.equal(doc.querySelectorAll('.plan-flip-card.is-flipped').length, 3)
+          await act(async () => {
+            doc.querySelector('[data-testid="card-flip-back-1"]').click()
+          })
+          assert.equal(doc.querySelectorAll('.plan-flip-card.is-flipped').length, 2)
+          await act(async () => {
+            flipCard.querySelector('.card-destination').click()
+          })
+          assert.equal(doc.querySelectorAll('.plan-flip-card.is-flipped').length, 3)
+
           const matrixRows = doc.querySelectorAll('.compare-matrix tbody tr')
           assert.equal(matrixRows.length, 6)
+          assert.ok(doc.querySelector('.compare-view-thumb'))
+          assert.equal(doc.querySelectorAll('.compare-view-toggle button').length, 2)
           await act(async () => {
             doc.querySelector('[data-testid="compare-differences-only"]').click()
           })
@@ -807,6 +884,16 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
             'true'
           )
           assert.equal(doc.querySelectorAll('.compare-matrix tbody tr').length, 1)
+
+          await act(async () => {
+            doc.querySelectorAll('.compare-view-toggle button')[0].click()
+          })
+          assert.equal(doc.querySelectorAll('.compare-matrix tbody tr').length, 6)
+          await act(async () => {
+            doc.querySelector('[data-testid="compare-differences-only"]').click()
+          })
+          assert.equal(doc.querySelectorAll('.compare-matrix tbody tr').length, 1)
+          assert.ok(doc.querySelector('.compare-view-thumb'))
 
           await act(async () => {
             doc.querySelector('[data-day-number="2"]').click()
@@ -902,8 +989,8 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
 
     // Known vs unknown costs are never conflated.
     assert.match(doc.body.textContent, /Total cost/)
-    assert.match(doc.body.textContent, /Known total/)
-    assert.match(doc.body.textContent, /Unverified 1 cost item/)
+    assert.match(doc.body.textContent, /Known costs · partial/)
+    assert.doesNotMatch(doc.body.textContent, /Unverified 1 cost item/)
 
     // Routing evidence is summarised per candidate on the card.
     assert.match(doc.body.textContent, /Route: 2\/2 legs verified/)

@@ -7,6 +7,9 @@ dist/
 .DS_Store
 coverage/
 *.log
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
 __pycache__/
 *.pyc
 .venv/
@@ -20,3 +23,14 @@ awesome-design-md/
 **/.agents/skills/
 # Playwright CLI output (may contain credentials)
 .playwright-cli/
+
+# Local-only AI/agent tooling (not part of the repo structure in README)
+/.claude/
+/.qwen/
+/.playwright/
+/frontend/.taste-skill/
+/.taste-skill/
+/UI_SKILL_TONG_HOP.md
+/VERCEL_DESIGN_SKILL_TONG_HOP.md
+/download_images.py
+/9de63/

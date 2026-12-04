@@ -1,11 +1,13 @@
-from fastapi import APIRouter
+from fastapi import APIRouter, Depends
+from app.auth import AuthenticatedUser, get_optional_user
+from app.services.ai.trip_history import get_trip_history
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from app.services.ai.gemini_client import GeminiError
+from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import generate_candidate
 from app.services.ai.repair_service import generate_with_repair
-from app.services.ai.revision_service import revise_with_gemini
+from app.services.ai.revision_service import revise_with_ai
 from app.services.input_service import request_problems, validate_travel_request
 
 from app.services.planning_service import (
@@ -54,7 +56,7 @@ def generate(body: dict):
         else:
             plan = generate_candidate(normalized_body)
 
-    except GeminiError as exc:
+    except AIError as exc:
         if exc.status == 429:
             http = 429
             code = "RATE_LIMIT"
@@ -152,7 +154,7 @@ class PipelineBody(BaseModel):
 def pipeline(body: PipelineBody):
     try:
         return run_itinerary_pipeline(body.request, body.count)
-    except GeminiError as exc:
+    except AIError as exc:
         if exc.status == 429:
             http = 429
             code = "RATE_LIMIT"
@@ -197,14 +199,14 @@ class ReviseBody(BaseModel):
 def revise(body: ReviseBody):
     try:
         if body.autoRegenerate:
-            return revise_with_gemini(body.request, body.plan, body.revision)
+            return revise_with_ai(body.request, body.plan, body.revision)
         return revise_and_evaluate(body.request, body.plan, body.revision)
     except PlanningError as exc:
         return JSONResponse(
             {"error": exc.code, "message": exc.message, "details": exc.details},
             status_code=exc.status_code,
         )
-    except GeminiError as exc:
+    except AIError as exc:
         if exc.code == "TIMEOUT":
             http = 504
         elif exc.code == "CONFIG":
@@ -228,3 +230,216 @@ def revise(body: ReviseBody):
 
 
 # Selection remains browser-local for the no-account MVP.
+
+
+@router.post('/pipeline-stream')
+def pipeline_stream(
+    body: PipelineBody,
+    user: AuthenticatedUser | None = Depends(get_optional_user),
+):
+    """Stream each COMPLETE candidate after evaluation, without splitting days."""
+    import json
+    from fastapi.responses import StreamingResponse
+    from app.services.ai.itinerary_generator import _candidate_signature
+    from app.services.planning_service import _load_planning_dataset
+
+    try:
+        request = validate_travel_request(body.request).model_dump(mode='json', by_alias=True)
+        if not 1 <= request['durationDays'] <= 3:
+            return JSONResponse({'error': 'INVALID_DURATION', 'message': 'MVP supports 1 to 3 days'}, status_code=422)
+        dataset = _load_planning_dataset(request)
+    except ValidationError as exc:
+        return JSONResponse({'error': 'VALIDATION_ERROR', 'details': request_problems(body.request, exc)}, status_code=422)
+    except PlanningError as exc:
+        return JSONResponse({'error': exc.code, 'message': exc.message}, status_code=exc.status_code)
+
+    from app.services.destination_resolution import (
+        request_destination,
+        resolve_destination_id,
+    )
+
+    history = []
+
+    if isinstance(user, AuthenticatedUser):
+        destination = resolve_destination_id(
+            request_destination(request),
+            dataset.get("destinations", []),
+        )
+
+        if destination:
+            history = get_trip_history(user.id, destination)
+
+        print("[TRIP HISTORY] Matched trips:", len(history), flush=True)
+
+    def events():
+        def emit(kind, **fields):
+            return json.dumps({'type': kind, **fields}, ensure_ascii=False) + '\n'
+
+        from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
+        from app.services.ai.itinerary_generator import _unique_plan_id
+
+        plans, candidates, warnings, seen = [], [], [], set()
+        seen_ids = set()
+        attempts = 0
+        max_attempts = body.count * 3
+        concurrency = min(2, body.count)
+        transient_failures = 0
+        stop_generation = False
+        last_generation_error = None
+        pool = ThreadPoolExecutor(max_workers=concurrency)
+        pending = set()
+
+        def refill():
+            nonlocal attempts
+            while (
+                len(pending) < concurrency
+                and len(pending) + len(candidates) < body.count
+                and attempts < max_attempts
+                and not stop_generation
+            ):
+                pending.add(pool.submit(generate_candidate, request, dataset,
+                                        previous_plans=plans.copy(),
+                                        repair_invalid=True,
+                                        **({"trip_history": history} if history else {}),
+                                        max_retries=1))
+                attempts += 1
+
+        try:
+            refill()
+            yield emit('progress', candidateIndex=1, requestedCount=body.count)
+            while pending or (
+                not stop_generation
+                and len(candidates) < body.count
+                and attempts < max_attempts
+            ):
+                refill()
+
+                if not pending:
+                    break
+
+                done, _ = wait(pending, return_when=FIRST_COMPLETED)
+                # Process one completed future at a time; retain the other futures.
+                future = next(iter(done))
+                pending.remove(future)
+                try:
+                    plan = future.result()
+                    signature = _candidate_signature(plan)
+                    if signature in seen:
+                        refill()
+                        continue
+                    _unique_plan_id(plan, seen_ids)
+                    seen.add(signature)
+                    plans.append(plan)
+                    try:
+                        evaluation = evaluate_plan(request, plan)
+                        status = evaluation.get('status', 'UNVERIFIED')
+                        if status not in {'FEASIBLE', 'UNVERIFIED', 'INFEASIBLE'}:
+                            status = 'UNVERIFIED'
+                    except PlanningError as exc:
+                        evaluation, status = None, 'UNVERIFIED'
+                        warnings.append({'code': 'EVALUATION_UNAVAILABLE', 'planId': plan['planId'], 'message': exc.message})
+                    candidate = {'planId': plan['planId'], 'plan': plan, 'status': status, 'evaluation': evaluation}
+                    candidates.append(candidate)
+                    yield emit('candidate', candidateIndex=len(candidates), requestedCount=body.count, candidate=candidate)
+                    if len(candidates) < body.count and (pending or (not stop_generation and attempts < max_attempts)):
+                        yield emit('progress', candidateIndex=len(candidates) + 1, requestedCount=body.count)
+                except AIError as exc:
+                    error_code = (
+                        'RATE_LIMIT' if exc.status == 429
+                        else exc.code
+                    )
+
+                    last_generation_error = {
+                        'code': error_code,
+                        'message': exc.message,
+                        'details': exc.details,
+                    }
+
+                    transient = (
+                        exc.status in {429, 500, 502, 503, 504}
+                        or exc.code in {'TIMEOUT', 'NETWORK'}
+                    )
+
+                    if transient:
+                        transient_failures += 1
+                        concurrency = 1
+
+                        # Preserve completed candidates and retry only
+                        # the missing candidates within max_attempts.
+                        if transient_failures >= 3:
+                            stop_generation = True
+
+                    elif exc.code not in {
+                        'MALFORMED', 'INVALID_PLAN', 'EMPTY'
+                    }:
+                        stop_generation = True
+                        warnings.append({
+                            'code': error_code,
+                            'message': exc.message
+                        })
+
+                except PlanningError as exc:
+                    stop_generation = True
+                    warnings.append({
+                        'code': exc.code,
+                        'message': exc.message
+                    })
+
+                except Exception:
+                    stop_generation = True
+                    warnings.append({
+                        'code': 'INTERNAL',
+                        'message': 'Unexpected generation error'
+                    })
+        finally:
+            pool.shutdown(wait=False, cancel_futures=True)
+
+        if len(candidates) < body.count:
+            if last_generation_error and not any(
+                w['code'] == last_generation_error['code']
+                for w in warnings
+            ):
+                warnings.append({
+                    'code': last_generation_error['code'],
+                    'message': last_generation_error['message'],
+                })
+
+            warnings.append({'code': 'INSUFFICIENT_CANDIDATES',
+                             'message': f'Only {len(candidates)} distinct candidate(s) generated; requested {body.count}.'})
+        if not candidates:
+            fatal_error = next(
+                (
+                    warning for warning in warnings
+                    if warning['code'] != 'INSUFFICIENT_CANDIDATES'
+                ),
+                None
+            )
+
+            error = fatal_error or last_generation_error or {
+                'code': 'NO_CANDIDATES',
+                'message': 'No usable candidates'
+            }
+
+            if (
+                last_generation_error
+                and error['code'] == last_generation_error['code']
+            ):
+                error = last_generation_error
+
+            yield emit('error', **error)
+            return
+        try:
+            rankable = [c['plan'] for c in candidates if c['evaluation'] is not None]
+            ranking = rank_candidate_plans(request, rankable) if rankable else {'ranked': [], 'unscored': [], 'excluded': []}
+        except PlanningError as exc:
+            ranking = {'ranked': [], 'unscored': [], 'excluded': []}
+            warnings.append({'code': 'RANKING_UNAVAILABLE', 'message': exc.message})
+        primary = candidates[0]
+        result = {'pipelineStatus': 'PARTIAL' if warnings else 'COMPLETE',
+                  'generator': 'ai', 'candidates': candidates, 'ranking': ranking,
+                  'warnings': warnings, 'request': request,
+                  'status': primary['status'], 'plan': primary['plan'], 'evaluation': primary['evaluation']}
+        yield emit('complete', result=result)
+
+    return StreamingResponse(events(), media_type='application/x-ndjson',
+                             headers={'Cache-Control': 'no-cache', 'X-Accel-Buffering': 'no'})

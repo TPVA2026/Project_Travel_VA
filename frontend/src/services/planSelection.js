@@ -75,6 +75,22 @@ export function clearSelectedPlan() {
   }
 }
 
+/** Reset only the in-progress draft. Saved trips live on the server and are untouched. */
+export function resetCurrentTrip() {
+  try {
+    if (typeof window !== 'undefined' && window.sessionStorage) {
+      window.sessionStorage.removeItem('tpva-travel-request')
+      window.sessionStorage.removeItem('tpva-ai-plan')
+      window.sessionStorage.removeItem('tpva-generation-id')
+    }
+    if (typeof window !== 'undefined' && window.dispatchEvent) {
+      window.dispatchEvent(new CustomEvent('tpva-trip-saved'))
+    }
+  } finally {
+    clearSelectedPlan()
+  }
+}
+
 /**
  * Check if a plan ID matches the currently selected plan.
  * @param {string} id

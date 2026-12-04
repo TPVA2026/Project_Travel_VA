@@ -1,5 +1,8 @@
+import { getTokenUser as getPipelineUser } from './authSession.js';
 // TODO(M6): API client for the backend. The browser must never hold third-party API credentials.
 export const API_BASE = import.meta.env?.VITE_API_BASE ?? "/api";
+
+import { MOCK_PLANS } from "./mockData.js";
 
 export { knownTotal, fmtMoney } from "./mockData.js";
 
@@ -9,9 +12,29 @@ export {
   setSelectedPlan,
   clearSelectedPlan,
   isPlanSelected,
+  resetCurrentTrip,
 } from "./planSelection.js";
 
-import { getSelectedPlan, setSelectedPlan, clearSelectedPlan } from "./planSelection.js";
+import { getSelectedPlan, getSelectedPlanId, setSelectedPlan, clearSelectedPlan } from "./planSelection.js";
+import { getAuthToken } from "./authSession.js";
+
+const SAMPLE_PLAN_IDS = new Set(
+  MOCK_PLANS.flatMap((plan) => [plan.id, plan.planId])
+    .filter(Boolean)
+    .map(String)
+);
+
+/**
+ * One-time cleanup for the removed sample plan. Earlier builds could save the
+ * bundled demo itinerary as the user's selected trip, which then kept appearing
+ * on the review page. Drop any stored selection that points at that sample so the
+ * review page only ever shows a plan generated in this session.
+ */
+export function purgeSampleSelection() {
+  const stored = getSelectedPlan();
+  const id = stored?.id || stored?.planId || getSelectedPlanId();
+  if (id && SAMPLE_PLAN_IDS.has(String(id))) clearSelectedPlan();
+}
 
 function apiUrl(path) {
   if (!API_BASE || API_BASE === "/api") return path;
@@ -19,13 +42,64 @@ function apiUrl(path) {
 }
 
 /**
- * Select a plan as the chosen trip itinerary (TPVA-31 M5).
- * Saves to local persistence for the no-account MVP.
+ * Save a selected itinerary to the signed-in account (TPVA-66).
  */
 export async function selectPlan(planOrId) {
-  setSelectedPlan(planOrId);
-  const id = typeof planOrId === 'string' ? planOrId : planOrId.id || planOrId.planId;
-  return { status: "SUCCESS", planId: id, storage: "localStorage" };
+  if (!planOrId || typeof planOrId !== 'object') throw new Error('A complete itinerary is required.');
+  const savedTripId = planOrId.savedTripId;
+  const body = await authenticatedRequest(savedTripId ? `/api/trips/${savedTripId}` : '/api/trips', {
+    method: savedTripId ? 'PUT' : 'POST',
+    body: JSON.stringify({ itinerary: planOrId }),
+  });
+  const saved = { ...body.trip.itinerary, savedTripId: body.trip.id };
+  setSelectedPlan(saved);
+  return { status: "SUCCESS", planId: saved.planId || saved.id, trip: body.trip };
+}
+
+async function authenticatedRequest(path, options = {}) {
+  const token = getAuthToken();
+  if (!token) {
+    window.dispatchEvent(new window.CustomEvent('tpva-auth-required'));
+    const error = new Error('Sign in with Google to save or open My Trips.');
+    error.status = 401;
+    throw error;
+  }
+  const response = await fetch(apiUrl(path), {
+    ...options,
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}`, ...options.headers },
+  });
+  const body = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    if (response.status === 401) window.dispatchEvent(new window.CustomEvent('tpva-auth-required'));
+    const error = new Error(typeof body.detail === 'string' ? body.detail : 'Could not access saved trips.');
+    error.status = response.status;
+    throw error;
+  }
+  return body;
+}
+
+export async function fetchMyTrips() {
+  const body = await authenticatedRequest('/api/trips');
+  return body.trips;
+}
+
+export async function fetchSavedTrip(id) {
+  const body = await authenticatedRequest(`/api/trips/${encodeURIComponent(id)}`);
+  return body.trip;
+}
+
+export async function deleteSavedTrip(id) {
+  await authenticatedRequest(`/api/trips/${encodeURIComponent(id)}`, { method: 'DELETE' });
+  const current = getSelectedPlan();
+  if (current?.savedTripId === id) clearSelectedPlan();
+}
+
+export async function updateSavedTrip(id, itinerary) {
+  const body = await authenticatedRequest(`/api/trips/${encodeURIComponent(id)}`, {
+    method: 'PUT',
+    body: JSON.stringify({ itinerary }),
+  });
+  return body.trip;
 }
 
 /**
@@ -56,6 +130,20 @@ function readCachedPipeline() {
     const raw = window.sessionStorage.getItem(PIPELINE_CACHE_KEY);
     if (!raw) return null;
     const saved = JSON.parse(raw);
+    if (saved?.identity) {
+      const request = JSON.parse(
+        sessionStorage.getItem("tpva-travel-request") || "null"
+      );
+
+      const identity = JSON.stringify([
+        request,
+        sessionStorage.getItem("tpva-generation-id"),
+        getPipelineUser()?.id || null,
+      ]);
+
+      if (saved.identity !== identity) return null;
+    }
+
     if (saved?.pipeline) return saved.pipeline;
     if (saved?.plan) {
       return {
@@ -140,7 +228,15 @@ export async function fetchPlanById(id) {
 export function saveTripForResults(payload) {
   sessionStorage.setItem("tpva-travel-request", JSON.stringify(payload));
   sessionStorage.removeItem("tpva-ai-plan");
+  sessionStorage.setItem(
+    "tpva-generation-id",
+    globalThis.crypto?.randomUUID?.() ||
+      `${Date.now()}-${Math.random()}`
+  );
   clearSelectedPlan();
+  if (typeof window !== "undefined" && typeof window.dispatchEvent === "function") {
+    window.dispatchEvent(new window.CustomEvent("tpva-trip-saved"));
+  }
 }
 
 export async function fetchDestinations() {
@@ -155,41 +251,15 @@ export async function fetchDestinations() {
   return Array.isArray(body.destinations) ? body.destinations : [];
 }
 
-/**
- * Display-only snapshot of the curated Huê place metadata.
- * The backend stays the source of truth for grounding, costs and statuses; this
- * snapshot only turns place ids into readable names/hours/prices in the UI.
- * Unknown ids are never guessed and are shown as ids by the caller.
- */
-const PLACE_CATALOG = [
-  { id: "ATTR_H_01", name: "lăng Khải Định", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Núi Châu Chữ, phường Thủy Xuân, thành phố Huế", openingHours: "07:00 - 17:30", priceVnd: 150000, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_02", name: "Cung An Định", type: 'sightseeing', destinationId: "H", city: "Huế", address: "97 Phan Đình Phùng, thành phố Huế", openingHours: "07:00 - 17:00", priceVnd: 25000, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_03", name: "Đại Nội", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Đường 23/8, phường Phú Xuân, thành phố Huế", openingHours: "07:00 - 17:30", priceVnd: 200000, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_04", name: "Bến Xưa Vỹ Dạ", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Kiệt 73 Nguyễn Sinh Cung, Vỹ Dạ, Huế", openingHours: "tự do", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_05", name: "chợ Đông Ba", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Đường Trần Hưng Đạo, bên sông Hương, thành phố Huế", openingHours: "07:00 - 19:00", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_06", name: "làng nón bài thơ Tây Hồ", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Thôn Tây Hồ, xã Phú Hồ, huyện Phú Vang, Thừa Thiên Huế", openingHours: "không cố định", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_07", name: "Quốc Học Huế", type: 'sightseeing', destinationId: "H", city: "Huế", address: "12 Lê Lợi, phường Thuận Hóa, thành phố Huế", openingHours: "Ngày trong tuần: buổi chiều; Chủ nhật: cả ngày", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_08", name: "Làng Hương Thủy Xuân", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Đường Huyền Trân Công Chúa, phường Thủy Xuân, Huế", openingHours: "09:00 - 22:00", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_09", name: "Chùa Thiên Mụ", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Đồi Hà Khê, khu vực Kim Long, Huế", openingHours: "24/7", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "ATTR_H_10", name: "Cầu Trường Tiền", type: 'sightseeing', destinationId: "H", city: "Huế", address: "Cầu Trường Tiền, bắc qua sông Hương, Huế", openingHours: "tự do", priceVnd: 0, priceDisplay: null, priceScope: "perPerson", costStatus: 'KNOWN' },
-  { id: "REST_H_01", name: "Quán bánh O Lé", type: 'dining', destinationId: "H", city: "Huế", address: "9/17, kiệt 104 Kim Long, thành phố Huế", openingHours: "11:00 - 20:00", priceVnd: null, priceDisplay: "35.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_02", name: "Bánh ướt - Bún thịt nướng Huyền Anh", type: 'dining', destinationId: "H", city: "Huế", address: "50 Kim Long, thành phố Huế", openingHours: null, priceVnd: null, priceDisplay: null, priceScope: "unspecified", costStatus: 'NO_DATA' },
-  { id: "REST_H_03", name: "Bún giấm nuốc Gia Hội", type: 'dining', destinationId: "H", city: "Huế", address: "02 Chi Lăng, phường Phú Cát, thành phố Huế", openingHours: "15:00 - 18:00", priceVnd: null, priceDisplay: "30.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_04", name: "Quán hến Hoa Đông", type: 'dining', destinationId: "H", city: "Huế", address: "64 kiệt 7 Ưng Bình, Huế", openingHours: "07:00 - 22:00", priceVnd: null, priceDisplay: "7.000 - 10.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_05", name: "Bún bò mệ Kéo", type: 'dining', destinationId: "H", city: "Huế", address: "20 Bạch Đằng, Huế", openingHours: "06:00 - 10:00", priceVnd: null, priceDisplay: "20.000 - 30.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_06", name: "Cơm niêu chạn", type: 'dining', destinationId: "H", city: "Huế", address: "1 Nguyễn Thái Học, Huế", openingHours: "08:00 - 22:00", priceVnd: null, priceDisplay: "50.000 - 250.000 VND", priceScope: "unspecified", costStatus: 'NO_DATA' },
-  { id: "REST_H_07", name: "Bánh mì O Tho", type: 'dining', destinationId: "H", city: "Huế", address: "14 Trần Cao Vân, Huế", openingHours: "06:30 - 11:00; 15:00 - 03:00", priceVnd: null, priceDisplay: "10.000 - 25.000 VND", priceScope: "perItem", costStatus: 'NO_DATA' },
-  { id: "REST_H_08", name: "Cháo Vịt Thuận", type: 'dining', destinationId: "H", city: "Huế", address: "94 Bùi Thị Xuân, Huế", openingHours: "11:00 - 20:00", priceVnd: null, priceDisplay: "35.000 - 100.000 VND", priceScope: "unspecified", costStatus: 'NO_DATA' },
-  { id: "REST_H_09", name: "Chè Cầm", type: 'dining', destinationId: "H", city: "Huế", address: "10 Nguyễn Sinh Cung, Vỹ Dạ, Huế", openingHours: "16:00 - 22:00", priceVnd: null, priceDisplay: "Từ 15.000 VND/ly", priceScope: "perServing", costStatus: 'NO_DATA' },
-  { id: "REST_H_10", name: "Bánh canh Nam Phổ - Thúy", type: 'dining', destinationId: "H", city: "Huế", address: "16 Phạm Hồng Thái, Huế", openingHours: "11:15 - 20:00", priceVnd: null, priceDisplay: "5.000 - 15.000 VND", priceScope: "perServing", costStatus: 'NO_DATA' },
-];
-
-export function getPlaceCatalog(ids) {
-  if (!Array.isArray(ids) || ids.length === 0) return PLACE_CATALOG;
-  const wanted = new Set(ids.map(String));
-  return PLACE_CATALOG.filter((place) => wanted.has(String(place.id)));
+export async function fetchDestinationPlaceCatalog(destination) {
+  if (!destination) return [];
+  const query = new URLSearchParams({ destination, catalog: 'true' });
+  const response = await fetch(apiUrl(`/api/v1/places?${query}`), { cache: "no-store" });
+  if (!response.ok) throw new Error('Could not load places for this destination.');
+  const body = await response.json();
+  if (!Array.isArray(body.places)) throw new Error('The place catalog is invalid.');
+  return body.places;
 }
-
 
 export async function fetchPlaceCatalog({ ids, destination } = {}) {
   if (!Array.isArray(ids) || ids.length === 0) return [];
@@ -199,7 +269,7 @@ export async function fetchPlaceCatalog({ ids, destination } = {}) {
     const query = new URLSearchParams();
     if (destination) query.set('destination', destination);
     uniqueIds.slice(offset, offset + 100).forEach((id) => query.append('ids', id));
-    const response = await fetch(apiUrl(`/api/v1/places?${query}`));
+    const response = await fetch(apiUrl(`/api/v1/places?${query}`), { cache: "no-store" });
     if (!response.ok) throw new Error('Could not load the place name catalog.');
     const body = await response.json();
     if (!Array.isArray(body.places)) throw new Error('The place catalog is invalid.');
@@ -434,8 +504,8 @@ export function resolvePlaceName(placeId, placesById) {
   return placeFrom(placesById, placeId)?.name || null
 }
 
-export function displayPlaceName(placeId, placesById) {
-  return resolvePlaceName(placeId, placesById) || (placeId == null ? '' : String(placeId))
+export function displayPlaceName(placeId, placesById, fallbackName = null) {
+  return resolvePlaceName(placeId, placesById) || fallbackName || (placeId == null ? '' : String(placeId))
 }
 
 export function resolveDestinationName(destinationId, placesById) {
@@ -451,8 +521,15 @@ export function createNameResolver(plan, placesById) {
   const activityNames = new Map()
   for (const day of Array.isArray(plan?.days) ? plan.days : []) {
     for (const activity of Array.isArray(day?.activities) ? day.activities : []) {
-      if (activity?.activityId) {
-        activityNames.set(String(activity.activityId), displayPlaceName(activity.placeId, placesById))
+      const resolved = displayPlaceName(activity?.placeId, placesById, activity?.name || null)
+      if (activity?.activityId && resolved) {
+        activityNames.set(String(activity.activityId), resolved)
+      }
+      if (activity?.id && resolved) {
+        activityNames.set(String(activity.id), resolved)
+      }
+      if (activity?.placeId && activity?.name && !resolvePlaceName(activity.placeId, placesById)) {
+        activityNames.set(String(activity.placeId), String(activity.name))
       }
     }
   }
@@ -670,6 +747,7 @@ export function normalizePipelineError(error, stage = "pipeline") {
   else if (status === 429 || serverCode === "RATE_LIMIT") code = "RATE_LIMIT"
   else if (status === 503) code = "AI_BUSY"
   else if (status === 502 || (status === 500 && serverCode === "CONFIG")) code = "AI_UNAVAILABLE"
+  else if (["INVALID_PLAN", "MALFORMED", "EMPTY"].includes(serverCode)) code = serverCode
   else if (status === 422) code = "INVALID_REQUEST"
   else if (!status) code = "AI_UNAVAILABLE"
   const wrapped = new Error(error?.message || "The assistant could not complete the request.")
@@ -688,7 +766,7 @@ function clampCandidateCount(value) {
 
 /**
  * Identity of a candidate by its ordered place visits per day. Times may vary
- * between otherwise-identical Gemini answers, so they are not part of the
+ * between otherwise-identical AI answers, so they are not part of the
  * identity used to avoid showing the same itinerary twice.
  */
 export function planSignature(plan) {
@@ -905,4 +983,53 @@ export async function validateTravelRequest(payload) {
     throw error;
   }
   return body;
+}
+
+/** Stream fully generated and evaluated candidates, one at a time. */
+export async function streamItineraryPipeline(payload, opts = {}) {
+  const token = getAuthToken()
+  const response = await fetch(apiUrl('/itineraries/pipeline-stream'), {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    },
+    body: JSON.stringify({ request: payload, count: clampCandidateCount(opts.count) }),
+    signal: opts.signal,
+  })
+  if (!response.ok) {
+    const body = await response.json().catch(() => ({}))
+    throw pipelineError(body.error || 'STREAM_ERROR', body.message || 'Cannot start itinerary generation')
+  }
+  if (!response.body) throw pipelineError('STREAM_ERROR', 'Streaming is unavailable in this browser')
+  const reader = response.body.getReader()
+  const decoder = new TextDecoder()
+  let buffer = ''
+  let finalResult = null
+  const processLine = (line) => {
+    if (!line.trim()) return
+    const event = JSON.parse(line)
+    opts.onEvent?.(event)
+    if (event.type === 'complete') finalResult = event.result
+    if (event.type === 'error') throw pipelineError(event.code, event.message)
+  }
+  try {
+    while (true) {
+      const { value, done } = await reader.read()
+      if (done) break
+      buffer += decoder.decode(value, { stream: true })
+      let end
+      while ((end = buffer.indexOf('\n')) !== -1) {
+        const line = buffer.slice(0, end)
+        buffer = buffer.slice(end + 1)
+        processLine(line)
+      }
+    }
+    buffer += decoder.decode()
+    if (buffer.trim()) processLine(buffer)
+    if (!finalResult) throw pipelineError('STREAM_ERROR', 'Stream ended without a completed result')
+    return finalResult
+  } finally {
+    reader.releaseLock()
+  }
 }

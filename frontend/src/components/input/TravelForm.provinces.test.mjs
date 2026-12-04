@@ -168,7 +168,7 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
 
     // Focusing the destination does not open its panel; a click does.
     const destination = field("destination");
-    assert.equal(destination.placeholder, "e.g. Da Nang, Da Lat");
+    assert.equal(destination.placeholder, "e.g. Huế");
     await actOn(() => destination.focus());
     assert.equal(listShown("destination"), false, "Focus does not open the destination panel");
     await clickField("destination");
@@ -193,6 +193,17 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     assert.deepEqual(optionNames("destination"), ["Lâm Đồng"]);
     await actOn(() => doc.getElementById("destination-suggestions-0").click());
     assert.equal(destination.value, "Lâm Đồng");
+
+    // Accent-insensitive full names still keep suggestions open so users can click the accented name.
+    for (const [typed, expected] of [
+      ["Da Nang", "Đà Nẵng"],
+      ["Ha Noi", "Hà Nội"],
+      ["Hue", "Huế"],
+    ]) {
+      await fill("destination", typed);
+      assert.equal(listShown("destination"), true, `${typed} keeps suggestions open`);
+      assert.deepEqual(optionNames("destination"), [expected], `${typed} suggests ${expected}`);
+    }
 
     await fill("destination", "Da Lat town");
     assert.equal(listShown("destination"), true, "No match still shows a keep-what-you-typed message");

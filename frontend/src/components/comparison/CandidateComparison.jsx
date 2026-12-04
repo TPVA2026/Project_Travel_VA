@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   candidateStatusLabel,
@@ -6,7 +6,6 @@ import {
   getCandidateRanking,
   getCandidateWarnings,
   getRoutingEvidence,
-  groupEvaluationReasons,
   normalizeCandidateStatus,
   resolveDestinationName,
 } from '../../services/api.js'
@@ -16,6 +15,7 @@ import {
 } from '../../services/destinationImages.js'
 import { fmtMoney } from '../../services/mockData.js'
 import { compareCandidatePlans, sharedDestination } from '../../services/planComparison.js'
+import { formatMissingCostList } from '../../services/tripEstimate.js'
 import Icon from '../common/Icon.jsx'
 
 function money(value) {
@@ -28,6 +28,76 @@ function statusClass(status) {
 
 function countLabel(count, singular, plural = `${singular}s`) {
   return `${count} ${count === 1 ? singular : plural}`
+}
+
+function columnClass(index, activeIndex) {
+  if (activeIndex == null) return ''
+  return index === activeIndex ? 'compare-col--active' : 'compare-col--dim'
+}
+
+function ComparisonViewControl({ differencesOnly, onChange, disabled }) {
+  const containerRef = useRef(null)
+  const buttonsRef = useRef([])
+  const [thumb, setThumb] = useState({ left: 0, width: 0 })
+
+  useLayoutEffect(() => {
+    const container = containerRef.current
+    const activeButton = buttonsRef.current[differencesOnly ? 1 : 0]
+    if (!container || !activeButton) return undefined
+
+    const updateThumb = () => {
+      setThumb({
+        left: activeButton.offsetLeft,
+        width: activeButton.offsetWidth,
+      })
+    }
+
+    updateThumb()
+    if (typeof ResizeObserver === 'function') {
+      const observer = new ResizeObserver(updateThumb)
+      observer.observe(container)
+      return () => observer.disconnect()
+    }
+    window.addEventListener('resize', updateThumb)
+    return () => window.removeEventListener('resize', updateThumb)
+  }, [differencesOnly, disabled])
+
+  return (
+    <div
+      ref={containerRef}
+      className="compare-view-toggle"
+      role="group"
+      aria-label="Comparison details"
+    >
+      <span
+        className="compare-view-thumb"
+        aria-hidden="true"
+        style={{ width: `${thumb.width}px`, transform: `translateX(${thumb.left}px)` }}
+      />
+      <button
+        ref={(node) => {
+          buttonsRef.current[0] = node
+        }}
+        type="button"
+        aria-pressed={!differencesOnly}
+        onClick={() => onChange(false)}
+      >
+        All details
+      </button>
+      <button
+        ref={(node) => {
+          buttonsRef.current[1] = node
+        }}
+        type="button"
+        data-testid="compare-differences-only"
+        aria-pressed={differencesOnly}
+        disabled={disabled}
+        onClick={() => onChange(true)}
+      >
+        Differences only
+      </button>
+    </div>
+  )
 }
 
 function RankingLine({ ranking }) {
@@ -62,21 +132,64 @@ function RankingLine({ ranking }) {
 }
 
 function CostLine({ cost }) {
-  return (
-    <>
+  const excluded = !cost.complete ? formatMissingCostList(cost.missing || []) : []
+  if (cost.complete) {
+    return (
       <div className="card-cost-row">
-        <span className="cost-label">{cost.complete ? 'Total cost' : 'Known total'}</span>
+        <span className="cost-label">Total cost</span>
         <strong className="card-cost">{money(cost.knownTotal)}</strong>
       </div>
-      {cost.missing.length > 0 && (
-        <p className="unverified-line" role="status">
-          <Icon name="alert" size={15} />
-          <span>
-            Unverified {countLabel(cost.missing.length, 'cost item')}
-          </span>
-        </p>
-      )}
-    </>
+    )
+  }
+  return (
+    <div className="card-cost-row card-cost-row--partial">
+      <div className="card-cost-partial-head">
+        <span className="cost-label">Known costs · partial</span>
+        <span className="card-cost-partial-tag">Total unavailable</span>
+      </div>
+      <div className="card-cost-partial-body">
+        <strong className="card-cost card-cost--partial">{money(cost.knownTotal)}</strong>
+        {excluded.length > 0 && (
+          <span className="card-cost-excludes">Excludes: {excluded.join(', ')}</span>
+        )}
+      </div>
+    </div>
+  )
+}
+
+function ChecksStrip({ evaluation, routing }) {
+  const components = evaluation?.components
+  if (!components) return null
+  const costStatus = String(components.cost?.status || '').toUpperCase()
+  const scheduleStatus = String(components.schedule?.status || '').toUpperCase()
+  const costPill =
+    costStatus === 'FEASIBLE' || costStatus === 'PASS'
+      ? { label: 'Cost OK', tone: 'ok' }
+      : costStatus === 'INFEASIBLE' || costStatus === 'FAIL'
+        ? { label: 'Over budget', tone: 'danger' }
+        : { label: 'Cost partial', tone: 'warn' }
+  const hoursPill =
+    scheduleStatus === 'FEASIBLE' || scheduleStatus === 'PASS'
+      ? { label: 'Hours OK', tone: 'ok' }
+      : scheduleStatus === 'INFEASIBLE' || scheduleStatus === 'FAIL'
+        ? { label: 'Schedule conflict', tone: 'danger' }
+        : { label: 'Hours unverified', tone: 'warn' }
+  const routePill =
+    routing?.available && routing.total > 0
+      ? routing.unverified > 0
+        ? { label: `Legs ${routing.verified}/${routing.total}`, tone: 'warn' }
+        : { label: `Legs ${routing.verified}/${routing.total}`, tone: 'ok' }
+      : { label: 'Legs not checked', tone: 'warn' }
+
+  return (
+    <div className="card-checks-strip" aria-label="Verification breakdown">
+      {[costPill, hoursPill, routePill].map((item) => (
+        <span key={item.label} className={`card-check-pill card-check-pill--${item.tone}`}>
+          <Icon name={item.tone === 'ok' ? 'check' : item.tone === 'danger' ? 'alert' : 'info'} size={12} />
+          {item.label}
+        </span>
+      ))}
+    </div>
   )
 }
 
@@ -94,32 +207,43 @@ function RoutingLine({ evidence }) {
   )
 }
 
-function CardRoutePreview({ entry }) {
-  if (entry.routes.length === 0) return null
+
+
+function BackRoutePanel({ routes, uniqueNames }) {
+  const days = Array.isArray(routes) ? routes.slice(0, 2) : []
   return (
-    <details className="card-route">
-      <summary className="card-route-summary">
-        <Icon name="route" size={15} />
-        <span>Route preview</span>
-        <Icon name="chevronDown" size={15} className="card-route-chevron" />
-      </summary>
-      <div className="card-route-body">
-        {entry.routes.map((day) => (
-          <div className="card-route-day" key={day.dayNumber}>
-            <span className="card-route-day-label">Day {day.dayNumber}</span>
-            <ol className="card-route-stops">
-              {day.stops.map((stop) => (
-                <li key={`${day.dayNumber}-${stop.activityId}`}>
-                  <span className="card-route-time">{stop.startTime}</span>
-                  <span className="card-route-name">{stop.name}</span>
-                  {stop.unique && <span className="card-route-unique">Only here</span>}
-                </li>
-              ))}
-            </ol>
-          </div>
-        ))}
+    <div className="plan-back-route" data-plan-no-flip>
+      <div className="plan-back-route-head">
+        <span className="plan-back-route-label">Route at a glance</span>
+        {uniqueNames.length > 0 && (
+          <span className="plan-back-route-count">
+            {uniqueNames.length} only here
+          </span>
+        )}
       </div>
-    </details>
+      {days.length > 0 ? (
+        <div className="plan-back-route-days">
+          {days.map((day) => (
+            <div className="plan-back-day" key={day.dayNumber}>
+              <span className="plan-back-day-label">Day {day.dayNumber}</span>
+              <ol>
+                {day.stops.slice(0, 3).map((stop) => (
+                  <li key={stop.activityId} className={stop.unique ? 'is-unique' : ''}>
+                    <span className="plan-back-stop-time">{stop.startTime}</span>
+                    <span className="plan-back-stop-name">{stop.name}</span>
+                    {stop.unique && <small>Only here</small>}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <p className="plan-back-route-empty">
+          Full stop-by-stop timing is in the plan details.
+        </p>
+      )}
+    </div>
   )
 }
 
@@ -131,6 +255,13 @@ function CandidateCard({
   placesById,
   onSelect,
   showDifference,
+  active,
+  focused,
+  flipped,
+  canFlip,
+  onHover,
+  onToggleFocus,
+  onToggleFlip,
 }) {
   const status = normalizeCandidateStatus(candidate.status)
   const plan = candidate.plan || {}
@@ -138,10 +269,6 @@ function CandidateCard({
   const routing = getRoutingEvidence(candidate)
   const warnings = getCandidateWarnings(candidate, ranking)
   const rank = getCandidateRanking(ranking, candidate.planId || plan.planId)
-  const groups = groupEvaluationReasons(candidate.evaluation, ranking, candidate.planId || plan.planId)
-  const unresolved = groups
-    .filter((group) => group.key !== 'cost' && group.key !== 'routing')
-    .reduce((count, group) => count + group.reasons.length, 0)
   const resolvedDestination = resolveDestinationName(plan.destinationId, placesById)
   const destination =
     getDestinationLabel(plan.destinationId, resolvedDestination, plan.title) ||
@@ -155,125 +282,269 @@ function CandidateCard({
   const activityCount =
     plan.days?.reduce((count, day) => count + (day.activities?.length || 0), 0) || 0
   const detailUrl = `/selected?id=${encodeURIComponent(candidate.planId || plan.planId)}`
+  const uniqueNames = entry.uniqueNames || []
+  const flipLabel = flipped ? 'Show plan details' : 'Show what is different'
+  const frontTabIndex = flipped ? -1 : undefined
+  const backTabIndex = flipped ? undefined : -1
+  const handleCardClick = (event) => {
+    if (!canFlip) return
+    if (event.target.closest('button, a, summary, input, select, textarea, [data-plan-no-flip]')) {
+      return
+    }
+    onToggleFlip?.()
+  }
+  const handleCardKeyDown = (event) => {
+    if (!canFlip || event.target !== event.currentTarget) return
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault()
+      onToggleFlip?.()
+    }
+  }
 
   return (
-    <article className={`card plan-card ${selected ? 'plan-card--selected' : ''}`}>
-      <div className="img-wrap candidate-img-wrap">
-        {image && (
-          <img
-            src={image}
-            alt={`${destination} landscape`}
-            loading="lazy"
-            onError={(e) => {
-              e.currentTarget.style.display = 'none'
-            }}
-          />
-        )}
-        <div className="card-badges">
-          <span className={statusClass(status)} data-testid={`candidate-status-${candidate.planId}`}>
-            {candidateStatusLabel(status)}
-          </span>
-          {isRecommended && (
-            <span className="badge badge-suggested" data-testid={`candidate-recommended-${candidate.planId}`}>
-              <Icon name="sparkle" size={13} />
-              Suggested
-            </span>
+    <article
+      className={`card plan-card plan-flip-card ${selected ? 'plan-card--selected' : ''} ${
+        active ? 'plan-card--active' : ''
+      } ${active === false ? 'plan-card--dim' : ''} ${flipped ? 'is-flipped' : ''}`}
+      style={{ '--plan-flip-index': entry.index }}
+      id={`compare-card-${entry.index + 1}`}
+      data-testid={`plan-card-${entry.index + 1}`}
+      role={canFlip ? 'group' : undefined}
+      tabIndex={canFlip ? 0 : undefined}
+      aria-label={canFlip ? `${destination || plan.destinationId}, option ${entry.index + 1}. ${flipLabel}.` : undefined}
+      onClick={handleCardClick}
+      onKeyDown={handleCardKeyDown}
+      onMouseEnter={() => onHover?.(entry.index)}
+      onMouseLeave={() => onHover?.(null)}
+      onFocusCapture={() => onHover?.(entry.index)}
+      onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) onHover?.(null)
+      }}
+    >
+      <div className="plan-flip-scene">
+        <div className={`plan-flip-inner ${flipped ? 'is-flipped' : ''}`}>
+          <div className="plan-face plan-face-front" aria-hidden={flipped} inert={flipped ? '' : undefined}>
+            <div className="img-wrap candidate-img-wrap">
+              {image && (
+                <img
+                  src={image}
+                  alt={`${destination} landscape`}
+                  loading="lazy"
+                  decoding="async"
+                  onError={(e) => {
+                    e.currentTarget.style.display = 'none'
+                  }}
+                />
+              )}
+              <div className="card-badges">
+                <span className={statusClass(status)} data-testid={`candidate-status-${candidate.planId}`}>
+                  {candidateStatusLabel(status)}
+                </span>
+                {isRecommended && (
+                  <span className="badge badge-suggested" data-testid={`candidate-recommended-${candidate.planId}`}>
+                    <Icon name="sparkle" size={13} />
+                    Suggested
+                  </span>
+                )}
+              </div>
+              {selected && (
+                <div className="card-selected-ribbon">
+                  <Icon name="check" size={14} />
+                  Selected
+                </div>
+              )}
+            </div>
+
+            <div className="card-body">
+              <div className="card-index-row">
+                <span className="card-index-label">Option {entry.index + 1}</span>
+                <button
+                  type="button"
+                  className={`card-focus-button ${focused ? 'is-focused' : ''}`}
+                  data-testid={`card-focus-${entry.index + 1}`}
+                  aria-pressed={focused}
+                  tabIndex={frontTabIndex}
+                  onClick={() => onToggleFocus?.(entry.index)}
+                >
+                  <Icon name={focused ? 'check' : 'compass'} size={12} />
+                  {focused ? 'Focused' : 'Focus'}
+                </button>
+              </div>
+              <h3 className="card-destination">{destination || plan.destinationId}</h3>
+              {plan.title && <p className="card-title">{plan.title}</p>}
+
+              {showDifference && (
+                <p className={`card-difference card-difference--${entry.differenceType}`}>
+                  <Icon name={entry.differenceType === 'unique' ? 'sparkle' : 'route'} size={14} />
+                  <span>{entry.difference}</span>
+                </p>
+              )}
+
+              <div className="card-meta" aria-label="Trip summary">
+                <span>
+                  <Icon name="calendar" size={16} />
+                  {plan.days?.length || 0} {plan.days?.length === 1 ? 'day' : 'days'}
+                </span>
+                <span>
+                  <Icon name="landmark" size={16} />
+                  {activityCount} {activityCount === 1 ? 'activity' : 'activities'}
+                </span>
+                <span>
+                  <Icon name="utensils" size={16} />
+                  {entry.mix.meals} {entry.mix.meals === 1 ? 'meal' : 'meals'}
+                </span>
+                {entry.paceLabel && (
+                  <span>
+                    <Icon name="clock" size={16} />
+                    {entry.paceLabel}
+                  </span>
+                )}
+              </div>
+
+              <div className="card-details">
+                <RankingLine ranking={rank} />
+                <CostLine cost={cost} />
+                <RoutingLine evidence={routing} />
+                <ChecksStrip evaluation={candidate.evaluation} routing={routing} />
+
+                {isInfeasible && warnings.length > 0 && (
+                  <p className="plan-note plan-note--danger">
+                    <Icon name="alert" size={15} />
+                    <span>Breaks trip constraints</span>
+                  </p>
+                )}
+              </div>
+
+              {canFlip && (
+                <button
+                  type="button"
+                  className="plan-flip-trigger"
+                  data-testid={`card-flip-${entry.index + 1}`}
+                  aria-pressed={flipped}
+                  aria-label={`Show what is different for option ${entry.index + 1}`}
+                  tabIndex={frontTabIndex}
+                  onClick={onToggleFlip}
+                >
+                  <span className="plan-flip-trigger-icon" aria-hidden="true">
+                    <Icon name="swap" size={16} />
+                  </span>
+                  <span className="plan-flip-trigger-text">
+                    <strong>What&apos;s different</strong>
+                    <small>Compare this plan</small>
+                  </span>
+                  <Icon name="arrowRight" size={15} className="plan-flip-trigger-arrow" aria-hidden="true" />
+                </button>
+              )}
+            </div>
+          </div>
+
+          {canFlip && (
+            <div className="plan-face plan-face-back" aria-hidden={!flipped} inert={flipped ? undefined : ''}>
+              <div className="plan-back-media">
+                {image && (
+                  <img
+                    src={image}
+                    alt={`${destination} landscape`}
+                    loading="lazy"
+                    decoding="async"
+                    onError={(e) => {
+                      e.currentTarget.style.display = 'none'
+                    }}
+                  />
+                )}
+                <div className="plan-back-media-copy">
+                  <span className="card-index-label">Option {entry.index + 1} · compared</span>
+                  <strong>{destination || plan.destinationId}</strong>
+                  <span className={statusClass(status)}>{candidateStatusLabel(status)}</span>
+                </div>
+              </div>
+
+              <div className="plan-back-body">
+                <div className="plan-back-intro">
+                  <span className="plan-back-kicker">What’s different</span>
+                  <p>{entry.difference}</p>
+                </div>
+
+                <div className="plan-diff-grid">
+                  <div>
+                    <span>Only here</span>
+                    <strong>{uniqueNames.length}</strong>
+                    <small>extra stops</small>
+                  </div>
+                  <div>
+                    <span>Pace</span>
+                    <strong>{plan.days?.length || 0}</strong>
+                    <small>{countLabel(activityCount, 'activity', 'activities')}</small>
+                  </div>
+                  <div>
+                    <span>Known cost</span>
+                    <strong>{money(cost.knownTotal)}</strong>
+                    <small>{cost.complete ? 'verified total' : 'partial total'}</small>
+                  </div>
+                </div>
+
+                <BackRoutePanel routes={entry.routes} uniqueNames={uniqueNames} />
+
+                <button
+                  type="button"
+                  className="plan-flip-back"
+                  data-testid={`card-flip-back-${entry.index + 1}`}
+                  aria-label={`Back to full details for option ${entry.index + 1}`}
+                  tabIndex={backTabIndex}
+                  onClick={onToggleFlip}
+                >
+                  <Icon name="arrowLeft" size={15} />
+                  <span>Back to full details</span>
+                </button>
+              </div>
+            </div>
           )}
         </div>
-        {selected && (
-          <div className="card-selected-ribbon">
-            <Icon name="check" size={14} />
-            Selected
-          </div>
-        )}
       </div>
 
-      <div className="card-body">
-        <span className="card-index-label">Option {entry.index + 1}</span>
-        <h3 className="card-destination">{destination || plan.destinationId}</h3>
-        {plan.title && <p className="card-title">{plan.title}</p>}
-
-        {showDifference && (
-          <p className={`card-difference card-difference--${entry.differenceType}`}>
-            <Icon name={entry.differenceType === 'unique' ? 'sparkle' : 'route'} size={14} />
-            <span>{entry.difference}</span>
-          </p>
-        )}
-
-        <div className="card-meta" aria-label="Trip summary">
-          <span>
-            <Icon name="calendar" size={16} />
-            {plan.days?.length || 0} {plan.days?.length === 1 ? 'day' : 'days'}
-          </span>
-          <span>
-            <Icon name="landmark" size={16} />
-            {activityCount} {activityCount === 1 ? 'activity' : 'activities'}
-          </span>
-          <span>
-            <Icon name="utensils" size={16} />
-            {entry.mix.meals} {entry.mix.meals === 1 ? 'meal' : 'meals'}
-          </span>
-        </div>
-
-        <div className="card-details">
-          <RankingLine ranking={rank} />
-          <CostLine cost={cost} />
-          <RoutingLine evidence={routing} />
-
-          {isInfeasible && warnings.length > 0 && (
-            <p className="plan-note plan-note--danger">
-              <Icon name="alert" size={15} />
-              <span>Breaks trip constraints</span>
-            </p>
-          )}
-          {!isInfeasible && unresolved > 0 && (
-            <p className="unverified-line" role="status">
-              <Icon name="alert" size={15} />
-              <span>{unresolved} unverified {unresolved === 1 ? 'item' : 'items'}</span>
-            </p>
-          )}
-        </div>
-
-        <CardRoutePreview entry={entry} />
-
-        <div className="card-footer-action">
-          <div className="card-action-buttons">
-            <button
-              type="button"
-              className={`btn btn-sm ${
-                selected ? 'btn-selected-active' : isInfeasible ? 'btn-disabled' : 'btn-outline'
-              }`}
-              disabled={isInfeasible}
-              title={
-                isInfeasible
-                  ? 'Cannot choose an infeasible plan. Adjust your request first.'
-                  : selected
-                    ? 'This plan is selected for your trip'
-                    : 'Choose this plan for your trip'
-              }
-              onClick={() => onSelect?.(candidate)}
-            >
-              {selected ? (
-                <>
-                  <Icon name="check" size={15} />
-                  Selected
-                </>
-              ) : (
-                'Choose this plan'
-              )}
-            </button>
-            <Link className="btn btn-sm btn-primary" to={detailUrl}>
-              {selected ? 'Open details' : 'View details'}
-              <Icon name="arrowRight" size={15} />
-            </Link>
-          </div>
+      <div className="card-footer-action">
+        <div className="card-action-buttons">
+          <button
+            type="button"
+            className={`btn btn-sm ${
+              selected ? 'btn-selected-active' : isInfeasible ? 'btn-disabled' : 'btn-outline'
+            }`}
+            disabled={isInfeasible}
+            title={
+              isInfeasible
+                ? 'Cannot choose an infeasible plan. Adjust your request first.'
+                : selected
+                  ? 'This plan is selected for your trip'
+                  : 'Choose this plan for your trip'
+            }
+            onClick={() => onSelect?.(candidate)}
+          >
+            {selected ? (
+              <>
+                <Icon name="check" size={15} />
+                Selected
+              </>
+            ) : (
+              'Choose this plan'
+            )}
+          </button>
+          <Link className="btn btn-sm btn-primary" to={detailUrl}>
+            {selected ? 'Open details' : 'View details'}
+            <Icon name="arrowRight" size={15} />
+          </Link>
         </div>
       </div>
     </article>
   )
 }
 
-function ComparisonMatrix({ entries }) {
+function ComparisonMatrix({
+  entries,
+  activeIndex,
+  focusedIndex,
+  onHover,
+  onToggleFocus,
+}) {
   const [differencesOnly, setDifferencesOnly] = useState(false)
   const rows = useMemo(() => {
     const status = entries.map((entry) =>
@@ -359,7 +630,7 @@ function ComparisonMatrix({ entries }) {
         'Status',
         status.map((label) => ({ display: label, detail: '', key: label }))
       ),
-      makeRow('cost', 'Known cost', costValues),
+      makeRow('cost', 'Known costs', costValues),
       makeRow('stops', 'Stops', stopValues),
       makeRow('mix', 'Sights & meals', mixValues),
       makeRow('legs', 'Route check', legValues),
@@ -371,52 +642,89 @@ function ComparisonMatrix({ entries }) {
     ? rows.filter((row) => row.differs)
     : rows
 
+  useEffect(() => {
+    if (differentRowCount === 0) setDifferencesOnly(false)
+  }, [differentRowCount])
+
   return (
-    <div className="compare-matrix-block">
-      <div className="compare-matrix-head">
-        <h3>At a glance</h3>
-        <div className="compare-matrix-tools">
-          <p className="muted small" aria-live="polite">
-            {differentRowCount === 1
-              ? '1 row differs.'
-              : `${differentRowCount} rows differ.`}
-          </p>
-          <div className="compare-view-toggle" role="group" aria-label="Comparison details">
-            <button
-              type="button"
-              aria-pressed={!differencesOnly}
-              onClick={() => setDifferencesOnly(false)}
-            >
-              All details
-            </button>
-            <button
-              type="button"
-              data-testid="compare-differences-only"
-              aria-pressed={differencesOnly}
+    <details className="compare-matrix-block compare-disclosure">
+      <summary className="compare-disclosure-summary">
+        <span className="compare-disclosure-main">
+          <Icon name="swap" size={16} />
+          Compare details side-by-side
+        </span>
+        <span className="compare-disclosure-meta muted small">
+          {differentRowCount === 1
+            ? '1 row differs'
+            : `${differentRowCount} rows differ`}
+        </span>
+        <Icon name="chevronDown" size={18} className="compare-disclosure-chevron" />
+      </summary>
+      <div className="compare-disclosure-body">
+        <div className="compare-matrix-head">
+          <h3>Compare details</h3>
+          <div className="compare-matrix-tools">
+            <p className="muted small" aria-live="polite">
+              {focusedIndex != null
+                ? `Focused on Option ${focusedIndex + 1} · ${differentRowCount} ${
+                    differentRowCount === 1 ? 'row differs' : 'rows differ'
+                  }.`
+                : differentRowCount === 1
+                  ? '1 row differs.'
+                  : `${differentRowCount} rows differ.`}
+            </p>
+            {focusedIndex != null && (
+              <button
+                type="button"
+                className="compare-focus-clear"
+                onClick={() => onToggleFocus?.(focusedIndex)}
+              >
+                Clear focus
+              </button>
+            )}
+            <ComparisonViewControl
+              differencesOnly={differencesOnly}
+              onChange={setDifferencesOnly}
               disabled={differentRowCount === 0}
-              onClick={() => setDifferencesOnly(true)}
-            >
-              Differences only
-            </button>
+            />
           </div>
         </div>
-      </div>
-      <div
-        className="compare-matrix-wrap"
-        role="region"
-        aria-label="Side-by-side plan comparison"
-        tabIndex={0}
-      >
+        <div
+          className="compare-matrix-wrap"
+          role="region"
+          aria-label="Side-by-side plan comparison"
+          tabIndex={0}
+        >
         <table className="compare-matrix">
           <thead>
             <tr>
               <th scope="col">Compare</th>
               {entries.map((entry) => (
-                <th scope="col" key={entry.id}>
-                  Option {entry.index + 1}
-                  <span className="compare-matrix-title">
-                    {entry.plan.title || entry.plan.destinationId}
-                  </span>
+                <th
+                  scope="col"
+                  key={`${entry.id}-${entry.index}`}
+                  className={columnClass(entry.index, activeIndex)}
+                >
+                  <button
+                    type="button"
+                    className="compare-plan-focus"
+                    data-testid={`compare-focus-${entry.index + 1}`}
+                    aria-pressed={focusedIndex === entry.index}
+                    title={`Focus Option ${entry.index + 1}`}
+                    onMouseEnter={() => onHover?.(entry.index)}
+                    onMouseLeave={() => onHover?.(null)}
+                    onFocus={() => onHover?.(entry.index)}
+                    onBlur={() => onHover?.(null)}
+                    onClick={() => onToggleFocus?.(entry.index)}
+                  >
+                    <span>Option {entry.index + 1}</span>
+                    <span className="compare-matrix-title">
+                      {entry.plan.title || entry.plan.destinationId}
+                    </span>
+                    <span className="compare-plan-focus-hint">
+                      {focusedIndex === entry.index ? 'Focused' : 'Focus'}
+                    </span>
+                  </button>
                 </th>
               ))}
             </tr>
@@ -432,7 +740,10 @@ function ComparisonMatrix({ entries }) {
                   {row.differs && <span className="compare-diff-tag">Differs</span>}
                 </th>
                 {row.values.map((value, index) => (
-                  <td key={`${entries[index].id}-${row.key}`}>
+                  <td
+                    key={`${entries[index].id}-${entries[index].index}-${row.key}`}
+                    className={columnClass(entries[index].index, activeIndex)}
+                  >
                     <span className="compare-value">{value.display}</span>
                     {value.detail && (
                       <span className="compare-value-detail">{value.detail}</span>
@@ -445,13 +756,14 @@ function ComparisonMatrix({ entries }) {
         </table>
       </div>
       <p className="compare-matrix-hint muted small">
-        Swipe to compare every option.
+        Hover a plan to highlight its column. Swipe to compare every option.
       </p>
-    </div>
+      </div>
+    </details>
   )
 }
 
-function DayByDayComparison({ entries }) {
+function DayByDayComparison({ entries, activeIndex, onHover }) {
   const dayNumbers = [
     ...new Set(entries.flatMap((entry) => entry.dayStats.map((day) => day.dayNumber))),
   ].sort((a, b) => a - b)
@@ -468,7 +780,7 @@ function DayByDayComparison({ entries }) {
   )
 
   return (
-    <details className="route-compare" open>
+    <details className="route-compare">
       <summary className="route-compare-summary">
         <span className="route-compare-summary-main">
           <Icon name="route" size={16} />
@@ -519,7 +831,15 @@ function DayByDayComparison({ entries }) {
               {entries.map((entry) => {
                 const route = entry.routes.find((day) => day.dayNumber === selectedDay)
                 return (
-                  <div className="route-compare-column" key={`${entry.id}-${selectedDay}`}>
+                  <div
+                    className={`route-compare-column ${columnClass(
+                      entry.index,
+                      activeIndex
+                    )}`}
+                    key={`${entry.id}-${entry.index}-${selectedDay}`}
+                    onMouseEnter={() => onHover?.(entry.index)}
+                    onMouseLeave={() => onHover?.(null)}
+                  >
                     <span className="route-compare-column-label">
                       Option {entry.index + 1}
                     </span>
@@ -528,7 +848,7 @@ function DayByDayComparison({ entries }) {
                         {route.stops.map((stop) => (
                           <li
                             className={stop.unique ? 'route-stop route-stop--unique' : 'route-stop'}
-                            key={`${entry.id}-${stop.activityId}`}
+                            key={`${entry.id}-${entry.index}-${stop.activityId}`}
                           >
                             <span className="route-stop-time">{stop.startTime}</span>
                             <span className="route-stop-name">{stop.name}</span>
@@ -552,17 +872,79 @@ function DayByDayComparison({ entries }) {
   )
 }
 
+export function PlanSkeletonCard() {
+  return (
+    <div className="card plan-card plan-card--skeleton" aria-hidden="true">
+      <div className="skeleton-block skeleton-media" />
+      <div className="card-body">
+        <div className="skeleton-block skeleton-line skeleton-line--sm" />
+        <div className="skeleton-block skeleton-line skeleton-line--lg" />
+        <div className="skeleton-block skeleton-line skeleton-line--md" />
+      </div>
+      <div className="card-footer-action">
+        <div className="card-action-buttons">
+          <div className="skeleton-block skeleton-btn" />
+          <div className="skeleton-block skeleton-btn" />
+        </div>
+      </div>
+    </div>
+  )
+}
+
 export default function CandidateComparison({
   candidates,
   ranking,
   selectedPlanId,
   placesById,
   onSelectPlan,
+  notice,
+  pendingSkeletonCount = 0,
 }) {
   const entries = useMemo(
     () => compareCandidatePlans(candidates, placesById),
     [candidates, placesById]
   )
+  const [hoveredIndex, setHoveredIndex] = useState(null)
+  const [focusedIndex, setFocusedIndex] = useState(null)
+  const [flippedIndexes, setFlippedIndexes] = useState(() => new Set())
+
+  useEffect(() => {
+    setHoveredIndex(null)
+    setFocusedIndex(null)
+    setFlippedIndexes(new Set())
+  }, [candidates])
+
+  const safeFocusedIndex =
+    focusedIndex != null && entries[focusedIndex] ? focusedIndex : null
+  const activeIndex = hoveredIndex ?? safeFocusedIndex
+  const canFlip = entries.length > 1
+  const allFlipped = canFlip && entries.every((_, index) => flippedIndexes.has(index))
+  const toggleCardFlip = (index) => {
+    if (!canFlip) return
+    setFlippedIndexes((previous) => {
+      const next = new Set(previous)
+      if (next.has(index)) next.delete(index)
+      else next.add(index)
+      return next
+    })
+  }
+  const toggleAllFlips = () => {
+    if (!canFlip) return
+    setFlippedIndexes(allFlipped ? new Set() : new Set(entries.map((_, index) => index)))
+  }
+  const toggleFocus = (index) => {
+    setFocusedIndex((previous) => (previous === index ? null : index))
+    setHoveredIndex(null)
+    if (safeFocusedIndex !== index) {
+      const scroll = () => {
+        document
+          .getElementById(`compare-card-${index + 1}`)
+          ?.scrollIntoView?.({ behavior: 'smooth', block: 'center' })
+      }
+      if (typeof requestAnimationFrame === 'function') requestAnimationFrame(scroll)
+      else setTimeout(scroll, 0)
+    }
+  }
 
   if (entries.length === 0) {
     return <p className="muted">No itineraries to compare.</p>
@@ -573,27 +955,40 @@ export default function CandidateComparison({
     ? getDestinationLabel(sameDestination) || sameDestination
     : ''
   const sameDestinationPlans = sameDestination && entries.length > 1
-  const heading = sameDestinationPlans
-    ? `${entries.length} ways to see ${destinationName}`
-    : entries.length === 1
-      ? '1 itinerary from the assistant'
-      : `${entries.length} itineraries to compare`
-  const subcopy = sameDestinationPlans
-    ? 'Every option covers the same destination. Compare the stops, route order, and pace to see how they differ.'
-    : 'Choose a plan and open its details to see the full backend checks and warnings.'
 
   return (
     <section className="results-list" aria-labelledby="candidate-results-heading">
       <div className="section-head">
         <div>
-          <h2 id="candidate-results-heading">{heading}</h2>
-          <p className="muted">{subcopy}</p>
+          <h2 id="candidate-results-heading">Find the plan that feels like you</h2>
+          <p className="muted">
+            Compare recommended destinations, stops, and daily pace to find your best fit.
+          </p>
         </div>
-        <span className="count-pill">
-          <Icon name="route" size={15} />
-          {entries.length} {entries.length === 1 ? 'plan' : 'plans'}
-          {sameDestinationPlans ? ` · ${destinationName}` : ''}
-        </span>
+        <div className="plan-compare-actions">
+          <span className="count-pill">
+            <Icon name="route" size={15} />
+            {entries.length} {entries.length === 1 ? 'plan' : 'plans'}
+            {sameDestinationPlans ? ` · ${destinationName}` : ''}
+          </span>
+          {canFlip && (
+            <button
+              type="button"
+              className="plan-flip-all"
+              data-testid="compare-flip-all"
+              aria-pressed={allFlipped}
+              onClick={toggleAllFlips}
+            >
+              <span className="plan-flip-all-icon" aria-hidden="true">
+                <Icon name="swap" size={18} />
+              </span>
+              <span className="plan-flip-all-text">
+                <strong>{allFlipped ? 'Show plan details' : 'Show differences'}</strong>
+                <small>{allFlipped ? 'Return to front of all cards' : 'Tap to flip and compare plans'}</small>
+              </span>
+            </button>
+          )}
+        </div>
       </div>
 
       {sameDestinationPlans && (
@@ -606,17 +1001,21 @@ export default function CandidateComparison({
         </p>
       )}
 
-      {entries.length > 1 && (
-        <>
-          <ComparisonMatrix entries={entries} />
-          <DayByDayComparison entries={entries} />
-        </>
-      )}
+      <div className="results-verification">
+        <p className="results-verification-note">
+          <Icon name="info" size={15} />
+          <span>
+            Statuses, costs, and route checks reflect the verification results available for
+            each plan. Unverified details stay labeled and are never counted as confirmed.
+          </span>
+        </p>
+        {notice}
+      </div>
 
       <div className="cards plan-comparison-grid">
         {entries.map((entry) => (
           <CandidateCard
-            key={entry.id}
+            key={`${entry.id}-${entry.index}`}
             candidate={entry.candidate}
             entry={entry}
             ranking={ranking}
@@ -624,9 +1023,37 @@ export default function CandidateComparison({
             placesById={placesById}
             onSelect={onSelectPlan}
             showDifference={entries.length > 1}
+            active={activeIndex == null ? null : activeIndex === entry.index}
+            focused={safeFocusedIndex === entry.index}
+            flipped={flippedIndexes.has(entry.index)}
+            canFlip={canFlip}
+            onHover={setHoveredIndex}
+            onToggleFocus={toggleFocus}
+            onToggleFlip={() => toggleCardFlip(entry.index)}
           />
         ))}
+        {pendingSkeletonCount > 0 &&
+          Array.from({ length: pendingSkeletonCount }, (_, idx) => (
+            <PlanSkeletonCard key={`pending-skeleton-${idx}`} />
+          ))}
       </div>
+
+      {entries.length > 1 && (
+        <>
+          <ComparisonMatrix
+            entries={entries}
+            activeIndex={activeIndex}
+            focusedIndex={safeFocusedIndex}
+            onHover={setHoveredIndex}
+            onToggleFocus={toggleFocus}
+          />
+          <DayByDayComparison
+            entries={entries}
+            activeIndex={activeIndex}
+            onHover={setHoveredIndex}
+          />
+        </>
+      )}
     </section>
   )
 }

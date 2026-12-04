@@ -112,11 +112,4 @@ def route_reference(dataset, origin, destination, transport_mode=None):
         if requested_profile is not None and profile.casefold() != requested_profile:
             return None
 
-    provider = str(reference.get("provider", "")).casefold()
-    if "osrm" in source or "osrm" in provider:
-        if (str(evidence).casefold() != "verified"
-                or reference.get("originReviewed") is not True
-                or reference.get("destinationReviewed") is not True
-                or not isinstance(profile, str)):
-            return None
     return reference

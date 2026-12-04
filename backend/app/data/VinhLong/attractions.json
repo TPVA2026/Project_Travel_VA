@@ -2,8 +2,8 @@
   {
     "id": "OTM_VN_86_W908825447",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Mỹ Thuận Bridge",
+    "city": "Vinh Long",
+    "name": "My Thuan Bridge",
     "source": "OpenTripMap",
     "sourceId": "W908825447",
     "sourceUrl": "https://opentripmap.com/en/card/W908825447",
@@ -13,13 +13,15 @@
     "longitude": 105.91002655029297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My Thuan Bridge",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W908825458",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Cần Thơ Bridge",
+    "city": "Vinh Long",
+    "name": "Can Tho Bridge",
     "source": "OpenTripMap",
     "sourceId": "W908825458",
     "sourceUrl": "https://opentripmap.com/en/card/W908825458",
@@ -29,13 +31,15 @@
     "longitude": 105.81017303466797,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Can Tho Bridge",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W168115981",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Bồ Đề",
+    "city": "Vinh Long",
+    "name": "Bo De Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W168115981",
     "sourceUrl": "https://opentripmap.com/en/card/W168115981",
@@ -45,13 +49,15 @@
     "longitude": 105.81480407714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bo De Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N530809967",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chua Dinh Tan Quoi",
+    "city": "Vinh Long",
+    "name": "Dinh Tan Quoi Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N530809967",
     "sourceUrl": "https://opentripmap.com/en/card/N530809967",
@@ -61,12 +67,14 @@
     "longitude": 105.75405883789062,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dinh Tan Quoi Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N540326525",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Temple",
     "source": "OpenTripMap",
     "sourceId": "N540326525",
@@ -77,13 +85,15 @@
     "longitude": 105.7509765625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W511368339",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Tịnh Quang",
+    "city": "Vinh Long",
+    "name": "Tinh Quang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W511368339",
     "sourceUrl": "https://opentripmap.com/en/card/W511368339",
@@ -93,13 +103,15 @@
     "longitude": 105.82708740234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tinh Quang Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W168117421",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nghĩa Trang liệt sĩ Thị xã Bình Minh",
+    "city": "Vinh Long",
+    "name": "Thi xa Binh Minh Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W168117421",
     "sourceUrl": "https://opentripmap.com/en/card/W168117421",
@@ -109,13 +121,15 @@
     "longitude": 105.82151794433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thi xa Binh Minh Martyrs' Cemetery",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W168117424",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Long An",
+    "city": "Vinh Long",
+    "name": "Long An Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W168117424",
     "sourceUrl": "https://opentripmap.com/en/card/W168117424",
@@ -125,13 +139,15 @@
     "longitude": 105.82440948486328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long An Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W209302273",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Đền thờ Phạm Hùng",
+    "city": "Vinh Long",
+    "name": "Pham Hung Temple",
     "source": "OpenTripMap",
     "sourceId": "W209302273",
     "sourceUrl": "https://opentripmap.com/en/card/W209302273",
@@ -141,13 +157,15 @@
     "longitude": 105.9893798828125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pham Hung Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W169319188",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nghĩa trang Thành Phố Vĩnh Long",
+    "city": "Vinh Long",
+    "name": "Thanh Pho Vinh Long Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W169319188",
     "sourceUrl": "https://opentripmap.com/en/card/W169319188",
@@ -157,12 +175,14 @@
     "longitude": 105.91451263427734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Pho Vinh Long Cemetery",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N7112200086",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Vinh Long Buddha Sacred Relics Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N7112200086",
@@ -173,13 +193,15 @@
     "longitude": 105.91546630859375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Long Buddha Sacred Relics Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N2195305808",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chua Hoi Duc",
+    "city": "Vinh Long",
+    "name": "Hoi Duc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2195305808",
     "sourceUrl": "https://opentripmap.com/en/card/N2195305808",
@@ -189,13 +211,15 @@
     "longitude": 105.93466186523438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hoi Duc Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N2195305809",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Dinh Tan Ngai",
+    "city": "Vinh Long",
+    "name": "Tan Ngai Communal House",
     "source": "OpenTripMap",
     "sourceId": "N2195305809",
     "sourceUrl": "https://opentripmap.com/en/card/N2195305809",
@@ -205,13 +229,15 @@
     "longitude": 105.93195343017578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Ngai Communal House",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5236287130",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Văn Thánh Miếu Vĩnh Long",
+    "city": "Vinh Long",
+    "name": "Van Thanh Mieu Vinh Long",
     "source": "OpenTripMap",
     "sourceId": "N5236287130",
     "sourceUrl": "https://opentripmap.com/en/card/N5236287130",
@@ -221,13 +247,15 @@
     "longitude": 105.98502349853516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van Thanh Mieu Vinh Long",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W962628994",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Công Thần Miếu",
+    "city": "Vinh Long",
+    "name": "Cong Than Mieu",
     "source": "OpenTripMap",
     "sourceId": "W962628994",
     "sourceUrl": "https://opentripmap.com/en/card/W962628994",
@@ -237,13 +265,15 @@
     "longitude": 105.9863052368164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cong Than Mieu",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4382934891",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Công thần miếu",
+    "city": "Vinh Long",
+    "name": "Cong than mieu",
     "source": "OpenTripMap",
     "sourceId": "N4382934891",
     "sourceUrl": "https://opentripmap.com/en/card/N4382934891",
@@ -253,12 +283,14 @@
     "longitude": 105.98637390136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cong than mieu",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4939267523",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "nha",
     "source": "OpenTripMap",
     "sourceId": "N4939267523",
@@ -269,13 +301,15 @@
     "longitude": 105.96478271484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "nha",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W659304522",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà thờ Giáo xứ Bình Minh",
+    "city": "Vinh Long",
+    "name": "Binh Minh Parish Church",
     "source": "OpenTripMap",
     "sourceId": "W659304522",
     "sourceUrl": "https://opentripmap.com/en/card/W659304522",
@@ -285,13 +319,15 @@
     "longitude": 105.82266998291016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Minh Parish Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W659304554",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Thánh thất Bình Minh",
+    "city": "Vinh Long",
+    "name": "Binh Minh Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "W659304554",
     "sourceUrl": "https://opentripmap.com/en/card/W659304554",
@@ -301,13 +337,15 @@
     "longitude": 105.82537078857422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Binh Minh Cao Dai Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W659304574",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Đình thần Mỹ Thuận",
+    "city": "Vinh Long",
+    "name": "My Thuan Communal House",
     "source": "OpenTripMap",
     "sourceId": "W659304574",
     "sourceUrl": "https://opentripmap.com/en/card/W659304574",
@@ -317,13 +355,15 @@
     "longitude": 105.82581329345703,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My Thuan Communal House",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W855210995",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà thờ Phường 4",
+    "city": "Vinh Long",
+    "name": "4 Ward Church",
     "source": "OpenTripMap",
     "sourceId": "W855210995",
     "sourceUrl": "https://opentripmap.com/en/card/W855210995",
@@ -333,13 +373,15 @@
     "longitude": 105.9757080078125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "4 Ward Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4374995099",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "quán cơm",
+    "city": "Vinh Long",
+    "name": "quan com",
     "source": "OpenTripMap",
     "sourceId": "N4374995099",
     "sourceUrl": "https://opentripmap.com/en/card/N4374995099",
@@ -349,12 +391,14 @@
     "longitude": 105.96289825439453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "quan com",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5744397027",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Vinh Long Museum",
     "source": "OpenTripMap",
     "sourceId": "N5744397027",
@@ -365,13 +409,15 @@
     "longitude": 105.9710922241211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vinh Long Museum",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W837372445",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Tượng đài Chiến thắng Mậu Thân",
+    "city": "Vinh Long",
+    "name": "Mau Than Victory Monument",
     "source": "OpenTripMap",
     "sourceId": "W837372445",
     "sourceUrl": "https://opentripmap.com/en/card/W837372445",
@@ -381,13 +427,15 @@
     "longitude": 105.9644775390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mau Than Victory Monument",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N1797968019",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Hội thánh Tin lành Thành Lợi",
+    "city": "Vinh Long",
+    "name": "Thanh Loi Protestant Church",
     "source": "OpenTripMap",
     "sourceId": "N1797968019",
     "sourceUrl": "https://opentripmap.com/en/card/N1797968019",
@@ -397,13 +445,15 @@
     "longitude": 105.77934265136719,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Thanh Loi Protestant Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5224310275",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "TT Trị sự phật giáo Hòa Hảo Bình Minh",
+    "city": "Vinh Long",
+    "name": "TT Tri su phat giao Hoa Hao Binh Minh",
     "source": "OpenTripMap",
     "sourceId": "N5224310275",
     "sourceUrl": "https://opentripmap.com/en/card/N5224310275",
@@ -413,13 +463,15 @@
     "longitude": 105.80631256103516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TT Tri su phat giao Hoa Hao Binh Minh",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W659304529",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Bà Thiên Hậu",
+    "city": "Vinh Long",
+    "name": "Ba Thien Hau Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W659304529",
     "sourceUrl": "https://opentripmap.com/en/card/W659304529",
@@ -429,13 +481,15 @@
     "longitude": 105.82244873046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Thien Hau Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N1794242897",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Đông Phước",
+    "city": "Vinh Long",
+    "name": "Dong Phuoc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N1794242897",
     "sourceUrl": "https://opentripmap.com/en/card/N1794242897",
@@ -445,12 +499,14 @@
     "longitude": 105.82789611816406,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Phuoc Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5541489521",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Mekong Tour Traditional Vietnamese Music Performance",
     "source": "OpenTripMap",
     "sourceId": "N5541489521",
@@ -461,12 +517,14 @@
     "longitude": 105.98704528808594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mekong Tour Traditional Vietnamese Music Performance",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N7216676187",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Co. Farm island caygiong. Com",
     "source": "OpenTripMap",
     "sourceId": "N7216676187",
@@ -477,12 +535,14 @@
     "longitude": 105.9885482788086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Co. Farm island caygiong. Com",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N7216677286",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Cong ty TNHH MTV nong Trang island",
     "source": "OpenTripMap",
     "sourceId": "N7216677286",
@@ -493,13 +553,15 @@
     "longitude": 105.99339294433594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cong ty TNHH MTV nong Trang island",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5257696126",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "An Bình",
+    "city": "Vinh Long",
+    "name": "An Binh",
     "source": "OpenTripMap",
     "sourceId": "N5257696126",
     "sourceUrl": "https://opentripmap.com/en/card/N5257696126",
@@ -509,12 +571,14 @@
     "longitude": 105.98047637939453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Binh",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_Q6025674",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Indochina mangroves",
     "source": "OpenTripMap",
     "sourceId": "Q6025674",
@@ -525,12 +589,14 @@
     "longitude": 106.25,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Indochina mangroves",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_Q4999417",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Burmese Coast mangroves",
     "source": "OpenTripMap",
     "sourceId": "Q4999417",
@@ -541,13 +607,15 @@
     "longitude": 106.25,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Burmese Coast mangroves",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5300822921",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "chợ ngũ lạc",
+    "city": "Vinh Long",
+    "name": "Ngu lac Market",
     "source": "OpenTripMap",
     "sourceId": "N5300822921",
     "sourceUrl": "https://opentripmap.com/en/card/N5300822921",
@@ -557,13 +625,15 @@
     "longitude": 106.42961120605469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ngu lac Market",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6765404377",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Trụ sở BND ấp Cây Da",
+    "city": "Vinh Long",
+    "name": "Cay Da Hamlet BND Office",
     "source": "OpenTripMap",
     "sourceId": "N6765404377",
     "sourceUrl": "https://opentripmap.com/en/card/N6765404377",
@@ -573,13 +643,15 @@
     "longitude": 106.24465942382812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cay Da Hamlet BND Office",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6765419313",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Trụ sở BND ấp Bến Trị",
+    "city": "Vinh Long",
+    "name": "Ben Tri Hamlet BND Office",
     "source": "OpenTripMap",
     "sourceId": "N6765419313",
     "sourceUrl": "https://opentripmap.com/en/card/N6765419313",
@@ -589,12 +661,14 @@
     "longitude": 106.25640106201172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ben Tri Hamlet BND Office",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N7893321585",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Wat Ketu Som Rong Tongkal Pruksa (Khmer Temple)",
     "source": "OpenTripMap",
     "sourceId": "N7893321585",
@@ -605,13 +679,15 @@
     "longitude": 106.27745056152344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Wat Ketu Som Rong Tongkal Pruksa (Khmer Temple)",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6765431420",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Trụ sở BND ấp Ô",
+    "city": "Vinh Long",
+    "name": "O Hamlet BND Office",
     "source": "OpenTripMap",
     "sourceId": "N6765431420",
     "sourceUrl": "https://opentripmap.com/en/card/N6765431420",
@@ -621,13 +697,15 @@
     "longitude": 106.26918029785156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "O Hamlet BND Office",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6765360744",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Trụ sở BND ấp Bà Tây A",
+    "city": "Vinh Long",
+    "name": "Ba Tay A Hamlet BND Office",
     "source": "OpenTripMap",
     "sourceId": "N6765360744",
     "sourceUrl": "https://opentripmap.com/en/card/N6765360744",
@@ -637,13 +715,15 @@
     "longitude": 106.26590728759766,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Tay A Hamlet BND Office",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6765439354",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Trụ sở BND ấp Bà Tây B",
+    "city": "Vinh Long",
+    "name": "Ba Tay B Hamlet BND Office",
     "source": "OpenTripMap",
     "sourceId": "N6765439354",
     "sourceUrl": "https://opentripmap.com/en/card/N6765439354",
@@ -653,13 +733,15 @@
     "longitude": 106.27458190917969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Tay B Hamlet BND Office",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6765441791",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Trụ sở BND ấp Bà Tây C",
+    "city": "Vinh Long",
+    "name": "Ba Tay C Hamlet BND Office",
     "source": "OpenTripMap",
     "sourceId": "N6765441791",
     "sourceUrl": "https://opentripmap.com/en/card/N6765441791",
@@ -669,13 +751,15 @@
     "longitude": 106.27560424804688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Tay C Hamlet BND Office",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6765420406",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Trụ sở BND ấp Trà Mềm",
+    "city": "Vinh Long",
+    "name": "Tra Mem Hamlet BND Office",
     "source": "OpenTripMap",
     "sourceId": "N6765420406",
     "sourceUrl": "https://opentripmap.com/en/card/N6765420406",
@@ -685,13 +769,15 @@
     "longitude": 106.26201629638672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Mem Hamlet BND Office",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5485646024",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Ông Bổn",
+    "city": "Vinh Long",
+    "name": "Ong Bon Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N5485646024",
     "sourceUrl": "https://opentripmap.com/en/card/N5485646024",
@@ -701,12 +787,14 @@
     "longitude": 106.31222534179688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Bon Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8716802517",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "TVCN30",
     "source": "OpenTripMap",
     "sourceId": "N8716802517",
@@ -717,13 +805,15 @@
     "longitude": 106.47944641113281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TVCN30",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8873732682",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "វត្តចេកជ្រំ​​ | Chùa Chek Chrum",
+    "city": "Vinh Long",
+    "name": "Chek Chrum Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N8873732682",
     "sourceUrl": "https://opentripmap.com/en/card/N8873732682",
@@ -733,13 +823,15 @@
     "longitude": 106.4100112915039,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Chek Chrum Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288582896",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Hang",
+    "city": "Vinh Long",
+    "name": "Hang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288582896",
     "sourceUrl": "https://opentripmap.com/en/card/W288582896",
@@ -749,13 +841,15 @@
     "longitude": 106.34512329101562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hang Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288574348",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Âng",
+    "city": "Vinh Long",
+    "name": "Ang Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288574348",
     "sourceUrl": "https://opentripmap.com/en/card/W288574348",
@@ -765,12 +859,14 @@
     "longitude": 106.30340576171875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ang Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N7896019685",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Khmer Temple",
     "source": "OpenTripMap",
     "sourceId": "N7896019685",
@@ -781,13 +877,15 @@
     "longitude": 106.21247100830078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khmer Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N2921241062",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Phước Nguyên",
+    "city": "Vinh Long",
+    "name": "Phuoc Nguyen Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N2921241062",
     "sourceUrl": "https://opentripmap.com/en/card/N2921241062",
@@ -797,13 +895,15 @@
     "longitude": 106.30339813232422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Nguyen Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4752799025",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà",
+    "city": "Vinh Long",
+    "name": "Nha",
     "source": "OpenTripMap",
     "sourceId": "N4752799025",
     "sourceUrl": "https://opentripmap.com/en/card/N4752799025",
@@ -813,12 +913,14 @@
     "longitude": 106.21498107910156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8730085417",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "TVTV12",
     "source": "OpenTripMap",
     "sourceId": "N8730085417",
@@ -829,12 +931,14 @@
     "longitude": 106.32557678222656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TVTV12",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4428326591",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Cheu Teal Tree (1821)",
     "source": "OpenTripMap",
     "sourceId": "N4428326591",
@@ -845,13 +949,15 @@
     "longitude": 106.33042907714844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cheu Teal Tree (1821)",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288523329",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nghĩa trang Liệt sĩ Trà Vinh",
+    "city": "Vinh Long",
+    "name": "Tra Vinh Martyrs' Cemetery",
     "source": "OpenTripMap",
     "sourceId": "W288523329",
     "sourceUrl": "https://opentripmap.com/en/card/W288523329",
@@ -861,13 +967,15 @@
     "longitude": 106.32762908935547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Vinh Martyrs' Cemetery",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288582872",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Sọc Cục",
+    "city": "Vinh Long",
+    "name": "Soc Cuc Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288582872",
     "sourceUrl": "https://opentripmap.com/en/card/W288582872",
@@ -877,12 +985,14 @@
     "longitude": 106.32039642333984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Soc Cuc Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5027460821",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Beautiful monastery",
     "source": "OpenTripMap",
     "sourceId": "N5027460821",
@@ -893,13 +1003,15 @@
     "longitude": 106.24134826660156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Beautiful monastery",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288585293",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Đền thờ Bác Hồ",
+    "city": "Vinh Long",
+    "name": "Bac Ho Temple",
     "source": "OpenTripMap",
     "sourceId": "W288585293",
     "sourceUrl": "https://opentripmap.com/en/card/W288585293",
@@ -909,12 +1021,14 @@
     "longitude": 106.33064270019531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Bac Ho Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8717724117",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "TVTV09",
     "source": "OpenTripMap",
     "sourceId": "N8717724117",
@@ -925,13 +1039,15 @@
     "longitude": 106.3484115600586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TVTV09",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288582918",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Giữa (Khmer)",
+    "city": "Vinh Long",
+    "name": "Giua (Khmer) Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288582918",
     "sourceUrl": "https://opentripmap.com/en/card/W288582918",
@@ -941,13 +1057,15 @@
     "longitude": 106.36317443847656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Giua (Khmer) Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6765365358",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Trụ sở BND ấp Chợ",
+    "city": "Vinh Long",
+    "name": "Cho Hamlet BND Office",
     "source": "OpenTripMap",
     "sourceId": "N6765365358",
     "sourceUrl": "https://opentripmap.com/en/card/N6765365358",
@@ -957,13 +1075,15 @@
     "longitude": 106.25994110107422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Cho Hamlet BND Office",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W379183287",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà thờ Trà Vinh",
+    "city": "Vinh Long",
+    "name": "Tra Vinh Church",
     "source": "OpenTripMap",
     "sourceId": "W379183287",
     "sourceUrl": "https://opentripmap.com/en/card/W379183287",
@@ -973,13 +1093,15 @@
     "longitude": 106.3415298461914,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tra Vinh Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288582861",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Lưỡng Xuyên",
+    "city": "Vinh Long",
+    "name": "Luong Xuyen Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288582861",
     "sourceUrl": "https://opentripmap.com/en/card/W288582861",
@@ -989,13 +1111,15 @@
     "longitude": 106.34144592285156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Luong Xuyen Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288574322",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Phước Hòa",
+    "city": "Vinh Long",
+    "name": "Phuoc Hoa Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288574322",
     "sourceUrl": "https://opentripmap.com/en/card/W288574322",
@@ -1005,13 +1129,15 @@
     "longitude": 106.33527374267578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuoc Hoa Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288653659",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Ong Mẹt ̣(Khmer)",
+    "city": "Vinh Long",
+    "name": "Ong Met (Khmer) Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288653659",
     "sourceUrl": "https://opentripmap.com/en/card/W288653659",
@@ -1021,13 +1147,15 @@
     "longitude": 106.3414306640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Met (Khmer) Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W570571452",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Sà Leng Mới",
+    "city": "Vinh Long",
+    "name": "Sa Leng Moi Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W570571452",
     "sourceUrl": "https://opentripmap.com/en/card/W570571452",
@@ -1037,13 +1165,15 @@
     "longitude": 106.29331970214844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Sa Leng Moi Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288574314",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Ô",
+    "city": "Vinh Long",
+    "name": "O Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288574314",
     "sourceUrl": "https://opentripmap.com/en/card/W288574314",
@@ -1053,12 +1183,14 @@
     "longitude": 106.36148834228516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "O Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4793310552",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Khmer Culture Museum",
     "source": "OpenTripMap",
     "sourceId": "N4793310552",
@@ -1069,13 +1201,15 @@
     "longitude": 106.30499267578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Khmer Culture Museum",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288523328",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Rạp hát Thái Bình",
+    "city": "Vinh Long",
+    "name": "Hat Thai Binh Cinema",
     "source": "OpenTripMap",
     "sourceId": "W288523328",
     "sourceUrl": "https://opentripmap.com/en/card/W288523328",
@@ -1085,13 +1219,15 @@
     "longitude": 106.3423080444336,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hat Thai Binh Cinema",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6765429891",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Trụ sở BND ấp Đông Sơn",
+    "city": "Vinh Long",
+    "name": "Dong Son Hamlet BND Office",
     "source": "OpenTripMap",
     "sourceId": "N6765429891",
     "sourceUrl": "https://opentripmap.com/en/card/N6765429891",
@@ -1101,13 +1237,15 @@
     "longitude": 106.26394653320312,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Son Hamlet BND Office",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288574307",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Phướng ̣(Khmer)",
+    "city": "Vinh Long",
+    "name": "(Khmer) Ward Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288574307",
     "sourceUrl": "https://opentripmap.com/en/card/W288574307",
@@ -1117,13 +1255,15 @@
     "longitude": 106.33341979980469,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "(Khmer) Ward Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288585291",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Ông",
+    "city": "Vinh Long",
+    "name": "Ong Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288585291",
     "sourceUrl": "https://opentripmap.com/en/card/W288585291",
@@ -1133,13 +1273,15 @@
     "longitude": 106.34132385253906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ong Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288585289",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Wat Kpong Ksan",
+    "city": "Vinh Long",
+    "name": "Wat Kpong Ksan Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288585289",
     "sourceUrl": "https://opentripmap.com/en/card/W288585289",
@@ -1149,13 +1291,15 @@
     "longitude": 106.34342193603516,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Wat Kpong Ksan Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288574320",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Trúc Lâm",
+    "city": "Vinh Long",
+    "name": "Truc Lam Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288574320",
     "sourceUrl": "https://opentripmap.com/en/card/W288574320",
@@ -1165,13 +1309,15 @@
     "longitude": 106.34419250488281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Truc Lam Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288579045",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Long Khánh",
+    "city": "Vinh Long",
+    "name": "Long Khanh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288579045",
     "sourceUrl": "https://opentripmap.com/en/card/W288579045",
@@ -1181,13 +1327,15 @@
     "longitude": 106.34425354003906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Khanh Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W288574349",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Koskeoseray",
+    "city": "Vinh Long",
+    "name": "Koskeoseray Pagoda",
     "source": "OpenTripMap",
     "sourceId": "W288574349",
     "sourceUrl": "https://opentripmap.com/en/card/W288574349",
@@ -1197,12 +1345,14 @@
     "longitude": 106.30352020263672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Koskeoseray Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8744612719",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTTP24",
     "source": "OpenTripMap",
     "sourceId": "N8744612719",
@@ -1213,13 +1363,15 @@
     "longitude": 106.4825439453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTTP24",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N3796385428",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Long Định",
+    "city": "Vinh Long",
+    "name": "Long Dinh",
     "source": "OpenTripMap",
     "sourceId": "N3796385428",
     "sourceUrl": "https://opentripmap.com/en/card/N3796385428",
@@ -1229,13 +1381,15 @@
     "longitude": 106.46334075927734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Dinh",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4382930892",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà làm hủ tíu",
+    "city": "Vinh Long",
+    "name": "Nha lam hu tiu",
     "source": "OpenTripMap",
     "sourceId": "N4382930892",
     "sourceUrl": "https://opentripmap.com/en/card/N4382930892",
@@ -1245,12 +1399,14 @@
     "longitude": 106.0060043334961,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha lam hu tiu",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4566036890",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "New Bridge",
     "source": "OpenTripMap",
     "sourceId": "N4566036890",
@@ -1261,12 +1417,14 @@
     "longitude": 106.11824798583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "New Bridge",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4566037089",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "New Bridge",
     "source": "OpenTripMap",
     "sourceId": "N4566037089",
@@ -1277,13 +1435,15 @@
     "longitude": 106.1240005493164,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "New Bridge",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W872194578",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà thờ Phú Đa",
+    "city": "Vinh Long",
+    "name": "Phu Da Church",
     "source": "OpenTripMap",
     "sourceId": "W872194578",
     "sourceUrl": "https://opentripmap.com/en/card/W872194578",
@@ -1293,13 +1453,15 @@
     "longitude": 106.05365753173828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Da Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4382934994",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà đan nón",
+    "city": "Vinh Long",
+    "name": "Nha dan non",
     "source": "OpenTripMap",
     "sourceId": "N4382934994",
     "sourceUrl": "https://opentripmap.com/en/card/N4382934994",
@@ -1309,13 +1471,15 @@
     "longitude": 106.00798797607422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha dan non",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4382930891",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà đan rổ",
+    "city": "Vinh Long",
+    "name": "Nha dan ro",
     "source": "OpenTripMap",
     "sourceId": "N4382930891",
     "sourceUrl": "https://opentripmap.com/en/card/N4382930891",
@@ -1325,12 +1489,14 @@
     "longitude": 106.02718353271484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha dan ro",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712120720",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTCL09",
     "source": "OpenTripMap",
     "sourceId": "N8712120720",
@@ -1341,13 +1507,15 @@
     "longitude": 106.11127471923828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTCL09",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4758805136",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Hung khánh trung B",
+    "city": "Vinh Long",
+    "name": "Hung khanh trung B",
     "source": "OpenTripMap",
     "sourceId": "N4758805136",
     "sourceUrl": "https://opentripmap.com/en/card/N4758805136",
@@ -1357,13 +1525,15 @@
     "longitude": 106.23287963867188,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Hung khanh trung B",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4758805137",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "NGÃ TƯ",
+    "city": "Vinh Long",
+    "name": "Intersection",
     "source": "OpenTripMap",
     "sourceId": "N4758805137",
     "sourceUrl": "https://opentripmap.com/en/card/N4758805137",
@@ -1373,13 +1543,15 @@
     "longitude": 106.28749084472656,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Intersection",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5027534021",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà Thờ La Mã",
+    "city": "Vinh Long",
+    "name": "La Ma Church",
     "source": "OpenTripMap",
     "sourceId": "N5027534021",
     "sourceUrl": "https://opentripmap.com/en/card/N5027534021",
@@ -1389,13 +1561,15 @@
     "longitude": 106.47762298583984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "La Ma Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W872194577",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà thờ Cần Thư",
+    "city": "Vinh Long",
+    "name": "Can Thu Church",
     "source": "OpenTripMap",
     "sourceId": "W872194577",
     "sourceUrl": "https://opentripmap.com/en/card/W872194577",
@@ -1405,12 +1579,14 @@
     "longitude": 106.22854614257812,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Can Thu Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8744210017",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTMN27",
     "source": "OpenTripMap",
     "sourceId": "N8744210017",
@@ -1421,12 +1597,14 @@
     "longitude": 106.33002471923828,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTMN27",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N7886290186",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Long Thanh Island",
     "source": "OpenTripMap",
     "sourceId": "N7886290186",
@@ -1437,13 +1615,15 @@
     "longitude": 106.36914825439453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Long Thanh Island",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4758805135",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "XÃ PHÚ ĐỨC",
+    "city": "Vinh Long",
+    "name": "XA PHU DUC",
     "source": "OpenTripMap",
     "sourceId": "N4758805135",
     "sourceUrl": "https://opentripmap.com/en/card/N4758805135",
@@ -1453,13 +1633,15 @@
     "longitude": 106.23787689208984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "XA PHU DUC",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5118677221",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà ngoại Bin",
+    "city": "Vinh Long",
+    "name": "Nha ngoai Bin",
     "source": "OpenTripMap",
     "sourceId": "N5118677221",
     "sourceUrl": "https://opentripmap.com/en/card/N5118677221",
@@ -1469,12 +1651,14 @@
     "longitude": 106.26921844482422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha ngoai Bin",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8701467517",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTMN20",
     "source": "OpenTripMap",
     "sourceId": "N8701467517",
@@ -1485,13 +1669,15 @@
     "longitude": 106.27031707763672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTMN20",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N3796391530",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Điện thờ Phật Mẫu Tiên Thủy",
+    "city": "Vinh Long",
+    "name": "Tien Thuy Mother Buddha Temple",
     "source": "OpenTripMap",
     "sourceId": "N3796391530",
     "sourceUrl": "https://opentripmap.com/en/card/N3796391530",
@@ -1501,13 +1687,15 @@
     "longitude": 106.23734283447266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tien Thuy Mother Buddha Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N3796391529",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Thánh thất Tiên Thủy - Cao Đài Tòa Thánh Tây Ninh",
+    "city": "Vinh Long",
+    "name": "Tien Thuy - Cao Dai Toa Thanh Tay Ninh Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "N3796391529",
     "sourceUrl": "https://opentripmap.com/en/card/N3796391529",
@@ -1517,13 +1705,15 @@
     "longitude": 106.24107360839844,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tien Thuy - Cao Dai Toa Thanh Tay Ninh Cao Dai Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N3796391531",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Tòa Thánh Châu Minh - Cao Đài Tiên Thiên",
+    "city": "Vinh Long",
+    "name": "Toa Thanh Chau Minh - Cao Dai Tien Thien",
     "source": "OpenTripMap",
     "sourceId": "N3796391531",
     "sourceUrl": "https://opentripmap.com/en/card/N3796391531",
@@ -1533,13 +1723,15 @@
     "longitude": 106.247314453125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Toa Thanh Chau Minh - Cao Dai Tien Thien",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N3796391536",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Thánh thất Tiên Thủy - Cao Đài ban chỉnh đạo",
+    "city": "Vinh Long",
+    "name": "Tien Thuy - Cao Dai ban chinh dao Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "N3796391536",
     "sourceUrl": "https://opentripmap.com/en/card/N3796391536",
@@ -1549,12 +1741,14 @@
     "longitude": 106.25619506835938,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tien Thuy - Cao Dai ban chinh dao Cao Dai Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712121920",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTCT42",
     "source": "OpenTripMap",
     "sourceId": "N8712121920",
@@ -1565,13 +1759,15 @@
     "longitude": 106.3414306640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTCT42",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5195152822",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "khu du lich ben tre",
+    "city": "Vinh Long",
+    "name": "Ben tre Tourist Site",
     "source": "OpenTripMap",
     "sourceId": "N5195152822",
     "sourceUrl": "https://opentripmap.com/en/card/N5195152822",
@@ -1581,12 +1777,14 @@
     "longitude": 106.36882019042969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ben tre Tourist Site",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712123918",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBT21",
     "source": "OpenTripMap",
     "sourceId": "N8712123918",
@@ -1597,12 +1795,14 @@
     "longitude": 106.3700180053711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBT21",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N7210267986",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "billiards",
     "source": "OpenTripMap",
     "sourceId": "N7210267986",
@@ -1613,12 +1813,14 @@
     "longitude": 106.38472747802734,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "billiards",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8720131917",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBT04",
     "source": "OpenTripMap",
     "sourceId": "N8720131917",
@@ -1629,12 +1831,14 @@
     "longitude": 106.35936737060547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBT04",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712121919",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBT19",
     "source": "OpenTripMap",
     "sourceId": "N8712121919",
@@ -1645,12 +1849,14 @@
     "longitude": 106.37823486328125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBT19",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712116018",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "PPC hall",
     "source": "OpenTripMap",
     "sourceId": "N8712116018",
@@ -1661,13 +1867,15 @@
     "longitude": 106.3733139038086,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "PPC hall",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W230396276",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Đình An Hội",
+    "city": "Vinh Long",
+    "name": "An Hoi Communal House",
     "source": "OpenTripMap",
     "sourceId": "W230396276",
     "sourceUrl": "https://opentripmap.com/en/card/W230396276",
@@ -1677,13 +1885,15 @@
     "longitude": 106.37700653076172,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Hoi Communal House",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N3796458160",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Thánh thất Mỹ Thạnh - Cao Đài Tòa Thánh Tây Ninh",
+    "city": "Vinh Long",
+    "name": "My Thanh - Cao Dai Toa Thanh Tay Ninh Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "N3796458160",
     "sourceUrl": "https://opentripmap.com/en/card/N3796458160",
@@ -1693,13 +1903,15 @@
     "longitude": 106.43506622314453,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "My Thanh - Cao Dai Toa Thanh Tay Ninh Cao Dai Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6326622036",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Tượng đài Đồng Khởi",
+    "city": "Vinh Long",
+    "name": "Dong Khoi Monument",
     "source": "OpenTripMap",
     "sourceId": "N6326622036",
     "sourceUrl": "https://opentripmap.com/en/card/N6326622036",
@@ -1709,13 +1921,15 @@
     "longitude": 106.3758773803711,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dong Khoi Monument",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N3796377150",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Thánh thất An Hóa",
+    "city": "Vinh Long",
+    "name": "An Hoa Cao Dai Temple",
     "source": "OpenTripMap",
     "sourceId": "N3796377150",
     "sourceUrl": "https://opentripmap.com/en/card/N3796377150",
@@ -1725,12 +1939,14 @@
     "longitude": 106.44181060791016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "An Hoa Cao Dai Temple",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712135324",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTCT44",
     "source": "OpenTripMap",
     "sourceId": "N8712135324",
@@ -1741,12 +1957,14 @@
     "longitude": 106.3900375366211,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTCT44",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712124617",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTCT16",
     "source": "OpenTripMap",
     "sourceId": "N8712124617",
@@ -1757,12 +1975,14 @@
     "longitude": 106.40052795410156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTCT16",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5659685522",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Phung or Pheonix Island",
     "source": "OpenTripMap",
     "sourceId": "N5659685522",
@@ -1773,12 +1993,14 @@
     "longitude": 106.36322021484375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phung or Pheonix Island",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5680616724",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Phung or Pheonix Island",
     "source": "OpenTripMap",
     "sourceId": "N5680616724",
@@ -1789,12 +2011,14 @@
     "longitude": 106.36349487304688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phung or Pheonix Island",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712121918",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBT12",
     "source": "OpenTripMap",
     "sourceId": "N8712121918",
@@ -1805,13 +2029,15 @@
     "longitude": 106.37569427490234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBT12",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8708004417",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Văn phòng Tổ Bến Tre",
+    "city": "Vinh Long",
+    "name": "Van phong To Ben Tre",
     "source": "OpenTripMap",
     "sourceId": "N8708004417",
     "sourceUrl": "https://opentripmap.com/en/card/N8708004417",
@@ -1821,12 +2047,14 @@
     "longitude": 106.37581634521484,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Van phong To Ben Tre",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8819699917",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBD35",
     "source": "OpenTripMap",
     "sourceId": "N8819699917",
@@ -1837,13 +2065,15 @@
     "longitude": 106.46919250488281,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBD35",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6278839473",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Chùa Viên Minh",
+    "city": "Vinh Long",
+    "name": "Vien Minh Pagoda",
     "source": "OpenTripMap",
     "sourceId": "N6278839473",
     "sourceUrl": "https://opentripmap.com/en/card/N6278839473",
@@ -1853,13 +2083,15 @@
     "longitude": 106.37743377685547,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Vien Minh Pagoda",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6461105985",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Đình Phú Tự - Cây đi sản bạch mai trăm tuổi",
+    "city": "Vinh Long",
+    "name": "Phu Tu - Cay di san bach mai tram tuoi Communal House",
     "source": "OpenTripMap",
     "sourceId": "N6461105985",
     "sourceUrl": "https://opentripmap.com/en/card/N6461105985",
@@ -1869,13 +2101,15 @@
     "longitude": 106.41246795654297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phu Tu - Cay di san bach mai tram tuoi Communal House",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4758804850",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "XÃ CẨM SƠN",
+    "city": "Vinh Long",
+    "name": "XA CAM SON",
     "source": "OpenTripMap",
     "sourceId": "N4758804850",
     "sourceUrl": "https://opentripmap.com/en/card/N4758804850",
@@ -1885,13 +2119,15 @@
     "longitude": 106.3568115234375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "XA CAM SON",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4758804849",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "XÃ CẨM SƠN",
+    "city": "Vinh Long",
+    "name": "XA CAM SON",
     "source": "OpenTripMap",
     "sourceId": "N4758804849",
     "sourceUrl": "https://opentripmap.com/en/card/N4758804849",
@@ -1901,13 +2137,15 @@
     "longitude": 106.38009643554688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "XA CAM SON",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4758805138",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "NGÃ TƯ",
+    "city": "Vinh Long",
+    "name": "Intersection",
     "source": "OpenTripMap",
     "sourceId": "N4758805138",
     "sourceUrl": "https://opentripmap.com/en/card/N4758805138",
@@ -1917,13 +2155,15 @@
     "longitude": 106.36396026611328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Intersection",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4758805139",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "TÂN TRUNG",
+    "city": "Vinh Long",
+    "name": "TAN TRUNG",
     "source": "OpenTripMap",
     "sourceId": "N4758805139",
     "sourceUrl": "https://opentripmap.com/en/card/N4758805139",
@@ -1933,13 +2173,15 @@
     "longitude": 106.39832305908203,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TAN TRUNG",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4374995098",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "từ đường ông Trần Quế Tử",
+    "city": "Vinh Long",
+    "name": "tu duong ong Tran Que Tu",
     "source": "OpenTripMap",
     "sourceId": "N4374995098",
     "sourceUrl": "https://opentripmap.com/en/card/N4374995098",
@@ -1949,13 +2191,15 @@
     "longitude": 106.36309051513672,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "tu duong ong Tran Que Tu",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W230395519",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Bảo tàng tỉnh",
+    "city": "Vinh Long",
+    "name": "Provincial Museum",
     "source": "OpenTripMap",
     "sourceId": "W230395519",
     "sourceUrl": "https://opentripmap.com/en/card/W230395519",
@@ -1965,13 +2209,15 @@
     "longitude": 106.37422943115234,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Provincial Museum",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4374974795",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "nhà cổ bên kia cầu",
+    "city": "Vinh Long",
+    "name": "Ben kia cau Historic House",
     "source": "OpenTripMap",
     "sourceId": "N4374974795",
     "sourceUrl": "https://opentripmap.com/en/card/N4374974795",
@@ -1981,13 +2227,15 @@
     "longitude": 106.37078094482422,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ben kia cau Historic House",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4758804848",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Phường 8 TP Bến Tre",
+    "city": "Vinh Long",
+    "name": "Phuong 8 TP Ben Tre",
     "source": "OpenTripMap",
     "sourceId": "N4758804848",
     "sourceUrl": "https://opentripmap.com/en/card/N4758804848",
@@ -1997,12 +2245,14 @@
     "longitude": 106.38702392578125,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Phuong 8 TP Ben Tre",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4102705889",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Galaxy Cinema",
     "source": "OpenTripMap",
     "sourceId": "N4102705889",
@@ -2013,13 +2263,15 @@
     "longitude": 106.37675476074219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Galaxy Cinema",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W230395981",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Rạp Lê Anh Xuân",
+    "city": "Vinh Long",
+    "name": "Le Anh Xuan Cinema",
     "source": "OpenTripMap",
     "sourceId": "W230395981",
     "sourceUrl": "https://opentripmap.com/en/card/W230395981",
@@ -2029,13 +2281,15 @@
     "longitude": 106.37570190429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Le Anh Xuan Cinema",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5371753021",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "vũng liêm nhà Thuận",
+    "city": "Vinh Long",
+    "name": "vung liem nha Thuan",
     "source": "OpenTripMap",
     "sourceId": "N5371753021",
     "sourceUrl": "https://opentripmap.com/en/card/N5371753021",
@@ -2045,12 +2299,14 @@
     "longitude": 106.11579132080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "vung liem nha Thuan",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4349885989",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "VN Pk Ben Tre",
     "source": "OpenTripMap",
     "sourceId": "N4349885989",
@@ -2061,13 +2317,15 @@
     "longitude": 106.38983917236328,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "VN Pk Ben Tre",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4382930890",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà đan rế",
+    "city": "Vinh Long",
+    "name": "Nha dan re",
     "source": "OpenTripMap",
     "sourceId": "N4382930890",
     "sourceUrl": "https://opentripmap.com/en/card/N4382930890",
@@ -2077,13 +2335,15 @@
     "longitude": 106.02937316894531,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Nha dan re",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4382933791",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Lò gạch",
+    "city": "Vinh Long",
+    "name": "Lo gach",
     "source": "OpenTripMap",
     "sourceId": "N4382933791",
     "sourceUrl": "https://opentripmap.com/en/card/N4382933791",
@@ -2093,12 +2353,14 @@
     "longitude": 106.04630279541016,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Lo gach",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6191483685",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Ancient House",
     "source": "OpenTripMap",
     "sourceId": "N6191483685",
@@ -2109,12 +2371,14 @@
     "longitude": 106.01033782958984,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ancient House",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4566036694",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Coconut Factory and Shop",
     "source": "OpenTripMap",
     "sourceId": "N4566036694",
@@ -2125,12 +2389,14 @@
     "longitude": 106.37715148925781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Coconut Factory and Shop",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5661418822",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Quy or Tortoise Island",
     "source": "OpenTripMap",
     "sourceId": "N5661418822",
@@ -2141,13 +2407,15 @@
     "longitude": 106.38463592529297,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Quy or Tortoise Island",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N5152922021",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà thờ đức mẹ la mã",
+    "city": "Vinh Long",
+    "name": "Duc me la ma Church",
     "source": "OpenTripMap",
     "sourceId": "N5152922021",
     "sourceUrl": "https://opentripmap.com/en/card/N5152922021",
@@ -2157,12 +2425,14 @@
     "longitude": 106.47718811035156,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Duc me la ma Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4566036891",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Catholic Church",
     "source": "OpenTripMap",
     "sourceId": "N4566036891",
@@ -2173,13 +2443,15 @@
     "longitude": 106.21855163574219,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Catholic Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4758805140",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "XÃ PHÚ KHÁNH",
+    "city": "Vinh Long",
+    "name": "XA PHU KHANH",
     "source": "OpenTripMap",
     "sourceId": "N4758805140",
     "sourceUrl": "https://opentripmap.com/en/card/N4758805140",
@@ -2189,12 +2461,14 @@
     "longitude": 106.44735717773438,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "XA PHU KHANH",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8716478917",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "TVDI03",
     "source": "OpenTripMap",
     "sourceId": "N8716478917",
@@ -2205,13 +2479,15 @@
     "longitude": 106.50117492675781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TVDI03",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_W872194576",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà thờ Rạch Giồng",
+    "city": "Vinh Long",
+    "name": "Rach Giong Church",
     "source": "OpenTripMap",
     "sourceId": "W872194576",
     "sourceUrl": "https://opentripmap.com/en/card/W872194576",
@@ -2221,12 +2497,14 @@
     "longitude": 106.52090454101562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Rach Giong Church",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712124518",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTTP39",
     "source": "OpenTripMap",
     "sourceId": "N8712124518",
@@ -2237,12 +2515,14 @@
     "longitude": 106.62950134277344,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTTP39",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8762856017",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBI24",
     "source": "OpenTripMap",
     "sourceId": "N8762856017",
@@ -2253,12 +2533,14 @@
     "longitude": 106.61185455322266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBI24",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8720452017",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTTP07",
     "source": "OpenTripMap",
     "sourceId": "N8720452017",
@@ -2269,12 +2551,14 @@
     "longitude": 106.6602554321289,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTTP07",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8716513917",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "TVDI18",
     "source": "OpenTripMap",
     "sourceId": "N8716513917",
@@ -2285,12 +2569,14 @@
     "longitude": 106.57373046875,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "TVDI18",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712123922",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTTP40",
     "source": "OpenTripMap",
     "sourceId": "N8712123922",
@@ -2301,12 +2587,14 @@
     "longitude": 106.60550689697266,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTTP40",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_Q41179",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Mekong River",
     "source": "OpenTripMap",
     "sourceId": "Q41179",
@@ -2317,12 +2605,14 @@
     "longitude": 106.7431640625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Mekong River",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712123924",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBI26",
     "source": "OpenTripMap",
     "sourceId": "N8712123924",
@@ -2333,12 +2623,14 @@
     "longitude": 106.56419372558594,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBI26",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712124218",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBI42",
     "source": "OpenTripMap",
     "sourceId": "N8712124218",
@@ -2349,12 +2641,14 @@
     "longitude": 106.56172180175781,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBI42",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N7883495185",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Tan Buu Pagoda (Chua Tan Buu)",
     "source": "OpenTripMap",
     "sourceId": "N7883495185",
@@ -2365,12 +2659,14 @@
     "longitude": 106.63141632080078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Tan Buu Pagoda (Chua Tan Buu)",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N7883495285",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "Salt Farms and Thatched Huts",
     "source": "OpenTripMap",
     "sourceId": "N7883495285",
@@ -2381,13 +2677,15 @@
     "longitude": 106.63742065429688,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Salt Farms and Thatched Huts",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6543640061",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Nhà Hát Ba Tri",
+    "city": "Vinh Long",
+    "name": "Ba Tri Theater",
     "source": "OpenTripMap",
     "sourceId": "N6543640061",
     "sourceUrl": "https://opentripmap.com/en/card/N6543640061",
@@ -2397,12 +2695,14 @@
     "longitude": 106.59259796142578,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Ba Tri Theater",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8762857817",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBI25",
     "source": "OpenTripMap",
     "sourceId": "N8762857817",
@@ -2413,13 +2713,15 @@
     "longitude": 106.5847396850586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBI25",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6543734278",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Bửu Mỹ Tự",
+    "city": "Vinh Long",
+    "name": "Buu My Tu",
     "source": "OpenTripMap",
     "sourceId": "N6543734278",
     "sourceUrl": "https://opentripmap.com/en/card/N6543734278",
@@ -2429,12 +2731,14 @@
     "longitude": 106.583984375,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Buu My Tu",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712123923",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBD28",
     "source": "OpenTripMap",
     "sourceId": "N8712123923",
@@ -2445,13 +2749,15 @@
     "longitude": 106.55947875976562,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBD28",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8748069917",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Phà Bến Cát - B",
+    "city": "Vinh Long",
+    "name": "Pha Ben Cat - B",
     "source": "OpenTripMap",
     "sourceId": "N8748069917",
     "sourceUrl": "https://opentripmap.com/en/card/N8748069917",
@@ -2461,13 +2767,15 @@
     "longitude": 106.5426025390625,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Pha Ben Cat - B",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4761236023",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "XÃ AN HIỆP",
+    "city": "Vinh Long",
+    "name": "XA AN HIEP",
     "source": "OpenTripMap",
     "sourceId": "N4761236023",
     "sourceUrl": "https://opentripmap.com/en/card/N4761236023",
@@ -2477,13 +2785,15 @@
     "longitude": 106.55030822753906,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "XA AN HIEP",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N4761236022",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "XÃ NGÃI TRUNG",
+    "city": "Vinh Long",
+    "name": "XA NGAI TRUNG",
     "source": "OpenTripMap",
     "sourceId": "N4761236022",
     "sourceUrl": "https://opentripmap.com/en/card/N4761236022",
@@ -2493,12 +2803,14 @@
     "longitude": 106.5300521850586,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "XA NGAI TRUNG",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N8712120719",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
+    "city": "Vinh Long",
     "name": "BTBD01",
     "source": "OpenTripMap",
     "sourceId": "N8712120719",
@@ -2509,13 +2821,15 @@
     "longitude": 106.69206237792969,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "BTBD01",
+    "cityEn": "Vinh Long"
   },
   {
     "id": "OTM_VN_86_N6460785287",
     "destinationId": "VN_86",
-    "city": "Vĩnh Long",
-    "name": "Đập Ba Lai",
+    "city": "Vinh Long",
+    "name": "Dap Ba Lai",
     "source": "OpenTripMap",
     "sourceId": "N6460785287",
     "sourceUrl": "https://opentripmap.com/en/card/N6460785287",
@@ -2525,6 +2839,8 @@
     "longitude": 106.63239288330078,
     "priceVnd": null,
     "durationMin": null,
-    "openingHours": null
+    "openingHours": null,
+    "nameEn": "Dap Ba Lai",
+    "cityEn": "Vinh Long"
   }
 ]

@@ -1,25 +1,25 @@
 import { useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation, useNavigate } from 'react-router-dom'
-import { clearSelectedPlan } from '../../services/api.js'
+import { resetCurrentTrip } from '../../services/api.js'
 import Icon from './Icon.jsx'
+import { useAuth } from '../../auth/AuthContext.jsx'
 
-const STEPS = [
-  { to: '/', end: true, step: '1', label: 'Plan a trip', hint: 'Dates, budget and style' },
-  { to: '/results', step: '2', label: 'Compare', hint: 'Verified plans side by side' },
-  { to: '/selected', step: '3', label: 'Your trip', hint: 'Schedule, costs and changes' },
+const NAV_LINKS = [
+  { to: '/', label: 'Plan a trip', icon: 'sparkle' },
+  { to: '/results', label: 'Compare plans', icon: 'route' },
+  { to: '/selected', label: 'Your itinerary', icon: 'check' },
+  { to: '/my-trips', label: 'My Trips', icon: 'bookmark' },
 ]
 
 export default function Navbar() {
+  const { user, signOut } = useAuth()
   const navigate = useNavigate()
   const location = useLocation()
   const [open, setOpen] = useState(false)
   const headerRef = useRef(null)
   const toggleRef = useRef(null)
   const firstLinkRef = useRef(null)
-  const isHome = location.pathname === '/'
   const isWelcome = location.pathname === '/welcome'
-  const isWide = isWelcome
-  const showCta = !isHome && !isWelcome
 
   useEffect(() => {
     setOpen(false)
@@ -39,7 +39,7 @@ export default function Navbar() {
         setOpen(false)
       }
     }
-    const desktop = window.matchMedia('(min-width: 861px)')
+    const desktop = window.matchMedia('(min-width: 1041px)')
     const onDesktop = (event) => {
       if (event.matches) setOpen(false)
     }
@@ -65,13 +65,13 @@ export default function Navbar() {
   }, [open])
 
   const startNewTrip = () => {
-    sessionStorage.removeItem('tpva-travel-request')
-    sessionStorage.removeItem('tpva-ai-plan')
-    clearSelectedPlan()
+    resetCurrentTrip()
     setOpen(false)
     navigate('/')
     window.scrollTo({ top: 0, behavior: 'instant' })
   }
+
+  const navClass = ({ isActive }) => `header-nav-link${isActive ? ' is-active' : ''}`
 
   return (
     <>
@@ -79,92 +79,97 @@ export default function Navbar() {
         Skip to main content
       </a>
 
-      <header className="site-header no-print" ref={headerRef}>
-        <div className={`site-header-inner${isWide ? ' is-wide' : ''}`}>
-          <NavLink to="/welcome" className="site-brand">
+      <header className={`site-header no-print${open ? ' is-menu-open' : ''}`} ref={headerRef}>
+        <div className={`site-header-inner${isWelcome ? ' is-wide' : ''}`}>
+          <NavLink to="/welcome" className="site-brand" aria-label="Travel Assistant home">
             <span className="brand-mark" aria-hidden="true">
               <Icon name="compass" size={20} />
             </span>
             <span className="brand-copy">
               <strong>Travel Assistant</strong>
-              <span>Personal trip planner</span>
+              <span>Plan, compare, save</span>
             </span>
           </NavLink>
 
-          <nav className="header-nav" aria-label="Trip steps">
-            {STEPS.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.end}
-                className={({ isActive }) =>
-                  `header-nav-link${isActive ? ' is-active' : ''}`
-                }
-              >
-                <span className="nav-step" aria-hidden="true">
-                  {item.step}
-                </span>
-                <span>{item.label}</span>
+          <nav className="header-nav" aria-label="Primary">
+            {NAV_LINKS.map((link) => (
+              <NavLink key={link.to} to={link.to} className={navClass}>
+                <Icon name={link.icon} size={16} />
+                <span>{link.label}</span>
               </NavLink>
             ))}
           </nav>
 
-          {showCta && (
+          <div className="header-actions">
+            {user ? (
+              <button type="button" className="header-account-button" onClick={signOut}>
+                Sign out
+              </button>
+            ) : (
+              <NavLink to="/signin" className="header-account-button header-account-button--signin">
+                Sign in
+              </NavLink>
+            )}
+            <button type="button" className="header-cta" onClick={startNewTrip} title="Start planning a new trip">
+              <Icon name="refresh" size={16} />
+              New trip
+            </button>
             <button
               type="button"
-              className="header-cta"
-              onClick={startNewTrip}
-              title="Clear this trip and open a fresh planning form"
+              ref={toggleRef}
+              className="menu-toggle"
+              aria-expanded={open}
+              aria-controls="mobile-menu"
+              aria-label={open ? 'Close menu' : 'Open menu'}
+              onClick={() => setOpen((value) => !value)}
             >
-              <Icon name="refresh" size={16} />
-              Start a new trip
+              <Icon name={open ? 'close' : 'menu'} size={22} />
             </button>
-          )}
-
-          <button
-            type="button"
-            ref={toggleRef}
-            className="menu-toggle"
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            aria-label={open ? 'Close menu' : 'Open menu'}
-            onClick={() => setOpen((value) => !value)}
-          >
-            <Icon name={open ? 'close' : 'menu'} size={22} />
-          </button>
+          </div>
         </div>
 
+        {open && (
+          <div
+            className="mobile-menu-backdrop"
+            aria-hidden="true"
+            onClick={() => setOpen(false)}
+          />
+        )}
+
         <div id="mobile-menu" className={`mobile-menu${open ? ' is-open' : ''}`}>
-          <nav className="mobile-nav" aria-label="Trip steps">
-            {STEPS.map((item, index) => (
+          <nav className="mobile-nav" aria-label="Mobile">
+            {NAV_LINKS.map((link, index) => (
               <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.end}
+                key={link.to}
+                to={link.to}
                 ref={index === 0 ? firstLinkRef : undefined}
+                className={({ isActive }) => `mobile-nav-link${isActive ? ' is-active' : ''}`}
                 onClick={() => setOpen(false)}
-                className={({ isActive }) =>
-                  `mobile-nav-link${isActive ? ' is-active' : ''}`
-                }
               >
-                <span className="nav-step" aria-hidden="true">
-                  {item.step}
-                </span>
+                <Icon name={link.icon} size={18} />
                 <span className="mobile-nav-copy">
-                  <strong>{item.label}</strong>
-                  <span>{item.hint}</span>
+                  <strong>{link.label}</strong>
                 </span>
-                <Icon name="arrowRight" size={17} />
+                <Icon name="arrowRight" size={16} />
               </NavLink>
             ))}
           </nav>
 
-          {showCta && (
+          <div className="mobile-account">
+            {user ? (
+              <button type="button" className="mobile-auth-btn" onClick={() => { signOut(); setOpen(false) }}>
+                Sign out
+              </button>
+            ) : (
+              <NavLink to="/signin" className="mobile-auth-btn mobile-auth-btn--primary" onClick={() => setOpen(false)}>
+                Sign in
+              </NavLink>
+            )}
             <button type="button" className="mobile-cta" onClick={startNewTrip}>
               <Icon name="refresh" size={17} />
               Start a new trip
             </button>
-          )}
+          </div>
         </div>
       </header>
     </>

@@ -31,7 +31,6 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 │   │   │   │   └── transport.json
 │   │   │   ├── NhaTrang/              # Same four files, including empty []
 │   │   │   ├── DaNang/
-│   │   │   ├── routing_points.json
 │   │   │   └── travel_matrix.json
 │   │   ├── schemas/                  # Pydantic schemas & JSON validation schemas
 │   │   │   ├── candidate_plan.py
@@ -44,7 +43,7 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 │   │   ├── services/                 # Business logic & LLM services
 │   │   │   ├── ai/
 │   │   │   │   ├── context_builder.py
-│   │   │   │   ├── gemini_client.py
+│   │   │   │   ├── freemodel_client.py
 │   │   │   │   ├── itinerary_generator.py
 │   │   │   │   └── prompt_templates.py
 │   │   │   ├── data_service.py
@@ -52,7 +51,6 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 │   │   │   └── planning_service.py
 │   │   └── main.py                   # FastAPI application entrypoint
 │   ├── scripts/
-│   │   └── gemini_demo.py
 │   ├── tests/                        # Unit and integration test suite
 │   │   ├── fixtures/
 │   │   ├── m3_fakes.py
@@ -70,7 +68,7 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 │   ├── api_contract.md
 │   ├── architecture.md
 │   ├── feasibility_rules.md
-│   ├── m3-gemini.md
+│   ├── m3-freemodel.md
 │   ├── m3-llm-comparison.md
 │   ├── m3-test-output.txt
 │   ├── problem_formulation.md
@@ -117,7 +115,7 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 | `backend/app/schemas/`                                            | Pydantic schemas + CandidatePlan JSON schema          | Khánh           |
 | `backend/app/services/input_service.py`                           | Request validation/normalization                      | Khánh           |
 | `backend/app/services/data_service.py`, `backend/app/data/`     | Curated dataset + repository                          | Thư Anh         |
-| `backend/app/services/ai/`                                        | Gemini client, context, prompts, candidate generation | Thiện           |
+| `backend/app/services/ai/`                                        | FreeModel client, context, prompts, candidate generation | Thiện           |
 | `backend/app/algorithms/`                                         | Feasibility, costs, schedule/travel checks, ranking   | Sand             |
 | `backend/tests/`                                                  | Each member tests their own module                    | all              |
 | `docs/`                                                           | Design and test documentation                         | all              |
@@ -128,8 +126,9 @@ Place data is grouped by destination. `destinations.json` maps each destination
 ID to a readable `dataFolder` such as `Hue`, `NhaTrang` or `DaNang`. Each folder
 contains `attractions.json`, `restaurants.json`, `accomodation.json` and
 `transport.json` (reference fares). See
-[dataset management](backend/app/data/README.md). Former OpenTripMap/Hue
-snapshots are archived for provenance and are not loaded separately.
+[dataset management](backend/app/data/README.md). Many attractions were
+originally imported from OpenTripMap; those snapshots are archived for
+provenance and the import tooling has been removed.
 
 Requires Python 3.11+ (backend) and Node 20+ (frontend only).
 
@@ -144,7 +143,11 @@ python -m pytest
 python -m uvicorn app.main:app --reload --port 3001
 ```
 
-Then fill `CODEX_API_KEY` in `backend/.env` (server only, never commit). The base URL is already `https://api.ccpro.cn/v1`. Health check: http://localhost:3001/health, API docs: http://localhost:3001/docs
+Set `FREEMODEL_API_KEY` in `backend/.env`, then restart the backend. FreeModel
+(`https://freemodel.in/v1`, model `gpt-6-luna`) is the only AI provider.
+Travel times come from the dataset's `travel_matrix.json`; there is no external
+routing service.
+Health check: http://localhost:3001/health, API docs: http://localhost:3001/docs
 
 ```bash
 # frontend (new terminal)
@@ -155,12 +158,28 @@ npm run dev
 
 Frontend: http://localhost:5173
 
+### Google Sign-In and My Trips
+
+1. In Google Cloud Console, create an OAuth 2.0 **Web application** client. Add
+   `http://localhost:5173` to Authorized JavaScript origins. No client secret is
+   used by this app.
+2. Copy `backend/.env.example` to `backend/.env` and set `GOOGLE_CLIENT_ID`.
+3. Copy `frontend/.env.example` to `frontend/.env` and set
+   `VITE_GOOGLE_CLIENT_ID` to the same client ID, then restart Vite.
+4. Set `TRIPS_DATABASE_PATH` to a path on persistent storage for a deployed
+   instance. The local default is `backend/data/travel-va.sqlite3`.
+
+The browser sends the Google ID token as `Authorization: Bearer <token>` only to
+the Travel VA API. FastAPI validates its signature, issuer, expiry and audience,
+then derives ownership from Google's stable `sub` claim. Tokens and secrets are
+not logged or stored in the trips database.
+
 ## Rules
 
 - Branch per task: `feat/<member>-<topic>`; merge through a reviewed pull request; one GitHub issue per task.
-- Never commit `.env` or any API key. The Gemini key lives only in `backend/.env`; the frontend never sees it.
+- Never commit `.env` or any API key. The FreeModel key lives only in `backend/.env`; the frontend never sees it.
 - LLM output is a *candidate*: only the deterministic checks in `algorithms/` can mark a plan FEASIBLE.
 - Unknown prices/hours/travel times stay `null` ("No data available"); never treat them as 0.
 
-For the optional FreeModel provider, configuration and verification limits, see
+For FreeModel configuration and verification, see
 [FreeModel integration (M3)](docs/m3-freemodel.md).

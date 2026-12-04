@@ -2,7 +2,7 @@
 
 Usage (from backend/):
     python -m scripts.run_acceptance_scenarios --base-url http://localhost:3001 \
-        [--osrm-timeout-base-url http://localhost:3002] --out ../docs/evidence/tpva-54
+        --out ../docs/evidence/tpva-54
 
 Each scenario's request and raw JSON response is saved, then compared with the
 expected result in tests/fixtures/acceptance/hue_scenarios.json. A scenario that
@@ -32,8 +32,8 @@ def judge(scenario, http, body):
     """Return (verdict, notes). Verdict is PASS, FAIL or BLOCKED."""
     exp = scenario["expected"]
     notes = []
-    if isinstance(body, dict) and body.get("error") == "CONFIG" and "GEMINI_API_KEY" in scenario.get("requires", []):
-        return "BLOCKED", ["GEMINI_API_KEY is not configured on this server; Gemini was not called."]
+    if isinstance(body, dict) and body.get("error") == "CONFIG" and "FREEMODEL_API_KEY" in scenario.get("requires", []):
+        return "BLOCKED", ["FREEMODEL_API_KEY is not configured on this server; FreeModel was not called."]
     allowed = [int(x) for x in str(exp["http"]).split("|")]
     if http not in allowed:
         notes.append(f"HTTP {http}, expected {exp['http']}")
@@ -115,7 +115,7 @@ def run(base_urls, out_dir):
     summary = {
         "ranAt": datetime.now(timezone.utc).isoformat(),
         "baseUrls": base_urls,
-        "geminiKeyConfigured": bool(os.getenv("GEMINI_API_KEY")),
+        "freemodelKeyConfigured": bool(os.getenv("FREEMODEL_API_KEY")),
         "counts": {v: sum(r["verdict"] == v for r in results) for v in ("PASS", "FAIL", "BLOCKED")},
         "results": [{k: r.get(k) for k in ("id", "endpoint", "httpStatus", "actualStatus", "actualError",
                                            "checkCodes", "verdict", "notes", "owner")} for r in results],
@@ -127,10 +127,9 @@ def run(base_urls, out_dir):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-url", default="http://localhost:3001")
-    parser.add_argument("--osrm-timeout-base-url", default=None)
     parser.add_argument("--out", default="../docs/evidence/tpva-54")
     args = parser.parse_args()
-    summary = run({"default": args.base_url, "osrm_timeout": args.osrm_timeout_base_url}, Path(args.out))
+    summary = run({"default": args.base_url}, Path(args.out))
     for row in summary["results"]:
         print(f"{row['verdict']:8} {row['id']:40} HTTP {row['httpStatus']} {row['actualStatus'] or row['actualError'] or ''} {'; '.join(row['notes'] or [])}")
     print(summary["counts"])

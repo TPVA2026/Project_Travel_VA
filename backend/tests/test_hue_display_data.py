@@ -43,7 +43,7 @@ def test_frontend_manifest_matches_loaded_places_and_preserves_booking_uncertain
     assert sum(bool(h['images']) for h in hotels.values()) == 13
     assert hotels['HOTEL_H_EMM_DELUXE']['images'] == hotels['HOTEL_H_EMM_FAMILY']['images']
     assert hotels['ACCOM_H_01']['bookingComReference']['identityStatus'] == 'user_confirmed_identity'
-    assert hotels['ACCOM_H_01']['address'] == '10 Trần Hữu Dực, Huế'
+    assert hotels['ACCOM_H_01']['address'] == '10 Tran Huu Duc, Hue'
     assert len({h['name'] for h in hotels.values()}) == 12
     assert sorted(h['id'] for h in hotels.values() if h['id'].startswith('ACCOM_H_')) == [f'ACCOM_H_{i:02d}' for i in range(1, 11)]
     assert hotels['ACCOM_H_06']['bookingComReference']['url'].endswith('/sankofa-village-hill-resort-spa.html')
