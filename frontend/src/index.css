@@ -14481,3 +14481,12 @@ body {
   .pqv-card, .pqv-dot, .pqv-nav-btn { transition: none; }
   .pqv-info { animation: none; }
 }
+
+/* Loaders stay animated even when the OS asks to reduce motion (otherwise they look frozen). */
+@media (prefers-reduced-motion: reduce) {
+  .loading-spinner,
+  .loading-plane {
+    animation-iteration-count: infinite !important;
+    animation-duration: 2.4s !important;
+  }
+}
