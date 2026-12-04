@@ -313,8 +313,8 @@
     "rate": 2,
     "latitude": 15.995306015014648,
     "longitude": 107.9947280883789,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 950000,
+    "durationMin": 240,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Ba Na Hills",
@@ -322,7 +322,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4122433690"
-    ]
+    ],
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "relaxation",
+    "description": "Công viên trên núi có Cầu Vàng, khu làng Pháp và vườn hoa.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_48_Q18737237",
@@ -7573,8 +7582,8 @@
     "rate": 3,
     "latitude": 16.061153411865234,
     "longitude": 108.22789764404297,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 30,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Dragon Bridge",
@@ -7583,7 +7592,19 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q5305270",
       "https://en.wikipedia.org/wiki/Dragon_Bridge_%28Da_Nang%29"
-    ]
+    ],
+    "planningOpeningHours": "17:00 - 22:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "nameVi": "Cầu Rồng",
+    "category": "sightseeing",
+    "description": "Cây cầu bắc qua sông Hàn có thân hình rồng uốn dọc mặt cầu. Hai bờ sông là nơi ngắm cầu và chụp ảnh khi thành phố lên đèn.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED",
+    "showScheduleNote": "Màn phun lửa và nước được cổng du lịch công bố khoảng 21:00 tối thứ Sáu đến Chủ Nhật. Đây là giờ biểu diễn.",
+    "showScheduleSourceUrl": "https://danangfantasticity.com/en/nhung-khung-gio-vang-cho-lich-trinh-kham-pha-da-nang"
   },
   {
     "id": "OTM_VN_48_N8260988017",
@@ -7805,8 +7826,8 @@
     "rate": 3,
     "latitude": 16.00402069091797,
     "longitude": 108.26277160644531,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 40000,
+    "durationMin": 120,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Marble Mountains",
@@ -7815,7 +7836,18 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q6755207",
       "https://en.wikipedia.org/wiki/Ng%C5%A9_H%C3%A0nh_S%C6%A1n"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "nameVi": "Ngũ Hành Sơn",
+    "category": "nature",
+    "description": "Quần thể núi đá vôi có đường bậc đá dẫn tới chùa và hang động. Lịch mẫu tập trung vào ngọn Thủy Sơn, nơi có chùa Tam Thai và động Huyền Không.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceSourceUrl": "https://danangfantasticity.com/en/di-tich-quoc-gia-dac-biet/danh-thang-ngu-hanh-son",
+    "priceNote": "Vé người lớn vào ngọn Thủy Sơn, chưa gồm thang máy hoặc vé Động Âm Phủ."
   },
   {
     "id": "OTM_VN_48_N4423177890",
@@ -7852,8 +7884,8 @@
     "rate": 3,
     "latitude": 16.100324630737305,
     "longitude": 108.27786254882812,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 60,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Linh Ung Pagoda",
@@ -7861,7 +7893,18 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4944327526"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "nameVi": "Chùa Linh Ứng Bãi Bụt",
+    "category": "culture",
+    "description": "Chùa trên bán đảo Sơn Trà có sân rộng và tượng Quan Thế Âm hướng ra biển. Từ sân có thể nhìn xuống bờ biển và thành phố.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceSourceUrl": "https://danangfantasticity.com/tin-tuc/gia-ve-cac-diem-tham-quan-tai-da-nang-2023.html",
+    "priceNote": "Nguồn ghi miễn phí tham quan."
   },
   {
     "id": "OTM_VN_48_N4417049692",
@@ -7875,8 +7918,8 @@
     "rate": 3,
     "latitude": 16.187467575073242,
     "longitude": 108.13082122802734,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 45,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Hai Van Pass",
@@ -7884,7 +7927,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4417049692"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "nature",
+    "description": "Các điểm dừng trên đèo nhìn xuống bờ biển và những sườn núi.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_48_W302872188",
@@ -7898,9 +7950,9 @@
     "rate": 3,
     "latitude": 16.060142517089844,
     "longitude": 108.22306060791016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 60000,
+    "durationMin": 90,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Da Nang",
     "nameEn": "Museum of Cham Sculpture",
     "intro": "Wikidata identifies Museum of Cham Sculpture as a museum in Da Nang, Vietnam.",
@@ -7908,7 +7960,15 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q6940790",
       "https://en.wikipedia.org/wiki/Museum_of_Cham_Sculpture"
-    ]
+    ],
+    "category": "culture",
+    "description": "Các phòng trưng bày giới thiệu tượng đá, phù điêu và nghệ thuật Chăm Pa.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED",
+    "openingHoursSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html"
   },
   {
     "id": "OTM_VN_48_Q74723",
@@ -9167,8 +9227,8 @@
     "rate": 1,
     "latitude": 16.051313400268555,
     "longitude": 108.23090362548828,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 25,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Love Bridge",
@@ -9176,7 +9236,16 @@
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5072875821"
-    ]
+    ],
+    "planningOpeningHours": "16:00 - 22:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "sightseeing",
+    "description": "Lối đi ven sông có đèn trang trí hình trái tim và tầm nhìn hướng về Cầu Rồng.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_48_N5273998830",
@@ -9420,8 +9489,8 @@
     "rate": 1,
     "latitude": 16.06291389465332,
     "longitude": 108.22986602783203,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 20,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Dragon Carp Fountain Statue",
@@ -9429,7 +9498,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5272119221"
-    ]
+    ],
+    "planningOpeningHours": "16:00 - 22:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "sightseeing",
+    "description": "Tượng cá chép hóa rồng nằm gần Cầu Tình Yêu, cạnh lối đi ngắm sông Hàn.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_48_N7027625985",
@@ -9765,8 +9843,8 @@
     "rate": 1,
     "latitude": 16.094852447509766,
     "longitude": 108.22042846679688,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 25,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Cau Thuan Phuoc Bridge",
@@ -9774,7 +9852,16 @@
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5273999121"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 19:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "sightseeing",
+    "description": "Cây cầu dây võng bắc qua cửa sông Hàn, có góc nhìn ra vịnh và đường chân trời thành phố.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_48_N4301384195",
@@ -10248,8 +10335,8 @@
     "rate": 1,
     "latitude": 16.1038875579834,
     "longitude": 108.30078125,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 120,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Son Tra",
@@ -10257,7 +10344,16 @@
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W217463413"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 16:30",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "nature",
+    "description": "Bán đảo có rừng ven biển, các bãi nhỏ và điểm nhìn ra thành phố.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_48_N4222784590",
@@ -11032,8 +11128,8 @@
     "rate": 1,
     "latitude": 16.066682815551758,
     "longitude": 108.22306060791016,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 30,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Da Nang Cathedral",
@@ -11041,7 +11137,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/404714309"
-    ]
+    ],
+    "planningOpeningHours": "09:00 - 11:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Nhà thờ trên đường Trần Phú có tháp cao và tượng gà trên đỉnh.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_48_N8687405219",
@@ -11423,8 +11528,8 @@
     "rate": 1,
     "latitude": 16.124364852905273,
     "longitude": 108.22100067138672,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 30000,
+    "durationMin": 60,
     "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Tien Sa Beach",
@@ -11432,7 +11537,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/630377259"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "relaxation",
+    "description": "Bãi biển ở Sơn Trà, phù hợp để dạo ven nước và ngắm vịnh.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_48_N3076962095",
@@ -11860,16 +11974,24 @@
     "rate": 1,
     "latitude": 16.07126235961914,
     "longitude": 108.21771240234375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 60,
+    "openingHours": "08:00 - 17:00",
     "cityEn": "Da Nang",
     "nameEn": "DaNang Fine Arts Museum",
     "intro": "DaNang Fine Arts Museum is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4294056396"
-    ]
+    ],
+    "category": "culture",
+    "description": "Bảo tàng giới thiệu mỹ thuật hiện đại, mỹ thuật dân gian và đồ thủ công.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED",
+    "openingHoursSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html"
   },
   {
     "id": "OTM_VN_48_N4692968491",
@@ -14124,5 +14246,55 @@
     "introSources": [
       "https://www.openstreetmap.org/way/846161685"
     ]
+  },
+  {
+    "planningOpeningHours": "06:00 - 18:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "id": "ATTR_VN_48_MY_KHE",
+    "destinationId": "VN_48",
+    "name": "Mỹ Khê Beach",
+    "category": "relaxation",
+    "description": "Dải cát ven thành phố là nơi đi dạo, ngắm bình minh và quan sát sinh hoạt ven biển.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED",
+    "source": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "sourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "latitude": 16.07031,
+    "longitude": 108.2464,
+    "coordinateSourceUrl": "https://mapcarta.com/29659928",
+    "coordinateKind": "AREA_POINT",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": null,
+    "nameEn": "Mỹ Khê Beach",
+    "cityEn": "Da Nang"
+  },
+  {
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "id": "ATTR_VN_48_CHILDRENS_CULTURAL_CENTER",
+    "destinationId": "VN_48",
+    "name": "Da Nang Children’s Cultural Center",
+    "category": "culture",
+    "description": "Công trình trên đường 2 Tháng 9 có các mảng màu và hình khối lấy cảm hứng từ trò xếp hình Tangram.",
+    "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "durationStatus": "ESTIMATED",
+    "source": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "sourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "latitude": 16.0388491,
+    "longitude": 108.2254356,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/way/667422707",
+    "coordinateKind": "PROPERTY_POINT",
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": null,
+    "nameEn": "Da Nang Children’s Cultural Center",
+    "cityEn": "Da Nang"
   }
 ]

@@ -11,8 +11,8 @@
     "rate": 7,
     "latitude": 20.255699157714844,
     "longitude": 105.91560363769531,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 250000,
+    "durationMin": 180,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An",
@@ -20,7 +20,17 @@
     "introEvidence": "published_text",
     "introSources": [
       "https://whc.unesco.org/en/list/1438"
-    ]
+    ],
+    "planningOpeningHours": "07:30 - 16:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "category": "nature",
+    "description": "Thuyền đưa khách qua các thung nước, núi đá vôi và hang xuyên núi. Các điểm lên bờ thay đổi theo tuyến.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://hoilienhiepphunutinh.ninhbinh.gov.vn/trai-nghiem-du-lich/bang-gia-ve-mot-so-khu-diem-du-lich-trong-tinh-ninh-binh-thoi-diem-thang-72025-1890.html",
+    "priceNote": "Mức tham khảo tháng 7/2025 cho khách cao trên 1,3 m, gồm đò và tham quan."
   },
   {
     "id": "OTM_VN_37_W39624452",
@@ -34,8 +44,8 @@
     "rate": 3,
     "latitude": 20.31540298461914,
     "longitude": 105.61784362792969,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 60000,
+    "durationMin": 180,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cuc Phuong National Park",
@@ -43,7 +53,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W39624452"
-    ]
+    ],
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "nature",
+    "description": "Các tuyến trong vườn đi qua rừng và những điểm tìm hiểu về hệ sinh thái.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_37_N1540779110",
@@ -103,8 +122,8 @@
     "rate": 3,
     "latitude": 20.2185001373291,
     "longitude": 105.91600036621094,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 250000,
+    "durationMin": 150,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tam Coc-Bich Dong",
@@ -112,7 +131,16 @@
     "introEvidence": "published_text",
     "introSources": [
       "https://whc.unesco.org/en/list/1438"
-    ]
+    ],
+    "planningOpeningHours": "07:30 - 16:30",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "nature",
+    "description": "Cảnh quan có dòng nước giữa đồng lúa, núi đá vôi và các hang dọc tuyến thuyền.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_37_N5973661787",
@@ -195,8 +223,8 @@
     "rate": 2,
     "latitude": 20.276945114135742,
     "longitude": 105.86277770996094,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 120,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bai Dinh Temple",
@@ -205,7 +233,16 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q3360468",
       "https://en.wikipedia.org/wiki/B%C3%A1i_%C4%90%C3%ADnh_Pagoda"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Quần thể chùa có hành lang tượng, sân rộng và các điện thờ.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_37_N5250159922",
@@ -1668,8 +1705,8 @@
     "rate": 1,
     "latitude": 20.36398696899414,
     "longitude": 105.8809814453125,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 100000,
+    "durationMin": 90,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Van Long Wetland Nature Reserve",
@@ -1677,7 +1714,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2088273012"
-    ]
+    ],
+    "planningOpeningHours": "07:30 - 16:30",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "nature",
+    "description": "Thuyền nan đi qua đầm nước và các vách núi đá vôi, nơi có thể quan sát chim.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_37_N5294753328",
@@ -1737,8 +1783,8 @@
     "rate": 1,
     "latitude": 20.229459762573242,
     "longitude": 105.93379974365234,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 100000,
+    "durationMin": 90,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Mua cave",
@@ -1746,7 +1792,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/937741359"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "category": "sightseeing",
+    "description": "Bậc đá dẫn lên đỉnh núi, nơi có thể nhìn xuống ruộng lúa và dòng nước ở khu vực Tam Cốc.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://www.klook.com/vi/blog/hang-mua-ninh-binh/"
   },
   {
     "id": "OTM_VN_37_N2198389436",
@@ -1967,8 +2022,8 @@
     "rate": 1,
     "latitude": 20.28619384765625,
     "longitude": 105.9057846069336,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 20000,
+    "durationMin": 35,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "vua Le Dai Hanh Temple",
@@ -1976,7 +2031,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/772041801"
-    ]
+    ],
+    "planningOpeningHours": "07:30 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Điểm dừng gần đền Vua Đinh để tìm hiểu về Lê Đại Hành và nhà Tiền Lê.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_37_W449263547",
@@ -2703,8 +2767,8 @@
     "rate": 1,
     "latitude": 20.28461265563965,
     "longitude": 105.90513610839844,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 20000,
+    "durationMin": 40,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "King Dinh temple",
@@ -2712,7 +2776,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/772041809"
-    ]
+    ],
+    "planningOpeningHours": "07:30 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Đền ở cố đô Hoa Lư có sân, cổng và các chi tiết chạm khắc gắn với triều Đinh.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_37_N936706040",
@@ -3003,8 +3076,8 @@
     "rate": 1,
     "latitude": 20.285341262817383,
     "longitude": 105.90702056884766,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 20000,
+    "durationMin": 75,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Hoa Lu",
@@ -3012,7 +3085,16 @@
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4593703591"
-    ]
+    ],
+    "planningOpeningHours": "07:30 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Khu di tích cố đô có đền thờ và dấu tích gắn với các triều Đinh và Tiền Lê.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_37_N6251103487",
@@ -4268,8 +4350,8 @@
     "rate": 3,
     "latitude": 20.092960357666016,
     "longitude": 106.07962799072266,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 60,
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phat Diem Cathedral",
@@ -4277,7 +4359,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/161664822"
-    ]
+    ],
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Quần thể nhà thờ có công trình bằng đá, hồ và sân, với chi tiết kiến trúc Việt.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_37_Q73529",
@@ -6491,5 +6582,130 @@
       "https://www.wikidata.org/wiki/Q1583627",
       "https://en.wikipedia.org/wiki/Xu%C3%A2n_Th%E1%BB%A7y_National_Park"
     ]
+  },
+  {
+    "planningOpeningHours": "07:30 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "id": "ATTR_VN_37_DONG_CHUONG",
+    "destinationId": "VN_37",
+    "name": "Đồng Chương Lake",
+    "category": "nature",
+    "description": "Hồ được bao quanh bởi rừng thông và có không gian đi dạo, nghỉ ngoài trời.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED",
+    "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "sourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "latitude": 20.2232358,
+    "longitude": 105.795161,
+    "coordinateSourceUrl": "https://tanitour.vn/ho-dong-chuong-nho-quan/",
+    "coordinateKind": "AREA_POINT",
+    "priceVnd": 50000,
+    "durationMin": 90,
+    "openingHours": null,
+    "nameEn": "Đồng Chương Lake",
+    "cityEn": "Ninh Binh"
+  },
+  {
+    "planningOpeningHours": "07:30 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "id": "ATTR_VN_37_THUNG_NHAM",
+    "destinationId": "VN_37",
+    "name": "Thung Nham Bird Park",
+    "category": "nature",
+    "description": "Khu du lịch sinh thái có vườn chim, vùng nước và hang động. Có thể ngắm cảnh từ đường dạo hoặc theo tuyến thuyền.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED",
+    "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "sourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "latitude": 20.2164,
+    "longitude": 105.90189,
+    "coordinateSourceUrl": "https://mapcarta.com/N3887717277",
+    "coordinateKind": "TICKET_OFFICE",
+    "priceVnd": 150000,
+    "durationMin": 120,
+    "openingHours": null,
+    "nameEn": "Thung Nham Bird Park",
+    "cityEn": "Ninh Binh"
+  },
+  {
+    "planningOpeningHours": "07:30 - 16:30",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "id": "ATTR_VN_37_THUNG_NANG",
+    "destinationId": "VN_37",
+    "name": "Thung Nắng",
+    "category": "nature",
+    "description": "Tuyến thuyền qua lau sậy, đồng lúa và các khoảng nước giữa núi đá vôi.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED",
+    "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "sourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "latitude": 20.22632,
+    "longitude": 105.9079,
+    "coordinateSourceUrl": "https://mapcarta.com/36270054",
+    "coordinateKind": "AREA_POINT",
+    "priceVnd": 120000,
+    "durationMin": 90,
+    "openingHours": null,
+    "nameEn": "Thung Nắng",
+    "cityEn": "Ninh Binh"
+  },
+  {
+    "planningOpeningHours": "07:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "id": "ATTR_VN_37_CON_NOI",
+    "destinationId": "VN_37",
+    "name": "Cồn Nổi",
+    "category": "nature",
+    "description": "Khu ven biển Kim Sơn có cảnh quan bãi bồi, đầm nước và rừng ngập mặn.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED",
+    "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "sourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "latitude": 19.8753174,
+    "longitude": 106.0742435,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/relation/13431269",
+    "coordinateKind": "AREA_POINT",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": null,
+    "nameEn": "Cồn Nổi",
+    "cityEn": "Ninh Binh"
+  },
+  {
+    "planningOpeningHours": "07:30 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "id": "ATTR_VN_37_AM_TIEN",
+    "destinationId": "VN_37",
+    "name": "Am Tiên Cave",
+    "category": "sightseeing",
+    "description": "Lối tham quan dẫn vào thung lũng có hồ nước nép giữa vách đá, với góc nhìn từ các đoạn đường ven hồ.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED",
+    "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "sourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "latitude": 20.28154,
+    "longitude": 105.91145,
+    "coordinateSourceUrl": "https://mapcarta.com/N5973661787",
+    "coordinateKind": "PROPERTY_POINT",
+    "priceVnd": 50000,
+    "durationMin": 60,
+    "openingHours": null,
+    "nameEn": "Am Tiên Cave",
+    "cityEn": "Ninh Binh"
   }
 ]

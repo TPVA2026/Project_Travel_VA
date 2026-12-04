@@ -1,1 +1,107 @@
-[]
+[
+  {
+    "id": "HOTEL_NT_DECEMBER_QUEEN",
+    "destinationId": "NT",
+    "name": "December Hotel",
+    "address": "289 Nguyễn Thiện Thuật, Nha Trang",
+    "roomType": "Queen Room",
+    "capacityAdults": 2,
+    "latitude": 12.232546,
+    "longitude": 109.1951742,
+    "coordinateSourceUrl": "https://maps.app.goo.gl/QLDuvR4rQs7fRXgH6",
+    "pricePerRoomNightVnd": 1500000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/december-nha-trang.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/december-nha-trang.html",
+    "note": "The room rate is a manually chosen planning estimate for two adults, pending verification against a dated quote. The Booking.com link supports the room listing. Coordinates identify the Google Maps property pin."
+  },
+  {
+    "id": "HOTEL_NT_LE_SOLEIL_QUEEN",
+    "destinationId": "NT",
+    "name": "LE SOLEIL HOTEL managed by NEST Group",
+    "address": "12 Tôn Đản, Nha Trang",
+    "roomType": "Standard Queen Room",
+    "capacityAdults": 2,
+    "latitude": 12.2385173,
+    "longitude": 109.195959,
+    "coordinateSourceUrl": "https://maps.app.goo.gl/ytkrPXn5M5EjrcNx7",
+    "pricePerRoomNightVnd": 500000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/le-soleil-nha-trang.en-gb.html?came_from_hotel_review=1",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/le-soleil-nha-trang.en-gb.html?came_from_hotel_review=1",
+    "note": "Manually chosen planning estimate for two adults, pending verification against a dated room quote. Coordinates identify the Google Maps property pin."
+  },
+  {
+    "id": "HOTEL_NT_IBIS_STYLES_DOUBLE",
+    "destinationId": "NT",
+    "name": "ibis Styles Nha Trang",
+    "address": "86 Hùng Vương, Nha Trang",
+    "roomType": "Standard Double Room",
+    "capacityAdults": 2,
+    "latitude": 12.2378614,
+    "longitude": 109.195085,
+    "coordinateSourceUrl": "https://maps.app.goo.gl/VaZihVmWAPSXnnB16",
+    "pricePerRoomNightVnd": 1100000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/ibis-styles-nha-trang.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://all.accor.com/hotel/9578/index.en.shtml",
+    "note": "Manually chosen planning estimate for two adults, pending verification against a dated room quote. Coordinates identify the Google Maps property pin."
+  },
+  {
+    "id": "HOTEL_NT_NOVOTEL_STANDARD_TWIN",
+    "destinationId": "NT",
+    "name": "Novotel Nha Trang",
+    "address": "50 Trần Phú, Nha Trang",
+    "roomType": "Standard Room with 2 single beds",
+    "capacityAdults": 2,
+    "latitude": 12.2378665,
+    "longitude": 109.1963539,
+    "coordinateSourceUrl": "https://maps.app.goo.gl/PncTmDndeuhnHR7PA",
+    "pricePerRoomNightVnd": 2100000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/novotel-nhatrang.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://all.accor.com/hotel/6033/index.en.shtml",
+    "note": "Manually chosen planning estimate for two adults, pending verification against a dated room quote. Coordinates identify the Google Maps property pin."
+  },
+  {
+    "id": "HOTEL_NT_INTERCONTINENTAL_CLASSIC_KING_OCEAN",
+    "destinationId": "NT",
+    "name": "InterContinental Nha Trang by IHG",
+    "address": "32–34 Trần Phú, Nha Trang",
+    "roomType": "Classic King Room with Ocean View",
+    "capacityAdults": 2,
+    "latitude": 12.2450473,
+    "longitude": 109.1959481,
+    "coordinateSourceUrl": "https://maps.app.goo.gl/pfTP8Fbvp9AbbE9k9",
+    "pricePerRoomNightVnd": 3900000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/intercontinental-nha-trang.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/intercontinental-nha-trang.en-gb.html",
+    "note": "Manually chosen planning estimate for two adults, pending verification against a dated room quote. Coordinates identify the Google Maps property pin."
+  }
+]

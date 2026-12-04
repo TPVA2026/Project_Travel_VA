@@ -5420,8 +5420,8 @@
     "rate": 7,
     "latitude": 21.035804748535156,
     "longitude": 105.84034729003906,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 100000,
+    "durationMin": 90,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Imperial Citadel of Thang Long",
@@ -5429,7 +5429,16 @@
     "introEvidence": "published_text",
     "introSources": [
       "https://whc.unesco.org/en/list/1328"
-    ]
+    ],
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "category": "culture",
+    "description": "Khu di tích có cổng thành, dấu tích khảo cổ và không gian trưng bày về kinh đô xưa.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi"
   },
   {
     "id": "OTM_VN_01_N6539667042",
@@ -5536,8 +5545,8 @@
     "rate": 3,
     "latitude": 21.036785125732422,
     "longitude": 105.83470916748047,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 60,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ho Chi Minh Mausoleum",
@@ -5546,7 +5555,16 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q874234",
       "https://en.wikipedia.org/wiki/Ho_Chi_Minh_Mausoleum"
-    ]
+    ],
+    "planningOpeningHours": "08:00 - 10:30",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "category": "culture",
+    "description": "Lăng nằm bên Quảng trường Ba Đình, nơi gắn với sự kiện công bố Tuyên ngôn Độc lập.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi"
   },
   {
     "id": "OTM_VN_01_W184959290",
@@ -5817,9 +5835,9 @@
     "rate": 3,
     "latitude": 21.025362014770508,
     "longitude": 105.84648895263672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 75,
+    "openingHours": "08:00 - 17:00",
     "cityEn": "Hanoi",
     "nameEn": "Hoa Lo Prison (Hanoi Hilton)",
     "intro": "Wikidata identifies Hoa Lo Prison (Hanoi Hilton) as a prison in Hanoi used for political prisoners in colonial times and for prisoners of war during the Vietnam war.",
@@ -5827,7 +5845,16 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q1359941",
       "https://en.wikipedia.org/wiki/H%E1%BB%8Fa_L%C3%B2_Prison"
-    ]
+    ],
+    "travelGuideSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "category": "culture",
+    "description": "Các phòng giam và khu trưng bày kể lại lịch sử nhà tù qua tài liệu, hình ảnh và hiện vật.",
+    "descriptionSourceUrl": "https://hoalo.vn/Home/Ve",
+    "durationStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceSourceUrl": "https://hoalo.vn/Home/Ve",
+    "openingHoursSourceUrl": "https://hoalo.vn/Home/Ve"
   },
   {
     "id": "OTM_VN_01_W28912942",
@@ -5841,8 +5868,8 @@
     "rate": 3,
     "latitude": 21.028648376464844,
     "longitude": 105.8488540649414,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 30,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Saint Joseph Cathedral",
@@ -5851,7 +5878,16 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q1923783",
       "https://en.wikipedia.org/wiki/St._Joseph%27s_Cathedral%2C_Hanoi"
-    ]
+    ],
+    "planningOpeningHours": "09:00 - 11:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Nhà thờ gần phố cổ có mặt đứng Gothic, mái vòm và cửa kính màu.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_01_N1000087290",
@@ -5981,16 +6017,24 @@
     "rate": 3,
     "latitude": 21.02893829345703,
     "longitude": 105.8357925415039,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 70000,
+    "durationMin": 75,
+    "openingHours": "08:00 - 17:00",
     "cityEn": "Hanoi",
     "nameEn": "Temple of Literature",
     "intro": "Temple of Literature is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W702241253"
-    ]
+    ],
+    "category": "culture",
+    "description": "Các sân nối tiếp dẫn tới Khuê Văn Các và bia tiến sĩ, nơi tìm hiểu về truyền thống khoa cử Việt Nam.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceSourceUrl": "https://vanmieu.gov.vn/vi/visitor-information",
+    "openingHoursSourceUrl": "https://vanmieu.gov.vn/vi/visitor-information"
   },
   {
     "id": "OTM_VN_01_W697326496",
@@ -6004,8 +6048,8 @@
     "rate": 3,
     "latitude": 21.03586769104004,
     "longitude": 105.83363342285156,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 30,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "One Pillar Pagoda",
@@ -6014,7 +6058,16 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q1186292",
       "https://en.wikipedia.org/wiki/One_Pillar_Pagoda"
-    ]
+    ],
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Ngôi chùa nhỏ trên một trụ đá giữa hồ có dáng gợi hình hoa sen.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_01_W185531691",
@@ -6285,8 +6338,8 @@
     "rate": 3,
     "latitude": 21.042675018310547,
     "longitude": 105.85704803466797,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 35,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Long Bien Bridge",
@@ -6294,7 +6347,16 @@
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4633950491"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 18:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "sightseeing",
+    "description": "Kết cấu thép của cây cầu là góc ngắm sông Hồng và bãi giữa.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_01_W339936730",
@@ -6308,8 +6370,8 @@
     "rate": 3,
     "latitude": 21.040374755859375,
     "longitude": 105.79878234863281,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 40000,
+    "durationMin": 120,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Vietnam Museum of Ethnology",
@@ -6318,7 +6380,16 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q1048345",
       "https://en.wikipedia.org/wiki/Vietnam_Museum_of_Ethnology"
-    ]
+    ],
+    "planningOpeningHours": "08:30 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Các khu trưng bày giới thiệu đời sống, đồ dùng và kiến trúc của các cộng đồng dân tộc Việt Nam.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_01_W37933258",
@@ -6355,8 +6426,8 @@
     "rate": 3,
     "latitude": 21.031312942504883,
     "longitude": 105.8072280883789,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 30000,
+    "durationMin": 75,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Thu Le Park",
@@ -6364,7 +6435,16 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/28945667"
-    ]
+    ],
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "relaxation",
+    "description": "Công viên có hồ, đường dạo và các khu tham quan dành cho gia đình.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_01_W944513319",
@@ -6448,8 +6528,8 @@
     "rate": 3,
     "latitude": 21.030712127685547,
     "longitude": 105.85242462158203,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 50000,
+    "durationMin": 35,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ngoc Son Temple",
@@ -6458,7 +6538,16 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q3517494",
       "https://en.wikipedia.org/wiki/Ng%E1%BB%8Dc_S%C6%A1n_Temple"
-    ]
+    ],
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "category": "culture",
+    "description": "Cầu Thê Húc dẫn đến đền trên đảo nhỏ giữa hồ Hoàn Kiếm.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi"
   },
   {
     "id": "OTM_VN_01_W704147278",
@@ -6686,8 +6775,8 @@
     "rate": 3,
     "latitude": 21.017322540283203,
     "longitude": 105.78404998779297,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 230000,
+    "durationMin": 60,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Keangnam Hanoi Landmark Tower",
@@ -6696,7 +6785,16 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q609140",
       "https://en.wikipedia.org/wiki/Landmark_72"
-    ]
+    ],
+    "planningOpeningHours": "10:00 - 21:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "sightseeing",
+    "description": "Đài quan sát trên tầng cao cho phép nhìn qua các khu phố và đường chân trời Hà Nội.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_01_Q10748439",
@@ -7408,8 +7506,8 @@
     "rate": 2,
     "latitude": 21.03755760192871,
     "longitude": 105.83578491210938,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 30,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ba Dinh Square",
@@ -7417,7 +7515,16 @@
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4533355818"
-    ]
+    ],
+    "planningOpeningHours": "07:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "culture",
+    "description": "Quảng trường trước lăng là nơi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập năm 1945.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_01_W136258265",
@@ -11004,8 +11111,8 @@
     "rate": 1,
     "latitude": 21.05019187927246,
     "longitude": 105.82722473144531,
-    "priceVnd": null,
-    "durationMin": null,
+    "priceVnd": 0,
+    "durationMin": 60,
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Tay Lake",
@@ -11013,7 +11120,16 @@
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4783499322"
-    ]
+    ],
+    "planningOpeningHours": "06:00 - 20:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "relaxation",
+    "description": "Các đoạn đường ven hồ phù hợp để dạo bộ và ngắm mặt nước.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_01_N6248728585",
@@ -19250,5 +19366,59 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q36176277"
     ]
+  },
+  {
+    "planningOpeningHours": "06:00 - 21:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "id": "ATTR_VN_01_HOAN_KIEM_LAKE",
+    "destinationId": "VN_01",
+    "name": "Hoàn Kiếm Lake",
+    "category": "sightseeing",
+    "description": "Đường dạo quanh hồ có góc nhìn ra Tháp Rùa và cầu Thê Húc.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "durationStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "source": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "sourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "latitude": 21.02877,
+    "longitude": 105.85058,
+    "coordinateSourceUrl": "https://mapcarta.com/15506950",
+    "coordinateKind": "AREA_POINT",
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": null,
+    "nameEn": "Hoàn Kiếm Lake",
+    "cityEn": "Hanoi"
+  },
+  {
+    "planningOpeningHours": "10:00 - 21:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "id": "ATTR_VN_01_ROYAL_CITY_AQUARIUM",
+    "destinationId": "VN_01",
+    "name": "Vinpearl Aquarium Times City",
+    "nameVi": "Thủy cung Vinpearl Times City",
+    "address": "Tầng B1, Vincom Mega Mall Times City, 458 Minh Khai, Vĩnh Tuy, Hà Nội",
+    "addressSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thuy-cung-times-city-o-toa-nao/",
+    "category": "relaxation",
+    "description": "Thủy cung ở tầng B1 của Times City có các khu trưng bày sinh vật nước ngọt và sinh vật biển. Đường hầm kính cho phép quan sát cá bơi bên trên và hai bên lối đi.",
+    "descriptionSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thuy-cung-times-city-o-toa-nao/",
+    "durationStatus": "ESTIMATED",
+    "source": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "sourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "latitude": 20.9963125,
+    "longitude": 105.8680625,
+    "plusCode": "7PG7XVW9+G6",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "priceVnd": 200000,
+    "durationMin": 90,
+    "openingHours": null,
+    "nameEn": "Vinpearl Aquarium Times City",
+    "cityEn": "Hanoi"
   }
 ]

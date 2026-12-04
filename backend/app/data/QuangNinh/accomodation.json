@@ -1,1 +1,124 @@
-[]
+[
+  {
+    "id": "HOTEL_QN_DLECIA",
+    "destinationId": "VN_22",
+    "name": "D'Lecia Ha Long Hotel",
+    "address": "38 Tân Mai, Đông Hùng Thắng, Quảng Ninh",
+    "description": "Khách sạn trên đường Tân Mai. Hạng Deluxe King là phòng có giường đôi lớn.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/d-39-lecia-ha-long.vi.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/d-39-lecia-ha-long.vi.html",
+    "roomType": "Deluxe King Room",
+    "capacityAdults": 2,
+    "latitude": 20.9581875,
+    "longitude": 107.0218125,
+    "plusCode": "7PG9X25C+7P",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "pricePerRoomNightVnd": 750000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/d-39-lecia-ha-long.vi.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  },
+  {
+    "id": "HOTEL_QN_NOVOTEL",
+    "destinationId": "VN_22",
+    "name": "Novotel Ha Long Bay Hotel",
+    "address": "160 đường Hạ Long, Bãi Cháy, Quảng Ninh",
+    "description": "Khách sạn ở Bãi Cháy. Hạng Superior được chọn có một giường king và hướng vịnh.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/novotel-ha-long-bay.en-gb.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/novotel-ha-long-bay.en-gb.html",
+    "roomType": "Superior Bay View with 1 King Size Bed",
+    "capacityAdults": 2,
+    "latitude": 20.9519701,
+    "longitude": 107.0420228,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/way/676720191",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 1400000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/novotel-ha-long-bay.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  },
+  {
+    "id": "HOTEL_QN_WYNDHAM",
+    "destinationId": "VN_22",
+    "name": "Wyndham Legend Halong",
+    "address": "12 đường Hạ Long, Bãi Cháy, Quảng Ninh",
+    "description": "Khách sạn trên đường Hạ Long, có hồ bơi ngoài trời. Hạng Superior King là phòng không hút thuốc.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/wyndham-legend-halong-bai-chay5.en-gb.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/wyndham-legend-halong-bai-chay5.en-gb.html",
+    "roomType": "Superior King Room - Non-Smoking",
+    "capacityAdults": 2,
+    "latitude": 20.9594375,
+    "longitude": 107.0603125,
+    "plusCode": "7PG9X356+Q4",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "pricePerRoomNightVnd": 1950000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/wyndham-legend-halong-bai-chay5.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  },
+  {
+    "id": "HOTEL_QN_MUONG_THANH",
+    "destinationId": "VN_22",
+    "name": "Mường Thanh Luxury Quảng Ninh Hotel",
+    "address": "Khu Bãi Cháy, Hạ Long, Quảng Ninh",
+    "description": "Khách sạn gần bãi tắm Bãi Cháy. Phòng Deluxe trong danh sách hướng phố.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/muong-thanh-quang-ninh-ha-long.vi.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/muong-thanh-quang-ninh-ha-long.vi.html",
+    "roomType": "Deluxe Double Room with City View",
+    "capacityAdults": 2,
+    "latitude": 20.9563812,
+    "longitude": 107.049178,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/relation/19032748",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 2500000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/muong-thanh-quang-ninh-ha-long.vi.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  },
+  {
+    "id": "HOTEL_QN_VINPEARL",
+    "destinationId": "VN_22",
+    "name": "Vinpearl Resort & Spa Ha Long",
+    "address": "Đảo Rều, Bãi Cháy, Quảng Ninh",
+    "description": "Khu nghỉ dưỡng trên đảo Rều, có lựa chọn phòng giường king nhìn ra biển.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/vinpearl-ha-long-bay-resort.en-gb.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/vinpearl-ha-long-bay-resort.en-gb.html",
+    "roomType": "Deluxe Ocean View King Bed",
+    "capacityAdults": 2,
+    "latitude": 20.941167,
+    "longitude": 107.0253612,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/node/4330722989",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 4800000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/vinpearl-ha-long-bay-resort.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  }
+]

@@ -128,7 +128,7 @@
     "latitude": 20.930667877197266,
     "longitude": 106.98518371582031,
     "priceVnd": null,
-    "durationMin": null,
+    "durationMin": 90,
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Tuan Chau Island",
@@ -136,7 +136,11 @@
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5329165421"
-    ]
+    ],
+    "category": "relaxation",
+    "description": "Đảo có khu dạo chơi ven biển và cảng phục vụ các tuyến tham quan vịnh.",
+    "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_22_W677629841",
@@ -684,7 +688,7 @@
     "latitude": 20.96036720275879,
     "longitude": 107.06526184082031,
     "priceVnd": null,
-    "durationMin": null,
+    "durationMin": 30,
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Bai Chay Bridge",
@@ -692,7 +696,15 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W914593350"
-    ]
+    ],
+    "category": "sightseeing",
+    "description": "Cầu dây văng nối Bãi Cháy và khu Hòn Gai. Có thể ngắm cầu từ hai bờ.",
+    "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 0,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit."
   },
   {
     "id": "OTM_VN_22_Q1537215",
@@ -731,7 +743,7 @@
     "latitude": 20.912681579589844,
     "longitude": 107.0172119140625,
     "priceVnd": null,
-    "durationMin": null,
+    "durationMin": 60,
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Thien Cung Cave",
@@ -739,7 +751,11 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4730928605"
-    ]
+    ],
+    "category": "nature",
+    "description": "Động có các khoang đá vôi và nhũ đá, thường ghé trong một tuyến tàu tham quan vịnh.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_22_N4730928606",
@@ -754,7 +770,7 @@
     "latitude": 20.911212921142578,
     "longitude": 107.01866149902344,
     "priceVnd": null,
-    "durationMin": null,
+    "durationMin": 60,
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Dau Go Cave",
@@ -762,7 +778,11 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4730928606"
-    ]
+    ],
+    "category": "nature",
+    "description": "Hang đá vôi có nhiều khoang và khối nhũ đá, gần động Thiên Cung.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_22_N995292463",
@@ -1030,7 +1050,7 @@
     "latitude": 20.955713272094727,
     "longitude": 107.04971313476562,
     "priceVnd": null,
-    "durationMin": null,
+    "durationMin": 240,
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Sun World theme park",
@@ -1038,7 +1058,15 @@
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5433015125"
-    ]
+    ],
+    "category": "relaxation",
+    "description": "Khu giải trí Bãi Cháy có các phân khu trò chơi. Chọn gói vé theo phần định tham quan.",
+    "descriptionSourceUrl": "https://www.vietnamairlines.com/ca/vi/plan-book/travel/travel-guide/quang-ninh-co-gi-choi",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 450000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit."
   },
   {
     "id": "OTM_VN_22_N6704380387",
@@ -1375,7 +1403,7 @@
     "latitude": 20.94867706298828,
     "longitude": 107.0975570678711,
     "priceVnd": null,
-    "durationMin": null,
+    "durationMin": 90,
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Quang Ninh Museum",
@@ -1383,7 +1411,15 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5395107122"
-    ]
+    ],
+    "category": "culture",
+    "description": "Tòa nhà mặt kính đen có các khu trưng bày về thiên nhiên, lịch sử và nghề khai thác than.",
+    "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 40000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit."
   },
   {
     "id": "OTM_VN_22_N6332183385",
@@ -1835,7 +1871,7 @@
     "latitude": 20.852991104125977,
     "longitude": 107.0959701538086,
     "priceVnd": null,
-    "durationMin": null,
+    "durationMin": 45,
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Luon Cave",
@@ -1843,7 +1879,11 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2797595065"
-    ]
+    ],
+    "category": "nature",
+    "description": "Lối hang thấp mở vào vùng nước giữa núi đá. Thường tham quan bằng thuyền nhỏ theo tuyến.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
+    "durationStatus": "ESTIMATED"
   },
   {
     "id": "OTM_VN_22_W677038212",
@@ -3340,5 +3380,163 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5790023521"
     ]
+  },
+  {
+    "id": "ATTR_QN_HA_LONG_BAY",
+    "destinationId": "VN_22",
+    "city": "Hạ Long",
+    "name": "Hạ Long Bay",
+    "category": "nature",
+    "description": "Chuyến tàu qua các đảo đá vôi, với điểm dừng thay đổi theo tuyến.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
+    "durationStatus": "ESTIMATED",
+    "sourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
+    "latitude": 20.9084384,
+    "longitude": 107.0682782,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/node/2707025319",
+    "coordinateKind": "AREA_POINT",
+    "openingHours": null,
+    "durationMin": 240,
+    "priceVnd": null,
+    "nameEn": "Hạ Long Bay",
+    "cityEn": "Quang Ninh"
+  },
+  {
+    "id": "ATTR_QN_SUNG_SOT",
+    "destinationId": "VN_22",
+    "city": "Hạ Long",
+    "name": "Sửng Sốt Cave",
+    "category": "nature",
+    "description": "Hang có các khoang rộng và nhũ đá. Khách thường ghé từ tuyến tàu tham quan vịnh.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
+    "durationStatus": "ESTIMATED",
+    "sourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
+    "latitude": 20.8436135,
+    "longitude": 107.0912853,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/way/1479398647",
+    "coordinateKind": "AREA_POINT",
+    "openingHours": null,
+    "durationMin": 60,
+    "priceVnd": null,
+    "nameEn": "Sửng Sốt Cave",
+    "cityEn": "Quang Ninh"
+  },
+  {
+    "id": "ATTR_QN_TI_TOP",
+    "destinationId": "VN_22",
+    "city": "Hạ Long",
+    "name": "Ti Tốp Island",
+    "category": "nature",
+    "description": "Đảo có bãi cát và đường bậc lên điểm ngắm vịnh từ trên cao.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
+    "durationStatus": "ESTIMATED",
+    "sourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
+    "latitude": 20.859,
+    "longitude": 107.0801,
+    "coordinateSourceUrl": "https://cdt.gov.vn/data/dao-ti-top",
+    "coordinateKind": "AREA_POINT",
+    "openingHours": null,
+    "durationMin": 75,
+    "priceVnd": null,
+    "nameEn": "Ti Tốp Island",
+    "cityEn": "Quang Ninh"
+  },
+  {
+    "id": "ATTR_QN_BAI_CHAY_BEACH",
+    "destinationId": "VN_22",
+    "city": "Hạ Long",
+    "name": "Bãi Cháy Beach",
+    "category": "relaxation",
+    "description": "Dải cát ven Bãi Cháy có lối dạo và tầm nhìn ra mặt vịnh.",
+    "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 0,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit.",
+    "sourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "latitude": 20.9431269,
+    "longitude": 107.0289694,
+    "coordinateSourceUrl": "https://www.beachatlas.com/bai-chay",
+    "coordinateKind": "AREA_POINT",
+    "openingHours": null,
+    "durationMin": 60,
+    "priceVnd": null,
+    "nameEn": "Bãi Cháy Beach",
+    "cityEn": "Quang Ninh"
+  },
+  {
+    "id": "ATTR_QN_HON_GAI_BEACH",
+    "destinationId": "VN_22",
+    "city": "Hạ Long",
+    "name": "Hòn Gai Beach",
+    "category": "relaxation",
+    "description": "Bãi tắm trên trục Trần Quốc Nghiễn, phù hợp cho một đoạn dạo ven biển.",
+    "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 0,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit.",
+    "sourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "latitude": 20.9373575,
+    "longitude": 107.1296784,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/relation/19191948",
+    "coordinateKind": "AREA_POINT",
+    "openingHours": null,
+    "durationMin": 60,
+    "priceVnd": null,
+    "nameEn": "Hòn Gai Beach",
+    "cityEn": "Quang Ninh"
+  },
+  {
+    "id": "ATTR_QN_HA_LONG_NIGHT_MARKET",
+    "destinationId": "VN_22",
+    "city": "Hạ Long",
+    "name": "Hạ Long Night Market",
+    "category": "sightseeing",
+    "description": "Các gian hàng buổi tối bán đồ lưu niệm, đặc sản và món ăn vặt.",
+    "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 0,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit.",
+    "sourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "latitude": 20.9504375,
+    "longitude": 107.0429375,
+    "plusCode": "7PG9X22V+55",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "openingHours": null,
+    "durationMin": 60,
+    "priceVnd": null,
+    "nameEn": "Hạ Long Night Market",
+    "cityEn": "Quang Ninh"
+  },
+  {
+    "id": "ATTR_QN_HA_LONG_FLOWER_PARK",
+    "destinationId": "VN_22",
+    "city": "Hạ Long",
+    "name": "Hạ Long Flower Park",
+    "category": "relaxation",
+    "description": "Công viên có lối dạo và các mảng trồng hoa để nghỉ giữa lịch tham quan.",
+    "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 0,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit.",
+    "sourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
+    "latitude": 20.9502125,
+    "longitude": 107.08789063,
+    "plusCode": "7PG9X32Q+35J",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "openingHours": null,
+    "durationMin": 45,
+    "priceVnd": null,
+    "nameEn": "Hạ Long Flower Park",
+    "cityEn": "Quang Ninh"
   }
 ]

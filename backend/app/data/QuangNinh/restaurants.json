@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "REST_QN_HUY_CHIEN",
+    "destinationId": "VN_22",
+    "city": "Hạ Long",
+    "name": "Huy Chiên Mantis Shrimp Noodles",
+    "address": "2 Thục Thoại, Hồng Hải, Quảng Ninh",
+    "description": "Quán phục vụ bún bề bề, món bún hải sản với bề bề và nước dùng nóng.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/dac-san-ha-long/",
+    "sourceUrl": "https://www.klook.com/vi/blog/dac-san-ha-long/",
+    "latitude": 20.9453125,
+    "longitude": 107.1043125,
+    "plusCode": "7PG9W4W3+4P",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "openingHours": null,
+    "durationMin": 35,
+    "durationStatus": "ESTIMATED",
+    "avgPricePerPersonVnd": 70000,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceNote": "Manual per-person planning allowance."
+  }
+]
