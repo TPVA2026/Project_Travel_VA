@@ -396,7 +396,17 @@ export default function ActivityCard({
                     <Icon name="external" size={12} />
                   </a>
                 ) : (
-                  <span className="activity-name">{name}</span>
+                  <a
+                    className="activity-name activity-name-map-link"
+                    href={mapsUrl}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    title={`Open ${name} in Google Maps`}
+                    aria-label={`${name} — open in Google Maps`}
+                  >
+                    {name}
+                    <Icon name="external" size={12} />
+                  </a>
                 )}
               </span>
             </div>

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Icon from '../common/Icon.jsx'
-import { fetchPlaceCatalog, indexPlaces } from '../../services/api.js'
+import { fetchPlaceCatalog, indexPlaces, safeSourceUrl } from '../../services/api.js'
 import { getPlaceImageUrl } from '../../services/placeImages.js'
 
 const TYPE_LABEL = {
@@ -171,6 +171,8 @@ export default function PlacesQuickView({ days, placesById, resolveName, destina
   if (total === 0 || photoStopsCount < 2) return null
 
   const activeStop = stops[active]
+  const activePlace = activeStop?.placeId ? placeMap.get(String(activeStop.placeId)) : null
+  const activeUrl = safeSourceUrl(activePlace?.sourceUrl) || safeSourceUrl(activePlace?.googlemapid)
 
   function onTouchStart(event) {
     touchStartX.current = event.touches?.[0]?.clientX ?? null
@@ -253,7 +255,16 @@ export default function PlacesQuickView({ days, placesById, resolveName, destina
         <div className="pqv-info" aria-live="polite" key={activeStop.key}>
           <div className="pqv-place">
             <p className="pqv-stop-count">STOP {active + 1} OF {total}</p>
-            <h3 className="pqv-place-name">{activeStop.name}</h3>
+            <h3 className="pqv-place-name">
+              {activeUrl ? (
+                <a href={activeUrl} target="_blank" rel="noreferrer noopener" className="source-name-link">
+                  {activeStop.name}
+                  <Icon name="external" size={14} />
+                </a>
+              ) : (
+                activeStop.name
+              )}
+            </h3>
             <div className="pqv-meta">
               <span className="pqv-chip pqv-chip--time">
                 <Icon name="clock" size={13} />

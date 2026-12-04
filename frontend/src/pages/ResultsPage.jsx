@@ -282,7 +282,6 @@ function PartialResultsBanner({ pipeline }) {
           {warnings.map((warning, index) => (
             <li key={`${warning.code || 'warning'}-${index}`}>
               <span>{warning.message}</span>
-              {warning.code && <code className="reason-code">{warning.code}</code>}
             </li>
           ))}
         </ul>

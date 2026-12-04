@@ -1,4 +1,4 @@
-import { displayPlaceName, getCandidateCost, getRoutingEvidence } from './api.js'
+import { displayPlaceName, getCandidateCost, getRoutingEvidence, safeSourceUrl } from './api.js'
 
 export function candidateKey(candidate) {
   return String(candidate?.planId || candidate?.plan?.planId || '')
@@ -77,6 +77,226 @@ export function planDayStats(plan) {
       lastEnd: stops[stops.length - 1]?.endTime || '',
     }
   })
+}
+
+function parseHhMm(value) {
+  const match = /^(\d{1,2}):(\d{2})/.exec(String(value || '').trim())
+  if (!match) return null
+  const hours = Number(match[1])
+  const mins = Number(match[2])
+  if (!Number.isFinite(hours) || !Number.isFinite(mins) || hours < 0 || mins < 0 || mins >= 60) {
+    return null
+  }
+  return hours * 60 + mins
+}
+
+export function planTotalActiveMinutes(plan) {
+  return planDayStats(plan).reduce((total, day) => {
+    const startMin = parseHhMm(day.firstStart)
+    const endMin = parseHhMm(day.lastEnd)
+    if (startMin != null && endMin != null && endMin > startMin) {
+      return total + (endMin - startMin)
+    }
+    return total
+  }, 0)
+}
+
+export function planHighlightItems(entry, placesById, max = 3) {
+  if (!entry || max <= 0) return []
+  const items = []
+  const seen = new Set()
+  const allStops = (entry.routes || []).flatMap((day) => day.stops || [])
+
+  const pushStop = (stop) => {
+    if (items.length >= max || !stop) return
+    const cleaned = String(stop.name || '').trim()
+    if (!cleaned || cleaned === 'Unnamed stop' || seen.has(cleaned)) return
+    seen.add(cleaned)
+    const placeId = stop.placeId ? String(stop.placeId) : ''
+    const place =
+      (placeId && (placesById?.get?.(placeId) || placesById?.[placeId])) || null
+    const intro = String(place?.descriptionEn || place?.description || place?.intro || '').trim()
+    const url =
+      safeSourceUrl(place?.sourceUrl) ||
+      safeSourceUrl(place?.googlemapid) ||
+      `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+        [cleaned, place?.city || 'Vietnam'].filter(Boolean).join(', ')
+      )}`
+    items.push({ placeId, name: cleaned, intro, url })
+  }
+
+  for (const name of entry.uniqueNames || []) {
+    if (items.length >= max) break
+    const cleaned = String(name || '').trim()
+    if (!cleaned) continue
+    const match =
+      allStops.find((stop) => stop.unique && String(stop.name || '').trim() === cleaned) ||
+      allStops.find((stop) => String(stop.name || '').trim() === cleaned) ||
+      { placeId: '', name: cleaned }
+    pushStop(match)
+  }
+  for (const stop of allStops) {
+    if (items.length >= max) break
+    if (stop.unique) pushStop(stop)
+  }
+  for (const stop of allStops) {
+    if (items.length >= max) break
+    if (stop.type === 'sightseeing' || stop.type === 'attraction') {
+      pushStop(stop)
+    }
+  }
+  for (const stop of allStops) {
+    if (items.length >= max) break
+    pushStop(stop)
+  }
+  return items
+}
+
+export function planHighlights(entry, max = 3) {
+  if (!entry || max <= 0) return []
+  const highlights = []
+  const seen = new Set()
+  const pushName = (name) => {
+    if (highlights.length >= max) return
+    const cleaned = String(name || '').trim()
+    if (!cleaned || cleaned === 'Unnamed stop' || seen.has(cleaned)) return
+    seen.add(cleaned)
+    highlights.push(cleaned)
+  }
+
+  for (const name of entry.uniqueNames || []) {
+    pushName(name)
+  }
+
+  const allStops = (entry.routes || []).flatMap((day) => day.stops || [])
+  for (const stop of allStops) {
+    if (highlights.length >= max) break
+    if (stop.type === 'sightseeing' || stop.type === 'attraction') {
+      pushName(stop.name)
+    }
+  }
+  for (const stop of allStops) {
+    if (highlights.length >= max) break
+    pushName(stop.name)
+  }
+  return highlights
+}
+
+function personaSortScore(entry) {
+  return (entry.totalStops * 1000) + planTotalActiveMinutes(entry.plan) + entry.index
+}
+
+export function assignPlanPersonas(entries) {
+  if (!Array.isArray(entries) || entries.length === 0) return entries
+
+  if (entries.length === 1) {
+    const entry = entries[0]
+    const pacePersona =
+      entry.paceLabel === 'Relaxed pace'
+        ? 'Relaxed Explorer'
+        : entry.paceLabel === 'Packed pace'
+          ? 'Full Experience'
+          : 'Balanced Highlights'
+    entry.personaTitle = entry.plan?.title || pacePersona
+    entry.bestForLine =
+      entry.paceLabel === 'Relaxed pace'
+        ? 'Best for a relaxed trip · Lighter daily schedule'
+        : entry.paceLabel === 'Packed pace'
+          ? 'Best for seeing more · Covers more ground'
+          : 'Best overall balance · Mixes key sights and easy pacing'
+    return entries
+  }
+
+  const sorted = [...entries].sort((a, b) => personaSortScore(a) - personaSortScore(b))
+
+  if (entries.length === 2) {
+    sorted[0].personaTitle = 'Relaxed Explorer'
+    sorted[0].bestForLine = 'Best for a relaxed trip · Lighter daily schedule'
+    sorted[1].personaTitle = 'Full Experience'
+    sorted[1].bestForLine = 'Best for seeing more · Covers more ground'
+    return entries
+  }
+
+  sorted[0].personaTitle = 'Relaxed Explorer'
+  sorted[0].bestForLine =
+    sorted[0].totalStops < sorted[sorted.length - 1].totalStops
+      ? 'Best for a relaxed trip · Fewer stops, more breathing room'
+      : 'Best for a relaxed trip · Lighter daily hours'
+
+  sorted[1].personaTitle = 'Balanced Highlights'
+  sorted[1].bestForLine = 'Best overall balance · Mixes key sights and easy pacing'
+
+  sorted[2].personaTitle = 'Full Experience'
+  sorted[2].bestForLine =
+    sorted[2].totalStops > sorted[0].totalStops
+      ? 'Best for seeing more · Covers the most stops'
+      : 'Best for seeing more · Longer sightseeing day'
+
+  for (let i = 3; i < sorted.length; i++) {
+    sorted[i].personaTitle = 'Curated Experience'
+    sorted[i].bestForLine = 'Tailored mix of sights and local stops'
+  }
+
+  return entries
+}
+
+export function buildCalmCheckNotes(entry, candidate) {
+  const notes = []
+  const busyDay = (entry?.dayStats || []).find((day) => day.count >= 5)
+  if (busyDay) {
+    notes.push({
+      title: 'Busy day',
+      detail: `Day ${busyDay.dayNumber} has ${busyDay.count} activities. Remove one after choosing if you prefer a slower pace.`,
+      tone: 'warn',
+    })
+  }
+
+  const scheduleStatus = String(candidate?.evaluation?.components?.schedule?.status || '').toUpperCase()
+  if (scheduleStatus === 'INFEASIBLE' || scheduleStatus === 'FAIL') {
+    notes.push({
+      title: 'Limited flexibility',
+      detail: 'Some stop times or opening hours conflict — check the timeline in details.',
+      tone: 'danger',
+    })
+  } else if (scheduleStatus && scheduleStatus !== 'FEASIBLE' && scheduleStatus !== 'PASS') {
+    notes.push({
+      title: 'Limited flexibility',
+      detail: 'Some opening hours could not be confirmed automatically — review stop hours in details.',
+      tone: 'neutral',
+    })
+  }
+
+  const cost = getCandidateCost(candidate)
+  if (!cost.complete) {
+    notes.push({
+      title: 'Needs review',
+      detail: 'Some ticket, dining, or transport prices are unverified and left out of known costs.',
+      tone: 'neutral',
+    })
+  }
+
+  const routing = getRoutingEvidence(candidate)
+  if (routing?.available && routing.total > 0 && routing.unverified === 0) {
+    notes.push({
+      title: 'Route verified',
+      detail: `Route: ${routing.verified}/${routing.total} legs verified.`,
+      tone: 'ok',
+    })
+  } else if (routing?.available && routing.total > 0) {
+    notes.push({
+      title: 'Needs review',
+      detail: `Route: ${routing.verified}/${routing.total} legs verified — remaining travel times are estimated.`,
+      tone: 'neutral',
+    })
+  } else {
+    notes.push({
+      title: 'Needs review',
+      detail: 'Some travel times are estimated — review the route map in details.',
+      tone: 'neutral',
+    })
+  }
+
+  return notes
 }
 
 export function planMix(plan) {
@@ -239,6 +459,10 @@ export function compareCandidatePlans(candidates, placesById) {
       difference: '',
       differenceType: '',
       differenceBullets: [],
+      highlights: [],
+      highlightItems: [],
+      personaTitle: '',
+      bestForLine: '',
       stops,
       totalStops: stops.length,
     }
@@ -270,7 +494,11 @@ export function compareCandidatePlans(candidates, placesById) {
 
     entry.leadPlaceId = pickLeadPlaceId(entry, usedLeadPlaceIds)
     entry.differenceBullets = buildDifferenceBullets(entry, others)
+    entry.highlightItems = planHighlightItems(entry, placesById, 3)
+    entry.highlights = entry.highlightItems.map((item) => item.name)
   }
+
+  assignPlanPersonas(entries)
 
   return entries
 }

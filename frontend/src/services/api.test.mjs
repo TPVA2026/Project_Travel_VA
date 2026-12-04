@@ -807,6 +807,12 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
           const doc = dom.window.document
           assert.match(doc.body.textContent, /3 plans · Huế/)
           assert.match(doc.body.textContent, /Same destination, different plans/)
+          assert.deepEqual(
+            [...doc.querySelectorAll('.card-plan-name')].map((node) => node.textContent),
+            ['Relaxed Explorer', 'Balanced Highlights', 'Full Experience']
+          )
+          assert.match(doc.body.textContent, /View details/)
+          assert.match(doc.body.textContent, /Choose plan/)
           assert.match(
             doc.body.textContent,
             /Adds 2 stops no other plan includes: ATTR_H_04, ATTR_H_05\./
@@ -842,7 +848,18 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
           assert.equal(doc.querySelectorAll('.route-stop-list li').length, 9)
           assert.ok(doc.querySelectorAll('.compare-row--differs').length >= 1)
 
+          const highlightLinks = [...doc.querySelectorAll('.card-highlight-link')]
+          assert.ok(highlightLinks.length >= 3)
+          for (const link of highlightLinks) {
+            assert.equal(link.getAttribute('target'), '_blank')
+            assert.match(link.getAttribute('href') || '', /^https:\/\//)
+          }
           const { act } = await import('react')
+          await act(async () => {
+            highlightLinks[0].click()
+          })
+          assert.equal(doc.querySelectorAll('.plan-flip-card.is-flipped').length, 0)
+
           const flipCard = doc.querySelector('[data-testid="plan-card-1"]')
           await act(async () => {
             doc.querySelector('[data-testid="card-flip-1"]').click()
@@ -997,10 +1014,36 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
 
     // INFEASIBLE cannot be selected and is never called verified/recommended.
     const infeasibleCard = [...doc.querySelectorAll('.plan-card')].find((node) => node.textContent.includes('Not feasible'))
-    const selectButton = [...infeasibleCard.querySelectorAll('button')].find((node) => node.textContent.includes('Save to My Trips'))
+    const selectButton = [...infeasibleCard.querySelectorAll('button')].find((node) => node.textContent.includes('Choose plan'))
     assert.equal(selectButton.disabled, true)
-    assert.equal(infeasibleCard.textContent.includes('Suggested'), false)
+    assert.equal(infeasibleCard.textContent.includes('Recommended'), false)
     assert.match(infeasibleCard.textContent, /Breaks trip constraints/)
+  } finally {
+    await cleanup()
+  }
+})
+
+test('CandidateComparison renders Price unverified instead of 0 VND when known_total is 0 and cost is incomplete', async () => {
+  const result = evaluation('zero-known', 'UNVERIFIED')
+  result.components.cost = {
+    status: 'UNVERIFIED',
+    known_total: 0,
+    missing_costs: ['tickets', 'transport'],
+    total_cost: null,
+  }
+  const { dom, cleanup } = await renderCandidateComparison(
+    [
+      { planId: 'zero-known-1', status: 'UNVERIFIED', plan: candidatePlan('zero-known-1', 'ATTR_H_01'), evaluation: result },
+      { planId: 'zero-known-2', status: 'UNVERIFIED', plan: candidatePlan('zero-known-2', 'ATTR_H_02'), evaluation: result },
+    ],
+    { ranked: [], unscored: [], excluded: [] }
+  )
+  try {
+    const body = dom.window.document.body.textContent
+    assert.match(body, /Price unverified/)
+    assert.doesNotMatch(body, /0 VND/)
+    assert.match(body, /View details/)
+    assert.match(body, /Choose plan/)
   } finally {
     await cleanup()
   }
