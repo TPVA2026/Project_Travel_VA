@@ -10,6 +10,7 @@ from pydantic import ValidationError
 from app.algorithms.feasibility import evaluate_feasibility
 from app.algorithms.cost_validator import trusted_supplemental_costs
 from app.algorithms.diversity import compare_plans
+from app.algorithms.presentation import presentation, primary_candidate
 from app.algorithms.ranking import rank_candidates
 from app.algorithms.validation_common import result_from_checks
 from app.schemas.candidate_plan import CandidatePlan
@@ -392,6 +393,7 @@ def run_itinerary_pipeline(
             "status": status,
             "plan": plan,
             "evaluation": evaluation,
+            "presentation": presentation(evaluation),
         })
 
     ranking = {"ranked": [], "unscored": [], "excluded": []}
@@ -409,7 +411,7 @@ def run_itinerary_pipeline(
             "message": "No evaluated candidates were available for ranking.",
         })
 
-    primary = candidates[0]
+    primary = primary_candidate(candidates)
     return {
         "pipelineStatus": "PARTIAL" if warnings else "COMPLETE",
         "generator": "ai",

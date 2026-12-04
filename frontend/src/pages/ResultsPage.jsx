@@ -191,6 +191,53 @@ function RequestSummary({ request }) {
   )
 }
 
+// M4-5: an INFEASIBLE plan never sits next to plans that passed. The backend
+// marks it presentation.display = HIDDEN; status is the fallback for older
+// responses without a presentation field.
+function isHiddenCandidate(candidate) {
+  const display = candidate?.presentation?.display
+  return display ? display === 'HIDDEN' : candidate?.status === 'INFEASIBLE'
+}
+
+function HiddenCandidatesNote({ candidates }) {
+  if (candidates.length === 0) return null
+  const count = candidates.length
+  return (
+    <details className="hidden-plans-note">
+      <summary>
+        <Icon name="alert" size={16} />
+        {count === 1 ? '1 plan was' : `${count} plans were`} hidden because{' '}
+        {count === 1 ? 'it breaks' : 'they break'} your trip constraints
+      </summary>
+      <ul>
+        {candidates.map((candidate, index) => {
+          const planId = candidate.planId || candidate.plan?.planId || `plan-${index + 1}`
+          const fixes = candidate.presentation?.fixes || []
+          return (
+            <li key={planId}>
+              <strong>{candidate.plan?.title || planId}</strong>
+              {fixes.length > 0 ? (
+                <ul>
+                  {fixes.map((fix, fixIndex) => (
+                    <li key={`${fix.code}-${fix.path}-${fixIndex}`}>
+                      {fix.userMessage || fix.code}
+                      {fix.fixSuggestion && (
+                        <span className="hidden-plans-fix"> Fix: {fix.fixSuggestion}</span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="muted">This plan breaks at least one trip constraint.</p>
+              )}
+            </li>
+          )
+        })}
+      </ul>
+    </details>
+  )
+}
+
 function PartialResultsBanner({ pipeline }) {
   const warnings = Array.isArray(pipeline?.warnings) ? pipeline.warnings : []
   if (warnings.length === 0) return null
@@ -321,6 +368,8 @@ export default function ResultsPage() {
   }, [])
 
   const aiCandidates = pipeline?.candidates || []
+  const shownCandidates = aiCandidates.filter((candidate) => !isHiddenCandidate(candidate))
+  const hiddenCandidates = aiCandidates.filter(isHiddenCandidate)
 
   useEffect(() => {
     if (aiCandidates.length === 0) return undefined
@@ -456,7 +505,7 @@ export default function ResultsPage() {
   const selectedCandidate = aiCandidates.find(
     (candidate) =>
       (candidate.planId || candidate.plan?.planId) === selectedPlanId &&
-      candidate.status !== 'INFEASIBLE'
+      !isHiddenCandidate(candidate)
   )
   const errorCopy = aiError ? aiErrorCopy(aiError) : null
 
@@ -537,22 +586,25 @@ export default function ResultsPage() {
             candidate={selectedCandidate}
             onClear={() => handleSelectCandidate(selectedCandidate)}
           />
-          {!aiLoading && aiCandidates.length === 0 ? (
+          {!aiLoading && shownCandidates.length === 0 ? (
             <div className="empty-results-box">
               <span className="empty-icon" aria-hidden="true">
                 <Icon name="compass" size={26} />
               </span>
               <h2>No candidate itineraries were returned</h2>
               <p className="muted">
-                The assistant did not produce a usable schedule. Try adjusting your trip and retry.
+                {hiddenCandidates.length > 0
+                  ? 'Every plan broke at least one of your trip constraints. See what to change below, then retry.'
+                  : 'The assistant did not produce a usable schedule. Try adjusting your trip and retry.'}
               </p>
+              <HiddenCandidatesNote candidates={hiddenCandidates} />
               <button type="button" className="btn btn-primary" onClick={loadAiPlan}>
                 Retry
               </button>
             </div>
           ) : aiCandidates.length > 0 ? (
             <CandidateComparison
-              candidates={aiCandidates}
+              candidates={shownCandidates}
               ranking={pipeline.ranking}
               selectedPlanId={selectedPlanId}
               placesById={placesById}
@@ -570,6 +622,7 @@ export default function ResultsPage() {
                     </p>
                   )}
                   <PartialResultsBanner pipeline={pipeline} />
+                  <HiddenCandidatesNote candidates={hiddenCandidates} />
                 </>
               }
             />

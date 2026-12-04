@@ -129,6 +129,26 @@ vi phạm. Quy tắc mới:
 Dataset cũ có bảng lồng theo thành phố với số đo từ **trung tâm thành phố**. Đây
 không phải bảng chặng giữa các cặp id nên không được dùng.
 
+## Hiển thị kế hoạch không khả thi — M4-5
+
+Phối hợp với M3 (repair) và M5 (UI). Kế hoạch `INFEASIBLE` không bao giờ được hiện
+cạnh các kế hoạch đã đạt; bỏ hẳn kiểu "không khả thi nhưng cứ thử".
+
+- Mỗi candidate trong `/itineraries/pipeline` (và stream) có `presentation`
+  (`app/algorithms/presentation.py`):
+  - `FEASIBLE` và `UNVERIFIED`: `{"display": "MAIN"}`. `UNVERIFIED` vẫn hiện, kèm
+    lý do chưa xác nhận được.
+  - `INFEASIBLE`: `{"display": "HIDDEN", "hiddenReason": "INFEASIBLE",
+    "repairable": bool, "fixes": [{code, path, userMessage, fixSuggestion?}]}`.
+    `repairable` là `true` khi ít nhất một vi phạm có `fixSuggestion`.
+- M3 sửa bằng feedback từ `select_repair_feedback`, nay kèm `userMessage` và
+  `fixSuggestion` (M4-3). Kế hoạch vẫn `INFEASIBLE` sau số lần sửa tối đa thì bị ẩn.
+- `plan`/`status`/`evaluation` chính của pipeline lấy candidate đầu tiên không bị
+  ẩn; chỉ khi mọi candidate đều bị ẩn mới dùng candidate đầu tiên.
+- UI chỉ đưa candidate `MAIN` vào bảng so sánh. Candidate `HIDDEN` nằm trong ghi
+  chú thu gọn "N plans were hidden…", liệt kê `userMessage` và `fixSuggestion`.
+  Response cũ không có `presentation` thì UI ẩn theo `status === "INFEASIBLE"`.
+
 ## Chỉnh sửa và kiểm thử
 
 Mỗi lần chỉnh sửa phải gọi lại `evaluate_feasibility()` với kế hoạch mới và

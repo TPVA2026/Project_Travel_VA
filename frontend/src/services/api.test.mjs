@@ -1005,3 +1005,15 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
     await cleanup()
   }
 })
+
+test('formatReason prefers the backend userMessage over the developer message', () => {
+  assert.equal(
+    formatReason({
+      code: 'OUTSIDE_OPENING_HOURS',
+      status: 'INFEASIBLE',
+      message: 'Hoạt động act-001 ngoài giờ mở cửa.',
+      userMessage: 'Khai Dinh Tomb opens at 07:00, but this visit starts at 06:30.',
+    }),
+    'Khai Dinh Tomb opens at 07:00, but this visit starts at 06:30.'
+  )
+})

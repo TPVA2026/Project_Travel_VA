@@ -574,6 +574,9 @@ function translateMeasurementFields(message) {
 export function formatReason(reason, context = {}) {
   const normalized = normalizeReason(reason)
   if (!normalized) return ''
+  // M4-3: the backend now writes plain-English userMessage; prefer it over
+  // translating the developer message.
+  if (normalized.userMessage) return String(normalized.userMessage)
   const rawMessage = String(normalized.message || normalized.code || '')
   const resolveName = typeof context.resolveName === 'function'
     ? context.resolveName
