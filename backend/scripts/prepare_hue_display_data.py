@@ -17,10 +17,12 @@ def write(path, value):
 def main():
     descriptions = {p['placeId']: p for p in read(ROOT / 'docs/tpva-67-visual-descriptions.json')['places']}
     public = []
-    for filename, folder in [('attractions.json', 'attractions.HUE'), ('restaurants.json', 'restaurants.HUE')]:
+    collections = [(path, 'attractions.HUE') for path in sorted((DATA / 'attractions').glob('*.json'))]
+    collections.append((DATA / 'restaurants.json', 'restaurants.HUE'))
+    for path, folder in collections:
         manifest_path = ROOT / 'frontend/public/images' / folder / 'sources.json'
         manifests = {e['placeId']: e for e in read(manifest_path)['images']}
-        places = read(DATA / filename)
+        places = read(path)
         for place in places:
             pid = place['id']
             if pid not in descriptions:
@@ -45,7 +47,7 @@ def main():
             public.append(dict(id=pid, name=place['name'], description=place['description'],
                                descriptionReviewStatus=place['descriptionReviewStatus'],
                                images=images, placeUrl=manifest.get('placeUrl') or place.get('googlemapid')))
-        write(DATA / filename, places)
+        write(path, places)
     booking = {p['placeId']: p for p in read(ROOT / 'docs/tpva-67-booking-links.json')['properties']}
     hotel_manifest_path = ROOT / 'frontend/public/images/accomodation.HUE/sources.json'
     hotel_assets = {}

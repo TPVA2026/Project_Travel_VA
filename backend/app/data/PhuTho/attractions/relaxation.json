@@ -1,0 +1,38 @@
+[
+  {
+    "id": "OTM_VN_25_Q1749733",
+    "destinationId": "VN_25",
+    "city": "Phu Tho",
+    "name": "Xuan Son National Park",
+    "source": "OpenTripMap",
+    "sourceId": "Q1749733",
+    "sourceUrl": "https://opentripmap.com/en/card/Q1749733",
+    "kinds": "gardens_and_parks,cultural,urban_environment,interesting_places,natural,nature_reserves,national_parks",
+    "rate": 3,
+    "latitude": 21.149999618530273,
+    "longitude": 104.93299865722656,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "nameEn": "Xuan Son National Park",
+    "cityEn": "Phu Tho"
+  },
+  {
+    "id": "OTM_VN_25_Q1749057",
+    "destinationId": "VN_25",
+    "city": "Phu Tho",
+    "name": "Tam Dao National Park",
+    "source": "OpenTripMap",
+    "sourceId": "Q1749057",
+    "sourceUrl": "https://opentripmap.com/en/card/Q1749057",
+    "kinds": "gardens_and_parks,cultural,urban_environment,interesting_places,natural,nature_reserves,national_parks",
+    "rate": 3,
+    "latitude": 21.516700744628906,
+    "longitude": 105.55000305175781,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "nameEn": "Tam Dao National Park",
+    "cityEn": "Phu Tho"
+  }
+]

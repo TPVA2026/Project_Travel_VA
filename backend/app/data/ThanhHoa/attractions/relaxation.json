@@ -1,0 +1,20 @@
+[
+  {
+    "id": "OTM_VN_38_Q770339",
+    "destinationId": "VN_38",
+    "city": "Thanh Hoa",
+    "name": "Ben En National Park",
+    "source": "OpenTripMap",
+    "sourceId": "Q770339",
+    "sourceUrl": "https://opentripmap.com/en/card/Q770339",
+    "kinds": "gardens_and_parks,cultural,urban_environment,interesting_places,natural,nature_reserves,national_parks",
+    "rate": 3,
+    "latitude": 19.616666793823242,
+    "longitude": 105.5250015258789,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "nameEn": "Ben En National Park",
+    "cityEn": "Thanh Hoa"
+  }
+]

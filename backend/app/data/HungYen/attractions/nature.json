@@ -1,0 +1,20 @@
+[
+  {
+    "id": "OTM_VN_33_N8524569056",
+    "destinationId": "VN_33",
+    "city": "Hung Yen",
+    "name": "TVC Men's Clothing",
+    "source": "OpenTripMap",
+    "sourceId": "N8524569056",
+    "sourceUrl": "https://opentripmap.com/en/card/N8524569056",
+    "kinds": "geological_formations,natural,interesting_places,caves",
+    "rate": 1,
+    "latitude": 20.945634841918945,
+    "longitude": 105.93772888183594,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "nameEn": "TVC Men's Clothing",
+    "cityEn": "Hung Yen"
+  }
+]

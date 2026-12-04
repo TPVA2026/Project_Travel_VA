@@ -1,0 +1,355 @@
+[
+  {
+    "id": "ATTR_H_04",
+    "destinationId": "H",
+    "city": "Hue",
+    "name": "Ben Xua Vy Da",
+    "address": "alley 73 Nguyen Sinh Cung, Vy Da, Hue",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bến+Xưa+Vỹ+Dạ+Kiệt+73+Nguyễn+Sinh+Cung+Huế",
+    "openingHours": "Open public access",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": 0
+    },
+    "distanceFromCenter": {
+      "distanceKm": 2.3,
+      "durationMin": 6,
+      "verificationStatus": "unverified",
+      "notes": "City-center reference point and coordinates are unspecified. The figures are from the article or older data and are unsuitable for inter-site routing."
+    },
+    "distancesToAttractions": [
+      {
+        "toAttractionId": "ATTR_H_01",
+        "distanceKm": 10,
+        "verificationStatus": "estimated",
+        "durationMin": 30,
+        "durationVerificationStatus": "estimated",
+        "durationEstimate": {
+          "transportMode": "motorcycle",
+          "assumedAverageSpeedKmh": 20,
+          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+          "excludes": [
+            "parking",
+            "stops",
+            "traffic delays"
+          ]
+        },
+        "distanceVerificationStatus": "unverified"
+      },
+      {
+        "toAttractionId": "ATTR_H_03",
+        "distanceKm": 3.8,
+        "verificationStatus": "estimated",
+        "durationMin": 12,
+        "durationVerificationStatus": "estimated",
+        "durationEstimate": {
+          "transportMode": "motorcycle",
+          "assumedAverageSpeedKmh": 20,
+          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+          "excludes": [
+            "parking",
+            "stops",
+            "traffic delays"
+          ]
+        },
+        "distanceVerificationStatus": "unverified"
+      },
+      {
+        "toAttractionId": "ATTR_H_05",
+        "distanceKm": 2.4,
+        "verificationStatus": "estimated",
+        "durationMin": 8,
+        "durationVerificationStatus": "estimated",
+        "durationEstimate": {
+          "transportMode": "motorcycle",
+          "assumedAverageSpeedKmh": 20,
+          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+          "excludes": [
+            "parking",
+            "stops",
+            "traffic delays"
+          ]
+        },
+        "distanceVerificationStatus": "unverified"
+      },
+      {
+        "toAttractionId": "ATTR_H_06",
+        "distanceKm": 5.7,
+        "verificationStatus": "estimated",
+        "durationMin": 18,
+        "durationVerificationStatus": "estimated",
+        "durationEstimate": {
+          "transportMode": "motorcycle",
+          "assumedAverageSpeedKmh": 20,
+          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+          "excludes": [
+            "parking",
+            "stops",
+            "traffic delays"
+          ]
+        },
+        "distanceVerificationStatus": "unverified"
+      },
+      {
+        "toAttractionId": "ATTR_H_07",
+        "distanceKm": 2.5,
+        "verificationStatus": "estimated",
+        "durationMin": 8,
+        "durationVerificationStatus": "estimated",
+        "durationEstimate": {
+          "transportMode": "motorcycle",
+          "assumedAverageSpeedKmh": 20,
+          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+          "excludes": [
+            "parking",
+            "stops",
+            "traffic delays"
+          ]
+        },
+        "distanceVerificationStatus": "unverified"
+      },
+      {
+        "toAttractionId": "ATTR_H_08",
+        "distanceKm": 7.6,
+        "verificationStatus": "estimated",
+        "durationMin": 23,
+        "durationVerificationStatus": "estimated",
+        "durationEstimate": {
+          "transportMode": "motorcycle",
+          "assumedAverageSpeedKmh": 20,
+          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+          "excludes": [
+            "parking",
+            "stops",
+            "traffic delays"
+          ]
+        },
+        "distanceVerificationStatus": "unverified"
+      },
+      {
+        "toAttractionId": "ATTR_H_09",
+        "distanceKm": 6.9,
+        "verificationStatus": "estimated",
+        "durationMin": 21,
+        "durationVerificationStatus": "estimated",
+        "durationEstimate": {
+          "transportMode": "motorcycle",
+          "assumedAverageSpeedKmh": 20,
+          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+          "excludes": [
+            "parking",
+            "stops",
+            "traffic delays"
+          ]
+        },
+        "distanceVerificationStatus": "unverified"
+      },
+      {
+        "toAttractionId": "ATTR_H_10",
+        "distanceKm": 1.6,
+        "verificationStatus": "estimated",
+        "durationMin": 5,
+        "durationVerificationStatus": "estimated",
+        "durationEstimate": {
+          "transportMode": "motorcycle",
+          "assumedAverageSpeedKmh": 20,
+          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+          "excludes": [
+            "parking",
+            "stops",
+            "traffic delays"
+          ]
+        },
+        "distanceVerificationStatus": "unverified"
+      },
+      {
+        "toAttractionId": "ATTR_H_02",
+        "distanceKm": 2.9,
+        "verificationStatus": "estimated",
+        "durationMin": 9,
+        "durationVerificationStatus": "estimated",
+        "durationEstimate": {
+          "transportMode": "motorcycle",
+          "assumedAverageSpeedKmh": 20,
+          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+          "excludes": [
+            "parking",
+            "stops",
+            "traffic delays"
+          ]
+        },
+        "distanceVerificationStatus": "unverified"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://nangtrip.com/activities/ben-xua-vy-da",
+        "publisher": "NangTrip",
+        "providedVia": "backend/app/data/link.txt",
+        "accessedOn": "2026-11-11",
+        "verificationStatus": "partial",
+        "accessStatus": "read",
+        "fields": [
+          "name",
+          "city",
+          "address"
+        ],
+        "notes": "Address from NangTrip's contact section. Photography suggestions are not opening hours, and drink prices are not admission fees.",
+        "reportedValues": {
+          "name": "Ben Xua Vy Da",
+          "address": "alley 73 Nguyen Sinh Cung, Vy Da, Hue"
+        }
+      }
+    ],
+    "dataReviewNotes": [
+      "The source gives no opening hours or admission fees. Previous values remain unverified.",
+      "The source gives conflicting distances from the center (3 km and 4–5 km). Previous travel figures were kept."
+    ],
+    "preferredSourceUrl": "https://nangtrip.com/activities/ben-xua-vy-da",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd",
+      "priceScope",
+      "distanceFromCenter.distanceKm",
+      "distanceFromCenter.durationMin",
+      "ticketPricesVnd.adult",
+      "ticketPricesVnd.child"
+    ],
+    "sourceAlignmentStatus": "partial",
+    "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
+    "source": "https://nangtrip.com/activities/ben-xua-vy-da",
+    "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
+    "interestTags": [
+      "sightseeing",
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "Manual MVP taxonomy based on the named attraction/food experience and M2 source descriptions; not an external rating or a verified travel measurement.",
+      "reviewedOn": "2026-11-12",
+      "sourceUrl": "https://nangtrip.com/activities/ben-xua-vy-da"
+    },
+    "description": "A path is lined with plants, flowers and small tables and chairs. Another view opens onto the water under the shade of trees.",
+    "descriptionProvenance": {
+      "method": "visual_observation_of_user_supplied_images",
+      "images": [
+        "/images/attractions.HUE/ATTR_H_04_01.jpeg",
+        "/images/attractions.HUE/ATTR_H_04_02.jpg"
+      ],
+      "sourceManifest": "/images/attractions.HUE/sources.json"
+    },
+    "descriptionReviewStatus": "draft_visual_description",
+    "images": [
+      {
+        "url": "/images/attractions.HUE/ATTR_H_04_01.jpeg",
+        "alt": "Ben Xua Vy Da",
+        "sourceUrl": "https://nangtrip.com/activities/ben-xua-vy-da",
+        "sourceType": "web",
+        "credit": null,
+        "authorName": null,
+        "license": null,
+        "verificationStatus": "user_reported"
+      },
+      {
+        "url": "/images/attractions.HUE/ATTR_H_04_02.jpg",
+        "alt": "Ben Xua Vy Da",
+        "sourceUrl": "https://www.threads.com/@haanhpham.1806/post/DOWeiFJEnMT/media",
+        "sourceType": "web",
+        "credit": null,
+        "authorName": null,
+        "license": null,
+        "verificationStatus": "user_reported"
+      }
+    ],
+    "cityEn": "Hue",
+    "nameEn": "Ben Xua Vy Da",
+    "descriptionEn": "A path is lined with plants, flowers and small tables and chairs. Another view opens onto the water under the shade of trees.",
+    "addressEn": "alley 73 Nguyen Sinh Cung, Vy Da, Hue",
+    "openingHoursEn": "Open public access",
+    "intro": "Ben Xua Vy Da is a riverside stop on the Perfume River in Hue's Vy Da area. The local travel guide describes paths along the waterfront and small refreshment stalls near the landing.",
+    "introEvidence": "published_text",
+    "introSources": [
+      "https://nangtrip.com/activities/ben-xua-vy-da"
+    ]
+  },
+  {
+    "id": "OTM_H_R7122565",
+    "destinationId": "H",
+    "city": "Hue",
+    "name": "Bach Ma National Park",
+    "source": "OpenTripMap",
+    "sourceId": "R7122565",
+    "sourceUrl": "https://opentripmap.com/en/card/R7122565",
+    "kinds": "urban_environment,gardens_and_parks,cultural,natural,interesting_places,nature_reserves,national_parks",
+    "rate": 3,
+    "latitude": 16.20476722717285,
+    "longitude": 107.81302642822266,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Hue",
+    "nameEn": "Bach Ma National Park",
+    "intro": "Wikidata identifies Bach Ma National Park as a national park.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q649680",
+      "https://en.wikipedia.org/wiki/B%E1%BA%A1ch_M%C3%A3_National_Park"
+    ]
+  },
+  {
+    "id": "OTM_H_W695810698",
+    "destinationId": "H",
+    "city": "Hue",
+    "name": "Vien Co Mat - Tam Toa",
+    "source": "OpenTripMap",
+    "sourceId": "W695810698",
+    "sourceUrl": "https://opentripmap.com/en/card/W695810698",
+    "kinds": "gardens_and_parks,cultural,museums,urban_environment,interesting_places,other_museums",
+    "rate": 1,
+    "latitude": 16.471940994262695,
+    "longitude": 107.58364868164062,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Hue",
+    "nameEn": "Vien Co Mat - Tam Toa",
+    "intro": "Vien Co Mat - Tam Toa is mapped as a museum.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W695810698"
+    ]
+  },
+  {
+    "id": "OTM_H_W531031518",
+    "destinationId": "H",
+    "city": "Hue",
+    "name": "Imperial Academy",
+    "source": "OpenTripMap",
+    "sourceId": "W531031518",
+    "sourceUrl": "https://opentripmap.com/en/card/W531031518",
+    "kinds": "gardens_and_parks,cultural,urban_environment,interesting_places",
+    "rate": 1,
+    "latitude": 16.470596313476562,
+    "longitude": 107.58248901367188,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Hue",
+    "nameEn": "Imperial Academy",
+    "intro": "Imperial Academy is mapped as a park.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/531031518"
+    ]
+  }
+]

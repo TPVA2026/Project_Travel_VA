@@ -1,0 +1,20 @@
+[
+  {
+    "id": "OTM_VN_80_R7145523",
+    "destinationId": "VN_80",
+    "city": "Tay Ninh",
+    "name": "Lo Go Xa Mat National Park",
+    "source": "OpenTripMap",
+    "sourceId": "R7145523",
+    "sourceUrl": "https://opentripmap.com/en/card/R7145523",
+    "kinds": "urban_environment,gardens_and_parks,cultural,natural,interesting_places,nature_reserves,national_parks",
+    "rate": 2,
+    "latitude": 11.57931137084961,
+    "longitude": 105.88671875,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "nameEn": "Lo Go Xa Mat National Park",
+    "cityEn": "Tay Ninh"
+  }
+]

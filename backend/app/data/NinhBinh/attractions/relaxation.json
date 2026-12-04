@@ -1,0 +1,58 @@
+[
+  {
+    "id": "OTM_VN_37_W39624452",
+    "destinationId": "VN_37",
+    "city": "Ninh Binh",
+    "name": "Cuc Phuong National Park",
+    "source": "OpenTripMap",
+    "sourceId": "W39624452",
+    "sourceUrl": "https://opentripmap.com/en/card/W39624452",
+    "kinds": "urban_environment,gardens_and_parks,cultural,natural,interesting_places,nature_reserves,national_parks",
+    "rate": 3,
+    "latitude": 20.31540298461914,
+    "longitude": 105.61784362792969,
+    "priceVnd": 60000,
+    "durationMin": 180,
+    "openingHours": null,
+    "cityEn": "Ninh Binh",
+    "nameEn": "Cuc Phuong National Park",
+    "intro": "Cuc Phuong National Park is mapped as a national park.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://opentripmap.com/en/card/W39624452"
+    ],
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "priceStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
+    "category": "nature",
+    "description": "Các tuyến trong vườn đi qua rừng và những điểm tìm hiểu về hệ sinh thái.",
+    "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
+    "durationStatus": "ESTIMATED"
+  },
+  {
+    "id": "OTM_VN_37_R7128004",
+    "destinationId": "VN_37",
+    "city": "Ninh Binh",
+    "name": "Xuan Thuy National Park",
+    "source": "OpenTripMap",
+    "sourceId": "R7128004",
+    "sourceUrl": "https://opentripmap.com/en/card/R7128004",
+    "kinds": "urban_environment,gardens_and_parks,cultural,natural,interesting_places,nature_reserves,national_parks",
+    "rate": 7,
+    "latitude": 20.225683212280273,
+    "longitude": 106.57221984863281,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Ninh Binh",
+    "nameEn": "Xuan Thuy National Park",
+    "intro": "Wikidata identifies Xuan Thuy National Park as a national park.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q1583627",
+      "https://en.wikipedia.org/wiki/Xu%C3%A2n_Th%E1%BB%A7y_National_Park"
+    ]
+  }
+]

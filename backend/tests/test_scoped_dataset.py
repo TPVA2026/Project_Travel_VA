@@ -31,8 +31,10 @@ def test_selected_loader_reads_only_hue_and_preserves_place_and_route_evidence(m
     full = data_service.load_dataset()
     opened = watch_hue_files(monkeypatch)
     scoped = data_service.load_dataset(selection)
-    assert opened == ["destinations.json", "Hue/attractions.json", "Hue/restaurants.json",
-                      "Hue/accomodation.json", "Hue/transport.json", "travel_matrix.json"]
+    assert opened == ["destinations.json",
+                      *(f"Hue/attractions/{group}.json" for group in
+                        ("sightseeing", "culture", "nature", "relaxation")),
+                      "Hue/restaurants.json", "Hue/accomodation.json", "Hue/transport.json", "travel_matrix.json"]
     for key in ("attractions", "dining", "hotels"):
         assert scoped[key] == [p for p in full[key] if p["destinationId"] == "H"]
     assert scoped["travel_matrix"] == full["travel_matrix"]  # Keep departure-route evidence.
@@ -128,4 +130,4 @@ def test_generate_evaluate_rank_pipeline_and_place_names_never_read_other_folder
         assert response.status_code == 200, (path, response.json())
     metadata = client.get("/api/v1/places", params={"destination": "H", "ids": "ATTR_H_03"})
     assert metadata.json()["places"][0]["name"] == "Hue Imperial City"
-    assert any(p == "Hue/attractions.json" for p in opened)
+    assert "Hue/attractions/culture.json" in opened

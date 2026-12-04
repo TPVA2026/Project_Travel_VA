@@ -1,6 +1,6 @@
 import json
 import pytest
-from app.services.data_service import DATA_DIR, load_dataset, _load_destination_collections
+from app.services.data_service import ATTRACTION_FILES, DATA_DIR, load_dataset, _load_destination_collections
 from app.services.ai.context_builder import build_context
 
 
@@ -26,9 +26,12 @@ def test_destination_folders_are_complete_and_correctly_partitioned():
     assert len(set(folders.values())) == 34
     for destination in destinations:
         folder = DATA_DIR / destination["dataFolder"]
-        assert {f.name for f in folder.iterdir()} == {"attractions.json", "restaurants.json", "accomodation.json", "transport.json"}
+        assert {f.name for f in folder.iterdir()} == {"attractions", "restaurants.json", "accomodation.json", "transport.json"}
+        assert {f.name for f in (folder / "attractions").iterdir()} == {
+            "sightseeing.json", "culture.json", "nature.json", "relaxation.json"
+        }
         assert isinstance(json.loads((folder / "transport.json").read_text(encoding="utf-8")), list)
-        for file in (folder / name for name in ("attractions.json", "restaurants.json", "accomodation.json")):
+        for file in (folder / name for name in (*ATTRACTION_FILES, "restaurants.json", "accomodation.json")):
             rows = json.loads(file.read_text(encoding="utf-8"))
             assert isinstance(rows, list)
             assert all(p["destinationId"] == destination["id"] for p in rows)
@@ -49,8 +52,8 @@ def test_loader_rejects_misplaced_records_and_unsafe_folder_names(tmp_path, monk
     from app.services import data_service
     monkeypatch.setattr(data_service, "DATA_DIR", tmp_path)
     folder = tmp_path / "Hue"
-    folder.mkdir()
-    (folder / "attractions.json").write_text(json.dumps([{"id": "a", "destinationId": "NT"}]))
+    (folder / "attractions").mkdir(parents=True)
+    (folder / "attractions/sightseeing.json").write_text(json.dumps([{"id": "a", "destinationId": "NT"}]))
     with pytest.raises(ValueError, match="misplaced"):
         _load_destination_collections([{"id": "H", "dataFolder": "Hue"}])
     with pytest.raises(ValueError, match="folder"):
@@ -110,9 +113,12 @@ def test_destination_input_selects_places_from_the_correct_folder(selection, des
     context = build_context({"preferences": {"destination": selection}}, load_dataset())
     assert [d["id"] for d in context["destinations"]] == [destination_id]
     assert context["destinations"][0]["dataFolder"] == folder
-    for key, filename in (("attractions", "attractions.json"), ("dining", "restaurants.json")):
-        stored = json.loads((DATA_DIR / folder / filename).read_text(encoding="utf-8"))
-        stored_ids = {place["id"] for place in stored}
+    for key, filenames in (("attractions", ATTRACTION_FILES), ("dining", ("restaurants.json",))):
+        stored_ids = {
+            place["id"]
+            for filename in filenames
+            for place in json.loads((DATA_DIR / folder / filename).read_text(encoding="utf-8"))
+        }
         assert all(place["destinationId"] == destination_id and place["id"] in stored_ids
                    for place in context[key])
     if destination_id == "H":
