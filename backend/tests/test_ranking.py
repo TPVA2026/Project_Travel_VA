@@ -10,7 +10,7 @@ from app.services.planning_service import rank_candidate_plans
 from app.algorithms.ranking import (
     build_history_profile, calculate_cost_score, calculate_personalized_preference,
     calculate_preference_score, calculate_total_score, calculate_travel_score,
-    rank_candidates,
+    _travel_minutes, rank_candidates,
 )
 
 @pytest.mark.parametrize("count, alpha", [(0, 0), (1, 0.1), (2, 0.1), (3, 0.2), (8, 0.2)])
@@ -248,3 +248,46 @@ def test_rank_api_hides_internal_error(monkeypatch, m4_case):
     )
     assert response.status_code == 500
     assert response.json() == {"error": "INTERNAL"}
+
+
+def test_rank_reports_verified_travel_minutes(m4_case):
+    """M4-6: verified legs give travelMinutes and travelEstimated False."""
+    request, plan, dataset, supplemental = _rank_case(m4_case)
+    result = rank_candidates(request, [plan], dataset=dataset, supplemental_costs_by_plan=supplemental)
+    item = result["ranked"][0]
+    assert item["travelMinutes"] == 20
+    assert item["travelEstimated"] is False
+
+
+def test_rank_scores_plans_whose_travel_is_only_estimated(m4_case):
+    """M4-6: an estimated matrix row is enough for T; the score says it is estimated."""
+    request, plan, dataset, supplemental = _rank_case(m4_case)
+    dataset["travel_matrix"][0]["verificationStatus"] = "estimated"
+    result = rank_candidates(request, [plan], dataset=dataset, supplemental_costs_by_plan=supplemental)
+    assert result["unscored"] == [] and result["excluded"] == []
+    item = result["ranked"][0]
+    assert item["scoringStatus"] == "SCORED"
+    assert item["components"]["T"] == 0.5
+    assert item["travelMinutes"] == 20
+    assert item["travelEstimated"] is True
+
+
+def test_trip_time_limit_on_estimated_minutes_is_flagged(m4_case):
+    request, plan, dataset, supplemental = _rank_case(m4_case)
+    dataset["travel_matrix"][0]["verificationStatus"] = "estimated"
+    result = rank_candidates(request, [plan], dataset=dataset, supplemental_costs_by_plan=supplemental,
+                             trip_time_limit_minutes=10)
+    reason = result["excluded"][0]["reasons"][0]
+    assert reason["code"] == "TRIP_TIME_LIMIT"
+    assert reason["estimated"] is True
+
+
+@pytest.mark.parametrize("days, expected", [
+    ([{"durationMin": 20, "estimated": False}, {"durationMin": 15, "estimated": True}], (35, True)),
+    ([{"durationMin": 20, "estimated": False}], (20, False)),
+    ([{"durationMin": 20, "estimated": True}, {"durationMin": None, "estimated": True}], (None, False)),
+    ([], (None, False)),
+])
+def test_travel_minutes_sums_estimated_days(days, expected):
+    evaluation = {"components": {"travel": {"dailyTotals": days}}}
+    assert _travel_minutes(evaluation) == expected
