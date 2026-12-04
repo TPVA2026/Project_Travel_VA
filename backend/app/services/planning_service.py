@@ -9,6 +9,7 @@ from pydantic import ValidationError
 
 from app.algorithms.feasibility import evaluate_feasibility
 from app.algorithms.cost_validator import trusted_supplemental_costs
+from app.algorithms.diversity import compare_plans
 from app.algorithms.ranking import rank_candidates
 from app.algorithms.validation_common import result_from_checks
 from app.schemas.candidate_plan import CandidatePlan
@@ -282,6 +283,8 @@ def rank_candidate_plans(
         )
     except (ValidationError, ValueError, TypeError) as exc:
         raise PlanningError("RANKING_ERROR", "Candidates could not be ranked.") from None
+    # M4-4: how much the candidates overlap, and what only each plan offers.
+    result["diversity"] = compare_plans(validated_plans)
     result["totalRanked"] = len(result["ranked"])
     result["ranked"] = result["ranked"][:limit]
     result["limit"] = limit

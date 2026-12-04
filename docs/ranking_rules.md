@@ -183,3 +183,20 @@ ngoài dùng `rank_candidates` để không bỏ qua bước kiểm tra khả th
 ```powershell
 ..\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider tests/test_ranking.py
 ```
+
+## Độ khác biệt giữa các plan — M4-4
+
+`backend/app/algorithms/diversity.py`. Mỗi plan là tập `placeId` của mọi hoạt
+động. Với từng cặp plan, hệ số Jaccard `J = |A ∩ B| / |A ∪ B|` (0–1). Cặp có
+`J >= 0,6` được đánh dấu `TOO_SIMILAR` để M3 sinh lại hoặc loại bớt
+(`too_similar_to_any(plan, previous_plans)` dùng được ngay khi sinh).
+
+Kết quả xếp hạng (`/itineraries/rank`, pipeline và stream) có thêm `diversity`:
+
+- `threshold`, `tooSimilar` (có cặp nào quá giống không);
+- `pairs`: `planIds`, `jaccard`, `status` (`TOO_SIMILAR`/`DISTINCT`),
+  `sharedPlaceIds`;
+- `plans[planId]`: `placeIds`, `uniquePlaceIds` (địa điểm chỉ plan này có, để
+  UI trả lời "khác nhau cái gì?") và `tooSimilarTo`.
+
+Diversity không đổi điểm S và không loại plan; nó chỉ cung cấp tín hiệu.
