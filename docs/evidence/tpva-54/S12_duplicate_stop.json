@@ -106,8 +106,8 @@
             {
               "fromPlaceId": "ATTR_H_01",
               "toPlaceId": "ATTR_H_08",
-              "durationMin": 22,
-              "distanceKm": 7.1
+              "durationMin": null,
+              "distanceKm": null
             }
           ]
         },
@@ -121,7 +121,7 @@
               "type": "sightseeing",
               "startTime": "08:00",
               "endTime": "09:30",
-              "estimatedCostVnd": 25000,
+              "estimatedCostVnd": 50000,
               "costStatus": "KNOWN",
               "reason": "acceptance fixture"
             },
@@ -140,8 +140,8 @@
             {
               "fromPlaceId": "ATTR_H_02",
               "toPlaceId": "ATTR_H_09",
-              "durationMin": 20,
-              "distanceKm": 6.5
+              "durationMin": null,
+              "distanceKm": null
             }
           ]
         }
@@ -156,7 +156,9 @@
         "status": "UNVERIFIED",
         "code": "BUDGET",
         "path": "costs",
-        "message": "Required costs are missing or invalid: transport, accommodation, dining"
+        "message": "Required costs are missing or invalid: transport, accommodation, dining, d2b",
+        "userMessage": "Some prices are not available yet (transport, accommodation, 2 activities or meals), so the total could not be checked against your budget. Known costs so far are 1.2 million VND of your 3 million VND budget.",
+        "fixSuggestion": "Treat the total as a minimum and keep some budget in reserve."
       },
       {
         "status": "FEASIBLE",
@@ -168,7 +170,9 @@
         "status": "UNVERIFIED",
         "code": "TRANSFER_GAP",
         "path": "days.0",
-        "message": "Thời gian giữa d1a và d1b."
+        "message": "Thời gian giữa d1a và d1b.",
+        "userMessage": "No travel time is available from Hue Imperial City to Hue Imperial City.",
+        "fixSuggestion": "Leave extra time to get from Hue Imperial City to Hue Imperial City."
       },
       {
         "status": "FEASIBLE",
@@ -177,10 +181,11 @@
         "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
       },
       {
-        "status": "UNVERIFIED",
+        "status": "FEASIBLE",
         "code": "TRANSFER_GAP",
         "path": "days.1",
-        "message": "Thời gian giữa d2a và d2b."
+        "message": "Thời gian giữa d2a và d2b.",
+        "estimated": true
       },
       {
         "status": "FEASIBLE",
@@ -189,64 +194,33 @@
         "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
       },
       {
-        "status": "UNVERIFIED",
+        "status": "FEASIBLE",
         "code": "TRANSFER_GAP",
         "path": "days.2",
-        "message": "Thời gian giữa d3a và d3b."
+        "message": "Thời gian giữa d3a và d3b.",
+        "estimated": true
       },
       {
         "status": "UNVERIFIED",
         "code": "UNSUPPORTED_LEG",
         "path": "days.0.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_03 -> ATTR_H_03."
+        "message": "Chưa có số liệu chặng ATTR_H_03 -> ATTR_H_03.",
+        "userMessage": "No travel time is available from Hue Imperial City to Hue Imperial City.",
+        "fixSuggestion": "Leave extra time between these stops."
       },
       {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.0.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_03 -> ATTR_H_03."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.0.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_03 -> ATTR_H_03."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
+        "status": "FEASIBLE",
+        "code": "ESTIMATED_LEG",
         "path": "days.1.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_01 -> ATTR_H_08."
+        "message": "Chặng ATTR_H_01 -> ATTR_H_08 dùng số liệu ước lượng.",
+        "estimated": true
       },
       {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.1.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.1.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
+        "status": "FEASIBLE",
+        "code": "ESTIMATED_LEG",
         "path": "days.2.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_02 -> ATTR_H_09."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.2.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_02 -> ATTR_H_09."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.2.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_02 -> ATTR_H_09."
+        "message": "Chặng ATTR_H_02 -> ATTR_H_09 dùng số liệu ước lượng.",
+        "estimated": true
       }
     ],
     "reasons": [
@@ -254,79 +228,32 @@
         "status": "UNVERIFIED",
         "code": "BUDGET",
         "path": "costs",
-        "message": "Required costs are missing or invalid: transport, accommodation, dining"
+        "message": "Required costs are missing or invalid: transport, accommodation, dining, d2b",
+        "userMessage": "Some prices are not available yet (transport, accommodation, 2 activities or meals), so the total could not be checked against your budget. Known costs so far are 1.2 million VND of your 3 million VND budget.",
+        "fixSuggestion": "Treat the total as a minimum and keep some budget in reserve."
       },
       {
         "status": "UNVERIFIED",
         "code": "TRANSFER_GAP",
         "path": "days.0",
-        "message": "Thời gian giữa d1a và d1b."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRANSFER_GAP",
-        "path": "days.1",
-        "message": "Thời gian giữa d2a và d2b."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRANSFER_GAP",
-        "path": "days.2",
-        "message": "Thời gian giữa d3a và d3b."
+        "message": "Thời gian giữa d1a và d1b.",
+        "userMessage": "No travel time is available from Hue Imperial City to Hue Imperial City.",
+        "fixSuggestion": "Leave extra time to get from Hue Imperial City to Hue Imperial City."
       },
       {
         "status": "UNVERIFIED",
         "code": "UNSUPPORTED_LEG",
         "path": "days.0.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_03 -> ATTR_H_03."
-      },
+        "message": "Chưa có số liệu chặng ATTR_H_03 -> ATTR_H_03.",
+        "userMessage": "No travel time is available from Hue Imperial City to Hue Imperial City.",
+        "fixSuggestion": "Leave extra time between these stops."
+      }
+    ],
+    "estimated": true,
+    "notes": [
       {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.0.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_03 -> ATTR_H_03."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.0.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_03 -> ATTR_H_03."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
-        "path": "days.1.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.1.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.1.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
-        "path": "days.2.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_02 -> ATTR_H_09."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.2.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_02 -> ATTR_H_09."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.2.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_02 -> ATTR_H_09."
+        "code": "ESTIMATED_TRAVEL",
+        "message": "Travel times are estimates, not measured routes. Allow extra time between stops."
       }
     ],
     "planId": "hue-duplicate",
@@ -334,23 +261,180 @@
       "cost": {
         "status": "UNVERIFIED",
         "budget": 3000000.0,
-        "known_total": 1150000.0,
+        "known_total": 1200000.0,
         "total_cost": null,
         "remaining_budget": null,
         "breakdown": {
           "transport": null,
           "accommodation": null,
           "dining": null,
-          "activities": 1150000.0
+          "activities": null
         },
         "missing_costs": [
           "transport",
           "accommodation",
-          "dining"
+          "dining",
+          "d2b"
         ],
         "reasons": [
-          "Required costs are missing or invalid: transport, accommodation, dining"
-        ]
+          "Required costs are missing or invalid: transport, accommodation, dining, d2b"
+        ],
+        "estimatedRanges": [],
+        "costEvidence": [
+          {
+            "activityId": "d1a",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
+            "knownGroupAmountVnd": 400000.0
+          },
+          {
+            "activityId": "d1b",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
+            "knownGroupAmountVnd": 400000.0
+          },
+          {
+            "activityId": "d2a",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen",
+            "knownGroupAmountVnd": 300000.0
+          },
+          {
+            "activityId": "d2b",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/lang-huong-thuy-xuan-hue-kham-pha-lang-nghe-700-nam-tuoi-giua-long-co-do",
+            "knownGroupAmountVnd": null
+          },
+          {
+            "activityId": "d3a",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue",
+            "knownGroupAmountVnd": 100000.0
+          },
+          {
+            "activityId": "d3b",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://www.klook.com/vi/blog/chua-thien-mu/",
+            "knownGroupAmountVnd": 0.0
+          }
+        ],
+        "projection": {
+          "status": "ESTIMATED",
+          "currency": "VND",
+          "items": [
+            {
+              "category": "accommodation",
+              "name": "EMM Hotel Hue — Deluxe",
+              "amountVnd": 2380952,
+              "hotelId": "HOTEL_H_EMM_DELUXE",
+              "rooms": 1,
+              "nights": 2,
+              "unitPriceVnd": 1190476,
+              "sourceUrl": "https://www.emmhotels.com/en/emm-hotel-hue/",
+              "status": "ESTIMATED",
+              "note": "Published from-price per night, not a dated quote. Taxes, extra beds, child policy, blackout dates and availability need confirmation."
+            }
+          ],
+          "subtotalVnd": 3580952.0,
+          "totalVnd": null,
+          "uncovered": [
+            "transport",
+            "dining",
+            "d2b"
+          ],
+          "assumptions": [
+            "Midpoint of published ranges is a demo estimate, not a measured mean.",
+            "Only meals scheduled in this plan are counted; a snack may not be a full meal.",
+            "Hotel nights = durationDays - 1; travelers share rooms as adults up to published capacity.",
+            "Hotel from-price is not a dated booking; taxes, surcharges and availability remain unconfirmed.",
+            "MVP transport fares are fixed for all dates, adult per-person, one-way, service fees included.",
+            "The lowest matching reference fare is used; no return fare or terminal transfer is added.",
+            "Transport sources are pending; feasibility and verified totals are unchanged."
+          ]
+        },
+        "costRange": {
+          "min": 3580952.0,
+          "max": null,
+          "currency": "VND",
+          "complete": false,
+          "free": [
+            "d2b",
+            "d3b"
+          ],
+          "unknown": [
+            "transport"
+          ],
+          "items": [
+            {
+              "name": "transport",
+              "category": "transport",
+              "min": null,
+              "max": null,
+              "priceStatus": "UNKNOWN"
+            },
+            {
+              "name": "accommodation",
+              "category": "accommodation",
+              "min": 2380952.0,
+              "max": 2380952.0,
+              "priceStatus": "ESTIMATED"
+            },
+            {
+              "name": "d1a",
+              "category": "activities",
+              "min": 400000.0,
+              "max": 400000.0,
+              "priceStatus": "KNOWN"
+            },
+            {
+              "name": "d1b",
+              "category": "activities",
+              "min": 400000.0,
+              "max": 400000.0,
+              "priceStatus": "KNOWN"
+            },
+            {
+              "name": "d2a",
+              "category": "activities",
+              "min": 300000.0,
+              "max": 300000.0,
+              "priceStatus": "KNOWN"
+            },
+            {
+              "name": "d2b",
+              "category": "activities",
+              "min": 0.0,
+              "max": 0.0,
+              "priceStatus": "FREE"
+            },
+            {
+              "name": "d3a",
+              "category": "activities",
+              "min": 100000.0,
+              "max": 100000.0,
+              "priceStatus": "KNOWN"
+            },
+            {
+              "name": "d3b",
+              "category": "activities",
+              "min": 0.0,
+              "max": 0.0,
+              "priceStatus": "FREE"
+            }
+          ]
+        }
       },
       "schedule": {
         "status": "UNVERIFIED",
@@ -365,7 +449,9 @@
             "status": "UNVERIFIED",
             "code": "TRANSFER_GAP",
             "path": "days.0",
-            "message": "Thời gian giữa d1a và d1b."
+            "message": "Thời gian giữa d1a và d1b.",
+            "userMessage": "No travel time is available from Hue Imperial City to Hue Imperial City.",
+            "fixSuggestion": "Leave extra time to get from Hue Imperial City to Hue Imperial City."
           },
           {
             "status": "FEASIBLE",
@@ -374,10 +460,11 @@
             "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
           },
           {
-            "status": "UNVERIFIED",
+            "status": "FEASIBLE",
             "code": "TRANSFER_GAP",
             "path": "days.1",
-            "message": "Thời gian giữa d2a và d2b."
+            "message": "Thời gian giữa d2a và d2b.",
+            "estimated": true
           },
           {
             "status": "FEASIBLE",
@@ -386,10 +473,11 @@
             "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
           },
           {
-            "status": "UNVERIFIED",
+            "status": "FEASIBLE",
             "code": "TRANSFER_GAP",
             "path": "days.2",
-            "message": "Thời gian giữa d3a và d3b."
+            "message": "Thời gian giữa d3a và d3b.",
+            "estimated": true
           }
         ],
         "reasons": [
@@ -397,19 +485,16 @@
             "status": "UNVERIFIED",
             "code": "TRANSFER_GAP",
             "path": "days.0",
-            "message": "Thời gian giữa d1a và d1b."
-          },
+            "message": "Thời gian giữa d1a và d1b.",
+            "userMessage": "No travel time is available from Hue Imperial City to Hue Imperial City.",
+            "fixSuggestion": "Leave extra time to get from Hue Imperial City to Hue Imperial City."
+          }
+        ],
+        "estimated": true,
+        "notes": [
           {
-            "status": "UNVERIFIED",
-            "code": "TRANSFER_GAP",
-            "path": "days.1",
-            "message": "Thời gian giữa d2a và d2b."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRANSFER_GAP",
-            "path": "days.2",
-            "message": "Thời gian giữa d3a và d3b."
+            "code": "ESTIMATED_TRAVEL",
+            "message": "Travel times are estimates, not measured routes. Allow extra time between stops."
           }
         ]
       },
@@ -420,55 +505,23 @@
             "status": "UNVERIFIED",
             "code": "UNSUPPORTED_LEG",
             "path": "days.0.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_03 -> ATTR_H_03."
+            "message": "Chưa có số liệu chặng ATTR_H_03 -> ATTR_H_03.",
+            "userMessage": "No travel time is available from Hue Imperial City to Hue Imperial City.",
+            "fixSuggestion": "Leave extra time between these stops."
           },
           {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_03 -> ATTR_H_03."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_03 -> ATTR_H_03."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
+            "status": "FEASIBLE",
+            "code": "ESTIMATED_LEG",
             "path": "days.1.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_01 -> ATTR_H_08."
+            "message": "Chặng ATTR_H_01 -> ATTR_H_08 dùng số liệu ước lượng.",
+            "estimated": true
           },
           {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
+            "status": "FEASIBLE",
+            "code": "ESTIMATED_LEG",
             "path": "days.2.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_02 -> ATTR_H_09."
+            "message": "Chặng ATTR_H_02 -> ATTR_H_09 dùng số liệu ước lượng.",
+            "estimated": true
           }
         ],
         "reasons": [
@@ -476,60 +529,22 @@
             "status": "UNVERIFIED",
             "code": "UNSUPPORTED_LEG",
             "path": "days.0.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_03 -> ATTR_H_03."
-          },
+            "message": "Chưa có số liệu chặng ATTR_H_03 -> ATTR_H_03.",
+            "userMessage": "No travel time is available from Hue Imperial City to Hue Imperial City.",
+            "fixSuggestion": "Leave extra time between these stops."
+          }
+        ],
+        "estimated": true,
+        "notes": [
           {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_03 -> ATTR_H_03."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_03 -> ATTR_H_03."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
-            "path": "days.1.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
-            "path": "days.2.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_02 -> ATTR_H_09."
+            "code": "ESTIMATED_TRAVEL",
+            "message": "Travel times are estimates, not measured routes. Allow extra time between stops."
           }
         ],
         "dailyTotals": [
           {
             "dayNumber": 1,
+            "estimated": false,
             "durationMin": null,
             "known_durationMin": 0,
             "distanceKm": null,
@@ -537,17 +552,19 @@
           },
           {
             "dayNumber": 2,
-            "durationMin": null,
-            "known_durationMin": 0,
-            "distanceKm": null,
-            "known_distanceKm": 0
+            "estimated": true,
+            "durationMin": 22,
+            "known_durationMin": 22,
+            "distanceKm": 7.1,
+            "known_distanceKm": 7.1
           },
           {
             "dayNumber": 3,
-            "durationMin": null,
-            "known_durationMin": 0,
-            "distanceKm": null,
-            "known_distanceKm": 0
+            "estimated": true,
+            "durationMin": 20,
+            "known_durationMin": 20,
+            "distanceKm": 6.5,
+            "known_distanceKm": 6.5
           }
         ]
       }
@@ -562,8 +579,8 @@
   "checkCodes": [
     "BUDGET",
     "DAY_SCHEDULE",
+    "ESTIMATED_LEG",
     "TRANSFER_GAP",
-    "TRAVEL_DATA",
     "UNSUPPORTED_LEG"
   ]
 }

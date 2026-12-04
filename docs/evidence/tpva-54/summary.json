@@ -1,13 +1,12 @@
 {
-  "ranAt": "2026-11-11T15:16:05.046198+00:00",
+  "ranAt": "2026-12-04T17:39:17.949836+00:00",
   "baseUrls": {
-    "default": "http://localhost:3101",
-    "osrm_timeout": "http://localhost:3102"
+    "default": "http://testserver"
   },
-  "geminiKeyConfigured": false,
+  "freemodelKeyConfigured": false,
   "counts": {
     "PASS": 15,
-    "FAIL": 3,
+    "FAIL": 2,
     "BLOCKED": 1
   },
   "results": [
@@ -31,7 +30,7 @@
       "checkCodes": [],
       "verdict": "BLOCKED",
       "notes": [
-        "GEMINI_API_KEY is not configured on this server; Gemini was not called."
+        "FREEMODEL_API_KEY is not configured on this server; FreeModel was not called."
       ],
       "owner": "M3"
     },
@@ -44,9 +43,8 @@
       "checkCodes": [
         "BUDGET",
         "DAY_SCHEDULE",
-        "TRANSFER_GAP",
-        "TRAVEL_DATA",
-        "UNSUPPORTED_LEG"
+        "ESTIMATED_LEG",
+        "TRANSFER_GAP"
       ],
       "verdict": "PASS",
       "notes": [],
@@ -72,10 +70,9 @@
       "checkCodes": [
         "BUDGET",
         "DAY_SCHEDULE",
+        "ESTIMATED_LEG",
         "OUTSIDE_OPENING_HOURS",
-        "TRANSFER_GAP",
-        "TRAVEL_DATA",
-        "UNSUPPORTED_LEG"
+        "TRANSFER_GAP"
       ],
       "verdict": "PASS",
       "notes": [],
@@ -90,10 +87,9 @@
       "checkCodes": [
         "BUDGET",
         "DAY_SCHEDULE",
+        "ESTIMATED_LEG",
         "MISSING_LEG",
-        "TRANSFER_GAP",
-        "TRAVEL_DATA",
-        "UNSUPPORTED_LEG"
+        "TRANSFER_GAP"
       ],
       "verdict": "PASS",
       "notes": [],
@@ -103,14 +99,13 @@
       "id": "S07_over_budget_group",
       "endpoint": "/itineraries/evaluate",
       "httpStatus": 200,
-      "actualStatus": "INFEASIBLE",
+      "actualStatus": "UNVERIFIED",
       "actualError": null,
       "checkCodes": [
         "BUDGET",
         "DAY_SCHEDULE",
-        "TRANSFER_GAP",
-        "TRAVEL_DATA",
-        "UNSUPPORTED_LEG"
+        "ESTIMATED_LEG",
+        "TRANSFER_GAP"
       ],
       "verdict": "PASS",
       "notes": [],
@@ -120,14 +115,13 @@
       "id": "S08_over_budget_per_person",
       "endpoint": "/itineraries/evaluate",
       "httpStatus": 200,
-      "actualStatus": "INFEASIBLE",
+      "actualStatus": "UNVERIFIED",
       "actualError": null,
       "checkCodes": [
         "BUDGET",
         "DAY_SCHEDULE",
-        "TRANSFER_GAP",
-        "TRAVEL_DATA",
-        "UNSUPPORTED_LEG"
+        "ESTIMATED_LEG",
+        "TRANSFER_GAP"
       ],
       "verdict": "PASS",
       "notes": [],
@@ -142,8 +136,8 @@
       "checkCodes": [
         "BUDGET",
         "DAY_SCHEDULE",
+        "ESTIMATED_LEG",
         "TRANSFER_GAP",
-        "TRAVEL_DATA",
         "UNSUPPORTED_LEG"
       ],
       "verdict": "PASS",
@@ -165,15 +159,14 @@
       "id": "S11_travel_over_limit",
       "endpoint": "/itineraries/evaluate",
       "httpStatus": 200,
-      "actualStatus": "UNVERIFIED",
+      "actualStatus": "INFEASIBLE",
       "actualError": null,
       "checkCodes": [
         "BUDGET",
         "DAY_SCHEDULE",
-        "LIMIT_DATA",
+        "ESTIMATED_LEG",
         "TRANSFER_GAP",
-        "TRAVEL_DATA",
-        "UNSUPPORTED_LEG"
+        "TRAVEL_LIMIT"
       ],
       "verdict": "PASS",
       "notes": [],
@@ -188,8 +181,8 @@
       "checkCodes": [
         "BUDGET",
         "DAY_SCHEDULE",
+        "ESTIMATED_LEG",
         "TRANSFER_GAP",
-        "TRAVEL_DATA",
         "UNSUPPORTED_LEG"
       ],
       "verdict": "FAIL",
@@ -256,34 +249,14 @@
       "owner": "M6"
     },
     {
-      "id": "S18_osrm_timeout",
-      "endpoint": "/itineraries/evaluate",
-      "httpStatus": 200,
-      "actualStatus": "UNVERIFIED",
-      "actualError": null,
-      "checkCodes": [
-        "BUDGET",
-        "DAY_SCHEDULE",
-        "OPENING_HOURS",
-        "TRANSFER_GAP",
-        "TRAVEL_DATA",
-        "UNSUPPORTED_LEG"
-      ],
-      "verdict": "PASS",
-      "notes": [],
-      "owner": "M2/M4"
-    },
-    {
       "id": "S19_invalid_transport_type",
       "endpoint": "/api/v1/requests/validate",
-      "httpStatus": 200,
+      "httpStatus": 422,
       "actualStatus": null,
       "actualError": null,
       "checkCodes": [],
-      "verdict": "FAIL",
-      "notes": [
-        "HTTP 200, expected 422"
-      ],
+      "verdict": "PASS",
+      "notes": [],
       "owner": "M1/M6"
     }
   ]

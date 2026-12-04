@@ -57,7 +57,7 @@
                 "startTime": "08:00",
                 "endTime": "11:00",
                 "estimatedCostVnd": 200000,
-                "costStatus": "KNOWN",
+                "costStatus": "UNVERIFIED",
                 "reason": "acceptance fixture"
               },
               {
@@ -67,7 +67,7 @@
                 "startTime": "11:30",
                 "endTime": "12:30",
                 "estimatedCostVnd": 0,
-                "costStatus": "KNOWN",
+                "costStatus": "UNVERIFIED",
                 "reason": "acceptance fixture"
               }
             ],
@@ -75,8 +75,8 @@
               {
                 "fromPlaceId": "ATTR_H_03",
                 "toPlaceId": "ATTR_H_05",
-                "durationMin": 7,
-                "distanceKm": 2.1
+                "durationMin": null,
+                "distanceKm": null
               }
             ]
           },
@@ -91,7 +91,7 @@
                 "startTime": "08:00",
                 "endTime": "10:00",
                 "estimatedCostVnd": 150000,
-                "costStatus": "KNOWN",
+                "costStatus": "UNVERIFIED",
                 "reason": "acceptance fixture"
               },
               {
@@ -101,7 +101,7 @@
                 "startTime": "10:30",
                 "endTime": "12:00",
                 "estimatedCostVnd": 0,
-                "costStatus": "KNOWN",
+                "costStatus": "UNVERIFIED",
                 "reason": "acceptance fixture"
               }
             ],
@@ -109,8 +109,8 @@
               {
                 "fromPlaceId": "ATTR_H_01",
                 "toPlaceId": "ATTR_H_08",
-                "durationMin": 22,
-                "distanceKm": 7.1
+                "durationMin": null,
+                "distanceKm": null
               }
             ]
           },
@@ -124,7 +124,7 @@
                 "type": "sightseeing",
                 "startTime": "08:00",
                 "endTime": "09:30",
-                "estimatedCostVnd": 25000,
+                "estimatedCostVnd": 50000,
                 "costStatus": "KNOWN",
                 "reason": "acceptance fixture"
               },
@@ -135,7 +135,7 @@
                 "startTime": "10:00",
                 "endTime": "11:00",
                 "estimatedCostVnd": 0,
-                "costStatus": "KNOWN",
+                "costStatus": "UNVERIFIED",
                 "reason": "acceptance fixture"
               }
             ],
@@ -143,8 +143,8 @@
               {
                 "fromPlaceId": "ATTR_H_02",
                 "toPlaceId": "ATTR_H_09",
-                "durationMin": 20,
-                "distanceKm": 6.5
+                "durationMin": null,
+                "distanceKm": null
               }
             ]
           }
@@ -165,83 +165,78 @@
             "status": "UNVERIFIED",
             "code": "BUDGET",
             "path": "costs",
-            "message": "Required costs are missing or invalid: transport, accommodation, dining"
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRANSFER_GAP",
-            "path": "days.0",
-            "message": "Thời gian giữa d1a và d1b."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRANSFER_GAP",
-            "path": "days.1",
-            "message": "Thời gian giữa d2a và d2b."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRANSFER_GAP",
-            "path": "days.2",
-            "message": "Thời gian giữa d3a và d3b."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
-            "path": "days.0.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_03 -> ATTR_H_05."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_03 -> ATTR_H_05."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_03 -> ATTR_H_05."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
-            "path": "days.1.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
-            "path": "days.2.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_02 -> ATTR_H_09."
+            "message": "Required costs are missing or invalid: transport, accommodation, dining, d1a, d1b, d2a, d2b, d3b",
+            "userMessage": "Some prices are not available yet (transport, accommodation, 6 activities or meals), so the total could not be checked against your budget. Known costs so far are 100,000 VND of your 3 million VND budget.",
+            "fixSuggestion": "Treat the total as a minimum and keep some budget in reserve."
           }
         ]
       }
     ],
+    "quality_report": {
+      "hue-3d-valid": {
+        "warnings": [],
+        "metrics": {
+          "days": [
+            {
+              "dayNumber": 1,
+              "activityCount": 2,
+              "sightseeingCount": 2,
+              "periodCounts": {
+                "morning": 2
+              },
+              "intentionalRest": false
+            },
+            {
+              "dayNumber": 2,
+              "activityCount": 2,
+              "sightseeingCount": 2,
+              "periodCounts": {
+                "morning": 2
+              },
+              "intentionalRest": false
+            },
+            {
+              "dayNumber": 3,
+              "activityCount": 2,
+              "sightseeingCount": 2,
+              "periodCounts": {
+                "morning": 2
+              },
+              "intentionalRest": false
+            }
+          ],
+          "repeatedPlaces": [],
+          "geographicClustering": null
+        },
+        "score": null
+      }
+    },
+    "diversity": {
+      "threshold": 0.6,
+      "tooSimilar": false,
+      "pairs": [],
+      "plans": {
+        "hue-3d-valid": {
+          "placeIds": [
+            "ATTR_H_03",
+            "ATTR_H_05",
+            "ATTR_H_01",
+            "ATTR_H_08",
+            "ATTR_H_02",
+            "ATTR_H_09"
+          ],
+          "uniquePlaceIds": [
+            "ATTR_H_03",
+            "ATTR_H_05",
+            "ATTR_H_01",
+            "ATTR_H_08",
+            "ATTR_H_02",
+            "ATTR_H_09"
+          ],
+          "tooSimilarTo": []
+        }
+      }
+    },
     "totalRanked": 0,
     "limit": 3
   },

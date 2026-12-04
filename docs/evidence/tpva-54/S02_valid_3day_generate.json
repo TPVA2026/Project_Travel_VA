@@ -37,12 +37,12 @@
   "httpStatus": 500,
   "response": {
     "error": "CONFIG",
-    "message": "GEMINI_API_KEY is not set on the server",
+    "message": "FREEMODEL_API_KEY is not set on the server",
     "details": null
   },
   "verdict": "BLOCKED",
   "notes": [
-    "GEMINI_API_KEY is not configured on this server; Gemini was not called."
+    "FREEMODEL_API_KEY is not configured on this server; FreeModel was not called."
   ],
   "actualStatus": null,
   "actualError": "CONFIG",

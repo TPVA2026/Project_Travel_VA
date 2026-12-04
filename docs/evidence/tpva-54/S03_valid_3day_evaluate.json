@@ -9,11 +9,14 @@
     "status": "UNVERIFIED",
     "codes": [
       "BUDGET",
-      "UNSUPPORTED_LEG"
+      "ESTIMATED_LEG"
     ],
-    "notStatus": "FEASIBLE"
+    "notStatus": "FEASIBLE",
+    "json": {
+      "estimated": true
+    }
   },
-  "rule": "Travel matrix rows are 'unverified' and transport/accommodation costs are unknown, so the plan must not be FEASIBLE.",
+  "rule": "Travel matrix rows are estimates, so legs are checked with estimated times and the result carries estimated=true. Transport/accommodation costs are unknown, so the plan must not be FEASIBLE.",
   "request": {
     "request": {
       "travelPeriod": {
@@ -58,7 +61,7 @@
               "startTime": "08:00",
               "endTime": "11:00",
               "estimatedCostVnd": 200000,
-              "costStatus": "KNOWN",
+              "costStatus": "UNVERIFIED",
               "reason": "acceptance fixture"
             },
             {
@@ -68,7 +71,7 @@
               "startTime": "11:30",
               "endTime": "12:30",
               "estimatedCostVnd": 0,
-              "costStatus": "KNOWN",
+              "costStatus": "UNVERIFIED",
               "reason": "acceptance fixture"
             }
           ],
@@ -76,8 +79,8 @@
             {
               "fromPlaceId": "ATTR_H_03",
               "toPlaceId": "ATTR_H_05",
-              "durationMin": 7,
-              "distanceKm": 2.1
+              "durationMin": null,
+              "distanceKm": null
             }
           ]
         },
@@ -92,7 +95,7 @@
               "startTime": "08:00",
               "endTime": "10:00",
               "estimatedCostVnd": 150000,
-              "costStatus": "KNOWN",
+              "costStatus": "UNVERIFIED",
               "reason": "acceptance fixture"
             },
             {
@@ -102,7 +105,7 @@
               "startTime": "10:30",
               "endTime": "12:00",
               "estimatedCostVnd": 0,
-              "costStatus": "KNOWN",
+              "costStatus": "UNVERIFIED",
               "reason": "acceptance fixture"
             }
           ],
@@ -110,8 +113,8 @@
             {
               "fromPlaceId": "ATTR_H_01",
               "toPlaceId": "ATTR_H_08",
-              "durationMin": 22,
-              "distanceKm": 7.1
+              "durationMin": null,
+              "distanceKm": null
             }
           ]
         },
@@ -125,7 +128,7 @@
               "type": "sightseeing",
               "startTime": "08:00",
               "endTime": "09:30",
-              "estimatedCostVnd": 25000,
+              "estimatedCostVnd": 50000,
               "costStatus": "KNOWN",
               "reason": "acceptance fixture"
             },
@@ -136,7 +139,7 @@
               "startTime": "10:00",
               "endTime": "11:00",
               "estimatedCostVnd": 0,
-              "costStatus": "KNOWN",
+              "costStatus": "UNVERIFIED",
               "reason": "acceptance fixture"
             }
           ],
@@ -144,8 +147,8 @@
             {
               "fromPlaceId": "ATTR_H_02",
               "toPlaceId": "ATTR_H_09",
-              "durationMin": 20,
-              "distanceKm": 6.5
+              "durationMin": null,
+              "distanceKm": null
             }
           ]
         }
@@ -160,7 +163,9 @@
         "status": "UNVERIFIED",
         "code": "BUDGET",
         "path": "costs",
-        "message": "Required costs are missing or invalid: transport, accommodation, dining"
+        "message": "Required costs are missing or invalid: transport, accommodation, dining, d1a, d1b, d2a, d2b, d3b",
+        "userMessage": "Some prices are not available yet (transport, accommodation, 6 activities or meals), so the total could not be checked against your budget. Known costs so far are 100,000 VND of your 3 million VND budget.",
+        "fixSuggestion": "Treat the total as a minimum and keep some budget in reserve."
       },
       {
         "status": "FEASIBLE",
@@ -169,10 +174,11 @@
         "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
       },
       {
-        "status": "UNVERIFIED",
+        "status": "FEASIBLE",
         "code": "TRANSFER_GAP",
         "path": "days.0",
-        "message": "Thời gian giữa d1a và d1b."
+        "message": "Thời gian giữa d1a và d1b.",
+        "estimated": true
       },
       {
         "status": "FEASIBLE",
@@ -181,10 +187,11 @@
         "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
       },
       {
-        "status": "UNVERIFIED",
+        "status": "FEASIBLE",
         "code": "TRANSFER_GAP",
         "path": "days.1",
-        "message": "Thời gian giữa d2a và d2b."
+        "message": "Thời gian giữa d2a và d2b.",
+        "estimated": true
       },
       {
         "status": "FEASIBLE",
@@ -193,64 +200,32 @@
         "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
       },
       {
-        "status": "UNVERIFIED",
+        "status": "FEASIBLE",
         "code": "TRANSFER_GAP",
         "path": "days.2",
-        "message": "Thời gian giữa d3a và d3b."
+        "message": "Thời gian giữa d3a và d3b.",
+        "estimated": true
       },
       {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
+        "status": "FEASIBLE",
+        "code": "ESTIMATED_LEG",
         "path": "days.0.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_03 -> ATTR_H_05."
+        "message": "Chặng ATTR_H_03 -> ATTR_H_05 dùng số liệu ước lượng.",
+        "estimated": true
       },
       {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.0.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_03 -> ATTR_H_05."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.0.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_03 -> ATTR_H_05."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
+        "status": "FEASIBLE",
+        "code": "ESTIMATED_LEG",
         "path": "days.1.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_01 -> ATTR_H_08."
+        "message": "Chặng ATTR_H_01 -> ATTR_H_08 dùng số liệu ước lượng.",
+        "estimated": true
       },
       {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.1.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.1.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
+        "status": "FEASIBLE",
+        "code": "ESTIMATED_LEG",
         "path": "days.2.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_02 -> ATTR_H_09."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.2.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_02 -> ATTR_H_09."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.2.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_02 -> ATTR_H_09."
+        "message": "Chặng ATTR_H_02 -> ATTR_H_09 dùng số liệu ước lượng.",
+        "estimated": true
       }
     ],
     "reasons": [
@@ -258,79 +233,16 @@
         "status": "UNVERIFIED",
         "code": "BUDGET",
         "path": "costs",
-        "message": "Required costs are missing or invalid: transport, accommodation, dining"
-      },
+        "message": "Required costs are missing or invalid: transport, accommodation, dining, d1a, d1b, d2a, d2b, d3b",
+        "userMessage": "Some prices are not available yet (transport, accommodation, 6 activities or meals), so the total could not be checked against your budget. Known costs so far are 100,000 VND of your 3 million VND budget.",
+        "fixSuggestion": "Treat the total as a minimum and keep some budget in reserve."
+      }
+    ],
+    "estimated": true,
+    "notes": [
       {
-        "status": "UNVERIFIED",
-        "code": "TRANSFER_GAP",
-        "path": "days.0",
-        "message": "Thời gian giữa d1a và d1b."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRANSFER_GAP",
-        "path": "days.1",
-        "message": "Thời gian giữa d2a và d2b."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRANSFER_GAP",
-        "path": "days.2",
-        "message": "Thời gian giữa d3a và d3b."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
-        "path": "days.0.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_03 -> ATTR_H_05."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.0.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_03 -> ATTR_H_05."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.0.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_03 -> ATTR_H_05."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
-        "path": "days.1.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.1.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.1.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_01 -> ATTR_H_08."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "UNSUPPORTED_LEG",
-        "path": "days.2.travelLegs",
-        "message": "Chưa có chặng đã xác minh ATTR_H_02 -> ATTR_H_09."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.2.travelLegs",
-        "message": "Thiếu durationMin cho ATTR_H_02 -> ATTR_H_09."
-      },
-      {
-        "status": "UNVERIFIED",
-        "code": "TRAVEL_DATA",
-        "path": "days.2.travelLegs",
-        "message": "Thiếu distanceKm cho ATTR_H_02 -> ATTR_H_09."
+        "code": "ESTIMATED_TRAVEL",
+        "message": "Travel times are estimates, not measured routes. Allow extra time between stops."
       }
     ],
     "planId": "hue-3d-valid",
@@ -338,26 +250,192 @@
       "cost": {
         "status": "UNVERIFIED",
         "budget": 3000000.0,
-        "known_total": 750000.0,
+        "known_total": 100000.0,
         "total_cost": null,
         "remaining_budget": null,
         "breakdown": {
           "transport": null,
           "accommodation": null,
           "dining": null,
-          "activities": 750000.0
+          "activities": null
         },
         "missing_costs": [
           "transport",
           "accommodation",
-          "dining"
+          "dining",
+          "d1a",
+          "d1b",
+          "d2a",
+          "d2b",
+          "d3b"
         ],
         "reasons": [
-          "Required costs are missing or invalid: transport, accommodation, dining"
-        ]
+          "Required costs are missing or invalid: transport, accommodation, dining, d1a, d1b, d2a, d2b, d3b"
+        ],
+        "estimatedRanges": [],
+        "costEvidence": [
+          {
+            "activityId": "d1a",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
+            "knownGroupAmountVnd": null
+          },
+          {
+            "activityId": "d1b",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/cho-dong-ba-hue-trai-nghiem-tron-ven-mot-vong-mua-sam-an-uong",
+            "knownGroupAmountVnd": null
+          },
+          {
+            "activityId": "d2a",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen",
+            "knownGroupAmountVnd": null
+          },
+          {
+            "activityId": "d2b",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/lang-huong-thuy-xuan-hue-kham-pha-lang-nghe-700-nam-tuoi-giua-long-co-do",
+            "knownGroupAmountVnd": null
+          },
+          {
+            "activityId": "d3a",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue",
+            "knownGroupAmountVnd": 100000.0
+          },
+          {
+            "activityId": "d3b",
+            "category": "activities",
+            "currency": "VND",
+            "scope": "perPerson",
+            "source": "https://www.klook.com/vi/blog/chua-thien-mu/",
+            "knownGroupAmountVnd": null
+          }
+        ],
+        "projection": {
+          "status": "ESTIMATED",
+          "currency": "VND",
+          "items": [
+            {
+              "category": "accommodation",
+              "name": "EMM Hotel Hue — Deluxe",
+              "amountVnd": 2380952,
+              "hotelId": "HOTEL_H_EMM_DELUXE",
+              "rooms": 1,
+              "nights": 2,
+              "unitPriceVnd": 1190476,
+              "sourceUrl": "https://www.emmhotels.com/en/emm-hotel-hue/",
+              "status": "ESTIMATED",
+              "note": "Published from-price per night, not a dated quote. Taxes, extra beds, child policy, blackout dates and availability need confirmation."
+            }
+          ],
+          "subtotalVnd": 2480952.0,
+          "totalVnd": null,
+          "uncovered": [
+            "transport",
+            "dining",
+            "d1a",
+            "d1b",
+            "d2a",
+            "d2b",
+            "d3b"
+          ],
+          "assumptions": [
+            "Midpoint of published ranges is a demo estimate, not a measured mean.",
+            "Only meals scheduled in this plan are counted; a snack may not be a full meal.",
+            "Hotel nights = durationDays - 1; travelers share rooms as adults up to published capacity.",
+            "Hotel from-price is not a dated booking; taxes, surcharges and availability remain unconfirmed.",
+            "MVP transport fares are fixed for all dates, adult per-person, one-way, service fees included.",
+            "The lowest matching reference fare is used; no return fare or terminal transfer is added.",
+            "Transport sources are pending; feasibility and verified totals are unchanged."
+          ]
+        },
+        "costRange": {
+          "min": 3180952.0,
+          "max": null,
+          "currency": "VND",
+          "complete": false,
+          "free": [
+            "d1b",
+            "d2b",
+            "d3b"
+          ],
+          "unknown": [
+            "transport"
+          ],
+          "items": [
+            {
+              "name": "transport",
+              "category": "transport",
+              "min": null,
+              "max": null,
+              "priceStatus": "UNKNOWN"
+            },
+            {
+              "name": "accommodation",
+              "category": "accommodation",
+              "min": 2380952.0,
+              "max": 2380952.0,
+              "priceStatus": "ESTIMATED"
+            },
+            {
+              "name": "d1a",
+              "category": "activities",
+              "min": 400000.0,
+              "max": 400000.0,
+              "priceStatus": "ESTIMATED"
+            },
+            {
+              "name": "d1b",
+              "category": "activities",
+              "min": 0.0,
+              "max": 0.0,
+              "priceStatus": "FREE"
+            },
+            {
+              "name": "d2a",
+              "category": "activities",
+              "min": 300000.0,
+              "max": 300000.0,
+              "priceStatus": "ESTIMATED"
+            },
+            {
+              "name": "d2b",
+              "category": "activities",
+              "min": 0.0,
+              "max": 0.0,
+              "priceStatus": "FREE"
+            },
+            {
+              "name": "d3a",
+              "category": "activities",
+              "min": 100000.0,
+              "max": 100000.0,
+              "priceStatus": "KNOWN"
+            },
+            {
+              "name": "d3b",
+              "category": "activities",
+              "min": 0.0,
+              "max": 0.0,
+              "priceStatus": "FREE"
+            }
+          ]
+        }
       },
       "schedule": {
-        "status": "UNVERIFIED",
+        "status": "FEASIBLE",
         "checks": [
           {
             "status": "FEASIBLE",
@@ -366,10 +444,11 @@
             "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
           },
           {
-            "status": "UNVERIFIED",
+            "status": "FEASIBLE",
             "code": "TRANSFER_GAP",
             "path": "days.0",
-            "message": "Thời gian giữa d1a và d1b."
+            "message": "Thời gian giữa d1a và d1b.",
+            "estimated": true
           },
           {
             "status": "FEASIBLE",
@@ -378,10 +457,11 @@
             "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
           },
           {
-            "status": "UNVERIFIED",
+            "status": "FEASIBLE",
             "code": "TRANSFER_GAP",
             "path": "days.1",
-            "message": "Thời gian giữa d2a và d2b."
+            "message": "Thời gian giữa d2a và d2b.",
+            "estimated": true
           },
           {
             "status": "FEASIBLE",
@@ -390,168 +470,79 @@
             "message": "Kiểm tra thời lượng và giao nhau của các hoạt động."
           },
           {
-            "status": "UNVERIFIED",
+            "status": "FEASIBLE",
             "code": "TRANSFER_GAP",
             "path": "days.2",
-            "message": "Thời gian giữa d3a và d3b."
+            "message": "Thời gian giữa d3a và d3b.",
+            "estimated": true
           }
         ],
-        "reasons": [
+        "reasons": [],
+        "estimated": true,
+        "notes": [
           {
-            "status": "UNVERIFIED",
-            "code": "TRANSFER_GAP",
-            "path": "days.0",
-            "message": "Thời gian giữa d1a và d1b."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRANSFER_GAP",
-            "path": "days.1",
-            "message": "Thời gian giữa d2a và d2b."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRANSFER_GAP",
-            "path": "days.2",
-            "message": "Thời gian giữa d3a và d3b."
+            "code": "ESTIMATED_TRAVEL",
+            "message": "Travel times are estimates, not measured routes. Allow extra time between stops."
           }
         ]
       },
       "travel": {
-        "status": "UNVERIFIED",
+        "status": "FEASIBLE",
         "checks": [
           {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
+            "status": "FEASIBLE",
+            "code": "ESTIMATED_LEG",
             "path": "days.0.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_03 -> ATTR_H_05."
+            "message": "Chặng ATTR_H_03 -> ATTR_H_05 dùng số liệu ước lượng.",
+            "estimated": true
           },
           {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_03 -> ATTR_H_05."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_03 -> ATTR_H_05."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
+            "status": "FEASIBLE",
+            "code": "ESTIMATED_LEG",
             "path": "days.1.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_01 -> ATTR_H_08."
+            "message": "Chặng ATTR_H_01 -> ATTR_H_08 dùng số liệu ước lượng.",
+            "estimated": true
           },
           {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
+            "status": "FEASIBLE",
+            "code": "ESTIMATED_LEG",
             "path": "days.2.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_02 -> ATTR_H_09."
+            "message": "Chặng ATTR_H_02 -> ATTR_H_09 dùng số liệu ước lượng.",
+            "estimated": true
           }
         ],
-        "reasons": [
+        "reasons": [],
+        "estimated": true,
+        "notes": [
           {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
-            "path": "days.0.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_03 -> ATTR_H_05."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_03 -> ATTR_H_05."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_03 -> ATTR_H_05."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
-            "path": "days.1.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.1.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_01 -> ATTR_H_08."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "UNSUPPORTED_LEG",
-            "path": "days.2.travelLegs",
-            "message": "Chưa có chặng đã xác minh ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu durationMin cho ATTR_H_02 -> ATTR_H_09."
-          },
-          {
-            "status": "UNVERIFIED",
-            "code": "TRAVEL_DATA",
-            "path": "days.2.travelLegs",
-            "message": "Thiếu distanceKm cho ATTR_H_02 -> ATTR_H_09."
+            "code": "ESTIMATED_TRAVEL",
+            "message": "Travel times are estimates, not measured routes. Allow extra time between stops."
           }
         ],
         "dailyTotals": [
           {
             "dayNumber": 1,
-            "durationMin": null,
-            "known_durationMin": 0,
-            "distanceKm": null,
-            "known_distanceKm": 0
+            "estimated": true,
+            "durationMin": 7,
+            "known_durationMin": 7,
+            "distanceKm": 2.1,
+            "known_distanceKm": 2.1
           },
           {
             "dayNumber": 2,
-            "durationMin": null,
-            "known_durationMin": 0,
-            "distanceKm": null,
-            "known_distanceKm": 0
+            "estimated": true,
+            "durationMin": 22,
+            "known_durationMin": 22,
+            "distanceKm": 7.1,
+            "known_distanceKm": 7.1
           },
           {
             "dayNumber": 3,
-            "durationMin": null,
-            "known_durationMin": 0,
-            "distanceKm": null,
-            "known_distanceKm": 0
+            "estimated": true,
+            "durationMin": 20,
+            "known_durationMin": 20,
+            "distanceKm": 6.5,
+            "known_distanceKm": 6.5
           }
         ]
       }
@@ -564,8 +555,7 @@
   "checkCodes": [
     "BUDGET",
     "DAY_SCHEDULE",
-    "TRANSFER_GAP",
-    "TRAVEL_DATA",
-    "UNSUPPORTED_LEG"
+    "ESTIMATED_LEG",
+    "TRANSFER_GAP"
   ]
 }
