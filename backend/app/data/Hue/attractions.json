@@ -230,6 +230,19 @@
           "ticketPricesVnd.child": 30000,
           "distanceFromCenter.distanceKm": "10 km"
         }
+      },
+      {
+        "url": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=2",
+        "publisher": "Hue City public information portal",
+        "accessedOn": "2026-12-04",
+        "fields": [
+          "priceVnd",
+          "priceScope"
+        ],
+        "reportedValues": {
+          "priceVnd": 150000,
+          "priceScope": "perPerson"
+        }
       }
     ],
     "openingHoursBySeason": {
@@ -249,7 +262,6 @@
     "openingHoursNote": "openingHours contains the winter schedule. See openingHoursBySeason for the visit date.",
     "preferredSourceUrl": "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen",
     "unverifiedFields": [
-      "priceScope",
       "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
@@ -317,7 +329,10 @@
     "introEvidence": "published_text",
     "introSources": [
       "https://vietnam.travel/things-to-do/an-inside-guide-hue-tombs/"
-    ]
+    ],
+    "priceStatus": "VERIFIED",
+    "priceVerificationStatus": "verified_public_adult_admission",
+    "priceScopeNotes": "General admission per adult per visit."
   },
   {
     "id": "ATTR_H_02",
@@ -548,6 +563,19 @@
           "ticketPricesVnd.adult": 25000,
           "ticketPricesVnd.child": 0
         }
+      },
+      {
+        "url": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=2",
+        "publisher": "Hue City public information portal",
+        "accessedOn": "2026-12-04",
+        "fields": [
+          "priceVnd",
+          "priceScope"
+        ],
+        "reportedValues": {
+          "priceVnd": 50000,
+          "priceScope": "perPerson"
+        }
       }
     ],
     "openingHoursBySeason": {
@@ -561,7 +589,7 @@
     "openingHoursNote": "The default schedule is for winter. Seasonal changeover dates are unspecified.",
     "priceReviewNote": "Vinpearl lists VND 25,000. A separate resolution lists VND 50,000. Confirm the current price before booking.",
     "preferredSourceUrl": "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue",
-    "priceVerificationStatus": "source_conflict",
+    "priceVerificationStatus": "verified_public_adult_admission",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin"
@@ -648,7 +676,9 @@
     "introEvidence": "published_text",
     "introSources": [
       "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue"
-    ]
+    ],
+    "priceStatus": "VERIFIED",
+    "priceScopeNotes": "General admission per adult per visit."
   },
   {
     "id": "ATTR_H_03",
@@ -879,6 +909,19 @@
           "ticketPricesVnd.adult": 200000,
           "ticketPricesVnd.child": 40000
         }
+      },
+      {
+        "url": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=2",
+        "publisher": "Hue City public information portal",
+        "accessedOn": "2026-12-04",
+        "fields": [
+          "priceVnd",
+          "priceScope"
+        ],
+        "reportedValues": {
+          "priceVnd": 200000,
+          "priceScope": "perPerson"
+        }
       }
     ],
     "openingHoursBySeason": {
@@ -898,7 +941,6 @@
     "openingHoursNote": "openingHours contains the winter schedule. Ticket sales may end earlier than visiting hours.",
     "preferredSourceUrl": "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
     "unverifiedFields": [
-      "priceScope",
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin"
     ],
@@ -967,7 +1009,10 @@
     "introEvidence": "published_text",
     "introSources": [
       "https://whc.unesco.org/en/list/678"
-    ]
+    ],
+    "priceStatus": "VERIFIED",
+    "priceVerificationStatus": "verified_public_adult_admission",
+    "priceScopeNotes": "General admission per adult per visit."
   },
   {
     "id": "ATTR_H_04",
@@ -2684,13 +2729,25 @@
           "ticketPricesVnd.adult": 0,
           "ticketPricesVnd.child": 0
         }
+      },
+      {
+        "url": "https://chuathienmu.org/",
+        "publisher": "Thien Mu Pagoda",
+        "accessedOn": "2026-12-04",
+        "fields": [
+          "priceVnd",
+          "priceScope"
+        ],
+        "reportedValues": {
+          "priceVnd": 0,
+          "priceScope": "perPerson"
+        }
       }
     ],
     "openingHoursNote": "Klook reports all-day access and no admission fee. Worship areas and ceremonies may have separate rules.",
     "preferredSourceUrl": "https://www.klook.com/vi/blog/chua-thien-mu/",
     "unverifiedFields": [
       "address",
-      "priceScope",
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin"
     ],
@@ -2759,7 +2816,10 @@
     "introEvidence": "published_text",
     "introSources": [
       "https://vietnam.travel/place-to-go/north-central-coast/hue/"
-    ]
+    ],
+    "priceStatus": "VERIFIED",
+    "priceVerificationStatus": "verified_public_adult_admission",
+    "priceScopeNotes": "General admission per adult per visit."
   },
   {
     "id": "ATTR_H_10",

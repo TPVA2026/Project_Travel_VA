@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "TPVA83_NINHBINH_TRANSPORT_01",
+    "destinationId": "VN_37",
+    "fromDestinationId": "VN_01",
+    "from": "Hanoi",
+    "to": "Ninh Binh",
+    "kindOfTransport": "bus",
+    "price": 294354,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": "https://www.traveloka.com/vi-vn/activities/vietnam/product/shared-shuttle-bus-limousine-hanoi-to-ninh-binh-vice-versa-vietnam-9620847330110",
+    "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  }
+]

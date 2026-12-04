@@ -149,5 +149,62 @@
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://dulichninhbinh.com.vn/item/3120",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates."
+  },
+  {
+    "id": "TPVA83_NINHBINH_REST_01",
+    "destinationId": "VN_37",
+    "city": "Ninh Binh",
+    "cityEn": "Ninh Binh",
+    "name": "Tam Coc Lantern",
+    "nameEn": "Tam Coc Lantern",
+    "address": "Tam Coc, Ninh Binh",
+    "addressEn": "Tam Coc, Ninh Binh",
+    "cuisine": "Vietnamese",
+    "openingHours": "07:00-22:00",
+    "openingHoursEn": "07:00-22:00",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tam+Coc+Lantern%2C+Ninh+Binh%2C+Vietnam",
+    "durationMin": 60,
+    "avgPricePerPersonVnd": 160000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "sourceUrl": "https://tamcoclanterns.com/",
+    "sources": [
+      {
+        "url": "https://tamcoclanterns.com/",
+        "publisher": "Restaurant or local tourism listing",
+        "accessedOn": "2026-12-03",
+        "reportedValues": {
+          "address": "Tam Coc, Ninh Binh"
+        }
+      },
+      {
+        "url": "https://tamcoclanterns.com/",
+        "publisher": "Published venue listing",
+        "accessedOn": "2026-12-03",
+        "reportedValues": {
+          "openingHours": "07:00-22:00"
+        }
+      },
+      {
+        "url": "https://tamcoclanterns.com/",
+        "publisher": "Restaurant menu",
+        "accessedOn": "2026-12-03",
+        "reportedValues": {
+          "sampleMenuPricesVnd": [
+            95000,
+            125000,
+            145000
+          ]
+        }
+      }
+    ],
+    "priceStatus": "ESTIMATED",
+    "diningEstimateEvidence": {
+      "status": "ESTIMATED",
+      "sourceUrl": "https://tamcoclanterns.com/",
+      "basis": "Planning allowance based on published main dishes listed around VND 95,000–145,000 and a drink."
+    },
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Seated meal planning allowance."
   }
 ]

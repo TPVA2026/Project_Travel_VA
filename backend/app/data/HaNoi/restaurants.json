@@ -145,5 +145,50 @@
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates."
+  },
+  {
+    "id": "TPVA83_HANOI_REST_01",
+    "destinationId": "VN_01",
+    "city": "Hanoi",
+    "cityEn": "Hanoi",
+    "name": "Pizza 4P's Trang Tien",
+    "nameEn": "Pizza 4P's Trang Tien",
+    "address": "43 Trang Tien Street, Cua Nam Ward, Hanoi",
+    "addressEn": "43 Trang Tien Street, Cua Nam Ward, Hanoi",
+    "cuisine": "Pizza",
+    "openingHours": "11:00-23:00",
+    "openingHoursEn": "11:00-23:00",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Pizza+4P%27s+Trang+Tien%2C+Hanoi%2C+Vietnam",
+    "durationMin": 75,
+    "avgPricePerPersonVnd": 250000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "sourceUrl": "https://pizza4ps.com/vn/location/922?lang=vietnamese",
+    "sources": [
+      {
+        "url": "https://pizza4ps.com/vn/location/922?lang=vietnamese",
+        "publisher": "Restaurant or local tourism listing",
+        "accessedOn": "2026-12-03",
+        "reportedValues": {
+          "address": "43 Trang Tien Street, Cua Nam Ward, Hanoi"
+        }
+      },
+      {
+        "url": "https://pizza4ps.com/vn/location/922?lang=vietnamese",
+        "publisher": "Published venue listing",
+        "accessedOn": "2026-12-03",
+        "reportedValues": {
+          "openingHours": "11:00-23:00"
+        }
+      }
+    ],
+    "priceStatus": "ESTIMATED",
+    "diningEstimateEvidence": {
+      "status": "ESTIMATED",
+      "sourceUrl": "https://pizza4ps.com/vn/menu/?lang=english",
+      "basis": "Planning allowance per diner for a share of pizza or pasta and one drink."
+    },
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Seated meal planning allowance."
   }
 ]

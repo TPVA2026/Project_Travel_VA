@@ -183,5 +183,50 @@
     },
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "sourceNote": "The budget is a planning estimate based on the published per-person range."
+  },
+  {
+    "id": "TPVA83_HOCHIMINH_REST_01",
+    "destinationId": "HCM",
+    "city": "Ho Chi Minh City",
+    "cityEn": "Ho Chi Minh City",
+    "name": "Pizza 4P's Ben Thanh",
+    "nameEn": "Pizza 4P's Ben Thanh",
+    "address": "8 Thu Khoa Huan Street, Ben Thanh Ward, Ho Chi Minh City",
+    "addressEn": "8 Thu Khoa Huan Street, Ben Thanh Ward, Ho Chi Minh City",
+    "cuisine": "Pizza",
+    "openingHours": "Mon-Sat 11:00-00:00; Sun 11:00-23:00",
+    "openingHoursEn": "Mon-Sat 11:00-00:00; Sun 11:00-23:00",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Pizza+4P%27s+Ben+Thanh%2C+Ho+Chi+Minh+City%2C+Vietnam",
+    "durationMin": 75,
+    "avgPricePerPersonVnd": 250000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "sourceUrl": "https://pizza4ps.com/kh/location/933/",
+    "sources": [
+      {
+        "url": "https://pizza4ps.com/kh/location/933/",
+        "publisher": "Restaurant or local tourism listing",
+        "accessedOn": "2026-12-03",
+        "reportedValues": {
+          "address": "8 Thu Khoa Huan Street, Ben Thanh Ward, Ho Chi Minh City"
+        }
+      },
+      {
+        "url": "https://pizza4ps.com/kh/location/933/",
+        "publisher": "Published venue listing",
+        "accessedOn": "2026-12-03",
+        "reportedValues": {
+          "openingHours": "Mon-Sat 11:00-00:00; Sun 11:00-23:00"
+        }
+      }
+    ],
+    "priceStatus": "ESTIMATED",
+    "diningEstimateEvidence": {
+      "status": "ESTIMATED",
+      "sourceUrl": "https://pizza4ps.com/vn/menu/?lang=english",
+      "basis": "Planning allowance per diner for a share of pizza or pasta and one drink."
+    },
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Seated meal planning allowance."
   }
 ]

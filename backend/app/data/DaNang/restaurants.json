@@ -144,5 +144,50 @@
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/mon-an-da-nang/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates."
+  },
+  {
+    "id": "TPVA83_DANANG_REST_01",
+    "destinationId": "VN_48",
+    "city": "Da Nang",
+    "cityEn": "Da Nang",
+    "name": "Bep Cuon",
+    "nameEn": "Bep Cuon",
+    "address": "31-33 Tran Bach Dang Street, An Hai Ward, Da Nang",
+    "addressEn": "31-33 Tran Bach Dang Street, An Hai Ward, Da Nang",
+    "cuisine": "Vietnamese",
+    "openingHours": "10:30-21:00",
+    "openingHoursEn": "10:30-21:00",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bep+Cuon%2C+Da+Nang%2C+Vietnam",
+    "durationMin": 60,
+    "avgPricePerPersonVnd": 160000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "sourceUrl": "https://bepcuon.net/",
+    "sources": [
+      {
+        "url": "https://bepcuon.net/",
+        "publisher": "Restaurant or local tourism listing",
+        "accessedOn": "2026-12-03",
+        "reportedValues": {
+          "address": "31-33 Tran Bach Dang Street, An Hai Ward, Da Nang"
+        }
+      },
+      {
+        "url": "https://dynamicdanang.com/places/bep-cuon-da-nang",
+        "publisher": "Published venue listing",
+        "accessedOn": "2026-12-03",
+        "reportedValues": {
+          "openingHours": "10:30-21:00"
+        }
+      }
+    ],
+    "priceStatus": "ESTIMATED",
+    "diningEstimateEvidence": {
+      "status": "ESTIMATED",
+      "sourceUrl": "https://bepcuon.net/thuc-don/",
+      "basis": "One main or roll platter plus a nonalcoholic drink. Planning allowance based on the menu format, with no claim about an exact basket price."
+    },
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Seated meal planning allowance."
   }
 ]
