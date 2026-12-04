@@ -1,1 +1,124 @@
-[]
+[
+  {
+    "id": "HOTEL_HCM_COCHIN_ZEN",
+    "description": "Khách sạn trên đường Thủ Khoa Huân. Hạng Deluxe Double có một giường queen và không có cửa sổ.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/cochin-zen-hotel.en-gb.html",
+    "destinationId": "HCM",
+    "name": "Cochin Zen Hotel",
+    "address": "46 Thủ Khoa Huân, TP. Hồ Chí Minh",
+    "roomType": "Deluxe Double Room, No Window",
+    "capacityAdults": 2,
+    "latitude": 10.7746249,
+    "longitude": 106.6967387,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/node/11533096032",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 950000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/cochin-zen-hotel.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/cochin-zen-hotel.en-gb.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_HCM_HAMMOCK",
+    "description": "Khách sạn trên đường Lê Thị Riêng, gần công viên 23 Tháng 9. Hạng Double Nest có một giường đôi và võng trong phòng.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/khach-san-kim-sai-gon.html",
+    "destinationId": "HCM",
+    "name": "The Hammock Hotel Ben Thanh",
+    "address": "47–49 Lê Thị Riêng, TP. Hồ Chí Minh",
+    "roomType": "Double Nest",
+    "capacityAdults": 2,
+    "latitude": 10.7711875,
+    "longitude": 106.6914375,
+    "plusCode": "7P28QMCR+FH",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "pricePerRoomNightVnd": 1450000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/khach-san-kim-sai-gon.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/khach-san-kim-sai-gon.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_HCM_SILVERLAND",
+    "description": "Khách sạn trên đường Lê Lai, gần Chợ Bến Thành. Hạng Sense City Double được giới thiệu kèm trà chiều.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/silverland-benthanh.html",
+    "destinationId": "HCM",
+    "name": "Silverland Bến Thành",
+    "address": "14 Lê Lai, TP. Hồ Chí Minh",
+    "roomType": "Sense City Double with afternoon tea",
+    "capacityAdults": 2,
+    "latitude": 10.7715625,
+    "longitude": 106.6973125,
+    "plusCode": "7P28QMCW+JW",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "pricePerRoomNightVnd": 2600000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/silverland-benthanh.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/silverland-benthanh.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_HCM_MAJESTIC",
+    "description": "Khách sạn ở đầu đường Đồng Khởi, gần bờ sông Sài Gòn. Hạng Century Deluxe Double có một giường đôi lớn.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/majestic-saigon.vi.html",
+    "destinationId": "HCM",
+    "name": "Hotel Majestic Saigon",
+    "address": "1 Đồng Khởi, TP. Hồ Chí Minh",
+    "roomType": "Century Deluxe Double",
+    "capacityAdults": 2,
+    "latitude": 10.77295,
+    "longitude": 106.70596,
+    "coordinateSourceUrl": "https://mapcarta.com/32596172",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 4200000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/majestic-saigon.vi.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/majestic-saigon.vi.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_HCM_PARK_HYATT",
+    "description": "Khách sạn tại Công trường Lam Sơn, cạnh Nhà hát Thành phố. Hạng King City View có một giường king và nhìn ra phố.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/park-hyatt-saigon.en-gb.html",
+    "destinationId": "HCM",
+    "name": "Park Hyatt Saigon",
+    "address": "2 Công trường Lam Sơn, TP. Hồ Chí Minh",
+    "roomType": "King Room with City View",
+    "capacityAdults": 2,
+    "latitude": 10.77756,
+    "longitude": 106.70325,
+    "coordinateSourceUrl": "https://mapcarta.com/W287478465",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 9000000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/park-hyatt-saigon.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/park-hyatt-saigon.en-gb.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  }
+]

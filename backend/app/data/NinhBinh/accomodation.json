@@ -1,1 +1,126 @@
-[]
+[
+  {
+    "id": "HOTEL_NB_LEGEND",
+    "description": "Khách sạn ở khu Tam Cốc có hạng Deluxe Double cho hai khách.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/tam-coc-legend.html",
+    "destinationId": "VN_37",
+    "name": "Tam Coc Legend Hotel",
+    "address": "Khu Tam Cốc, Ninh Bình",
+    "roomType": "Deluxe Double Room",
+    "capacityAdults": 2,
+    "latitude": 20.2164125,
+    "longitude": 105.93392188,
+    "plusCode": "7PG76W8M+HH7",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "pricePerRoomNightVnd": 550000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/tam-coc-legend.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/tam-coc-legend.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_NB_POMELO",
+    "description": "Chỗ ở tại thôn Tuân Cáo. Hạng Deluxe Double trong danh sách nhìn ra hồ bơi.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/tam-coc-pomelo-garden-ninh-binh.html",
+    "destinationId": "VN_37",
+    "name": "Tam Coc Pomelo Garden By ANMS GROUP",
+    "address": "Đội 9, thôn Tuân Cáo, Nam Hoa Lư, Ninh Bình 432010, Việt Nam",
+    "roomType": "Deluxe Double Room with Pool View",
+    "capacityAdults": 2,
+    "latitude": 20.2153125,
+    "longitude": 105.9454375,
+    "plusCode": "7PG76W8W+45",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "pricePerRoomNightVnd": 850000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/tam-coc-pomelo-garden-ninh-binh.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/tam-coc-pomelo-garden-ninh-binh.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_NB_HOLIDAY",
+    "description": "Khách sạn và spa ở làng Văn Lâm, thuận tiện cho lịch đi thuyền Tam Cốc.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/tamcoc-holiday.html",
+    "destinationId": "VN_37",
+    "name": "Tam Coc Holiday Hotel & Spa",
+    "address": "Làng Văn Lâm, Ninh Bình",
+    "roomType": "Deluxe Double Room",
+    "capacityAdults": 2,
+    "latitude": 20.2178125,
+    "longitude": 105.9371875,
+    "plusCode": "7PG76W9P+4V",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "pricePerRoomNightVnd": 1300000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/tamcoc-holiday.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/tamcoc-holiday.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_NB_EMERALDA_VAN_LONG",
+    "description": "Khu nghỉ dưỡng cạnh đầm Vân Long có các phòng kiểu biệt thự. Hạng Superior có lựa chọn giường đôi hoặc hai giường đơn.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/emeralda-ninh-binh-resort-and-spa.en-gb.html",
+    "destinationId": "VN_37",
+    "name": "Emeralda Resort Ninh Binh",
+    "address": "Khu bảo tồn Vân Long, Gia Vân, Ninh Bình",
+    "roomType": "Superior Double or Twin Room",
+    "capacityAdults": 2,
+    "latitude": 20.3580564,
+    "longitude": 105.8792166,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/way/680795048",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 2100000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/emeralda-ninh-binh-resort-and-spa.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/emeralda-ninh-binh-resort-and-spa.en-gb.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_NB_EMERALDA_TAM_COC",
+    "description": "Khu nghỉ dưỡng ở làng Văn Lâm, gần danh thắng Tam Cốc – Bích Động. Hạng Superior Double có một giường king.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/emeralda-resort-tam-coc.html",
+    "phone": "02293626688",
+    "destinationId": "VN_37",
+    "name": "Emeralda Resort Tam Cốc",
+    "address": "Làng Văn Lâm, Nam Hoa Lư, Ninh Bình",
+    "roomType": "Superior Double Room",
+    "capacityAdults": 2,
+    "latitude": 20.216736591711065,
+    "longitude": 105.93612270621752,
+    "coordinateSourceUrl": "https://emeraldatamcoc.com/vi/lien-he/",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 3500000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/emeralda-resort-tam-coc.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/emeralda-resort-tam-coc.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  }
+]

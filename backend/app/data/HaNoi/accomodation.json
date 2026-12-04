@@ -1,1 +1,123 @@
-[]
+[
+  {
+    "id": "HOTEL_HN_TIRANT",
+    "description": "Khách sạn trên phố Gia Ngư trong khu phố cổ. Hạng Superior Double có giường đôi lớn và không có cửa sổ.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/hanoi-tirant.en-gb.html",
+    "destinationId": "VN_01",
+    "name": "Hanoi Tirant Hotel",
+    "address": "36–38–40 Gia Ngư, Hà Nội",
+    "roomType": "Superior Double Room - No Window",
+    "capacityAdults": 2,
+    "latitude": 21.033,
+    "longitude": 105.85382,
+    "coordinateSourceUrl": "https://mapcarta.com/32118346",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 1250000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/hanoi-tirant.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/hanoi-tirant.en-gb.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote still needs verification."
+  },
+  {
+    "id": "HOTEL_HN_LA_SIESTA",
+    "description": "Khách sạn trên phố Mã Mây, gần Ô Quan Chưởng. Hạng Deluxe có lựa chọn giường đôi hoặc hai giường đơn.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/hanoi-la-siesta.html",
+    "destinationId": "VN_01",
+    "name": "La Siesta Classic Ma May",
+    "address": "94 Mã Mây, Hà Nội",
+    "roomType": "Deluxe Double or Twin Room",
+    "capacityAdults": 2,
+    "latitude": 21.0342811,
+    "longitude": 105.8533216,
+    "coordinateSourceUrl": "https://www.openstreetmap.org/node/4253373189",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 1850000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/hanoi-la-siesta.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/hanoi-la-siesta.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_HN_WINK_WESTLAKE",
+    "description": "Khách sạn trên đường Thụy Khuê. Hạng Queen Lake View có một giường đôi lớn và nhìn ra hồ.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/wink-hanoi-westlake-unscripted-by-hyatt.vi.html",
+    "destinationId": "VN_01",
+    "name": "Wink Hanoi Westlake",
+    "address": "18 Thụy Khuê, Hà Nội",
+    "roomType": "Queen Room with Lake View",
+    "capacityAdults": 2,
+    "latitude": 21.0414375,
+    "longitude": 105.8285625,
+    "plusCode": "7PH72RRH+HC",
+    "coordinateKind": "PLUS_CODE_CELL_CENTER",
+    "coordinateSource": "User-provided Plus Code",
+    "pricePerRoomNightVnd": 2450000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/wink-hanoi-westlake-unscripted-by-hyatt.vi.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/wink-hanoi-westlake-unscripted-by-hyatt.vi.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_HN_LOTTE",
+    "description": "Khách sạn trên phố Liễu Giai ở Ba Đình. Hạng Deluxe King có một giường king.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/lotte-hanoi.html",
+    "destinationId": "VN_01",
+    "name": "Lotte Hotel Hanoi",
+    "address": "54 Liễu Giai, Hà Nội",
+    "roomType": "Deluxe King Room",
+    "capacityAdults": 2,
+    "latitude": 21.03217,
+    "longitude": 105.81249,
+    "coordinateSourceUrl": "https://mapcarta.com/N6818210325",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 4300000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/lotte-hanoi.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/lotte-hanoi.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  },
+  {
+    "id": "HOTEL_HN_METROPOLE",
+    "description": "Khách sạn trên phố Ngô Quyền. Hạng Luxury Queen trong khu Heritage Wing có một giường queen.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/sofitelmetropole.html",
+    "destinationId": "VN_01",
+    "name": "Sofitel Legend Metropole Hanoi",
+    "address": "15 Ngô Quyền, Hà Nội",
+    "roomType": "Heritage Wing Luxury Room with Queen Bed",
+    "capacityAdults": 2,
+    "latitude": 21.0256,
+    "longitude": 105.85599,
+    "coordinateSourceUrl": "https://mapcarta.com/32263420",
+    "coordinateKind": "PROPERTY_POINT",
+    "pricePerRoomNightVnd": 9500000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/sofitelmetropole.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "sourceUrl": "https://www.booking.com/hotel/vn/sofitelmetropole.html",
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+  }
+]
