@@ -73,6 +73,9 @@ def list_places(ids: list[str] = Query(default=[], max_length=500), destination:
     fields = (
         "id", "name", "nameEn", "destinationId", "city", "address",
         "openingHours", "priceDisplay", "description", "descriptionEn", "intro", "images",
+        "latitude", "longitude", "googlemapid",
+        "unitPriceVnd", "avgPricePerPersonVnd", "priceType", "priceVerificationStatus",
+        "ticketPricesVnd", "diningEstimateEvidence",
     )
     places = []
     for collection, kind in (("attractions", "sightseeing"), ("dining", "dining"), ("hotels", "accommodation")):

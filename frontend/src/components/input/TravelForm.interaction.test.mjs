@@ -78,12 +78,17 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.ok(doc.querySelector(".plan-intro"));
     assert.equal(doc.querySelector(".plan-facts"), null, "Three-tick facts list is removed");
     assert.ok(doc.querySelector(".plan-layout .plan-aside"));
+    const layoutChildren = [...doc.querySelector(".plan-layout").children];
+    assert.ok(layoutChildren[0].classList.contains("plan-aside"), "Sidebar comes before workspace on the left");
+    assert.ok(layoutChildren[1].classList.contains("plan-workspace"));
     assert.equal(doc.querySelector("#plan-prep-title").textContent, "Three quick basics");
     assert.match(doc.querySelector(".plan-prep-list").textContent, /1 to 3 days/);
     assert.doesNotMatch(doc.querySelector(".plan-prep-list").textContent, /week or month/);
     assert.equal(doc.querySelector(".page-eyebrow")?.textContent, "Plan a trip");
     assert.equal(doc.querySelector(".plan-outcomes h2").textContent, "What you get");
-    const stepItems = [...doc.querySelectorAll(".trip-progress--sidebar .progress-steps > li")];
+    assert.equal(doc.querySelector(".trip-progress--sidebar"), null, "HomePage uses horizontal TripProgress bar above .plan-layout");
+    const stepItems = [...doc.querySelectorAll(".trip-progress .progress-steps > li")];
+    assert.equal(stepItems.length, 3);
     assert.equal(stepItems[1].querySelector("a"), null, "Step 2 is locked before submitting the form");
     assert.equal(stepItems[1].querySelector(".progress-step")?.getAttribute("aria-disabled"), "true");
     assert.equal(stepItems[2].querySelector("a"), null, "Step 3 is locked before choosing an itinerary");
@@ -131,7 +136,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.ok(placesAnswer.querySelector("svg[aria-hidden='true']"), "The places history uses a plane instead of an arrow");
     assert.equal(placesAnswer.textContent.includes("→"), false);
 
-    // Start date picker plus 1..maxDays length cards; the end date is computed.
+    // Start date picker plus 1..maxDays length cards; pre-filled defaults when starting fresh.
     assert.equal(field("startDate").type, "date");
     assert.equal(field("startDate").lang, "en-GB");
     assert.ok(doc.querySelector("#request-step-1 .request-date-grid > .request-span"));
@@ -141,6 +146,11 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(field("month"), null);
     assert.equal(field("startDate").min, today);
     assert.equal(field("startDate").max, startMax);
+    assert.equal(field("startDate").value, "", "Start date starts empty");
+    assert.equal(field("durationDays").value, "", "Duration days starts empty");
+    assert.equal(doc.querySelector(".request-date-prefill-note"), null);
+    assert.equal(button("Tomorrow"), undefined);
+    assert.equal(button("Next weekend"), undefined);
     assert.equal(doc.getElementById("request-step-1-hint").textContent, tripLimitHint());
     assert.equal(active(), "startDate");
     let pickerCalls = 0;
@@ -149,12 +159,9 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(pickerCalls, 1);
     assert.equal(active(), "startDate");
     await click("Next");
-    assertStep(1);
+    assertStep(1, "Empty startDate triggers required validation");
     assert.equal(doc.getElementById("startDate-error").textContent, "This field is required.");
     await fill("startDate", startCross);
-    await click("Next");
-    assertStep(1, "Trip length is required");
-    assert.equal(doc.getElementById("durationDays-error").textContent, "This field is required.");
     const dayCards = [...doc.querySelectorAll("#request-step-1 .request-choice")];
     assert.equal(doc.querySelector("#request-step-1 [role='radiogroup']").getAttribute("aria-labelledby"), "durationDays-label");
     assert.deepEqual(dayCards.map(node => node.getAttribute("role")), ["radio", "radio", "radio"]);
@@ -178,28 +185,33 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await click("Next");
     assertStep(2);
 
-    // Travelers: no default, quick picks and any other whole number.
+    // Travelers: 1/2/3 stay hidden input, 4+ group reveals number input >= 4.
     assert.equal(field("travelerCount").value, "");
+    assert.equal(field("travelerCount").type, "hidden");
     assert.equal(doc.querySelector("#request-step-2 [role='radiogroup']").getAttribute("aria-labelledby"), "travelerCount-label");
     assert.deepEqual([...doc.querySelectorAll("#request-step-2 .request-choice")].map(node => node.getAttribute("aria-checked")), ["false", "false", "false", "false"]);
     await click("Next");
     assertStep(2);
-    assert.equal(active(), "travelerCount");
+    assert.equal(active(), "1 traveler");
     await actOn(() => [...doc.querySelectorAll("#request-step-2 .request-choice")][1].click());
     assert.equal(field("travelerCount").value, "2");
+    assert.equal(field("travelerCount").type, "hidden");
     assert.equal([...doc.querySelectorAll("#request-step-2 .request-choice")][1].getAttribute("aria-checked"), "true");
+    await click("4+ group");
+    assert.equal(field("travelerCount").type, "number");
+    assert.equal(field("travelerCount").min, "4");
+    assert.equal(field("travelerCount").value, "4");
     await fill("travelerCount", "7");
-    assert.deepEqual([...doc.querySelectorAll("#request-step-2 .request-choice")].map(node => node.getAttribute("aria-checked")), ["false", "false", "false", "false"]);
+    assert.deepEqual([...doc.querySelectorAll("#request-step-2 .request-choice")].map(node => node.getAttribute("aria-checked")), ["false", "false", "false", "true"]);
     await click("Next");
     assertStep(2);
     assert.equal(active(), "budgetAmount");
 
-    // Budget: unset vs zero, exact typed amounts, slider both ways. Groups default to a total budget.
+    // Budget: unset vs zero, exact typed amounts, live comma formatting, whole-million snapping, no scope toggle.
     assert.equal(field("budgetAmount").value, "");
     assert.equal(field("budgetScope").value, "group");
-    assert.equal(doc.querySelector(".request-scope-toggle").getAttribute("aria-pressed"), "false");
-    assert.equal(doc.querySelector(".request-scope-toggle").textContent.trim(), "Per person");
-    assert.equal(field("budgetSlider").value, "2000000");
+    assert.equal(doc.querySelector(".request-scope-segmented"), null);
+    assert.equal(field("budgetSlider").value, "1000000");
     assert.equal(field("budgetSlider").name, "");
     assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "Budget not set");
     assert.equal(new FormData(form).has("budgetSlider"), false);
@@ -207,34 +219,35 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assertStep(2);
     assert.equal(doc.getElementById("budgetAmount-error").textContent, "This field is required.");
     await actOn(() => field("budgetSlider").dispatchEvent(new dom.window.KeyboardEvent("keyup", { key: "Home", bubbles: true })));
-    assert.equal(field("budgetAmount").value, "2,000,000");
+    assert.equal(field("budgetAmount").value, "1,000,000");
     await fill("budgetAmount", "");
     await actOn(() => field("budgetSlider").dispatchEvent(new dom.window.Event("pointerup", { bubbles: true })));
-    assert.equal(field("budgetAmount").value, "2,000,000");
-    await fill("budgetSlider", "7500000");
-    assert.equal(field("budgetAmount").value, "7,500,000");
-    assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "7,500,000 VND");
+    assert.equal(field("budgetAmount").value, "1,000,000");
+    await fill("budgetSlider", "7000000");
+    assert.equal(field("budgetAmount").value, "7,000,000");
+    assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "7,000,000 VND");
     await fill("budgetAmount", "2234567");
-    assert.equal(field("budgetSlider").value, "2234000");
-    // Standard slider range is 2,000,000..80,000,000 VND.
-    assert.equal(field("budgetSlider").min, "2000000");
+    assert.equal(field("budgetSlider").value, "2000000");
+    // Standard slider range is 1,000,000..80,000,000 VND (step 1,000,000).
+    assert.equal(field("budgetSlider").min, "1000000");
     assert.equal(field("budgetSlider").max, "80000000");
-    assert.equal(doc.querySelector(".budget-range-labels").textContent, "2,000,000 VND80,000,000 VND");
+    assert.equal(field("budgetSlider").step, "1000000");
+    assert.equal(doc.querySelector(".budget-range-labels").textContent, "1,000,000 VND80,000,000 VND");
     await fill("budgetAmount", "45,678,901");
     assert.equal(field("budgetSlider").max, "80000000");
-    assert.equal(field("budgetSlider").value, "45678000");
+    assert.equal(field("budgetSlider").value, "45000000");
     await fill("budgetSlider", "80000000");
     assert.equal(field("budgetAmount").value, "80,000,000");
     assert.equal(buildPayload(new FormData(form)).budget.amount, 80000000);
     await fill("budgetAmount", "79,999,999");
-    assert.equal(field("budgetSlider").value, "79999000");
-    // A larger exact amount is still valid and widens the range instead of being capped.
+    assert.equal(field("budgetSlider").value, "79000000");
+    // A larger exact amount is still valid and widens the range instead of being capped, snapping to whole millions.
     await fill("budgetAmount", "123,456,789");
     assert.equal(field("budgetSlider").max, "123456789");
-    assert.equal(field("budgetSlider").value, "123456000");
-    assert.equal(buildPayload(new FormData(form)).budget.amount, 123456000);
-    await fill("budgetSlider", "12345678");
-    assert.equal(field("budgetAmount").value, "12,345,000");
+    assert.equal(field("budgetSlider").value, "123000000");
+    assert.equal(buildPayload(new FormData(form)).budget.amount, 123000000);
+    await fill("budgetSlider", "12000000");
+    assert.equal(field("budgetAmount").value, "12,000,000");
     assert.equal(field("budgetSlider").max, "123456789", "Sliding must not shrink its own range");
     await fill("budgetAmount", "");
     assert.equal(field("budgetSlider").max, "80000000", "Clearing the amount returns to the standard range");
@@ -246,24 +259,28 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     }
     await click("Next");
     assertStep(2, "Invalid budget blocks Next");
-    await fill("budgetAmount", "1999000");
-    assert.equal(clientErrors(new FormData(form)).budgetAmount, "Enter at least 2,000,000 VND.");
+    await fill("budgetAmount", "999000");
+    assert.equal(clientErrors(new FormData(form)).budgetAmount, "Enter at least 1,000,000 VND.");
     await click("Next");
-    assertStep(2, "Budget below 2,000,000 stays on this question");
-    await fill("budgetAmount", "2000000");
+    assertStep(2, "Budget below 1,000,000 stays on this question");
+    await fill("budgetAmount", "1000000");
     await fill("budgetAmount", "7654000");
-    await actOn(() => { field("budgetAmount").focus(); field("budgetAmount").blur(); });
-    assert.equal(field("budgetAmount").value, "7,654,000", "Formatting happens on blur");
+    assert.equal(field("budgetAmount").value, "7,654,000", "Comma formatting happens live on input");
     assert.equal(field("budgetSlider").max, "80000000");
     assert.equal(apiCalls(), 0, "No API call before the final review");
     await click("Next");
 
-    // Optional travel style. Several can be chosen, and none is allowed.
+    // Optional travel style. Explicit checkbox/radio indicators + Skip optional button.
     assertStep(3);
     assert.equal(doc.querySelector("#request-step-3 h2").textContent, "What kind of trip should we prioritize?");
     assert.equal(doc.querySelector("#request-step-3 .request-optional").textContent, "Optional");
-    await click("Next");
-    assertStep(4, "No travel style is allowed");
+    assert.equal(doc.querySelectorAll("#request-step-3 .choice-indicator--check").length, 4);
+    assert.equal(doc.querySelectorAll("#request-step-3 .choice-indicator--check svg").length, 4);
+    assert.equal(doc.querySelectorAll("#request-step-3 .choice-indicator--radio").length, 3);
+    assert.ok(doc.body.textContent.includes("Select all that apply · Optional"));
+    assert.ok(doc.body.textContent.includes("Choose one"));
+    await click("Skip optional →");
+    assertStep(4, "Skip optional advances from Step 3 to Step 4");
     await click("Back");
     assertStep(3);
     await actOn(() => {
@@ -293,6 +310,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.ok(doc.querySelector("#request-step-4 svg.request-art"));
     const draft = field("tripDescription");
     assert.equal(draft.tagName, "TEXTAREA");
+    assert.equal(draft.getAttribute("rows"), "7");
     assert.equal(active(), "tripDescription");
     assert.equal(draft.name, "additionalRequirements");
     assert.equal(draft.maxLength, ADDITIONAL_REQUIREMENTS_MAX);
@@ -300,8 +318,9 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(doc.getElementById("request-describe-count").textContent, `0/${ADDITIONAL_REQUIREMENTS_MAX}`);
     for (const hint of ["seafood", "spicy", "taxis", "culture", "older adult", "50 km", "per day"]) assert.ok(draft.placeholder.includes(hint), hint);
     assert.equal(doc.querySelector(".request-draft-note"), null, "No draft-only note");
-    await click("Next");
-    assertStep(5, "Empty description is allowed");
+    assert.equal(doc.querySelector(".request-tag-groups"), null, "Step 4 quick preference tags are removed");
+    await click("Skip optional →");
+    assertStep(5, "Skip optional on Step 4 advances to Review");
     await click("Back");
     assertStep(4);
     await fill("tripDescription", "We love seafood.\nOne of us is an older adult.");
@@ -315,14 +334,15 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(field("tripDescription").value, "We love seafood.\nOne of us is an older adult.", "Back keeps the draft");
     await click("Next");
 
-    // Review summary with the draft shown as prose, no structured drawer, Edit returns to the right step.
+    // Review summary with draft shown as prose, no structured drawer, Edit returns to the right step.
+    assert.equal(doc.querySelector(".request-review-trip-name"), null, "Trip name summary banner is removed");
     const rows = () => Object.fromEntries([...doc.querySelectorAll(".request-review > div")].map(row => [row.querySelector("dt").textContent, row.querySelector("dd").textContent]));
     assert.deepEqual(rows(), {
       "Leaving from": "Hue",
       "Going to": "Not chosen. We'll suggest destinations based on your trip.",
       When: `${showDate(startCross)} – ${showDate(endCross)} · ${MAX_TRIP_DAYS} days`,
       Travelers: "7 travelers",
-      Budget: "7,654,000 VND · for the group",
+      Budget: "7,000,000 VND",
       "Travel style": "Culture, Nature",
       "Trip pace": "Balanced",
       "Extra description": "We love seafood.\nOne of us is an older adult.",
@@ -342,29 +362,37 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await click("Edit travelers");
     assertStep(2);
     assert.equal(field("travelerCount").value, "7");
+    // Editing Step 2 keeps Step 2's question & answer visible AND highlighted as active, and keeps Steps 3 & 4 visible!
+    const currentThreadItem = doc.querySelector(".wizard-summary-panel .request-thread-item.is-current");
+    assert.ok(currentThreadItem, "Answered active question stays rendered as .request-thread-item.is-current");
+    assert.equal(currentThreadItem.getAttribute("aria-current"), "step");
+    assert.ok(currentThreadItem.textContent.includes("Who is going"));
+    assert.equal([...doc.querySelectorAll(".wizard-summary-panel .request-thread-item")].some(node => node.textContent.includes("What kind of trip should we prioritize")), true, "Step 3 remains visible in summary panel when editing Step 2");
+    assert.equal([...doc.querySelectorAll(".wizard-summary-panel .request-thread-item")].some(node => node.textContent.includes("anything else you’d like to describe")), true, "Step 4 remains visible in summary panel when editing Step 2");
     assert.equal(button("Back to review").type, "submit");
     await click("Back to review");
     assertStep(5);
     await click("Edit dates");
     await click("Back to review");
     assert.equal(rows().When, `${showDate(startCross)} – ${showDate(endCross)} · ${MAX_TRIP_DAYS} days`);
+    assert.equal(doc.querySelector(".wizard-substeps"), null, "6-pill sub-step bar is removed");
     // Back/Next keeps every earlier answer, including the draft.
     for (let index = 4; index >= 0; index -= 1) { await click("Back"); assertStep(index); }
     assert.equal(field("departureLocation").value, "Hue");
     await click("Next");
     assertStep(1);
-    // Editing an earlier thread answer returns to the question we left, not to review or the next step.
+    // Editing an earlier thread answer returns to the question we left, and reached later steps remain editable.
     const threadItem = [...doc.querySelectorAll(".request-thread-item")].find(node => node.textContent.includes("Where are you traveling"));
     assert.ok(threadItem);
-    assert.equal([...doc.querySelectorAll(".request-thread-item")].some(node => node.textContent.includes("Who is going")), false, "Later answers stay out of the thread");
+    assert.equal([...doc.querySelectorAll(".request-thread-item")].some(node => node.textContent.includes("Who is going")), true, "Reached answers stay visible in the summary panel");
     await actOn(() => threadItem.click());
     assertStep(0);
     assert.equal(button("Back to review"), undefined);
     await click("Next");
     assertStep(1, "Thread edit returns to the dates question we left");
     for (let index = 2; index <= 5; index += 1) { await click("Next"); assertStep(index); }
-    assert.equal(field("budgetAmount").value, "7,654,000");
-    assert.equal(field("budgetSlider").value, "7654000");
+    assert.equal(field("budgetAmount").value, "7,000,000");
+    assert.equal(field("budgetSlider").value, "7000000");
     assert.equal(field("tripDescription").value, "We love seafood and prefer taxis.");
 
     // Editing from review still validates the edited question before returning.
@@ -440,7 +468,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
       durationDays: MAX_TRIP_DAYS,
       departureLocation: "Hue",
       travelers: { count: 7 },
-      budget: { amount: 7654000, currency: "VND", scope: "group" },
+      budget: { amount: 7000000, currency: "VND", scope: "group" },
       preferences: { interests: [{ type: "culture" }, { type: "nature" }] },
       additionalRequirements: "We love seafood and prefer taxis.",
     });
@@ -450,6 +478,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.deepEqual(fetchCalls, [{ url: "/api/v1/requests/validate", payload }]);
     assert.deepEqual(JSON.parse(sessionStorage.getItem("tpva-travel-request")), payload);
     assert.equal(JSON.parse(sessionStorage.getItem("tpva-travel-request")).additionalRequirements, "We love seafood and prefer taxis.");
+    assert.equal(sessionStorage.getItem("tpva-wizard-draft"), null, "Wizard draft is cleared on submit");
 
     // Returning to Step 1 after completing the form unlocks Step 2 and hydrates saved answers.
     await actOn(() => root.unmount());
@@ -459,25 +488,28 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     const hydratedRows = Object.fromEntries([...doc.querySelectorAll(".request-review > div")].map(row => [row.querySelector("dt").textContent, row.querySelector("dd").textContent]));
     assert.equal(hydratedRows["Leaving from"], "Hue");
     assert.equal(hydratedRows.Travelers, "7 travelers");
-    assert.equal(hydratedRows.Budget, "7,654,000 VND · for the group");
+    assert.equal(hydratedRows.Budget, "7,000,000 VND");
     assert.equal(hydratedRows["Travel style"], "Culture, Nature");
     assert.equal(hydratedRows["Trip pace"], "Balanced");
     assert.equal(hydratedRows["Extra description"], "We love seafood and prefer taxis.");
-    const unlockedSteps = [...doc.querySelectorAll(".trip-progress--sidebar .progress-steps > li")];
+    const unlockedSteps = [...doc.querySelectorAll(".trip-progress .progress-steps > li")];
     assert.equal(unlockedSteps[1].querySelector("a")?.getAttribute("href"), "/results", "Step 2 unlocks after submitting");
     assert.equal(unlockedSteps[2].querySelector("a"), null, "Step 3 stays locked until a plan is selected");
     const hydratedForm = doc.querySelector("form");
 
-    // Clear resets to the first question with empty values and re-locks Step 2.
+    // Clear resets to the first question with fresh defaults and re-locks Step 2.
     await click("Clear form");
     assert.equal(hydratedForm.isConnected, false);
     assert.equal(sessionStorage.getItem("tpva-travel-request"), null);
-    assert.equal(doc.querySelectorAll(".trip-progress--sidebar .progress-steps > li")[1].querySelector("a"), null, "Step 2 re-locks on Clear form");
+    assert.equal(sessionStorage.getItem("tpva-wizard-draft"), null);
+    assert.equal(doc.querySelectorAll(".trip-progress .progress-steps > li")[1].querySelector("a"), null, "Step 2 re-locks on Clear form");
     const clean = doc.querySelector("form");
     assertStep(0);
     assert.equal(active(), "departureLocation");
-    for (const name of ["departureLocation", "destination", "startDate", "endDate", "durationDays", "travelerCount", "budgetAmount", "tripDescription"]) assert.equal(field(name).value, "", name);
-    assert.equal(field("budgetSlider").value, "2000000");
+    for (const name of ["departureLocation", "destination", "travelerCount", "budgetAmount", "tripDescription"]) assert.equal(field(name).value, "", name);
+    assert.equal(field("startDate").value, "");
+    assert.equal(field("durationDays").value, "");
+    assert.equal(field("budgetSlider").value, "1000000");
     assert.equal(field("budgetSlider").max, "80000000");
     assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "Budget not set");
     assert.equal(clean.querySelector('[name="periodMode"]'), null);
@@ -486,23 +518,30 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(clean.querySelector(".completion-label").textContent, "0% complete");
     assert.equal(button("Back"), undefined);
 
-    // A high custom amount on a dates trip. Switching on Per person is optional.
+    // Cross-route draft persistence: editing mid-wizard saves tpva-wizard-draft and remounting restores it.
     await fill("departureLocation", "Ha Noi");
     await click("Next");
     await fill("startDate", startCross);
     await actOn(() => [...doc.querySelectorAll("#request-step-1 .request-choice")][MAX_TRIP_DAYS - 1].click());
     await click("Next");
+    assert.ok(sessionStorage.getItem("tpva-wizard-draft"), "Wizard draft saved during navigation");
+    await actOn(() => root.unmount());
+    root = createRoot(doc.querySelector("#root"));
+    await actOn(() => root.render(React.createElement(MemoryRouter, null, React.createElement(HomePage))));
+    assertStep(2, "Remounting restores mid-wizard step from tpva-wizard-draft");
+    assert.equal(field("departureLocation").value, "Ha Noi");
+    assert.equal(field("startDate").value, startCross);
+    await click("4+ group");
     await fill("travelerCount", "6");
     await fill("budgetAmount", "70123456");
-    await click("Per person");
     await click("Next");
     await click("Next");
     await click("Next");
     assertStep(5);
-    const custom = buildPayload(new FormData(clean));
-    assert.deepEqual(custom, { travelPeriod: { startDate: startCross, endDate: endCross }, durationDays: MAX_TRIP_DAYS, departureLocation: "Ha Noi", travelers: { count: 6 }, budget: { amount: 70123000, currency: "VND", scope: "perPerson" } });
+    const custom = buildPayload(new FormData(doc.querySelector("form")));
+    assert.deepEqual(custom, { travelPeriod: { startDate: startCross, endDate: endCross }, durationDays: MAX_TRIP_DAYS, departureLocation: "Ha Noi", travelers: { count: 6 }, budget: { amount: 70000000, currency: "VND", scope: "group" } });
     assert.equal(custom.preferences?.destination, undefined, "Skipped destination is omitted, never filled in");
-    assert.equal(field("budgetSlider").value, "70123000");
+    assert.equal(field("budgetSlider").value, "70000000");
 
     // Quick example fills valid defaults and jumps straight to Review; pace selector updates payload cleanly.
     await click("Clear form");

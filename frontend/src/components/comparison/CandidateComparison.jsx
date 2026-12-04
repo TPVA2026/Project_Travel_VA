@@ -13,6 +13,7 @@ import {
   getDestinationImage,
   getDestinationLabel,
 } from '../../services/destinationImages.js'
+import { getPlaceImageUrl } from '../../services/placeImages.js'
 import { fmtMoney } from '../../services/mockData.js'
 import { compareCandidatePlans, sharedDestination } from '../../services/planComparison.js'
 import { formatMissingCostList } from '../../services/tripEstimate.js'
@@ -177,8 +178,8 @@ function ChecksStrip({ evaluation, routing }) {
   const routePill =
     routing?.available && routing.total > 0
       ? routing.unverified > 0
-        ? { label: `Legs ${routing.verified}/${routing.total}`, tone: 'warn' }
-        : { label: `Legs ${routing.verified}/${routing.total}`, tone: 'ok' }
+        ? { label: `Route: ${routing.verified}/${routing.total} legs verified`, tone: 'warn' }
+        : { label: `Route: ${routing.verified}/${routing.total} legs verified`, tone: 'ok' }
       : { label: 'Legs not checked', tone: 'warn' }
 
   return (
@@ -193,24 +194,49 @@ function ChecksStrip({ evaluation, routing }) {
   )
 }
 
-function RoutingLine({ evidence }) {
-  if (!evidence.available || evidence.total === 0) return null
-  const kind = evidence.unverified > 0 ? 'plan-note plan-note--warn' : 'plan-note'
+function CompactStatusBar({ sameDestinationPlans, notice }) {
   return (
-    <p className={kind}>
-      <Icon name="route" size={15} />
-      <span>
-        Route: {evidence.verified}/{evidence.total} legs verified
-        {evidence.unverified > 0 ? ` · ${evidence.unverified} legs need checking` : ''}
-      </span>
-    </p>
+    <div className="results-status-bar" role="note" aria-label="Comparison and status guide">
+      <div className="results-status-bar-top">
+        {sameDestinationPlans ? (
+          <p className="same-destination-note">
+            <Icon name="info" size={14} />
+            <span>
+              Same destination, different plans — route previews show what changes. Unverified
+              details stay labeled and are never counted as 0.
+            </span>
+          </p>
+        ) : (
+          <p className="results-verification-note">
+            <Icon name="info" size={14} />
+            <span>
+              Statuses, costs, and route checks reflect real verification results; unverified items
+              are never counted as 0.
+            </span>
+          </p>
+        )}
+        <div className="status-guide-pills">
+          <span className="status-guide-pill">
+            <span className="badge badge-FEASIBLE">Feasible</span>
+            <span>Budget, hours &amp; travel OK</span>
+          </span>
+          <span className="status-guide-pill">
+            <span className="badge badge-UNVERIFIED">Unverified</span>
+            <span>Missing cost or leg data</span>
+          </span>
+          <span className="status-guide-pill">
+            <span className="badge badge-INFEASIBLE">Not feasible</span>
+            <span>Constraint conflict</span>
+          </span>
+        </div>
+      </div>
+      {notice}
+    </div>
   )
 }
 
-
-
 function BackRoutePanel({ routes, uniqueNames }) {
-  const days = Array.isArray(routes) ? routes.slice(0, 2) : []
+  const days = Array.isArray(routes) ? routes : []
   return (
     <div className="plan-back-route" data-plan-no-flip>
       <div className="plan-back-route-head">
@@ -253,6 +279,9 @@ function CandidateCard({
   ranking,
   selected,
   placesById,
+  coverImage,
+  sharedFallbackImage,
+  archetype,
   onSelect,
   showDifference,
   active,
@@ -275,6 +304,8 @@ function CandidateCard({
     resolvedDestination ||
     plan.destinationId
   const image =
+    coverImage ||
+    getPlaceImageUrl(entry.leadPlaceId) ||
     plan.image ||
     getDestinationImage(plan.destinationId, destination, plan.title)
   const isInfeasible = status === 'INFEASIBLE'
@@ -303,7 +334,11 @@ function CandidateCard({
 
   return (
     <article
-      className={`card plan-card plan-flip-card ${selected ? 'plan-card--selected' : ''} ${
+      className={`card plan-card plan-flip-card plan-card--variant-${entry.index % 3} ${
+        selected ? 'plan-card--selected' : ''
+      } ${
+        isInfeasible ? 'plan-card--infeasible' : ''
+      } ${
         active ? 'plan-card--active' : ''
       } ${active === false ? 'plan-card--dim' : ''} ${flipped ? 'is-flipped' : ''}`}
       style={{ '--plan-flip-index': entry.index }}
@@ -324,7 +359,11 @@ function CandidateCard({
       <div className="plan-flip-scene">
         <div className={`plan-flip-inner ${flipped ? 'is-flipped' : ''}`}>
           <div className="plan-face plan-face-front" aria-hidden={flipped} inert={flipped ? '' : undefined}>
-            <div className="img-wrap candidate-img-wrap">
+            <div
+              className={`img-wrap candidate-img-wrap ${
+                sharedFallbackImage ? `candidate-img-wrap--crop-${entry.index % 3}` : ''
+              }`.trim()}
+            >
               {image && (
                 <img
                   src={image}
@@ -357,7 +396,10 @@ function CandidateCard({
 
             <div className="card-body">
               <div className="card-index-row">
-                <span className="card-index-label">Option {entry.index + 1}</span>
+                <span className="card-index-label">
+                  Option {entry.index + 1}
+                  {archetype ? ` · ${archetype}` : ''}
+                </span>
                 <button
                   type="button"
                   className={`card-focus-button ${focused ? 'is-focused' : ''}`}
@@ -374,10 +416,20 @@ function CandidateCard({
               {plan.title && <p className="card-title">{plan.title}</p>}
 
               {showDifference && (
-                <p className={`card-difference card-difference--${entry.differenceType}`}>
-                  <Icon name={entry.differenceType === 'unique' ? 'sparkle' : 'route'} size={14} />
-                  <span>{entry.difference}</span>
-                </p>
+                <div className={`card-diff-box card-difference card-difference--${entry.differenceType}`}>
+                  <span className="card-diff-heading">
+                    <Icon name={entry.differenceType === 'unique' ? 'sparkle' : 'route'} size={14} />
+                    How this option differs
+                  </span>
+                  <p className="card-diff-summary">{entry.difference}</p>
+                  {entry.differenceBullets?.length > 0 && (
+                    <ul className="card-diff-bullets">
+                      {entry.differenceBullets.map((bullet) => (
+                        <li key={bullet}>{bullet}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
               )}
 
               <div className="card-meta" aria-label="Trip summary">
@@ -404,14 +456,21 @@ function CandidateCard({
               <div className="card-details">
                 <RankingLine ranking={rank} />
                 <CostLine cost={cost} />
-                <RoutingLine evidence={routing} />
                 <ChecksStrip evaluation={candidate.evaluation} routing={routing} />
 
-                {isInfeasible && warnings.length > 0 && (
-                  <p className="plan-note plan-note--danger">
-                    <Icon name="alert" size={15} />
-                    <span>Breaks trip constraints</span>
-                  </p>
+                {isInfeasible && (
+                  <div className="plan-infeasible-box" role="note">
+                    <p className="plan-infeasible-title">
+                      <Icon name="alert" size={15} />
+                      <span>Why this option cannot be selected</span>
+                    </p>
+                    <p className="plan-infeasible-reason">
+                      Breaks trip constraints
+                      {warnings[0]?.message || plan.failReason
+                        ? `: ${warnings[0]?.message || plan.failReason}`
+                        : '.'}
+                    </p>
+                  </div>
                 )}
               </div>
 
@@ -512,24 +571,24 @@ function CandidateCard({
             disabled={isInfeasible}
             title={
               isInfeasible
-                ? 'Cannot choose an infeasible plan. Adjust your request first.'
+                ? 'Cannot select an infeasible plan. Adjust your request first.'
                 : selected
-                  ? 'This plan is selected for your trip'
-                  : 'Choose this plan for your trip'
+                  ? 'This plan is saved to My Trips'
+                  : 'Save this plan to My Trips'
             }
             onClick={() => onSelect?.(candidate)}
           >
             {selected ? (
               <>
                 <Icon name="check" size={15} />
-                Selected
+                Saved to My Trips
               </>
             ) : (
-              'Choose this plan'
+              'Save to My Trips'
             )}
           </button>
           <Link className="btn btn-sm btn-primary" to={detailUrl}>
-            {selected ? 'Open details' : 'View details'}
+            View schedule &amp; map
             <Icon name="arrowRight" size={15} />
           </Link>
         </div>
@@ -904,6 +963,67 @@ export default function CandidateComparison({
     () => compareCandidatePlans(candidates, placesById),
     [candidates, placesById]
   )
+  const cardVisuals = useMemo(() => {
+    const usedUrls = new Set()
+    const usedArchetypes = new Set()
+    const urlCounts = new Map()
+    const raw = entries.map((entry) => {
+      const plan = entry.plan || {}
+      const resolvedDestination = resolveDestinationName(plan.destinationId, placesById)
+      const destination =
+        getDestinationLabel(plan.destinationId, resolvedDestination, plan.title) ||
+        resolvedDestination ||
+        plan.destinationId
+
+      const candidatePlaceIds = [
+        entry.leadPlaceId,
+        ...(entry.uniquePlaceIds || []),
+        ...(entry.sightseeingPlaceIds || []),
+        ...(entry.placeIds || []),
+      ].filter(Boolean)
+
+      let chosen = null
+      for (const pid of candidatePlaceIds) {
+        const url = getPlaceImageUrl(pid)
+        if (url && !usedUrls.has(url)) {
+          chosen = url
+          break
+        }
+      }
+      if (!chosen && entry.leadPlaceId) {
+        chosen = getPlaceImageUrl(entry.leadPlaceId)
+      }
+      if (!chosen) {
+        chosen = plan.image || getDestinationImage(plan.destinationId, destination, plan.title)
+      }
+      if (chosen) {
+        usedUrls.add(chosen)
+        urlCounts.set(chosen, (urlCounts.get(chosen) || 0) + 1)
+      }
+
+      const archetypePool = []
+      if (entry.uniquePlaceIds?.length > 0) archetypePool.push('Explorer')
+      if (entry.paceLabel === 'Relaxed pace') archetypePool.push('Relaxed')
+      else if (entry.paceLabel === 'Packed pace') archetypePool.push('Packed')
+      else archetypePool.push('Balanced')
+      archetypePool.push('Classic', 'Scenic', 'Curated')
+      const archetype =
+        archetypePool.find((label) => !usedArchetypes.has(label)) || `Style ${entry.index + 1}`
+      usedArchetypes.add(archetype)
+
+      return { key: `${entry.id}-${entry.index}`, url: chosen, archetype }
+    })
+
+    const map = new Map()
+    for (const item of raw) {
+      map.set(item.key, {
+        url: item.url,
+        sharedFallback: Boolean(item.url && (urlCounts.get(item.url) || 0) > 1),
+        archetype: item.archetype,
+      })
+    }
+    return map
+  }, [entries, placesById])
   const [hoveredIndex, setHoveredIndex] = useState(null)
   const [focusedIndex, setFocusedIndex] = useState(null)
   const [flippedIndexes, setFlippedIndexes] = useState(() => new Set())
@@ -991,47 +1111,34 @@ export default function CandidateComparison({
         </div>
       </div>
 
-      {sameDestinationPlans && (
-        <p className="same-destination-note">
-          <Icon name="info" size={15} />
-          <span>
-            Same destination, different plans — the route previews below show exactly which
-            stops and days change.
-          </span>
-        </p>
-      )}
-
-      <div className="results-verification">
-        <p className="results-verification-note">
-          <Icon name="info" size={15} />
-          <span>
-            Statuses, costs, and route checks reflect the verification results available for
-            each plan. Unverified details stay labeled and are never counted as confirmed.
-          </span>
-        </p>
-        {notice}
-      </div>
+      <CompactStatusBar sameDestinationPlans={sameDestinationPlans} notice={notice} />
 
       <div className="cards plan-comparison-grid">
-        {entries.map((entry) => (
-          <CandidateCard
-            key={`${entry.id}-${entry.index}`}
-            candidate={entry.candidate}
-            entry={entry}
-            ranking={ranking}
-            selected={Boolean(selectedPlanId && selectedPlanId === entry.id)}
-            placesById={placesById}
-            onSelect={onSelectPlan}
-            showDifference={entries.length > 1}
-            active={activeIndex == null ? null : activeIndex === entry.index}
-            focused={safeFocusedIndex === entry.index}
-            flipped={flippedIndexes.has(entry.index)}
-            canFlip={canFlip}
-            onHover={setHoveredIndex}
-            onToggleFocus={toggleFocus}
-            onToggleFlip={() => toggleCardFlip(entry.index)}
-          />
-        ))}
+        {entries.map((entry) => {
+          const visual = cardVisuals.get(`${entry.id}-${entry.index}`)
+          return (
+            <CandidateCard
+              key={`${entry.id}-${entry.index}`}
+              candidate={entry.candidate}
+              entry={entry}
+              ranking={ranking}
+              selected={Boolean(selectedPlanId && selectedPlanId === entry.id)}
+              placesById={placesById}
+              coverImage={visual?.url}
+              sharedFallbackImage={visual?.sharedFallback}
+              archetype={entries.length > 1 ? visual?.archetype : ''}
+              onSelect={onSelectPlan}
+              showDifference={entries.length > 1}
+              active={activeIndex == null ? null : activeIndex === entry.index}
+              focused={safeFocusedIndex === entry.index}
+              flipped={flippedIndexes.has(entry.index)}
+              canFlip={canFlip}
+              onHover={setHoveredIndex}
+              onToggleFocus={toggleFocus}
+              onToggleFlip={() => toggleCardFlip(entry.index)}
+            />
+          )
+        })}
         {pendingSkeletonCount > 0 &&
           Array.from({ length: pendingSkeletonCount }, (_, idx) => (
             <PlanSkeletonCard key={`pending-skeleton-${idx}`} />

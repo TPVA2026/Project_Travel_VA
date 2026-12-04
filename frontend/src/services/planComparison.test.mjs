@@ -119,3 +119,135 @@ test('planRoutes uses activity.name fallback instead of raw placeId when catalog
   )
   assert.equal(planPaceLabel(planWithNames.plan), 'Relaxed pace')
 })
+
+test('planPaceLabel counts sightseeing/attraction stops rather than meals, with untyped fallback', () => {
+  const relaxedCulturalVisit = candidate('relaxed', [1, 2, 3].map((dayNumber) => ({
+    dayNumber,
+    activities: [
+      activity(`S${dayNumber}1`, '08:00', 'sightseeing'),
+      activity(`M${dayNumber}1`, '11:30', 'dining'),
+      activity(`S${dayNumber}2`, '13:30', 'attraction'),
+      activity(`S${dayNumber}3`, '16:00', 'sightseeing'),
+      activity(`M${dayNumber}2`, '18:30', 'meal'),
+    ],
+  }))).plan
+  assert.equal(planPaceLabel(relaxedCulturalVisit), 'Relaxed pace')
+
+  const balancedPlan = candidate('balanced', [
+    {
+      dayNumber: 1,
+      activities: [
+        activity('S1', '08:00', 'sightseeing'),
+        activity('S2', '10:00', 'sightseeing'),
+        activity('M1', '12:00', 'dining'),
+        activity('S3', '14:00', 'sightseeing'),
+        activity('S4', '16:00', 'attraction'),
+        activity('M2', '18:30', 'dining'),
+      ],
+    },
+  ]).plan
+  assert.equal(planPaceLabel(balancedPlan), 'Balanced pace')
+
+  const packedPlan = candidate('packed', [
+    {
+      dayNumber: 1,
+      activities: [
+        activity('S1', '08:00', 'sightseeing'),
+        activity('S2', '09:30', 'sightseeing'),
+        activity('S3', '11:00', 'sightseeing'),
+        activity('S4', '13:30', 'sightseeing'),
+        activity('S5', '15:30', 'sightseeing'),
+      ],
+    },
+  ]).plan
+  assert.equal(planPaceLabel(packedPlan), 'Packed pace')
+
+  const untypedPlan = candidate('untyped', [
+    {
+      dayNumber: 1,
+      activities: [
+        activity('A1', '08:00', 'activity'),
+        activity('A2', '10:00', 'activity'),
+        activity('A3', '12:00', 'dining'),
+      ],
+    },
+  ]).plan
+  assert.equal(planPaceLabel(untypedPlan), 'Relaxed pace')
+})
+
+test('compareCandidatePlans assigns distinct leadPlaceId and builds differenceBullets', () => {
+  const c1 = {
+    ...candidate('p1', [
+      {
+        dayNumber: 1,
+        activities: [
+          { ...activity('P1', '08:00', 'sightseeing'), endTime: '09:30' },
+          { ...activity('P2', '11:00', 'dining'), endTime: '12:00' },
+          { ...activity('P3', '14:00', 'sightseeing'), endTime: '19:30' },
+        ],
+      },
+    ]),
+    evaluation: {
+      components: {
+        cost: { known_total: 450000, missing_costs: [], total_cost: 450000 },
+        routing: { routes: [{ status: 'ROUTE_AVAILABLE', evidenceStatus: 'VERIFIED' }] },
+      },
+    },
+  }
+  const c2 = {
+    ...candidate('p2', [
+      {
+        dayNumber: 1,
+        activities: [
+          { ...activity('P1', '08:30', 'sightseeing'), endTime: '10:00' },
+          { ...activity('P3', '10:30', 'sightseeing'), endTime: '12:00' },
+          { ...activity('P2', '12:30', 'dining'), endTime: '18:00' },
+        ],
+      },
+    ]),
+    evaluation: {
+      components: {
+        cost: { known_total: 0, missing_costs: ['transport'], total_cost: null },
+        routing: { routes: [] },
+      },
+    },
+  }
+  const c3 = {
+    ...candidate('p3', [
+      {
+        dayNumber: 1,
+        activities: [
+          { ...activity('P1', '09:00', 'sightseeing'), endTime: '10:30' },
+          { ...activity('P5', '11:00', 'sightseeing'), endTime: '17:00' },
+        ],
+      },
+    ]),
+    evaluation: {
+      components: {
+        cost: { known_total: 320000, missing_costs: ['accommodation'], total_cost: null },
+        routing: {
+          routes: [
+            { status: 'ROUTE_AVAILABLE', evidenceStatus: 'VERIFIED' },
+            { status: 'UNVERIFIED', evidenceStatus: 'UNVERIFIED' },
+          ],
+        },
+      },
+    },
+  }
+
+  const entries = compareCandidatePlans([c1, c2, c3], placesById)
+  const leadIds = entries.map((entry) => entry.leadPlaceId)
+  assert.equal(new Set(leadIds).size, 3)
+  assert.equal(entries[2].leadPlaceId, 'P5')
+
+  assert.equal(entries[0].differenceBullets.length, 3)
+  assert.match(entries[0].differenceBullets[0], /Reorders stops vs Option 2/)
+  assert.match(entries[0].differenceBullets[1], /2 sights · 1 meal · 08:00–19:30/)
+  assert.match(entries[0].differenceBullets[2], /Total 450,000 VND · 1\/1 legs verified/)
+
+  assert.doesNotMatch(entries[1].differenceBullets[2], /0 VND/)
+  assert.match(entries[1].differenceBullets[2], /Costs unverified · Legs unverified/)
+
+  assert.match(entries[2].differenceBullets[0], /Unique stops: Place 5/)
+  assert.match(entries[2].differenceBullets[2], /Known 320,000 VND \(partial\) · 1\/2 legs verified/)
+})

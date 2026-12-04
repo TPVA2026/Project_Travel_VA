@@ -44,6 +44,74 @@ export function extractPaceFromRequirements(text) {
 
 export const ADDITIONAL_REQUIREMENTS_MAX = 500;
 
+export const PREFERENCE_TAG_GROUPS = [
+  {
+    id: "food",
+    title: "Food & dining",
+    tags: [
+      { id: "seafood", label: "Love seafood", sentence: "We love seafood." },
+      { id: "local-food", label: "Local specialties", sentence: "Focus on authentic local food spots." },
+      { id: "no-spicy", label: "Avoid spicy food", sentence: "Prefer mild, non-spicy food." },
+      { id: "vegetarian", label: "Vegetarian-friendly", sentence: "Include vegetarian-friendly dining options." },
+    ],
+  },
+  {
+    id: "transport",
+    title: "Getting around",
+    tags: [
+      { id: "taxi-grab", label: "Taxi / Grab", sentence: "Prefer taxis or Grab between stops." },
+      { id: "walkable", label: "Short walks", sentence: "Prefer short walks and walkable clusters." },
+      { id: "short-rides", label: "Less transit time", sentence: "Keep daily travel distances short." },
+    ],
+  },
+  {
+    id: "group",
+    title: "Group & pace",
+    tags: [
+      { id: "older-adults", label: "Older adults", sentence: "Include easy-access stops suitable for older adults." },
+      { id: "family-kids", label: "Family with kids", sentence: "Keep the schedule kid-friendly with regular breaks." },
+      { id: "slow-mornings", label: "Slow mornings", sentence: "Start days around 08:30 or later with slow mornings." },
+    ],
+  },
+];
+
+export function hasPreferenceSentence(text, sentence) {
+  const cleanSentence = String(sentence ?? "").trim();
+  if (!cleanSentence) return false;
+  return String(text ?? "").includes(cleanSentence);
+}
+
+export function togglePreferenceSentence(text, sentence) {
+  const raw = String(text ?? "");
+  const cleanSentence = String(sentence ?? "").trim();
+  if (!cleanSentence) return raw;
+
+  if (hasPreferenceSentence(raw, cleanSentence)) {
+    return raw
+      .split("\n")
+      .map((line) => line.replaceAll(cleanSentence, "").replace(/\s{2,}/g, " ").trim())
+      .filter(Boolean)
+      .join("\n")
+      .trim();
+  }
+
+  const trimmed = raw.trim();
+  const candidate = trimmed ? `${trimmed}\n${cleanSentence}` : cleanSentence;
+  if (candidate.length <= ADDITIONAL_REQUIREMENTS_MAX) return candidate;
+  return raw.length <= ADDITIONAL_REQUIREMENTS_MAX ? raw : raw.slice(0, ADDITIONAL_REQUIREMENTS_MAX);
+}
+
+export function formatTripTitleFromValues(values) {
+  const destination = String(values?.destination ?? "").trim();
+  const departure = String(values?.departureLocation ?? "").trim();
+  const dayCount = isValidTripDays(values?.durationDays)
+    ? Number(values.durationDays)
+    : inclusiveDays(values?.startDate, values?.endDate);
+  const daysPart = dayCount ? `${dayCount} ${dayCount === 1 ? "day" : "days"}` : "";
+  const placePart = destination || (departure ? `From ${departure}` : "Custom trip");
+  return [placePart, daysPart].filter(Boolean).join(" · ");
+}
+
 // Inclusive trip length the form allows. Backend schema only requires durationDays >= 1;
 // the MVP target is 1–3 days and is not yet enforced server-side.
 export const MAX_TRIP_DAYS = 3;
@@ -234,7 +302,7 @@ function filledWrong(value, bad) {
   return value !== "" && value != null && bad(Number(value));
 }
 
-export const MIN_BUDGET_VND = 2_000_000;
+export const MIN_BUDGET_VND = 1_000_000;
 
 export function valueErrors(data) {
   const errors = {};
@@ -271,7 +339,7 @@ export function valueErrors(data) {
   if (budget !== "" && (!/^\d+$/.test(budget) || !Number.isSafeInteger(Number(budget)))) {
     errors.budgetAmount = "Budget must be a whole number of VND.";
   } else if (/^\d+$/.test(budget) && Number(budget) < MIN_BUDGET_VND) {
-    errors.budgetAmount = "Enter at least 2,000,000 VND.";
+    errors.budgetAmount = "Enter at least 1,000,000 VND.";
   }
   for (const [type] of INTERESTS) {
     const priority = data.get(`${type}Priority`);
@@ -446,13 +514,13 @@ export function normalizeBudgetInput(value) {
   return text;
 }
 
-// Trip budgets ignore VND below 1,000. 3,987,654 is saved as 3,987,000.
+// Trip budgets snap to whole millions (>= 1,000,000). e.g. 3,987,654 is saved as 3,000,000.
 function thousandVnd(value) {
   const raw = normalizeBudgetInput(value);
   if (!/^\d+$/.test(raw)) return raw;
   const amount = Number(raw);
-  if (!Number.isSafeInteger(amount) || amount < 1000) return raw;
-  return String(Math.floor(amount / 1000) * 1000);
+  if (!Number.isSafeInteger(amount) || amount < MIN_BUDGET_VND) return raw;
+  return String(Math.floor(amount / 1_000_000) * 1_000_000);
 }
 
 export function formatBudgetInput(value) {

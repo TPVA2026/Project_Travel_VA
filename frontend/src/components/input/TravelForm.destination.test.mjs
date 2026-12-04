@@ -61,7 +61,7 @@ test("M1 destination: plain input, skipped destination goes straight to results,
     durationDays: 3,
     departureLocation: "Ha Noi",
     travelers: { count: 2 },
-    budget: { amount: 9000000, currency: "VND", scope: "perPerson" },
+    budget: { amount: 9000000, currency: "VND", scope: "group" },
   };
   try {
     const { default: TravelForm } = await import(pathToFileURL(output).href);
@@ -87,7 +87,6 @@ test("M1 destination: plain input, skipped destination goes straight to results,
       await click("Next");
       await click("2 travelers");
       await fill("budgetAmount", "9000000");
-      await click("Per person");
       await click("Next");
       await click("Next");
       await click("Next");

@@ -83,6 +83,10 @@ export default function PlacesQuickView({ days, placesById, resolveName, destina
     return merged
   }, [placesById, remotePlacesById])
   const stops = useMemo(() => buildStops(days, placeMap, resolveName), [days, placeMap, resolveName])
+  const photoStopsCount = useMemo(
+    () => stops.filter((stop) => Boolean(stop.image)).length,
+    [stops]
+  )
   const stopIds = useMemo(
     () => [...new Set(stops.map((stop) => stop.placeId).filter(Boolean).map(String))],
     [stops]
@@ -164,7 +168,7 @@ export default function PlacesQuickView({ days, placesById, resolveName, destina
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [next, prev])
 
-  if (total === 0) return null
+  if (total === 0 || photoStopsCount < 2) return null
 
   const activeStop = stops[active]
 

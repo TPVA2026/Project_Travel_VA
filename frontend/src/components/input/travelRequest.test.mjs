@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, REVIEW_STEP, TRIP_PACES, DEFAULT_TRIP_PACE, extractPaceFromRequirements, buildPayload, clientErrors, valueErrors, progressOf, normalizeBudgetInput, formatBudgetInput, inclusiveDays, isSoloTravelerCount, serverFieldErrors, localTodayIso, localYearMonth, addDaysIso, addYearsIso, addMonthsYm, startDateBounds, tripLimitHint, isValidTripDays, endDateFromLength, formatReturnLabel, resolveTripPeriod } from "./travelRequest.js";
+import { ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, REVIEW_STEP, TRIP_PACES, DEFAULT_TRIP_PACE, PREFERENCE_TAG_GROUPS, hasPreferenceSentence, togglePreferenceSentence, formatTripTitleFromValues, extractPaceFromRequirements, buildPayload, clientErrors, valueErrors, progressOf, normalizeBudgetInput, formatBudgetInput, inclusiveDays, isSoloTravelerCount, serverFieldErrors, localTodayIso, localYearMonth, addDaysIso, addYearsIso, addMonthsYm, startDateBounds, tripLimitHint, isValidTripDays, endDateFromLength, formatReturnLabel, resolveTripPeriod } from "./travelRequest.js";
 
 function form(entries) {
   const data = new FormData();
@@ -85,7 +85,9 @@ assert.equal(progressOf(REVIEW_STEP, 4), 100);
 assert.equal(progressOf(REVIEW_STEP, 5), 100);
 
 assert.equal(formatBudgetInput("5000000"), "5,000,000");
-assert.equal(formatBudgetInput("3987654"), "3,987,000");
+assert.equal(formatBudgetInput("3987654"), "3,000,000");
+assert.equal(formatBudgetInput("22740000"), "22,000,000");
+assert.equal(formatBudgetInput("1000000"), "1,000,000");
 assert.equal(formatBudgetInput("500"), "500");
 assert.equal(normalizeBudgetInput("5,000,000"), "5000000");
 assert.equal(normalizeBudgetInput("5.000.000"), "5000000");
@@ -96,9 +98,10 @@ assert.equal(buildPayload(form({ ...valid, budgetAmount: "5.000.000" })).budget.
 assert.equal(buildPayload(form({ ...valid, budgetAmount: "5 000 000" })).budget.amount, 5000000);
 assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "5.000.000" })), {});
 assert.equal(buildPayload(form({ ...valid, budgetAmount: "5,000,000" })).budget.amount, 5000000);
-assert.equal(buildPayload(form({ ...valid, budgetAmount: "3987654" })).budget.amount, 3987000);
-assert.equal(clientErrors(form({ ...valid, budgetAmount: "500" })).budgetAmount, "Enter at least 2,000,000 VND.");
-assert.equal(clientErrors(form({ ...valid, budgetAmount: "1999999" })).budgetAmount, "Enter at least 2,000,000 VND.");
+assert.equal(buildPayload(form({ ...valid, budgetAmount: "3987654" })).budget.amount, 3000000);
+assert.equal(clientErrors(form({ ...valid, budgetAmount: "500" })).budgetAmount, "Enter at least 1,000,000 VND.");
+assert.equal(clientErrors(form({ ...valid, budgetAmount: "999999" })).budgetAmount, "Enter at least 1,000,000 VND.");
+assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "1000000" })), {});
 assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "2000000" })), {});
 assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "5,000,000" })), {});
 assert.equal(formatBudgetInput("0"), "0");
@@ -382,4 +385,35 @@ assert.equal(isSoloTravelerCount("1.5"), false);
 
   assert.equal(count, 48);
   console.log("PASS: 48 Travel Style x Trip Pace combinations.");
+}
+
+// Preference tag groups, sentence toggling respecting 500-char limit, and trip title formatting.
+{
+  assert.deepEqual(PREFERENCE_TAG_GROUPS.map((g) => g.title), ["Food & dining", "Getting around", "Group & pace"]);
+  const tagCount = PREFERENCE_TAG_GROUPS.reduce((sum, g) => sum + g.tags.length, 0);
+  assert.ok(tagCount >= 9 && tagCount <= 12);
+
+  const seafood = PREFERENCE_TAG_GROUPS[0].tags[0].sentence;
+  const taxi = PREFERENCE_TAG_GROUPS[1].tags[0].sentence;
+  let draft = togglePreferenceSentence("Keep afternoons relaxed.", seafood);
+  assert.equal(hasPreferenceSentence(draft, seafood), true);
+  assert.ok(draft.includes("Keep afternoons relaxed."));
+
+  draft = togglePreferenceSentence(draft, taxi);
+  assert.equal(hasPreferenceSentence(draft, seafood), true);
+  assert.equal(hasPreferenceSentence(draft, taxi), true);
+
+  draft = togglePreferenceSentence(draft, seafood);
+  assert.equal(hasPreferenceSentence(draft, seafood), false);
+  assert.equal(hasPreferenceSentence(draft, taxi), true);
+  assert.ok(draft.includes("Keep afternoons relaxed."));
+
+  const nearLimit = "a".repeat(ADDITIONAL_REQUIREMENTS_MAX - 5);
+  const unchanged = togglePreferenceSentence(nearLimit, seafood);
+  assert.equal(unchanged, nearLimit);
+  assert.ok(unchanged.length <= ADDITIONAL_REQUIREMENTS_MAX);
+
+  assert.equal(formatTripTitleFromValues({ destination: "Huế", durationDays: "3" }), "Huế · 3 days");
+  assert.equal(formatTripTitleFromValues({ departureLocation: "Hồ Chí Minh", destination: "", durationDays: "2" }), "From Hồ Chí Minh · 2 days");
+  assert.equal(formatTripTitleFromValues({ departureLocation: "Hà Nội", durationDays: "1" }), "From Hà Nội · 1 day");
 }

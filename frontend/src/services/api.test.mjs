@@ -728,7 +728,7 @@ test('SelectedPlanPage shows projections and verification details for a plan', a
       /Removed from your trip/
     )
     const saveButton = dom.window.document.querySelector('.selected-summary-actions .btn-choose')
-    assert.match(saveButton?.textContent || '', /Save to your trip/)
+    assert.match(saveButton?.textContent || '', /Save to My Trips/)
     await act(async () => {
       saveButton?.click()
     })
@@ -997,7 +997,7 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
 
     // INFEASIBLE cannot be selected and is never called verified/recommended.
     const infeasibleCard = [...doc.querySelectorAll('.plan-card')].find((node) => node.textContent.includes('Not feasible'))
-    const selectButton = [...infeasibleCard.querySelectorAll('button')].find((node) => node.textContent.includes('Choose this plan'))
+    const selectButton = [...infeasibleCard.querySelectorAll('button')].find((node) => node.textContent.includes('Save to My Trips'))
     assert.equal(selectButton.disabled, true)
     assert.equal(infeasibleCard.textContent.includes('Suggested'), false)
     assert.match(infeasibleCard.textContent, /Breaks trip constraints/)

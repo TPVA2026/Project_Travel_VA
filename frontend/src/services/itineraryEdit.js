@@ -1,6 +1,9 @@
 const SIGHTSEEING_TYPES = new Set(['sightseeing', 'attraction'])
 const DINING_TYPES = new Set(['dining', 'meal'])
 
+export const NOISY_POI_RE =
+  /\?|!{2,}|\b(gate closed|entrance closed|road ends|end of the road|old hotel|hamburger hill)\b/i
+
 function categoryOfType(type) {
   if (SIGHTSEEING_TYPES.has(type)) return 'sightseeing'
   if (DINING_TYPES.has(type)) return 'dining'
@@ -13,6 +16,27 @@ export function activityCategory(activity) {
 
 export function placeCategory(place) {
   return categoryOfType(place?.type)
+}
+
+export function isNoisyPlace(place) {
+  const name = String(place?.name || '').trim()
+  if (!name) return true
+  return NOISY_POI_RE.test(name)
+}
+
+export function isCuratedPlace(place) {
+  const id = String(place?.id || '').trim()
+  return Boolean(id) && !id.toUpperCase().startsWith('OTM_')
+}
+
+export function placeRichnessScore(place) {
+  let score = 0
+  if (isCuratedPlace(place)) score += 100
+  if (Array.isArray(place?.images) && place.images.length > 0) score += 15
+  if (place?.openingHours) score += 8
+  if (place?.priceVnd != null) score += 6
+  if (place?.address) score += 3
+  return score
 }
 
 function toMinutes(value) {
@@ -79,12 +103,17 @@ export function getValidAlternatives(plan, dayNumber, activityId, catalog = []) 
 
   return (Array.isArray(catalog) ? catalog : [])
     .filter((place) => place && place.id != null)
+    .filter((place) => !isNoisyPlace(place))
     .filter((place) => String(place.id) !== currentId)
     .filter((place) => placeCategory(place) === category)
     .filter((place) => sameDestination(plan, place))
     .filter((place) => !used.has(String(place.id)))
     .filter((place) => isPlaceOpenAt(place, startTime))
-    .sort((a, b) => String(a.name || '').localeCompare(String(b.name || '')))
+    .sort((a, b) => {
+      const diff = placeRichnessScore(b) - placeRichnessScore(a)
+      if (diff !== 0) return diff
+      return String(a.name || '').localeCompare(String(b.name || ''))
+    })
 }
 
 export function applyStopChange(plan, dayNumber, activityId, alternative) {

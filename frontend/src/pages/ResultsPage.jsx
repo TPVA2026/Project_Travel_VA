@@ -15,6 +15,10 @@ import {
   PIPELINE_MAX_CANDIDATES,
 } from '../services/api.js'
 import {
+  deriveTripTitle,
+  saveCurrentTripSnapshot,
+} from '../services/planSelection.js'
+import {
   getDestinationImage,
   getDestinationLabel,
 } from '../services/destinationImages.js'
@@ -54,6 +58,24 @@ function periodLabel(period) {
   if (period.month) return period.month
   if (period.startDate && period.endDate) return `${period.startDate} → ${period.endDate}`
   return period.startDate || null
+}
+
+function extractRequestPace(request) {
+  const explicit = request?.preferences?.pace
+  if (explicit) return String(explicit)
+  const raw = String(request?.additionalRequirements || '')
+  const match = raw.match(/Trip pace:\s*(Relaxed|Balanced|Packed)/i)
+  if (match) return match[1]
+  return request?.travelPeriod ? 'Balanced' : ''
+}
+
+function extractRequestInterests(request) {
+  const items = request?.preferences?.interests
+  if (!Array.isArray(items) || items.length === 0) return []
+  return items
+    .map((item) => (typeof item === 'string' ? item : item?.type))
+    .filter(Boolean)
+    .map((label) => label.charAt(0).toUpperCase() + label.slice(1))
 }
 
 function aiErrorCopy(error) {
@@ -120,17 +142,38 @@ function aiErrorCopy(error) {
   }
 }
 
-function RequestSummary({ request }) {
+function RequestSummary({ request, onSaveDraft, draftSaved, canSaveDraft }) {
   if (!request) return null
+
+  const tripTitle = deriveTripTitle(request)
 
   if (Array.isArray(request.notes)) {
     return (
       <section className="trip-summary" aria-labelledby="trip-summary-heading">
         <div className="trip-summary-head">
-          <span className="trip-summary-label" id="trip-summary-heading">
-            <Icon name="compass" size={16} />
-            Your trip
-          </span>
+          <div className="trip-summary-title-group">
+            <span className="trip-summary-label">
+              <Icon name="compass" size={16} />
+              Trip brief
+            </span>
+            <h2 className="trip-summary-title" id="trip-summary-heading">{tripTitle}</h2>
+          </div>
+          <div className="trip-summary-actions">
+            <Link to="/" className="btn btn-sm btn-outline trip-summary-edit">
+              <Icon name="edit" size={14} />
+              Edit trip details
+            </Link>
+            {canSaveDraft && (
+              <button
+                type="button"
+                className={`btn btn-sm ${draftSaved ? 'btn-selected-active' : 'btn-outline'} trip-summary-save`}
+                onClick={onSaveDraft}
+              >
+                <Icon name={draftSaved ? 'check' : 'bookmark'} size={14} />
+                {draftSaved ? 'Saved to My Trips' : 'Save trip draft'}
+              </button>
+            )}
+          </div>
         </div>
         <div className="trip-chips" aria-label="Your trip brief">
           <span className="trip-chip">
@@ -155,7 +198,10 @@ function RequestSummary({ request }) {
   const period = periodLabel(request.travelPeriod)
   if (period) chips.push({ icon: 'calendar', label: period })
   if (request.durationDays) {
-    chips.push({ icon: 'clock', label: `${request.durationDays} days` })
+    chips.push({
+      icon: 'clock',
+      label: `${request.durationDays} ${Number(request.durationDays) === 1 ? 'day' : 'days'}`,
+    })
   }
   if (request.travelers?.count) {
     chips.push({
@@ -167,17 +213,43 @@ function RequestSummary({ request }) {
     const scope = request.budget.scope === 'perPerson' ? 'per person' : 'whole group'
     chips.push({ icon: 'wallet', label: `${money(request.budget.amount)} · ${scope}` })
   }
+  const interests = extractRequestInterests(request)
+  if (interests.length > 0) {
+    chips.push({ icon: 'sparkle', label: `Interests: ${interests.join(', ')}` })
+  }
+  const pace = extractRequestPace(request)
+  if (pace) {
+    chips.push({ icon: 'clock', label: `Pace: ${pace}` })
+  }
 
   if (chips.length === 0) return null
 
   return (
     <section className="trip-summary" aria-labelledby="trip-summary-heading">
       <div className="trip-summary-head">
-        <span className="trip-summary-label" id="trip-summary-heading">
-          <Icon name="compass" size={16} />
-          Your trip
-        </span>
-        <span className="trip-summary-note">From the details you entered</span>
+        <div className="trip-summary-title-group">
+          <span className="trip-summary-label">
+            <Icon name="compass" size={16} />
+            Your trip
+          </span>
+          <h2 className="trip-summary-title" id="trip-summary-heading">{tripTitle}</h2>
+        </div>
+        <div className="trip-summary-actions">
+          <Link to="/" className="btn btn-sm btn-outline trip-summary-edit">
+            <Icon name="edit" size={14} />
+            Edit trip details
+          </Link>
+          {canSaveDraft && (
+            <button
+              type="button"
+              className={`btn btn-sm ${draftSaved ? 'btn-selected-active' : 'btn-outline'} trip-summary-save`}
+              onClick={onSaveDraft}
+            >
+              <Icon name={draftSaved ? 'check' : 'bookmark'} size={14} />
+              {draftSaved ? 'Saved to My Trips' : 'Save trip draft'}
+            </button>
+          )}
+        </div>
       </div>
       <div className="trip-chips" aria-label="Your trip details">
         {chips.map((chip) => (
@@ -294,7 +366,9 @@ export default function ResultsPage() {
   const [celebrate, setCelebrate] = useState(false)
   const [saveError, setSaveError] = useState(null)
   const [actionNotice, setActionNotice] = useState(null)
+  const [draftSaved, setDraftSaved] = useState(false)
   const redirectTimerRef = useRef(null)
+  const lastAutoSavedRef = useRef('')
 
   useEffect(() => {
     if (!actionNotice || actionNotice.kind === 'warning') return undefined
@@ -321,6 +395,37 @@ export default function ResultsPage() {
   }, [])
 
   const aiCandidates = pipeline?.candidates || []
+
+  useEffect(() => {
+    if (!pendingRequest || !pipeline || aiCandidates.length === 0) return
+    const status = pipeline.pipelineStatus || (aiLoading ? 'GENERATING' : 'COMPLETE')
+    if (aiLoading && status !== 'COMPLETE') return
+    const sig = `${status}:${aiCandidates.map((c) => c.planId || c.plan?.planId || '').join(',')}`
+    if (lastAutoSavedRef.current === sig) return
+    lastAutoSavedRef.current = sig
+    const saved = saveCurrentTripSnapshot({
+      request: pendingRequest,
+      pipeline,
+      selectedPlan: getSelectedPlan(),
+    })
+    if (saved) setDraftSaved(true)
+  }, [pendingRequest, pipeline, aiCandidates, aiLoading])
+
+  const handleSaveDraft = useCallback(() => {
+    if (!pendingRequest) return
+    const saved = saveCurrentTripSnapshot({
+      request: pendingRequest,
+      pipeline,
+      selectedPlan: getSelectedPlan(),
+    })
+    if (saved) {
+      setDraftSaved(true)
+      setActionNotice({
+        kind: 'success',
+        message: 'Saved trip draft to My Trips in this browser.',
+      })
+    }
+  }, [pendingRequest, pipeline])
 
   useEffect(() => {
     if (aiCandidates.length === 0) return undefined
@@ -404,6 +509,11 @@ export default function ResultsPage() {
     const id = candidate.planId || candidate.plan?.planId
     if (selectedPlanId === id) {
       clearSelectedPlan()
+      saveCurrentTripSnapshot({
+        request: pendingRequest,
+        pipeline,
+        selectedPlan: null,
+      })
       setSelectedPlanId(null)
       setActionNotice(null)
       return
@@ -434,16 +544,33 @@ export default function ResultsPage() {
     }
     setSaveError(null)
     if (!user) {
-      setActionNotice({
-        kind: 'warning',
-        message: 'Sign in to save this itinerary to My Trips. Taking you to sign in…',
+      setSelectedPlan(savedPlan)
+      saveCurrentTripSnapshot({
+        request: pendingRequest,
+        pipeline,
+        selectedPlan: savedPlan,
       })
-      scheduleRedirect('/signin', { state: { from: '/results' } })
+      setDraftSaved(true)
+      setSelectedPlanId(id)
+      setCelebrate(true)
+      setActionNotice({
+        kind: 'success',
+        message: 'Saved to My Trips in this browser. Opening your itinerary…',
+      })
+      scheduleRedirect(`/selected?id=${encodeURIComponent(id)}`)
       return
     }
     try {
       const result = await selectPlan(savedPlan)
+      const persistedPlan = { ...savedPlan, savedTripId: result.trip.id }
       setSavedTripIds((current) => ({ ...current, [id]: result.trip.id }))
+      saveCurrentTripSnapshot({
+        request: pendingRequest,
+        pipeline,
+        selectedPlan: persistedPlan,
+        savedTripId: result.trip.id,
+      })
+      setDraftSaved(true)
       setSelectedPlanId(id)
       setCelebrate(true)
       setActionNotice({ kind: 'success', message: 'Saved to My Trips. Opening your itinerary…' })
@@ -499,9 +626,14 @@ export default function ResultsPage() {
 
       <TripProgress currentStep={2} />
 
-      <RequestSummary request={pendingRequest} />
+      <RequestSummary
+        request={pendingRequest}
+        onSaveDraft={handleSaveDraft}
+        draftSaved={draftSaved}
+        canSaveDraft={Boolean(pendingRequest)}
+      />
 
-      {pendingRequest && aiLoading && (
+      {pendingRequest && aiLoading && aiCandidates.length === 0 && (
         <div className="generating-panel" aria-busy="true">
           <Loading
             variant="plane"
@@ -513,13 +645,25 @@ export default function ResultsPage() {
             This usually takes 1–2 minutes. Each option is checked against your budget,
             opening hours, and travel times before it appears.
           </p>
-          {aiCandidates.length === 0 && (
-            <div className="cards plan-comparison-grid skeleton-grid" aria-hidden="true">
-              {Array.from({ length: PIPELINE_MAX_CANDIDATES }, (_, idx) => (
-                <PlanSkeletonCard key={`skeleton-${idx}`} />
-              ))}
-            </div>
-          )}
+          <div className="cards plan-comparison-grid skeleton-grid" aria-hidden="true">
+            {Array.from({ length: PIPELINE_MAX_CANDIDATES }, (_, idx) => (
+              <PlanSkeletonCard key={`skeleton-${idx}`} />
+            ))}
+          </div>
+        </div>
+      )}
+
+      {pendingRequest && aiLoading && aiCandidates.length > 0 && (
+        <div className="streaming-progress-bar" role="status" aria-live="polite" aria-busy="true">
+          <span className="streaming-progress-dot" aria-hidden="true" />
+          <span className="streaming-progress-text">
+            {streamProgress
+              ? `Checking travel times & budget — option ${streamProgress.candidateIndex} of ${streamProgress.requestedCount}…`
+              : `Generating option ${Math.min(aiCandidates.length + 1, PIPELINE_MAX_CANDIDATES)} of ${PIPELINE_MAX_CANDIDATES}…`}
+          </span>
+          <span className="streaming-progress-count">
+            {aiCandidates.length}/{PIPELINE_MAX_CANDIDATES} ready
+          </span>
         </div>
       )}
 

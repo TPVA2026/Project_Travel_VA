@@ -86,6 +86,13 @@ test("M1 date limits: start date, 1–3 day cards, computed return date, start c
     assert.equal(field("startDate").max, startMax);
     assert.equal(field("endDate").type, "hidden");
     assert.equal(doc.querySelector('#request-step-1 input[type="number"]'), null);
+    assert.equal(field("startDate").value, "", "Fresh startDate is empty");
+    assert.equal(field("durationDays").value, "", "Fresh durationDays is empty");
+    assert.equal(doc.querySelector(".request-date-chips"), null, "Quick date chips are removed");
+    assert.equal(doc.querySelector(".request-date-prefill-note"), null, "Prefill note is removed");
+    await click("Next");
+    assert.deepEqual(visible(), [1], "Empty startDate enforces required validation");
+    assert.equal(doc.getElementById("startDate-error").textContent, "This field is required.");
 
     await fill("startDate", yesterday);
     await actOn(() => dayCards()[0].click());
@@ -120,9 +127,8 @@ test("M1 date limits: start date, 1–3 day cards, computed return date, start c
     assert.equal(doc.querySelector("#request-step-1 .request-question-hint.request-span").textContent, formatReturnLabel(endCross));
     await click("Next");
     assert.deepEqual(visible(), [2]);
-    await fill("travelerCount", "2");
+    await click("2 travelers");
     await fill("budgetAmount", "2000000");
-    await click("Per person");
     await click("Next");
     await click("Next");
     await click("Next");
