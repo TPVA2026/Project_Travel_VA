@@ -4,6 +4,7 @@ import re
 from datetime import date, timedelta
 
 from app.algorithms.feasibility import check_transfer, time_to_minutes, validate_day
+from app.algorithms.user_messages import minutes_text, opening_hours_text, place_label
 from app.algorithms.validation_common import (
     add_check, known_number, places_by_id, result_from_checks,
     route_estimate, validated_inputs,
@@ -160,18 +161,53 @@ def _check_place(activity, places, checks, path, visit_date):
     if "unverified" in str(place.get("source", "")).lower():
         add_check(checks, "UNVERIFIED", "PLACE_SOURCE", path, "Nguồn dữ liệu địa điểm chưa xác minh.")
         return
+    name = place_label(place, activity["placeId"])
     if windows is None:
-        add_check(checks, "UNVERIFIED", "OPENING_HOURS", path, "Chưa biết giờ mở cửa đủ rõ để kiểm tra.")
+        add_check(checks, "UNVERIFIED", "OPENING_HOURS", path, "Chưa biết giờ mở cửa đủ rõ để kiểm tra.",
+                  user_message=f"Opening hours for {name} are not available, so we could not "
+                               "confirm it is open at that time.",
+                  fix_suggestion=f"Check {name}'s opening hours before you go.")
+    elif windows == []:
+        add_check(checks, "INFEASIBLE", "OUTSIDE_OPENING_HOURS", path, "Hoạt động không nằm trọn trong một ca mở cửa.",
+                  user_message=f"{name} is closed on {visit_date}.",
+                  fix_suggestion=f"Visit {name} on another day or choose a different place.")
     elif not any(opening <= start and end <= closing for opening, closing in windows):
-        add_check(checks, "INFEASIBLE", "OUTSIDE_OPENING_HOURS", path, "Hoạt động không nằm trọn trong một ca mở cửa.")
+        user_message, fix = opening_hours_text(name, windows, start, end)
+        add_check(checks, "INFEASIBLE", "OUTSIDE_OPENING_HOURS", path, "Hoạt động không nằm trọn trong một ca mở cửa.",
+                  user_message=user_message, fix_suggestion=fix)
 
     # Đây là metadata tối thiểu, không dùng thời lượng gợi ý làm ràng buộc cứng.
     if "minVisitMinutes" in place:
         minimum = known_number(place["minVisitMinutes"])
         if minimum is None:
-            add_check(checks, "UNVERIFIED", "VISIT_DURATION_DATA", path, "Thời lượng tối thiểu không hợp lệ.")
+            add_check(checks, "UNVERIFIED", "VISIT_DURATION_DATA", path, "Thời lượng tối thiểu không hợp lệ.",
+                      user_message=f"The minimum visit time for {name} is not available.")
         elif end - start < minimum:
-            add_check(checks, "INFEASIBLE", "VISIT_DURATION", path, "Không đủ thời lượng tối thiểu cho địa điểm.")
+            add_check(checks, "INFEASIBLE", "VISIT_DURATION", path, "Không đủ thời lượng tối thiểu cho địa điểm.",
+                      user_message=f"{name} needs at least {minutes_text(minimum)}, but this visit "
+                                   f"is {minutes_text(end - start)}.",
+                      fix_suggestion=f"Extend the visit by {minutes_text(minimum - (end - start))}.")
+
+
+def _transfer_text(places, previous, following, duration, estimated):
+    """userMessage/fixSuggestion for TRANSFER_GAP with place names and minutes."""
+    origin = place_label(places.get((previous["type"], previous["placeId"])), previous["placeId"])
+    target = place_label(places.get((following["type"], following["placeId"])), following["placeId"])
+    end, start = time_to_minutes(previous["endTime"]), time_to_minutes(following["startTime"])
+    if end is None or start is None:
+        return None, None
+    gap = start - end
+    if gap < 0:
+        return (f"{target} starts at {following['startTime']}, before {origin} ends at "
+                f"{previous['endTime']}.",
+                f"Start {target} after {previous['endTime']}.")
+    if duration is None:
+        return (f"No travel time is available from {origin} to {target}.",
+                f"Leave extra time to get from {origin} to {target}.")
+    about = "About " if estimated else ""
+    return (f"{about}{minutes_text(duration)} are needed to travel from {origin} to {target}, "
+            f"but there {'is' if gap == 1 else 'are'} only {minutes_text(gap)} between them.",
+            f"Start {target} {minutes_text(duration - gap)} later.")
 
 
 def validate_schedule(request: dict, plan: dict, dataset: dict | None = None) -> dict:
@@ -205,7 +241,10 @@ def validate_schedule(request: dict, plan: dict, dataset: dict | None = None) ->
             estimate = route_estimate(dataset, previous["placeId"], following["placeId"])
             duration = estimate["durationMin"] if estimate else None
             status = check_transfer(previous["endTime"], following["startTime"], duration)
+            user_message, fix = _transfer_text(places, previous, following, duration,
+                                               bool(estimate and estimate["estimated"]))
             add_check(checks, status, "TRANSFER_GAP", path,
                       f"Thời gian giữa {previous['activityId']} và {following['activityId']}.",
-                      estimated=bool(estimate and estimate["estimated"] and duration is not None))
+                      estimated=bool(estimate and estimate["estimated"] and duration is not None),
+                      user_message=user_message, fix_suggestion=fix)
     return result_from_checks(checks)

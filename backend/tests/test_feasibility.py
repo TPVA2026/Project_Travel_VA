@@ -172,6 +172,6 @@ def test_real_repository_dataset_is_not_invented_into_pairwise_routes(m4_case):
     # Không truyền dataset để kiểm tra cả đường đọc dataset thật mặc định.
     result = evaluate_feasibility(request, plan, supplemental_costs=supplemental)
     assert result["status"] == "UNVERIFIED"
-    # The adapter now exposes the real nested pair, but its measurements remain
-    # null until verified; recognizing the pair must not make it feasible.
-    assert any(item["code"] == "TRAVEL_DATA" for item in result["reasons"])
+    # No matrix row and no dining coordinates: the leg has no data at all, so it
+    # stays UNVERIFIED instead of being invented from distances to the centre.
+    assert any(item["code"] == "UNSUPPORTED_LEG" for item in result["reasons"])

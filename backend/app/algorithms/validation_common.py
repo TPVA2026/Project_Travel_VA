@@ -4,6 +4,7 @@ from math import asin, ceil, cos, isfinite, radians, sin, sqrt
 
 from pydantic import ValidationError
 
+from app.algorithms.user_messages import fill_user_text, place_label
 from app.schemas.candidate_plan import CandidatePlan
 from app.schemas.travel_request import TravelRequest
 
@@ -18,14 +19,21 @@ ESTIMATED_TRAVEL_NOTE = (
 )
 
 
-def add_check(checks, status, code, path, message, *, estimated=False):
+def add_check(checks, status, code, path, message, *, estimated=False,
+              user_message=None, fix_suggestion=None):
     """Thêm một kết quả có mã và vị trí để UI/M6 giải thích được lỗi.
 
+    message: mô tả kỹ thuật cho dev. user_message/fix_suggestion (M4-3): câu
+    tiếng Anh cho người dùng; thiếu thì result_from_checks điền câu mặc định.
     estimated=True đánh dấu kết luận dựa trên thời gian di chuyển ước lượng.
     """
     check = {"status": status, "code": code, "path": path, "message": message}
     if estimated:
         check["estimated"] = True
+    if user_message is not None and status != "FEASIBLE":
+        check["userMessage"] = user_message
+        if fix_suggestion is not None:
+            check["fixSuggestion"] = fix_suggestion
     checks.append(check)
 
 
@@ -35,6 +43,8 @@ def result_from_checks(checks):
     Kết quả có cờ estimated và notes khi có check dùng chặng ước lượng,
     để UI hiển thị ghi chú thay vì coi kế hoạch là chưa xác minh.
     """
+    for check in checks:
+        fill_user_text(check)
     statuses = [check["status"] for check in checks]
     if "INFEASIBLE" in statuses:
         status = "INFEASIBLE"
@@ -174,6 +184,11 @@ def estimate_leg(origin_place, destination_place):
         "estimated": True,
         "basis": "coordinates",
     }
+
+
+def place_name(dataset, place_id):
+    """Tên hiển thị (tiếng Anh nếu có) của địa điểm theo id, dùng cho userMessage."""
+    return place_label(_place_by_id(dataset, place_id), place_id)
 
 
 def _place_by_id(dataset, place_id):

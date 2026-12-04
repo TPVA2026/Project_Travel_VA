@@ -29,7 +29,23 @@ Không gọi AI, không sửa đầu vào, không ghi trạng thái ngược và
 Kết quả chứa `status`, `planId`, `checks`, `reasons`, `estimated`, `notes` và
 `components` với `cost`, `schedule`, `travel`. Mỗi check có `status`, `code`,
 `path`, `message` để UI giải thích kết quả; check dựa trên chặng ước lượng có
-thêm `estimated: true`. Đầu vào sai schema trả `UNVERIFIED`/`INVALID_INPUT`, chưa có
+thêm `estimated: true`.
+
+M4-3: `code` và `message` dành cho dev (message kỹ thuật, tiếng Việt). Mỗi check
+không đạt có thêm `userMessage` bằng tiếng Anh (khớp giao diện), nói rõ vấn đề
+kèm số cụ thể khi có, và `fixSuggestion` khi có cách sửa cụ thể. Ví dụ:
+
+- `BUDGET`: "This plan is over budget by 1.2 million VND (...)" / "Drop one hotel
+  night or choose a cheaper hotel."
+- `OUTSIDE_OPENING_HOURS`: "Khai Dinh Tomb opens at 07:00, but this visit starts
+  at 06:30." / "Move the visit to start at 07:00 or later."
+- `TRANSFER_GAP`: "About 25 minutes are needed to travel from A to B, but there
+  are only 10 minutes between them." / "Start B 15 minutes later."
+- `VISIT_DURATION`, `TRAVEL_LIMIT`, `OPENING_HOURS`, `UNSUPPORTED_LEG`: nêu số đo
+  hoặc dữ liệu đang thiếu.
+
+Mã chưa có câu riêng dùng câu mặc định trong
+`backend/app/algorithms/user_messages.py`. Đầu vào sai schema trả `UNVERIFIED`/`INVALID_INPUT`, chưa có
 `components`; tầng HTTP cần trả lỗi 422 khi gặp trường hợp này.
 
 ## Chi phí — TPVA-23
