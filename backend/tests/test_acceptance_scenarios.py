@@ -55,8 +55,8 @@ def test_never_feasible_without_evidence():
             assert resp.json()["status"] != "FEASIBLE", scenario["id"]
 
 
-def test_unverified_seed_route_with_numeric_values_is_rejected(monkeypatch):
-    """Provisional seed measurements cannot pass the grounding boundary."""
+def test_estimated_route_values_must_match_the_dataset_estimate(monkeypatch):
+    """The model may copy an estimated leg or leave it null, but not invent values."""
     scenario = next(
         item for item in load_scenarios()
         if item["id"] == "S03_valid_3day_evaluate"
@@ -64,14 +64,17 @@ def test_unverified_seed_route_with_numeric_values_is_rejected(monkeypatch):
     body = deepcopy(scenario["body"])
     leg = body["plan"]["days"][0]["travelLegs"][0]
     assert leg["durationMin"] is None and leg["distanceKm"] is None
-    leg.update(durationMin=7, distanceKm=2.1)
 
+    leg.update(durationMin=7, distanceKm=2.1)  # Same as the dataset estimate.
+    assert client.post("/itineraries/evaluate", json=body).status_code == 200
+
+    leg.update(durationMin=3)
     response = client.post("/itineraries/evaluate", json=body)
 
     assert response.status_code == 422
     result = response.json()
     assert result["error"] == "INVALID_PLAN"
     assert any(
-        "ATTR_H_03->ATTR_H_05 durationMin must be None per dataset, got 7"
+        "ATTR_H_03->ATTR_H_05 durationMin must be 7 per dataset, got 3"
         in detail for detail in result["details"]
     )

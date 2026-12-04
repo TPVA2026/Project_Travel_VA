@@ -119,12 +119,15 @@ def test_destination_input_selects_places_from_the_correct_folder(selection, des
         assert len(context["attractions"]) == len(context["dining"]) == 10
 
 
-def test_planning_context_does_not_leak_legacy_route_estimates():
+def test_planning_context_uses_matrix_estimates_not_legacy_place_distances():
     dataset = load_dataset()
     source = next(p for p in dataset["attractions"] if p["id"] == "ATTR_H_03")
     assert source["distancesToAttractions"]
     context = build_context({"preferences": {"destination": "H"}}, dataset)
     for place in context["attractions"] + context["dining"]:
         assert not {"distancesToAttractions", "distancesToRestaurants", "distanceFromCenter", "distanceKm"} & place.keys()
-    assert all(leg["durationMin"] is None and leg["distanceKm"] is None for leg in context["travelMatrix"])
+    # Estimated matrix legs keep their numbers so the model leaves enough travel time.
+    assert context["travelMatrix"]
+    assert all(leg["verificationStatus"] == "estimated" and leg["durationMin"] is not None
+               for leg in context["travelMatrix"])
     assert source["distancesToAttractions"]  # Source evidence remains intact.

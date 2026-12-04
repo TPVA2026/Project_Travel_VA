@@ -6,7 +6,7 @@ from datetime import date, timedelta
 from app.algorithms.feasibility import check_transfer, time_to_minutes, validate_day
 from app.algorithms.validation_common import (
     add_check, known_number, places_by_id, result_from_checks,
-    route_reference, validated_inputs,
+    route_estimate, validated_inputs,
 )
 
 
@@ -178,6 +178,7 @@ def validate_schedule(request: dict, plan: dict, dataset: dict | None = None) ->
     """Kiểm tra lịch của CandidatePlan và trả status, checks, reasons.
 
     Đầu vào theo schema chung; không tin thời gian di chuyển do AI tự đề xuất.
+    Thời gian di chuyển lấy từ dataset; chặng ước lượng được dùng và đánh dấu.
     Bộ kiểm tra không sửa request, plan hoặc dataset của bên gọi.
     """
     checks = []
@@ -201,9 +202,10 @@ def validate_schedule(request: dict, plan: dict, dataset: dict | None = None) ->
             _check_place(activity, places, checks, f"{path}.activities.{position}", day["date"])
         for previous, following in zip(activities, activities[1:]):
             # zip ghép từng cặp liền nhau; không tự tìm đường đi vòng qua điểm khác.
-            reference = route_reference(dataset, previous["placeId"], following["placeId"])
-            duration = known_number(reference.get("durationMin")) if reference else None
+            estimate = route_estimate(dataset, previous["placeId"], following["placeId"])
+            duration = estimate["durationMin"] if estimate else None
             status = check_transfer(previous["endTime"], following["startTime"], duration)
             add_check(checks, status, "TRANSFER_GAP", path,
-                      f"Thời gian giữa {previous['activityId']} và {following['activityId']}.")
+                      f"Thời gian giữa {previous['activityId']} và {following['activityId']}.",
+                      estimated=bool(estimate and estimate["estimated"] and duration is not None))
     return result_from_checks(checks)

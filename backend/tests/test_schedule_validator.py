@@ -105,3 +105,19 @@ def test_invalid_schema_returns_reason(m4_case):
     result = validate_schedule(request, plan, dataset)
     assert result["status"] == "UNVERIFIED"
     assert result["reasons"][0]["code"] == "INVALID_INPUT"
+
+
+def test_transfer_gap_uses_estimated_leg(m4_case):
+    """M4-1: an estimated leg decides the gap check and is flagged estimated."""
+    request, plan, dataset, _ = m4_case
+    dataset["travel_matrix"][0].update(verificationStatus="estimated", source="ESTIMATED: model")
+    activities = plan["days"][0]["activities"]
+
+    ok = validate_schedule(request, plan, dataset)
+    gap = next(c for c in ok["checks"] if c["code"] == "TRANSFER_GAP")
+    assert (ok["status"], gap["status"], gap["estimated"]) == ("FEASIBLE", "FEASIBLE", True)
+
+    activities[1].update(startTime="09:10", endTime="10:10")  # 10 min gap, 20 min leg.
+    short = validate_schedule(request, plan, dataset)
+    gap = next(c for c in short["reasons"] if c["code"] == "TRANSFER_GAP")
+    assert (short["status"], gap["estimated"]) == ("INFEASIBLE", True)

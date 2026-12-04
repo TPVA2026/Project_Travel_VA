@@ -8,13 +8,28 @@ from app.schemas.candidate_plan import CandidatePlan
 from app.schemas.travel_request import TravelRequest
 
 
-def add_check(checks, status, code, path, message):
-    """Thêm một kết quả có mã và vị trí để UI/M6 giải thích được lỗi."""
-    checks.append({"status": status, "code": code, "path": path, "message": message})
+ESTIMATED_TRAVEL_NOTE = (
+    "Travel times are estimates, not measured routes. Allow extra time between stops."
+)
+
+
+def add_check(checks, status, code, path, message, *, estimated=False):
+    """Thêm một kết quả có mã và vị trí để UI/M6 giải thích được lỗi.
+
+    estimated=True đánh dấu kết luận dựa trên thời gian di chuyển ước lượng.
+    """
+    check = {"status": status, "code": code, "path": path, "message": message}
+    if estimated:
+        check["estimated"] = True
+    checks.append(check)
 
 
 def result_from_checks(checks):
-    """Tổng hợp: có lỗi xác nhận > có dữ liệu chưa rõ > tất cả đạt."""
+    """Tổng hợp: có lỗi xác nhận > có dữ liệu chưa rõ > tất cả đạt.
+
+    Kết quả có cờ estimated và notes khi có check dùng chặng ước lượng,
+    để UI hiển thị ghi chú thay vì coi kế hoạch là chưa xác minh.
+    """
     statuses = [check["status"] for check in checks]
     if "INFEASIBLE" in statuses:
         status = "INFEASIBLE"
@@ -22,10 +37,13 @@ def result_from_checks(checks):
         status = "UNVERIFIED"
     else:
         status = "FEASIBLE"
+    estimated = any(check.get("estimated") for check in checks)
     return {
         "status": status,
         "checks": checks,
         "reasons": [check for check in checks if check["status"] != "FEASIBLE"],
+        "estimated": estimated,
+        "notes": [{"code": "ESTIMATED_TRAVEL", "message": ESTIMATED_TRAVEL_NOTE}] if estimated else [],
     }
 
 
@@ -61,21 +79,94 @@ def places_by_id(dataset):
     return places
 
 
+_PROFILES = {
+    "car": "driving", "driving": "driving",
+    "walk": "walking", "walking": "walking",
+    "bicycle": "cycling", "cycling": "cycling",
+}
+# Dấu hiệu dữ liệu không đủ tin để dùng, kể cả như ước lượng.
+_REJECTED_MARKERS = ("unverified", "provisional", "review", "unknown", "no_data")
+
+
+def _unique_row(dataset, origin, destination):
+    """Trả dòng duy nhất của cặp có hướng; bảng lồng hoặc trùng cặp -> None."""
+    rows = dataset.get("travelMatrix", dataset.get("travel_matrix", []))
+    if not isinstance(rows, list):
+        return None
+    matches = [row for row in rows if isinstance(row, dict)
+               and row.get("from") == origin and row.get("to") == destination]
+    return matches[0] if len(matches) == 1 else None
+
+
+def _profile_matches(reference, transport_mode):
+    """Chặng không ghi profile dùng được cho mọi phương tiện."""
+    profile = reference.get("profile")
+    if profile is None:
+        return True
+    if not isinstance(profile, str) or profile.casefold() not in set(_PROFILES.values()):
+        return False
+    requested = (
+        _PROFILES.get(transport_mode.strip().casefold())
+        if isinstance(transport_mode, str) else None
+    )
+    return requested is None or profile.casefold() == requested
+
+
+def _estimated_row(reference, transport_mode):
+    """Dòng chỉ được đánh dấu 'estimated', không mang dấu chưa xác minh khác."""
+    markers = [
+        str(reference.get(key, "")).casefold()
+        for key in ("source", "verificationStatus", "evidenceStatus", "status")
+    ]
+    if any(marker in text for text in markers for marker in _REJECTED_MARKERS):
+        return False
+    if not any("estimated" in text for text in markers):
+        return False
+    if ("originReviewed" in reference or "destinationReviewed" in reference) and (
+        reference.get("originReviewed") is not True
+        or reference.get("destinationReviewed") is not True
+    ):
+        return False
+    return _profile_matches(reference, transport_mode)
+
+
+def route_estimate(dataset, origin, destination, transport_mode=None):
+    """Số đo chặng để kiểm tra lịch: đã xác minh trước, sau đó là ước lượng.
+
+    Trả {durationMin, distanceKm, estimated, basis} hoặc None khi hoàn toàn
+    không có số liệu. basis: 'verified' hoặc 'matrixEstimate'. Số đo vẫn có
+    thể None khi dòng thiếu trường đó; bên gọi quyết định cách xử lý.
+    """
+    reference = route_reference(dataset, origin, destination, transport_mode)
+    if reference is not None:
+        return {
+            "durationMin": known_number(reference.get("durationMin")),
+            "distanceKm": known_number(reference.get("distanceKm")),
+            "estimated": False,
+            "basis": "verified",
+        }
+    row = _unique_row(dataset, origin, destination)
+    if row is not None and _estimated_row(row, transport_mode):
+        return {
+            "durationMin": known_number(row.get("durationMin")),
+            "distanceKm": known_number(row.get("distanceKm")),
+            "estimated": True,
+            "basis": "matrixEstimate",
+        }
+    return None
+
+
 def route_reference(dataset, origin, destination, transport_mode=None):
     """Lấy chặng có hướng from/to; không suy ngược hoặc cộng khoảng cách từ tâm.
 
     Chỉ dùng bảng chuẩn dạng list. Bảng lồng 'destinations' hiện tại trong repo
     chưa có chặng giữa các cặp id, vì vậy hàm trả None cho dạng bảng đó.
     Nhiều dòng trùng cặp cũng chưa đủ rõ để chọn một dòng làm sự thật.
+    Chỉ trả chặng đã xác minh; chặng ước lượng dùng route_estimate().
     """
-    rows = dataset.get("travelMatrix", dataset.get("travel_matrix", []))
-    if not isinstance(rows, list):
+    reference = _unique_row(dataset, origin, destination)
+    if reference is None:
         return None
-    matches = [row for row in rows if isinstance(row, dict)
-               and row.get("from") == origin and row.get("to") == destination]
-    if len(matches) != 1:
-        return None
-    reference = matches[0]
     source = str(reference.get("source", "")).casefold()
     if any(marker in source for marker in ("unverified", "provisional", "estimated")):
         return None
@@ -96,20 +187,6 @@ def route_reference(dataset, origin, destination, transport_mode=None):
     ):
         return None
 
-    profile = reference.get("profile")
-    profiles = {
-        "car": "driving", "driving": "driving",
-        "walk": "walking", "walking": "walking",
-        "bicycle": "cycling", "cycling": "cycling",
-    }
-    requested_profile = (
-        profiles.get(transport_mode.strip().casefold())
-        if isinstance(transport_mode, str) else None
-    )
-    if profile is not None:
-        if not isinstance(profile, str) or profile.casefold() not in set(profiles.values()):
-            return None
-        if requested_profile is not None and profile.casefold() != requested_profile:
-            return None
-
+    if not _profile_matches(reference, transport_mode):
+        return None
     return reference

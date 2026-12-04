@@ -4,11 +4,12 @@ from collections import Counter
 from math import isfinite
 
 from app.algorithms.validation_common import (
-    add_check, known_number, result_from_checks, route_reference, validated_inputs,
+    add_check, known_number, result_from_checks, route_estimate, route_reference,
+    validated_inputs,
 )
 
 
-def _check_limits(values, limits, checks, path):
+def _check_limits(values, limits, checks, path, estimated=False):
     """So sánh từng số đo với giới hạn; thiếu số đo không được coi là 0."""
     for field, limit_field in (("durationMin", "maxTravelTimeMinutes"),
                                ("distanceKm", "maxDistanceKm")):
@@ -19,7 +20,8 @@ def _check_limits(values, limits, checks, path):
         if value is None:
             add_check(checks, "UNVERIFIED", "LIMIT_DATA", path, f"Chưa đủ {field} để kiểm tra {limit_field}.")
         elif value > maximum:
-            add_check(checks, "INFEASIBLE", "TRAVEL_LIMIT", path, f"{field}={value} vượt giới hạn {maximum}.")
+            add_check(checks, "INFEASIBLE", "TRAVEL_LIMIT", path, f"{field}={value} vượt giới hạn {maximum}.",
+                      estimated=estimated)
 
 
 def _sum_measurements(references, field):
@@ -43,7 +45,8 @@ def validate_travel(request: dict, plan: dict, dataset: dict | None = None) -> d
     betweenActivities: từng chặng giữa hai hoạt động.
     daily: tổng các chặng giữa hoạt động trong mỗi ngày của CandidatePlan.
     fromDeparture: chặng từ departureLocation tới destinationId trong bảng chuẩn.
-    Không có chặng phù hợp -> UNVERIFIED; không suy ra chặng ngược chiều.
+    Chặng ước lượng được dùng để kiểm tra và được đánh dấu estimated.
+    Hoàn toàn không có số liệu -> UNVERIFIED; không suy ra chặng ngược chiều.
     """
     checks = []
     inputs = validated_inputs(request, plan, checks)
@@ -71,16 +74,20 @@ def validate_travel(request: dict, plan: dict, dataset: dict | None = None) -> d
 
         references = []
         for origin, destination in expected:
-            reference = route_reference(dataset, origin, destination, transport_mode)
-            references.append(reference)
-            if reference is None:
-                add_check(checks, "UNVERIFIED", "UNSUPPORTED_LEG", path, f"Chưa có chặng đã xác minh {origin} -> {destination}.")
+            estimate = route_estimate(dataset, origin, destination, transport_mode)
+            references.append(estimate)
+            if estimate is None:
+                add_check(checks, "UNVERIFIED", "UNSUPPORTED_LEG", path, f"Chưa có số liệu chặng {origin} -> {destination}.")
             for field in ("durationMin", "distanceKm"):
-                value = known_number(reference.get(field)) if reference else None
+                value = estimate.get(field) if estimate else None
                 if value is None:
                     add_check(checks, "UNVERIFIED", "TRAVEL_DATA", path, f"Thiếu {field} cho {origin} -> {destination}.")
+            if estimate is not None and estimate["estimated"]:
+                add_check(checks, "FEASIBLE", "ESTIMATED_LEG", path,
+                          f"Chặng {origin} -> {destination} dùng số liệu ước lượng.", estimated=True)
             if limits.get("appliesTo") == "betweenActivities":
-                _check_limits(reference or {}, limits, checks, path)
+                _check_limits(estimate or {}, limits, checks, path,
+                              estimated=bool(estimate and estimate["estimated"]))
 
         for position, leg in enumerate(day["travelLegs"]):
             reference = route_reference(
@@ -93,7 +100,8 @@ def validate_travel(request: dict, plan: dict, dataset: dict | None = None) -> d
                 if expected_value is not None and leg[field] is not None and leg[field] != expected_value:
                     add_check(checks, "INFEASIBLE", "TRAVEL_MISMATCH", f"{path}.{position}.{field}", "Số liệu kế hoạch không khớp dataset.")
 
-        day_totals = {"dayNumber": day["dayNumber"]}
+        day_estimated = any(item and item["estimated"] for item in references)
+        day_totals = {"dayNumber": day["dayNumber"], "estimated": day_estimated}
         for field, limit_field in (("durationMin", "maxTravelTimeMinutes"),
                                    ("distanceKm", "maxDistanceKm")):
             subtotal, complete = _sum_measurements(references, field)
@@ -102,7 +110,8 @@ def validate_travel(request: dict, plan: dict, dataset: dict | None = None) -> d
             if limits.get("appliesTo") == "daily" and limits.get(limit_field) is not None:
                 # Tổng đã biết vượt mức đủ để kết luận, dù chặng khác chưa biết.
                 if subtotal is not None and subtotal > limits[limit_field]:
-                    _check_limits({field: subtotal}, {limit_field: limits[limit_field]}, checks, path)
+                    _check_limits({field: subtotal}, {limit_field: limits[limit_field]}, checks, path,
+                                  estimated=day_estimated)
                 elif not complete:
                     add_check(checks, "UNVERIFIED", "DAILY_LIMIT_DATA", path, f"Chưa đủ {field} của cả ngày.")
         totals.append(day_totals)
@@ -110,10 +119,11 @@ def validate_travel(request: dict, plan: dict, dataset: dict | None = None) -> d
     if limits.get("appliesTo") == "fromDeparture":
         origin = request["departureLocation"]
         destination = plan["destinationId"]
-        reference = route_reference(dataset, origin, destination, transport_mode)
-        values = {field: known_number(reference.get(field)) if reference else None
+        estimate = route_estimate(dataset, origin, destination, transport_mode)
+        values = {field: estimate.get(field) if estimate else None
                   for field in ("durationMin", "distanceKm")}
-        _check_limits(values, limits, checks, "departureLocation")
+        _check_limits(values, limits, checks, "departureLocation",
+                      estimated=bool(estimate and estimate["estimated"]))
 
     result = result_from_checks(checks)
     result["dailyTotals"] = totals

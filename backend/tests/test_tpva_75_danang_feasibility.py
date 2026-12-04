@@ -46,14 +46,15 @@ def test_danang_feasibility_scenarios_replay_actual_api(scenario):
     assert not any(reason["status"] in forbidden for reason in reasons)
 
 
-def test_danang_fixture_records_the_current_data_gaps():
+def test_danang_fixture_matches_the_scoped_dataset():
     fixture = load_fixture()
     dataset = load_dataset(request=fixture["request"])
 
     assert [item["id"] for item in dataset["destinations"]] == ["VN_48"]
-    assert len(dataset["attractions"]) == 613
-    assert dataset["dining"] == []
-    assert dataset["hotels"] == []
+    for key in ("attractions", "dining", "hotels"):
+        assert dataset[key], f"Da Nang has no {key}"
+        assert all(item["destinationId"] == "VN_48" for item in dataset[key])
+    # No reference fares to Da Nang have been collected yet.
     assert dataset["transport"] == []
 
     focused = {
@@ -63,9 +64,8 @@ def test_danang_fixture_records_the_current_data_gaps():
     }
     assert set(focused) == set(fixture["focusedPlaceIds"])
     for place in focused.values():
-        assert place["priceVnd"] is None
-        assert place["openingHours"] is None
-        assert place["durationMin"] is None
+        # Visit lengths are estimates, so they must stay labelled as such.
+        assert place["durationMin"] is None or place.get("durationStatus") == "ESTIMATED"
 
     directed_pairs = {
         (row.get("from"), row.get("to")) for row in dataset["travel_matrix"]
@@ -73,4 +73,4 @@ def test_danang_fixture_records_the_current_data_gaps():
     assert (
         "OTM_VN_48_N4944327526",
         "OTM_VN_48_W302872188",
-    ) not in directed_pairs
+    ) in directed_pairs
