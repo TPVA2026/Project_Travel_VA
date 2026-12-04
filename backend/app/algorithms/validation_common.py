@@ -1,12 +1,17 @@
 """Hàm dùng chung cho các bộ kiểm tra M4, không gọi AI hay sửa dữ liệu."""
 
-from math import isfinite
+from math import asin, ceil, cos, isfinite, radians, sin, sqrt
 
 from pydantic import ValidationError
 
 from app.schemas.candidate_plan import CandidatePlan
 from app.schemas.travel_request import TravelRequest
 
+
+# M4-2: ước lượng khi matrix thiếu cặp điểm, không gọi routing bên ngoài.
+EARTH_RADIUS_KM = 6371.0
+DETOUR_FACTOR = 1.3  # Bù đường vòng so với đường chim bay.
+ASSUMED_SPEED_KMH = 20  # Xe máy trong phố, cùng giả định với travel_matrix.json.
 
 ESTIMATED_TRAVEL_NOTE = (
     "Travel times are estimates, not measured routes. Allow extra time between stops."
@@ -130,12 +135,65 @@ def _estimated_row(reference, transport_mode):
     return _profile_matches(reference, transport_mode)
 
 
-def route_estimate(dataset, origin, destination, transport_mode=None):
+def _coordinates(place):
+    """(lat, lon) hợp lệ của địa điểm, hoặc None khi thiếu/sai."""
+    if not isinstance(place, dict):
+        return None
+    lat, lon = known_signed(place.get("latitude")), known_signed(place.get("longitude"))
+    if lat is None or lon is None or not (-90 <= lat <= 90 and -180 <= lon <= 180):
+        return None
+    return lat, lon
+
+
+def known_signed(value):
+    """Số hữu hạn (cho phép âm, như toạ độ); bool/chuỗi -> None."""
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    if isinstance(value, float) and not isfinite(value):
+        return None
+    return value
+
+
+def estimate_leg(origin_place, destination_place):
+    """M4-2: ước lượng chặng từ toạ độ khi dataset không có cặp điểm.
+
+    distanceKm = haversine x DETOUR_FACTOR, làm tròn 0,1 km.
+    durationMin = ceil(distanceKm / ASSUMED_SPEED_KMH x 60).
+    Thiếu toạ độ ở một trong hai điểm -> None (không đoán).
+    """
+    start, end = _coordinates(origin_place), _coordinates(destination_place)
+    if start is None or end is None:
+        return None
+    lat1, lon1, lat2, lon2 = map(radians, (*start, *end))
+    a = sin((lat2 - lat1) / 2) ** 2 + cos(lat1) * cos(lat2) * sin((lon2 - lon1) / 2) ** 2
+    straight_km = 2 * EARTH_RADIUS_KM * asin(min(1.0, sqrt(a)))
+    distance = round(straight_km * DETOUR_FACTOR, 1)
+    return {
+        "durationMin": ceil(distance / ASSUMED_SPEED_KMH * 60),
+        "distanceKm": distance,
+        "estimated": True,
+        "basis": "coordinates",
+    }
+
+
+def _place_by_id(dataset, place_id):
+    """Tìm địa điểm theo id trong attractions, dining và hotels; trùng id -> None."""
+    found = [
+        place for key in ("attractions", "dining", "hotels")
+        for place in dataset.get(key, []) or []
+        if isinstance(place, dict) and place.get("id") == place_id
+    ]
+    return found[0] if len(found) == 1 else None
+
+
+def route_estimate(dataset, origin, destination, transport_mode=None, *,
+                   use_coordinates=True):
     """Số đo chặng để kiểm tra lịch: đã xác minh trước, sau đó là ước lượng.
 
     Trả {durationMin, distanceKm, estimated, basis} hoặc None khi hoàn toàn
-    không có số liệu. basis: 'verified' hoặc 'matrixEstimate'. Số đo vẫn có
-    thể None khi dòng thiếu trường đó; bên gọi quyết định cách xử lý.
+    không có số liệu. basis: 'verified', 'matrixEstimate' hoặc 'coordinates'
+    (M4-2, chỉ khi use_coordinates=True). Số đo vẫn có thể None khi dòng thiếu
+    trường đó; bên gọi quyết định cách xử lý.
     """
     reference = route_reference(dataset, origin, destination, transport_mode)
     if reference is not None:
@@ -153,6 +211,9 @@ def route_estimate(dataset, origin, destination, transport_mode=None):
             "estimated": True,
             "basis": "matrixEstimate",
         }
+    if use_coordinates and row is None:
+        # Chỉ ước lượng khi matrix không có cặp; dòng bị loại vì nghi vấn thì không thay.
+        return estimate_leg(_place_by_id(dataset, origin), _place_by_id(dataset, destination))
     return None
 
 

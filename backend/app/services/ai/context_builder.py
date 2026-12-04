@@ -279,7 +279,8 @@ def build_context(request: dict, dataset: dict, *, limit_places: bool = True) ->
             continue  # only legs between retrieved places; never invent or repeat one
         pairs.add(pair)
         # Verified and estimated legs keep their numbers so the model plans enough gap.
-        if route_estimate(dataset, leg.from_, leg.to, transport_mode) is None:
+        if route_estimate(dataset, leg.from_, leg.to, transport_mode,
+                          use_coordinates=False) is None:
             leg = leg.model_copy(update={"durationMin": None, "distanceKm": None})
         legs.append(leg)
 

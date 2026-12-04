@@ -54,7 +54,7 @@ def check_grounding(plan: dict, dataset: dict, *, check_hours: bool = True) -> l
     matrix = {}
     for leg in dataset.get("travelMatrix", dataset.get("travel_matrix", [])):
         pair = (leg.get("from"), leg.get("to"))
-        reference = route_estimate(dataset, *pair)
+        reference = route_estimate(dataset, *pair, use_coordinates=False)
         matrix[pair] = reference or {
             "durationMin": None, "distanceKm": None,
         }

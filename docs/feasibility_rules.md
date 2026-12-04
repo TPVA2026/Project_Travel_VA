@@ -88,8 +88,16 @@ cũ loại mọi chặng ước lượng nên hầu hết kế hoạch thành `U
 vi phạm. Quy tắc mới:
 
 - Thứ tự lấy số đo (`route_estimate`): chặng đã xác minh, rồi dòng chỉ mang dấu
-  `estimated`. Dòng có dấu `unverified`, `provisional`, `review`, `unknown` hoặc
-  `no_data`, hoặc cặp có nhiều dòng, không được dùng.
+  `estimated`, rồi ước lượng từ toạ độ (M4-2). Dòng có dấu `unverified`,
+  `provisional`, `review`, `unknown` hoặc `no_data`, hoặc cặp có nhiều dòng, không
+  được dùng và cũng không bị thay bằng ước lượng từ toạ độ.
+- M4-2, `estimate_leg`: khi matrix không có cặp điểm, khoảng cách = đường chim
+  bay (haversine) x 1,3 (bù đường vòng), làm tròn 0,1 km; thời gian =
+  `ceil(km / 20 km/h x 60)`, cùng giả định xe máy với `travel_matrix.json`. Cần
+  `latitude`/`longitude` của cả hai điểm (attractions, dining hoặc hotels); thiếu
+  toạ độ -> không ước lượng. Nhà hàng và khách sạn còn thiếu toạ độ ở nhiều tỉnh
+  (chờ M2-1), nên các chặng đó vẫn có thể `UNVERIFIED`. Ước lượng từ toạ độ không
+  gửi cho AI và không dùng ở bước grounding.
 - Số ước lượng được dùng cho khoảng trống giữa hoạt động (`TRANSFER_GAP`), giới
   hạn di chuyển (`TRAVEL_LIMIT`) và tổng theo ngày. Check dựa trên số ước lượng
   có `estimated: true`; vượt giới hạn hoặc thiếu thời gian vẫn là `INFEASIBLE`.
