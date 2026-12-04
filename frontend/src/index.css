@@ -8654,6 +8654,17 @@ body.intro-flying .plan-panel {
   color: var(--rv-amber);
 }
 
+.card-cost-row--range {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.card-cost-secondary {
+  color: var(--rv-muted);
+  font-size: 0.8rem;
+}
+
 .hidden-plans-note {
   margin-top: 10px;
   padding: 10px 12px;

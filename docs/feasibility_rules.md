@@ -57,6 +57,30 @@ văn bản, đoán mức vé trẻ em hoặc tự nhân số đêm cho một gi�
 Transport/accommodation lấy từ `supplemental_costs` đã xác nhận cho cả chuyến.
 Chi tiết hợp đồng ở `backend/app/algorithms/README.md`.
 
+### Khoảng chi phí — M4-7
+
+Một con số tổng gộp hai trường hợp khác nhau: `0` là **miễn phí**, `null` là
+**chưa biết giá**. `components.cost.costRange` (`app/algorithms/cost_range.py`)
+tách hai trường hợp này:
+
+```json
+{"min": 3180952, "max": null, "currency": "VND", "complete": false,
+ "free": ["d1b"], "unknown": ["transport"],
+ "items": [{"name": "d1b", "category": "activities", "min": 0, "max": 0, "priceStatus": "FREE"}]}
+```
+
+- Mỗi khoản lấy bằng chứng mạnh nhất: `KNOWN` (giá đã xác minh), `FREE` (giá
+  dataset là 0, kể cả khi số 0 chưa xác minh, ví dụ Chợ Đông Ba `priceVnd: 0`),
+  `RANGE` (`priceRangeVnd`, đã nhân số người nếu theo người), `ESTIMATED` (số từ
+  `projection` hoặc giá chưa xác minh), `UNKNOWN` (`min`/`max` là `null`).
+- `min` cộng mọi cận dưới đã biết (khoản chưa biết tính tối thiểu 0). `max` là
+  `null` ngay khi có một khoản không có cận trên: UI ghi "From X VND", không tự
+  đặt trần.
+- Kết luận ngân sách (`status`, `total_cost`, `missing_costs`) không đổi và vẫn
+  chỉ dùng giá đã xác minh; khoảng chi phí chỉ để hiển thị và so sánh.
+- UI: khoảng là con số chính trên thẻ kế hoạch; tổng đã xác minh hoặc tổng đã
+  biết là dòng phụ.
+
 ## Ngày và giờ — TPVA-24
 
 - Số ngày bằng `durationDays`; `dayNumber` bắt đầu từ 1 và liên tiếp.

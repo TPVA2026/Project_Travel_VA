@@ -822,8 +822,23 @@ export function getCandidateCost(candidate) {
     complete: cost.total_cost != null,
     budget: cost.budget ?? null,
     remaining: cost.remaining_budget ?? null,
+    range: cost.costRange && typeof cost.costRange === 'object' ? cost.costRange : null,
     ...(cost.projection ? { projection: cost.projection } : {}),
   }
+}
+
+/**
+ * M4-7: text for a {min, max} cost range. An open max (some price unknown)
+ * reads "From X VND"; a closed range "X – Y VND". Returns null without a min.
+ */
+export function formatCostRange(range) {
+  const min = typeof range?.min === 'number' && Number.isFinite(range.min) ? range.min : null
+  if (min == null) return null
+  const max = typeof range.max === 'number' && Number.isFinite(range.max) ? range.max : null
+  const amount = (value) => Math.round(value).toLocaleString('en-US')
+  if (max == null) return `From ${amount(min)} VND`
+  if (max === min) return `${amount(min)} VND`
+  return `${amount(min)} – ${amount(max)} VND`
 }
 
 /**

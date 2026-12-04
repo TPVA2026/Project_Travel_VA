@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   candidateStatusLabel,
+  formatCostRange,
   getCandidateCost,
   getCandidateRanking,
   getCandidateWarnings,
@@ -131,7 +132,29 @@ function RankingLine({ ranking }) {
   return null
 }
 
+function CostRangeLine({ cost }) {
+  const range = cost.range
+  const free = range.free?.length || 0
+  const unknown = range.unknown?.length || 0
+  const notes = [
+    free > 0 && countLabel(free, 'free item'),
+    unknown > 0 && countLabel(unknown, 'unknown price'),
+  ].filter(Boolean)
+  return (
+    <div className="card-cost-row card-cost-row--range">
+      <span className="cost-label">Estimated cost</span>
+      <strong className="card-cost">{formatCostRange(range)}</strong>
+      {notes.length > 0 && <span className="card-cost-excludes">{notes.join(' · ')}</span>}
+      <small className="card-cost-secondary">
+        {cost.complete ? 'Verified total' : 'Known costs so far'}: {money(cost.knownTotal)}
+      </small>
+    </div>
+  )
+}
+
 function CostLine({ cost }) {
+  // M4-7: the range is the main figure; the verified total is a secondary line.
+  if (formatCostRange(cost.range)) return <CostRangeLine cost={cost} />
   const excluded = !cost.complete ? formatMissingCostList(cost.missing || []) : []
   if (cost.complete) {
     return (
