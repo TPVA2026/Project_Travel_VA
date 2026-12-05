@@ -71,16 +71,16 @@ def test_hue_day2_repair_and_reevaluate(monkeypatch):
         for item in final["checks"]
     )
 
+    # Day-2 legs are checked with the dataset's estimated travel times (M4-1).
+    assert final["estimated"] is True
     assert any(
-        item["code"] == "UNSUPPORTED_LEG"
+        item["code"] == "ESTIMATED_LEG"
         and item["path"] == "days.1.travelLegs"
-        and item["status"] == "UNVERIFIED"
+        and item.get("estimated") is True
         for item in final["checks"]
     )
-
-    assert any(
-        item["code"] == "TRAVEL_DATA"
+    assert not any(
+        item["code"] in {"UNSUPPORTED_LEG", "TRAVEL_DATA"}
         and item["path"] == "days.1.travelLegs"
-        and item["status"] == "UNVERIFIED"
         for item in final["checks"]
     )

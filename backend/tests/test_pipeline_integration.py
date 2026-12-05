@@ -300,3 +300,46 @@ def test_ranking_rejects_client_declared_status_and_score(pipeline):
     assert response.json()["detail"]
     text.assert_not_called()
     evaluator.assert_not_called()
+
+
+def test_pipeline_hides_infeasible_candidate_and_picks_a_shown_primary(pipeline, monkeypatch):
+    """M4-5: an INFEASIBLE candidate is HIDDEN and never becomes the primary plan."""
+    request, plan, _, _, _, _ = pipeline
+    plans = []
+    for index in range(2):
+        candidate = deepcopy(plan)
+        candidate["planId"] = f"p{index}"
+        candidate["days"][0]["activities"][0]["placeId"] = ["s1", "s2"][index]
+        plans.append(candidate)
+    calls = {"count": 0}
+
+    def generate(_request, _dataset, *, previous_plans):
+        result = plans[calls["count"]]
+        calls["count"] += 1
+        return result
+
+    fix = "Move the visit to start at 07:00 or later."
+
+    def evaluate(_request, candidate, **_kwargs):
+        if candidate["planId"] == "p0":
+            return {"planId": "p0", "status": "INFEASIBLE", "components": {}, "reasons": [{
+                "status": "INFEASIBLE", "code": "OUTSIDE_OPENING_HOURS", "path": "days[0]",
+                "message": "m", "userMessage": "Too early.", "fixSuggestion": fix,
+            }]}
+        return {"planId": candidate["planId"], "status": "FEASIBLE", "reasons": [], "components": {}}
+
+    monkeypatch.setattr(planning, "generate_candidate", generate)
+    monkeypatch.setattr(planning, "evaluate_plan", evaluate)
+    monkeypatch.setattr(planning, "rank_candidate_plans",
+                        lambda *_args, **_kwargs: {"ranked": [], "unscored": [], "excluded": []})
+
+    response = client.post("/itineraries/pipeline", json={"request": request, "count": 2})
+
+    assert response.status_code == 200, response.text
+    result = response.json()
+    shown = {c["planId"]: c["presentation"]["display"] for c in result["candidates"]}
+    assert shown == {"p0": "HIDDEN", "p1": "MAIN"}
+    hidden = result["candidates"][0]["presentation"]
+    assert hidden["repairable"] is True
+    assert hidden["fixes"][0]["fixSuggestion"] == fix
+    assert result["plan"]["planId"] == "p1"

@@ -24,7 +24,7 @@ from typing import Annotated, Any
 
 from pydantic import BaseModel, ConfigDict, Field, StrictStr, ValidationError, field_validator, model_validator
 
-from app.algorithms.validation_common import route_reference
+from app.algorithms.validation_common import route_estimate
 from app.services.ai.opening_hours import normalize_opening_hours
 from app.services.destination_resolution import request_destination, resolve_destination_id
 
@@ -278,7 +278,9 @@ def build_context(request: dict, dataset: dict, *, limit_places: bool = True) ->
         if leg.from_ == leg.to or leg.from_ not in ids or leg.to not in ids or pair in pairs:
             continue  # only legs between retrieved places; never invent or repeat one
         pairs.add(pair)
-        if route_reference(dataset, leg.from_, leg.to, transport_mode) is None:
+        # Verified and estimated legs keep their numbers so the model plans enough gap.
+        if route_estimate(dataset, leg.from_, leg.to, transport_mode,
+                          use_coordinates=False) is None:
             leg = leg.model_copy(update={"durationMin": None, "distanceKm": None})
         legs.append(leg)
 

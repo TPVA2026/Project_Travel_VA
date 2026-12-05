@@ -30,39 +30,16 @@
       ]
     }
   },
-  "httpStatus": 200,
+  "httpStatus": 422,
   "response": {
-    "valid": true,
-    "data": {
-      "travelPeriod": {
-        "startDate": "2026-12-01",
-        "endDate": "2026-12-03"
-      },
-      "durationDays": 3,
-      "departureLocation": "Huế",
-      "travelers": {
-        "count": 2,
-        "characteristics": []
-      },
-      "budget": {
-        "amount": 3000000,
-        "currency": "VND",
-        "scope": "group"
-      },
-      "limits": null,
-      "preferences": {
-        "destination": "Huế",
-        "transportation": [],
-        "interests": [],
-        "dining": null
-      },
-      "additionalRequirements": null
+    "detail": {
+      "missing": [],
+      "conflicts": [],
+      "messages": []
     }
   },
-  "verdict": "FAIL",
-  "notes": [
-    "HTTP 200, expected 422"
-  ],
+  "verdict": "PASS",
+  "notes": [],
   "actualStatus": null,
   "actualError": null,
   "checkCodes": []

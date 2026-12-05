@@ -75,8 +75,8 @@
             {
               "fromPlaceId": "ATTR_H_03",
               "toPlaceId": "ATTR_H_05",
-              "durationMin": 7,
-              "distanceKm": 2.1
+              "durationMin": null,
+              "distanceKm": null
             }
           ]
         },
@@ -109,8 +109,8 @@
             {
               "fromPlaceId": "ATTR_H_01",
               "toPlaceId": "ATTR_H_08",
-              "durationMin": 22,
-              "distanceKm": 7.1
+              "durationMin": null,
+              "distanceKm": null
             }
           ]
         },
@@ -124,7 +124,7 @@
               "type": "sightseeing",
               "startTime": "08:00",
               "endTime": "09:30",
-              "estimatedCostVnd": 25000,
+              "estimatedCostVnd": 50000,
               "costStatus": "KNOWN",
               "reason": "acceptance fixture"
             },
@@ -143,8 +143,8 @@
             {
               "fromPlaceId": "ATTR_H_02",
               "toPlaceId": "ATTR_H_09",
-              "durationMin": 20,
-              "distanceKm": 6.5
+              "durationMin": null,
+              "distanceKm": null
             }
           ]
         }

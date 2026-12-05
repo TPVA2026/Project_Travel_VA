@@ -4,6 +4,7 @@ from app.services.ai.trip_history import get_trip_history
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
+from app.algorithms.presentation import presentation, primary_candidate
 from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import generate_candidate
 from app.services.ai.repair_service import generate_with_repair
@@ -338,7 +339,8 @@ def pipeline_stream(
                     except PlanningError as exc:
                         evaluation, status = None, 'UNVERIFIED'
                         warnings.append({'code': 'EVALUATION_UNAVAILABLE', 'planId': plan['planId'], 'message': exc.message})
-                    candidate = {'planId': plan['planId'], 'plan': plan, 'status': status, 'evaluation': evaluation}
+                    candidate = {'planId': plan['planId'], 'plan': plan, 'status': status, 'evaluation': evaluation,
+                                 'presentation': presentation(evaluation)}
                     candidates.append(candidate)
                     yield emit('candidate', candidateIndex=len(candidates), requestedCount=body.count, candidate=candidate)
                     if len(candidates) < body.count and (pending or (not stop_generation and attempts < max_attempts)):
@@ -434,7 +436,7 @@ def pipeline_stream(
         except PlanningError as exc:
             ranking = {'ranked': [], 'unscored': [], 'excluded': []}
             warnings.append({'code': 'RANKING_UNAVAILABLE', 'message': exc.message})
-        primary = candidates[0]
+        primary = primary_candidate(candidates)
         result = {'pipelineStatus': 'PARTIAL' if warnings else 'COMPLETE',
                   'generator': 'ai', 'candidates': candidates, 'ranking': ranking,
                   'warnings': warnings, 'request': request,

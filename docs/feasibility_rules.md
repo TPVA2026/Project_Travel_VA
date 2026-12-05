@@ -2,13 +2,9 @@
 
 Owner: M4
 
-OSRM enrichment is performed before these validators at the planning-service
-boundary. Only a route based on reviewed routing points with acceptable OSRM
-snapping is copied into the temporary evaluation matrix. Raw OpenTripMap POI
-coordinates remain provisional, so a successful OSRM response alone cannot
-turn an itinerary `FEASIBLE`. Provider failure and `NoRoute` also remain
-unknown evidence rather than confirmed physical infeasibility. Details are in
-`backend/docs/osrm-routing.md`.
+Không dùng dịch vụ routing bên ngoài. Thời gian di chuyển lấy từ
+`travel_matrix.json` của dataset; chặng ước lượng được dùng để kiểm tra lịch
+theo quy tắc M4-1 ở mục "Chặng ước lượng".
 
 ## Trạng thái và thứ tự ưu tiên
 
@@ -16,7 +12,8 @@ unknown evidence rather than confirmed physical infeasibility. Details are in
 - `UNVERIFIED`: chưa phát hiện vi phạm nhưng còn dữ liệu bắt buộc chưa rõ,
   hoặc đầu vào không đúng schema. Dữ liệu thiếu không được coi là 0.
 - `FEASIBLE`: các bộ kiểm tra đã thực hiện đều đạt và không còn dữ liệu bắt buộc
-  chưa xác minh trong phạm vi được mô tả bên dưới.
+  chưa xác minh trong phạm vi được mô tả bên dưới. Kết quả có thể dựa trên
+  chặng ước lượng; khi đó có `estimated: true` và ghi chú trong `notes`.
 
 Thứ tự: `INFEASIBLE` > `UNVERIFIED` > `FEASIBLE`. Ví dụ chi phí chưa biết nhưng
 hai hoạt động trùng giờ vẫn là `INFEASIBLE`. Sở thích không làm mất hiệu lực
@@ -29,9 +26,26 @@ nhận TravelRequest và CandidatePlan theo schema chung. Nếu không truyền 
 hàm gọi `load_dataset()`; truyền `{}` là chủ động kiểm tra khi chưa có dữ liệu.
 Không gọi AI, không sửa đầu vào, không ghi trạng thái ngược vào CandidatePlan.
 
-Kết quả chứa `status`, `planId`, `checks`, `reasons` và `components` với `cost`,
-`schedule`, `travel`. Mỗi check có `status`, `code`, `path`, `message` để UI giải
-thích kết quả. Đầu vào sai schema trả `UNVERIFIED`/`INVALID_INPUT`, chưa có
+Kết quả chứa `status`, `planId`, `checks`, `reasons`, `estimated`, `notes` và
+`components` với `cost`, `schedule`, `travel`. Mỗi check có `status`, `code`,
+`path`, `message` để UI giải thích kết quả; check dựa trên chặng ước lượng có
+thêm `estimated: true`.
+
+M4-3: `code` và `message` dành cho dev (message kỹ thuật, tiếng Việt). Mỗi check
+không đạt có thêm `userMessage` bằng tiếng Anh (khớp giao diện), nói rõ vấn đề
+kèm số cụ thể khi có, và `fixSuggestion` khi có cách sửa cụ thể. Ví dụ:
+
+- `BUDGET`: "This plan is over budget by 1.2 million VND (...)" / "Drop one hotel
+  night or choose a cheaper hotel."
+- `OUTSIDE_OPENING_HOURS`: "Khai Dinh Tomb opens at 07:00, but this visit starts
+  at 06:30." / "Move the visit to start at 07:00 or later."
+- `TRANSFER_GAP`: "About 25 minutes are needed to travel from A to B, but there
+  are only 10 minutes between them." / "Start B 15 minutes later."
+- `VISIT_DURATION`, `TRAVEL_LIMIT`, `OPENING_HOURS`, `UNSUPPORTED_LEG`: nêu số đo
+  hoặc dữ liệu đang thiếu.
+
+Mã chưa có câu riêng dùng câu mặc định trong
+`backend/app/algorithms/user_messages.py`. Đầu vào sai schema trả `UNVERIFIED`/`INVALID_INPUT`, chưa có
 `components`; tầng HTTP cần trả lỗi 422 khi gặp trường hợp này.
 
 ## Chi phí — TPVA-23
@@ -42,6 +56,30 @@ chưa xác minh. `avgPricePerPersonVnd` được nhân số người. Không t�
 văn bản, đoán mức vé trẻ em hoặc tự nhân số đêm cho một giá chưa rõ đơn vị.
 Transport/accommodation lấy từ `supplemental_costs` đã xác nhận cho cả chuyến.
 Chi tiết hợp đồng ở `backend/app/algorithms/README.md`.
+
+### Khoảng chi phí — M4-7
+
+Một con số tổng gộp hai trường hợp khác nhau: `0` là **miễn phí**, `null` là
+**chưa biết giá**. `components.cost.costRange` (`app/algorithms/cost_range.py`)
+tách hai trường hợp này:
+
+```json
+{"min": 3180952, "max": null, "currency": "VND", "complete": false,
+ "free": ["d1b"], "unknown": ["transport"],
+ "items": [{"name": "d1b", "category": "activities", "min": 0, "max": 0, "priceStatus": "FREE"}]}
+```
+
+- Mỗi khoản lấy bằng chứng mạnh nhất: `KNOWN` (giá đã xác minh), `FREE` (giá
+  dataset là 0, kể cả khi số 0 chưa xác minh, ví dụ Chợ Đông Ba `priceVnd: 0`),
+  `RANGE` (`priceRangeVnd`, đã nhân số người nếu theo người), `ESTIMATED` (số từ
+  `projection` hoặc giá chưa xác minh), `UNKNOWN` (`min`/`max` là `null`).
+- `min` cộng mọi cận dưới đã biết (khoản chưa biết tính tối thiểu 0). `max` là
+  `null` ngay khi có một khoản không có cận trên: UI ghi "From X VND", không tự
+  đặt trần.
+- Kết luận ngân sách (`status`, `total_cost`, `missing_costs`) không đổi và vẫn
+  chỉ dùng giá đã xác minh; khoảng chi phí chỉ để hiển thị và so sánh.
+- UI: khoảng là con số chính trên thẻ kế hoạch; tổng đã xác minh hoặc tổng đã
+  biết là dòng phụ.
 
 ## Ngày và giờ — TPVA-24
 
@@ -70,9 +108,10 @@ Chỉ dùng bảng chuẩn dạng list `travelMatrix` hoặc `travel_matrix`, m�
 - Dữ liệu có hướng: không suy chặng ngược hoặc đường đi qua điểm khác.
 - Chặng phải nối từng cặp hoạt động liên tiếp, không thừa/lặp/đảo thứ tự.
   Thiếu chặng -> `UNVERIFIED`; chặng sai điểm hoặc thừa -> `INFEASIBLE`.
-- Giá trị số AI khác số đã biết trong dataset -> `INFEASIBLE`. Số đo trong
-  dataset thiếu/sai, nguồn chưa xác minh hoặc cặp có nhiều dòng -> `UNVERIFIED`.
-- Khoảng trống giữa hoạt động phải >= `durationMin` từ dataset.
+- Giá trị số AI khác số đã xác minh trong dataset -> `INFEASIBLE`. Không có
+  dòng dùng được, số đo thiếu/sai hoặc cặp có nhiều dòng -> `UNVERIFIED`.
+- Khoảng trống giữa hoạt động phải >= `durationMin` từ dataset (đã xác minh hoặc
+  ước lượng, xem mục dưới).
 - `betweenActivities`: kiểm tra từng chặng với giới hạn đã chọn.
 - `daily`: tổng các chặng giữa hoạt động được biểu diễn trong mỗi ngày của
   CandidatePlan. Tổng đã biết vượt giới hạn vẫn là lỗi dù chặng khác thiếu dữ liệu.
@@ -81,9 +120,58 @@ Chỉ dùng bảng chuẩn dạng list `travelMatrix` hoặc `travel_matrix`, m�
   hành trình từ nơi ở tới điểm đầu hoặc chặng quay về ngoài những phạm vi này.
 - Mức bằng đúng giới hạn được chấp nhận; chỉ kiểm tra giới hạn được cung cấp.
 
-Dataset thật hiện có bảng lồng theo thành phố với số đo từ **trung tâm thành phố**.
-Đây chưa phải bảng chặng giữa các cặp id, nên không dùng để xác nhận các chặng
-giữa hoạt động. Kết quả `UNVERIFIED` là có chủ đích khi thiếu bảng chuẩn.
+## Chặng ước lượng — M4-1
+
+Quyết định thay đổi quy tắc (12/2026): toàn bộ `travel_matrix.json` hiện là số
+ước lượng (`verificationStatus: "estimated"`, tốc độ giả định 20 km/h). Quy tắc
+cũ loại mọi chặng ước lượng nên hầu hết kế hoạch thành `UNVERIFIED` dù không có
+vi phạm. Quy tắc mới:
+
+- Thứ tự lấy số đo (`route_estimate`): chặng đã xác minh, rồi dòng chỉ mang dấu
+  `estimated`, rồi ước lượng từ toạ độ (M4-2). Dòng có dấu `unverified`,
+  `provisional`, `review`, `unknown` hoặc `no_data`, hoặc cặp có nhiều dòng, không
+  được dùng và cũng không bị thay bằng ước lượng từ toạ độ.
+- M4-2, `estimate_leg`: khi matrix không có cặp điểm, khoảng cách = đường chim
+  bay (haversine) x 1,3 (bù đường vòng), làm tròn 0,1 km; thời gian =
+  `ceil(km / 20 km/h x 60)`, cùng giả định xe máy với `travel_matrix.json`. Cần
+  `latitude`/`longitude` của cả hai điểm (attractions, dining hoặc hotels); thiếu
+  toạ độ -> không ước lượng. Nhà hàng và khách sạn còn thiếu toạ độ ở nhiều tỉnh
+  (chờ M2-1), nên các chặng đó vẫn có thể `UNVERIFIED`. Ước lượng từ toạ độ không
+  gửi cho AI và không dùng ở bước grounding.
+- Số ước lượng được dùng cho khoảng trống giữa hoạt động (`TRANSFER_GAP`), giới
+  hạn di chuyển (`TRAVEL_LIMIT`) và tổng theo ngày. Check dựa trên số ước lượng
+  có `estimated: true`; vượt giới hạn hoặc thiếu thời gian vẫn là `INFEASIBLE`.
+- Mỗi chặng ước lượng thêm check `ESTIMATED_LEG` (`FEASIBLE`). Kết quả tổng có
+  `estimated: true` và `notes` chứa `ESTIMATED_TRAVEL` để UI ghi chú
+  "thời gian di chuyển là ước lượng".
+- Chỉ khi hoàn toàn không có số liệu cho chặng mới trả `UNVERIFIED`
+  (`UNSUPPORTED_LEG`, `TRAVEL_DATA`).
+- `TRAVEL_MISMATCH` chỉ so với chặng đã xác minh. Ở bước grounding (M3), AI được
+  để `null` hoặc ghi đúng số ước lượng, không được tự đặt số khác.
+- Ngữ cảnh gửi cho AI chứa số ước lượng để AI chừa đủ thời gian di chuyển.
+
+Dataset cũ có bảng lồng theo thành phố với số đo từ **trung tâm thành phố**. Đây
+không phải bảng chặng giữa các cặp id nên không được dùng.
+
+## Hiển thị kế hoạch không khả thi — M4-5
+
+Phối hợp với M3 (repair) và M5 (UI). Kế hoạch `INFEASIBLE` không bao giờ được hiện
+cạnh các kế hoạch đã đạt; bỏ hẳn kiểu "không khả thi nhưng cứ thử".
+
+- Mỗi candidate trong `/itineraries/pipeline` (và stream) có `presentation`
+  (`app/algorithms/presentation.py`):
+  - `FEASIBLE` và `UNVERIFIED`: `{"display": "MAIN"}`. `UNVERIFIED` vẫn hiện, kèm
+    lý do chưa xác nhận được.
+  - `INFEASIBLE`: `{"display": "HIDDEN", "hiddenReason": "INFEASIBLE",
+    "repairable": bool, "fixes": [{code, path, userMessage, fixSuggestion?}]}`.
+    `repairable` là `true` khi ít nhất một vi phạm có `fixSuggestion`.
+- M3 sửa bằng feedback từ `select_repair_feedback`, nay kèm `userMessage` và
+  `fixSuggestion` (M4-3). Kế hoạch vẫn `INFEASIBLE` sau số lần sửa tối đa thì bị ẩn.
+- `plan`/`status`/`evaluation` chính của pipeline lấy candidate đầu tiên không bị
+  ẩn; chỉ khi mọi candidate đều bị ẩn mới dùng candidate đầu tiên.
+- UI chỉ đưa candidate `MAIN` vào bảng so sánh. Candidate `HIDDEN` nằm trong ghi
+  chú thu gọn "N plans were hidden…", liệt kê `userMessage` và `fixSuggestion`.
+  Response cũ không có `presentation` thì UI ẩn theo `status === "INFEASIBLE"`.
 
 ## Chỉnh sửa và kiểm thử
 

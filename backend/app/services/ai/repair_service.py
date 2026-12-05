@@ -94,6 +94,8 @@ def select_repair_feedback(evaluation: dict, max_items: int = 10) -> list[dict]:
             "code": item.get("code"),
             "path": item.get("path"),
             "message": item.get("message"),
+            # M4-3/M4-5: concrete, numeric fix hints guide the repair.
+            **{key: item[key] for key in ("userMessage", "fixSuggestion") if item.get(key)},
             **({"evidence": item["evidence"]} if "evidence" in item else {}),
         }
         for item in violations[:max_items]

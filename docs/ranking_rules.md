@@ -82,6 +82,17 @@ Tổng phút lấy từ `components.travel.dailyTotals[].durationMin` đã đố
 dataset, không dùng trực tiếp số AI đưa ra. Phạm vi là các chặng di chuyển
 được biểu diễn trong CandidatePlan; không tự thêm hành trình ngoài kế hoạch.
 
+M4-6: `dailyTotals` do M4 tính theo quy tắc chặng ước lượng (M4-1, M4-2), nên
+tổng phút gồm cả số ước lượng từ `travel_matrix.json` (`estimated`) hoặc từ toạ
+độ (`estimate_leg`). Hàm `_travel_minutes` trả `(tổng phút, estimated)`:
+
+- Mỗi mục trong `ranked`/`unscored` có `travelMinutes` (tổng phút hoặc `null`) và
+  `travelEstimated` (`true` nếu có ngày dùng số ước lượng) để UI ghi
+  "travel time is estimated".
+- Lý do `TRIP_TIME_LIMIT` dựa trên số ước lượng có thêm `estimated: true`.
+- Chỉ khi một ngày hoàn toàn thiếu số liệu (`durationMin: null`) thì T mới là
+  `null` và plan nằm trong `unscored` với `missingComponents` chứa `T`.
+
 Nếu có giới hạn phút **cả chuyến** được xác nhận, truyền `trip_time_limit_minutes`:
 
 ```text
@@ -98,7 +109,7 @@ Nếu không có giới hạn cả chuyến:
 T = (t_max - t) / (t_max - t_min)
 ```
 
-t_min/t_max chỉ lấy từ các lịch FEASIBLE đủ P, C và tổng phút đã xác minh trong
+t_min/t_max chỉ lấy từ các lịch FEASIBLE đủ P, C và tổng phút (xác minh hoặc ước lượng) trong
 cùng lượt. Lịch bị loại hoặc thiếu dữ liệu chấm không làm thay đổi tập chuẩn hóa.
 Nếu chỉ có một lịch hoặc mọi lịch có cùng thời gian: T=0.5 (50 điểm trên thang 100).
 Thiếu phút di chuyển thì T=null, không tự coi là 0 phút.
@@ -183,3 +194,20 @@ ngoài dùng `rank_candidates` để không bỏ qua bước kiểm tra khả th
 ```powershell
 ..\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider tests/test_ranking.py
 ```
+
+## Độ khác biệt giữa các plan — M4-4
+
+`backend/app/algorithms/diversity.py`. Mỗi plan là tập `placeId` của mọi hoạt
+động. Với từng cặp plan, hệ số Jaccard `J = |A ∩ B| / |A ∪ B|` (0–1). Cặp có
+`J >= 0,6` được đánh dấu `TOO_SIMILAR` để M3 sinh lại hoặc loại bớt
+(`too_similar_to_any(plan, previous_plans)` dùng được ngay khi sinh).
+
+Kết quả xếp hạng (`/itineraries/rank`, pipeline và stream) có thêm `diversity`:
+
+- `threshold`, `tooSimilar` (có cặp nào quá giống không);
+- `pairs`: `planIds`, `jaccard`, `status` (`TOO_SIMILAR`/`DISTINCT`),
+  `sharedPlaceIds`;
+- `plans[planId]`: `placeIds`, `uniquePlaceIds` (địa điểm chỉ plan này có, để
+  UI trả lời "khác nhau cái gì?") và `tooSimilarTo`.
+
+Diversity không đổi điểm S và không loại plan; nó chỉ cung cấp tín hiệu.

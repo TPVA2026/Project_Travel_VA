@@ -90,8 +90,11 @@ def evaluate_feasibility(request: dict, plan: dict, dataset: dict | None = None,
     cost = evaluate_candidate_costs(request, plan, dataset, supplemental_costs)
     schedule = validate_schedule(request, plan, dataset)
     travel = validate_travel(request, plan, dataset)
+    from app.algorithms.user_messages import budget_text
+    user_message, fix = budget_text(cost)
     add_check(checks, cost["status"], "BUDGET", "costs",
-              "; ".join(cost["reasons"]) or "Chi phí đã biết nằm trong ngân sách.")
+              "; ".join(cost["reasons"]) or "Chi phí đã biết nằm trong ngân sách.",
+              user_message=user_message, fix_suggestion=fix)
     checks.extend(schedule["checks"])
     checks.extend(travel["checks"])
     result = result_from_checks(checks)

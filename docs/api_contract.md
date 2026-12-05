@@ -546,11 +546,18 @@ HTTP 200 returns the M4 result directly, without a wrapper:
 
 - `status`: `FEASIBLE`, `INFEASIBLE` or `UNVERIFIED`.
 - `planId`: evaluated plan identifier.
-- `checks`: array of `{status, code, path, message}`.
+- `checks`: array of `{status, code, path, message}`; see 7.6 for the M4 fields
+  `userMessage`, `fixSuggestion` and `estimated`.
 - `reasons`: checks whose status is not `FEASIBLE`.
 - `components`: `{cost, schedule, travel}`, preserving the validator output.
+  `components.cost.costRange` and `components.travel.dailyTotals[].estimated`
+  are described in 7.6.
+- `estimated` (M4-1): `true` when any check used estimated travel data.
+- `notes` (M4-1): `[{code: "ESTIMATED_TRAVEL", message}]` when `estimated` is true.
 
-Missing travel references or costs remain unknown; no leg or cost is synthesized.
+Travel legs use, in order: verified rows, `travel_matrix.json` rows marked
+`estimated`, then a coordinate estimate (M4-2). Only a leg with none of these
+stays unknown (`UNSUPPORTED_LEG`). Costs are never synthesized.
 Without trusted transport/accommodation costs, the cost result stays `UNVERIFIED`
 unless known costs already prove a budget violation.
 
@@ -586,6 +593,9 @@ limited to the top three results; `totalRanked` reports the count before that
 limit. Feasible plans missing a score component stay in `unscored`; infeasible
 or unverified plans stay in `excluded`. No missing component is invented.
 
+M4 additions (see 7.6): each `ranked`/`unscored` item has `travelMinutes` and
+`travelEstimated`, and the response has `diversity`.
+
 ### 7.3 POST `/itineraries/revise`
 
 Request body has `request`, `plan`, and `revision`. `revision` follows
@@ -610,6 +620,93 @@ separate and does not change user constraints. This is a Python service contract
 not a new HTTP endpoint or a replacement for the M6 destination-suggestion API
 decision. See [destination_feasibility.md](destination_feasibility.md) for the
 server evidence schema, limits, missing-data handling and integration example.
+
+### 7.6 M4 feasibility and ranking fields (M4-1 … M4-7)
+
+All fields are additive. Existing fields keep their meaning; `code` and
+`message` stay for developers and logs.
+
+**Checks** (`checks[]`, `reasons[]` in evaluate, and `evaluation` in pipeline
+candidates):
+
+| Field | Type | Meaning |
+|---|---|---|
+| `userMessage` | string | Plain-English explanation with concrete numbers and place names. Present on every non-`FEASIBLE` check. Show this to users instead of `message`. |
+| `fixSuggestion` | string, optional | What to change, with numbers, e.g. `"Start Dong Ba Market 15 minutes later."` M3 uses it to repair a plan. |
+| `estimated` | boolean, optional | `true` when the check relied on an estimated travel leg. A limit exceeded on estimated minutes is still `INFEASIBLE`. |
+
+Example:
+
+```json
+{
+  "status": "INFEASIBLE",
+  "code": "TRANSFER_GAP",
+  "path": "days.0",
+  "message": "Thời gian giữa act-001 và act-002.",
+  "userMessage": "20 minutes are needed to travel from Hue Imperial City to Dong Ba Market, but there are only 5 minutes between them.",
+  "fixSuggestion": "Start Dong Ba Market 15 minutes later.",
+  "estimated": true
+}
+```
+
+**Estimated travel** (`components.travel.dailyTotals[]`): each day has
+`estimated: true` when any of its legs is an estimate. A new `ESTIMATED_LEG`
+check (status `FEASIBLE`) is added for each estimated leg.
+
+**Cost range** (`components.cost.costRange`, M4-7):
+
+```json
+{
+  "min": 3180952, "max": null, "currency": "VND", "complete": false,
+  "free": ["d1b"], "unknown": ["transport"],
+  "items": [
+    {"name": "d1b", "category": "activities", "min": 0, "max": 0, "priceStatus": "FREE"},
+    {"name": "transport", "category": "transport", "min": null, "max": null, "priceStatus": "UNKNOWN"}
+  ]
+}
+```
+
+- `priceStatus`: `KNOWN`, `FREE` (price 0), `RANGE`, `ESTIMATED` or `UNKNOWN`.
+  `FREE` (0) and `UNKNOWN` (null) are never merged.
+- `max` is `null` when any item has no upper bound; show "From `min` VND".
+- `status`, `total_cost` and `known_total` are unchanged. The UI shows the range
+  as the main figure and the total as a secondary line.
+
+**Presentation** (pipeline candidates, `/itineraries/pipeline` and its stream,
+M4-5):
+
+```json
+{"display": "HIDDEN", "hiddenReason": "INFEASIBLE", "repairable": true,
+ "fixes": [{"code": "TRANSFER_GAP", "path": "days.0",
+            "userMessage": "...", "fixSuggestion": "..."}]}
+```
+
+`FEASIBLE` and `UNVERIFIED` candidates get `{"display": "MAIN"}`. An `INFEASIBLE`
+candidate is never listed next to passing plans: M3 repairs it with the
+`fixSuggestion` values or it is `HIDDEN`. The top-level `plan`/`status`/
+`evaluation` of the pipeline is the first candidate that is not hidden.
+
+**Ranking** (`/itineraries/rank`, `ranking` in the pipeline):
+
+- `travelMinutes` (number or null) and `travelEstimated` (boolean) on each
+  `ranked` and `unscored` item (M4-6). T is scored from estimated minutes.
+- `excluded[].reasons[]` with code `TRIP_TIME_LIMIT` has `estimated: true` when
+  based on estimated minutes.
+- `diversity` (M4-4), Jaccard similarity of each pair's placeIds:
+
+```json
+{
+  "threshold": 0.6, "tooSimilar": true,
+  "pairs": [{"planIds": ["p1", "p2"], "jaccard": 0.6, "status": "TOO_SIMILAR",
+             "sharedPlaceIds": ["ATTR_H_01", "ATTR_H_03", "ATTR_H_05"]}],
+  "plans": {"p1": {"placeIds": ["..."], "uniquePlaceIds": ["ATTR_H_02"], "tooSimilarTo": ["p2"]}}
+}
+```
+
+Owners: M5 (UI) shows `userMessage`, `fixSuggestion`, the estimated-travel note,
+the cost range and the hidden-plans note. M6 keeps these fields in API responses
+and tests. Rules: [feasibility_rules.md](feasibility_rules.md),
+[ranking_rules.md](ranking_rules.md).
 
 ## 8. Frontend–Backend Integration Rules
 

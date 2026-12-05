@@ -36,14 +36,14 @@
             "preferences",
             "destination"
           ],
-          "msg": "Destination is not supported by the current dataset. Choose one of: Huế, Nha Trang, Thành phố Hồ Chí Minh, Hà Nội, Cao Bằng, Tuyên Quang, Điện Biên, Lai Châu, Sơn La, Lào Cai, Thái Nguyên, Lạng Sơn, Quảng Ninh, Bắc Ninh, Phú Thọ, Hải Phòng, Hưng Yên, Ninh Bình, Thanh Hoá, Nghệ An, Hà Tĩnh, Quảng Trị, Đà Nẵng, Quảng Ngãi, Gia Lai, Khánh Hoà, Đắk Lắk, Lâm Đồng, Đồng Nai, Tây Ninh, Đồng Tháp, Vĩnh Long, An Giang, Cần Thơ, Cà Mau.",
+          "msg": "Destination is not supported by the current dataset. Choose one of: Hue, Khanh Hoa, Ho Chi Minh City, Hanoi, Cao Bang, Tuyen Quang, Dien Bien, Lai Chau, Son La, Lao Cai, Thai Nguyen, Lang Son, Quang Ninh, Bac Ninh, Phu Tho, Hai Phong, Hung Yen, Ninh Binh, Thanh Hoa, Nghe An, Ha Tinh, Quang Tri, Da Nang, Quang Ngai, Gia Lai, Dak Lak, Lam Dong, Dong Nai, Tay Ninh, Dong Thap, Vinh Long, An Giang, Can Tho, Ca Mau.",
           "type": "value_error.destination_not_supported"
         }
       ],
       "missing": [],
       "conflicts": [],
       "messages": [
-        "Destination is not supported by the current dataset. Choose one of: Huế, Nha Trang, Thành phố Hồ Chí Minh, Hà Nội, Cao Bằng, Tuyên Quang, Điện Biên, Lai Châu, Sơn La, Lào Cai, Thái Nguyên, Lạng Sơn, Quảng Ninh, Bắc Ninh, Phú Thọ, Hải Phòng, Hưng Yên, Ninh Bình, Thanh Hoá, Nghệ An, Hà Tĩnh, Quảng Trị, Đà Nẵng, Quảng Ngãi, Gia Lai, Khánh Hoà, Đắk Lắk, Lâm Đồng, Đồng Nai, Tây Ninh, Đồng Tháp, Vĩnh Long, An Giang, Cần Thơ, Cà Mau."
+        "Destination is not supported by the current dataset. Choose one of: Hue, Khanh Hoa, Ho Chi Minh City, Hanoi, Cao Bang, Tuyen Quang, Dien Bien, Lai Chau, Son La, Lao Cai, Thai Nguyen, Lang Son, Quang Ninh, Bac Ninh, Phu Tho, Hai Phong, Hung Yen, Ninh Binh, Thanh Hoa, Nghe An, Ha Tinh, Quang Tri, Da Nang, Quang Ngai, Gia Lai, Dak Lak, Lam Dong, Dong Nai, Tay Ninh, Dong Thap, Vinh Long, An Giang, Can Tho, Ca Mau."
       ]
     }
   },

@@ -172,6 +172,36 @@ def test_real_repository_dataset_is_not_invented_into_pairwise_routes(m4_case):
     # Không truyền dataset để kiểm tra cả đường đọc dataset thật mặc định.
     result = evaluate_feasibility(request, plan, supplemental_costs=supplemental)
     assert result["status"] == "UNVERIFIED"
-    # The adapter now exposes the real nested pair, but its measurements remain
-    # null until verified; recognizing the pair must not make it feasible.
-    assert any(item["code"] == "TRAVEL_DATA" for item in result["reasons"])
+    # No matrix row and no dining coordinates: the leg has no data at all, so it
+    # stays UNVERIFIED instead of being invented from distances to the centre.
+    assert any(item["code"] == "UNSUPPORTED_LEG" for item in result["reasons"])
+
+
+def test_estimated_legs_still_pass_and_are_flagged_end_to_end(m4_case):
+    """M4-8: estimated travel is FEASIBLE with a note; cost carries its range."""
+    request, plan, dataset, supplemental = m4_case
+    dataset["travel_matrix"][0]["verificationStatus"] = "estimated"
+
+    result = evaluate_feasibility(request, plan, dataset, supplemental)
+
+    assert result["status"] == "FEASIBLE"
+    assert result["estimated"] is True
+    assert [note["code"] for note in result["notes"]] == ["ESTIMATED_TRAVEL"]
+    assert result["components"]["travel"]["dailyTotals"][0]["estimated"] is True
+    cost_range = result["components"]["cost"]["costRange"]
+    assert (cost_range["min"], cost_range["max"], cost_range["complete"]) == (400, 400, True)
+
+
+def test_infeasible_check_has_fix_suggestion_for_repair(m4_case):
+    """M4-8: every confirmed violation tells M3 and the user what to change."""
+    request, plan, dataset, supplemental = m4_case
+    request["budget"]["amount"] = 1
+    plan["days"][0]["activities"][1]["startTime"] = "09:05"
+    plan["days"][0]["activities"][1]["endTime"] = "10:05"
+
+    result = evaluate_feasibility(request, plan, dataset, supplemental)
+
+    infeasible = [c for c in result["reasons"] if c["status"] == "INFEASIBLE"]
+    assert {c["code"] for c in infeasible} >= {"BUDGET", "TRANSFER_GAP"}
+    for check in infeasible:
+        assert check["userMessage"] and check["fixSuggestion"], check

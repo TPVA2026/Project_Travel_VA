@@ -226,12 +226,15 @@
         "status": "UNVERIFIED",
         "codes": [
           "BUDGET",
-          "UNSUPPORTED_LEG"
+          "ESTIMATED_LEG"
         ],
-        "notStatus": "FEASIBLE"
+        "notStatus": "FEASIBLE",
+        "json": {
+          "estimated": true
+        }
       },
       "owner": "M4",
-      "rule": "Travel matrix rows are 'unverified' and transport/accommodation costs are unknown, so the plan must not be FEASIBLE."
+      "rule": "Travel matrix rows are estimates, so legs are checked with estimated times and the result carries estimated=true. Transport/accommodation costs are unknown, so the plan must not be FEASIBLE."
     },
     {
       "id": "S04_valid_3day_rank",
@@ -1299,7 +1302,7 @@
     },
     {
       "id": "S11_travel_over_limit",
-      "title": "betweenActivities limit 10 min; day-2 leg is 22 min (dataset, unverified)",
+      "title": "betweenActivities limit 10 min; day-2 leg is 22 min (dataset, estimated)",
       "endpoint": "/itineraries/evaluate",
       "body": {
         "request": {
@@ -1446,13 +1449,13 @@
       "expected": {
         "http": 200,
         "notStatus": "FEASIBLE",
-        "status": "UNVERIFIED",
+        "status": "INFEASIBLE",
         "codes": [
-          "LIMIT_DATA"
+          "TRAVEL_LIMIT"
         ]
       },
       "owner": "M4/M2",
-      "rule": "Over-limit legs are INFEASIBLE only on verified data. Huế matrix rows are 'unverified', so the honest result is UNVERIFIED; a confirmed INFEASIBLE needs verified routes (M2)."
+      "rule": "Estimated legs are used for limit checks (M4-1). The 22-minute estimate exceeds the 10-minute limit, so the plan is INFEASIBLE and the check is marked estimated."
     },
     {
       "id": "S12_duplicate_stop",

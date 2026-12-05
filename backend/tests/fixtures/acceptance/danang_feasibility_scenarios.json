@@ -91,7 +91,7 @@
     },
     {
       "id": "DN02_missing_route_evidence",
-      "title": "Two valid stops remain unverified when the directed route is absent",
+      "title": "Two valid stops remain unverified when the plan omits the travel leg",
       "endpoint": "/itineraries/evaluate",
       "plan": {
         "planId": "tpva-75-dn-missing-route",
@@ -142,18 +142,6 @@
           {
             "code": "MISSING_LEG",
             "path": "days.0.travelLegs"
-          },
-          {
-            "code": "UNSUPPORTED_LEG",
-            "path": "days.0.travelLegs"
-          },
-          {
-            "code": "TRAVEL_DATA",
-            "path": "days.0.travelLegs"
-          },
-          {
-            "code": "TRANSFER_GAP",
-            "path": "days.0"
           }
         ],
         "forbiddenStatuses": [

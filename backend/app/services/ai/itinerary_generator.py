@@ -9,7 +9,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from app.algorithms.validation_common import route_reference
+from app.algorithms.validation_common import route_estimate
 from app.schemas.candidate_plan import CandidatePlan
 from app.services.ai.context_builder import build_context, supported_place_ids, valid_destination_ids
 from app.services.ai.freemodel_client import AIError, request_text
@@ -54,7 +54,7 @@ def check_grounding(plan: dict, dataset: dict, *, check_hours: bool = True) -> l
     matrix = {}
     for leg in dataset.get("travelMatrix", dataset.get("travel_matrix", [])):
         pair = (leg.get("from"), leg.get("to"))
-        reference = route_reference(dataset, *pair)
+        reference = route_estimate(dataset, *pair, use_coordinates=False)
         matrix[pair] = reference or {
             "durationMin": None, "distanceKm": None,
         }
@@ -121,7 +121,8 @@ def check_grounding(plan: dict, dataset: dict, *, check_hours: bool = True) -> l
 
 def _check_travel_legs(day: dict, places: dict, matrix: dict) -> list[str]:
     """Legs may only join supported places; durations/distances must equal the dataset values
-    (null when the dataset has none) - the LLM must not invent travel times."""
+    (null when the dataset has none) - the LLM must not invent travel times.
+    For estimated legs null is also accepted: M4 reads the estimate from the dataset."""
     errs = []
     for leg in day["travelLegs"]:
         f, t = leg["fromPlaceId"], leg["toPlaceId"]
@@ -131,6 +132,8 @@ def _check_travel_legs(day: dict, places: dict, matrix: dict) -> list[str]:
         ref = matrix.get((f, t)) or {}
         for key in ("durationMin", "distanceKm"):
             expected = ref.get(key)
+            if ref.get("estimated") and leg[key] is None:
+                continue
             if leg[key] != expected:
                 errs.append(f"day {day['dayNumber']}: travel leg {f}->{t} {key} must be {expected} per dataset, got {leg[key]}")
     return errs

@@ -216,18 +216,24 @@ def sort_scored_plans(scored_plans):
                   key=lambda item: item["score"], reverse=True)
 
 
-def _verified_travel_minutes(evaluation):
-    """Cộng phút từ dailyTotals đã đối chiếu dataset, không dùng số AI trực tiếp."""
+def _travel_minutes(evaluation):
+    """(tổng phút, estimated) từ dailyTotals do M4 tính, không dùng số AI trực tiếp.
+
+    M4-6: dailyTotals gồm cả chặng ước lượng (matrix estimated hoặc toạ độ, M4-1/
+    M4-2), nên T vẫn chấm được khi dataset chỉ có số ước lượng; estimated = True
+    nếu có ngày nào dùng số ước lượng. Thiếu phút của một ngày -> (None, ...).
+    """
     days = (evaluation.get("components") or {}).get("travel", {}).get("dailyTotals")
     if not isinstance(days, list) or not days:
-        return None
-    total = 0
+        return None, False
+    total, estimated = 0, False
     for day in days:
         minutes = _nonnegative_number(day.get("durationMin")) if isinstance(day, dict) else None
         if minutes is None:
-            return None
+            return None, False
         total += minutes
-    return _nonnegative_number(total)
+        estimated = estimated or day.get("estimated") is True
+    return _nonnegative_number(total), estimated
 
 
 def _score_feasible(evaluations, interests, tags_by_plan, profile, trip_time_limit_minutes,
@@ -248,11 +254,12 @@ def _score_feasible(evaluations, interests, tags_by_plan, profile, trip_time_lim
         if not isinstance(plan_id, str) or not plan_id or plan_id in seen:
             raise ValueError("feasible evaluations need unique nonempty planId values")
         seen.add(plan_id)
-        minutes = _verified_travel_minutes(evaluation)
+        minutes, travel_estimated = _travel_minutes(evaluation)
         if trip_time_limit_minutes is not None and minutes is not None and minutes > trip_time_limit_minutes:
             excluded.append({"planId": plan_id, "status": "INFEASIBLE", "reasons": [{
                 "status": "INFEASIBLE", "code": "TRIP_TIME_LIMIT", "path": "trip_time_limit_minutes",
                 "message": "Tổng phút di chuyển vượt giới hạn cả chuyến.",
+                **({"estimated": True} if travel_estimated else {}),
             }]})
             continue
         tags = tags_by_plan.get(plan_id)
@@ -279,6 +286,7 @@ def _score_feasible(evaluations, interests, tags_by_plan, profile, trip_time_lim
             "planId": plan_id, "score": None, "score100": None,
             "matchedInterests": [kind for kind in weights if kind in tag_set],
             "components": components, "usableHistoryCount": profile["usablePlanCount"],
+            "travelMinutes": minutes, "travelEstimated": travel_estimated,
         }
         if missing:
             item.update(status="FEASIBLE", scoringStatus="UNVERIFIED", missingComponents=missing)
