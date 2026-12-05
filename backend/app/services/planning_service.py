@@ -9,7 +9,7 @@ from pydantic import ValidationError
 
 from app.algorithms.feasibility import evaluate_feasibility
 from app.algorithms.cost_validator import trusted_supplemental_costs
-from app.algorithms.diversity import compare_plans
+from app.algorithms.diversity import compare_plans, too_similar_to_any
 from app.algorithms.presentation import presentation, primary_candidate
 from app.algorithms.ranking import rank_candidates
 from app.algorithms.validation_common import result_from_checks
@@ -317,6 +317,7 @@ def run_itinerary_pipeline(
     plans = []
     seen = set()
     seen_ids: set[str] = set()
+    similar_backups = []
     warnings = []
     generation_error = None
     consecutive_failures = 0
@@ -348,10 +349,26 @@ def run_itinerary_pipeline(
         signature = _candidate_signature(plan)
         if signature in seen:
             continue
-        _unique_plan_id(plan, seen_ids)
         seen.add(signature)
-        plans.append(plan)
         consecutive_failures = 0
+        # TPVA-88: a plan sharing most places with an earlier one is generated
+        # again; it is used only if the attempts run out (see below).
+        if too_similar_to_any(plan, plans):
+            similar_backups.append(plan)
+            continue
+        _unique_plan_id(plan, seen_ids)
+        plans.append(plan)
+
+    while len(plans) < count and similar_backups:
+        plan = similar_backups.pop(0)
+        _unique_plan_id(plan, seen_ids)
+        plans.append(plan)
+        warnings.append({
+            "code": "TOO_SIMILAR_CANDIDATES",
+            "planId": plan["planId"],
+            "message": "No more distinct plan could be generated; this plan shares most "
+                       "places with another candidate.",
+        })
 
     if not plans and generation_error:
         raise generation_error

@@ -633,6 +633,7 @@ candidates):
 |---|---|---|
 | `userMessage` | string | Plain-English explanation with concrete numbers and place names. Present on every non-`FEASIBLE` check. Show this to users instead of `message`. |
 | `fixSuggestion` | string, optional | What to change, with numbers, e.g. `"Start Dong Ba Market 15 minutes later."` M3 uses it to repair a plan. |
+| `fixOptions` | array, optional | `BUDGET` check when `INFEASIBLE` only (TPVA-88): the structured choices behind `fixSuggestion`, see below. |
 | `estimated` | boolean, optional | `true` when the check relied on an estimated travel leg. A limit exceeded on estimated minutes is still `INFEASIBLE`. |
 
 Example:
@@ -648,6 +649,29 @@ Example:
   "estimated": true
 }
 ```
+
+**Budget fix options** (`fixOptions` on an `INFEASIBLE` `BUDGET` check, TPVA-88).
+Options that cover the overrun come first; `RAISE_BUDGET` is always last. Only
+costs the check counted as known are used.
+
+```json
+"fixSuggestion": "Switch from Hotel One to Hotel Two (300,000 VND per room night), or drop Museum, Boat (saves 1.4 million VND).",
+"fixOptions": [
+  {"action": "CHEAPER_HOTEL", "hotelId": "H1", "hotelName": "Hotel One",
+   "currentPerNightVnd": 1000000, "maxPerNightVnd": 600000, "savingVnd": 1200000,
+   "coversOverBudget": true,
+   "alternatives": [{"hotelId": "H2", "name": "Hotel Two", "pricePerRoomNightVnd": 300000, "stayCostVnd": 1800000}]},
+  {"action": "DROP_ACTIVITIES", "savingVnd": 1400000, "coversOverBudget": true,
+   "activities": [{"activityId": "a1", "placeId": "P1", "name": "Museum", "savingVnd": 800000}]},
+  {"action": "DROP_NIGHT", "hotelId": "H1", "hotelName": "Hotel One", "nights": 3,
+   "savingVnd": 1000000, "coversOverBudget": false},
+  {"action": "RAISE_BUDGET", "budgetIncreaseVnd": 1200000, "savingVnd": null, "coversOverBudget": true}
+]
+```
+
+- `DROP_NIGHT` needs 2+ nights; `CHEAPER_HOTEL` lists up to 2 hotels at the same
+  destination whose stay (same rooms and nights) fits, dearest first.
+- `*PerNightVnd` and `stayCostVnd` are for the whole group.
 
 **Estimated travel** (`components.travel.dailyTotals[]`): each day has
 `estimated: true` when any of its legs is an estimate. A new `ESTIMATED_LEG`
@@ -681,6 +705,8 @@ M4-5):
             "userMessage": "...", "fixSuggestion": "..."}]}
 ```
 
+A fix copies `fixOptions` from its check when present (budget).
+
 `FEASIBLE` and `UNVERIFIED` candidates get `{"display": "MAIN"}`. An `INFEASIBLE`
 candidate is never listed next to passing plans: M3 repairs it with the
 `fixSuggestion` values or it is `HIDDEN`. The top-level `plan`/`status`/
@@ -702,6 +728,12 @@ candidate is never listed next to passing plans: M3 repairs it with the
   "plans": {"p1": {"placeIds": ["..."], "uniquePlaceIds": ["ATTR_H_02"], "tooSimilarTo": ["p2"]}}
 }
 ```
+
+**Distinct candidates** (pipeline, TPVA-88): a generated plan whose Jaccard
+similarity with an earlier candidate is at or above `0.6` is generated again.
+If the attempts run out, it is kept to reach the requested count and
+`warnings[]` gets `{"code": "TOO_SIMILAR_CANDIDATES", "planId", "message"}`
+(`pipelineStatus` is then `PARTIAL`).
 
 Owners: M5 (UI) shows `userMessage`, `fixSuggestion`, the estimated-travel note,
 the cost range and the hidden-plans note. M6 keeps these fields in API responses
