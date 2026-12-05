@@ -2,7 +2,7 @@
 
 ## Đã tích hợp
 
-- `backend/app/data/Hue/attractions.json`: ảnh, nguồn và mô tả quan sát từ ảnh cho 10 điểm curated.
+- `backend/app/data/Hue/attractions/`: ảnh, nguồn và mô tả quan sát từ ảnh cho 10 điểm curated.
 - `backend/app/data/Hue/restaurants.json`: ảnh, link nguồn do người dùng cung cấp và mô tả cho 10 quán.
 - `backend/app/data/Hue/accomodation.json`: `bookingComReference` giữ URL ứng viên, trạng thái đối chiếu danh tính, ngày tìm và ghi chú; không thay link đặt phòng cũ hoặc ghi đè dữ liệu giá.
 - `frontend/public/hue-place-display.json`: dữ liệu dùng chung cho FE; mỗi bản ghi dùng ID canonical. Có 20 địa điểm/quán và 13 bản ghi lưu trú (12 cơ sở).

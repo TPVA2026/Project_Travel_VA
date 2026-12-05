@@ -1,0 +1,26 @@
+[
+  {
+    "id": "OTM_VN_15_R7144302",
+    "destinationId": "VN_15",
+    "city": "Lao Cai",
+    "name": "Hoang Lien National Park",
+    "source": "OpenTripMap",
+    "sourceId": "R7144302",
+    "sourceUrl": "https://opentripmap.com/en/card/R7144302",
+    "kinds": "urban_environment,gardens_and_parks,cultural,natural,interesting_places,nature_reserves,national_parks",
+    "rate": 3,
+    "latitude": 22.24871826171875,
+    "longitude": 103.8743667602539,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Lao Cai",
+    "nameEn": "Hoang Lien National Park",
+    "intro": "Wikidata identifies Hoang Lien National Park as a national park in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q1137913",
+      "https://en.wikipedia.org/wiki/Ho%C3%A0ng_Li%C3%AAn_National_Park"
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "OTM_VN_44_R7039289",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "name": "Phong Nha-Ke Bang National Park",
+    "source": "OpenTripMap",
+    "sourceId": "R7039289",
+    "sourceUrl": "https://opentripmap.com/en/card/R7039289",
+    "kinds": "urban_environment,gardens_and_parks,cultural,natural,interesting_places,nature_reserves,national_parks",
+    "rate": 7,
+    "latitude": 17.55526351928711,
+    "longitude": 106.1123046875,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Quang Tri",
+    "nameEn": "Phong Nha-Ke Bang National Park",
+    "intro": "Wikidata identifies Phong Nha-Ke Bang National Park as The World Natural Heritage in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q23513",
+      "https://en.wikipedia.org/wiki/Phong_Nha%E2%80%93K%E1%BA%BB_B%C3%A0ng_National_Park"
+    ]
+  },
+  {
+    "id": "OTM_VN_44_Q1320876",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "name": "Da Nhay Beach",
+    "source": "OpenTripMap",
+    "sourceId": "Q1320876",
+    "sourceUrl": "https://opentripmap.com/en/card/Q1320876",
+    "kinds": "beaches,interesting_places,natural,other_beaches",
+    "rate": 3,
+    "latitude": 17.466999053955078,
+    "longitude": 106.58300018310547,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Quang Tri",
+    "nameEn": "Da Nhay Beach",
+    "intro": "Wikidata identifies Da Nhay Beach as a beach on the shore of the East Sea, Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q1320876",
+      "https://en.wikipedia.org/wiki/%C4%90%C3%A1_Nh%E1%BA%A3y_Beach"
+    ]
+  },
+  {
+    "id": "OTM_VN_44_Q1960947",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "name": "Nhat Le Beach",
+    "source": "OpenTripMap",
+    "sourceId": "Q1960947",
+    "sourceUrl": "https://opentripmap.com/en/card/Q1960947",
+    "kinds": "beaches,interesting_places,natural,other_beaches",
+    "rate": 3,
+    "latitude": 17.466999053955078,
+    "longitude": 106.58300018310547,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Quang Tri",
+    "nameEn": "Nhat Le Beach",
+    "intro": "Wikidata identifies Nhat Le Beach as a beach in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q1960947",
+      "https://en.wikipedia.org/wiki/Nh%E1%BA%ADt_L%E1%BB%87_Beach"
+    ]
+  }
+]
