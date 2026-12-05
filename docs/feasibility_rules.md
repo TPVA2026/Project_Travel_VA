@@ -48,6 +48,19 @@ Mã chưa có câu riêng dùng câu mặc định trong
 `backend/app/algorithms/user_messages.py`. Đầu vào sai schema trả `UNVERIFIED`/`INVALID_INPUT`, chưa có
 `components`; tầng HTTP cần trả lỗi 422 khi gặp trường hợp này.
 
+## Điểm dừng lặp lại — M4-13
+
+- Cùng một địa điểm (cùng `type` và `placeId`) ở hai hoạt động **liền nhau**
+  trong một ngày (A → A) là vi phạm xác nhận: `INFEASIBLE`, code
+  `REPEATED_STOP`, `path` trỏ tới lần ghé thứ hai. `userMessage`: "X is visited
+  twice in a row on day N." / `fixSuggestion`: bỏ một lần ghé, gộp thành một
+  lần ghé dài hơn, hoặc thay bằng điểm khác.
+- Quay lại cùng địa điểm sau một điểm khác (A → B → A, kể cả khác ngày) không
+  đổi trạng thái. Kết quả có `warnings: [{code: "REPEATED_PLACE", type, placeId,
+  visits, activityIds, userMessage}]` ở cấp cao nhất của `evaluate_feasibility`.
+- Cùng `placeId` nhưng khác `type` (ví dụ tham quan rồi ăn tại cùng khu) không
+  bị tính là lặp.
+
 ## Chi phí — TPVA-23
 
 Tổng tiền là VND cả nhóm cho cả chuyến. Ngân sách theo người được nhân số người.
