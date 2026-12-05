@@ -20,7 +20,6 @@ LIVE_ONLY = {
     "S02_valid_3day_generate": "needs FREEMODEL_API_KEY and network; run scripts/run_acceptance_scenarios.py",
 }
 KNOWN_GAPS = {
-    "S12_duplicate_stop": "M4/M3: no rule flags a repeated stop (A -> A leg is accepted by grounding and evaluation)",
     "S16_no_destination_generate": "M3/M6: skipped destination returns 422 NO_DATA; PR #50 suggest_destinations is not wired into /generate",
     "S19_invalid_transport_type": "M1: input_service drops non-string transportation values instead of returning 422 (fix proposed in TPVA-53)",
 }
