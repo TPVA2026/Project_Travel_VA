@@ -60,6 +60,18 @@ Mã chưa có câu riêng dùng câu mặc định trong
   visits, activityIds, userMessage}]` ở cấp cao nhất của `evaluate_feasibility`.
 - Cùng `placeId` nhưng khác `type` (ví dụ tham quan rồi ăn tại cùng khu) không
   bị tính là lặp.
+## Không plan nào khả thi — M4-10
+
+Khi **mọi** candidate đều `INFEASIBLE`, `constraint_conflict.py` trả khối
+`constraintConflict` (`status: NO_FEASIBLE_PLAN`) thay vì chọn plan bị ẩn làm
+plan chính. Chỉ có hai ràng buộc người dùng được hỏi để nới: `BUDGET` và
+`TRAVEL_LIMIT`. Mức đề xuất lấy từ chính kết quả đánh giá: ngân sách đề xuất là
+chi phí đã biết của plan, làm tròn lên 10.000 VND; giới hạn di chuyển đề xuất là
+số đo lớn nhất vượt giới hạn. Không bịa giá trị. Plan còn thiếu chi phí thì mức
+ngân sách chỉ là cận dưới (`atLeast: true`). Vi phạm khác (giờ mở cửa, lịch,
+điểm dừng lặp lại...) nằm trong `planIssues` và do M3 sửa plan, không hỏi
+người dùng nới. Plan `UNVERIFIED` không kích hoạt khối này vì vẫn được hiển thị.
+Hợp đồng API: `api_contract.md` mục 7.7.
 
 ## Chi phí — TPVA-23
 

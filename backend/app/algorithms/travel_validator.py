@@ -51,6 +51,8 @@ def _check_limits(values, limits, checks, path, estimated=False, label=None, sco
                                    f"{about}{_amount_text(field, value)}, above your "
                                    f"{_limit_text(field, maximum)}.",
                       fix_suggestion=_LIMIT_FIXES[scope])
+            # M4-10: structured values so constraint_conflict can suggest a concrete new limit.
+            checks[-1].update(limitField=limit_field, measured=value, limit=maximum)
 
 
 def _sum_measurements(references, field):
