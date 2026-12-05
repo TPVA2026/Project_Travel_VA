@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "TPVA83_LAMDONG_TRANSPORT_01",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 249000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html",
+    "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  },
+  {
+    "id": "TPVA83_LAMDONG_TRANSPORT_02",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Lat",
+    "kindOfTransport": "flight",
+    "price": 1110781,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-sai-gon-di-da-lat-lam-dong.29.457.vi",
+    "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  },
+  {
+    "id": "TPVA83_LAMDONG_TRANSPORT_03",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_01",
+    "from": "Hanoi",
+    "to": "Da Lat",
+    "kindOfTransport": "flight",
+    "price": 1542781,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-ha-noi-di-da-lat.24.457.vi",
+    "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  }
+]
