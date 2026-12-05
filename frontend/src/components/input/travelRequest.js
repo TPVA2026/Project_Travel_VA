@@ -43,6 +43,110 @@ export function extractPaceFromRequirements(text) {
 }
 
 export const ADDITIONAL_REQUIREMENTS_MAX = 500;
+export const DEFAULT_DURATION_DAYS = "2";
+export const DEFAULT_TRAVELER_COUNT = "2";
+export const TRIP_NAME_MAX = 120;
+
+export function generateTripId() {
+  const uuid = globalThis.crypto?.randomUUID?.();
+  if (typeof uuid === "string" && uuid.length >= 8) {
+    const clean = uuid.replaceAll("-", "").slice(0, 8).toLowerCase();
+    if (/^[a-z0-9]{8}$/.test(clean)) return `trip-${clean}`;
+  }
+  const fallback = Math.random().toString(36).slice(2, 10).padEnd(8, "0").slice(0, 8).toLowerCase();
+  return `trip-${fallback}`;
+}
+
+export function defaultTripName(values = {}, now = new Date()) {
+  const startMatch = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(values?.startDate ?? "").trim());
+  const monthMatch = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(String(values?.travelMonth ?? "").trim());
+  let mmYyyy = "";
+  if (startMatch) {
+    mmYyyy = `${startMatch[2]}/${startMatch[1]}`;
+  } else if (monthMatch) {
+    mmYyyy = `${monthMatch[2]}/${monthMatch[1]}`;
+  } else {
+    const ym = localYearMonth(now);
+    mmYyyy = `${ym.slice(5, 7)}/${ym.slice(0, 4)}`;
+  }
+
+  const destination = String(values?.destination ?? "").trim();
+  const departure = String(values?.departureLocation ?? values?.departure ?? "").trim();
+  const raw = destination
+    ? `${destination} · ${mmYyyy}`
+    : departure
+      ? `From ${departure} · ${mmYyyy}`
+      : `Trip · ${mmYyyy}`;
+  return raw.slice(0, TRIP_NAME_MAX);
+}
+
+function digitsOnly(value) {
+  return String(value ?? "").replace(/\D+/g, "");
+}
+
+export function formatPerPersonHint(budgetAmount, travelerCount) {
+  const amount = Number(digitsOnly(budgetAmount)) || 0;
+  const count = Number(travelerCount) || 0;
+  if (amount <= 0 || count <= 0) return "";
+  if (count === 1) return "Solo traveler · per-person budget";
+  return `~${Intl.NumberFormat("en-US").format(Math.round(amount / count))} VND / traveler`;
+}
+
+function normalizePlaceToken(value) {
+  return String(value ?? "")
+    .trim()
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d");
+}
+
+export function computeFallbackBudgetSuggestion({
+  destination = "",
+  departure = "",
+  durationDays = 2,
+  travelers = 2,
+} = {}) {
+  const parsedDays = Number(durationDays);
+  const days = Number.isFinite(parsedDays) && parsedDays >= 1 ? Math.round(parsedDays) : 2;
+  const parsedTravelers = Number(travelers);
+  const count = Number.isFinite(parsedTravelers) && parsedTravelers >= 1 ? Math.round(parsedTravelers) : 2;
+
+  const normDest = normalizePlaceToken(destination);
+  const normDep = normalizePlaceToken(departure);
+  const isIntercity = Boolean(normDest && normDep && normDest !== normDep);
+
+  const perDayPerTraveler = [850_000, 1_250_000, 1_850_000];
+  const intercityPerTraveler = [500_000, 800_000, 1_400_000];
+
+  const snapped = [];
+  for (let i = 0; i < 3; i += 1) {
+    const raw =
+      perDayPerTraveler[i] * days * count +
+      (isIntercity ? intercityPerTraveler[i] * count : 0);
+    let amountVnd = Math.max(MIN_BUDGET_VND, Math.round(raw / 1_000_000) * 1_000_000);
+    if (snapped.length > 0 && amountVnd <= snapped[snapped.length - 1]) {
+      amountVnd = snapped[snapped.length - 1] + 1_000_000;
+    }
+    snapped.push(amountVnd);
+  }
+
+  return {
+    basis: "reference_band",
+    currency: "VND",
+    durationDays: days,
+    travelers: count,
+    tiers: [
+      { id: "economical", label: "Economical", amountVnd: snapped[0], perPersonVnd: Math.round(snapped[0] / count) },
+      { id: "suggested", label: "Suggested", amountVnd: snapped[1], perPersonVnd: Math.round(snapped[1] / count) },
+      { id: "comfortable", label: "Comfortable", amountVnd: snapped[2], perPersonVnd: Math.round(snapped[2] / count) },
+    ],
+    recommendedAmountVnd: snapped[1],
+    minAmountVnd: snapped[0],
+    maxAmountVnd: snapped[2],
+    note: "Reference domestic range — local hotel/meal prices pending",
+  };
+}
 
 export const PREFERENCE_TAG_GROUPS = [
   {
@@ -361,6 +465,10 @@ export function valueErrors(data) {
   if (extra.length > ADDITIONAL_REQUIREMENTS_MAX) {
     errors.additionalRequirements = `Extra description must be ${ADDITIONAL_REQUIREMENTS_MAX} characters or fewer.`;
   }
+  const tripName = String(data.get("tripName") ?? "").trim();
+  if (tripName.length > TRIP_NAME_MAX) {
+    errors.tripName = `Trip name must be ${TRIP_NAME_MAX} characters or fewer.`;
+  }
   return errors;
 }
 
@@ -441,6 +549,10 @@ export function buildPayload(data, now = new Date()) {
     additionalRequirements = combined.slice(0, ADDITIONAL_REQUIREMENTS_MAX).trim();
   }
   if (additionalRequirements) payload.additionalRequirements = additionalRequirements;
+  const tripId = String(data.get("tripId") ?? "").trim();
+  const tripName = String(data.get("tripName") ?? "").trim();
+  if (tripId) payload.tripId = tripId;
+  if (tripName) payload.tripName = tripName;
   return payload;
 }
 
@@ -489,11 +601,11 @@ export function mapServerErrors(errors) {
 }
 
 // UI completion only; this does not indicate API validation or trip feasibility.
-// Six form steps (places … review). Progress follows questions left behind, so
+// Five form steps (places … review). Progress follows questions left behind, so
 // it reaches 100% only on the review step, not as soon as required fields are filled.
-export const REVIEW_STEP = 5;
+export const REVIEW_STEP = 4;
 
-export function progressOf(step = 0, reached = 0) {
+export function progressOf(step = 0, reached = step) {
   if (Number(step) >= REVIEW_STEP) return 100;
   const done = Math.max(Number(step) || 0, Number(reached) || 0);
   if (!Number.isInteger(done) || done <= 0) return 0;

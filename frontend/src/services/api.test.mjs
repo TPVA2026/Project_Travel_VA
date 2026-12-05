@@ -20,6 +20,7 @@ import {
   createNameResolver,
   displayPlaceName,
   evaluateItinerary,
+  fetchBudgetSuggestion,
   fetchDestinations,
   fetchPlaceCatalog,
   formatReason,
@@ -361,6 +362,45 @@ test('fetchDestinations returns the backend-supported destination list', async (
   }
 
   assert.deepEqual(await fetchDestinations(), destinations)
+})
+
+test('fetchBudgetSuggestion sends query params and returns suggestion JSON or throws on error', async (t) => {
+  const originalFetch = globalThis.fetch
+  t.after(() => { globalThis.fetch = originalFetch })
+  const controller = new AbortController()
+  const mockSuggestion = {
+    basis: 'reference_band',
+    currency: 'VND',
+    durationDays: 3,
+    travelers: 4,
+    recommendedAmountVnd: 10000000,
+    tiers: [],
+  }
+  globalThis.fetch = async (url, options) => {
+    const parsed = new URL(url, 'http://localhost')
+    assert.equal(parsed.pathname, '/api/v1/requests/budget-suggestion')
+    assert.equal(parsed.searchParams.get('destination'), 'Huế')
+    assert.equal(parsed.searchParams.get('departure'), 'Hà Nội')
+    assert.equal(parsed.searchParams.get('durationDays'), '3')
+    assert.equal(parsed.searchParams.get('travelers'), '4')
+    assert.equal(options?.signal, controller.signal)
+    return Response.json(mockSuggestion)
+  }
+  const result = await fetchBudgetSuggestion({
+    destination: ' Huế ',
+    departure: ' Hà Nội ',
+    durationDays: 3,
+    travelers: 4,
+    signal: controller.signal,
+  })
+  assert.deepEqual(result, mockSuggestion)
+
+  globalThis.fetch = async () => Response.json({ detail: 'Invalid parameters.' }, { status: 400 })
+  await assert.rejects(() => fetchBudgetSuggestion({ durationDays: 2, travelers: 2 }), (error) => {
+    assert.equal(error.status, 400)
+    assert.equal(error.message, 'Invalid parameters.')
+    return true
+  })
 })
 
 

@@ -6,7 +6,7 @@ import { mkdtemp, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import React, { act } from "react";
-import { localTodayIso, addDaysIso, MAX_TRIP_DAYS } from "./travelRequest.js";
+import { localTodayIso, addDaysIso, MAX_TRIP_DAYS, computeFallbackBudgetSuggestion } from "./travelRequest.js";
 import { allProvincesSorted, POPULAR_PROVINCES } from "./provinces.js";
 
 const today = localTodayIso();
@@ -32,6 +32,18 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     fetch: async (url, options) => {
       fetchCalls.push({ url, payload: options?.body ? JSON.parse(options.body) : undefined });
       if (url === "/api/v1/requests/validate") return validateImpl(options);
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) {
+        const parsed = new URL(url, "http://localhost");
+        return {
+          ok: true,
+          json: async () => computeFallbackBudgetSuggestion({
+            destination: parsed.searchParams.get("destination") || "",
+            departure: parsed.searchParams.get("departure") || "",
+            durationDays: Number(parsed.searchParams.get("durationDays")) || 2,
+            travelers: Number(parsed.searchParams.get("travelers")) || 2,
+          }),
+        };
+      }
       throw new Error(`Unexpected fetch ${url}`);
     },
   };
@@ -229,7 +241,6 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     await fill("budgetAmount", "9000000");
     await click("Next");
     await click("Next");
-    await click("Next");
     await click("Create itinerary");
     const sent = validateCalls().at(-1).payload;
     assert.equal(sent.departureLocation, "Sa Pa town", "Free text is sent as typed");
@@ -250,7 +261,6 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     await click("Next");
     await click("2 travelers");
     await fill("budgetAmount", "9000000");
-    await click("Next");
     await click("Next");
     await click("Next");
     await click("Create itinerary");

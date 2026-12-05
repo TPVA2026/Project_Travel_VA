@@ -6,7 +6,7 @@ import { mkdtemp, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import React, { act } from "react";
-import { localTodayIso, addDaysIso, MAX_TRIP_DAYS } from "./travelRequest.js";
+import { localTodayIso, addDaysIso, MAX_TRIP_DAYS, computeFallbackBudgetSuggestion, defaultTripName } from "./travelRequest.js";
 
 const today = localTodayIso();
 const startSoon = today;
@@ -32,6 +32,18 @@ test("M1 destination: plain input, skipped destination goes straight to results,
     fetch: async (url, options) => {
       fetchCalls.push({ url, payload: options?.body ? JSON.parse(options.body) : undefined });
       if (url === "/api/v1/requests/validate") return validateImpl(options);
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) {
+        const parsed = new URL(url, "http://localhost");
+        return {
+          ok: true,
+          json: async () => computeFallbackBudgetSuggestion({
+            destination: parsed.searchParams.get("destination") || "",
+            departure: parsed.searchParams.get("departure") || "",
+            durationDays: Number(parsed.searchParams.get("durationDays")) || 2,
+            travelers: Number(parsed.searchParams.get("travelers")) || 2,
+          }),
+        };
+      }
       throw new Error(`Unexpected fetch ${url}`);
     },
   };
@@ -83,14 +95,13 @@ test("M1 destination: plain input, skipped destination goes straight to results,
       if (destination) await fill("destination", destination);
       await click("Next");
       await fill("startDate", startSoon);
-      await fill("endDate", endSoon);
+      await click("3 days");
       await click("Next");
       await click("2 travelers");
       await fill("budgetAmount", "9000000");
       await click("Next");
       await click("Next");
-      await click("Next");
-      assert.deepEqual(visible(), [5]);
+      assert.deepEqual(visible(), [4]);
     };
 
     // Plain destination input on the places step: example placeholder, no supported-city dropdown, no city fetch.
@@ -107,11 +118,17 @@ test("M1 destination: plain input, skipped destination goes straight to results,
     await mount();
     await answer("");
     assert.equal(doc.querySelector(".request-review > div:nth-child(2) dd").textContent, "Not chosen. We'll suggest destinations based on your trip.");
-    assert.equal(doc.querySelectorAll(".request-step").length, 6, "Six questions, no suggestion screen");
+    assert.equal(doc.querySelectorAll(".request-step").length, 5, "Five questions, no suggestion screen");
     assert.doesNotMatch(doc.body.textContent, /Pick a destination/);
+    const expectedBase = {
+      ...BASE,
+      tripId: field("tripId").value,
+      tripName: defaultTripName({ departureLocation: "Ha Noi", startDate: startSoon }),
+    };
+    assert.match(expectedBase.tripId, /^trip-[a-z0-9]{8}$/);
     await click("Create itinerary");
-    assert.deepEqual(validateCalls().map(call => call.payload), [BASE], "Skipped destination is validated without preferences.destination");
-    assert.deepEqual(JSON.parse(sessionStorage.getItem("tpva-travel-request")), BASE);
+    assert.deepEqual(validateCalls().map(call => call.payload), [expectedBase], "Skipped destination is validated without preferences.destination");
+    assert.deepEqual(JSON.parse(sessionStorage.getItem("tpva-travel-request")), expectedBase);
     assert.equal(onResults(), true, "Navigates to results without a suggestion screen");
     assert.equal(doc.querySelector('[name="suggestedDestination"]'), null);
     assert.equal(generateCalls().length, 0, "The form itself never calls generate");
@@ -126,7 +143,7 @@ test("M1 destination: plain input, skipped destination goes straight to results,
     } }) });
     await click("Create itinerary");
     assert.equal(validateCalls().at(-1).payload.preferences.destination, "dasd", "The typed destination is sent as typed");
-    assert.deepEqual(visible(), [5], "Stays on review");
+    assert.deepEqual(visible(), [4], "Stays on review");
     assert.equal(doc.getElementById("destination-error"), null, "No error under the destination field");
     assert.equal(field("destination").hasAttribute("aria-invalid"), false);
     const shown = [...doc.querySelectorAll(".error")].map(node => node.textContent);
@@ -140,9 +157,14 @@ test("M1 destination: plain input, skipped destination goes straight to results,
     await click("Edit destination");
     await fill("destination", "");
     await click("Back to review");
-    assert.deepEqual(visible(), [5]);
+    assert.deepEqual(visible(), [4]);
+    const expectedAfterSkip = {
+      ...BASE,
+      tripId: field("tripId").value,
+      tripName: defaultTripName({ departureLocation: "Ha Noi", startDate: startSoon }),
+    };
     await click("Create itinerary");
-    assert.deepEqual(validateCalls().at(-1).payload, BASE);
+    assert.deepEqual(validateCalls().at(-1).payload, expectedAfterSkip);
     assert.equal(onResults(), true);
     assert.deepEqual(runtimeErrors, []);
   } finally {

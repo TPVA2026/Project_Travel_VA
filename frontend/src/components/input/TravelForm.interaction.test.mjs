@@ -6,7 +6,7 @@ import { mkdtemp, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import React, { act } from "react";
-import { ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, buildPayload, clientErrors, localTodayIso, localYearMonth, addDaysIso, addMonthsYm, addYearsIso, tripLimitHint, formatReturnLabel } from "./travelRequest.js";
+import { ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, buildPayload, clientErrors, localTodayIso, localYearMonth, addDaysIso, addMonthsYm, addYearsIso, tripLimitHint, formatReturnLabel, computeFallbackBudgetSuggestion, defaultTripName, TRIP_NAME_MAX } from "./travelRequest.js";
 
 const today = localTodayIso();
 const currentMonth = localYearMonth();
@@ -36,6 +36,18 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
   let fetchCalls = [];
   let fetchImpl = async url => {
     if (url === "/api/v1/destinations") return { ok: true, json: async () => ({ destinations: [{ id: "dn", city: "Da Nang" }, { id: "hue", name: "Hue" }] }) };
+    if (String(url).startsWith("/api/v1/requests/budget-suggestion")) {
+      const parsed = new URL(url, "http://localhost");
+      return {
+        ok: true,
+        json: async () => computeFallbackBudgetSuggestion({
+          destination: parsed.searchParams.get("destination") || "",
+          departure: parsed.searchParams.get("departure") || "",
+          durationDays: Number(parsed.searchParams.get("durationDays")) || 2,
+          travelers: Number(parsed.searchParams.get("travelers")) || 2,
+        }),
+      };
+    }
     throw new Error(`Unexpected fetch ${url}`);
   };
   const replacements = {
@@ -101,8 +113,8 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.ok(form, "The form is visible immediately");
     assert.equal(doc.querySelector("#trip-form-panel").hidden, false);
 
-    // Six screens, one visible question, Back only after the first.
-    assert.equal(form.querySelectorAll(".request-step").length, 6);
+    // Five screens, one visible question, Back only after the first.
+    assert.equal(form.querySelectorAll(".request-step").length, 5);
     assertStep(0);
     assert.equal(active(), "departureLocation");
     assert.equal(doc.querySelector("#request-step-0 h2").textContent, "Where are you traveling?");
@@ -146,8 +158,9 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(field("month"), null);
     assert.equal(field("startDate").min, today);
     assert.equal(field("startDate").max, startMax);
-    assert.equal(field("startDate").value, "", "Start date starts empty");
-    assert.equal(field("durationDays").value, "", "Duration days starts empty");
+    assert.equal(field("startDate").value, today, "Start date defaults to today");
+    assert.equal(field("durationDays").value, "2", "Duration days defaults to 2");
+    assert.equal(field("endDate").value, addDaysIso(today, 1), "End date defaults to tomorrow");
     assert.equal(doc.querySelector(".request-date-prefill-note"), null);
     assert.equal(button("Tomorrow"), undefined);
     assert.equal(button("Next weekend"), undefined);
@@ -158,6 +171,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await click("Open calendar for Start date");
     assert.equal(pickerCalls, 1);
     assert.equal(active(), "startDate");
+    await fill("startDate", "");
     await click("Next");
     assertStep(1, "Empty startDate triggers required validation");
     assert.equal(doc.getElementById("startDate-error").textContent, "This field is required.");
@@ -185,14 +199,11 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await click("Next");
     assertStep(2);
 
-    // Travelers: 1/2/3 stay hidden input, 4+ group reveals number input >= 4.
-    assert.equal(field("travelerCount").value, "");
+    // Travelers: default 2 travelers, 1/2/3 stay hidden input, 4+ group reveals number input >= 4.
+    assert.equal(field("travelerCount").value, "2");
     assert.equal(field("travelerCount").type, "hidden");
     assert.equal(doc.querySelector("#request-step-2 [role='radiogroup']").getAttribute("aria-labelledby"), "travelerCount-label");
-    assert.deepEqual([...doc.querySelectorAll("#request-step-2 .request-choice")].map(node => node.getAttribute("aria-checked")), ["false", "false", "false", "false"]);
-    await click("Next");
-    assertStep(2);
-    assert.equal(active(), "1 traveler");
+    assert.deepEqual([...doc.querySelectorAll("#request-step-2 .request-choice")].map(node => node.getAttribute("aria-checked")), ["false", "true", "false", "false"]);
     await actOn(() => [...doc.querySelectorAll("#request-step-2 .request-choice")][1].click());
     assert.equal(field("travelerCount").value, "2");
     assert.equal(field("travelerCount").type, "hidden");
@@ -203,11 +214,18 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(field("travelerCount").value, "4");
     await fill("travelerCount", "7");
     assert.deepEqual([...doc.querySelectorAll("#request-step-2 .request-choice")].map(node => node.getAttribute("aria-checked")), ["false", "false", "false", "true"]);
-    await click("Next");
-    assertStep(2);
-    assert.equal(active(), "budgetAmount");
 
-    // Budget: unset vs zero, exact typed amounts, live comma formatting, whole-million snapping, no scope toggle.
+    // Budget: auto-suggested default for 7 travelers x 3 days, tier chips, per-person hint, live comma formatting, whole-million snapping, no scope toggle.
+    assert.ok(doc.querySelector(".budget-suggestion-box"));
+    assert.equal(doc.querySelector(".budget-suggestion-label")?.textContent, "Suggested group budget");
+    assert.equal(doc.querySelectorAll(".budget-tier-chip").length, 3);
+    assert.equal(field("budgetAmount").value, "26,000,000");
+    assert.equal(doc.querySelector('[data-testid="budget-tier-suggested"]')?.classList.contains("is-selected"), true);
+    assert.equal(doc.querySelector(".budget-per-person-hint")?.textContent, "~3,714,286 VND / traveler");
+    await actOn(() => doc.querySelector('[data-testid="budget-tier-economical"]').click());
+    assert.equal(field("budgetAmount").value, "18,000,000");
+    assert.equal(doc.querySelector('[data-testid="budget-tier-economical"]')?.classList.contains("is-selected"), true);
+    await fill("budgetAmount", "");
     assert.equal(field("budgetAmount").value, "");
     assert.equal(field("budgetScope").value, "group");
     assert.equal(doc.querySelector(".request-scope-segmented"), null);
@@ -270,72 +288,65 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(apiCalls(), 0, "No API call before the final review");
     await click("Next");
 
-    // Optional travel style. Explicit checkbox/radio indicators + Skip optional button.
+    // Merged optional Step 3: Interests, Trip pace, Notes textarea -> Review.
     assertStep(3);
     assert.equal(doc.querySelector("#request-step-3 h2").textContent, "What kind of trip should we prioritize?");
     assert.equal(doc.querySelector("#request-step-3 .request-optional").textContent, "Optional");
     assert.equal(doc.querySelectorAll("#request-step-3 .choice-indicator--check").length, 4);
     assert.equal(doc.querySelectorAll("#request-step-3 .choice-indicator--check svg").length, 4);
     assert.equal(doc.querySelectorAll("#request-step-3 .choice-indicator--radio").length, 3);
+    assert.ok(doc.getElementById("styleCultural"));
     assert.ok(doc.body.textContent.includes("Select all that apply · Optional"));
     assert.ok(doc.body.textContent.includes("Choose one"));
-    await click("Skip optional →");
-    assertStep(4, "Skip optional advances from Step 3 to Step 4");
-    await click("Back");
-    assertStep(3);
-    await actOn(() => {
-      doc.querySelector('[name="interest"][value="culture"]').click();
-      doc.querySelector('[name="interest"][value="nature"]').click();
-    });
-    await click("Next");
-
-    // Optional describe step: message icon, white textarea with example placeholder, sent when non-empty.
-    assertStep(4);
-    assert.equal(doc.querySelector("#request-step-4 h2").textContent, "Is there anything else you’d like to describe?");
-    // Summary panel shows all 5 questions with answered steps editable and current step active.
-    assert.equal(doc.querySelectorAll("#request-thread-list .request-thread-pair").length, 5);
-    assert.equal(doc.querySelector(".wizard-thread-bubble.is-active")?.textContent, "Is there anything else you’d like to describe?");
+    assert.equal(doc.querySelector(".preference-tag-groups"), null, "Quick preferences tags removed from Step 3");
+    assert.equal(doc.querySelector(".wizard-skip-btn"), null, "Skip optional button removed from Step 3");
+    // Summary panel shows all 4 questions with answered steps editable and current step active.
+    assert.equal(doc.querySelectorAll("#request-thread-list .request-thread-pair").length, 4);
+    assert.equal(doc.querySelector(".wizard-thread-bubble.is-active")?.textContent, "What kind of trip should we prioritize?");
     assert.equal(doc.querySelector(".wizard-summary-note")?.textContent, "Your answers appear here so you can review and edit them.");
     const threadItems = [...doc.querySelectorAll(".request-thread-item")];
-    assert.equal(threadItems.length, 4);
+    assert.equal(threadItems.length, 3);
     const placesItem = threadItems.find(node => node.textContent.includes("Where are you traveling"));
     assert.ok(placesItem);
     await actOn(() => placesItem.click());
     assertStep(0, "Clicking an answered summary item opens that question for editing");
     await click("Next");
-    assertStep(4, "Thread edit from the describe step returns to describe");
-    assert.equal(doc.querySelector("#request-step-4 .request-optional").textContent, "Optional");
-    assert.equal(doc.getElementById("request-step-4-hint").textContent, "Food, transport, interests, your group or travel limits.");
-    assert.equal(button("Skip for now"), undefined);
-    assert.ok(doc.querySelector("#request-step-4 svg.request-art"));
+    assertStep(3, "Thread edit from step 3 returns to step 3");
+    assert.equal(doc.getElementById("request-step-3-hint").textContent, "Choose any interests, pace, or notes.");
     const draft = field("tripDescription");
     assert.equal(draft.tagName, "TEXTAREA");
-    assert.equal(draft.getAttribute("rows"), "7");
-    assert.equal(active(), "tripDescription");
+    assert.equal(draft.getAttribute("rows"), "4");
     assert.equal(draft.name, "additionalRequirements");
     assert.equal(draft.maxLength, ADDITIONAL_REQUIREMENTS_MAX);
     assert.equal(draft.value, "");
     assert.equal(doc.getElementById("request-describe-count").textContent, `0/${ADDITIONAL_REQUIREMENTS_MAX}`);
     for (const hint of ["seafood", "spicy", "taxis", "culture", "older adult", "50 km", "per day"]) assert.ok(draft.placeholder.includes(hint), hint);
     assert.equal(doc.querySelector(".request-draft-note"), null, "No draft-only note");
-    assert.equal(doc.querySelector(".request-tag-groups"), null, "Step 4 quick preference tags are removed");
-    await click("Skip optional →");
-    assertStep(5, "Skip optional on Step 4 advances to Review");
+    await click("Next");
+    assertStep(4, "Next advances cleanly from optional Step 3 to Review (Step 4)");
     await click("Back");
-    assertStep(4);
+    assertStep(3);
+    await actOn(() => {
+      doc.querySelector('[name="interest"][value="culture"]').click();
+      doc.querySelector('[name="interest"][value="nature"]').click();
+    });
     await fill("tripDescription", "We love seafood.\nOne of us is an older adult.");
     assert.equal(doc.getElementById("request-describe-count").textContent, `${"We love seafood.\nOne of us is an older adult.".length}/${ADDITIONAL_REQUIREMENTS_MAX}`);
     assert.ok(draft.getAttribute("aria-describedby").includes("request-describe-count"));
     assert.equal(doc.querySelector(".request-draft-note"), null);
     await click("Next");
-    assertStep(5);
+    assertStep(4);
     assert.equal(field("tripDescription").value, "We love seafood.\nOne of us is an older adult.", "Next keeps the draft");
     await click("Back");
     assert.equal(field("tripDescription").value, "We love seafood.\nOne of us is an older adult.", "Back keeps the draft");
     await click("Next");
 
-    // Review summary with draft shown as prose, no structured drawer, Edit returns to the right step.
-    assert.equal(doc.querySelector(".request-review-trip-name"), null, "Trip name summary banner is removed");
+    // Review summary with tripId + tripName input, draft shown as prose, Edit returns to the right step and focuses control.
+    assertStep(4);
+    assert.ok(doc.querySelector(".review-trip-name-box"));
+    assert.match(field("tripId").value, /^trip-[a-z0-9]{8}$/);
+    assert.equal(field("tripName").value, defaultTripName({ departureLocation: "Hue", startDate: startCross }));
+    assert.equal(field("tripName").maxLength, TRIP_NAME_MAX);
     const rows = () => Object.fromEntries([...doc.querySelectorAll(".request-review > div")].map(row => [row.querySelector("dt").textContent, row.querySelector("dd").textContent]));
     assert.deepEqual(rows(), {
       "Leaving from": "Hue",
@@ -347,37 +358,42 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
       "Trip pace": "Balanced",
       "Extra description": "We love seafood.\nOne of us is an older adult.",
     });
-    assert.equal(doc.querySelectorAll(".wizard-summary-panel .request-thread-item").length, 5, "All five answered items stay editable in the summary panel on review");
+    assert.equal(doc.querySelectorAll(".wizard-summary-panel .request-thread-item").length, 4, "All four answered items stay editable in the summary panel on review");
     assert.equal(doc.querySelector(".request-draft-note, #request-review-draft-note"), null, "Draft-only note is removed");
     assert.equal(form.querySelector("details"), null, "Advanced options drawer is removed");
     for (const name of ["characteristics", "maxDistanceKm", "maxTravelTimeMinutes", "appliesTo", "transportation", "diningPreferred"]) assert.equal(field(name), null, name);
     assert.equal(form.querySelector("[name='description'], [name='prompt'], [name='tripDescription']"), null);
     assert.equal(new FormData(form).get("additionalRequirements"), "We love seafood.\nOne of us is an older adult.");
-    await click("Edit description");
+    await click("Edit style");
+    assertStep(3);
+    assert.equal(active(), "styleCultural", "Edit style focuses #styleCultural");
+    await click("Back to review");
     assertStep(4);
+    await click("Edit description");
+    assertStep(3);
+    assert.equal(active(), "tripDescription", "Edit description focuses #tripDescription");
     await fill("tripDescription", "We love seafood and prefer taxis.");
     await click("Back to review");
-    assertStep(5);
+    assertStep(4);
     assert.equal(rows()["Extra description"], "We love seafood and prefer taxis.");
     await click("Edit travelers");
     assertStep(2);
     assert.equal(field("travelerCount").value, "7");
-    // Editing Step 2 keeps Step 2's question & answer visible AND highlighted as active, and keeps Steps 3 & 4 visible!
+    // Editing Step 2 keeps Step 2's question & answer visible AND highlighted as active, and keeps Step 3 visible!
     const currentThreadItem = doc.querySelector(".wizard-summary-panel .request-thread-item.is-current");
     assert.ok(currentThreadItem, "Answered active question stays rendered as .request-thread-item.is-current");
     assert.equal(currentThreadItem.getAttribute("aria-current"), "step");
     assert.ok(currentThreadItem.textContent.includes("Who is going"));
     assert.equal([...doc.querySelectorAll(".wizard-summary-panel .request-thread-item")].some(node => node.textContent.includes("What kind of trip should we prioritize")), true, "Step 3 remains visible in summary panel when editing Step 2");
-    assert.equal([...doc.querySelectorAll(".wizard-summary-panel .request-thread-item")].some(node => node.textContent.includes("anything else you’d like to describe")), true, "Step 4 remains visible in summary panel when editing Step 2");
     assert.equal(button("Back to review").type, "submit");
     await click("Back to review");
-    assertStep(5);
+    assertStep(4);
     await click("Edit dates");
     await click("Back to review");
     assert.equal(rows().When, `${showDate(startCross)} – ${showDate(endCross)} · ${MAX_TRIP_DAYS} days`);
     assert.equal(doc.querySelector(".wizard-substeps"), null, "6-pill sub-step bar is removed");
     // Back/Next keeps every earlier answer, including the draft.
-    for (let index = 4; index >= 0; index -= 1) { await click("Back"); assertStep(index); }
+    for (let index = 3; index >= 0; index -= 1) { await click("Back"); assertStep(index); }
     assert.equal(field("departureLocation").value, "Hue");
     await click("Next");
     assertStep(1);
@@ -390,7 +406,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(button("Back to review"), undefined);
     await click("Next");
     assertStep(1, "Thread edit returns to the dates question we left");
-    for (let index = 2; index <= 5; index += 1) { await click("Next"); assertStep(index); }
+    for (let index = 2; index <= 4; index += 1) { await click("Next"); assertStep(index); }
     assert.equal(field("budgetAmount").value, "7,000,000");
     assert.equal(field("budgetSlider").value, "7000000");
     assert.equal(field("tripDescription").value, "We love seafood and prefer taxis.");
@@ -405,18 +421,23 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(field("departureLocation").getAttribute("aria-invalid"), "true");
     await fill("departureLocation", "Hue");
     await click("Back to review");
-    assertStep(5);
+    assertStep(4);
     assert.equal(apiCalls(), 0);
 
     // A destination 422 stays on review with one short message: no field error, no city list.
     const longMessage = "Destination is not supported by the current dataset. Choose one of: Da Nang, Hue.";
-    fetchImpl = async url => ({ ok: false, status: 422, json: async () => ({ detail: { errors: [{ loc: ["preferences", "destination"], msg: longMessage }], missing: [], conflicts: [], messages: [longMessage] } }) });
+    fetchImpl = async url => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) {
+        return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      }
+      return { ok: false, status: 422, json: async () => ({ detail: { errors: [{ loc: ["preferences", "destination"], msg: longMessage }], missing: [], conflicts: [], messages: [longMessage] } }) };
+    };
     await click("Edit destination");
     await fill("destination", "Atlantis");
     await click("Back to review");
     await click("Create itinerary");
     assert.equal(apiCalls(), 1);
-    assertStep(5, "Unsupported destination stays on review");
+    assertStep(4, "Unsupported destination stays on review");
     assert.equal(doc.getElementById("destination-error"), null, "No destination error under the field");
     assert.equal(field("destination").hasAttribute("aria-invalid"), false);
     assert.equal(doc.getElementById("request-form-error").textContent, "We couldn't plan a trip to that destination. Edit it or skip it to get suggestions.");
@@ -426,44 +447,65 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await click("Edit destination");
     await fill("destination", "");
     await click("Back to review");
-    assertStep(5, "Clearing the destination while editing returns to review");
-    fetchImpl = async () => ({ ok: false, status: 422, json: async () => ({ detail: { errors: [{ loc: ["body", "budget", "amount"], msg: "Budget too large." }] } }) });
+    assertStep(4, "Clearing the destination while editing returns to review");
+    fetchImpl = async url => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      return { ok: false, status: 422, json: async () => ({ detail: { errors: [{ loc: ["body", "budget", "amount"], msg: "Budget too large." }] } }) };
+    };
     await click("Create itinerary");
     assertStep(2);
     assert.equal(active(), "budgetAmount");
     await click("Back to review");
 
-    fetchImpl = async () => ({ ok: false, status: 422, json: async () => ({ detail: { missing: ["travelers.count"] } }) });
+    fetchImpl = async url => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      return { ok: false, status: 422, json: async () => ({ detail: { missing: ["travelers.count"] } }) };
+    };
     await click("Create itinerary");
     assertStep(2, "Server-missing traveler count returns to travelers");
     assert.equal(active(), "travelerCount");
     await click("Back to review");
-    fetchImpl = async () => ({ ok: false, status: 422, json: async () => ({ detail: { messages: ["Dates conflict with the destination season."] } }) });
+    fetchImpl = async url => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      return { ok: false, status: 422, json: async () => ({ detail: { messages: ["Dates conflict with the destination season."] } }) };
+    };
     await click("Create itinerary");
-    assertStep(5, "Form-level errors stay on review");
+    assertStep(4, "Form-level errors stay on review");
     assert.equal(active(), "request-form-error");
     assert.equal(doc.getElementById("request-form-error").textContent, "Dates conflict with the destination season.");
-    fetchImpl = async () => { throw new TypeError("network down"); };
+    fetchImpl = async url => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      throw new TypeError("network down");
+    };
     await click("Create itinerary");
-    assertStep(5);
+    assertStep(4);
     assert.equal(doc.getElementById("request-form-error").textContent, "Could not send the request.");
     // Server errors for fields the form does not show become a visible request-level message.
-    fetchImpl = async () => ({ ok: false, status: 422, json: async () => ({ detail: { errors: [{ loc: ["body", "limits", "maxDistanceKm"], msg: "Distance must be positive." }] } }) });
+    fetchImpl = async url => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      return { ok: false, status: 422, json: async () => ({ detail: { errors: [{ loc: ["body", "limits", "maxDistanceKm"], msg: "Distance must be positive." }] } }) };
+    };
     await click("Create itinerary");
-    assertStep(5);
+    assertStep(4);
     assert.equal(doc.getElementById("request-form-error").textContent, "Distance must be positive.");
     assert.equal(active(), "request-form-error");
 
-    fetchImpl = async () => ({ ok: false, status: 422, json: async () => ({ detail: { errors: [{ loc: ["body", "additionalRequirements"], msg: "Extra description must be 500 characters or fewer." }] } }) });
+    fetchImpl = async url => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      return { ok: false, status: 422, json: async () => ({ detail: { errors: [{ loc: ["body", "additionalRequirements"], msg: "Extra description must be 500 characters or fewer." }] } }) };
+    };
     await click("Create itinerary");
-    assertStep(4, "additionalRequirements errors return to the describe question");
+    assertStep(3, "additionalRequirements errors return to Step 3 (Style & Notes)");
     assert.equal(doc.getElementById("additionalRequirements-error").textContent, "Extra description must be 500 characters or fewer.");
     assert.equal(active(), "tripDescription");
     await click("Back to review");
 
     // Successful final submit sends the exact contract payload once.
+    await fill("tripName", "Hue Seafood Getaway");
     const payload = buildPayload(new FormData(form));
     assert.deepEqual(payload, {
+      tripId: field("tripId").value,
+      tripName: "Hue Seafood Getaway",
       travelPeriod: { startDate: startCross, endDate: endCross },
       durationDays: MAX_TRIP_DAYS,
       departureLocation: "Hue",
@@ -472,7 +514,10 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
       preferences: { interests: [{ type: "culture" }, { type: "nature" }] },
       additionalRequirements: "We love seafood and prefer taxis.",
     });
-    fetchImpl = async () => ({ ok: true, json: async () => ({ valid: true, data: payload }) });
+    fetchImpl = async url => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      return { ok: true, json: async () => ({ valid: true, data: payload }) };
+    };
     fetchCalls = [];
     await click("Create itinerary");
     assert.deepEqual(fetchCalls, [{ url: "/api/v1/requests/validate", payload }]);
@@ -484,7 +529,8 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await actOn(() => root.unmount());
     root = createRoot(doc.querySelector("#root"));
     await actOn(() => root.render(React.createElement(MemoryRouter, null, React.createElement(HomePage))));
-    assertStep(5, "Returning after submit opens the review screen with saved answers");
+    assertStep(4, "Returning after submit opens the review screen with saved answers");
+    assert.equal(field("tripName").value, "Hue Seafood Getaway");
     const hydratedRows = Object.fromEntries([...doc.querySelectorAll(".request-review > div")].map(row => [row.querySelector("dt").textContent, row.querySelector("dd").textContent]));
     assert.equal(hydratedRows["Leaving from"], "Hue");
     assert.equal(hydratedRows.Travelers, "7 travelers");
@@ -506,12 +552,15 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     const clean = doc.querySelector("form");
     assertStep(0);
     assert.equal(active(), "departureLocation");
-    for (const name of ["departureLocation", "destination", "travelerCount", "budgetAmount", "tripDescription"]) assert.equal(field(name).value, "", name);
-    assert.equal(field("startDate").value, "");
-    assert.equal(field("durationDays").value, "");
-    assert.equal(field("budgetSlider").value, "1000000");
+    for (const name of ["departureLocation", "destination", "tripDescription"]) assert.equal(field(name).value, "", name);
+    assert.equal(field("startDate").value, today);
+    assert.equal(field("durationDays").value, "2");
+    assert.equal(field("endDate").value, addDaysIso(today, 1));
+    assert.equal(field("travelerCount").value, "2");
+    assert.equal(field("budgetAmount").value, "5,000,000");
+    assert.equal(field("budgetSlider").value, "5000000");
     assert.equal(field("budgetSlider").max, "80000000");
-    assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "Budget not set");
+    assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "5,000,000 VND");
     assert.equal(clean.querySelector('[name="periodMode"]'), null);
     assert.equal(clean.querySelector(".request-draft-note"), null);
     assert.equal(doc.getElementById("request-describe-count").textContent, `0/${ADDITIONAL_REQUIREMENTS_MAX}`);
@@ -536,10 +585,17 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await fill("budgetAmount", "70123456");
     await click("Next");
     await click("Next");
-    await click("Next");
-    assertStep(5);
+    assertStep(4);
     const custom = buildPayload(new FormData(doc.querySelector("form")));
-    assert.deepEqual(custom, { travelPeriod: { startDate: startCross, endDate: endCross }, durationDays: MAX_TRIP_DAYS, departureLocation: "Ha Noi", travelers: { count: 6 }, budget: { amount: 70000000, currency: "VND", scope: "group" } });
+    assert.deepEqual(custom, {
+      tripId: field("tripId").value,
+      tripName: defaultTripName({ departureLocation: "Ha Noi", startDate: startCross }),
+      travelPeriod: { startDate: startCross, endDate: endCross },
+      durationDays: MAX_TRIP_DAYS,
+      departureLocation: "Ha Noi",
+      travelers: { count: 6 },
+      budget: { amount: 70000000, currency: "VND", scope: "group" },
+    });
     assert.equal(custom.preferences?.destination, undefined, "Skipped destination is omitted, never filled in");
     assert.equal(field("budgetSlider").value, "70000000");
 
@@ -547,16 +603,17 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await click("Clear form");
     assertStep(0);
     await actOn(() => doc.querySelector('[data-testid="quick-example-danang-2d"]').click());
-    assertStep(5, "Quick example jumps to Review");
+    assertStep(4, "Quick example jumps to Review");
     const exampleRows = Object.fromEntries([...doc.querySelectorAll(".request-review > div")].map(row => [row.querySelector("dt").textContent, row.querySelector("dd").textContent]));
     assert.equal(exampleRows["Leaving from"], "Hồ Chí Minh");
     assert.equal(exampleRows["Going to"], "Đà Nẵng");
     assert.equal(exampleRows["Trip pace"], "Balanced");
     await click("Edit pace");
     assertStep(3);
+    assert.equal(doc.activeElement?.getAttribute("data-testid"), "trip-pace-balanced");
     await actOn(() => doc.querySelector('[data-testid="trip-pace-relaxed"]').click());
     await click("Back to review");
-    assertStep(5);
+    assertStep(4);
     const relaxedPayload = buildPayload(new FormData(doc.querySelector("form")));
     assert.equal(relaxedPayload.preferences.destination, "Đà Nẵng");
     assert.match(relaxedPayload.additionalRequirements, /^Trip pace: Relaxed/);

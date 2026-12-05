@@ -8,7 +8,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import React, { act } from "react";
 import {
   MAX_TRIP_DAYS, buildPayload, localTodayIso, localYearMonth, addDaysIso, addMonthsYm, addYearsIso,
-  tripLimitHint, formatReturnLabel,
+  tripLimitHint, formatReturnLabel, computeFallbackBudgetSuggestion,
 } from "./travelRequest.js";
 
 const today = localTodayIso();
@@ -40,6 +40,18 @@ test("M1 date limits: start date, 1–3 day cards, computed return date, start c
     IS_REACT_ACT_ENVIRONMENT: true,
     fetch: async (url) => {
       if (url === "/api/v1/destinations") return { ok: true, json: async () => ({ destinations: [] }) };
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) {
+        const parsed = new URL(url, "http://localhost");
+        return {
+          ok: true,
+          json: async () => computeFallbackBudgetSuggestion({
+            destination: parsed.searchParams.get("destination") || "",
+            departure: parsed.searchParams.get("departure") || "",
+            durationDays: Number(parsed.searchParams.get("durationDays")) || 2,
+            travelers: Number(parsed.searchParams.get("travelers")) || 2,
+          }),
+        };
+      }
       return { ok: true, json: async () => ({ valid: true }) };
     },
   };
@@ -86,10 +98,12 @@ test("M1 date limits: start date, 1–3 day cards, computed return date, start c
     assert.equal(field("startDate").max, startMax);
     assert.equal(field("endDate").type, "hidden");
     assert.equal(doc.querySelector('#request-step-1 input[type="number"]'), null);
-    assert.equal(field("startDate").value, "", "Fresh startDate is empty");
-    assert.equal(field("durationDays").value, "", "Fresh durationDays is empty");
+    assert.equal(field("startDate").value, today, "Fresh startDate defaults to today");
+    assert.equal(field("durationDays").value, "2", "Fresh durationDays defaults to 2");
+    assert.equal(field("endDate").value, addDaysIso(today, 1), "Fresh endDate defaults to tomorrow");
     assert.equal(doc.querySelector(".request-date-chips"), null, "Quick date chips are removed");
     assert.equal(doc.querySelector(".request-date-prefill-note"), null, "Prefill note is removed");
+    await fill("startDate", "");
     await click("Next");
     assert.deepEqual(visible(), [1], "Empty startDate enforces required validation");
     assert.equal(doc.getElementById("startDate-error").textContent, "This field is required.");
@@ -131,8 +145,7 @@ test("M1 date limits: start date, 1–3 day cards, computed return date, start c
     await fill("budgetAmount", "2000000");
     await click("Next");
     await click("Next");
-    await click("Next");
-    assert.deepEqual(visible(), [5]);
+    assert.deepEqual(visible(), [4]);
     assert.equal(when(), `${showDate(startCross)} – ${showDate(endCross)} · ${MAX_TRIP_DAYS} days`);
     const payload = buildPayload(new FormData(doc.querySelector("form")));
     assert.deepEqual(payload.travelPeriod, { startDate: startCross, endDate: endCross });

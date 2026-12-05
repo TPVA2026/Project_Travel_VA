@@ -101,6 +101,15 @@ test('deriveTripTitle formats destination, days, and date ranges cleanly', () =>
     }),
     'Đà Nẵng · 1 day (14 Dec)'
   )
+  assert.equal(
+    deriveTripTitle({
+      tripName: '  Hue Heritage Escape  ',
+      preferences: { destination: 'Huế' },
+      durationDays: 3,
+      travelPeriod: { startDate: '2026-12-14', endDate: '2026-12-16' },
+    }),
+    'Hue Heritage Escape'
+  )
   assert.equal(deriveTripTitle(null, 'Hội An'), 'Hội An')
   assert.equal(deriveTripTitle(null, ''), 'Untitled trip')
 })
@@ -222,4 +231,25 @@ test('deleteLocalTrip removes trip, clears active current trip id when matching,
   assert.equal(remaining[0].id, 'trip-1')
   assert.equal(sessionStore.has(CURRENT_TRIP_ID_KEY), false)
   assert.equal(dispatchedEvents.some((e) => e?.type === 'tpva-local-trips-changed'), true)
+})
+
+test('saveCurrentTripSnapshot prefers request.tripId and updates the same trip in place', () => {
+  resetMocks()
+  const request = {
+    tripId: 'trip-abcd1234',
+    tripName: 'Da Nang Escape',
+    departureLocation: 'Hà Nội',
+    preferences: { destination: 'Đà Nẵng' },
+    durationDays: 2,
+  }
+  const first = saveCurrentTripSnapshot({ request })
+  assert.equal(first.id, 'trip-abcd1234')
+  assert.equal(first.title, 'Da Nang Escape')
+
+  const second = saveCurrentTripSnapshot({
+    request: { ...request, durationDays: 3 },
+    selectedPlan: { id: 'plan-1', planId: 'plan-1', destination: 'Đà Nẵng' },
+  })
+  assert.equal(second.id, 'trip-abcd1234')
+  assert.equal(getLocalTrips().length, 1)
 })

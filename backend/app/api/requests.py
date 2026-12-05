@@ -1,8 +1,9 @@
 from typing import Any
 
-from fastapi import APIRouter, Body, HTTPException
+from fastapi import APIRouter, Body, HTTPException, Query
 from pydantic import ValidationError
 
+from app.services.budget_suggestion_service import suggest_trip_budget
 from app.services.input_service import (
     validate_travel_request,
     request_problems,
@@ -13,6 +14,27 @@ router = APIRouter(
     prefix="/api/v1/requests",
     tags=["Requests"],
 )
+
+
+@router.get("/budget-suggestion")
+def get_budget_suggestion(
+    destination: str | None = None,
+    departure: str | None = None,
+    duration_days: int = Query(default=2, alias="durationDays", ge=1, le=30),
+    travelers: int = Query(default=2, ge=1, le=99),
+):
+    try:
+        return suggest_trip_budget(
+            destination=destination,
+            departure=departure,
+            duration_days=duration_days,
+            travelers=travelers,
+        )
+    except (OSError, ValueError) as exc:
+        raise HTTPException(
+            status_code=500,
+            detail={"code": "DATASET_ERROR", "message": "Unable to compute budget suggestion."},
+        ) from exc
 
 
 

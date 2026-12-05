@@ -963,6 +963,37 @@ export async function runItineraryPipeline(payload, opts = {}) {
   }
 }
 
+export async function fetchBudgetSuggestion({
+  destination = "",
+  departure = "",
+  durationDays = 2,
+  travelers = 2,
+  signal,
+} = {}) {
+  const query = new URLSearchParams({
+    destination: String(destination ?? "").trim(),
+    departure: String(departure ?? "").trim(),
+    durationDays: String(durationDays ?? 2),
+    travelers: String(travelers ?? 2),
+  });
+  const res = await fetch(
+    apiUrl(`/api/v1/requests/budget-suggestion?${query}`),
+    signal ? { signal } : undefined
+  );
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const error = new Error(
+      body.detail?.message ||
+        (typeof body.detail === "string" ? body.detail : "") ||
+        "Could not load budget suggestion."
+    );
+    error.status = res.status;
+    error.body = body;
+    throw error;
+  }
+  return body;
+}
+
 export async function validateTravelRequest(payload) {
   const res = await fetch(apiUrl("/api/v1/requests/validate"), {
     method: "POST",

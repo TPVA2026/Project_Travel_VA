@@ -146,6 +146,9 @@ function writeLocalTrips(trips) {
  * @returns {string}
  */
 export function deriveTripTitle(request, fallbackDestination = '') {
+  const customName = String(request?.tripName || '').trim()
+  if (customName) return customName
+
   const destination =
     String(request?.preferences?.destination || '').trim() ||
     String(fallbackDestination || '').trim()
@@ -214,6 +217,7 @@ export function saveCurrentTripSnapshot({
   const existingTrips = getLocalTrips()
   const resolvedId = String(
     id ||
+      resolvedRequest?.tripId ||
       session?.getItem(CURRENT_TRIP_ID_KEY) ||
       globalThis.crypto?.randomUUID?.() ||
       `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
