@@ -3,19 +3,38 @@ import { useNavigate } from "react-router-dom";
 import Icon from "../common/Icon.jsx";
 import { BusIllustration } from "../common/Illustrations.jsx";
 import ProvinceInput from "./ProvinceInput.jsx";
-import { saveTripForResults, validateTravelRequest } from "../../services/api";
-import { buildPayload, clientErrors, serverFieldErrors, valueErrors, progressOf, formatBudgetInput, normalizeBudgetInput, inclusiveDays, isSoloTravelerCount, ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, tripLimitHint, startDateBounds, isValidTripDays, endDateFromLength, formatReturnLabel, formatBangkokDate, isIsoDate, MIN_BUDGET_VND, INTERESTS, TRIP_PACES, DEFAULT_TRIP_PACE, paceLabel, extractPaceFromRequirements, localTodayIso, addDaysIso } from "./travelRequest";
+import { fetchBudgetSuggestion, saveTripForResults, validateTravelRequest } from "../../services/api";
+import { buildPayload, clientErrors, serverFieldErrors, valueErrors, progressOf, formatBudgetInput, normalizeBudgetInput, inclusiveDays, isSoloTravelerCount, ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, tripLimitHint, startDateBounds, isValidTripDays, endDateFromLength, formatReturnLabel, formatBangkokDate, isIsoDate, MIN_BUDGET_VND, INTERESTS, TRIP_PACES, DEFAULT_TRIP_PACE, paceLabel, extractPaceFromRequirements, localTodayIso, localYearMonth, addDaysIso, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion } from "./travelRequest";
 
-// The slider's standard range is 2,000,000..80,000,000 VND. It is not a limit on valid budget
+// The slider's standard range is 1,000,000..80,000,000 VND. It is not a limit on valid budget
 // input: a larger exact amount typed by hand widens the range so the slider can show it.
 export const BUDGET_SLIDER_MAX = 80_000_000;
-const QUICK_TRAVELERS = [1, 2, 3, 4];
+const WIZARD_DRAFT_KEY = "tpva-wizard-draft";
 const PLACES = 0;
 const DATES = 1;
 const PARTY = 2;
 const STYLE = 3;
-const DESCRIBE = 4;
-const REVIEW = 5;
+const REVIEW = REVIEW_STEP;
+const STEP_TITLES = [
+  "Where are you traveling?",
+  "When are you going?",
+  "Who is going, and what's the budget?",
+  "What kind of trip should we prioritize?",
+  "Your trip, ready to review.",
+];
+const STEP_PRIMARY_ID = {
+  [PLACES]: "departureLocation",
+  [DATES]: "startDate",
+  [PARTY]: "travelerCount",
+  [STYLE]: "styleCultural",
+  [REVIEW]: "tripName",
+};
+const TRAVELER_OPTIONS = [
+  { value: "1", label: "traveler" },
+  { value: "2", label: "travelers" },
+  { value: "3", label: "travelers" },
+  { value: "4+", label: "group" },
+];
 const DESCRIPTION_PLACEHOLDER = [
   "For example:",
   "We love seafood but would rather avoid spicy food.",
@@ -33,7 +52,8 @@ const FIELD_STEP = {
   budgetAmount: PARTY, budgetScope: PARTY,
   interests: STYLE,
   tripPace: STYLE,
-  additionalRequirements: DESCRIBE,
+  additionalRequirements: STYLE,
+  tripName: REVIEW,
 };
 const QUICK_EXAMPLES = [
   {
@@ -70,7 +90,53 @@ export const DESTINATION_HINT = "Skip it and we'll suggest destinations based on
 export const DESTINATION_UNAVAILABLE = "We couldn't plan a trip to that destination. Edit it or skip it to get suggestions.";
 const CONTROL_NAME = { interests: "interest" };
 
-const INITIAL_VALUES = {};
+function buildFreshValues(now = new Date()) {
+  const today = localTodayIso(now);
+  const tomorrow = addDaysIso(today, 1);
+  const initialFallback = computeFallbackBudgetSuggestion({
+    destination: "",
+    departure: "",
+    durationDays: Number(DEFAULT_DURATION_DAYS),
+    travelers: Number(DEFAULT_TRAVELER_COUNT),
+  });
+  return {
+    tripId: generateTripId(),
+    tripName: "",
+    departureLocation: "",
+    destination: "",
+    periodType: "dates",
+    startDate: today,
+    endDate: tomorrow,
+    durationDays: DEFAULT_DURATION_DAYS,
+    travelMonth: localYearMonth(now),
+    flexibleDays: DEFAULT_DURATION_DAYS,
+    travelerCount: DEFAULT_TRAVELER_COUNT,
+    budgetAmount: formatBudgetInput(String(initialFallback.recommendedAmountVnd)),
+    budgetScope: "group",
+    interests: [],
+    tripPace: DEFAULT_TRIP_PACE,
+    additionalRequirements: "",
+  };
+}
+
+function formatLiveBudget(rawValue, prevValue = "") {
+  const raw = String(rawValue ?? "");
+  if (raw === "") return "";
+  const cleanDigits = raw.replaceAll(",", "");
+  const isPlainDigits = /^\d+$/.test(cleanDigits) && Number.isSafeInteger(Number(cleanDigits));
+  const isPureDigits = /^\d+$/.test(raw) && Number.isSafeInteger(Number(raw));
+  const isExtendedComma = /^\d{1,3}(,\d{3})+\d+$/.test(raw) && Number.isSafeInteger(Number(cleanDigits));
+  const isValidComma = /^\d{1,3}(,\d{3})+$/.test(raw) && Number.isSafeInteger(Number(cleanDigits));
+  const isBackspacingComma =
+    /^\d{1,3}(,\d{3})+$/.test(prevValue) &&
+    prevValue.length > raw.length &&
+    /^[\d,]+$/.test(raw) &&
+    isPlainDigits;
+  if (isPureDigits || isExtendedComma || isValidComma || isBackspacingComma) {
+    return cleanDigits.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+  return raw;
+}
 
 // Server errors for the destination are not shown on the field (no long city list);
 // they become one short request-level message instead.
@@ -251,50 +317,129 @@ function hydrateFromSaved(saved) {
   const rawAmount = saved.budget?.amount;
   const validAmount = Number.isSafeInteger(Number(rawAmount)) && Number(rawAmount) > 0;
   const amountNum = validAmount ? Number(rawAmount) : 0;
-  const snapped = validAmount ? Math.max(MIN_BUDGET_VND, Math.floor(amountNum / 1000) * 1000) : MIN_BUDGET_VND;
+  const snapped = validAmount ? Math.max(MIN_BUDGET_VND, Math.floor(amountNum / 1_000_000) * 1_000_000) : MIN_BUDGET_VND;
   const { pace, cleanedText } = extractPaceFromRequirements(saved.additionalRequirements);
+  const savedTripName = String(saved.tripName ?? "");
   return {
     values: {
+      tripId: String(saved.tripId ?? "").trim() || generateTripId(),
+      tripName: savedTripName,
       departureLocation: String(saved.departureLocation ?? ""),
       destination: String(saved.preferences?.destination ?? ""),
+      periodType: "dates",
       startDate: String(saved.travelPeriod?.startDate ?? ""),
       endDate: String(saved.travelPeriod?.endDate ?? ""),
       durationDays: saved.durationDays != null ? String(saved.durationDays) : "",
+      travelMonth: localYearMonth(),
+      flexibleDays: saved.durationDays != null ? String(saved.durationDays) : DEFAULT_DURATION_DAYS,
       travelerCount: countStr,
       budgetAmount: validAmount ? formatBudgetInput(String(amountNum)) : "",
-      budgetScope: saved.budget?.scope ?? (isSoloTravelerCount(countStr) ? "perPerson" : "group"),
+      budgetScope: isSoloTravelerCount(countStr) ? "perPerson" : "group",
       interests: Array.isArray(saved.preferences?.interests)
         ? saved.preferences.interests.map(item => item?.type).filter(Boolean)
         : [],
       tripPace: pace,
+      additionalRequirements: cleanedText,
     },
     budgetSliderValue: snapped,
     budgetSliderMax: Math.max(BUDGET_SLIDER_MAX, amountNum),
     budgetIsSet: validAmount,
+    budgetTouched: true,
+    tripNameTouched: Boolean(savedTripName.trim()),
     descriptionDraft: cleanedText,
   };
 }
 
-export default function TravelForm() {
+function readWizardDraft() {
+  try {
+    if (typeof window === "undefined" || !window.sessionStorage) return null;
+    const raw = window.sessionStorage.getItem(WIZARD_DRAFT_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || !parsed.values || typeof parsed.values !== "object") {
+      return null;
+    }
+    const step = Number.isInteger(parsed.step) && parsed.step >= PLACES && parsed.step <= REVIEW ? parsed.step : PLACES;
+    const reached = Array.isArray(parsed.reached)
+      ? parsed.reached.filter(item => Number.isInteger(item) && item >= PLACES && item <= REVIEW)
+      : [];
+    return {
+      fromDraft: true,
+      step,
+      values: {
+        tripId: String(parsed.values.tripId ?? "").trim() || generateTripId(),
+        tripName: String(parsed.values.tripName ?? ""),
+        departureLocation: String(parsed.values.departureLocation ?? ""),
+        destination: String(parsed.values.destination ?? ""),
+        periodType: String(parsed.values.periodType ?? "dates"),
+        startDate: String(parsed.values.startDate ?? ""),
+        endDate: String(parsed.values.endDate ?? ""),
+        durationDays: String(parsed.values.durationDays ?? ""),
+        travelMonth: String(parsed.values.travelMonth ?? localYearMonth()),
+        flexibleDays: String(parsed.values.flexibleDays ?? DEFAULT_DURATION_DAYS),
+        travelerCount: String(parsed.values.travelerCount ?? ""),
+        budgetAmount: String(parsed.values.budgetAmount ?? ""),
+        budgetScope: String(parsed.values.budgetScope ?? "group"),
+        interests: Array.isArray(parsed.values.interests) ? parsed.values.interests.map(String) : [],
+        tripPace: String(parsed.values.tripPace ?? DEFAULT_TRIP_PACE),
+        additionalRequirements: String(parsed.values.additionalRequirements ?? parsed.descriptionDraft ?? ""),
+      },
+      budgetSliderValue: Number.isFinite(Number(parsed.budgetSliderValue)) ? Number(parsed.budgetSliderValue) : MIN_BUDGET_VND,
+      budgetSliderMax: Number.isFinite(Number(parsed.budgetSliderMax)) ? Math.max(BUDGET_SLIDER_MAX, Number(parsed.budgetSliderMax)) : BUDGET_SLIDER_MAX,
+      budgetIsSet: Boolean(parsed.budgetIsSet),
+      budgetTouched: Boolean(parsed.budgetTouched),
+      tripNameTouched: Boolean(parsed.tripNameTouched),
+      descriptionDraft: String(parsed.descriptionDraft ?? ""),
+      reached,
+    };
+  } catch {
+    return null;
+  }
+}
+
+export default function TravelForm({ onValidated } = {}) {
   const navigate = useNavigate();
   const formRef = useRef(null);
-  const [initialData, setInitialData] = useState(() => hydrateFromSaved(readSavedTripRequest()));
-  const [step, setStep] = useState(() => (initialData ? REVIEW : 0));
+  const [initialData, setInitialData] = useState(() => readWizardDraft() ?? hydrateFromSaved(readSavedTripRequest()));
+  const [formSeed, setFormSeed] = useState(() => initialData?.values ?? buildFreshValues());
+  const [step, setStep] = useState(() => (initialData?.fromDraft ? initialData.step : (initialData ? REVIEW : 0)));
   const [editing, setEditing] = useState(false);
-  const [values, setValues] = useState(() => initialData?.values ?? INITIAL_VALUES);
-  const [budgetSliderValue, setBudgetSliderValue] = useState(() => initialData?.budgetSliderValue ?? MIN_BUDGET_VND);
+  const [values, setValues] = useState(() => initialData?.values ?? formSeed);
+  const [budgetSuggestion, setBudgetSuggestion] = useState(() => {
+    const seed = initialData?.values ?? formSeed;
+    return computeFallbackBudgetSuggestion({
+      destination: seed.destination,
+      departure: seed.departureLocation,
+      durationDays: Number(seed.durationDays) || Number(DEFAULT_DURATION_DAYS),
+      travelers: Number(seed.travelerCount) || Number(DEFAULT_TRAVELER_COUNT),
+    });
+  });
+  const [budgetSliderValue, setBudgetSliderValue] = useState(() => {
+    if (initialData?.budgetSliderValue) return initialData.budgetSliderValue;
+    const raw = Number(normalizeBudgetInput(formSeed.budgetAmount));
+    return Number.isSafeInteger(raw) && raw >= MIN_BUDGET_VND ? raw : MIN_BUDGET_VND;
+  });
   const [budgetSliderMax, setBudgetSliderMax] = useState(() => initialData?.budgetSliderMax ?? BUDGET_SLIDER_MAX);
-  const [budgetIsSet, setBudgetIsSet] = useState(() => initialData?.budgetIsSet ?? false);
+  const [budgetIsSet, setBudgetIsSet] = useState(() => initialData?.budgetIsSet ?? Boolean(formSeed.budgetAmount));
   const [formKey, setFormKey] = useState(0);
   const [errors, setErrors] = useState({});
   const [bad, setBad] = useState({});
   const [submitted, setSubmitted] = useState(false);
   const [sending, setSending] = useState(false);
   const [descriptionDraft, setDescriptionDraft] = useState(() => initialData?.descriptionDraft ?? "");
-  const [reached, setReached] = useState(() => (initialData ? new Set([PLACES, DATES, PARTY, STYLE, DESCRIBE]) : new Set()));
+  const [reached, setReached] = useState(() => (
+    initialData?.fromDraft
+      ? new Set(initialData.reached)
+      : (initialData ? new Set([PLACES, DATES, PARTY, STYLE, REVIEW]) : new Set())
+  ));
   const [returnStep, setReturnStep] = useState(null);
   const [formErrorFocus, setFormErrorFocus] = useState(0);
   const [focusRequest, setFocusRequest] = useState(null);
+  const [groupExpanded, setGroupExpanded] = useState(() => Number(initialData?.values?.travelerCount ?? "") >= 4);
+  const hasInteractedRef = useRef(Boolean(initialData?.fromDraft));
+  const prevBudgetRef = useRef(initialData?.values?.budgetAmount ?? formSeed.budgetAmount ?? "");
+  const budgetTouchedRef = useRef(Boolean(initialData?.budgetTouched));
+  const tripNameTouchedRef = useRef(Boolean(initialData?.tripNameTouched));
 
   // Runs after the alert renders, so a request-level error is announced and focusable.
   useEffect(() => {
@@ -304,9 +449,16 @@ export default function TravelForm() {
   useEffect(() => {
     if (!focusRequest) return undefined;
     const section = formRef.current?.querySelector(`[data-step="${focusRequest.step}"]`);
-    const wanted = focusRequest.name ? CONTROL_NAME[focusRequest.name] ?? focusRequest.name : null;
-    const control = wanted && [...(section?.querySelectorAll(`[data-error-for="${wanted}"], [name="${wanted}"]`) ?? [])].find(node => node.type !== "hidden" && !node.disabled);
-    (control || section?.querySelector("[data-step-focus]:not([disabled])"))?.focus({ preventScroll: true });
+    let control = focusRequest.focusSelector ? section?.querySelector(focusRequest.focusSelector) : null;
+    if (control && (control.type === "hidden" || control.disabled)) control = null;
+    if (!control && focusRequest.name) {
+      const wanted = CONTROL_NAME[focusRequest.name] ?? focusRequest.name;
+      control = [...(section?.querySelectorAll(`[data-error-for="${wanted}"], [name="${wanted}"]`) ?? [])]
+        .find(node => node.type !== "hidden" && !node.disabled) || null;
+    }
+    const primary = STEP_PRIMARY_ID[focusRequest.step] ? section?.querySelector(`#${STEP_PRIMARY_ID[focusRequest.step]}`) : null;
+    const fallbackPrimary = primary && primary.type !== "hidden" && !primary.disabled ? primary : null;
+    (control || section?.querySelector("[data-step-focus]:not([disabled])") || fallbackPrimary)?.focus({ preventScroll: true });
 
     const adjustScroll = () => {
       const scrollTarget = formRef.current?.querySelector(".request-topbar") || formRef.current?.closest(".plan-panel") || section || formRef.current;
@@ -339,27 +491,95 @@ export default function TravelForm() {
 
   useEffect(() => {
     const form = formRef.current;
-    if (!form || !initialData) return;
+    if (!form) return;
     const durationEl = form.elements.namedItem("durationDays");
     const endEl = form.elements.namedItem("endDate");
-    if (durationEl && initialData.values.durationDays) durationEl.value = initialData.values.durationDays;
-    if (endEl && initialData.values.endDate) endEl.value = initialData.values.endDate;
-  }, [formKey, initialData]);
+    if (durationEl) durationEl.value = formSeed.durationDays ?? "";
+    if (endEl) endEl.value = formSeed.endDate ?? "";
+  }, [formKey, formSeed]);
 
-  // One traveler is always per person, with no switch. Two or more default to a group total.
+  useEffect(() => {
+    if (!hasInteractedRef.current) return;
+    try {
+      if (typeof window === "undefined" || !window.sessionStorage) return;
+      window.sessionStorage.setItem(
+        WIZARD_DRAFT_KEY,
+        JSON.stringify({
+          step,
+          values,
+          budgetSliderValue,
+          budgetSliderMax,
+          budgetIsSet,
+          budgetTouched: budgetTouchedRef.current,
+          tripNameTouched: tripNameTouchedRef.current,
+          descriptionDraft,
+          reached: [...reached],
+        })
+      );
+    } catch {}
+  }, [step, values, budgetSliderValue, budgetSliderMax, budgetIsSet, descriptionDraft, reached]);
+
+  useEffect(() => {
+    let cancelled = false;
+    const controller = typeof AbortController === "function" ? new AbortController() : null;
+    const parsedDays = isValidTripDays(values.durationDays)
+      ? Number(values.durationDays)
+      : (inclusiveDays(values.startDate, values.endDate) || Number(DEFAULT_DURATION_DAYS));
+    const parsedTravelers = Number(values.travelerCount);
+    const effectiveTravelers = Number.isInteger(parsedTravelers) && parsedTravelers >= 1
+      ? parsedTravelers
+      : Number(DEFAULT_TRAVELER_COUNT);
+
+    const applySuggestion = (nextSuggestion) => {
+      setBudgetSuggestion(nextSuggestion);
+      if (budgetTouchedRef.current) return;
+      const rec = Number(nextSuggestion?.recommendedAmountVnd);
+      if (!Number.isFinite(rec) || rec < MIN_BUDGET_VND) return;
+      const formatted = formatBudgetInput(String(rec));
+      const budgetInput = formRef.current?.elements.namedItem("budgetAmount");
+      if (budgetInput && budgetInput.value !== formatted) {
+        budgetInput.value = formatted;
+      }
+      prevBudgetRef.current = formatted;
+      setBudgetIsSet(true);
+      setBudgetSliderValue(rec);
+      setBudgetSliderMax((prevMax) => Math.max(BUDGET_SLIDER_MAX, prevMax, rec));
+      setValues((prev) => (prev.budgetAmount === formatted ? prev : { ...prev, budgetAmount: formatted }));
+    };
+
+    const fallback = computeFallbackBudgetSuggestion({
+      destination: values.destination,
+      departure: values.departureLocation,
+      durationDays: parsedDays,
+      travelers: effectiveTravelers,
+    });
+    applySuggestion(fallback);
+
+    fetchBudgetSuggestion({
+      destination: values.destination,
+      departure: values.departureLocation,
+      durationDays: parsedDays,
+      travelers: effectiveTravelers,
+      signal: controller?.signal,
+    })
+      .catch(() => null)
+      .then((remote) => {
+        if (cancelled || !remote || !Array.isArray(remote.tiers)) return;
+        applySuggestion(remote);
+      });
+
+    return () => {
+      cancelled = true;
+      controller?.abort();
+    };
+  }, [values.destination, values.departureLocation, values.durationDays, values.travelerCount]);
+
+  // One traveler is always per person; two or more use a group total.
   function syncBudgetScope(form) {
     const scope = form.elements.namedItem("budgetScope");
     if (!scope) return;
     const count = form.elements.namedItem("travelerCount")?.value;
-    if (isSoloTravelerCount(count)) {
-      scope.value = "perPerson";
-      scope.dataset.forced = "solo";
-      return;
-    }
-    if (scope.dataset.forced === "solo" || scope.value !== "perPerson") {
-      scope.value = "group";
-    }
-    delete scope.dataset.forced;
+    scope.value = isSoloTravelerCount(count) ? "perPerson" : "group";
   }
 
   function refresh(form, resizeBudgetRange = false) {
@@ -368,15 +588,19 @@ export default function TravelForm() {
     const wrong = submitted ? clientErrors(data) : valueErrors(data);
     setBad(wrong);
     setErrors(wrong);
-    setValues({
-      ...Object.fromEntries(["departureLocation", "destination", "startDate", "endDate", "durationDays", "travelerCount", "budgetAmount", "budgetScope", "tripPace"].map(name => [name, String(data.get(name) ?? "")])),
+    const nextBudgetText = String(data.get("budgetAmount") ?? "");
+    prevBudgetRef.current = nextBudgetText;
+    setValues(prev => ({
+      ...prev,
+      ...Object.fromEntries(["tripId", "departureLocation", "destination", "startDate", "endDate", "durationDays", "travelerCount", "budgetAmount", "budgetScope", "tripPace", "additionalRequirements"].map(name => [name, String(data.get(name) ?? "")])),
+      tripName: tripNameTouchedRef.current ? String(data.get("tripName") ?? "") : "",
       interests: data.getAll("interest"),
-    });
+    }));
     const amount = normalizeBudgetInput(data.get("budgetAmount"));
     const validBudget = /^\d+$/.test(amount) && Number.isSafeInteger(Number(amount));
     setBudgetIsSet(validBudget);
     if (validBudget || amount === "") {
-      const snapped = validBudget ? Math.floor(Number(amount) / 1000) * 1000 : MIN_BUDGET_VND;
+      const snapped = validBudget ? Math.floor(Number(amount) / 1_000_000) * 1_000_000 : MIN_BUDGET_VND;
       setBudgetSliderValue(Math.max(MIN_BUDGET_VND, snapped));
     }
     if (resizeBudgetRange) setBudgetSliderMax(Math.max(BUDGET_SLIDER_MAX, validBudget ? Number(amount) : 0));
@@ -391,33 +615,89 @@ export default function TravelForm() {
   }
 
   function setControl(name, value) {
+    hasInteractedRef.current = true;
     formRef.current.elements.namedItem(name).value = value;
     if (name === "startDate" || name === "durationDays") syncComputedEnd(formRef.current);
     refresh(formRef.current);
   }
 
+  function selectTravelerOption(optionValue) {
+    hasInteractedRef.current = true;
+    const form = formRef.current;
+    if (optionValue === "4+") {
+      const nextCount = Number(values.travelerCount) >= 4 ? String(values.travelerCount) : "4";
+      const wasSolo = isSoloTravelerCount(values.travelerCount);
+      setGroupExpanded(true);
+      const currentEl = form?.elements.namedItem("travelerCount");
+      if (currentEl) currentEl.value = nextCount;
+      if (form) {
+        const scopeEl = form.elements.namedItem("budgetScope");
+        if (scopeEl && (wasSolo || scopeEl.dataset.forced === "solo" || scopeEl.value !== "perPerson")) {
+          scopeEl.value = "group";
+          delete scopeEl.dataset.forced;
+        }
+      }
+      setValues(prev => ({
+        ...prev,
+        travelerCount: nextCount,
+        budgetScope: wasSolo ? "group" : (prev.budgetScope === "perPerson" ? "perPerson" : "group"),
+      }));
+      setErrors(({ travelerCount: _t, ...rest }) => rest);
+      setBad(({ travelerCount: _t, ...rest }) => rest);
+      return;
+    }
+    setGroupExpanded(false);
+    const currentEl = form?.elements.namedItem("travelerCount");
+    if (currentEl) currentEl.value = optionValue;
+    setValues(prev => ({ ...prev, travelerCount: optionValue }));
+    if (form) refresh(form);
+  }
+
+  function updateDescriptionDraft(nextText) {
+    hasInteractedRef.current = true;
+    setDescriptionDraft(nextText);
+    setValues(prev => ({ ...prev, additionalRequirements: nextText }));
+  }
+
+  function selectBudgetTier(tier) {
+    hasInteractedRef.current = true;
+    budgetTouchedRef.current = true;
+    const formatted = formatBudgetInput(String(tier.amountVnd));
+    const form = formRef.current;
+    const input = form?.elements.namedItem("budgetAmount");
+    if (input) input.value = formatted;
+    prevBudgetRef.current = formatted;
+    if (form) refresh(form, true);
+    else setValues(prev => ({ ...prev, budgetAmount: formatted }));
+  }
+
   // The slider writes the text field but never resizes its own range.
   function slideBudget(event) {
+    budgetTouchedRef.current = true;
     setControl("budgetAmount", formatBudgetInput(event.currentTarget.value));
   }
 
   // Focus is applied after React commits, when the target question is no longer hidden.
-  function focusStep(next, name) {
-    setFocusRequest({ step: next, name });
+  function focusStep(next, name, focusSelector) {
+    setFocusRequest({ step: next, name, focusSelector });
   }
 
-  function goToStep(next, { edit = false, name, returnTo } = {}) {
+  function goToStep(next, { edit = false, name, focusSelector, returnTo } = {}) {
+    hasInteractedRef.current = true;
     setReached(prev => {
-      if (next <= step) return prev;
+      if (next <= step && step !== REVIEW && !prev.has(step)) return prev;
       const copy = new Set(prev);
-      for (let index = step; index < next; index += 1) copy.add(index);
+      if (next > step) {
+        for (let index = step; index < next; index += 1) copy.add(index);
+      }
+      if (step === REVIEW || next === REVIEW) copy.add(REVIEW);
       return copy;
     });
     setStep(next);
     setEditing(edit);
     if (returnTo != null) setReturnStep(returnTo);
     else if (!edit) setReturnStep(null);
-    focusStep(next, name);
+    focusStep(next, name, focusSelector);
   }
 
   // Sends the user to the earliest question that still has a problem.
@@ -459,7 +739,7 @@ export default function TravelForm() {
       goToStep(target);
       return;
     }
-    goToStep(editing || step === DESCRIBE ? REVIEW : step + 1);
+    goToStep(editing || step === STYLE ? REVIEW : step + 1);
   }
 
   function back() {
@@ -476,53 +756,82 @@ export default function TravelForm() {
   }
 
   function onInput(event) {
+    hasInteractedRef.current = true;
     const form = event.currentTarget;
     const target = event.target;
-    if (target.name === "startDate" || target.name === "durationDays") syncComputedEnd(form);
+    if (target.name === "startDate" || target.name === "durationDays") {
+      syncComputedEnd(form);
+    }
+    if (target.name === "budgetAmount") {
+      budgetTouchedRef.current = true;
+      const formatted = formatLiveBudget(target.value, prevBudgetRef.current);
+      if (formatted !== target.value) target.value = formatted;
+    }
+    if (target.name === "tripName") {
+      tripNameTouchedRef.current = true;
+    }
     refresh(form, target.name === "budgetAmount");
   }
 
   function applyExample(example) {
+    hasInteractedRef.current = true;
+    budgetTouchedRef.current = true;
+    tripNameTouchedRef.current = false;
     const startDate = addDaysIso(localTodayIso(), example.offsetDays);
     const endDate = endDateFromLength(startDate, example.durationDays);
     const formattedBudget = formatBudgetInput(String(example.budgetAmount));
     const nextValues = {
+      tripId: generateTripId(),
+      tripName: "",
       departureLocation: example.departureLocation,
       destination: example.destination,
+      periodType: "dates",
       startDate,
       endDate,
       durationDays: example.durationDays,
+      travelMonth: localYearMonth(),
+      flexibleDays: example.durationDays,
       travelerCount: example.travelerCount,
       budgetAmount: formattedBudget,
       budgetScope: example.budgetScope,
       interests: example.interests,
       tripPace: example.tripPace || DEFAULT_TRIP_PACE,
+      additionalRequirements: "",
     };
     setInitialData({
       values: nextValues,
       budgetSliderValue: example.budgetAmount,
       budgetSliderMax: Math.max(BUDGET_SLIDER_MAX, example.budgetAmount),
       budgetIsSet: true,
+      budgetTouched: true,
+      tripNameTouched: false,
       descriptionDraft: "",
     });
+    setFormSeed(nextValues);
     setValues(nextValues);
     setBudgetSliderValue(example.budgetAmount);
     setBudgetSliderMax(Math.max(BUDGET_SLIDER_MAX, example.budgetAmount));
     setBudgetIsSet(true);
     setDescriptionDraft("");
+    setGroupExpanded(Number(example.travelerCount) >= 4);
+    prevBudgetRef.current = formattedBudget;
     setErrors({});
     setBad({});
     setSubmitted(false);
     setEditing(false);
     setReturnStep(null);
-    setReached(new Set([PLACES, DATES, PARTY, STYLE, DESCRIBE]));
+    setReached(new Set([PLACES, DATES, PARTY, STYLE, REVIEW]));
     setStep(REVIEW);
     setFormKey((key) => key + 1);
     focusStep(REVIEW);
   }
 
   function clearForm() {
+    hasInteractedRef.current = false;
+    budgetTouchedRef.current = false;
+    tripNameTouchedRef.current = false;
     try {
+      window.sessionStorage?.removeItem(WIZARD_DRAFT_KEY);
       window.sessionStorage?.removeItem("tpva-travel-request");
       window.sessionStorage?.removeItem("tpva-ai-plan");
       window.sessionStorage?.removeItem("tpva-generation-id");
@@ -530,14 +839,25 @@ export default function TravelForm() {
     if (typeof window !== "undefined" && typeof window.dispatchEvent === "function") {
       window.dispatchEvent(new window.CustomEvent("tpva-trip-saved"));
     }
+    const fresh = buildFreshValues();
+    const initialSuggestion = computeFallbackBudgetSuggestion({
+      destination: fresh.destination,
+      departure: fresh.departureLocation,
+      durationDays: Number(fresh.durationDays) || Number(DEFAULT_DURATION_DAYS),
+      travelers: Number(fresh.travelerCount) || Number(DEFAULT_TRAVELER_COUNT),
+    });
     setInitialData(null);
+    setFormSeed(fresh);
     setFormKey((key) => key + 1);
     setStep(0);
     setEditing(false);
-    setValues(INITIAL_VALUES);
-    setBudgetSliderValue(MIN_BUDGET_VND);
-    setBudgetSliderMax(BUDGET_SLIDER_MAX);
-    setBudgetIsSet(false);
+    setValues(fresh);
+    setBudgetSuggestion(initialSuggestion);
+    setBudgetSliderValue(initialSuggestion.recommendedAmountVnd);
+    setBudgetSliderMax(Math.max(BUDGET_SLIDER_MAX, initialSuggestion.recommendedAmountVnd));
+    setBudgetIsSet(true);
+    setGroupExpanded(false);
+    prevBudgetRef.current = fresh.budgetAmount;
     setErrors({});
     setBad({});
     setSubmitted(false);
@@ -560,8 +880,13 @@ export default function TravelForm() {
     setSending(true);
     try {
       const payload = buildPayload(data);
-      await validateTravelRequest(payload);
+      const result = await validateTravelRequest(payload);
+      hasInteractedRef.current = false;
+      try {
+        window.sessionStorage?.removeItem(WIZARD_DRAFT_KEY);
+      } catch {}
       saveTripForResults(payload);
+      onValidated?.(result?.normalized ?? result?.data ?? payload);
       setErrors({});
       setBad({});
       navigate("/results");
@@ -598,40 +923,45 @@ export default function TravelForm() {
   const when = values.startDate && computedEnd && dayCount
     ? `${showDate(values.startDate)} – ${showDate(computedEnd)} · ${days(dayCount)}`
     : "";
-  const perPerson = values.budgetScope === "perPerson";
-  const travelerNumber = Number(String(values.travelerCount ?? "").trim());
-  const showPerPerson = Number.isInteger(travelerNumber) && travelerNumber >= 2;
-  const budget = values.budgetAmount
-    ? `${formatBudgetInput(values.budgetAmount)} VND${showPerPerson ? (perPerson ? " · per person" : " · for the group") : ""}`
-    : "";
+  const budget = values.budgetAmount ? `${formatBudgetInput(values.budgetAmount)} VND` : "";
   const progress = progressOf(step, reached.size);
   const travelers = values.travelerCount ? `${values.travelerCount} ${values.travelerCount === "1" ? "traveler" : "travelers"}` : "";
   const styleNames = INTERESTS.filter(([type]) => (values.interests ?? []).includes(type)).map(([, label]) => label);
   const styleText = styleNames.length ? styleNames.join(", ") : "Nothing selected";
   const currentPace = values.tripPace || DEFAULT_TRIP_PACE;
   const currentPaceLabel = paceLabel(currentPace);
-  const styleSummaryText = styleNames.length
-    ? `${styleText} · ${currentPaceLabel} pace`
-    : `${currentPaceLabel} pace`;
-  const review = [
-    ["Leaving from", values.departureLocation?.trim(), PLACES, "departure"],
-    ["Going to", values.destination?.trim() || NO_DESTINATION, PLACES, "destination"],
-    ["When", when, DATES, "dates"],
-    ["Travelers", travelers, PARTY, "travelers"],
-    ["Budget", budget, PARTY, "budget"],
-    ["Travel style", styleText, STYLE, "style"],
-    ["Trip pace", currentPaceLabel, STYLE, "pace"],
-  ];
   const hasDraft = descriptionDraft.trim() !== "";
+  const notesPreview = hasDraft
+    ? (descriptionDraft.trim().length > 48 ? `${descriptionDraft.trim().slice(0, 48)}…` : descriptionDraft.trim())
+    : "";
+  const styleSummaryText = [
+    styleNames.length ? styleText : "",
+    `${currentPaceLabel} pace`,
+    notesPreview,
+  ].filter(Boolean).join(" · ");
+  const review = [
+    ["Leaving from", values.departureLocation?.trim(), PLACES, "departure", "#departureLocation"],
+    ["Going to", values.destination?.trim() || NO_DESTINATION, PLACES, "destination", "#destination"],
+    ["When", when, DATES, "dates", "#startDate"],
+    ["Travelers", travelers, PARTY, "travelers", "#travelerCount"],
+    ["Budget", budget, PARTY, "budget", "#budgetAmount"],
+    ["Travel style", styleText, STYLE, "style", "#styleCultural"],
+    ["Trip pace", currentPaceLabel, STYLE, "pace", '.request-pace-card[aria-checked="true"], input[name="tripPace"]:checked'],
+  ];
+  const showGroupTravelerInput = groupExpanded || Number(values.travelerCount) >= 4;
+  const travelerChoiceValue = showGroupTravelerInput
+    ? "4+"
+    : (["1", "2", "3"].includes(values.travelerCount) ? values.travelerCount : "");
+  const currentBudgetNum = Number(normalizeBudgetInput(values.budgetAmount));
+  const perPersonHint = formatPerPersonHint(values.budgetAmount, values.travelerCount);
   const nextLabel = returnStep === REVIEW ? "Back to review" : "Next";
   const departure = values.departureLocation?.trim() || "";
   const destination = values.destination?.trim() || NO_DESTINATION;
   const summaryItems = [
-    { step: PLACES, question: "Where are you traveling?", answer: <RouteText from={departure} to={destination} />, summary: `${departure} to ${destination}` },
-    { step: DATES, question: "When are you going?", answer: when },
-    { step: PARTY, question: "Who is going, and what's the budget?", answer: [travelers, budget].filter(Boolean).join(" · ") },
-    { step: STYLE, question: "What kind of trip should we prioritize?", answer: styleSummaryText },
-    { step: DESCRIBE, question: "Is there anything else you’d like to describe?", answer: hasDraft ? descriptionDraft.trim() : "Nothing added" },
+    { step: PLACES, question: STEP_TITLES[PLACES], answer: <RouteText from={departure} to={destination} />, summary: `${departure} to ${destination}` },
+    { step: DATES, question: STEP_TITLES[DATES], answer: when },
+    { step: PARTY, question: STEP_TITLES[PARTY], answer: [travelers, budget].filter(Boolean).join(" · ") },
+    { step: STYLE, question: STEP_TITLES[STYLE], answer: styleSummaryText },
   ];
 
   const question = (index, art, title, children, hint, optional = false) => (
@@ -654,13 +984,13 @@ export default function TravelForm() {
             </div>
           )}
 
-          {question(PLACES, "describe", "Where are you traveling?", <>
+          {question(PLACES, "describe", STEP_TITLES[PLACES], <>
             <div className="request-route">
               <Field label="Departing from" name="departureLocation" error={errors.departureLocation} bad={bad}>
-                <ProvinceInput id="departureLocation" name="departureLocation" maxLength={200} defaultValue={initialData?.values.departureLocation ?? ""} placeholder="e.g. Hồ Chí Minh" required data-step-focus popularHeading="Popular cities" onPick={value => setControl("departureLocation", value)} {...described("departureLocation", null, "request-tile-input")} />
+                <ProvinceInput id="departureLocation" name="departureLocation" maxLength={200} defaultValue={formSeed.departureLocation ?? ""} placeholder="e.g. Hồ Chí Minh" required data-step-focus popularHeading="Popular cities" clearLabel="Clear departing from" onPick={value => setControl("departureLocation", value)} {...described("departureLocation", null, "request-tile-input")} />
               </Field>
               <Field label="Destination" name="destination" error={errors.destination} bad={bad} optional>
-                <ProvinceInput id="destination" name="destination" defaultValue={initialData?.values.destination ?? ""} placeholder="e.g. Huế" maxLength={200} onPick={value => setControl("destination", value)} {...described("destination", "destination-hint", "request-tile-input")} />
+                <ProvinceInput id="destination" name="destination" defaultValue={formSeed.destination ?? ""} placeholder="e.g. Huế" maxLength={200} clearLabel="Clear destination" onPick={value => setControl("destination", value)} {...described("destination", "destination-hint", "request-tile-input")} />
                 <p className="visually-hidden" id="destination-hint">{DESTINATION_HINT}</p>
               </Field>
             </div>
@@ -682,11 +1012,11 @@ export default function TravelForm() {
             </div>
           </>, "Tell us where you're starting from and where you'd like to go.")}
 
-          {question(DATES, "calendar", "When are you going?", <>
+          {question(DATES, "calendar", STEP_TITLES[DATES], <>
             <div className="request-date-grid">
               <Field label="Start date" name="startDate" error={errors.startDate} bad={bad} required className="request-span">
                 <div className="request-date-control">
-                  <input id="startDate" name="startDate" type="date" lang="en-GB" min={startMin} max={startMax} defaultValue={initialData?.values.startDate ?? ""} required data-step-focus onClick={() => openPicker("startDate")} {...described("startDate")} />
+                  <input id="startDate" name="startDate" type="date" lang="en-GB" min={startMin} max={startMax} defaultValue={formSeed.startDate ?? ""} required data-step-focus onClick={() => openPicker("startDate")} {...described("startDate")} />
                   <button type="button" className="request-picker" aria-label="Open calendar for Start date" onClick={() => openPicker("startDate")}><CalendarIcon /></button>
                 </div>
               </Field>
@@ -711,48 +1041,108 @@ export default function TravelForm() {
             </div>
           </>, tripLimitHint())}
 
-          {question(PARTY, "travelers", "Who is going, and what's the budget?", <>
+          {question(PARTY, "travelers", STEP_TITLES[PARTY], <>
             <div className="field">
               <label id="travelerCount-label" htmlFor="travelerCount">How many travelers?<span className="req" aria-hidden="true">*</span></label>
               <ChoiceGroup
                 labelledBy="travelerCount-label"
                 className="request-choices"
-                value={QUICK_TRAVELERS.some(count => values.travelerCount === String(count)) ? values.travelerCount : ""}
-                onChange={count => setControl("travelerCount", count)}
+                value={travelerChoiceValue}
+                onChange={selectTravelerOption}
                 focusFirst
-                options={QUICK_TRAVELERS.map(count => ({ value: String(count), label: count === 1 ? "traveler" : "travelers" }))}
+                options={TRAVELER_OPTIONS}
               />
-              <input id="travelerCount" name="travelerCount" type="number" min="1" max={MAX_TRAVELERS} step="1" defaultValue={initialData?.values.travelerCount ?? ""} placeholder="Other number" required {...described("travelerCount", null, "request-tile-input")} />
+              {showGroupTravelerInput ? (
+                <input
+                  key="traveler-group-input"
+                  id="travelerCount"
+                  name="travelerCount"
+                  type="number"
+                  min="4"
+                  max={MAX_TRAVELERS}
+                  step="1"
+                  value={values.travelerCount ?? ""}
+                  onChange={() => {}}
+                  placeholder="Enter group size (4+)"
+                  required
+                  {...described("travelerCount", null, "request-tile-input")}
+                />
+              ) : (
+                <input
+                  key="traveler-hidden-input"
+                  id="travelerCount"
+                  name="travelerCount"
+                  type="hidden"
+                  value={values.travelerCount ?? ""}
+                  readOnly
+                />
+              )}
               <StepError name="travelerCount" error={errors.travelerCount} />
             </div>
             <div className="simple-budget request-budget">
               <label htmlFor="budgetAmount">What is your budget?<span className="req" aria-hidden="true">*</span></label>
-              <input id="budgetAmount" name="budgetAmount" type="text" inputMode="numeric" defaultValue={initialData?.values.budgetAmount ?? ""} placeholder="e.g. 5,000,000" onBlur={event => { const shown = formatBudgetInput(event.currentTarget.value); if (shown !== event.currentTarget.value) setControl("budgetAmount", shown); }} required data-step-focus {...described("budgetAmount", null, "request-tile-input")} />
+              <div className="budget-suggestion-box">
+                <div className="budget-suggestion-head">
+                  <span className="budget-suggestion-label">Suggested group budget</span>
+                </div>
+                {budgetSuggestion?.note && (
+                  <p className="budget-suggestion-note">{budgetSuggestion.note}</p>
+                )}
+                <div className="budget-tier-pills" role="group" aria-label="Suggested budget tiers">
+                  {(budgetSuggestion?.tiers ?? []).map((tier) => {
+                    const selected = Number.isSafeInteger(currentBudgetNum) && currentBudgetNum === tier.amountVnd;
+                    return (
+                      <button
+                        key={tier.id}
+                        type="button"
+                        className={`budget-tier-chip${selected ? " is-selected" : ""}`}
+                        data-testid={`budget-tier-${tier.id}`}
+                        aria-pressed={selected}
+                        onClick={() => selectBudgetTier(tier)}
+                      >
+                        <strong>{tier.label}</strong>
+                        <span>{formatBudgetInput(String(tier.amountVnd))} VND</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+              <input id="budgetAmount" name="budgetAmount" type="text" inputMode="numeric" defaultValue={formSeed.budgetAmount ?? ""} placeholder="e.g. 5,000,000" onBlur={event => { const shown = formatBudgetInput(event.currentTarget.value); if (shown !== event.currentTarget.value) setControl("budgetAmount", shown); }} required data-step-focus {...described("budgetAmount", null, "request-tile-input")} />
               <StepError name="budgetAmount" error={errors.budgetAmount} />
-              <input id="budgetSlider" type="range" min={MIN_BUDGET_VND} max={budgetSliderMax} step="1000" value={budgetSliderValue} onChange={slideBudget} onPointerUp={slideBudget} onKeyUp={event => { if (["Home", "End", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "PageUp", "PageDown"].includes(event.key)) slideBudget(event); }} aria-label="Budget slider (VND)" aria-valuetext={budgetIsSet ? `${formatBudgetInput(budgetSliderValue)} VND` : "Budget not set"} aria-describedby={errors.budgetAmount ? "budgetAmount-error" : undefined} />
+              <input id="budgetSlider" type="range" min={MIN_BUDGET_VND} max={budgetSliderMax} step="1000000" value={budgetSliderValue} onChange={slideBudget} onPointerUp={slideBudget} onKeyUp={event => { if (["Home", "End", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "PageUp", "PageDown"].includes(event.key)) slideBudget(event); }} aria-label="Budget slider (VND)" aria-valuetext={budgetIsSet ? `${formatBudgetInput(budgetSliderValue)} VND` : "Budget not set"} aria-describedby={errors.budgetAmount ? "budgetAmount-error" : undefined} />
               <div className="budget-range-labels" aria-hidden="true"><span>{formatBudgetInput(MIN_BUDGET_VND)} VND</span><span>{formatBudgetInput(budgetSliderMax)} VND</span></div>
-              {showPerPerson && (
-                <button type="button" className="request-scope-toggle" aria-pressed={perPerson} aria-label={perPerson ? "Per person budget" : "Budget for the group"} data-error-for="budgetScope" onClick={() => setControl("budgetScope", perPerson ? "group" : "perPerson")}>
-                  <span className="request-scope-knob" aria-hidden="true" />
-                  Per person
-                </button>
+              {perPersonHint && (
+                <p className="budget-per-person-hint" aria-live="polite">{perPersonHint}</p>
               )}
-              <input type="hidden" name="budgetScope" value={isSoloTravelerCount(values.travelerCount) || perPerson ? "perPerson" : "group"} readOnly />
-              {showPerPerson && <StepError name="budgetScope" error={errors.budgetScope} />}
+              <input type="hidden" name="budgetScope" value={isSoloTravelerCount(values.travelerCount) ? "perPerson" : "group"} readOnly />
             </div>
           </>)}
 
-          {question(STYLE, "style", "What kind of trip should we prioritize?", <>
-            <div className="request-choices request-choices-style" role="group" aria-labelledby={`request-step-${STYLE}-title`}>
-              {INTERESTS.map(([type, label], index) => (
-                <label key={type} className="request-choice-check">
-                  <input type="checkbox" name="interest" value={type} defaultChecked={Boolean(initialData?.values.interests?.includes(type))} data-step-focus={index === 0 ? true : undefined} />
-                  <span>{label}</span>
-                </label>
-              ))}
+          {question(STYLE, "style", STEP_TITLES[STYLE], <>
+            <div className="request-style-section">
+              <div className="request-section-head">
+                <span className="request-section-label">Interests</span>
+                <span className="request-section-hint">Select all that apply · Optional</span>
+              </div>
+              <div className="request-choices request-choices-style" role="group" aria-labelledby={`request-step-${STYLE}-title`}>
+                {INTERESTS.map(([type, label], index) => (
+                  <label key={type} className="request-choice-check">
+                    <input id={type === "culture" ? "styleCultural" : `style-${type}`} type="checkbox" name="interest" value={type} defaultChecked={Boolean(formSeed.interests?.includes(type))} data-step-focus={index === 0 ? true : undefined} />
+                    <span className="choice-indicator choice-indicator--check" aria-hidden="true">
+                      <svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+                        <path d="M2.2 6.2 4.8 8.8 9.8 3.4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </span>
+                    <span>{label}</span>
+                  </label>
+                ))}
+              </div>
             </div>
             <div className="request-pace-section">
-              <span id="tripPace-label" className="request-pace-label">Trip pace</span>
+              <div className="request-section-head">
+                <span id="tripPace-label" className="request-pace-label">Trip pace</span>
+                <span className="request-section-hint">Choose one</span>
+              </div>
               <div
                 className="request-pace-grid"
                 role="radiogroup"
@@ -785,7 +1175,10 @@ export default function TravelForm() {
                       tabIndex={checked ? 0 : -1}
                       onClick={() => setControl("tripPace", option.value)}
                     >
-                      <strong>{option.label}</strong>
+                      <span className="request-pace-card-top">
+                        <span className="choice-indicator choice-indicator--radio" aria-hidden="true" />
+                        <strong>{option.label}</strong>
+                      </span>
                       <small>{option.description}</small>
                     </button>
                   );
@@ -793,30 +1186,61 @@ export default function TravelForm() {
               </div>
               <input id="tripPace" name="tripPace" type="hidden" value={currentPace} readOnly />
             </div>
-          </>, "Choose any interests that fit and set your preferred daily pace.", true)}
-
-          {question(DESCRIBE, "describe", <label htmlFor="tripDescription">Is there anything else you’d like to describe?</label>, <>
-            <textarea id="tripDescription" name="additionalRequirements" className="request-describe" rows="7" maxLength={ADDITIONAL_REQUIREMENTS_MAX} value={descriptionDraft} onChange={event => setDescriptionDraft(event.target.value)} placeholder={DESCRIPTION_PLACEHOLDER} data-step-focus {...described("additionalRequirements", `request-step-${DESCRIBE}-hint request-describe-count`, "request-describe")} />
-            <p className="request-char-count" id="request-describe-count">{descriptionDraft.length}/{ADDITIONAL_REQUIREMENTS_MAX}</p>
-            <StepError name="additionalRequirements" error={errors.additionalRequirements} />
-          </>, "Food, transport, interests, your group or travel limits.", true)}
+            <div className="request-style-section">
+              <div className="request-section-head">
+                <label htmlFor="tripDescription" className="request-section-label">Notes &amp; extra details</label>
+                <span className="request-section-hint">Optional</span>
+              </div>
+              <textarea id="tripDescription" name="additionalRequirements" className="request-describe" rows={4} maxLength={ADDITIONAL_REQUIREMENTS_MAX} value={descriptionDraft} onChange={event => updateDescriptionDraft(event.target.value)} placeholder={DESCRIPTION_PLACEHOLDER} {...described("additionalRequirements", `request-step-${STYLE}-hint request-describe-count`, "request-describe")} />
+              <p className="request-char-count" id="request-describe-count">{descriptionDraft.length}/{ADDITIONAL_REQUIREMENTS_MAX}</p>
+              <StepError name="additionalRequirements" error={errors.additionalRequirements} />
+            </div>
+          </>, "Choose any interests, pace, or notes.", true)}
 
           <section id={`request-step-${REVIEW}`} data-step={REVIEW} className="request-step request-question" hidden={step !== REVIEW} aria-labelledby={`request-step-${REVIEW}-title`}>
             <StepArt name="review" />
-            <h2 id={`request-step-${REVIEW}-title`} className="request-question-title" tabIndex={-1} data-step-focus>Your trip, ready to review.</h2>
+            <h2 id={`request-step-${REVIEW}-title`} className="request-question-title" tabIndex={-1} data-step-focus>{STEP_TITLES[REVIEW]}</h2>
             <div className="request-question-body">
+              <input type="hidden" name="tripId" value={values.tripId ?? ""} readOnly />
+              <div className="review-trip-name-box">
+                <label htmlFor="tripName">Trip name</label>
+                <input
+                  id="tripName"
+                  name="tripName"
+                  type="text"
+                  maxLength={TRIP_NAME_MAX}
+                  value={tripNameTouchedRef.current ? values.tripName : (values.tripName || defaultTripName(values))}
+                  onChange={event => {
+                    hasInteractedRef.current = true;
+                    tripNameTouchedRef.current = true;
+                    const nextVal = event.currentTarget.value;
+                    setValues(prev => ({ ...prev, tripName: nextVal }));
+                  }}
+                  onBlur={event => {
+                    const trimmed = event.currentTarget.value.trim();
+                    if (!trimmed) {
+                      tripNameTouchedRef.current = false;
+                      setValues(prev => ({ ...prev, tripName: "" }));
+                    } else if (trimmed !== event.currentTarget.value) {
+                      setValues(prev => ({ ...prev, tripName: trimmed }));
+                    }
+                  }}
+                  {...described("tripName", null, "review-trip-name-input")}
+                />
+                <StepError name="tripName" error={errors.tripName} />
+              </div>
               <dl className="request-review">
-                {review.map(([label, value, target, key]) => (
+                {review.map(([label, value, target, key, focusSelector]) => (
                   <div key={key} className={value ? undefined : "missing"}>
                     <dt>{label}</dt>
                     <dd>{value || "Not set yet"}</dd>
-                    <button type="button" className="request-edit" aria-label={`Edit ${key}`} onClick={() => goToStep(target, { edit: true, returnTo: REVIEW })}>Edit</button>
+                    <button type="button" className="request-edit" aria-label={`Edit ${key}`} onClick={() => goToStep(target, { edit: true, returnTo: REVIEW, focusSelector })}>Edit</button>
                   </div>
                 ))}
                 <div className="request-review-draft">
                   <dt>Extra description</dt>
                   <dd>{hasDraft ? descriptionDraft.trim() : "Nothing added"}</dd>
-                  <button type="button" className="request-edit" aria-label="Edit description" onClick={() => goToStep(DESCRIBE, { edit: true, returnTo: REVIEW })}>Edit</button>
+                  <button type="button" className="request-edit" aria-label="Edit description" onClick={() => goToStep(STYLE, { edit: true, returnTo: REVIEW, focusSelector: "#tripDescription" })}>Edit</button>
                 </div>
               </dl>
             </div>
@@ -827,14 +1251,15 @@ export default function TravelForm() {
           <ol id="request-thread-list" className="request-thread wizard-thread">
             {summaryItems.map(item => {
               const isCurrent = item.step === step;
-              const isAnswered = reached.has(item.step) && item.step < step;
+              const isReached = reached.has(item.step);
               return (
-                <li key={item.step} className="request-thread-pair">
-                  {isAnswered ? (
+                <li key={item.step} className={`request-thread-pair${isCurrent ? " is-current" : ""}`}>
+                  {isReached ? (
                     <button
                       type="button"
-                      className="request-thread-item"
-                      onClick={() => goToStep(item.step, { edit: true, returnTo: step })}
+                      className={`request-thread-item${isCurrent ? " is-current" : ""}`}
+                      aria-current={isCurrent ? "step" : undefined}
+                      onClick={() => { if (!isCurrent) goToStep(item.step, { edit: true, returnTo: step }); }}
                       aria-label={`Edit answer: ${item.question}`}
                     >
                       <span className="request-thread-q">{item.question}</span>

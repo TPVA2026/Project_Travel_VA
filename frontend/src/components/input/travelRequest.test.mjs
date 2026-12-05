@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, REVIEW_STEP, TRIP_PACES, DEFAULT_TRIP_PACE, extractPaceFromRequirements, buildPayload, clientErrors, valueErrors, progressOf, normalizeBudgetInput, formatBudgetInput, inclusiveDays, isSoloTravelerCount, serverFieldErrors, localTodayIso, localYearMonth, addDaysIso, addYearsIso, addMonthsYm, startDateBounds, tripLimitHint, isValidTripDays, endDateFromLength, formatReturnLabel, resolveTripPeriod } from "./travelRequest.js";
+import { ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion, TRIP_PACES, DEFAULT_TRIP_PACE, PREFERENCE_TAG_GROUPS, hasPreferenceSentence, togglePreferenceSentence, formatTripTitleFromValues, extractPaceFromRequirements, buildPayload, clientErrors, valueErrors, progressOf, normalizeBudgetInput, formatBudgetInput, inclusiveDays, isSoloTravelerCount, serverFieldErrors, localTodayIso, localYearMonth, addDaysIso, addYearsIso, addMonthsYm, startDateBounds, tripLimitHint, isValidTripDays, endDateFromLength, formatReturnLabel, resolveTripPeriod } from "./travelRequest.js";
 
 function form(entries) {
   const data = new FormData();
@@ -74,18 +74,21 @@ assert.equal(buildPayload(simple).limits, undefined);
 simple.delete("budgetScope");
 assert.equal(clientErrors(simple).budgetScope, "This field is required.");
 
+assert.equal(REVIEW_STEP, 4);
 assert.equal(progressOf(), 0);
 assert.equal(progressOf(0, 0), 0);
-assert.equal(progressOf(1, 1), 20);
-assert.equal(progressOf(2, 2), 40);
-assert.equal(progressOf(3, 3), 60);
-assert.equal(progressOf(4, 4), 80);
-assert.equal(progressOf(1, 5), 80, "Editing an earlier step after review stays below 100%");
+assert.equal(progressOf(1, 1), 25);
+assert.equal(progressOf(2, 2), 50);
+assert.equal(progressOf(3, 3), 75);
+assert.equal(progressOf(4, 4), 100);
+assert.equal(progressOf(1, 4), 75, "Editing an earlier step after review stays below 100%");
+assert.equal(progressOf(REVIEW_STEP, 3), 100);
 assert.equal(progressOf(REVIEW_STEP, 4), 100);
-assert.equal(progressOf(REVIEW_STEP, 5), 100);
 
 assert.equal(formatBudgetInput("5000000"), "5,000,000");
-assert.equal(formatBudgetInput("3987654"), "3,987,000");
+assert.equal(formatBudgetInput("3987654"), "3,000,000");
+assert.equal(formatBudgetInput("22740000"), "22,000,000");
+assert.equal(formatBudgetInput("1000000"), "1,000,000");
 assert.equal(formatBudgetInput("500"), "500");
 assert.equal(normalizeBudgetInput("5,000,000"), "5000000");
 assert.equal(normalizeBudgetInput("5.000.000"), "5000000");
@@ -96,9 +99,10 @@ assert.equal(buildPayload(form({ ...valid, budgetAmount: "5.000.000" })).budget.
 assert.equal(buildPayload(form({ ...valid, budgetAmount: "5 000 000" })).budget.amount, 5000000);
 assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "5.000.000" })), {});
 assert.equal(buildPayload(form({ ...valid, budgetAmount: "5,000,000" })).budget.amount, 5000000);
-assert.equal(buildPayload(form({ ...valid, budgetAmount: "3987654" })).budget.amount, 3987000);
-assert.equal(clientErrors(form({ ...valid, budgetAmount: "500" })).budgetAmount, "Enter at least 2,000,000 VND.");
-assert.equal(clientErrors(form({ ...valid, budgetAmount: "1999999" })).budgetAmount, "Enter at least 2,000,000 VND.");
+assert.equal(buildPayload(form({ ...valid, budgetAmount: "3987654" })).budget.amount, 3000000);
+assert.equal(clientErrors(form({ ...valid, budgetAmount: "500" })).budgetAmount, "Enter at least 1,000,000 VND.");
+assert.equal(clientErrors(form({ ...valid, budgetAmount: "999999" })).budgetAmount, "Enter at least 1,000,000 VND.");
+assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "1000000" })), {});
 assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "2000000" })), {});
 assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "5,000,000" })), {});
 assert.equal(formatBudgetInput("0"), "0");
@@ -382,4 +386,83 @@ assert.equal(isSoloTravelerCount("1.5"), false);
 
   assert.equal(count, 48);
   console.log("PASS: 48 Travel Style x Trip Pace combinations.");
+}
+
+// Preference tag groups, sentence toggling respecting 500-char limit, and trip title formatting.
+{
+  assert.deepEqual(PREFERENCE_TAG_GROUPS.map((g) => g.title), ["Food & dining", "Getting around", "Group & pace"]);
+  const tagCount = PREFERENCE_TAG_GROUPS.reduce((sum, g) => sum + g.tags.length, 0);
+  assert.ok(tagCount >= 9 && tagCount <= 12);
+
+  const seafood = PREFERENCE_TAG_GROUPS[0].tags[0].sentence;
+  const taxi = PREFERENCE_TAG_GROUPS[1].tags[0].sentence;
+  let draft = togglePreferenceSentence("Keep afternoons relaxed.", seafood);
+  assert.equal(hasPreferenceSentence(draft, seafood), true);
+  assert.ok(draft.includes("Keep afternoons relaxed."));
+
+  draft = togglePreferenceSentence(draft, taxi);
+  assert.equal(hasPreferenceSentence(draft, seafood), true);
+  assert.equal(hasPreferenceSentence(draft, taxi), true);
+
+  draft = togglePreferenceSentence(draft, seafood);
+  assert.equal(hasPreferenceSentence(draft, seafood), false);
+  assert.equal(hasPreferenceSentence(draft, taxi), true);
+  assert.ok(draft.includes("Keep afternoons relaxed."));
+
+  const nearLimit = "a".repeat(ADDITIONAL_REQUIREMENTS_MAX - 5);
+  const unchanged = togglePreferenceSentence(nearLimit, seafood);
+  assert.equal(unchanged, nearLimit);
+  assert.ok(unchanged.length <= ADDITIONAL_REQUIREMENTS_MAX);
+
+  assert.equal(formatTripTitleFromValues({ destination: "Huế", durationDays: "3" }), "Huế · 3 days");
+  assert.equal(formatTripTitleFromValues({ departureLocation: "Hồ Chí Minh", destination: "", durationDays: "2" }), "From Hồ Chí Minh · 2 days");
+  assert.equal(formatTripTitleFromValues({ departureLocation: "Hà Nội", durationDays: "1" }), "From Hà Nội · 1 day");
+}
+
+// TPVA-90: Defaults, tripId/tripName helpers, per-person hint, fallback budget suggestion, and payload fields.
+{
+  assert.equal(DEFAULT_DURATION_DAYS, "2");
+  assert.equal(DEFAULT_TRAVELER_COUNT, "2");
+  assert.equal(TRIP_NAME_MAX, 120);
+
+  const generatedId = generateTripId();
+  assert.match(generatedId, /^trip-[a-z0-9]{8}$/);
+  assert.match(generatedId, /^[A-Za-z0-9_-]+$/);
+
+  const refNow = new Date("2026-12-05T10:00:00Z");
+  assert.equal(defaultTripName({ destination: " Huế ", startDate: "2027-01-15" }, refNow), "Huế · 01/2027");
+  assert.equal(defaultTripName({ departure: " Hà Nội ", travelMonth: "2027-03" }, refNow), "From Hà Nội · 03/2027");
+  assert.equal(defaultTripName({}, refNow), "Trip · 12/2026");
+  assert.equal(defaultTripName({ destination: "x".repeat(200) }, refNow).length, TRIP_NAME_MAX);
+
+  assert.equal(formatPerPersonHint("", 2), "");
+  assert.equal(formatPerPersonHint("0", 2), "");
+  assert.equal(formatPerPersonHint("5000000", 0), "");
+  assert.equal(formatPerPersonHint("5,000,000", 1), "Solo traveler · per-person budget");
+  assert.equal(formatPerPersonHint("5,000,000", 2), "~2,500,000 VND / traveler");
+
+  const baseFallback = computeFallbackBudgetSuggestion({ destination: "", departure: "", durationDays: 2, travelers: 2 });
+  assert.equal(baseFallback.basis, "reference_band");
+  assert.equal(baseFallback.currency, "VND");
+  assert.equal(baseFallback.recommendedAmountVnd, 5_000_000);
+  assert.deepEqual(baseFallback.tiers.map(t => t.id), ["economical", "suggested", "comfortable"]);
+  assert.deepEqual(baseFallback.tiers.map(t => t.amountVnd), [3_000_000, 5_000_000, 7_000_000]);
+  assert.ok(baseFallback.tiers[0].amountVnd < baseFallback.tiers[1].amountVnd && baseFallback.tiers[1].amountVnd < baseFallback.tiers[2].amountVnd);
+
+  const soloShort = computeFallbackBudgetSuggestion({ destination: "Huế", departure: "Huế", durationDays: 1, travelers: 1 });
+  assert.deepEqual(soloShort.tiers.map(t => t.amountVnd), [1_000_000, 2_000_000, 3_000_000]);
+
+  const intercity = computeFallbackBudgetSuggestion({ destination: "Đà Nẵng", departure: "Hà Nội", durationDays: 2, travelers: 2 });
+  assert.deepEqual(intercity.tiers.map(t => t.amountVnd), [4_000_000, 7_000_000, 10_000_000]);
+  assert.equal(intercity.recommendedAmountVnd, 7_000_000);
+
+  assert.ok(valueErrors(form({ ...valid, tripName: "a".repeat(TRIP_NAME_MAX + 1) })).tripName);
+  assert.equal(valueErrors(form({ ...valid, tripName: "a".repeat(TRIP_NAME_MAX) })).tripName, undefined);
+
+  const withIdentity = buildPayload(form({ ...valid, tripId: "  trip-1234abcd  ", tripName: "  Huế Weekend  " }));
+  assert.equal(withIdentity.tripId, "trip-1234abcd");
+  assert.equal(withIdentity.tripName, "Huế Weekend");
+  const withoutIdentity = buildPayload(form(valid));
+  assert.equal(Object.hasOwn(withoutIdentity, "tripId"), false);
+  assert.equal(Object.hasOwn(withoutIdentity, "tripName"), false);
 }

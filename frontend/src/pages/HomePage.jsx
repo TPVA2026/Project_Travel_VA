@@ -54,10 +54,10 @@ export default function HomePage() {
         </p>
       </header>
 
+      <TripProgress currentStep={1} />
+
       <div className="plan-layout">
         <aside className="plan-aside" aria-label="Planning help">
-          <TripProgress currentStep={1} variant="sidebar" />
-
           <section className="plan-prep" aria-labelledby="plan-prep-title">
             <div className="plan-prep-body">
               <p className="preview-kicker">Before you start</p>

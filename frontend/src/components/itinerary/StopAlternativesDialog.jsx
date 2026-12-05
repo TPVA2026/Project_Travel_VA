@@ -1,13 +1,26 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { fmtMoney } from '../../services/mockData.js'
+import { isCuratedPlace } from '../../services/itineraryEdit.js'
 import Icon from '../common/Icon.jsx'
 
 function priceLabel(place) {
-  if (place?.priceVnd != null) {
-    return place.priceVnd === 0 ? 'Free' : fmtMoney(place.priceVnd)
+  if (place?.priceVnd != null && Number.isFinite(Number(place.priceVnd))) {
+    const val = Number(place.priceVnd)
+    if (val === 0) {
+      return place.costStatus === 'KNOWN' ? 'Free' : 'Price unverified'
+    }
+    return fmtMoney(val)
   }
-  if (place?.priceDisplay) return place.priceDisplay
-  return 'Price unknown'
+  const ev = place?.diningEstimateEvidence
+  if (ev?.min != null && ev?.max != null) {
+    return ev.min === ev.max
+      ? fmtMoney(ev.min)
+      : `${Number(ev.min).toLocaleString('en-US')}–${Number(ev.max).toLocaleString('en-US')} VND`
+  }
+  if (place?.priceDisplay && !/^0(\s*vnd)?$/i.test(String(place.priceDisplay).trim())) {
+    return place.priceDisplay
+  }
+  return 'No price data'
 }
 
 function costStatusClass(place) {
@@ -33,6 +46,7 @@ export default function StopAlternativesDialog({
   onClose,
 }) {
   const [selectedId, setSelectedId] = useState(null)
+  const [searchQuery, setSearchQuery] = useState('')
   const dialogRef = useRef(null)
   const updating = status === 'updating'
 
@@ -53,6 +67,18 @@ export default function StopAlternativesDialog({
     document.addEventListener('keydown', onKeyDown)
     return () => document.removeEventListener('keydown', onKeyDown)
   }, [onClose, updating])
+
+  const filteredAlternatives = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase()
+    if (!q) return alternatives
+    return alternatives.filter((place) => {
+      const hay = [place.name, place.nameEn, place.address]
+        .filter(Boolean)
+        .join(' ')
+        .toLowerCase()
+      return hay.includes(q)
+    })
+  }, [alternatives, searchQuery])
 
   const selected = useMemo(
     () => alternatives.find((place) => String(place.id) === String(selectedId)) || null,
@@ -106,6 +132,20 @@ export default function StopAlternativesDialog({
           )}
         </div>
 
+        {!loading && alternatives.length > 0 && (
+          <div className="stop-dialog-search">
+            <input
+              type="search"
+              className="stop-dialog-search-input"
+              value={searchQuery}
+              onChange={(event) => setSearchQuery(event.target.value)}
+              placeholder="Search alternatives by name or address..."
+              aria-label="Search alternatives by name or address"
+              disabled={updating}
+            />
+          </div>
+        )}
+
         {loading ? (
           <p className="stop-dialog-empty" role="status">Loading places…</p>
         ) : alternatives.length === 0 && !error ? (
@@ -113,13 +153,19 @@ export default function StopAlternativesDialog({
             <Icon name="info" size={16} />
             No valid alternatives are open at this time. Your itinerary stays the same.
           </p>
+        ) : filteredAlternatives.length === 0 && !error ? (
+          <p className="stop-dialog-empty">
+            <Icon name="info" size={16} />
+            No places match &ldquo;{searchQuery.trim()}&rdquo;. Clear the search to see all {alternatives.length} options.
+          </p>
         ) : alternatives.length > 0 && (
           <fieldset className="stop-options">
             <legend className="stop-options-legend">
-              Valid alternatives for this time slot
+              Valid alternatives for this time slot ({filteredAlternatives.length})
             </legend>
-            {alternatives.map((place) => {
+            {filteredAlternatives.map((place) => {
               const isSelected = String(place.id) === String(selectedId)
+              const curated = isCuratedPlace(place)
               return (
                 <label
                   key={place.id}
@@ -134,7 +180,10 @@ export default function StopAlternativesDialog({
                     disabled={updating}
                   />
                   <span className="stop-option-body">
-                    <span className="stop-option-name">{place.name}</span>
+                    <span className="stop-option-name-row">
+                      <span className="stop-option-name">{place.name}</span>
+                      {curated && <span className="stop-option-curated">Curated</span>}
+                    </span>
                     {place.address && (
                       <span className="stop-option-address">{place.address}</span>
                     )}
@@ -176,7 +225,7 @@ export default function StopAlternativesDialog({
             type="button"
             className="btn btn-primary"
             onClick={() => onConfirm(selected)}
-            disabled={!selected || updating || alternatives.length === 0}
+            disabled={!selected || updating || filteredAlternatives.length === 0}
           >
             {updating ? (
               <>

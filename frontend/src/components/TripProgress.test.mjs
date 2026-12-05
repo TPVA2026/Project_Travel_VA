@@ -152,3 +152,19 @@ test('All 3 steps unlock when both trip request and selected plan exist', async 
     )
   }
 })
+
+test('Horizontal bar at step 1 marks Trip details current and locks steps 2 and 3 initially', async () => {
+  await withRenderedProgress(
+    { currentStep: 1, variant: 'bar', request: null, planId: null },
+    (doc) => {
+      assert.equal(doc.querySelector('.trip-progress--sidebar'), null)
+      const items = [...doc.querySelectorAll('.progress-steps > li')]
+      assert.equal(items.length, 3)
+      assert.ok(items[0].classList.contains('current'))
+      assert.equal(items[0].querySelector('a')?.getAttribute('aria-current'), 'step')
+      assert.equal(items[1].querySelector('a'), null)
+      assert.equal(items[2].querySelector('a'), null)
+      assert.equal(items[2].querySelector('strong')?.textContent, 'Review & save')
+    }
+  )
+})

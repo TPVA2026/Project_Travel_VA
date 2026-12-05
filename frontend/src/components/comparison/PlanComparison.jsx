@@ -18,7 +18,11 @@ export default function PlanComparison({ plans, selectedPlanId, suggestedPlanId,
       {plans.map((p, i) => {
         const isSelected = selectedPlanId && (selectedPlanId === p.id || selectedPlanId === p.planId)
         const isSuggested = suggestedPlanId === p.id || suggestedPlanId === p.planId
+        const costValues = p.costs ? Object.values(p.costs) : []
+        const hasAnyKnownCost = costValues.some((value) => value != null)
         const { total, missing } = knownTotal(p)
+        const displayTotal = hasAnyKnownCost && (total > 0 || missing.length === 0) ? total : null
+        const isInfeasible = p.status === 'INFEASIBLE'
         const totalAttractions = p.days?.reduce(
           (acc, d) =>
             acc +
@@ -39,7 +43,9 @@ export default function PlanComparison({ plans, selectedPlanId, suggestedPlanId,
         return (
           <article
             key={p.id}
-            className={`card plan-card ${isSelected ? 'plan-card--selected' : ''}`}
+            className={`card plan-card ${isSelected ? 'plan-card--selected' : ''} ${
+              isInfeasible ? 'plan-card--infeasible' : ''
+            }`.trim()}
           >
             <div className="img-wrap">
               {p.image && (
@@ -122,8 +128,10 @@ export default function PlanComparison({ plans, selectedPlanId, suggestedPlanId,
               </div>
 
               <div className="card-cost-row">
-                <span className="cost-label">Estimated total</span>
-                <strong className="card-cost">{fmtMoney(total)}</strong>
+                <span className="cost-label">
+                  {missing.length > 0 ? 'Known costs · partial' : 'Total cost'}
+                </span>
+                <strong className="card-cost">{fmtMoney(displayTotal)}</strong>
               </div>
 
               <div className="card-footer-action">
@@ -142,23 +150,23 @@ export default function PlanComparison({ plans, selectedPlanId, suggestedPlanId,
                       p.status === 'INFEASIBLE'
                         ? 'Cannot select an infeasible plan. Revise the constraints first.'
                         : isSelected
-                        ? 'This plan is currently selected'
-                        : 'Select this plan for your trip'
+                        ? 'This plan is saved to My Trips'
+                        : 'Save this plan to My Trips'
                     }
                     onClick={() => onSelectPlan && onSelectPlan(p)}
                   >
                     {isSelected ? (
                       <>
                         <Icon name="check" size={15} />
-                        Selected
+                        Saved to My Trips
                       </>
                     ) : (
-                      'Select'
+                      'Save to My Trips'
                     )}
                   </button>
 
                   <Link className="btn btn-sm btn-primary" to={`/selected?id=${p.id}`}>
-                    {isSelected ? 'Open plan' : 'View plan'}
+                    View schedule &amp; map
                     <Icon name="arrowRight" size={15} />
                   </Link>
                 </div>

@@ -1,0 +1,353 @@
+/* ==========================================================================
+   M1 Stepper, Full-Width Wizard Layout & Form UX Enhancements
+   ========================================================================== */
+
+.plan-page {
+  gap: 16px;
+}
+
+.plan-page .plan-intro {
+  margin-bottom: 0;
+}
+
+.plan-page .question-form {
+  padding: 24px 30px 20px;
+}
+
+.plan-page .question-form .request-art {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 4px;
+}
+
+.plan-page .question-form .request-question {
+  margin-top: 6px;
+}
+
+.plan-page .question-form .request-question-body {
+  margin-top: 16px;
+  gap: 14px;
+}
+
+.plan-page .question-form .request-actions {
+  margin-top: 18px;
+  gap: 10px;
+}
+
+/* Province combobox downward panel & clear button */
+.question-form .request-city-panel {
+  top: calc(100% + 6px);
+  bottom: auto;
+  max-height: 196px;
+  overflow-y: auto;
+}
+
+.question-form .request-combobox .request-tile-input {
+  padding-right: 42px;
+}
+
+.question-form .request-combobox-clear {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(23, 47, 73, 0.08);
+  color: #33495e;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.question-form .request-combobox-clear:hover {
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+}
+
+.question-form .request-combobox-clear:focus-visible {
+  outline: 3px solid rgba(164, 91, 40, 0.45);
+  outline-offset: 2px;
+}
+
+/* Bold active/selected question highlight in right summary panel */
+.plan-page .question-form .request-thread-pair.is-current .request-thread-q,
+.plan-page .question-form .request-thread-item.is-current .request-thread-q,
+.plan-page .question-form .wizard-thread-bubble.is-active {
+  background: #172f49;
+  border: 1px solid #172f49;
+  border-color: #172f49;
+  color: #ffffff;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(23, 47, 73, 0.22);
+}
+
+.plan-page .question-form .request-thread-item.is-current {
+  padding: 6px;
+  border: 1.5px solid #172f49;
+  border-radius: 14px;
+  background: rgba(23, 47, 73, 0.06);
+  box-shadow: 0 0 0 2px rgba(23, 47, 73, 0.14);
+}
+
+/* Step 3: Explicit checkbox/radio indicators & section hints */
+.request-style-section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.request-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.request-section-label {
+  color: var(--rv-ink);
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.request-section-hint {
+  color: var(--rv-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.plan-page .question-form .request-choice-check {
+  gap: 10px;
+}
+
+.choice-indicator {
+  position: relative;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid var(--rv-line-strong);
+  background: #ffffff;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.choice-indicator--check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  color: transparent;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.choice-indicator--check svg {
+  display: block;
+  flex: none;
+}
+
+.request-choice-check:has(input:checked) .choice-indicator--check {
+  border-color: var(--rv-terra);
+  background: var(--rv-terra);
+  color: #ffffff;
+}
+
+.choice-indicator--radio {
+  border-radius: 50%;
+}
+
+.request-pace-card-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.request-pace-card[aria-checked="true"] .choice-indicator--radio {
+  border-color: var(--rv-terra);
+}
+
+.request-pace-card[aria-checked="true"] .choice-indicator--radio::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: var(--rv-terra);
+}
+
+/* TripProgress mobile card padding fix (390px) */
+.trip-progress .progress-step > div {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+@media (max-width: 650px) {
+  .trip-progress {
+    padding: 10px 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  .trip-progress .progress-steps {
+    gap: 4px;
+  }
+
+  .trip-progress .progress-step {
+    gap: 5px;
+    padding: 4px 6px 4px 4px;
+  }
+
+  .trip-progress .progress-step strong {
+    display: block;
+    font-size: 11px;
+    line-height: 1.25;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+}
+
+/* TPVA-90: Budget tier suggestions, per-person hint, preference tags, compact Step 3 & trip name */
+.budget-suggestion-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--rv-line);
+  border-radius: 12px;
+  background: #ffffff;
+  text-align: left;
+}
+
+.budget-suggestion-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 10px;
+}
+
+.budget-suggestion-label {
+  color: var(--rv-ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.budget-suggestion-note {
+  margin: 0;
+  color: var(--rv-muted);
+  font-size: 0.74rem;
+  line-height: 1.35;
+}
+
+.budget-tier-pills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.budget-tier-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 10px;
+  background: var(--rv-sand);
+  color: var(--rv-ink);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.budget-tier-chip strong {
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.budget-tier-chip span {
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.budget-tier-chip:hover,
+.budget-tier-chip.is-selected {
+  border-color: var(--rv-terra);
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+  box-shadow: inset 0 0 0 1px var(--rv-terra);
+}
+
+.budget-tier-chip:focus-visible {
+  outline: 3px solid rgba(164, 91, 40, 0.45);
+  outline-offset: 2px;
+}
+
+.budget-per-person-hint {
+  margin: 2px 0 0;
+  color: var(--rv-ink-soft);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.plan-page .planner.question-form textarea.request-describe {
+  min-height: 104px;
+  padding: 12px 14px;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.review-trip-name-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--rv-sand);
+  text-align: left;
+}
+
+.review-trip-name-box label {
+  color: var(--rv-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.plan-page .planner.question-form input.review-trip-name-input {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--rv-ink);
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 700;
+  box-sizing: border-box;
+}
+
+.plan-page .planner.question-form input.review-trip-name-input:focus-visible {
+  outline: 3px solid rgba(164, 91, 40, 0.45);
+  outline-offset: 1px;
+}
+
+@media (max-width: 640px) {
+  .budget-tier-pills {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

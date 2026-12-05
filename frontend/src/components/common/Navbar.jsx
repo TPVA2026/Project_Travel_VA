@@ -1,29 +1,74 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation, useNavigate } from 'react-router-dom'
-import { resetCurrentTrip } from '../../services/api.js'
+import {
+  deriveTripTitle,
+  getLocalTrips,
+  getSelectedPlan,
+  hasActiveDraftOrTrip,
+  resetCurrentTrip,
+  saveCurrentTripSnapshot,
+} from '../../services/planSelection.js'
 import Icon from './Icon.jsx'
 import { useAuth } from '../../auth/AuthContext.jsx'
 
 const NAV_LINKS = [
   { to: '/', label: 'Plan a trip', icon: 'sparkle' },
   { to: '/results', label: 'Compare plans', icon: 'route' },
-  { to: '/selected', label: 'Your itinerary', icon: 'check' },
-  { to: '/my-trips', label: 'My Trips', icon: 'bookmark' },
+  { to: '/selected', label: 'Itinerary & map', icon: 'check' },
+  { to: '/my-trips', label: 'My Trips', icon: 'bookmark', showBadge: true },
 ]
+
+function readActiveTripSummary() {
+  try {
+    const rawReq = window.sessionStorage?.getItem('tpva-travel-request')
+    const request = rawReq ? JSON.parse(rawReq) : null
+    const selectedPlan = getSelectedPlan()
+    if (request || selectedPlan) {
+      return deriveTripTitle(request, selectedPlan?.destination || selectedPlan?.title || '')
+    }
+    if (window.sessionStorage?.getItem('tpva-wizard-draft')) {
+      return 'Unsaved trip draft'
+    }
+  } catch {
+    // Ignore storage read errors
+  }
+  return 'Current trip draft'
+}
 
 export default function Navbar() {
   const { user, signOut } = useAuth()
   const navigate = useNavigate()
   const location = useLocation()
   const [open, setOpen] = useState(false)
+  const [confirmNewOpen, setConfirmNewOpen] = useState(false)
+  const [activeTripSummary, setActiveTripSummary] = useState('')
+  const [localTripCount, setLocalTripCount] = useState(() => getLocalTrips().length)
   const headerRef = useRef(null)
   const toggleRef = useRef(null)
   const firstLinkRef = useRef(null)
+  const saveModalBtnRef = useRef(null)
   const isWelcome = location.pathname === '/welcome'
+
+  const refreshLocalCount = useCallback(() => {
+    setLocalTripCount(getLocalTrips().length)
+  }, [])
 
   useEffect(() => {
     setOpen(false)
-  }, [location.pathname, location.search])
+    refreshLocalCount()
+  }, [location.pathname, location.search, refreshLocalCount])
+
+  useEffect(() => {
+    const onTripsChange = () => refreshLocalCount()
+    window.addEventListener('tpva-local-trips-changed', onTripsChange)
+    window.addEventListener('tpva-trip-saved', onTripsChange)
+    window.addEventListener('storage', onTripsChange)
+    return () => {
+      window.removeEventListener('tpva-local-trips-changed', onTripsChange)
+      window.removeEventListener('tpva-trip-saved', onTripsChange)
+      window.removeEventListener('storage', onTripsChange)
+    }
+  }, [refreshLocalCount])
 
   useEffect(() => {
     if (!open) return
@@ -64,11 +109,48 @@ export default function Navbar() {
     }
   }, [open])
 
-  const startNewTrip = () => {
+  useEffect(() => {
+    if (!confirmNewOpen) return undefined
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        setConfirmNewOpen(false)
+      }
+    }
+    document.addEventListener('keydown', onKeyDown)
+    document.body.style.overflow = 'hidden'
+    saveModalBtnRef.current?.focus()
+    return () => {
+      document.removeEventListener('keydown', onKeyDown)
+      document.body.style.overflow = ''
+    }
+  }, [confirmNewOpen])
+
+  const completeResetAndNavigate = () => {
     resetCurrentTrip()
+    setConfirmNewOpen(false)
     setOpen(false)
+    refreshLocalCount()
     navigate('/')
     window.scrollTo({ top: 0, behavior: 'instant' })
+  }
+
+  const handleRequestNewTrip = () => {
+    setOpen(false)
+    if (hasActiveDraftOrTrip()) {
+      setActiveTripSummary(readActiveTripSummary())
+      setConfirmNewOpen(true)
+      return
+    }
+    completeResetAndNavigate()
+  }
+
+  const handleSaveAndStartNew = () => {
+    saveCurrentTripSnapshot()
+    completeResetAndNavigate()
+  }
+
+  const handleDiscardAndStartNew = () => {
+    completeResetAndNavigate()
   }
 
   const navClass = ({ isActive }) => `header-nav-link${isActive ? ' is-active' : ''}`
@@ -96,6 +178,11 @@ export default function Navbar() {
               <NavLink key={link.to} to={link.to} className={navClass}>
                 <Icon name={link.icon} size={16} />
                 <span>{link.label}</span>
+                {link.showBadge && localTripCount > 0 && (
+                  <span className="nav-trip-count" aria-label={`${localTripCount} saved`}>
+                    {localTripCount}
+                  </span>
+                )}
               </NavLink>
             ))}
           </nav>
@@ -110,7 +197,12 @@ export default function Navbar() {
                 Sign in
               </NavLink>
             )}
-            <button type="button" className="header-cta" onClick={startNewTrip} title="Start planning a new trip">
+            <button
+              type="button"
+              className="header-cta"
+              onClick={handleRequestNewTrip}
+              title="Start planning a new trip"
+            >
               <Icon name="refresh" size={16} />
               New trip
             </button>
@@ -150,6 +242,11 @@ export default function Navbar() {
                 <span className="mobile-nav-copy">
                   <strong>{link.label}</strong>
                 </span>
+                {link.showBadge && localTripCount > 0 && (
+                  <span className="nav-trip-count nav-trip-count--mobile" aria-label={`${localTripCount} saved`}>
+                    {localTripCount}
+                  </span>
+                )}
                 <Icon name="arrowRight" size={16} />
               </NavLink>
             ))}
@@ -157,21 +254,97 @@ export default function Navbar() {
 
           <div className="mobile-account">
             {user ? (
-              <button type="button" className="mobile-auth-btn" onClick={() => { signOut(); setOpen(false) }}>
+              <button
+                type="button"
+                className="mobile-auth-btn"
+                onClick={() => {
+                  signOut()
+                  setOpen(false)
+                }}
+              >
                 Sign out
               </button>
             ) : (
-              <NavLink to="/signin" className="mobile-auth-btn mobile-auth-btn--primary" onClick={() => setOpen(false)}>
+              <NavLink
+                to="/signin"
+                className="mobile-auth-btn mobile-auth-btn--primary"
+                onClick={() => setOpen(false)}
+              >
                 Sign in
               </NavLink>
             )}
-            <button type="button" className="mobile-cta" onClick={startNewTrip}>
+            <button type="button" className="mobile-cta" onClick={handleRequestNewTrip}>
               <Icon name="refresh" size={17} />
-              Start a new trip
+              New trip
             </button>
           </div>
         </div>
       </header>
+
+      {confirmNewOpen && (
+        <div
+          className="new-trip-backdrop no-print"
+          role="presentation"
+          onClick={(event) => {
+            if (event.target === event.currentTarget) setConfirmNewOpen(false)
+          }}
+        >
+          <div
+            className="new-trip-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="new-trip-dialog-title"
+            aria-describedby="new-trip-dialog-desc"
+          >
+            <div className="new-trip-dialog-head">
+              <div>
+                <p className="new-trip-dialog-eyebrow">Active trip in progress</p>
+                <h2 id="new-trip-dialog-title">Start a new trip?</h2>
+              </div>
+              <button
+                type="button"
+                className="new-trip-dialog-close"
+                aria-label="Cancel"
+                onClick={() => setConfirmNewOpen(false)}
+              >
+                <Icon name="close" size={16} />
+              </button>
+            </div>
+
+            <p id="new-trip-dialog-desc" className="new-trip-dialog-copy">
+              You currently have <strong>{activeTripSummary}</strong> open. Save it to My Trips in
+              this browser before starting fresh, or discard it.
+            </p>
+
+            <div className="new-trip-dialog-actions">
+              <button
+                ref={saveModalBtnRef}
+                type="button"
+                className="new-trip-btn new-trip-btn--save"
+                onClick={handleSaveAndStartNew}
+              >
+                <Icon name="bookmark" size={16} />
+                Save trip to My Trips &amp; start new
+              </button>
+              <button
+                type="button"
+                className="new-trip-btn new-trip-btn--discard"
+                onClick={handleDiscardAndStartNew}
+              >
+                <Icon name="trash" size={16} />
+                Discard &amp; start new
+              </button>
+              <button
+                type="button"
+                className="new-trip-btn new-trip-btn--cancel"
+                onClick={() => setConfirmNewOpen(false)}
+              >
+                Cancel
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </>
   )
 }
