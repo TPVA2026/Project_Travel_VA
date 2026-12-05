@@ -39,7 +39,7 @@ reported as `FEASIBLE`: no Huế leg or trip cost (transport, lodging) is verifi
 | S09 | Dining stop REST_H_01 without price | `/itineraries/evaluate` | 200 `UNVERIFIED`, `BUDGET` (cost stays null) | as expected | PASS | M4 |
 | S10 | Overlapping activities | `/itineraries/evaluate` | 422 `INVALID_PLAN` or 200 `INFEASIBLE` | 422 `INVALID_PLAN` (grounding) | PASS | M3/M4 |
 | S11 | Leg 22 min > 10 min `betweenActivities` | `/itineraries/evaluate` | 200 `UNVERIFIED`, `LIMIT_DATA` (route unverified) | as expected | PASS | M4/M2 |
-| S12 | Same place twice in a row (A → A) | `/itineraries/evaluate` | repeated stop flagged | 200 `UNVERIFIED`, only generic data checks; nothing flags the repeat | **FAIL** | M4 (rule), M3 (grounding accepts A → A leg) |
+| S12 | Same place twice in a row (A → A) | `/itineraries/evaluate` | repeated stop flagged | 200 `INFEASIBLE`, `REPEATED_STOP` with userMessage and fixSuggestion (M4-13) | PASS | M4 (rule), M3 (grounding accepts A → A leg) |
 | S13 | Malformed JSON | `/itineraries/evaluate` | 422 `{detail: [...]}` | as expected | PASS | M6 |
 | S14 | Malformed JSON | `/api/v1/requests/validate` | 422 `{detail: [...]}` | as expected | PASS | M6 |
 | S15 | No destination | `/api/v1/requests/validate` | 200, no destination filled in | as expected | PASS | M1/M6 |
@@ -48,7 +48,7 @@ reported as `FEASIBLE`: no Huế leg or trip cost (transport, lodging) is verifi
 | S18 | OSRM provider timeout | `/itineraries/evaluate` (OSRM on) | 200, not `FEASIBLE`, route not `VERIFIED` | 200 `UNVERIFIED`, route `ROUTING_UNAVAILABLE` / `NO_DATA` after the 2 s timeout | PASS | M2/M4 |
 | S19 | `transportation: [42]` | `/api/v1/requests/validate` | 422 | 200, value silently dropped (`transportation: []`) | **FAIL** | M1 (`input_service._clean_list`; fix in TPVA-53) |
 
-Totals: **15 PASS, 3 FAIL, 1 BLOCKED** (19 scenarios).
+Totals: **16 PASS, 2 FAIL, 1 BLOCKED** (19 scenarios). S12 fixed by M4-13.
 
 ### 3-day Huế workflow, end to end
 

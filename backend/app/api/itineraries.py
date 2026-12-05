@@ -4,6 +4,7 @@ from app.services.ai.trip_history import get_trip_history
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
+from app.algorithms.constraint_conflict import attach_constraint_conflict
 from app.algorithms.presentation import presentation, primary_candidate
 from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import generate_candidate
@@ -441,7 +442,7 @@ def pipeline_stream(
                   'generator': 'ai', 'candidates': candidates, 'ranking': ranking,
                   'warnings': warnings, 'request': request,
                   'status': primary['status'], 'plan': primary['plan'], 'evaluation': primary['evaluation']}
-        yield emit('complete', result=result)
+        yield emit('complete', result=attach_constraint_conflict(result))
 
     return StreamingResponse(events(), media_type='application/x-ndjson',
                              headers={'Cache-Control': 'no-cache', 'X-Accel-Buffering': 'no'})
