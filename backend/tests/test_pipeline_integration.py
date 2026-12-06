@@ -14,6 +14,19 @@ from app.services.ai import itinerary_generator as generator
 client = TestClient(app)
 
 
+def _distinct(candidate, suffix):
+    """TPVA-88: give a candidate its own places (except the first activity),
+    so it does not count as too similar to the others."""
+    for activity in candidate["days"][0]["activities"][1:]:
+        activity["placeId"] += suffix
+    first = candidate["days"][0]["activities"][0]["placeId"]
+    for leg in candidate["days"][0]["travelLegs"]:
+        for key in ("fromPlaceId", "toPlaceId"):
+            if leg[key] != first:
+                leg[key] += suffix
+    return candidate
+
+
 @pytest.fixture
 def pipeline(m4_case, monkeypatch):
     request, plan, dataset, _ = m4_case
@@ -125,7 +138,7 @@ def test_pipeline_endpoint_returns_zero_to_three_candidates(
         candidate = deepcopy(plan)
         candidate["planId"] = f"pipeline-{index + 1}"
         candidate["days"][0]["activities"][0]["placeId"] = place_id
-        plans.append(candidate)
+        plans.append(_distinct(candidate, f"-p{index}"))
 
     calls = 0
 
@@ -193,11 +206,11 @@ def test_pipeline_makes_duplicate_candidate_ids_unique(pipeline, monkeypatch):
     request, plan, _, _, _, _ = pipeline
     place_ids = ["ATTR_H_01", "ATTR_H_02", "ATTR_H_03"]
     plans = []
-    for place_id in place_ids:
+    for index, place_id in enumerate(place_ids):
         candidate = deepcopy(plan)
         candidate["planId"] = "same-id"
         candidate["days"][0]["activities"][0]["placeId"] = place_id
-        plans.append(candidate)
+        plans.append(_distinct(candidate, f"-p{index}"))
 
     calls = {"count": 0}
 
@@ -310,7 +323,7 @@ def test_pipeline_hides_infeasible_candidate_and_picks_a_shown_primary(pipeline,
         candidate = deepcopy(plan)
         candidate["planId"] = f"p{index}"
         candidate["days"][0]["activities"][0]["placeId"] = ["s1", "s2"][index]
-        plans.append(candidate)
+        plans.append(_distinct(candidate, f"-p{index}"))
     calls = {"count": 0}
 
     def generate(_request, _dataset, *, previous_plans):
@@ -362,3 +375,55 @@ def test_pipeline_explains_conflict_when_no_plan_is_feasible(pipeline, monkeypat
     assert conflict["status"] == "NO_FEASIBLE_PLAN"
     assert conflict["conflicts"][0]["constraint"] == "BUDGET"
     assert conflict["adjustOptions"][0]["changes"][0]["field"] == "budget.amount"
+
+
+def _copy(plan, plan_id, suffix):
+    candidate = deepcopy(plan)
+    candidate["planId"] = plan_id
+    candidate["days"][0]["activities"][0]["placeId"] += suffix
+    return _distinct(candidate, suffix)
+
+
+def _mock_pipeline(monkeypatch, outputs):
+    queue = list(outputs)
+
+    def generate(_request, _dataset, *, previous_plans):
+        if not queue:
+            raise AIError("API_ERROR", "Generation stopped.")
+        return queue.pop(0)
+
+    monkeypatch.setattr(planning, "generate_candidate", generate)
+    monkeypatch.setattr(planning, "evaluate_plan", lambda _r, candidate, **_k: {
+        "planId": candidate["planId"], "status": "FEASIBLE", "reasons": [], "components": {}})
+    monkeypatch.setattr(planning, "rank_candidate_plans", lambda _r, candidates, **_k: {
+        "ranked": [{"planId": c["planId"]} for c in candidates], "unscored": [], "excluded": []})
+
+
+def test_pipeline_regenerates_a_plan_too_similar_to_an_earlier_one(pipeline, monkeypatch):
+    """TPVA-88: Jaccard >= 0.6 with an earlier plan -> generate again."""
+    request, plan, _, _, _, _ = pipeline
+    first = _copy(plan, "A", "-a")
+    near_copy = deepcopy(first)
+    near_copy["planId"] = "A2"
+    near_copy["days"][0]["activities"][0]["placeId"] = "other-place"
+    _mock_pipeline(monkeypatch, [first, near_copy, _copy(plan, "B", "-b"), _copy(plan, "C", "-c")])
+
+    result = client.post("/itineraries/pipeline", json={"request": request, "count": 3}).json()
+
+    assert [c["planId"] for c in result["candidates"]] == ["A", "B", "C"]
+    assert result["pipelineStatus"] == "COMPLETE"
+
+
+def test_pipeline_keeps_a_similar_plan_only_when_attempts_run_out(pipeline, monkeypatch):
+    request, plan, _, _, _, _ = pipeline
+    first = _copy(plan, "A", "-a")
+    near_copy = deepcopy(first)
+    near_copy["planId"] = "A2"
+    near_copy["days"][0]["activities"][0]["placeId"] = "other-place"
+    _mock_pipeline(monkeypatch, [first, near_copy])
+
+    result = client.post("/itineraries/pipeline", json={"request": request, "count": 2}).json()
+
+    assert [c["planId"] for c in result["candidates"]] == ["A", "A2"]
+    assert [w["code"] for w in result["warnings"] if w.get("planId") == "A2"] == ["TOO_SIMILAR_CANDIDATES"]
+    assert result["pipelineStatus"] == "PARTIAL"

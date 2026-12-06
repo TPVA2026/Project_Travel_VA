@@ -20,7 +20,7 @@ ESTIMATED_TRAVEL_NOTE = (
 
 
 def add_check(checks, status, code, path, message, *, estimated=False,
-              user_message=None, fix_suggestion=None):
+              user_message=None, fix_suggestion=None, fix_options=None):
     """Thêm một kết quả có mã và vị trí để UI/M6 giải thích được lỗi.
 
     message: mô tả kỹ thuật cho dev. user_message/fix_suggestion (M4-3): câu
@@ -34,6 +34,9 @@ def add_check(checks, status, code, path, message, *, estimated=False,
         check["userMessage"] = user_message
         if fix_suggestion is not None:
             check["fixSuggestion"] = fix_suggestion
+        if fix_options:
+            # TPVA-88: structured choices behind fixSuggestion, for M3 repair and M5.
+            check["fixOptions"] = fix_options
     checks.append(check)
 
 

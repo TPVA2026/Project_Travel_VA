@@ -19,6 +19,7 @@ def repair_fixes(evaluation):
             "path": check.get("path"),
             "userMessage": check.get("userMessage"),
             **({"fixSuggestion": check["fixSuggestion"]} if check.get("fixSuggestion") else {}),
+            **({"fixOptions": check["fixOptions"]} if check.get("fixOptions") else {}),
         })
     return fixes
 

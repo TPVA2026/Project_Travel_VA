@@ -130,8 +130,140 @@ def opening_hours_text(name, windows, start, end):
             f"Start the visit by {hhmm(closing - length)}.")
 
 
-def budget_text(cost):
-    """userMessage/fixSuggestion for the BUDGET check from the cost result."""
+def _positive(value):
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not isfinite(value):
+        return None
+    return value if value > 0 else None
+
+
+def _find(records, record_id):
+    for record in records or []:
+        if isinstance(record, dict) and record.get("id") == record_id:
+            return record
+    return None
+
+
+def _cheaper_hotels(hotels, current, rooms, nights, limit_vnd):
+    """Other hotels at the same destination whose stay fits limit_vnd, dearest first."""
+    fitting = []
+    for hotel in hotels or []:
+        if not isinstance(hotel, dict) or hotel.get("id") == current.get("id"):
+            continue
+        price = _positive(hotel.get("pricePerRoomNightVnd"))
+        if (price is None or hotel.get("destinationId") != current.get("destinationId")
+                or hotel.get("currency", "VND") != "VND"):
+            continue
+        stay = price * rooms * nights
+        if stay <= limit_vnd:
+            fitting.append({"hotelId": hotel.get("id"), "name": place_label(hotel, hotel.get("id")),
+                            "pricePerRoomNightVnd": price, "stayCostVnd": stay})
+    return sorted(fitting, key=lambda h: -h["pricePerRoomNightVnd"])[:2]
+
+
+def budget_fix_options(cost, request=None, plan=None, dataset=None):
+    """TPVA-88: concrete, structured ways to bring an over-budget plan under budget.
+
+    Returns [] unless the BUDGET check is INFEASIBLE with known numbers. Options:
+    DROP_NIGHT, CHEAPER_HOTEL, DROP_ACTIVITIES and RAISE_BUDGET (always last).
+    Each has savingVnd and coversOverBudget; options that cover the overrun
+    come first. Only amounts the cost check counted (verified) are used.
+    """
+    budget, known = cost.get("budget"), cost.get("known_total")
+    if cost.get("status") != "INFEASIBLE" or budget is None or known is None or known <= budget:
+        return []
+    over = known - budget
+    request, plan, dataset = request or {}, plan or {}, dataset or {}
+    breakdown = cost.get("breakdown") or {}
+    duration = request.get("durationDays")
+    nights = max(0, duration - 1) if isinstance(duration, int) and not isinstance(duration, bool) else 0
+    options = []
+
+    accommodation = _positive(breakdown.get("accommodation"))
+    hotel = _find(dataset.get("hotels"), plan.get("hotelId")) or {}
+    hotel_name = place_label(hotel, "your hotel")
+    if accommodation and nights >= 2:
+        saving = accommodation / nights
+        options.append({"action": "DROP_NIGHT", "hotelId": plan.get("hotelId"), "hotelName": hotel_name,
+                        "nights": nights, "savingVnd": round(saving), "coversOverBudget": saving >= over})
+    if accommodation and nights >= 1 and accommodation > over:
+        option = {"action": "CHEAPER_HOTEL", "hotelId": plan.get("hotelId"), "hotelName": hotel_name,
+                  "currentPerNightVnd": round(accommodation / nights),
+                  "maxPerNightVnd": int((accommodation - over) // nights),
+                  "savingVnd": round(over), "coversOverBudget": True, "alternatives": []}
+        room_price = _positive(hotel.get("pricePerRoomNightVnd"))
+        if room_price:
+            rooms = max(1, round(accommodation / (room_price * nights)))
+            option["alternatives"] = _cheaper_hotels(dataset.get("hotels"), hotel, rooms, nights,
+                                                     accommodation - over)
+        options.append(option)
+
+    places = {}
+    for collection, kind in (("attractions", "activities"), ("dining", "dining")):
+        for place in dataset.get(collection) or []:
+            if isinstance(place, dict):
+                places[(kind, place.get("id"))] = place
+    place_of = {a.get("activityId"): a.get("placeId")
+                for day in plan.get("days") or [] for a in (day or {}).get("activities") or []}
+    paid = sorted((e for e in cost.get("costEvidence") or []
+                   if _positive(e.get("knownGroupAmountVnd"))),
+                  key=lambda e: -e["knownGroupAmountVnd"])
+    dropped, saved = [], 0
+    for entry in paid:
+        if saved >= over:
+            break
+        place_id = place_of.get(entry.get("activityId"))
+        dropped.append({"activityId": entry.get("activityId"), "placeId": place_id,
+                        "name": place_label(places.get((entry.get("category"), place_id)),
+                                            place_id or entry.get("activityId")),
+                        "savingVnd": round(entry["knownGroupAmountVnd"])})
+        saved += entry["knownGroupAmountVnd"]
+    if dropped:
+        options.append({"action": "DROP_ACTIVITIES", "activities": dropped,
+                        "savingVnd": round(saved), "coversOverBudget": saved >= over})
+
+    options.sort(key=lambda option: not option["coversOverBudget"])
+    options.append({"action": "RAISE_BUDGET", "budgetIncreaseVnd": round(over),
+                    "savingVnd": None, "coversOverBudget": True})
+    return options
+
+
+def _option_text(option):
+    action = option["action"]
+    if action == "DROP_NIGHT":
+        return (f"stay one night fewer at {option['hotelName']} "
+                f"(saves about {format_vnd(option['savingVnd'])})")
+    if action == "CHEAPER_HOTEL":
+        if option["alternatives"]:
+            alt = option["alternatives"][0]
+            return (f"switch from {option['hotelName']} to {alt['name']} "
+                    f"({format_vnd(alt['pricePerRoomNightVnd'])} per room night)")
+        return (f"choose a hotel costing at most {format_vnd(option['maxPerNightVnd'])} per night "
+                f"instead of {option['hotelName']} ({format_vnd(option['currentPerNightVnd'])})")
+    if action == "DROP_ACTIVITIES":
+        names = ", ".join(item["name"] for item in option["activities"])
+        return f"drop {names} (saves {format_vnd(option['savingVnd'])})"
+    return f"raise your budget by at least {format_vnd(option['budgetIncreaseVnd'])}"
+
+
+def budget_fix_text(options):
+    """One sentence from the options: up to two that cover the overrun, else a combination."""
+    changes = [o for o in options if o["action"] != "RAISE_BUDGET"]
+    covering = [o for o in changes if o["coversOverBudget"]][:2]
+    if covering:
+        text = ", or ".join(_option_text(o) for o in covering)
+    else:
+        text = _option_text(options[-1])
+        if changes:
+            text += "; " + " and ".join(_option_text(o) for o in changes) + " would help but is not enough"
+    return text[0].upper() + text[1:] + "."
+
+
+def budget_text(cost, request=None, plan=None, dataset=None):
+    """userMessage/fixSuggestion for the BUDGET check from the cost result.
+
+    With request/plan/dataset the over-budget suggestion names the hotel,
+    activities and amounts (TPVA-88); without them it stays generic.
+    """
     status = cost.get("status")
     budget = cost.get("budget")
     known = cost.get("known_total")
@@ -141,6 +273,8 @@ def budget_text(cost):
         message = (f"This plan is over budget by {format_vnd(over)} "
                    f"({format_vnd(known)} of known costs against a "
                    f"{format_vnd(budget)} budget).")
+        if plan is not None:
+            return message, budget_fix_text(budget_fix_options(cost, request, plan, dataset))
         if (breakdown.get("accommodation") or 0) > 0:
             fix = "Drop one hotel night or choose a cheaper hotel."
         elif (breakdown.get("activities") or 0) > 0 or (breakdown.get("dining") or 0) > 0:

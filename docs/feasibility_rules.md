@@ -35,8 +35,12 @@ M4-3: `code` và `message` dành cho dev (message kỹ thuật, tiếng Việt).
 không đạt có thêm `userMessage` bằng tiếng Anh (khớp giao diện), nói rõ vấn đề
 kèm số cụ thể khi có, và `fixSuggestion` khi có cách sửa cụ thể. Ví dụ:
 
-- `BUDGET`: "This plan is over budget by 1.2 million VND (...)" / "Drop one hotel
-  night or choose a cheaper hotel."
+- `BUDGET`: "This plan is over budget by 1.2 million VND (...)" / "Switch from
+  Hotel One to Hotel Two (300,000 VND per room night), or drop Museum, Boat
+  (saves 1.4 million VND)." TPVA-88: câu gợi ý nêu tên khách sạn, điểm cần bỏ và
+  số tiền tiết kiệm; check có thêm `fixOptions` (`DROP_NIGHT`, `CHEAPER_HOTEL`,
+  `DROP_ACTIVITIES`, `RAISE_BUDGET`) để M3 sửa và M5 hiển thị. Các lựa chọn đủ bù
+  phần vượt đứng trước; không lựa chọn nào đủ thì gợi ý tăng ngân sách.
 - `OUTSIDE_OPENING_HOURS`: "Khai Dinh Tomb opens at 07:00, but this visit starts
   at 06:30." / "Move the visit to start at 07:00 or later."
 - `TRANSFER_GAP`: "About 25 minutes are needed to travel from A to B, but there
@@ -188,7 +192,7 @@ cạnh các kế hoạch đã đạt; bỏ hẳn kiểu "không khả thi nhưng
   - `FEASIBLE` và `UNVERIFIED`: `{"display": "MAIN"}`. `UNVERIFIED` vẫn hiện, kèm
     lý do chưa xác nhận được.
   - `INFEASIBLE`: `{"display": "HIDDEN", "hiddenReason": "INFEASIBLE",
-    "repairable": bool, "fixes": [{code, path, userMessage, fixSuggestion?}]}`.
+    "repairable": bool, "fixes": [{code, path, userMessage, fixSuggestion?, fixOptions?}]}`.
     `repairable` là `true` khi ít nhất một vi phạm có `fixSuggestion`.
 - M3 sửa bằng feedback từ `select_repair_feedback`, nay kèm `userMessage` và
   `fixSuggestion` (M4-3). Kế hoạch vẫn `INFEASIBLE` sau số lần sửa tối đa thì bị ẩn.
