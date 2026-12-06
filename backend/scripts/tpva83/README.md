@@ -28,4 +28,5 @@ take its version of the three folders and run the scripts again.
   with a coarse Wikidata point, use the table's point.
 - `report_tpva83.py`: writes `docs/tpva-83-data-sources.md` (sources and missing
   fields per record) from the dataset.
-- `cat83.json`: category per curated ID, used with the single-file layout.
+- `cat83.json`: category of each record curated by `fill_tpva83.py`. With the
+  category files, a curated record is moved to the file of its category.

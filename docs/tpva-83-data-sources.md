@@ -28,23 +28,23 @@ Sinh tự động bởi `backend/scripts/tpva83/report_tpva83.py` từ dữ li�
 | Nhà thờ Domaine de Marie | culture | Miễn phí | 07:00 - 17:30 | 30 phút | bảng tổng hợp | — |
 | Thiền viện Trúc Lâm | culture | Miễn phí | 05:00 - 21:00 | 60 phút | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
 | Đường hầm Điêu Khắc (Hồ Vô Cực) | culture | 120.000 | 07:30 - 17:00 | 90 phút | bảng tổng hợp | — |
+| Hồ Tuyền Lâm | nature | Miễn phí | 24/7 | 90 phút | bảng tổng hợp | — |
 | Núi Langbiang | nature | 50.000–60.000 | 07:00 - 17:00 | 180 phút (nguồn) | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
 | Thác Datanla | nature | 50.000 | 07:00 - 17:00 | 90 phút | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
 | Thác Pongour | nature | 20.000 | 07:00 - 17:00 | 90 phút | bảng tổng hợp | toạ độ bảng lệch 7.47 km; xa khu trung tâm |
 | Thác Prenn | nature | 50.000 | 07:30 - 17:00 | 90 phút | bảng tổng hợp | toạ độ bảng lệch 2.05 km |
+| Đồi Chè Cầu Đất | nature | Miễn phí | 07:00 - 17:30 | 90 phút | bảng tổng hợp | toạ độ bảng lệch 6.44 km; xa khu trung tâm |
 | Fresh Garden Đà Lạt | relaxation | 120.000 | 07:30 - 17:30 | 90 phút | bảng tổng hợp | toạ độ từ bảng |
 | Mongo Land Đà Lạt | relaxation | 100.000–120.000 | 07:00 - 17:30 | 120 phút | bảng tổng hợp | toạ độ từ bảng |
 | Puppy Farm (Nông trại Cún) | relaxation | 100.000 | 07:30 - 17:30 | 90 phút | bảng tổng hợp | toạ độ từ bảng |
 | Thung lũng Tình Yêu | relaxation | 250.000 | 07:30 - 17:00 | 180 phút (nguồn) | [1](https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/), bảng tổng hợp | — |
 | Vườn hoa thành phố Đà Lạt | relaxation | 40.000–100.000 | 07:00 - 18:00 | 120 phút (nguồn) | [1](https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/), bảng tổng hợp | toạ độ từ bảng |
+| Đồi Mộng Mơ | relaxation | 250.000 | 07:30 - 17:00 | 120 phút | bảng tổng hợp | — |
 | Chợ đêm Đà Lạt | sightseeing | Miễn phí | 17:00 - 23:59 | 90 phút | bảng tổng hợp | — |
 | Dinh III Bảo Đại | sightseeing | 40.000–50.000 | 07:00 - 17:30 | 60 phút | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
 | Ga Đà Lạt | sightseeing | 50.000 | 07:30 - 17:00 | 45 phút | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
-| Hồ Tuyền Lâm | sightseeing | Miễn phí | 24/7 | 90 phút | bảng tổng hợp | — |
 | Hồ Xuân Hương | sightseeing | Miễn phí | 24/7 | 60 phút | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
 | Quảng trường Lâm Viên | sightseeing | Miễn phí | 24/7 | 45 phút | bảng tổng hợp | toạ độ từ bảng |
-| Đồi Chè Cầu Đất | sightseeing | Miễn phí | 07:00 - 17:30 | 90 phút | bảng tổng hợp | toạ độ bảng lệch 6.44 km; xa khu trung tâm |
-| Đồi Mộng Mơ | sightseeing | 250.000 | 07:30 - 17:00 | 120 phút | bảng tổng hợp | — |
 
 **Toạ độ cần kiểm tra trên bản đồ** (OpenStreetMap / bảng tổng hợp):
 
@@ -83,8 +83,10 @@ Sinh tự động bởi `backend/scripts/tpva83/report_tpva83.py` từ dữ li�
 | Nhà lưu niệm Đại tướng Võ Nguyên Giáp | culture | Miễn phí | 07:00 - 17:00 | 45 phút | bảng tổng hợp | toạ độ từ bảng; xa khu trung tâm |
 | Quảng Bình Quan | culture | Miễn phí | 24/7 | 30 phút | [1](https://vinpearl.com/vi/ghe-tham-di-tich-lich-su-tram-nam-tuoi-quang-binh-quan), bảng tổng hợp | — |
 | Suối Nước Moọc | culture | 80.000–180.000 | 07:45 - 16:30 | 180 phút (nguồn) | [1](https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh), bảng tổng hợp | — |
+| Thành cổ Đồng Hới | culture | Miễn phí | 24/7 | 30 phút | bảng tổng hợp | — |
 | Tượng đài Mẹ Suốt | culture | Miễn phí | 24/7 | 20 phút | bảng tổng hợp | — |
 | Vũng Chùa - Đảo Yến | culture | Miễn phí | 07:00 - 17:00 | 60 phút | bảng tổng hợp | toạ độ bảng lệch 1.25 km; xa khu trung tâm |
+| Bãi Đá Nhảy | nature | Miễn phí | 24/7 | 90 phút | bảng tổng hợp | toạ độ từ bảng; xa khu trung tâm |
 | Thung lũng Hava (Thung lũng Ngọc Bích) | nature | 150.000–250.000 | 07:30 - 16:30 | 240 phút | bảng tổng hợp | toạ độ từ bảng |
 | Đồi cát Quang Phú | nature | Miễn phí | 24/7 | 90 phút | bảng tổng hợp | toạ độ từ bảng |
 | Động Phong Nha | nature | 150.000–205.000 | 07:30 - 16:00 | 150 phút (nguồn) | [1](https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay), [2](https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac), bảng tổng hợp | — |
@@ -92,13 +94,11 @@ Sinh tự động bởi `backend/scripts/tpva83/report_tpva83.py` từ dữ li�
 | Động Tiên Sơn | nature | 80.000 | 07:30 - 16:00 | 60 phút | [1](https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay), bảng tổng hợp | — |
 | Biển Nhật Lệ | relaxation | Miễn phí | 24/7 | 120 phút | [1](https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh), bảng tổng hợp | toạ độ từ bảng |
 | Bãi biển Bảo Ninh | relaxation | Miễn phí | 24/7 | 120 phút | bảng tổng hợp | toạ độ từ bảng |
-| Bãi Đá Nhảy | relaxation | Miễn phí | 24/7 | 90 phút | bảng tổng hợp | toạ độ từ bảng; xa khu trung tâm |
 | Công viên Ozo (Ozo Park) | relaxation | 200.000 | 08:00 - 16:30 | 180 phút | bảng tổng hợp | toạ độ từ bảng |
 | Suối khoáng nóng Bang | relaxation | 150.000–300.000 | 07:00 - 21:00 | 180 phút | bảng tổng hợp | toạ độ từ bảng; xa khu trung tâm |
 | Chợ Đồng Hới | sightseeing | Miễn phí | 05:00 - 19:00 | 60 phút | bảng tổng hợp | toạ độ từ bảng |
 | Làng bích họa Cảnh Dương | sightseeing | Miễn phí | 24/7 | 60 phút | bảng tổng hợp | toạ độ bảng lệch 1.92 km; xa khu trung tâm |
 | Sông Chày - Hang Tối | sightseeing | 150.000–450.000 | 07:30 - 16:30 | 150 phút (nguồn) | [1](https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay), [2](https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac), bảng tổng hợp | toạ độ bảng lệch 3.45 km |
-| Thành cổ Đồng Hới | sightseeing | Miễn phí | 24/7 | 30 phút | bảng tổng hợp | — |
 | Vườn thực vật Phong Nha | sightseeing | 40.000 | 07:30 - 16:30 | 120 phút | [1](https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay), bảng tổng hợp | toạ độ bảng lệch 2.92 km |
 | Đèo Ngang & Hoành Sơn Quan | sightseeing | Miễn phí | 24/7 | 60 phút | bảng tổng hợp | toạ độ bảng lệch 4.79 km; xa khu trung tâm |
 

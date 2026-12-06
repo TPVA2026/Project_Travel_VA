@@ -2305,67 +2305,6 @@
     ]
   },
   {
-    "id": "OTM_VN_68_N1160978736",
-    "destinationId": "VN_68",
-    "city": "Da Lat",
-    "name": "Hồ Tuyền Lâm",
-    "latitude": 11.899538040161133,
-    "longitude": 108.4372329711914,
-    "priceVnd": 0,
-    "durationMin": 90,
-    "openingHours": "24/7",
-    "cityEn": "Da Lat",
-    "nameEn": "Tuyen Lam Lake",
-    "intro": "Tuyen Lam Lake (Hồ Tuyền Lâm) in the Da Lat area.",
-    "introEvidence": "curated_name",
-    "introSources": [
-      "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat"
-    ],
-    "category": "sightseeing",
-    "source": "TPVA-83 curated",
-    "sourceUrl": null,
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat",
-    "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
-    "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
-    "openingHoursSourceType": "user_provided_table",
-    "durationStatus": "ESTIMATED",
-    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
-    "unverifiedFields": [
-      "openingHours"
-    ],
-    "userProvidedTable": {
-      "type": "user_provided_table",
-      "providedOn": "2026-12-05",
-      "compiledFrom": [
-        "Google Maps",
-        "Booking.com",
-        "Traveloka"
-      ],
-      "notes": "Compiled by the task assignee; no per-row source URL.",
-      "rowName": "Hồ Tuyền Lâm",
-      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat",
-      "priceText": "Miễn phí",
-      "openingHoursText": "24/24",
-      "latitude": 11.8985,
-      "longitude": 108.4285
-    },
-    "curatedOn": "2026-12-05",
-    "missingFields": [],
-    "importedFrom": {
-      "source": "OpenTripMap",
-      "sourceId": "N1160978736",
-      "sourceUrl": "https://opentripmap.com/en/card/N1160978736",
-      "kinds": "view_points,other,interesting_places",
-      "rate": 1,
-      "name": "Tuyen Lam Lake"
-    },
-    "coordinateSourceUrl": "https://opentripmap.com/en/card/N1160978736",
-    "coordinateKind": "OPENTRIPMAP_POINT"
-  },
-  {
     "id": "OTM_VN_68_N6193892886",
     "destinationId": "VN_68",
     "city": "Lam Dong",
@@ -3123,68 +3062,6 @@
     "introSources": [
       "https://opentripmap.com/en/card/N5156725623"
     ]
-  },
-  {
-    "id": "OTM_VN_68_W473551454",
-    "destinationId": "VN_68",
-    "city": "Da Lat",
-    "name": "Đồi Mộng Mơ",
-    "latitude": 11.979299545288086,
-    "longitude": 108.44529724121094,
-    "priceVnd": 250000,
-    "durationMin": 120,
-    "openingHours": "07:30 - 17:00",
-    "cityEn": "Da Lat",
-    "nameEn": "Dream Hill (Doi Mong Mo)",
-    "intro": "Dream Hill (Doi Mong Mo) (Đồi Mộng Mơ) in the Da Lat area.",
-    "introEvidence": "curated_name",
-    "introSources": [
-      "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat"
-    ],
-    "category": "sightseeing",
-    "source": "TPVA-83 curated",
-    "sourceUrl": null,
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
-    "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
-    "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: 250.000 VND; 07:30 - 17:00.",
-    "openingHoursSourceType": "user_provided_table",
-    "durationStatus": "ESTIMATED",
-    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
-    "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
-    ],
-    "userProvidedTable": {
-      "type": "user_provided_table",
-      "providedOn": "2026-12-05",
-      "compiledFrom": [
-        "Google Maps",
-        "Booking.com",
-        "Traveloka"
-      ],
-      "notes": "Compiled by the task assignee; no per-row source URL.",
-      "rowName": "Đồi Mộng Mơ",
-      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
-      "priceText": "250.000 VND",
-      "openingHoursText": "07:30 - 17:00",
-      "latitude": 11.9792,
-      "longitude": 108.4465
-    },
-    "curatedOn": "2026-12-05",
-    "missingFields": [],
-    "importedFrom": {
-      "source": "OpenTripMap",
-      "sourceId": "W473551454",
-      "sourceUrl": "https://opentripmap.com/en/card/W473551454",
-      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-      "rate": 1,
-      "name": "Doi Mong Mo Tourist Site"
-    },
-    "coordinateSourceUrl": "https://opentripmap.com/en/card/W473551454",
-    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_68_N5478294951",
@@ -4624,69 +4501,6 @@
     "introSources": [
       "https://opentripmap.com/en/card/W908997107"
     ]
-  },
-  {
-    "id": "OTM_VN_68_N5065340922",
-    "destinationId": "VN_68",
-    "city": "Da Lat",
-    "name": "Đồi Chè Cầu Đất",
-    "latitude": 11.878737449645996,
-    "longitude": 108.56082916259766,
-    "priceVnd": 0,
-    "durationMin": 90,
-    "openingHours": "07:00 - 17:30",
-    "cityEn": "Da Lat",
-    "nameEn": "Cau Dat Tea Hill",
-    "intro": "Cau Dat Tea Hill (Đồi Chè Cầu Đất) in the Da Lat area.",
-    "introEvidence": "curated_name",
-    "introSources": [
-      "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat"
-    ],
-    "category": "sightseeing",
-    "source": "TPVA-83 curated",
-    "sourceUrl": null,
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat",
-    "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
-    "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 07:00 - 17:30.",
-    "openingHoursSourceType": "user_provided_table",
-    "durationStatus": "ESTIMATED",
-    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
-    "unverifiedFields": [
-      "openingHours"
-    ],
-    "userProvidedTable": {
-      "type": "user_provided_table",
-      "providedOn": "2026-12-05",
-      "compiledFrom": [
-        "Google Maps",
-        "Booking.com",
-        "Traveloka"
-      ],
-      "notes": "Compiled by the task assignee; no per-row source URL.",
-      "rowName": "Đồi Chè Cầu Đất",
-      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat",
-      "priceText": "Miễn phí",
-      "openingHoursText": "07:00 - 17:30",
-      "latitude": 11.9362,
-      "longitude": 108.5685
-    },
-    "curatedOn": "2026-12-05",
-    "distanceNote": "About 15-20 km from central Da Lat. Outside the main sightseeing cluster.",
-    "missingFields": [],
-    "importedFrom": {
-      "source": "OpenTripMap",
-      "sourceId": "N5065340922",
-      "sourceUrl": "https://opentripmap.com/en/card/N5065340922",
-      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-      "rate": 1,
-      "name": "Cau Dat Tea hill"
-    },
-    "coordinateSourceUrl": "https://opentripmap.com/en/card/N5065340922",
-    "coordinateKind": "OPENTRIPMAP_POINT",
-    "coordinateConflictKm": 6.44
   },
   {
     "id": "OTM_VN_68_N5662987522",

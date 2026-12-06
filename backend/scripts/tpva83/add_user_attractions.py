@@ -45,7 +45,7 @@ SPECS = {
           price=20000, hours="07:00 - 17:00", far="About 35 km from central Da Lat."),
         s("Thác Prenn", "Prenn Waterfall", "nature", 90, otm="OTM_VN_68_N4096525696",
           price=50000, hours="07:30 - 17:00"),
-        s("Đường hầm Điêu Khắc (Hồ Vô Cực)", "Clay Tunnel (Infinity Lake)", "sightseeing", 90,
+        s("Đường hầm Điêu Khắc (Hồ Vô Cực)", "Clay Tunnel (Infinity Lake)", "culture", 90,
           otm="OTM_VN_68_N6547332885", price=120000, hours="07:30 - 17:00"),
         s("Nhà thờ Con Gà (Nhà thờ Chánh Tòa)", "Da Lat Cathedral (Chicken Church)", "culture", 30,
           otm="OTM_VN_68_N1152350044", hours="05:15 - 18:30"),
@@ -178,9 +178,12 @@ for folder, specs in SPECS.items():
             otm["name"] = rec.get("name")
             rec.update(fields(spec, hub))
             rec.update(importedFrom=otm, coordinateSourceUrl=otm["sourceUrl"], coordinateKind="OPENTRIPMAP_POINT")
-            if split:  # the split layout keeps the category of the file it sits in
-                rec["category"] = next(os.path.splitext(os.path.basename(p))[0]
-                                       for p, rows in files.items() if rec in rows)
+            if split:  # move the record to the file of its category
+                source = next(p for p, rows in files.items() if rec in rows)
+                target = os.path.join(DATA, folder, "attractions", spec["category"] + ".json")
+                if target != source:
+                    files[source].remove(rec)
+                    files[target].append(rec)
             apply_coords(rec, ROWS[spec["row"]])
             curated += 1
         else:

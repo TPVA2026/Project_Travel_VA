@@ -238,6 +238,68 @@
     ]
   },
   {
+    "id": "OTM_VN_68_W473551454",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "name": "Đồi Mộng Mơ",
+    "latitude": 11.979299545288086,
+    "longitude": 108.44529724121094,
+    "priceVnd": 250000,
+    "durationMin": 120,
+    "openingHours": "07:30 - 17:00",
+    "cityEn": "Da Lat",
+    "nameEn": "Dream Hill (Doi Mong Mo)",
+    "intro": "Dream Hill (Doi Mong Mo) (Đồi Mộng Mơ) in the Da Lat area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat"
+    ],
+    "category": "relaxation",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 250.000 VND; 07:30 - 17:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đồi Mộng Mơ",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
+      "priceText": "250.000 VND",
+      "openingHoursText": "07:30 - 17:00",
+      "latitude": 11.9792,
+      "longitude": 108.4465
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W473551454",
+      "sourceUrl": "https://opentripmap.com/en/card/W473551454",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1,
+      "name": "Doi Mong Mo Tourist Site"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W473551454",
+    "coordinateKind": "OPENTRIPMAP_POINT"
+  },
+  {
     "id": "ATTR_VN_68_FRESH_GARDEN_DA_LAT",
     "destinationId": "VN_68",
     "name": "Fresh Garden Đà Lạt",

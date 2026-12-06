@@ -231,18 +231,24 @@ for folder, (hub, specs) in PLACES.items():
     by_id = {s["id"]: s for s in specs}
     done = set()
     split = glob.glob(os.path.join(DATA, folder, "attractions", "*.json"))
-    paths = split or [os.path.join(DATA, folder, "attractions.json")]
-    for path in paths:
-        file_category = os.path.splitext(os.path.basename(path))[0] if split else None
-        rows = json.load(open(path, encoding="utf-8"))
-        changed = False
-        for rec in rows:
-            if rec["id"] in by_id:
-                curate(rec, by_id[rec["id"]], hub, file_category or CATEGORY[rec["id"]])
-                done.add(rec["id"])
-                changed = True
-        if changed:
-            write(path, rows)
+    files = {p: json.load(open(p, encoding="utf-8"))
+             for p in (split or [os.path.join(DATA, folder, "attractions.json")])}
+    changed = set()
+    for path, rows in list(files.items()):
+        for rec in list(rows):
+            if rec["id"] not in by_id:
+                continue
+            curate(rec, by_id[rec["id"]], hub, CATEGORY[rec["id"]])
+            done.add(rec["id"])
+            changed.add(path)
+            # Split layout: a curated record moves to the file of its category.
+            target = os.path.join(DATA, folder, "attractions", CATEGORY[rec["id"]] + ".json")
+            if split and target != path:
+                rows.remove(rec)
+                files[target].append(rec)
+                changed.add(target)
+    for path in changed:
+        write(path, files[path])
     missing = set(by_id) - done
     assert not missing, (folder, missing)
     print(folder, "curated", len(done))
