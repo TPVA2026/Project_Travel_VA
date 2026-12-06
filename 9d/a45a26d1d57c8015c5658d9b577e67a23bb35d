@@ -1,0 +1,58 @@
+backend/app/api/requests.py
+  h_a910a13e260132 3,6,19-39
+backend/app/schemas/travelRequest.fields.md
+  h_a910a13e260132 53-59
+backend/app/schemas/travelRequest.schema.json
+  h_a910a13e260132 43-55
+backend/app/schemas/travel_request.py
+  h_a910a13e260132 101-106
+backend/app/services/budget_suggestion_service.py
+  h_a910a13e260132 1-234
+backend/app/services/input_service.py
+  h_a910a13e260132 41-48
+backend/tests/test_budget_suggestion.py
+  h_a910a13e260132 1-131
+backend/tests/test_input.py
+  h_a910a13e260132 150-188
+backend/tests/test_requests.py
+  h_a910a13e260132 141-170
+backend/tests/test_travel_input_contract.py
+  h_a910a13e260132 10,124-144
+frontend/src/components/input/TravelForm.budgetScope.test.mjs
+  h_a910a13e260132 9,33-44,96,104,107,119,122
+frontend/src/components/input/TravelForm.dates.test.mjs
+  h_a910a13e260132 11,43-54,101-103,106,148
+frontend/src/components/input/TravelForm.destination.test.mjs
+  h_a910a13e260132 9,35-46,98,104,121,123-128,130-131,146,160-165,167
+frontend/src/components/input/TravelForm.interaction.test.mjs
+  h_a910a13e260132 9,39-50,116-117,161-163,174,202-203,206,218-228,291,298,301-305,308,314-315,318,325-326,328-332,338,344-349,361,367-370,372-374,377,382,390,396,409,424,429-434,440,450-454,460-463,468-471,473,476-479,481,484-487,489,493-496,498,504,507-508,517-520,532-533,555-561,563,588,590-598,606,613,616
+frontend/src/components/input/TravelForm.jsx
+  h_a910a13e260132 6-7,17-31,55-56,93-101,103-104,107-114,118,322,325-326,329,333-334,342,347-348,370-371,374,378-379,385,390-391,400,408-421,423,433,440-442,452-461,513-514,522-576,593-596,598,659-671,676,681-682,685,700,742,766,770-772,778-779,784-785,788,792-793,799,806-807,823,831-832,843-848,855-858,860,883,889,933-941,943-949,955-956,961-964,987,1015,1044,1084-1109,1114-1116,1121,1130,1189-1198,1202,1204-1231,1233,1237,1243
+frontend/src/components/input/TravelForm.provinces.test.mjs
+  h_a910a13e260132 9,35-46
+frontend/src/components/input/travelRequest.js
+  h_a910a13e260132 46-149,468-471,552-555,604,606,608
+frontend/src/components/input/travelRequest.test.mjs
+  h_a910a13e260132 2,77,80-85,421-468
+frontend/src/services/api.js
+  h_a910a13e260132 966-996
+frontend/src/services/api.test.mjs
+  h_a910a13e260132 23,367-405
+frontend/src/services/planSelection.js
+  h_a910a13e260132 149-151,220
+frontend/src/services/planSelection.test.mjs
+  h_a910a13e260132 104-112,235-255
+frontend/src/styles/wizard-m1.css
+  h_a910a13e260132 219-353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9da45a26d1d57c8015c5658d9b577e67a23bb35d",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
