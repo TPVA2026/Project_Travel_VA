@@ -1,0 +1,14 @@
+backend/tests/test_generate_validation.py
+  h_a910a13e260132 70-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3bbcaedabcc582be9db1f3707cedaba32febe1bf",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
