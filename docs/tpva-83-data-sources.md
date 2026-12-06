@@ -27,6 +27,7 @@ Sinh tự động bởi `backend/scripts/tpva83/report_tpva83.py` từ dữ li�
 | Nhà thờ Con Gà (Nhà thờ Chánh Tòa) | culture | Miễn phí | 05:15 - 18:30 | 30 phút | bảng tổng hợp | — |
 | Nhà thờ Domaine de Marie | culture | Miễn phí | 07:00 - 17:30 | 30 phút | bảng tổng hợp | — |
 | Thiền viện Trúc Lâm | culture | Miễn phí | 05:00 - 21:00 | 60 phút | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
+| Đường hầm Điêu Khắc (Hồ Vô Cực) | culture | 120.000 | 07:30 - 17:00 | 90 phút | bảng tổng hợp | — |
 | Hồ Tuyền Lâm | nature | Miễn phí | 24/7 | 90 phút | bảng tổng hợp | — |
 | Núi Langbiang | nature | 50.000–60.000 | 07:00 - 17:00 | 180 phút (nguồn) | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
 | Thác Datanla | nature | 50.000 | 07:00 - 17:00 | 90 phút | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
@@ -44,7 +45,6 @@ Sinh tự động bởi `backend/scripts/tpva83/report_tpva83.py` từ dữ li�
 | Ga Đà Lạt | sightseeing | 50.000 | 07:30 - 17:00 | 45 phút | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
 | Hồ Xuân Hương | sightseeing | Miễn phí | 24/7 | 60 phút | [1](https://www.finhay.com.vn/dia-diem-du-lich-da-lat), bảng tổng hợp | — |
 | Quảng trường Lâm Viên | sightseeing | Miễn phí | 24/7 | 45 phút | bảng tổng hợp | toạ độ từ bảng |
-| Đường hầm Điêu Khắc (Hồ Vô Cực) | sightseeing | 120.000 | 07:30 - 17:00 | 90 phút | bảng tổng hợp | — |
 
 **Toạ độ cần kiểm tra trên bản đồ** (OpenStreetMap / bảng tổng hợp):
 

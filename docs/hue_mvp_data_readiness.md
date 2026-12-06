@@ -5,7 +5,7 @@ which contains the cost-evidence consumer. It is not merged or pushed.
 
 ## Data location after consolidation
 
-The supplemental fields are now written directly into `Hue/attractions.json` and
+The supplemental fields are now written directly into `Hue/attractions/*.json` and
 `Hue/restaurants.json`. Lodging options are in `Hue/accomodation.json`, under
 `backend/app/data/`. Other destinations have equivalent folders declared by
 `dataFolder` in `destinations.json`. There is no

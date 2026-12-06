@@ -1,0 +1,471 @@
+[
+  {
+    "id": "OTM_VN_68_W215416207",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "name": "Hon Lan Villas",
+    "source": "OpenTripMap",
+    "sourceId": "W215416207",
+    "sourceUrl": "https://opentripmap.com/en/card/W215416207",
+    "kinds": "natural,interesting_places,beaches,other_beaches",
+    "rate": 1,
+    "latitude": 10.713212013244629,
+    "longitude": 107.94957733154297,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Hon Lan Villas",
+    "intro": "Hon Lan Villas is mapped as a beach resort.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/215416207"
+    ]
+  },
+  {
+    "id": "OTM_VN_68_W75065375",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "name": "Ham Tien Beach",
+    "source": "OpenTripMap",
+    "sourceId": "W75065375",
+    "sourceUrl": "https://opentripmap.com/en/card/W75065375",
+    "kinds": "natural,interesting_places,beaches,other_beaches",
+    "rate": 1,
+    "latitude": 10.945667266845703,
+    "longitude": 108.20182037353516,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Ham Tien Beach",
+    "intro": "Ham Tien Beach is mapped as a beach.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/way/75065375"
+    ]
+  },
+  {
+    "id": "OTM_VN_68_W473771564",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "name": "Thung lũng Tình Yêu",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
+    "latitude": 11.982736587524414,
+    "longitude": 108.44893646240234,
+    "priceVnd": 250000,
+    "durationMin": 180,
+    "openingHours": "07:30 - 17:00",
+    "cityEn": "Da Lat",
+    "nameEn": "Valley of Love",
+    "intro": "Valley of Love (Thung lũng Tình Yêu) in the Da Lat area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/"
+    ],
+    "category": "relaxation",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W473771564",
+      "sourceUrl": "https://opentripmap.com/en/card/W473771564",
+      "name": "The Love Valley",
+      "kinds": "gardens_and_parks,cultural,urban_environment,interesting_places,amusements,amusement_parks",
+      "rate": 3
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W473771564",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 250000,
+      "child": 125000
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
+    "priceNotes": "Child price for 1-1.39 m; under 1 m free. Source table is headed 2024 (article dated 19/07/2025) and says prices may change. Horse carts and vintage cars are extra. Table: 250,000 VND, 07:30 - 17:00. VinWonders gives 07:00 - 17:00; the overlap is used.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
+    "durationEstimateNote": "Source suggests a half-day session; 180 minutes is the planning allowance.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Thung Lũng Tình Yêu",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Tinh+Yeu+Da+Lat",
+      "priceText": "250.000 VND",
+      "openingHoursText": "07:30 - 17:00",
+      "latitude": 11.9785,
+      "longitude": 108.4482
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Tinh+Yeu+Da+Lat"
+  },
+  {
+    "id": "OTM_VN_68_Q10752061",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "name": "Vườn hoa thành phố Đà Lạt",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
+    "latitude": 11.9502,
+    "longitude": 108.4485,
+    "priceVnd": 40000,
+    "durationMin": 120,
+    "openingHours": "07:00 - 18:00",
+    "cityEn": "Da Lat",
+    "nameEn": "Da Lat Flower Park",
+    "intro": "Da Lat Flower Park (Vườn hoa thành phố Đà Lạt) in the Da Lat area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/"
+    ],
+    "category": "relaxation",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "Q10752061",
+      "sourceUrl": "https://opentripmap.com/en/card/Q10752061",
+      "name": "Da Lat flower park",
+      "kinds": "gardens_and_parks,cultural,urban_environment,interesting_places",
+      "rate": 3,
+      "coordinates": {
+        "latitude": 11.950374603271484,
+        "longitude": 108.44971466064453,
+        "kind": "WIKIDATA_POINT"
+      }
+    },
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Vuon+Hoa+Thanh+Pho+Da+Lat",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 40000,
+      "child": 20000
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
+    "priceNotes": "Children under 5 free. Single-entry ticket; source says prices may change yearly. Table: 100,000 VND, 07:00 - 18:00. VinWonders (Dec 2025): 40,000 VND. Range spans both.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
+    "durationEstimateNote": "Source suggests a morning; 120 minutes is the planning allowance.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Vườn hoa Thành phố Đà Lạt",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Vuon+Hoa+Thanh+Pho+Da+Lat",
+      "priceText": "100.000 VND",
+      "openingHoursText": "07:00 - 18:00",
+      "latitude": 11.9502,
+      "longitude": 108.4485
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Vuon+Hoa+Thanh+Pho+Da+Lat",
+    "coordinateSourceType": "user_provided_table",
+    "priceRangeVnd": {
+      "min": 40000,
+      "max": 100000,
+      "scope": "perPerson"
+    }
+  },
+  {
+    "id": "OTM_VN_68_N4293297115",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "name": "Golden Valley",
+    "source": "OpenTripMap",
+    "sourceId": "N4293297115",
+    "sourceUrl": "https://opentripmap.com/en/card/N4293297115",
+    "kinds": "resorts,accomodations,urban_environment,cultural,interesting_places,installation",
+    "rate": 3,
+    "latitude": 12.00670051574707,
+    "longitude": 108.3827896118164,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Golden Valley",
+    "intro": "Golden Valley is mapped as a public artwork.",
+    "introEvidence": "place_metadata",
+    "introSources": [
+      "https://www.openstreetmap.org/node/4293297115"
+    ]
+  },
+  {
+    "id": "OTM_VN_68_R7143312",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "name": "Bidoup Nui Ba National Park",
+    "source": "OpenTripMap",
+    "sourceId": "R7143312",
+    "sourceUrl": "https://opentripmap.com/en/card/R7143312",
+    "kinds": "urban_environment,gardens_and_parks,cultural,natural,interesting_places,nature_reserves,national_parks",
+    "rate": 3,
+    "latitude": 12.16865062713623,
+    "longitude": 108.57376098632812,
+    "priceVnd": null,
+    "durationMin": null,
+    "openingHours": null,
+    "cityEn": "Lam Dong",
+    "nameEn": "Bidoup Nui Ba National Park",
+    "intro": "Wikidata identifies Bidoup Nui Ba National Park as a national park in Vietnam.",
+    "introEvidence": "wikidata",
+    "introSources": [
+      "https://www.wikidata.org/wiki/Q3895701",
+      "https://en.wikipedia.org/wiki/Bidoup_N%C3%BAi_B%C3%A0_National_Park"
+    ]
+  },
+  {
+    "id": "OTM_VN_68_W473551454",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "name": "Đồi Mộng Mơ",
+    "latitude": 11.979299545288086,
+    "longitude": 108.44529724121094,
+    "priceVnd": 250000,
+    "durationMin": 120,
+    "openingHours": "07:30 - 17:00",
+    "cityEn": "Da Lat",
+    "nameEn": "Dream Hill (Doi Mong Mo)",
+    "intro": "Dream Hill (Doi Mong Mo) (Đồi Mộng Mơ) in the Da Lat area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat"
+    ],
+    "category": "relaxation",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 250.000 VND; 07:30 - 17:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đồi Mộng Mơ",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
+      "priceText": "250.000 VND",
+      "openingHoursText": "07:30 - 17:00",
+      "latitude": 11.9792,
+      "longitude": 108.4465
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W473551454",
+      "sourceUrl": "https://opentripmap.com/en/card/W473551454",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1,
+      "name": "Doi Mong Mo Tourist Site"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W473551454",
+    "coordinateKind": "OPENTRIPMAP_POINT"
+  },
+  {
+    "id": "ATTR_VN_68_FRESH_GARDEN_DA_LAT",
+    "destinationId": "VN_68",
+    "name": "Fresh Garden Đà Lạt",
+    "nameEn": "Fresh Garden Da Lat",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "category": "relaxation",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
+    "priceVnd": 120000,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 120.000 VND; 07:30 - 17:30.",
+    "openingHours": "07:30 - 17:30",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 90,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Fresh Garden Đà Lạt",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
+      "priceText": "120.000 VND",
+      "openingHoursText": "07:30 - 17:30",
+      "latitude": 11.9452,
+      "longitude": 108.4085
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Fresh Garden Da Lat (Fresh Garden Đà Lạt) in the Da Lat area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat"
+    ],
+    "missingFields": [],
+    "latitude": 11.9452,
+    "longitude": 108.4085,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_68_MONGO_LAND_DA_LAT",
+    "destinationId": "VN_68",
+    "name": "Mongo Land Đà Lạt",
+    "nameEn": "Mongo Land Da Lat",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "category": "relaxation",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
+    "priceVnd": null,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 100.000 - 120.000 VND; 07:00 - 17:30.",
+    "openingHours": "07:00 - 17:30",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 120,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Mongo Land Đà Lạt",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
+      "priceText": "100.000 - 120.000 VND",
+      "openingHoursText": "07:00 - 17:30",
+      "latitude": 11.9125,
+      "longitude": 108.3685
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Mongo Land Da Lat (Mongo Land Đà Lạt) in the Da Lat area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat"
+    ],
+    "priceRangeVnd": {
+      "min": 100000,
+      "max": 120000,
+      "scope": "perPerson"
+    },
+    "missingFields": [],
+    "latitude": 11.9125,
+    "longitude": 108.3685,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_68_PUPPY_FARM",
+    "destinationId": "VN_68",
+    "name": "Puppy Farm (Nông trại Cún)",
+    "nameEn": "Puppy Farm",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "category": "relaxation",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
+    "priceVnd": 100000,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 100.000 VND; 07:30 - 17:30.",
+    "openingHours": "07:30 - 17:30",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 90,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Puppy Farm (Nông trại Cún)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
+      "priceText": "100.000 VND",
+      "openingHoursText": "07:30 - 17:30",
+      "latitude": 11.9585,
+      "longitude": 108.3912
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Puppy Farm (Puppy Farm (Nông trại Cún)) in the Da Lat area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat"
+    ],
+    "missingFields": [],
+    "latitude": 11.9585,
+    "longitude": 108.3912,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  }
+]

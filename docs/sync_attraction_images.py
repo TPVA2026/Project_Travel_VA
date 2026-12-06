@@ -24,7 +24,11 @@ MAPS = {
 def main():
     manifest_path = DIRECTORY / 'sources.json'
     manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
-    places = json.loads((ROOT / 'backend/app/data/Hue/attractions.json').read_text(encoding='utf-8'))
+    places = [
+        place
+        for path in sorted((ROOT / 'backend/app/data/Hue/attractions').glob('*.json'))
+        for place in json.loads(path.read_text(encoding='utf-8'))
+    ]
     places = [p for p in places if p['id'].startswith('ATTR_H_')]
     existing = {entry['placeId']: entry for entry in manifest['images']}
     renames = []

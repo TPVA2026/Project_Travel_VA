@@ -25,7 +25,7 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 │   │   ├── data/                     # Curated dataset & distance matrix
 │   │   │   ├── destinations.json
 │   │   │   ├── Hue/                  # One folder per destination (34 total)
-│   │   │   │   ├── attractions.json
+│   │   │   │   ├── attractions/      # sightseeing, culture, nature, relaxation
 │   │   │   │   ├── restaurants.json
 │   │   │   │   ├── accomodation.json
 │   │   │   │   └── transport.json
@@ -124,7 +124,7 @@ itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/d
 
 Place data is grouped by destination. `destinations.json` maps each destination
 ID to a readable `dataFolder` such as `Hue`, `NhaTrang` or `DaNang`. Each folder
-contains `attractions.json`, `restaurants.json`, `accomodation.json` and
+contains `attractions/` with four category files, `restaurants.json`, `accomodation.json` and
 `transport.json` (reference fares). See
 [dataset management](backend/app/data/README.md). Many attractions were
 originally imported from OpenTripMap; those snapshots are archived for

@@ -1,25 +1,26 @@
 # Dataset by destination
 
-Each entry in `destinations.json` declares a `dataFolder`. Edit the four files
-inside that folder; empty collections are JSON arrays `[]`.
+Each entry in `destinations.json` declares a `dataFolder`. Empty collections are
+JSON arrays `[]`.
 
 | File | Contents |
 | --- | --- |
 | destinations.json | 34 province-level destinations |
 | `<dataFolder>/restaurants.json` | Dining venues for that destination |
-| `<dataFolder>/attractions.json` | Curated and imported sightseeing records for that destination |
+| `<dataFolder>/attractions/{sightseeing,culture,nature,relaxation}.json` | Places grouped by primary category |
 | `<dataFolder>/accomodation.json` | Lodging room/rate options for that destination |
 | `<dataFolder>/transport.json` | Reference transport fares to that destination; `[]` when unavailable |
 
 Examples: `Hue/`, `NhaTrang/`, `DaNang/`, `HoChiMinh/`. Folder names use
 unaccented PascalCase. The lodging filename is intentionally `accomodation.json`.
 The loader validates folder names, unique IDs and each record's `destinationId`.
-All four files are read and validated by the loader. Transport references use
+The loader combines the four attraction files into the existing `attractions`
+collection. Transport references use
 `app/schemas/transport_reference.py`. The former root collection files are removed.
 
 Planning resolves the request destination through `destinations.json` before
 opening place files. For example, `Huế`/`Hue`/`H` reads only
-`Hue/attractions.json`, `Hue/restaurants.json`, `Hue/accomodation.json` and
+`Hue/attractions/*.json`, `Hue/restaurants.json`, `Hue/accomodation.json` and
 `Hue/transport.json`, plus
 shared route evidence. Generate, Evaluate, Rank and revision use this scoped
 loader. The destination list and input validation read only the manifest.
@@ -27,6 +28,13 @@ Place-name requests from the UI include the destination to use the same scope.
 `load_dataset()` without arguments remains available for nationwide discovery;
 `load_dataset(request=...)` with a missing/unknown/ambiguous destination returns
 an empty dataset rather than opening every folder.
+
+Store each attraction in one category file. For the initial split, a specific
+curated `interestTags` value took priority. OpenTripMap records were grouped by
+their `kinds`: relaxation (such as beaches and parks), then nature, then culture
+(including historic and religious sites). General or unmatched records went
+into `sightseeing.json`. Later records use their `category` field. The split
+preserves the original IDs and metadata.
 
 Every place references destinations.json through destinationId. Place IDs were
 preserved. Province IDs H (Hue), HCM and NT are legacy IDs kept for compatibility;

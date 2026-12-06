@@ -25,7 +25,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_01",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -57,7 +57,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_01",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -89,7 +89,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_01",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -121,7 +121,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_01",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -153,7 +153,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_01",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -185,7 +185,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_01",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -217,7 +217,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_01",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -249,7 +249,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_01",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -281,7 +281,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_01",
       "fieldPath": "distancesToAttractions[7]"
     },
@@ -313,7 +313,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_02",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -345,7 +345,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_02",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -377,7 +377,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_02",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -409,7 +409,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_02",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -441,7 +441,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_02",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -473,7 +473,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_02",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -505,7 +505,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_02",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -537,7 +537,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_02",
       "fieldPath": "distancesToAttractions[7]"
     },
@@ -569,7 +569,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_02",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -601,7 +601,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_03",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -633,7 +633,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_03",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -665,7 +665,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_03",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -697,7 +697,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_03",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -729,7 +729,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_03",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -761,7 +761,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_03",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -793,7 +793,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_03",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -825,7 +825,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_03",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -857,7 +857,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_03",
       "fieldPath": "distancesToAttractions[7]"
     },
@@ -889,7 +889,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/relaxation.json",
       "recordId": "ATTR_H_04",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -921,7 +921,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/relaxation.json",
       "recordId": "ATTR_H_04",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -953,7 +953,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/relaxation.json",
       "recordId": "ATTR_H_04",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -985,7 +985,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/relaxation.json",
       "recordId": "ATTR_H_04",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -1017,7 +1017,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/relaxation.json",
       "recordId": "ATTR_H_04",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -1049,7 +1049,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/relaxation.json",
       "recordId": "ATTR_H_04",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -1081,7 +1081,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/relaxation.json",
       "recordId": "ATTR_H_04",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -1113,7 +1113,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/relaxation.json",
       "recordId": "ATTR_H_04",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -1145,7 +1145,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/relaxation.json",
       "recordId": "ATTR_H_04",
       "fieldPath": "distancesToAttractions[7]"
     },
@@ -1177,7 +1177,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_05",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -1209,7 +1209,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_05",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -1241,7 +1241,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_05",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -1273,7 +1273,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_05",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -1305,7 +1305,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_05",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -1337,7 +1337,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_05",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -1369,7 +1369,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_05",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -1401,7 +1401,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_05",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -1433,7 +1433,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_05",
       "fieldPath": "distancesToAttractions[7]"
     },
@@ -1465,7 +1465,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_06",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -1497,7 +1497,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_06",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -1529,7 +1529,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_06",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -1561,7 +1561,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_06",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -1593,7 +1593,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_06",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -1625,7 +1625,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_06",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -1657,7 +1657,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_06",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -1689,7 +1689,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_06",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -1721,7 +1721,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_06",
       "fieldPath": "distancesToAttractions[7]"
     },
@@ -1753,7 +1753,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_07",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -1785,7 +1785,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_07",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -1817,7 +1817,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_07",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -1849,7 +1849,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_07",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -1881,7 +1881,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_07",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -1913,7 +1913,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_07",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -1945,7 +1945,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_07",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -1977,7 +1977,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_07",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -2009,7 +2009,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_07",
       "fieldPath": "distancesToAttractions[7]"
     },
@@ -2041,7 +2041,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_08",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -2073,7 +2073,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_08",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -2105,7 +2105,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_08",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -2137,7 +2137,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_08",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -2169,7 +2169,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_08",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -2201,7 +2201,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_08",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -2233,7 +2233,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_08",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -2265,7 +2265,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_08",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -2297,7 +2297,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_08",
       "fieldPath": "distancesToAttractions[7]"
     },
@@ -2329,7 +2329,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_09",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -2361,7 +2361,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_09",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -2393,7 +2393,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_09",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -2425,7 +2425,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_09",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -2457,7 +2457,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_09",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -2489,7 +2489,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_09",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -2521,7 +2521,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_09",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -2553,7 +2553,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_09",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -2585,7 +2585,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_09",
       "fieldPath": "distancesToAttractions[7]"
     },
@@ -2617,7 +2617,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_10",
       "fieldPath": "distancesToAttractions[0]"
     },
@@ -2649,7 +2649,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_10",
       "fieldPath": "distancesToAttractions[8]"
     },
@@ -2681,7 +2681,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_10",
       "fieldPath": "distancesToAttractions[1]"
     },
@@ -2713,7 +2713,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_10",
       "fieldPath": "distancesToAttractions[2]"
     },
@@ -2745,7 +2745,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_10",
       "fieldPath": "distancesToAttractions[3]"
     },
@@ -2777,7 +2777,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_10",
       "fieldPath": "distancesToAttractions[4]"
     },
@@ -2809,7 +2809,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_10",
       "fieldPath": "distancesToAttractions[5]"
     },
@@ -2841,7 +2841,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_10",
       "fieldPath": "distancesToAttractions[6]"
     },
@@ -2873,7 +2873,7 @@
       ]
     },
     "sourceReference": {
-      "file": "backend/app/data/Hue/attractions.json",
+      "file": "backend/app/data/Hue/attractions/culture.json",
       "recordId": "ATTR_H_10",
       "fieldPath": "distancesToAttractions[7]"
     },
