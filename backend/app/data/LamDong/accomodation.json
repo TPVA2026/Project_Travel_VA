@@ -1,1 +1,2302 @@
-[]
+[
+  {
+    "id": "HOTEL_VN_68_SLEEP_BOX_DALAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Sleep Box Dalat",
+    "nameEn": "Sleep Box Dalat",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "E2 Mạc Đĩnh Chi, Phường 5, TP. Đà Lạt",
+    "latitude": 11.9438,
+    "longitude": 108.4285,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 200000,
+      "max": 200000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sleep+Box+Dalat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sleep Box Dalat",
+      "priceText": "200.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_DA_LAT_NOTE_HOSTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Đà Lạt Note Hostel",
+    "nameEn": "Đà Lạt Note Hostel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "3R/2 Thông Thiên Học, Phường 2, TP. Đà Lạt",
+    "latitude": 11.9515,
+    "longitude": 108.4412,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 220000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 220000,
+      "max": 220000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Da+Lat+Note+Hostel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đà Lạt Note Hostel",
+      "priceText": "220.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_CU_TREN_CAY_HOMESTAY",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Cú Trên Cây Homestay",
+    "nameEn": "Cú Trên Cây Homestay",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "37 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9298,
+    "longitude": 108.4452,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 250000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 250000,
+      "max": 550000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cu+Tren+Cay+Homestay+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Cú Trên Cây Homestay",
+      "priceText": "250.000 - 550.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_YOLO_CAMPING_HOUSE",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Yolo Camping House",
+    "nameEn": "Yolo Camping House",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "27B Đường 3/4, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9315,
+    "longitude": 108.4478,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 250000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 250000,
+      "max": 600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Yolo+Camping+House+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Yolo Camping House",
+      "priceText": "250.000 - 600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_LEGUME_HOMESTAY_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Légume Homestay Đà Lạt",
+    "nameEn": "Légume Homestay Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "12A Bạch Đằng, Phường 7, TP. Đà Lạt",
+    "latitude": 11.9592,
+    "longitude": 108.4265,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 300000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 300000,
+      "max": 650000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Legume+Homestay+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Légume Homestay Đà Lạt",
+      "priceText": "300.000 - 650.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_NHA_GIO_DA_LAT_HOMESTAY",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Nhà Gió Đà Lạt Homestay",
+    "nameEn": "Nhà Gió Đà Lạt Homestay",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "50 Nguyễn An Ninh, Phường 6, TP. Đà Lạt",
+    "latitude": 11.9538,
+    "longitude": 108.431,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 320000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 320000,
+      "max": 500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Gio+Da+Lat+Homestay",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nhà Gió Đà Lạt Homestay",
+      "priceText": "320.000 - 500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_IN_THE_PINES_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "In The Pines Đà Lạt",
+    "nameEn": "In The Pines Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "86 Xô Viết Nghệ Tĩnh, Phường 8, TP. Đà Lạt",
+    "latitude": 11.9645,
+    "longitude": 108.4368,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 350000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 350000,
+      "max": 700000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=In+The+Pines+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "In The Pines Đà Lạt",
+      "priceText": "350.000 - 700.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_DOI_MOT_NGUOI_HOMESTAY",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Đợi Một Người Homestay",
+    "nameEn": "Đợi Một Người Homestay",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Tổ dân phố 65, Khởi Nghĩa Bắc Sơn, Phường 10, TP. Đà Lạt",
+    "latitude": 11.9254,
+    "longitude": 108.4521,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 380000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 380000,
+      "max": 850000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Mot+Nguoi+Homestay+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đợi Một Người Homestay",
+      "priceText": "380.000 - 850.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_SECOND_HOUSE_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Second House Đà Lạt",
+    "nameEn": "Second House Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "8 Hồ Tùng Mậu, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9378,
+    "longitude": 108.4435,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 400000,
+      "max": 650000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Second+House+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Second House Đà Lạt",
+      "priceText": "400.000 - 650.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_LALA_LAND_HOMESTAY",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Lala Land Homestay",
+    "nameEn": "Lala Land Homestay",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "10A Triệu Việt Vương, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9285,
+    "longitude": 108.4362,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 400000,
+      "max": 750000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lala+Land+Homestay+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Lala Land Homestay",
+      "priceText": "400.000 - 750.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_BINH_YEN_HOUSE",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Bình Yên House",
+    "nameEn": "Bình Yên House",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Tổ 7, Thôn Đa Lộc, Xã Xuân Thọ, TP. Đà Lạt",
+    "latitude": 11.9462,
+    "longitude": 108.5085,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 420000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 420000,
+      "max": 700000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Binh+Yen+House+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Bình Yên House",
+      "priceText": "420.000 - 700.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_THE_BARN_HOME_FARM",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "The Barn Home Farm",
+    "nameEn": "The Barn Home Farm",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "37B Triệu Việt Vương, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9261,
+    "longitude": 108.4355,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 450000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 450000,
+      "max": 800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=The+Barn+Home+Farm+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "The Barn Home Farm",
+      "priceText": "450.000 - 800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_JANG_MIN_HOMESTAY",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Jang & Min Homestay",
+    "nameEn": "Jang & Min Homestay",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "16/1 Khởi Nghĩa Bắc Sơn, Phường 10, TP. Đà Lạt",
+    "latitude": 11.9332,
+    "longitude": 108.4518,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 450000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 450000,
+      "max": 750000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Jang+and+Min+Homestay+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Jang & Min Homestay",
+      "priceText": "450.000 - 750.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_KEN_S_HOUSE_BACKPACKERS",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Ken's House Backpackers",
+    "nameEn": "Ken's House Backpackers",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "57 Nam Kỳ Khởi Nghĩa, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9412,
+    "longitude": 108.4358,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 480000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 480000,
+      "max": 650000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Kens+House+Backpackers+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Ken's House Backpackers",
+      "priceText": "480.000 - 650.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_DALAT_LACASA_HOMESTAY_II",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Dalat Lacasa Homestay II",
+    "nameEn": "Dalat Lacasa Homestay II",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "59 Thủ Khoa Huân, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9405,
+    "longitude": 108.4342,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 500000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 500000,
+      "max": 750000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Lacasa+Homestay+II",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Dalat Lacasa Homestay II",
+      "priceText": "500.000 - 750.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_TAM_AN_HOTEL_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Tâm An Hotel Đà Lạt",
+    "nameEn": "Tâm An Hotel Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "26B Hai Bà Trưng, Phường 6, TP. Đà Lạt",
+    "latitude": 11.9468,
+    "longitude": 108.4325,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 520000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 520000,
+      "max": 750000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tam+An+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Tâm An Hotel Đà Lạt",
+      "priceText": "520.000 - 750.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_THE_KUPID_HILL_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "The Kupid Hill Đà Lạt",
+    "nameEn": "The Kupid Hill Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "47 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9278,
+    "longitude": 108.4465,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 550000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 550000,
+      "max": 900000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=The+Kupid+Hill+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "The Kupid Hill Đà Lạt",
+      "priceText": "550.000 - 900.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_LE_BLEU_NHA_TRONG_XOM",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Le Bleu Nhà Trong Xóm",
+    "nameEn": "Le Bleu Nhà Trong Xóm",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Lý Tự Trọng, Phường 2, TP. Đà Lạt",
+    "latitude": 11.9502,
+    "longitude": 108.4425,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 550000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 550000,
+      "max": 850000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Le+Bleu+Nha+Trong+Xom+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Le Bleu Nhà Trong Xóm",
+      "priceText": "550.000 - 850.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_TULIP_HOTEL_3_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Tulip Hotel 3 Đà Lạt",
+    "nameEn": "Tulip Hotel 3 Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "65 Đường 3/2, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9435,
+    "longitude": 108.4348,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 600000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 600000,
+      "max": 850000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tulip+Hotel+3+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Tulip Hotel 3 Đà Lạt",
+      "priceText": "600.000 - 850.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_LENGKENG_DA_LAT_HOMESTAY",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "LengKeng Da Lat Homestay",
+    "nameEn": "LengKeng Da Lat Homestay",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "57/4 Hoàng Hoa Thám, Phường 10, TP. Đà Lạt",
+    "latitude": 11.9325,
+    "longitude": 108.4628,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 600000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 600000,
+      "max": 950000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=LengKeng+Da+Lat+Homestay",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "LengKeng Da Lat Homestay",
+      "priceText": "600.000 - 950.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_IRIS_DALAT_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Iris Dalat Hotel",
+    "nameEn": "Iris Dalat Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "20 Phan Như Thạch, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9431,
+    "longitude": 108.4365,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 650000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 650000,
+      "max": 900000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Iris+Dalat+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Iris Dalat Hotel",
+      "priceText": "650.000 - 900.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_TTR_CENTRAL_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "TTR Central Hotel",
+    "nameEn": "TTR Central Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "16 Nguyễn Chí Thanh, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9418,
+    "longitude": 108.4375,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 680000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 680000,
+      "max": 920000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=TTR+Central+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "TTR Central Hotel",
+      "priceText": "680.000 - 920.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_MINH_CHIEN_HOTEL_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Minh Chiến Hotel Đà Lạt",
+    "nameEn": "Minh Chiến Hotel Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "31 Thiện Mỹ, Phường 4, TP. Đà Lạt",
+    "latitude": 11.9395,
+    "longitude": 108.4295,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 700000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 700000,
+      "max": 950000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Minh+Chien+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Minh Chiến Hotel Đà Lạt",
+      "priceText": "700.000 - 950.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_NATURE_HOTEL_PHAN_NHU_THACH",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Nature Hotel - Phan Như Thạch",
+    "nameEn": "Nature Hotel - Phan Như Thạch",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "62 Phan Như Thạch, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9438,
+    "longitude": 108.4352,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 720000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 720000,
+      "max": 950000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nature+Hotel+Phan+Nhu+Thach+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nature Hotel - Phan Như Thạch",
+      "priceText": "720.000 - 950.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_CAMELLIA_DALAT_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Camellia Dalat Hotel",
+    "nameEn": "Camellia Dalat Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "21-23 Thủ Khoa Huân, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9408,
+    "longitude": 108.4345,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 750000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 750000,
+      "max": 950000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Camellia+Dalat+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Camellia Dalat Hotel",
+      "priceText": "750.000 - 950.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_BEST_WESTERN_DALAT_PLAZA_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Best Western Dalat Plaza Hotel",
+    "nameEn": "Best Western Dalat Plaza Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "19 Lê Đại Hành, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9401,
+    "longitude": 108.4388,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 800000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 800000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Best+Western+Dalat+Plaza+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Best Western Dalat Plaza Hotel",
+      "priceText": "800.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_TTC_HOTEL_PREMIUM_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "TTC Hotel - Premium Đà Lạt",
+    "nameEn": "TTC Hotel - Premium Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "4 Phan Bội Châu, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9425,
+    "longitude": 108.4382,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 850000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 850000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=TTC+Hotel+Premium+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "TTC Hotel - Premium Đà Lạt",
+      "priceText": "850.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_RUM_VANG_II_HOTEL_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Rum Vàng II Hotel Đà Lạt",
+    "nameEn": "Rum Vàng II Hotel Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "24 Lê Đại Hành, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9396,
+    "longitude": 108.4392,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 850000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 850000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Rum+Vang+II+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Rum Vàng II Hotel Đà Lạt",
+      "priceText": "850.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_LA_SAPINETTE_HOTEL_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "La Sapinette Hotel Đà Lạt",
+    "nameEn": "La Sapinette Hotel Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "1 Phan Chu Trinh, Phường 9, TP. Đà Lạt",
+    "latitude": 11.9498,
+    "longitude": 108.4582,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 900000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 900000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=La+Sapinette+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "La Sapinette Hotel Đà Lạt",
+      "priceText": "900.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_DU_PARC_HOTEL_DALAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Du Parc Hotel Dalat",
+    "nameEn": "Du Parc Hotel Dalat",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "15 Trần Phú, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9365,
+    "longitude": 108.4389,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 950000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 950000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Du+Parc+Hotel+Dalat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Du Parc Hotel Dalat",
+      "priceText": "950.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_GOLDIENT_BOUTIQUE_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Goldient Boutique Hotel",
+    "nameEn": "Goldient Boutique Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "26 Tô Hiến Thành, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9312,
+    "longitude": 108.4438,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1100000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1100000,
+      "max": 1800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Goldient+Boutique+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Goldient Boutique Hotel",
+      "priceText": "1.100.000 - 1.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_THE_WESTERN_HILL_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "The Western Hill Hotel",
+    "nameEn": "The Western Hill Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "36 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9295,
+    "longitude": 108.4455,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1200000,
+      "max": 2000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=The+Western+Hill+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "The Western Hill Hotel",
+      "priceText": "1.200.000 - 2.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_SANDALS_LILY_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Sandals Lily Hotel",
+    "nameEn": "Sandals Lily Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "12 Tăng Bạt Hổ, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9432,
+    "longitude": 108.4368,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1200000,
+      "max": 1600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sandals+Lily+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sandals Lily Hotel",
+      "priceText": "1.200.000 - 1.600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_SAPHIR_DALAT_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Saphir Dalat Hotel",
+    "nameEn": "Saphir Dalat Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "22-24 Phan Như Thạch, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9433,
+    "longitude": 108.4361,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1250000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1250000,
+      "max": 2100000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Saphir+Dalat+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Saphir Dalat Hotel",
+      "priceText": "1.250.000 - 2.100.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_MUONG_THANH_HOLIDAY_DA_LAT_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Mường Thanh Holiday Đà Lạt Hotel",
+    "nameEn": "Mường Thanh Holiday Đà Lạt Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "42 Phan Bội Châu, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9436,
+    "longitude": 108.4385,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1350000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1350000,
+      "max": 2500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Muong+Thanh+Holiday+Da+Lat+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Mường Thanh Holiday Đà Lạt Hotel",
+      "priceText": "1.350.000 - 2.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_KINGS_HOTEL_DALAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Kings Hotel Dalat",
+    "nameEn": "Kings Hotel Dalat",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "10 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
+    "latitude": 11.9455,
+    "longitude": 108.4395,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1400000,
+      "max": 2400000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Kings+Hotel+Dalat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Kings Hotel Dalat",
+      "priceText": "1.400.000 - 2.400.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_SAM_TUYEN_LAM_RESORT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Sam Tuyền Lâm Resort",
+    "nameEn": "Sam Tuyền Lâm Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Phân khu chức năng 7 & 8, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
+    "latitude": 11.8895,
+    "longitude": 108.4312,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1500000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1500000,
+      "max": 2800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sam+Tuyen+Lam+Resort+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sam Tuyền Lâm Resort",
+      "priceText": "1.500.000 - 2.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_TTC_HOTEL_PREMIUM_NGOC_LAN",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "TTC Hotel Premium - Ngọc Lan",
+    "nameEn": "TTC Hotel Premium - Ngọc Lan",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "42 Nguyễn Chí Thanh, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9415,
+    "longitude": 108.4372,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1600000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1600000,
+      "max": 2900000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=TTC+Hotel+Premium+Ngoc+Lan+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "TTC Hotel Premium - Ngọc Lan",
+      "priceText": "1.600.000 - 2.900.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_SWISS_BELRESORT_TUYEN_LAM",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Swiss-Belresort Tuyền Lâm",
+    "nameEn": "Swiss-Belresort Tuyền Lâm",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Phân khu chức năng 7 & 8, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
+    "latitude": 11.8842,
+    "longitude": 108.4365,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1750000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1750000,
+      "max": 3500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Swiss-Belresort+Tuyen+Lam+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Swiss-Belresort Tuyền Lâm",
+      "priceText": "1.750.000 - 3.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_DALAT_WONDER_RESORT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Dalat Wonder Resort",
+    "nameEn": "Dalat Wonder Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "19 Hoa Hồng, KDL Hồ Tuyền Lâm, Phường 4, TP. Đà Lạt",
+    "latitude": 11.9012,
+    "longitude": 108.4198,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1850000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1850000,
+      "max": 3800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Wonder+Resort",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Dalat Wonder Resort",
+      "priceText": "1.850.000 - 3.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_TERRACOTTA_HOTEL_RESORT_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Terracotta Hotel & Resort Đà Lạt",
+    "nameEn": "Terracotta Hotel & Resort Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Phân khu chức năng 7.9, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
+    "latitude": 11.8958,
+    "longitude": 108.4352,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1950000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1950000,
+      "max": 3600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Terracotta+Hotel+&+Resort+Dalat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Terracotta Hotel & Resort Đà Lạt",
+      "priceText": "1.950.000 - 3.600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_HOTEL_COLLINE_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Hotel Colline Đà Lạt",
+    "nameEn": "Hotel Colline Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "10 Phan Bội Châu, Phường 1, TP. Đà Lạt",
+    "latitude": 11.9428,
+    "longitude": 108.4384,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 2100000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2100000,
+      "max": 3500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Hotel+Colline+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Hotel Colline Đà Lạt",
+      "priceText": "2.100.000 - 3.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_GOLF_VALLEY_HOTEL_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Golf Valley Hotel Đà Lạt",
+    "nameEn": "Golf Valley Hotel Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "94 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
+    "latitude": 11.9482,
+    "longitude": 108.4388,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 2200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2200000,
+      "max": 3800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Golf+Valley+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Golf Valley Hotel Đà Lạt",
+      "priceText": "2.200.000 - 3.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_LE_RECIT_BOUTIQUE_HOTEL_DE_DALAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Le Récit Boutique Hotel de Dalat",
+    "nameEn": "Le Récit Boutique Hotel de Dalat",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "117 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
+    "latitude": 11.9491,
+    "longitude": 108.4385,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 2300000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2300000,
+      "max": 3500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Le+Recit+Boutique+Hotel+de+Dalat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Le Récit Boutique Hotel de Dalat",
+      "priceText": "2.300.000 - 3.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_MERPERLE_DALAT_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "MerPerle Dalat Hotel",
+    "nameEn": "MerPerle Dalat Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "1 Hùng Vương, Phường 10, TP. Đà Lạt",
+    "latitude": 11.9412,
+    "longitude": 108.4558,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 2600000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2600000,
+      "max": 4500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=MerPerle+Dalat+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "MerPerle Dalat Hotel",
+      "priceText": "2.600.000 - 4.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_DALAT_PALACE_HERITAGE_HOTEL",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Dalat Palace Heritage Hotel",
+    "nameEn": "Dalat Palace Heritage Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "2 Trần Phú, Phường 3, TP. Đà Lạt",
+    "latitude": 11.9382,
+    "longitude": 108.4398,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 2800000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2800000,
+      "max": 5500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Palace+Heritage+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Dalat Palace Heritage Hotel",
+      "priceText": "2.800.000 - 5.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_ANA_MANDARA_VILLAS_DALAT_RESORT_SPA",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Ana Mandara Villas Dalat Resort & Spa",
+    "nameEn": "Ana Mandara Villas Dalat Resort & Spa",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "2 Lê Lai, Phường 5, TP. Đà Lạt",
+    "latitude": 11.9395,
+    "longitude": 108.4215,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 3000000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 3000000,
+      "max": 6000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ana+Mandara+Villas+Dalat+Resort+&+Spa",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Ana Mandara Villas Dalat Resort & Spa",
+      "priceText": "3.000.000 - 6.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_DALAT_EDENSEE_LAKE_RESORT_SPA",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Dalat Edensee Lake Resort & Spa",
+    "nameEn": "Dalat Edensee Lake Resort & Spa",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Khu VII.2, KDL Hồ Tuyền Lâm, Phường 4, TP. Đà Lạt",
+    "latitude": 11.8945,
+    "longitude": 108.4185,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 3500000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 3500000,
+      "max": 6500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Edensee+Lake+Resort+&+Spa",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Dalat Edensee Lake Resort & Spa",
+      "priceText": "3.500.000 - 6.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_MERCURE_DALAT_RESORT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Mercure Dalat Resort",
+    "nameEn": "Mercure Dalat Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "3 Nguyễn Du, Phường 9, TP. Đà Lạt",
+    "latitude": 11.9445,
+    "longitude": 108.4542,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 3800000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 3800000,
+      "max": 5800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Mercure+Dalat+Resort",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Mercure Dalat Resort",
+      "priceText": "3.800.000 - 5.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_68_GOLDEN_IMPERIAL_HOTEL_DA_LAT",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Golden Imperial Hotel Đà Lạt",
+    "nameEn": "Golden Imperial Hotel Đà Lạt",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Lô A1, Khu Trung Tâm Thương Mại Quốc Tế, Phường 10, TP. Đà Lạt",
+    "latitude": 11.9388,
+    "longitude": 108.4458,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 4200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 4200000,
+      "max": 7000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Golden+Imperial+Hotel+Da+Lat",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Golden Imperial Hotel Đà Lạt",
+      "priceText": "4.200.000 - 7.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  }
+]

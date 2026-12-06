@@ -1,1 +1,2365 @@
-[]
+[
+  {
+    "id": "HOTEL_VN_91_VICTORIA",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Victoria Chau Doc Hotel",
+    "nameEn": "Victoria Chau Doc Hotel",
+    "area": "Chau Doc, Bassac riverfront",
+    "address": "1 Lê Lợi, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7128,
+    "longitude": 105.1265,
+    "propertyType": "hotel",
+    "roomType": "Hạng tiêu chuẩn",
+    "capacityAdults": null,
+    "pricePerRoomNightVnd": 950000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "source": "Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/vn/victoria-chau-doc.html",
+    "priceNotes": "Room price range from the user's table. Booking.com city listing shows from $94.41 (USD, undated); not converted. The two sources differ widely (about 2.4 million VND at 25,000 VND/USD); re-check.",
+    "bookingComListing": {
+      "cityPageUrl": "https://www.booking.com/city/vn/chau-doc.html",
+      "accessedOn": "2026-12-05",
+      "snapshotType": "INDEXED_PUBLIC_LISTING",
+      "priceUsd": 94.41,
+      "priceCurrency": "USD",
+      "priceBasis": "PRICE_FROM_1_NIGHT_2_ADULTS",
+      "extraction": "VERBATIM",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "missingFields": [
+      "capacityAdults"
+    ],
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 950000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Victoria+Chau+Doc+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Victoria Chau Doc Hotel (Hạng tiêu chuẩn)",
+      "priceText": "950.000 - 1.000.000 VND"
+    },
+    "nameVi": "Victoria Chau Doc Hotel"
+  },
+  {
+    "id": "HOTEL_VN_91_CHAU_PHO",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Chau Pho Hotel",
+    "nameEn": "Chau Pho Hotel",
+    "area": "Chau Doc",
+    "address": "88 Trưng Nữ Vương, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7089,
+    "longitude": 105.1241,
+    "propertyType": "hotel",
+    "roomType": null,
+    "capacityAdults": null,
+    "pricePerRoomNightVnd": 680000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "source": "Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/vn/khach-san-chau-pho.html",
+    "priceNotes": "Room price range from the user's table. Booking.com city listing shows from $42.68 (USD, undated); not converted.",
+    "bookingComListing": {
+      "cityPageUrl": "https://www.booking.com/city/vn/chau-doc.html",
+      "accessedOn": "2026-12-05",
+      "snapshotType": "INDEXED_PUBLIC_LISTING",
+      "priceUsd": 42.68,
+      "priceCurrency": "USD",
+      "priceBasis": "PRICE_FROM_1_NIGHT_2_ADULTS",
+      "extraction": "VERBATIM",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "missingFields": [
+      "roomType",
+      "capacityAdults"
+    ],
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 680000,
+      "max": 950000,
+      "scope": "perRoomNight"
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Chau+Pho+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Châu Phố",
+      "priceText": "680.000 - 950.000 VND"
+    },
+    "nameVi": "Khách sạn Châu Phố"
+  },
+  {
+    "id": "HOTEL_VN_91_PARIS",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Paris Hotel Châu Đốc",
+    "nameEn": "Paris Hotel Châu Đốc",
+    "area": "Chau Doc",
+    "address": "168 Tân Lộ Kiều Lương, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.6952,
+    "longitude": 105.1118,
+    "propertyType": "hotel",
+    "roomType": null,
+    "capacityAdults": null,
+    "pricePerRoomNightVnd": 520000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "source": "Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/vn/paris-chau-doc.html",
+    "priceNotes": "Room price range from the user's table. Booking.com city listing shows from $28.38 (USD, undated); not converted.",
+    "bookingComListing": {
+      "cityPageUrl": "https://www.booking.com/city/vn/chau-doc.html",
+      "accessedOn": "2026-12-05",
+      "snapshotType": "INDEXED_PUBLIC_LISTING",
+      "priceUsd": 28.38,
+      "priceCurrency": "USD",
+      "priceBasis": "PRICE_FROM_1_NIGHT_2_ADULTS",
+      "extraction": "VERBATIM",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "missingFields": [
+      "roomType",
+      "capacityAdults"
+    ],
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 520000,
+      "max": 800000,
+      "scope": "perRoomNight"
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Paris+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Paris Châu Đốc",
+      "priceText": "520.000 - 800.000 VND"
+    },
+    "nameVi": "Khách sạn Paris Châu Đốc"
+  },
+  {
+    "id": "HOTEL_VN_91_CK",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "The CK Hotel",
+    "nameEn": "The CK Hotel",
+    "area": "Chau Doc",
+    "address": "86 Bạch Đằng, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7088,
+    "longitude": 105.1275,
+    "propertyType": "hotel",
+    "roomType": null,
+    "capacityAdults": null,
+    "pricePerRoomNightVnd": 350000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "source": "Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/vn/trung-nguyen.html",
+    "priceNotes": "Room price range from the user's table. Booking.com city listing shows from $23.95 (USD, undated); not converted.",
+    "bookingComListing": {
+      "cityPageUrl": "https://www.booking.com/city/vn/chau-doc.html",
+      "accessedOn": "2026-12-05",
+      "snapshotType": "INDEXED_PUBLIC_LISTING",
+      "priceUsd": 23.95,
+      "priceCurrency": "USD",
+      "priceBasis": "PRICE_FROM_1_NIGHT_2_ADULTS",
+      "extraction": "VERBATIM",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "missingFields": [
+      "roomType",
+      "capacityAdults"
+    ],
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 350000,
+      "max": 600000,
+      "scope": "perRoomNight"
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Trung+Nguyen+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Trung Nguyên Châu Đốc",
+      "priceText": "350.000 - 600.000 VND"
+    },
+    "nameVi": "Khách sạn Trung Nguyên Châu Đốc"
+  },
+  {
+    "id": "HOTEL_VN_91_DONG_BAO",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Dong Bao Hotel",
+    "nameEn": "Dong Bao Hotel",
+    "area": "Chau Doc",
+    "address": "212 Trần Hưng Đạo, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7048,
+    "longitude": 105.1282,
+    "propertyType": "hotel",
+    "roomType": null,
+    "capacityAdults": null,
+    "pricePerRoomNightVnd": 620000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "source": "Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/vn/dong-bao.html",
+    "priceNotes": "Room price range from the user's table. Booking.com city listing shows from $11.18 (USD, undated); not converted.",
+    "bookingComListing": {
+      "cityPageUrl": "https://www.booking.com/city/vn/chau-doc.html",
+      "accessedOn": "2026-12-05",
+      "snapshotType": "INDEXED_PUBLIC_LISTING",
+      "priceUsd": 11.18,
+      "priceCurrency": "USD",
+      "priceBasis": "PRICE_FROM_1_NIGHT_2_ADULTS",
+      "extraction": "VERBATIM",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "missingFields": [
+      "roomType",
+      "capacityAdults"
+    ],
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 620000,
+      "max": 880000,
+      "scope": "perRoomNight"
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Dong+Bao+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Đồng Bảo Châu Đốc",
+      "priceText": "620.000 - 880.000 VND"
+    },
+    "nameVi": "Khách sạn Đồng Bảo Châu Đốc"
+  },
+  {
+    "id": "HOTEL_VN_91_NHA_NGHI_THANH_MAI_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Nhà nghỉ Thanh Mai Châu Đốc",
+    "nameEn": "Nhà nghỉ Thanh Mai Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "124 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7065,
+    "longitude": 105.1225,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 200000,
+      "max": 350000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Nghi+Thanh+Mai+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nhà nghỉ Thanh Mai Châu Đốc",
+      "priceText": "200.000 - 350.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_NHA_NGHI_NGOC_HAN_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Nhà nghỉ Ngọc Hân Châu Đốc",
+    "nameEn": "Nhà nghỉ Ngọc Hân Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "45 Trưng Nữ Vương, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7082,
+    "longitude": 105.1248,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 220000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 220000,
+      "max": 380000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Nghi+Ngoc+Han+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nhà nghỉ Ngọc Hân Châu Đốc",
+      "priceText": "220.000 - 380.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_HONG_DUC_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Hồng Đức Châu Đốc",
+    "nameEn": "Khách sạn Hồng Đức Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "89 Lê Lợi, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7095,
+    "longitude": 105.1255,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 250000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 250000,
+      "max": 450000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Hong+Duc+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Hồng Đức Châu Đốc",
+      "priceText": "250.000 - 450.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_NHA_NGHI_HAI_CHAU_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Nhà nghỉ Hải Châu Châu Đốc",
+    "nameEn": "Nhà nghỉ Hải Châu Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "18 Chi Lăng, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7042,
+    "longitude": 105.1218,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 250000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 250000,
+      "max": 400000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Nghi+Hai+Chau+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nhà nghỉ Hải Châu Châu Đốc",
+      "priceText": "250.000 - 400.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_A_CHAU_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Á Châu Châu Đốc",
+    "nameEn": "Khách sạn Á Châu Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "52 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7058,
+    "longitude": 105.1232,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 280000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 280000,
+      "max": 480000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+A+Chau+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Á Châu Châu Đốc",
+      "priceText": "280.000 - 480.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_NHA_NGHI_MY_HANH_NUI_SAM",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Nhà nghỉ Mỹ Hạnh Núi Sam",
+    "nameEn": "Nhà nghỉ Mỹ Hạnh Núi Sam",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6785,
+    "longitude": 105.0842,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 300000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 300000,
+      "max": 450000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Nghi+My+Hanh+Nui+Sam",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nhà nghỉ Mỹ Hạnh Núi Sam",
+      "priceText": "300.000 - 450.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_THAI_BINH_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Thái Bình Châu Đốc",
+    "nameEn": "Khách sạn Thái Bình Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "36 Hoàng Diệu, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7075,
+    "longitude": 105.1238,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 300000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 300000,
+      "max": 500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Thai+Binh+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Thái Bình Châu Đốc",
+      "priceText": "300.000 - 500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_HOMESTAY_NHA_MINH_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Homestay Nhà Mình Châu Đốc",
+    "nameEn": "Homestay Nhà Mình Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "112 Thủ Khoa Huân, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7102,
+    "longitude": 105.1215,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 320000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 320000,
+      "max": 550000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Homestay+Nha+Minh+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Homestay Nhà Mình Châu Đốc",
+      "priceText": "320.000 - 550.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_THUAN_LOI_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Thuận Lợi Châu Đốc",
+    "nameEn": "Khách sạn Thuận Lợi Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "18 Trần Hưng Đạo, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7072,
+    "longitude": 105.1268,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 350000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 350000,
+      "max": 550000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Thuan+Loi+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Thuận Lợi Châu Đốc",
+      "priceText": "350.000 - 550.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_DONG_XANH_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Đồng Xanh Châu Đốc",
+    "nameEn": "Khách sạn Đồng Xanh Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "227 Nguyễn Tri Phương, Phường Vĩnh Mỹ, TP. Châu Đốc",
+    "latitude": 10.6912,
+    "longitude": 105.1055,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 380000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 380000,
+      "max": 600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Dong+Xanh+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Đồng Xanh Châu Đốc",
+      "priceText": "380.000 - 600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_LAM_HUNG_KY",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Lâm Hưng Ký",
+    "nameEn": "Khách sạn Lâm Hưng Ký",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "71 Chi Lăng, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7035,
+    "longitude": 105.1212,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 400000,
+      "max": 650000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Lam+Hung+Ky+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Lâm Hưng Ký",
+      "priceText": "400.000 - 650.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_BEN_DA_NUI_SAM",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Bến Đá Núi Sam",
+    "nameEn": "Khách sạn Bến Đá Núi Sam",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Quốc lộ 91, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6752,
+    "longitude": 105.0815,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 420000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 420000,
+      "max": 700000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Ben+Da+Nui+Sam",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Bến Đá Núi Sam",
+      "priceText": "420.000 - 700.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_HUNG_CUONG_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Hùng Cường Châu Đốc",
+    "nameEn": "Khách sạn Hùng Cường Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "96 Đống Đa, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7028,
+    "longitude": 105.1235,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 450000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 450000,
+      "max": 700000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Hung+Cuong+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Hùng Cường Châu Đốc",
+      "priceText": "450.000 - 700.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_HOANG_MAI_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Hoàng Mai Châu Đốc",
+    "nameEn": "Khách sạn Hoàng Mai Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "158 Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6812,
+    "longitude": 105.0875,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 450000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 450000,
+      "max": 750000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Hoang+Mai+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Hoàng Mai Châu Đốc",
+      "priceText": "450.000 - 750.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_TRUONG_HUY_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Trường Huy Châu Đốc",
+    "nameEn": "Khách sạn Trường Huy Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "55 Phan Văn Vàng, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7052,
+    "longitude": 105.1245,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 480000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 480000,
+      "max": 720000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Truong+Huy+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Trường Huy Châu Đốc",
+      "priceText": "480.000 - 720.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_HA_LONG_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Hạ Long Châu Đốc",
+    "nameEn": "Khách sạn Hạ Long Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "125 Trưng Nữ Vương, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7098,
+    "longitude": 105.1232,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 500000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 500000,
+      "max": 750000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Ha+Long+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Hạ Long Châu Đốc",
+      "priceText": "500.000 - 750.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_PHUONG_NAM_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Phương Nam Châu Đốc",
+    "nameEn": "Khách sạn Phương Nam Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "75 Đường Số 1, KDC Sao Mai, Phường Vĩnh Mỹ, TP. Châu Đốc",
+    "latitude": 10.6928,
+    "longitude": 105.1072,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 550000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 550000,
+      "max": 800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Phuong+Nam+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Phương Nam Châu Đốc",
+      "priceText": "550.000 - 800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_LITTLE_SAIGON_BOUTIQUE_HOTEL_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Little Saigon Boutique Hotel Châu Đốc",
+    "nameEn": "Little Saigon Boutique Hotel Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "38 Phan Đình Phùng, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7112,
+    "longitude": 105.1242,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 580000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 580000,
+      "max": 850000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Little+Saigon+Boutique+Hotel+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Little Saigon Boutique Hotel Châu Đốc",
+      "priceText": "580.000 - 850.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_HOANG_DUC_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Hoàng Đức Châu Đốc",
+    "nameEn": "Khách sạn Hoàng Đức Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "56 Đường Số 3, KDC Khóm 8, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7015,
+    "longitude": 105.1205,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 600000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 600000,
+      "max": 850000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Hoang+Duc+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Hoàng Đức Châu Đốc",
+      "priceText": "600.000 - 850.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_MURRAY_GUESTHOUSE_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Murray Guesthouse Châu Đốc",
+    "nameEn": "Murray Guesthouse Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "11-15 Trương Định, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7118,
+    "longitude": 105.1258,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 650000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 650000,
+      "max": 900000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Murray+Guesthouse+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Murray Guesthouse Châu Đốc",
+      "priceText": "650.000 - 900.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_HOMESTAY_RUNG_TRAM_TRA_SU",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Homestay Rừng Tràm Trà Sư",
+    "nameEn": "Homestay Rừng Tràm Trà Sư",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Ấp Văn Trà, Xã Văn Giáo, Thị xã Tịnh Biên",
+    "latitude": 10.5785,
+    "longitude": 105.0412,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 16 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 700000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 700000,
+      "max": 950000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Rung+Tram+Tra+Su+An+Giang",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Homestay Rừng Tràm Trà Sư",
+      "priceText": "700.000 - 950.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_SANG_NHU_NGOC_RESORT",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Sang Như Ngọc Resort",
+    "nameEn": "Sang Như Ngọc Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Tổ 3, Ấp An Hòa, Xã An Hảo, Thị xã Tịnh Biên",
+    "latitude": 10.5012,
+    "longitude": 105.0125,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 26 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 750000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 750000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sang+Nhu+Ngoc+Resort+An+Giang",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sang Như Ngọc Resort",
+      "priceText": "750.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_DONG_XUYEN",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Đông Xuyên",
+    "nameEn": "Khách sạn Đông Xuyên",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "9A Lương Văn Cù, Phường Mỹ Long, TP. Long Xuyên (An Giang)",
+    "latitude": 10.3842,
+    "longitude": 105.4368,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 50 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 800000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 800000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Dong+Xuyen+An+Giang",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Đông Xuyên",
+      "priceText": "800.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_HOA_BINH_1_AN_GIANG",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Hòa Bình 1 An Giang",
+    "nameEn": "Khách sạn Hòa Bình 1 An Giang",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "130 Trần Hưng Đạo, Phường Mỹ Bình, TP. Long Xuyên (An Giang)",
+    "latitude": 10.3885,
+    "longitude": 105.4325,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 49 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 850000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 850000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Hoa+Binh+1+An+Giang",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Hòa Bình 1 An Giang",
+      "priceText": "850.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_VICTORIA_NUI_SAM_LODGE_HANG_TIEU_CHUAN",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Victoria Nui Sam Lodge",
+    "nameEn": "Victoria Nui Sam Lodge",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Vĩnh Đông 1, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6725,
+    "longitude": 105.0758,
+    "roomType": "Hạng tiêu chuẩn",
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 900000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 900000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Victoria+Nui+Sam+Lodge",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Victoria Nui Sam Lodge (Hạng tiêu chuẩn)",
+      "priceText": "900.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_SAI_GON_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Sài Gòn Châu Đốc",
+    "nameEn": "Khách sạn Sài Gòn Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "158 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7061,
+    "longitude": 105.1218,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1050000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1050000,
+      "max": 1500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Sai+Gon+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Sài Gòn Châu Đốc",
+      "priceText": "1.050.000 - 1.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_VAN_HUONG_MAI",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Vạn Hương Mai",
+    "nameEn": "Khách sạn Vạn Hương Mai",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Quốc lộ 91, Khóm Vĩnh Đông, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6768,
+    "longitude": 105.0835,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1100000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1100000,
+      "max": 1600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Van+Huong+Mai+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Vạn Hương Mai",
+      "priceText": "1.100.000 - 1.600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_AN_GIANG_STAR",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn An Giang Star",
+    "nameEn": "Khách sạn An Giang Star",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "35 Đường Số 2, KDC Sao Mai, Phường Vĩnh Mỹ, TP. Châu Đốc",
+    "latitude": 10.6921,
+    "longitude": 105.1068,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1100000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1100000,
+      "max": 1550000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=An+Giang+Star+Hotel+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn An Giang Star",
+      "priceText": "1.100.000 - 1.550.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_DONG_NAM_HOTEL_CHAU_DOC_HANG_DELUXE_SUITE",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Đông Nam Hotel Châu Đốc",
+    "nameEn": "Đông Nam Hotel Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "368 Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6845,
+    "longitude": 105.0925,
+    "roomType": "Hạng Deluxe/Suite",
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1150000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1150000,
+      "max": 1650000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Nam+Hotel+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đông Nam Hotel Châu Đốc (Hạng Deluxe/Suite)",
+      "priceText": "1.150.000 - 1.650.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_BONG_HONG_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Bông Hồng Châu Đốc",
+    "nameEn": "Khách sạn Bông Hồng Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "22 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7055,
+    "longitude": 105.1238,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1150000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1150000,
+      "max": 1600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Bong+Hong+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Bông Hồng Châu Đốc",
+      "priceText": "1.150.000 - 1.600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_LAM_VIEN_HOTEL_RETREAT_NUI_CAM",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Lâm Viên Hotel & Retreat Núi Cấm",
+    "nameEn": "Lâm Viên Hotel & Retreat Núi Cấm",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Ấp An Hòa, Xã An Hảo, Thị xã Tịnh Biên, An Giang",
+    "latitude": 10.5025,
+    "longitude": 105.0142,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 25 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 1200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1200000,
+      "max": 1800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lam+Vien+Hotel+&+Retreat+Tinh+Bien",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Lâm Viên Hotel & Retreat Núi Cấm",
+      "priceText": "1.200.000 - 1.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_RONG_VANG_RESORT_TRI_TON",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Rồng Vàng Resort Tri Tôn",
+    "nameEn": "Rồng Vàng Resort Tri Tôn",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Nguyễn Trãi, Thị trấn Tri Tôn, Huyện Tri Tôn, An Giang",
+    "latitude": 10.4185,
+    "longitude": 105.0012,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 34 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 1200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1200000,
+      "max": 1850000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Rong+Vang+Resort+Tri+Ton",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Rồng Vàng Resort Tri Tôn",
+      "priceText": "1.200.000 - 1.850.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_DANG_KHOI_1_NUI_SAM",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Đăng Khôi 1 Núi Sam",
+    "nameEn": "Khách sạn Đăng Khôi 1 Núi Sam",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Châu Thị Tế, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6742,
+    "longitude": 105.0798,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1250000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1250000,
+      "max": 1700000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dang+Khoi+1+Hotel+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Đăng Khôi 1 Núi Sam",
+      "priceText": "1.250.000 - 1.700.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_MARINA_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Marina Châu Đốc",
+    "nameEn": "Khách sạn Marina Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "05 Lê Lợi, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7122,
+    "longitude": 105.1262,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1250000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1250000,
+      "max": 1800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Marina+Hotel+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Marina Châu Đốc",
+      "priceText": "1.250.000 - 1.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_MEKONG_RIVER_VIEW_HOTEL_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Mekong River View Hotel Châu Đốc",
+    "nameEn": "Mekong River View Hotel Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "12 Bạch Đằng, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7092,
+    "longitude": 105.1278,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1300000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1300000,
+      "max": 1900000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Mekong+River+View+Hotel+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Mekong River View Hotel Châu Đốc",
+      "priceText": "1.300.000 - 1.900.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_VINH_PHUOC_CHAU_DOC",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Vĩnh Phước Châu Đốc",
+    "nameEn": "Khách sạn Vĩnh Phước Châu Đốc",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "24 Quang Trung, Phường Châu Phú A, TP. Châu Đốc",
+    "latitude": 10.7068,
+    "longitude": 105.1258,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1300000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1300000,
+      "max": 1750000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Vinh+Phuoc+Hotel+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Vĩnh Phước Châu Đốc",
+      "priceText": "1.300.000 - 1.750.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_SAM_MOUNTAIN_BOUTIQUE_HOTEL",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Sam Mountain Boutique Hotel",
+    "nameEn": "Sam Mountain Boutique Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6775,
+    "longitude": 105.0852,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1350000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1350000,
+      "max": 2000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sam+Mountain+Boutique+Hotel+Chau+Doc",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sam Mountain Boutique Hotel",
+      "priceText": "1.350.000 - 2.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_MERPERLE_NUI_SAM_RESORT",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "MerPerle Nui Sam Resort",
+    "nameEn": "MerPerle Nui Sam Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6762,
+    "longitude": 105.0865,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1400000,
+      "max": 2600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=MerPerle+Nui+Sam+Resort",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "MerPerle Nui Sam Resort",
+      "priceText": "1.400.000 - 2.600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_LONG_XUYEN_PHONG_SUITE",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Long Xuyên",
+    "nameEn": "Khách sạn Long Xuyên",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "19 Nguyễn Văn Cừ, Phường Mỹ Long, TP. Long Xuyên, An Giang",
+    "latitude": 10.3855,
+    "longitude": 105.4352,
+    "roomType": "Phòng Suite",
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 50 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 1400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1400000,
+      "max": 2100000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Long+Xuyen+An+Giang",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Long Xuyên (Phòng Suite)",
+      "priceText": "1.400.000 - 2.100.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_KHACH_SAN_DONG_XUYEN_PHONG_EXECUTIVE_SUITE",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Khách sạn Đông Xuyên",
+    "nameEn": "Khách sạn Đông Xuyên",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "9A Lương Văn Cù, Phường Mỹ Long, TP. Long Xuyên, An Giang",
+    "latitude": 10.3842,
+    "longitude": 105.4368,
+    "roomType": "Phòng Executive Suite",
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 50 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 1500000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1500000,
+      "max": 2300000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khach+San+Dong+Xuyen+An+Giang",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khách sạn Đông Xuyên (Phòng Executive Suite)",
+      "priceText": "1.500.000 - 2.300.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_AN_GIANG_RIVERSIDE_RESORT",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "An Giang Riverside Resort",
+    "nameEn": "An Giang Riverside Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Tôn Đức Thắng, Phường Mỹ Bình, TP. Long Xuyên, An Giang",
+    "latitude": 10.3912,
+    "longitude": 105.4315,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 49 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 1600000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1600000,
+      "max": 2500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=An+Giang+Riverside+Resort",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "An Giang Riverside Resort",
+      "priceText": "1.600.000 - 2.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_VICTORIA_NUI_SAM_LODGE_HANG_DELUXE_BUNGALOW",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Victoria Nui Sam Lodge",
+    "nameEn": "Victoria Nui Sam Lodge",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Vĩnh Đông 1, Phường Núi Sam, TP. Châu Đốc",
+    "latitude": 10.6725,
+    "longitude": 105.0758,
+    "roomType": "Hạng Deluxe/Bungalow",
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1800000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1800000,
+      "max": 3200000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Victoria+Nui+Sam+Lodge",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Victoria Nui Sam Lodge (Hạng Deluxe/Bungalow)",
+      "priceText": "1.800.000 - 3.200.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_NUI_CAM_ECO_LODGE_VILLA",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Núi Cấm Eco-Lodge & Villa",
+    "nameEn": "Núi Cấm Eco-Lodge & Villa",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "KDL Núi Cấm, Xã An Hảo, Thị xã Tịnh Biên, An Giang",
+    "latitude": 10.4952,
+    "longitude": 104.9985,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 27 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 1900000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1900000,
+      "max": 2900000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Nui+Cam+An+Giang",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Núi Cấm Eco-Lodge & Villa",
+      "priceText": "1.900.000 - 2.900.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_VICTORIA_CHAU_DOC_HOTEL_HANG_DELUXE_RIVER_VIEW_SUITE",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Victoria Chau Doc Hotel",
+    "nameEn": "Victoria Chau Doc Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "1 Lê Lợi, Phường Châu Phú B, TP. Châu Đốc",
+    "latitude": 10.7128,
+    "longitude": 105.1265,
+    "roomType": "Hạng Deluxe River View/Suite",
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 2100000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2100000,
+      "max": 3800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Victoria+Chau+Doc+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Victoria Chau Doc Hotel (Hạng Deluxe River View/Suite)",
+      "priceText": "2.100.000 - 3.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_91_SANG_NHU_NGOC_RESORT_HANG_VILLA_FAMILY_SUITE",
+    "destinationId": "VN_91",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "name": "Sang Như Ngọc Resort",
+    "nameEn": "Sang Như Ngọc Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Tổ 3, Ấp An Hòa, Xã An Hảo, Thị xã Tịnh Biên, An Giang",
+    "latitude": 10.5012,
+    "longitude": 105.0125,
+    "roomType": "Hạng Villa/Family Suite",
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 26 km from the Chau Doc hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 2200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2200000,
+      "max": 3500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sang+Nhu+Ngoc+Resort+An+Giang",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sang Như Ngọc Resort (Hạng Villa/Family Suite)",
+      "priceText": "2.200.000 - 3.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  }
+]
