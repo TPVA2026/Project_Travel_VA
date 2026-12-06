@@ -708,6 +708,54 @@ the cost range and the hidden-plans note. M6 keeps these fields in API responses
 and tests. Rules: [feasibility_rules.md](feasibility_rules.md),
 [ranking_rules.md](ranking_rules.md).
 
+### 7.7 No feasible plan: `constraintConflict` (M4-10)
+
+`POST /itineraries/pipeline` and the streaming `complete` event add two fields
+when **every** candidate is `INFEASIBLE` (so nothing is shown in the main list):
+
+- `primaryHidden: true`. The legacy `status`/`plan`/`evaluation` fields still
+  point to the first candidate for old clients, but the UI must not show it as
+  the recommended plan.
+- `constraintConflict`:
+
+```json
+{
+  "status": "NO_FEASIBLE_PLAN",
+  "askUser": true,
+  "userMessage": "No plan fits all your requirements: the cheapest plan costs 3.4 million VND, above your budget of 3 million VND. Choose which requirement you would like to relax.",
+  "conflicts": [
+    {"constraint": "BUDGET", "requested": 3000000, "closestPlanValue": 3400000,
+     "closestPlanId": "p2", "gap": 400000, "atLeast": false, "plansAffected": 3},
+    {"constraint": "TRAVEL_LIMIT", "field": "maxTravelTimeMinutes", "requested": 20,
+     "closestPlanValue": 33, "closestPlanId": "p1", "gap": 13, "estimated": true,
+     "plansAffected": 1}
+  ],
+  "adjustOptions": [
+    {"planId": "p2", "resolvesPlan": true, "changes": [
+      {"constraint": "BUDGET", "field": "budget.amount", "from": 3000000,
+       "to": 3400000, "atLeast": false}]}
+  ],
+  "planIssues": [
+    {"planId": "p3", "codes": ["OUTSIDE_OPENING_HOURS"], "fixes": [{"code": "...",
+     "path": "...", "userMessage": "...", "fixSuggestion": "..."}]}
+  ]
+}
+```
+
+- `conflicts`: one row per user constraint that some plan breaks, with the
+  closest value any plan reached. `atLeast: true` means that plan still has
+  unknown costs, so the real gap may be larger.
+- `adjustOptions`: per plan, the exact changes to request fields. `resolvesPlan`
+  is `false` when the plan also has other confirmed violations (listed in
+  `planIssues`). Those are repaired by M3, not by asking the user. Options are
+  sorted: plans fully fixed by the change first, then fewer changes.
+- `askUser: false` means there is nothing for the user to relax (only
+  `planIssues`).
+- The backend never relaxes a constraint on its own. M5 shows the options; the
+  user's choice is sent back as a normal revised request.
+- `reasons[]` items with code `TRAVEL_LIMIT` now also carry `limitField`,
+  `measured` and `limit`.
+
 ## 8. Frontend–Backend Integration Rules
 
 ### 8.1 Response Consistency
