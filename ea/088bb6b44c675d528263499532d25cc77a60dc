@@ -1,0 +1,122 @@
+.gitignore
+  h_a910a13e260132 36-37
+backend/app/api/places.py
+  h_a910a13e260132 28-32,36-42,59-70,73-81,103-105
+backend/app/api/requests.py
+  h_a910a13e260132 3,6,19-39
+backend/app/schemas/travelRequest.fields.md
+  h_a910a13e260132 53-59
+backend/app/schemas/travelRequest.schema.json
+  h_a910a13e260132 43-55
+backend/app/schemas/travel_request.py
+  h_a910a13e260132 101-106
+backend/app/services/budget_suggestion_service.py
+  h_a910a13e260132 1-234
+backend/app/services/input_service.py
+  h_a910a13e260132 41-48
+backend/tests/test_budget_suggestion.py
+  h_a910a13e260132 1-140
+backend/tests/test_input.py
+  h_a910a13e260132 150-188
+backend/tests/test_places.py
+  h_a910a13e260132 3,43-99
+backend/tests/test_requests.py
+  h_a910a13e260132 141-170
+backend/tests/test_travel_input_contract.py
+  h_a910a13e260132 10,124-144
+frontend/package-lock.json
+  h_a910a13e260132 11,1706-1711
+frontend/package.json
+  h_a910a13e260132 13
+frontend/src/components/TripProgress.test.mjs
+  h_a910a13e260132 155-170
+frontend/src/components/common/Navbar.jsx
+  h_a910a13e260132 1,3-10,17-18,21-37,43-45,49,52-55,58-71,112-128,130,132,137-155,181-185,200-205,245-249,257-264,268-272,276,278,283-347
+frontend/src/components/comparison/CandidateComparison.jsx
+  h_a910a13e260132 1,12,18,20,105,107-124,127,133,173,177-178,198-199,206,209-218,239-243,264-268,287,300-307,309-315,317-340,343-365,367-369,371,373-380,382-390,392-429,473-484,509-511,515,520,522-523,530,533,557-560,770,852-882,930-990,1078,1081-1103,1123
+frontend/src/components/comparison/PlanComparison.jsx
+  h_a910a13e260132 21-22,24-25,46-48,131-134,153-154,161,164,169
+frontend/src/components/input/ProvinceInput.jsx
+  h_a910a13e260132 10,15,17-18,37-45,119-129
+frontend/src/components/input/TravelForm.budgetScope.test.mjs
+  h_a910a13e260132 9,33-44,90-91,93,96,99-104,107-109,117-119,122-123,125-126,131,134,137
+frontend/src/components/input/TravelForm.dates.test.mjs
+  h_a910a13e260132 11,43-54,101-109,144,148
+frontend/src/components/input/TravelForm.destination.test.mjs
+  h_a910a13e260132 9,35-46,76,98,104,121,123-128,130-131,146,160-165,167
+frontend/src/components/input/TravelForm.interaction.test.mjs
+  h_a910a13e260132 9,39-50,93-95,101-103,116-117,151,161-166,174,176,202-204,206,209,211-214,216,218-228,231-232,240,243-246,248-250,252-253,256,261-262,265-268,280-281,283-284,286,291,295-305,308,314-315,318,326,328-332,338,344-349,356,361,367-370,372-374,377,382-387,390,394,396,400,403,409-411,424,429-434,440,450-454,460-463,468-471,473,476-479,481,484-487,489,493-496,498,504,507-508,513,517-520,526,532-533,537,541,546,550-551,555-561,563,570,576-583,588-598,600,606,613,616
+frontend/src/components/input/TravelForm.jsx
+  h_a910a13e260132 6-7,9,12,17-37,55-56,93-139,320,322,325-326,329,333-334,337,342,347-348,353-400,403-405,407-421,423,430-434,438-442,452-461,494,497-569,571-577,582,591-596,598,603,618,624-673,676,681-682,685-686,688,690-693,700,742,759,762-772,777-779,784-785,788,792-793,799,806-807,810,816-817,823,830-832,834,842-848,850,854-860,883-887,889,926,933-941,943-949,951-956,961-964,987,990,993,1015,1019,1044,1050-1051,1053,1055-1079,1084-1110,1112,1114-1115,1117,1121-1139,1142-1145,1178-1181,1189-1198,1202,1204-1231,1233,1237,1243,1254,1256-1257,1260-1262
+frontend/src/components/input/TravelForm.provinces.test.mjs
+  h_a910a13e260132 9,35-46,105-115
+frontend/src/components/input/travelRequest.js
+  h_a910a13e260132 46-217,409,446,468-471,552-555,604,606,608,629,634-635
+frontend/src/components/input/travelRequest.test.mjs
+  h_a910a13e260132 2,77,80-85,89-91,102-105,390-468
+frontend/src/components/itinerary/ActivityCard.jsx
+  h_a910a13e260132 4,17,63-70,77-82,89-207,209-215,226,228-234,240,284-298,301,321,323-331,342-349,376-383,399-409,415-417,423-430,435-462,471-480
+frontend/src/components/itinerary/ItineraryMap.jsx
+  h_a910a13e260132 1-383
+frontend/src/components/itinerary/ItineraryTimeline.jsx
+  h_a910a13e260132 20-24,112-113,117,124,126-132
+frontend/src/components/itinerary/PlacesQuickView.jsx
+  h_a910a13e260132 3,86-89,171,174-175,258-267
+frontend/src/components/itinerary/StopAlternativesDialog.jsx
+  h_a910a13e260132 3,7-21,23,49,71-82,135-148,156-160,164,166,168,183-186,228
+frontend/src/components/itinerary/TripServices.jsx
+  h_a910a13e260132 218
+frontend/src/data/curatedPlaceCoords.js
+  h_a910a13e260132 1-150
+frontend/src/main.jsx
+  h_a910a13e260132 9-13
+frontend/src/pages/HomePage.jsx
+  h_a910a13e260132 57-58
+frontend/src/pages/MyTripsPage.jsx
+  h_a910a13e260132 1,8-14,39-41,46-98,119-198,204-205,212-216,218,220,226-227,229-230,236-256,282-309,320-322,324-325,336-356,373-380,382,384-386,389-392,394-397,401,405-413,417,425-427,429,432-486,489-490,518-565
+frontend/src/pages/ResultsPage.jsx
+  h_a910a13e260132 17-20,63-80,145,148-149,154-176,201-204,216-223,230-252,415,417,447-477,560-564,595-603,605-606,608,613,615-621,677-682,684,696-714
+frontend/src/pages/SelectedPlanPage.jsx
+  h_a910a13e260132 18,26,50-55,85-86,92-94,101-107,126-135,169-186,188,191-192,194-198,200,204,235-246,270-271,274,305-307,353-355,357-361,396-405,408,418-472,491,518-522,537-538,541-545,553,580,591,595-598,602-607,612-623,625-628,631-661,663-707,709-726,728-743,745-754,756,758-760,762-768,770-783,786-791,793-794,796-803,805-827,829-839,842-860,862-878
+frontend/src/pages/SignInPage.jsx
+  h_a910a13e260132 34,76-78,80-81,107,115,117-120,129-130,152-153,160,162-163
+frontend/src/pages/WelcomePage.jsx
+  h_a910a13e260132 1,10,14-25,27-28,35-48,84-94,99,103,107
+frontend/src/services/api.js
+  h_a910a13e260132 990-1020
+frontend/src/services/api.test.mjs
+  h_a910a13e260132 23,368-406,772,851-856,892-897,899-903,1058,1060,1092-1117
+frontend/src/services/currentTrip.test.mjs
+  h_a910a13e260132 3-11,13,16,21,27-41,48-50,54-101
+frontend/src/services/itineraryEdit.js
+  h_a910a13e260132 4-6,21-41,106,112-116
+frontend/src/services/itineraryEdit.test.mjs
+  h_a910a13e260132 6-7,89-118
+frontend/src/services/planComparison.js
+  h_a910a13e260132 1,54-60,82-301,305-310,315-384,432-439,451-452,461-465,471-472,475-498,501-502
+frontend/src/services/planComparison.test.mjs
+  h_a910a13e260132 5-6,10,14,126-422
+frontend/src/services/planSelection.js
+  h_a910a13e260132 1,6-15,18-70,76-140,142-187,190-256,258,260,262-408,417-418,425,428,431,442-445,447,453,456-462,464
+frontend/src/services/planSelection.test.mjs
+  h_a910a13e260132 4-11,19-40,44,48-49,53,61,67,71,79-255
+frontend/src/styles/compare-ux.css
+  h_a910a13e260132 1-551
+frontend/src/styles/selected-map.css
+  h_a910a13e260132 1-812
+frontend/src/styles/trips-shell.css
+  h_a910a13e260132 1-425
+frontend/src/styles/wizard-m1.css
+  h_a910a13e260132 1-353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ea088bb6b44c675d528263499532d25cc77a60dc",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
