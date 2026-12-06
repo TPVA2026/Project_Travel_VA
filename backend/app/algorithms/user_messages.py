@@ -38,6 +38,8 @@ DEFAULT_TEXTS = {
     "VISIT_DURATION_DATA": ("The minimum visit time for this place is not available.", None),
     "VISIT_DURATION": ("This visit is shorter than the place needs.",
                        "Allow more time for this visit."),
+    "REPEATED_STOP": ("The same place is visited twice in a row.",
+                      "Remove one of the visits or replace it with another place."),
     "TRANSFER_GAP": ("There may not be enough time to travel between these activities.",
                      "Leave more time between them."),
     "LEG_ENDPOINTS": ("A travel leg does not connect consecutive activities.",

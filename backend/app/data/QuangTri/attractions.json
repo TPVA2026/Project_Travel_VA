@@ -649,49 +649,143 @@
   {
     "id": "OTM_VN_44_N3093700681",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Phong Nha cave",
-    "source": "OpenTripMap",
-    "sourceId": "N3093700681",
-    "sourceUrl": "https://opentripmap.com/en/card/N3093700681",
-    "kinds": "geological_formations,natural,interesting_places,caves",
-    "rate": 3,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Động Phong Nha",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.58133888244629,
     "longitude": 106.2833251953125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Phong Nha cave",
-    "intro": "Wikidata identifies Phong Nha cave as a cave in Vietnam.",
-    "introEvidence": "wikidata",
+    "priceVnd": 150000,
+    "durationMin": 150,
+    "openingHours": "07:30 - 16:00",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Phong Nha Cave",
+    "intro": "Phong Nha Cave (Động Phong Nha) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.wikidata.org/wiki/Q3395915",
-      "https://en.wikipedia.org/wiki/Phong_Nha_Cave"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
+    ],
+    "category": "nature",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N3093700681",
+      "sourceUrl": "https://opentripmap.com/en/card/N3093700681",
+      "name": "Phong Nha cave",
+      "kinds": "geological_formations,natural,interesting_places,caves",
+      "rate": 3
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N3093700681",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 150000,
+      "child": 0
+    },
+    "priceRangeVnd": {
+      "min": 150000,
+      "max": 205000,
+      "scope": "perPerson"
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+    "priceNotes": "150,000 VND per visitor 1.3 m and over; under 1.3 m free. The boat is extra and sources disagree: 550,000 VND per round-trip boat for up to 12 people (Jungle Boss) or 55,000 VND per person (vietnamtourism.com). The range adds the per-person boat fare. Table: 150,000 VND, boat 550,000 VND per trip, 07:30 - 16:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac",
+    "durationEstimateNote": "Source gives 2-3 hours including the boat trip.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Động Phong Nha",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dong+Phong+Nha",
+      "priceText": "150.000 VND (Thuyền 550.000 VND/chuyến)",
+      "openingHoursText": "07:30 - 16:00",
+      "latitude": 17.5818,
+      "longitude": 106.2832
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Phong+Nha",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_N2733843565",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Paradise Cave",
-    "source": "OpenTripMap",
-    "sourceId": "N2733843565",
-    "sourceUrl": "https://opentripmap.com/en/card/N2733843565",
-    "kinds": "geological_formations,natural,interesting_places,caves",
-    "rate": 3,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Động Thiên Đường",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
     "latitude": 17.519201278686523,
     "longitude": 106.2230453491211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
+    "priceVnd": 250000,
+    "durationMin": 120,
+    "openingHours": "07:30 - 16:00",
+    "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Paradise Cave",
-    "intro": "Paradise Cave is mapped as a cave.",
-    "introEvidence": "place_metadata",
+    "intro": "Paradise Cave (Động Thiên Đường) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N2733843565"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh"
+    ],
+    "category": "nature",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N2733843565",
+      "sourceUrl": "https://opentripmap.com/en/card/N2733843565",
+      "name": "Paradise Cave",
+      "kinds": "geological_formations,natural,interesting_places,caves",
+      "rate": 3
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N2733843565",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 250000,
+      "child": 125000
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
+    "priceNotes": "Ticket for the 1 km walkway; electric car 20,000 VND extra. Child price for 1.1-1.3 m; under 1.1 m free. The 7 km tour is 2,000,000 VND per guest. Table: 250,000 VND, electric car 60,000 - 100,000 VND (Jungle Boss: 20,000 VND), 07:00 - 16:00. Jungle Boss winter hours 07:30 - 16:00 are kept.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
+    "openingHoursNotes": "Source gives 07:00-16:30 in summer and 07:30-16:00 in winter; the shorter winter window is used for planning.",
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac",
+    "durationEstimateNote": "Sources give 1-2 hours (vietnamtourism.com) to 2-3 hours.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Động Thiên Đường",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha",
+      "priceText": "250.000 VND (Xe điện 60.000 - 100.000 VND)",
+      "openingHoursText": "07:00 - 16:00",
+      "latitude": 17.5245,
+      "longitude": 106.2235
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha"
   },
   {
     "id": "OTM_VN_44_Q28197238",
@@ -789,25 +883,71 @@
   {
     "id": "OTM_VN_44_N4387487189",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Suoi Nuoc Mooc",
-    "source": "OpenTripMap",
-    "sourceId": "N4387487189",
-    "sourceUrl": "https://opentripmap.com/en/card/N4387487189",
-    "kinds": "historic,monuments_and_memorials,interesting_places,monuments",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Suối Nước Moọc",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
     "latitude": 17.555261611938477,
     "longitude": 106.23540496826172,
     "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Suoi Nuoc Mooc",
-    "intro": "Suoi Nuoc Mooc is mapped as a monument.",
-    "introEvidence": "place_metadata",
+    "durationMin": 180,
+    "openingHours": "07:45 - 16:30",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Mooc Spring",
+    "intro": "Mooc Spring (Suối Nước Moọc) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/4387487189"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N4387487189",
+      "sourceUrl": "https://opentripmap.com/en/card/N4387487189",
+      "name": "Suoi Nuoc Mooc",
+      "kinds": "historic,monuments_and_memorials,interesting_places,monuments",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N4387487189",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceRangeVnd": {
+      "min": 80000,
+      "max": 180000,
+      "scope": "perPerson"
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
+    "priceNotes": "Basic entry 80,000 VND per person; full-service package 180,000 VND (Jungle Boss Mooc guide). The Jungle Boss price list gives 180,000 VND adult and 100,000 VND child (1.1-1.3 m). Under 1 m free. Table: 80,000 - 180,000 VND, 07:30 - 16:30. Jungle Boss ticket sales from 07:45 are kept.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
+    "openingHoursNotes": "Ticket sales hours, every day including holidays.",
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
+    "durationEstimateNote": "Source recommends 3-4 hours (half a day).",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Suối Nước Moọc",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Nuoc+Mooc+Phong+Nha",
+      "priceText": "80.000 - 180.000 VND",
+      "openingHoursText": "07:30 - 16:30",
+      "latitude": 17.5585,
+      "longitude": 106.2415
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Suoi+Nuoc+Mooc+Phong+Nha"
   },
   {
     "id": "OTM_VN_44_N5512466121",
@@ -904,25 +1044,64 @@
   {
     "id": "OTM_VN_44_N4409318889",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Hang Tam Co Historic Site",
-    "source": "OpenTripMap",
-    "sourceId": "N4409318889",
-    "sourceUrl": "https://opentripmap.com/en/card/N4409318889",
-    "kinds": "historic,monuments_and_memorials,interesting_places,monuments",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Hang Tám Cô",
     "latitude": 17.502817153930664,
     "longitude": 106.26048278808594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Hang Tam Co Historic Site",
-    "intro": "Hang Tam Co Historic Site is mapped as a memorial.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "07:00 - 17:00",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Eight Ladies Cave (Hang Tam Co)",
+    "intro": "Eight Ladies Cave (Hang Tam Co) (Hang Tám Cô) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N4409318889"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Hang+Tam+Co+Phong+Nha"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Hang+Tam+Co+Phong+Nha",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 07:00 - 17:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Hang Tám Cô",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Hang+Tam+Co+Phong+Nha",
+      "priceText": "Miễn phí",
+      "openingHoursText": "07:00 - 17:00",
+      "latitude": 17.4525,
+      "longitude": 106.2315
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N4409318889",
+      "sourceUrl": "https://opentripmap.com/en/card/N4409318889",
+      "kinds": "historic,monuments_and_memorials,interesting_places,monuments",
+      "rate": 1,
+      "name": "Hang Tam Co Historic Site"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N4409318889",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "coordinateConflictKm": 6.38
   },
   {
     "id": "OTM_VN_44_N6539100485",
@@ -1042,25 +1221,71 @@
   {
     "id": "OTM_VN_44_N4801183023",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Botanic Garden",
-    "source": "OpenTripMap",
-    "sourceId": "N4801183023",
-    "sourceUrl": "https://opentripmap.com/en/card/N4801183023",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Vườn thực vật Phong Nha",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.54798126220703,
     "longitude": 106.29512786865234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Botanic Garden",
-    "intro": "OpenTripMap records Botanic Garden as a point of interest. A specific description is not yet available.",
-    "introEvidence": "limited_metadata",
+    "priceVnd": 40000,
+    "durationMin": 120,
+    "openingHours": "07:30 - 16:30",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Phong Nha Botanic Garden",
+    "intro": "Phong Nha Botanic Garden (Vườn thực vật Phong Nha) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N4801183023"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
+    ],
+    "category": "sightseeing",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N4801183023",
+      "sourceUrl": "https://opentripmap.com/en/card/N4801183023",
+      "name": "Botanic Garden",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N4801183023",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 40000,
+      "child": null
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+    "priceNotes": "40,000 VND per visitor; no child price found. Table: 40,000 VND, 07:30 - 16:30.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Vườn Thực Vật Phong Nha",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Vuon+Thuc+Vat+Phong+Nha",
+      "priceText": "40.000 VND",
+      "openingHoursText": "07:30 - 16:30",
+      "latitude": 17.5412,
+      "longitude": 106.2685
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Vuon+Thuc+Vat+Phong+Nha",
+    "coordinateConflictKm": 2.92,
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_N4534959790",
@@ -1318,25 +1543,70 @@
   {
     "id": "OTM_VN_44_N3499399985",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Tien Son cave",
-    "source": "OpenTripMap",
-    "sourceId": "N3499399985",
-    "sourceUrl": "https://opentripmap.com/en/card/N3499399985",
-    "kinds": "geological_formations,natural,interesting_places,caves",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Động Tiên Sơn",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.58025360107422,
     "longitude": 106.28207397460938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Tien Son cave",
-    "intro": "Tien Son cave is mapped as a cave entrance.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 80000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 16:00",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Tien Son Cave",
+    "intro": "Tien Son Cave (Động Tiên Sơn) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/3499399985"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
+    ],
+    "category": "nature",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N3499399985",
+      "sourceUrl": "https://opentripmap.com/en/card/N3499399985",
+      "name": "Tien Son cave",
+      "kinds": "geological_formations,natural,interesting_places,caves",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N3499399985",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 80000,
+      "child": 0
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+    "priceNotes": "80,000 VND per visitor 1.3 m and over; under 1.3 m free. Usually combined with the Phong Nha Cave boat trip. Table: 80,000 VND, 07:30 - 16:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Động Tiên Sơn",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dong+Tien+Son+Phong+Nha",
+      "priceText": "80.000 VND",
+      "openingHoursText": "07:30 - 16:00",
+      "latitude": 17.5835,
+      "longitude": 106.2825
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Tien+Son+Phong+Nha",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_N4786231785",
@@ -1962,71 +2232,191 @@
   {
     "id": "OTM_VN_44_N5538133321",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Canh Duong",
-    "source": "OpenTripMap",
-    "sourceId": "N5538133321",
-    "sourceUrl": "https://opentripmap.com/en/card/N5538133321",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Làng bích họa Cảnh Dương",
     "latitude": 17.87148666381836,
     "longitude": 106.44782257080078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Canh Duong",
-    "intro": "OpenTripMap records Canh Duong as a point of interest. A specific description is not yet available.",
-    "introEvidence": "limited_metadata",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "24/7",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Canh Duong Mural Village",
+    "intro": "Canh Duong Mural Village (Làng bích họa Cảnh Dương) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N5538133321"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong"
+    ],
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 24/24.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Làng bích họa Cảnh Dương",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 17.8542,
+      "longitude": 106.4485
+    },
+    "curatedOn": "2026-12-05",
+    "distanceNote": "About 50 km north of Dong Hoi. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N5538133321",
+      "sourceUrl": "https://opentripmap.com/en/card/N5538133321",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1,
+      "name": "Canh Duong"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N5538133321",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "coordinateConflictKm": 1.92
   },
   {
     "id": "OTM_VN_44_N2495002567",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Burial place of General Vo Nguyen Giap",
-    "source": "OpenTripMap",
-    "sourceId": "N2495002567",
-    "sourceUrl": "https://opentripmap.com/en/card/N2495002567",
-    "kinds": "cemeteries,historic,burial_places,interesting_places",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Vũng Chùa - Đảo Yến",
     "latitude": 17.924768447875977,
     "longitude": 106.49498748779297,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Burial place of General Vo Nguyen Giap",
-    "intro": "Burial place of General Vo Nguyen Giap is mapped as a graveyard.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "07:00 - 17:00",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Vung Chua - Yen Island (General Vo Nguyen Giap's resting place)",
+    "intro": "Vung Chua - Yen Island (General Vo Nguyen Giap's resting place) (Vũng Chùa - Đảo Yến) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/2495002567"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Vung+Chua+Dao+Yen"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Vung+Chua+Dao+Yen",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 07:00 - 17:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Vũng Chùa - Đảo Yến",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Vung+Chua+Dao+Yen",
+      "priceText": "Miễn phí",
+      "openingHoursText": "07:00 - 17:00",
+      "latitude": 17.9342,
+      "longitude": 106.4885
+    },
+    "curatedOn": "2026-12-05",
+    "distanceNote": "About 60 km north of Dong Hoi. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N2495002567",
+      "sourceUrl": "https://opentripmap.com/en/card/N2495002567",
+      "kinds": "cemeteries,historic,burial_places,interesting_places",
+      "rate": 1,
+      "name": "Burial place of General Vo Nguyen Giap"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N2495002567",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "coordinateConflictKm": 1.25
   },
   {
     "id": "OTM_VN_44_N8250669293",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Hoanh Son Quan Citadel Ruins",
-    "source": "OpenTripMap",
-    "sourceId": "N8250669293",
-    "sourceUrl": "https://opentripmap.com/en/card/N8250669293",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Đèo Ngang & Hoành Sơn Quan",
     "latitude": 17.956344604492188,
     "longitude": 106.46968841552734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Hoanh Son Quan Citadel Ruins",
-    "intro": "OpenTripMap records Hoanh Son Quan Citadel Ruins as a point of interest. A specific description is not yet available.",
-    "introEvidence": "limited_metadata",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "24/7",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Ngang Pass & Hoanh Son Gate",
+    "intro": "Ngang Pass & Hoanh Son Gate (Đèo Ngang & Hoành Sơn Quan) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N8250669293"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang"
+    ],
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 24/24.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đèo Ngang & Hoành Sơn Quan",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 17.9485,
+      "longitude": 106.4252
+    },
+    "curatedOn": "2026-12-05",
+    "distanceNote": "About 65 km north of Dong Hoi. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N8250669293",
+      "sourceUrl": "https://opentripmap.com/en/card/N8250669293",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1,
+      "name": "Hoanh Son Quan Citadel Ruins"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N8250669293",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "coordinateConflictKm": 4.79
   },
   {
     "id": "OTM_VN_44_W875471252",
@@ -2491,25 +2881,76 @@
   {
     "id": "OTM_VN_44_N5063396623",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Toi - Dark Cave ticket 450 000d Apr.2018 Cave",
-    "source": "OpenTripMap",
-    "sourceId": "N5063396623",
-    "sourceUrl": "https://opentripmap.com/en/card/N5063396623",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Sông Chày - Hang Tối",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.57378387451172,
     "longitude": 106.25416564941406,
     "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Toi - Dark Cave ticket 450 000d Apr.2018 Cave",
-    "intro": "Toi - Dark Cave ticket 450 000d Apr.2018 Cave is mapped as a cave entrance.",
-    "introEvidence": "place_metadata",
+    "durationMin": 150,
+    "openingHours": "07:30 - 16:30",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Chay River - Dark Cave",
+    "intro": "Chay River - Dark Cave (Sông Chày - Hang Tối) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/5063396623"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
+    ],
+    "category": "sightseeing",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N5063396623",
+      "sourceUrl": "https://opentripmap.com/en/card/N5063396623",
+      "name": "Toi - Dark Cave ticket 450 000d Apr.2018 Cave",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N5063396623",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": null,
+      "child": 65000
+    },
+    "priceRangeVnd": {
+      "min": 150000,
+      "max": 450000,
+      "scope": "perPerson"
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+    "priceNotes": "Standard tour (tour phổ thông): 150,000 VND low season to 270,000 VND peak season for visitors 1.3 m and over; child (1.1-1.3 m) 65,000-110,000 VND. The exploration tour with zipline and mud bath is 254,000-450,000 VND. vietnamtourism.com gives a single 350,000 VND fee. Table: 270,000 - 450,000 VND, 07:30 - 16:30. Jungle Boss low-season standard tour from 150,000 VND. Range spans both.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac",
+    "durationEstimateNote": "Source gives 2-3 hours.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sông Chày - Hang Tối",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Song+Chay+Hang+Toi",
+      "priceText": "270.000 - 450.000 VND",
+      "openingHoursText": "07:30 - 16:30",
+      "latitude": 17.5482,
+      "longitude": 106.2358
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Song+Chay+Hang+Toi",
+    "coordinateConflictKm": 3.45,
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_N4318938089",
@@ -3967,26 +4408,70 @@
   {
     "id": "OTM_VN_44_Q20025373",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Hoang Phuc pagoda",
-    "source": "OpenTripMap",
-    "sourceId": "Q20025373",
-    "sourceUrl": "https://opentripmap.com/en/card/Q20025373",
-    "kinds": "religion,other_temples,interesting_places",
-    "rate": 3,
-    "latitude": 17.18000030517578,
-    "longitude": 106.73500061035156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Hoang Phuc pagoda",
-    "intro": "Wikidata identifies Hoang Phuc pagoda as a building in Vietnam, Vietnam.",
-    "introEvidence": "wikidata",
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Chùa Hoằng Phúc",
+    "latitude": 17.2245,
+    "longitude": 106.7985,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Hoang Phuc Pagoda",
+    "intro": "Hoang Phuc Pagoda (Chùa Hoằng Phúc) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.wikidata.org/wiki/Q20025373",
-      "https://en.wikipedia.org/wiki/Ho%E1%BA%B1ng_Ph%C3%BAc_Temple"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Chua+Hoang+Phuc+Quang+Binh"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Hoang+Phuc+Quang+Binh",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chùa Hoằng Phúc",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Hoang+Phuc+Quang+Binh",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 17.2245,
+      "longitude": 106.7985
+    },
+    "curatedOn": "2026-12-05",
+    "distanceNote": "About 40 km north of Dong Hoi. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "Q20025373",
+      "sourceUrl": "https://opentripmap.com/en/card/Q20025373",
+      "kinds": "religion,other_temples,interesting_places",
+      "rate": 3,
+      "name": "Hoang Phuc pagoda",
+      "coordinates": {
+        "latitude": 17.18000030517578,
+        "longitude": 106.73500061035156,
+        "kind": "WIKIDATA_POINT"
+      }
+    },
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Hoang+Phuc+Quang+Binh",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "coordinateSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_Q1760855",
@@ -4015,50 +4500,144 @@
   {
     "id": "OTM_VN_44_Q1320876",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Da Nhay Beach",
-    "source": "OpenTripMap",
-    "sourceId": "Q1320876",
-    "sourceUrl": "https://opentripmap.com/en/card/Q1320876",
-    "kinds": "beaches,interesting_places,natural,other_beaches",
-    "rate": 3,
-    "latitude": 17.466999053955078,
-    "longitude": 106.58300018310547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Bãi Đá Nhảy",
+    "latitude": 17.6845,
+    "longitude": 106.5282,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "24/7",
+    "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Da Nhay Beach",
-    "intro": "Wikidata identifies Da Nhay Beach as a beach on the shore of the East Sea, Vietnam.",
-    "introEvidence": "wikidata",
+    "intro": "Da Nhay Beach (Bãi Đá Nhảy) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.wikidata.org/wiki/Q1320876",
-      "https://en.wikipedia.org/wiki/%C4%90%C3%A1_Nh%E1%BA%A3y_Beach"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh"
+    ],
+    "category": "nature",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 24/24.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Bãi Đá Nhảy",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 17.6845,
+      "longitude": 106.5282
+    },
+    "curatedOn": "2026-12-05",
+    "distanceNote": "About 30 km north of Dong Hoi. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "Q1320876",
+      "sourceUrl": "https://opentripmap.com/en/card/Q1320876",
+      "kinds": "beaches,interesting_places,natural,other_beaches",
+      "rate": 3,
+      "name": "Da Nhay Beach",
+      "coordinates": {
+        "latitude": 17.466999053955078,
+        "longitude": 106.58300018310547,
+        "kind": "WIKIDATA_POINT"
+      }
+    },
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "coordinateSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_Q1960947",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Nhat Le Beach",
-    "source": "OpenTripMap",
-    "sourceId": "Q1960947",
-    "sourceUrl": "https://opentripmap.com/en/card/Q1960947",
-    "kinds": "beaches,interesting_places,natural,other_beaches",
-    "rate": 3,
-    "latitude": 17.466999053955078,
-    "longitude": 106.58300018310547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Biển Nhật Lệ",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh",
+    "latitude": 17.4845,
+    "longitude": 106.6258,
+    "priceVnd": 0,
+    "durationMin": 120,
+    "openingHours": "24/7",
+    "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Nhat Le Beach",
-    "intro": "Wikidata identifies Nhat Le Beach as a beach in Vietnam.",
-    "introEvidence": "wikidata",
+    "intro": "Nhat Le Beach (Biển Nhật Lệ) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.wikidata.org/wiki/Q1960947",
-      "https://en.wikipedia.org/wiki/Nh%E1%BA%ADt_L%E1%BB%87_Beach"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh"
+    ],
+    "category": "relaxation",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "Q1960947",
+      "sourceUrl": "https://opentripmap.com/en/card/Q1960947",
+      "name": "Nhat Le Beach",
+      "kinds": "beaches,interesting_places,natural,other_beaches",
+      "rate": 3,
+      "coordinates": {
+        "latitude": 17.466999053955078,
+        "longitude": 106.58300018310547,
+        "kind": "WIKIDATA_POINT"
+      }
+    },
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bien+Nhat+Le+Dong+Hoi",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": null,
+    "priceNotes": "No source states an entry fee or that entry is free; left unknown. Table: free, open 24/24.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Biển Nhật Lệ",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Bien+Nhat+Le+Dong+Hoi",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 17.4845,
+      "longitude": 106.6258
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bien+Nhat+Le+Dong+Hoi",
+    "coordinateSourceType": "user_provided_table",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": null
+    },
+    "priceSourceType": "user_provided_table",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_N5406331321",
@@ -4408,48 +4987,131 @@
   {
     "id": "OTM_VN_44_N8706712863",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Quang Binh Quan",
-    "source": "OpenTripMap",
-    "sourceId": "N8706712863",
-    "sourceUrl": "https://opentripmap.com/en/card/N8706712863",
-    "kinds": "fortifications,defensive_walls,historic,interesting_places",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Quảng Bình Quan",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://vinpearl.com/vi/ghe-tham-di-tich-lich-su-tram-nam-tuoi-quang-binh-quan",
     "latitude": 17.463336944580078,
     "longitude": 106.62405395507812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Quang Binh Quan",
-    "intro": "Quang Binh Quan is mapped as a historic city gate.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "24/7",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Quang Binh Gate",
+    "intro": "Quang Binh Gate (Quảng Bình Quan) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/8706712863"
-    ]
+      "https://vinpearl.com/vi/ghe-tham-di-tich-lich-su-tram-nam-tuoi-quang-binh-quan"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N8706712863",
+      "sourceUrl": "https://opentripmap.com/en/card/N8706712863",
+      "name": "Quang Binh Quan",
+      "kinds": "fortifications,defensive_walls,historic,interesting_places",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N8706712863",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": null,
+    "priceNotes": "No ticket price found; left unknown. Table: free, open 24/24.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Quảng Bình Quan",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Binh+Quan+Dong+Hoi",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 17.4658,
+      "longitude": 106.6225
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Quang+Binh+Quan+Dong+Hoi",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": null
+    },
+    "priceSourceType": "user_provided_table",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_N8716478190",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Me Suot Monument",
-    "source": "OpenTripMap",
-    "sourceId": "N8716478190",
-    "sourceUrl": "https://opentripmap.com/en/card/N8716478190",
-    "kinds": "cultural,urban_environment,interesting_places,sculptures",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Tượng đài Mẹ Suốt",
     "latitude": 17.4654598236084,
     "longitude": 106.62714385986328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
+    "priceVnd": 0,
+    "durationMin": 20,
+    "openingHours": "24/7",
+    "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Me Suot Monument",
-    "intro": "Me Suot Monument is mapped as a public artwork.",
-    "introEvidence": "place_metadata",
+    "intro": "Me Suot Monument (Tượng đài Mẹ Suốt) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/8716478190"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Tuong+Dai+Me+Suot+Dong+Hoi"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tuong+Dai+Me+Suot+Dong+Hoi",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 24/24.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Tượng đài Mẹ Suốt",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Tuong+Dai+Me+Suot+Dong+Hoi",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 17.4675,
+      "longitude": 106.6278
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N8716478190",
+      "sourceUrl": "https://opentripmap.com/en/card/N8716478190",
+      "kinds": "cultural,urban_environment,interesting_places,sculptures",
+      "rate": 1,
+      "name": "Me Suot Monument"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N8716478190",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_44_N6346469056",
@@ -4477,25 +5139,63 @@
   {
     "id": "OTM_VN_44_N4323130591",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Thanh co Dong Hoi",
-    "source": "OpenTripMap",
-    "sourceId": "N4323130591",
-    "sourceUrl": "https://opentripmap.com/en/card/N4323130591",
-    "kinds": "view_points,other,interesting_places",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Thành cổ Đồng Hới",
     "latitude": 17.464031219482422,
     "longitude": 106.62434387207031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Thanh co Dong Hoi",
-    "intro": "Thanh co Dong Hoi is mapped as a viewpoint.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "24/7",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Dong Hoi Citadel",
+    "intro": "Dong Hoi Citadel (Thành cổ Đồng Hới) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N4323130591"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Thanh+Co+Dong+Hoi"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thanh+Co+Dong+Hoi",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 24/24.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Thành cổ Đồng Hới",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Thanh+Co+Dong+Hoi",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 17.4665,
+      "longitude": 106.6202
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N4323130591",
+      "sourceUrl": "https://opentripmap.com/en/card/N4323130591",
+      "kinds": "view_points,other,interesting_places",
+      "rate": 1,
+      "name": "Thanh co Dong Hoi"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N4323130591",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_44_N9025014751",
@@ -4730,25 +5430,65 @@
   {
     "id": "OTM_VN_44_W975348817",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "tong hop tinh Quang Binh Museum",
-    "source": "OpenTripMap",
-    "sourceId": "W975348817",
-    "sourceUrl": "https://opentripmap.com/en/card/W975348817",
-    "kinds": "cultural,museums,interesting_places,other_museums",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Bảo tàng Tổng hợp Quảng Bình",
     "latitude": 17.468238830566406,
     "longitude": 106.62381744384766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "tong hop tinh Quang Binh Museum",
-    "intro": "tong hop tinh Quang Binh Museum is mapped as a museum.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30 & 13:30 - 17:00",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Quang Binh General Museum",
+    "intro": "Quang Binh General Museum (Bảo tàng Tổng hợp Quảng Bình) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/W975348817"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Tong+Hop+Quang+Binh"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Tong+Hop+Quang+Binh",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 07:30 - 11:30 & 13:30 - 17:00. Split opening hours; the planner reads this as unknown rather than as one daily window.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Bảo tàng Tổng hợp Quảng Bình",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Tong+Hop+Quang+Binh",
+      "priceText": "Miễn phí",
+      "openingHoursText": "07:30 - 11:30 & 13:30 - 17:00",
+      "latitude": 17.4688,
+      "longitude": 106.6195
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [
+      "openingHours"
+    ],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W975348817",
+      "sourceUrl": "https://opentripmap.com/en/card/W975348817",
+      "kinds": "cultural,museums,interesting_places,other_museums",
+      "rate": 1,
+      "name": "tong hop tinh Quang Binh Museum"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W975348817",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_44_N5349083323",
@@ -4891,25 +5631,70 @@
   {
     "id": "OTM_VN_44_W343077412",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Chung tich nha tho Tam Toa",
-    "source": "OpenTripMap",
-    "sourceId": "W343077412",
-    "sourceUrl": "https://opentripmap.com/en/card/W343077412",
-    "kinds": "religion,other_temples,interesting_places",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Chứng tích nhà thờ Tam Tòa",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://vinpearl.com/vi/kham-pha-ve-dep-doc-dao-cua-nha-tho-tam-toa-quang-binh",
     "latitude": 17.474977493286133,
     "longitude": 106.62336730957031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Chung tich nha tho Tam Toa",
-    "intro": "Chung tich nha tho Tam Toa is recorded as a church ruin associated with the Vietnam War.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "24/7",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Tam Toa Church Ruins",
+    "intro": "Tam Toa Church Ruins (Chứng tích nhà thờ Tam Tòa) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/way/343077412"
-    ]
+      "https://vinpearl.com/vi/kham-pha-ve-dep-doc-dao-cua-nha-tho-tam-toa-quang-binh"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W343077412",
+      "sourceUrl": "https://opentripmap.com/en/card/W343077412",
+      "name": "Chung tich nha tho Tam Toa",
+      "kinds": "religion,other_temples,interesting_places",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W343077412",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": null,
+    "priceNotes": "No ticket price found; left unknown. Table: free, open 24/24.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Di tích Nhà thờ Tam Tòa",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Tam+Toa+Dong+Hoi",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 17.4682,
+      "longitude": 106.6272
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Tam+Toa+Dong+Hoi",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": null
+    },
+    "priceSourceType": "user_provided_table",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_N5334861321",
@@ -5788,5 +6573,396 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1016631101"
     ]
+  },
+  {
+    "id": "ATTR_VN_44_QUANG_PHU_SAND_DUNES",
+    "destinationId": "VN_44",
+    "name": "Đồi cát Quang Phú",
+    "nameEn": "Quang Phu Sand Dunes",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "category": "nature",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí (Thuê ván trượt 30.000 VND); 24/24. Free entry; sandboard rental 30,000 VND.",
+    "openingHours": "24/7",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 90,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đồi cát Quang Phú",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
+      "priceText": "Miễn phí (Thuê ván trượt 30.000 VND)",
+      "openingHoursText": "24/24",
+      "latitude": 17.5215,
+      "longitude": 106.6052
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Quang Phu Sand Dunes (Đồi cát Quang Phú) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi"
+    ],
+    "missingFields": [],
+    "latitude": 17.5215,
+    "longitude": 106.6052,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_44_BAO_NINH_BEACH",
+    "destinationId": "VN_44",
+    "name": "Bãi biển Bảo Ninh",
+    "nameEn": "Bao Ninh Beach",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "category": "relaxation",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 24/24.",
+    "openingHours": "24/7",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 120,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Bãi biển Bảo Ninh",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 17.4652,
+      "longitude": 106.6425
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Bao Ninh Beach (Bãi biển Bảo Ninh) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi"
+    ],
+    "missingFields": [],
+    "latitude": 17.4652,
+    "longitude": 106.6425,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_44_DONG_HOI_MARKET",
+    "destinationId": "VN_44",
+    "name": "Chợ Đồng Hới",
+    "nameEn": "Dong Hoi Market",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 05:00 - 19:00.",
+    "openingHours": "05:00 - 19:00",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 60,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chợ Đồng Hới",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi",
+      "priceText": "Miễn phí",
+      "openingHoursText": "05:00 - 19:00",
+      "latitude": 17.4648,
+      "longitude": 106.6265
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Dong Hoi Market (Chợ Đồng Hới) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi"
+    ],
+    "missingFields": [],
+    "latitude": 17.4648,
+    "longitude": 106.6265,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_44_HAVA_VALLEY",
+    "destinationId": "VN_44",
+    "name": "Thung lũng Hava (Thung lũng Ngọc Bích)",
+    "nameEn": "Hava Valley",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "category": "nature",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
+    "priceVnd": null,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 150.000 - 250.000 VND; 07:30 - 16:30.",
+    "openingHours": "07:30 - 16:30",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 240,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Thung lũng Hava (Thung lũng Ngọc Bích)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
+      "priceText": "150.000 - 250.000 VND",
+      "openingHoursText": "07:30 - 16:30",
+      "latitude": 17.5525,
+      "longitude": 106.2392
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Hava Valley (Thung lũng Hava (Thung lũng Ngọc Bích)) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha"
+    ],
+    "priceRangeVnd": {
+      "min": 150000,
+      "max": 250000,
+      "scope": "perPerson"
+    },
+    "missingFields": [],
+    "latitude": 17.5525,
+    "longitude": 106.2392,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_44_OZO_PARK",
+    "destinationId": "VN_44",
+    "name": "Công viên Ozo (Ozo Park)",
+    "nameEn": "Ozo Park",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "category": "relaxation",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
+    "priceVnd": 200000,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 200.000 VND; 08:00 - 16:30.",
+    "openingHours": "08:00 - 16:30",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 180,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Công viên Ozo (Ozo Park)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
+      "priceText": "200.000 VND",
+      "openingHoursText": "08:00 - 16:30",
+      "latitude": 17.5285,
+      "longitude": 106.2612
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Ozo Park (Công viên Ozo (Ozo Park)) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha"
+    ],
+    "missingFields": [],
+    "latitude": 17.5285,
+    "longitude": 106.2612,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_44_BANG_HOT_SPRING",
+    "destinationId": "VN_44",
+    "name": "Suối khoáng nóng Bang",
+    "nameEn": "Bang Hot Spring",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "category": "relaxation",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
+    "priceVnd": null,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 150.000 - 300.000 VND; 07:00 - 21:00.",
+    "openingHours": "07:00 - 21:00",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 180,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Suối khoáng nóng Bang",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
+      "priceText": "150.000 - 300.000 VND",
+      "openingHoursText": "07:00 - 21:00",
+      "latitude": 17.1365,
+      "longitude": 106.6228
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Bang Hot Spring (Suối khoáng nóng Bang) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh"
+    ],
+    "priceRangeVnd": {
+      "min": 150000,
+      "max": 300000,
+      "scope": "perPerson"
+    },
+    "distanceNote": "In Le Thuy, about 60 km from Dong Hoi. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "latitude": 17.1365,
+    "longitude": 106.6228,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_44_GENERAL_VO_NGUYEN_GIAP_MEMORIAL_HOUSE",
+    "destinationId": "VN_44",
+    "name": "Nhà lưu niệm Đại tướng Võ Nguyên Giáp",
+    "nameEn": "General Vo Nguyen Giap Memorial House",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 07:00 - 17:00.",
+    "openingHours": "07:00 - 17:00",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 45,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nhà lưu niệm Đại tướng Võ Nguyên Giáp",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap",
+      "priceText": "Miễn phí",
+      "openingHoursText": "07:00 - 17:00",
+      "latitude": 17.2485,
+      "longitude": 106.7742
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "General Vo Nguyen Giap Memorial House (Nhà lưu niệm Đại tướng Võ Nguyên Giáp) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap"
+    ],
+    "distanceNote": "In Loc Thuy, Le Thuy, about 40 km south of Dong Hoi. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "latitude": 17.2485,
+    "longitude": 106.7742,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap",
+    "coordinateKind": "USER_PROVIDED_POINT"
   }
 ]

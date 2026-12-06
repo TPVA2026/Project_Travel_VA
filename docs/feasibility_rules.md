@@ -52,6 +52,31 @@ Mã chưa có câu riêng dùng câu mặc định trong
 `backend/app/algorithms/user_messages.py`. Đầu vào sai schema trả `UNVERIFIED`/`INVALID_INPUT`, chưa có
 `components`; tầng HTTP cần trả lỗi 422 khi gặp trường hợp này.
 
+## Điểm dừng lặp lại — M4-13
+
+- Cùng một địa điểm (cùng `type` và `placeId`) ở hai hoạt động **liền nhau**
+  trong một ngày (A → A) là vi phạm xác nhận: `INFEASIBLE`, code
+  `REPEATED_STOP`, `path` trỏ tới lần ghé thứ hai. `userMessage`: "X is visited
+  twice in a row on day N." / `fixSuggestion`: bỏ một lần ghé, gộp thành một
+  lần ghé dài hơn, hoặc thay bằng điểm khác.
+- Quay lại cùng địa điểm sau một điểm khác (A → B → A, kể cả khác ngày) không
+  đổi trạng thái. Kết quả có `warnings: [{code: "REPEATED_PLACE", type, placeId,
+  visits, activityIds, userMessage}]` ở cấp cao nhất của `evaluate_feasibility`.
+- Cùng `placeId` nhưng khác `type` (ví dụ tham quan rồi ăn tại cùng khu) không
+  bị tính là lặp.
+## Không plan nào khả thi — M4-10
+
+Khi **mọi** candidate đều `INFEASIBLE`, `constraint_conflict.py` trả khối
+`constraintConflict` (`status: NO_FEASIBLE_PLAN`) thay vì chọn plan bị ẩn làm
+plan chính. Chỉ có hai ràng buộc người dùng được hỏi để nới: `BUDGET` và
+`TRAVEL_LIMIT`. Mức đề xuất lấy từ chính kết quả đánh giá: ngân sách đề xuất là
+chi phí đã biết của plan, làm tròn lên 10.000 VND; giới hạn di chuyển đề xuất là
+số đo lớn nhất vượt giới hạn. Không bịa giá trị. Plan còn thiếu chi phí thì mức
+ngân sách chỉ là cận dưới (`atLeast: true`). Vi phạm khác (giờ mở cửa, lịch,
+điểm dừng lặp lại...) nằm trong `planIssues` và do M3 sửa plan, không hỏi
+người dùng nới. Plan `UNVERIFIED` không kích hoạt khối này vì vẫn được hiển thị.
+Hợp đồng API: `api_contract.md` mục 7.7.
+
 ## Chi phí — TPVA-23
 
 Tổng tiền là VND cả nhóm cho cả chuyến. Ngân sách theo người được nhân số người.

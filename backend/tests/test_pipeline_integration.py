@@ -358,6 +358,25 @@ def test_pipeline_hides_infeasible_candidate_and_picks_a_shown_primary(pipeline,
     assert result["plan"]["planId"] == "p1"
 
 
+def test_pipeline_explains_conflict_when_no_plan_is_feasible(pipeline, monkeypatch):
+    """M4-10: an over-budget only candidate yields constraintConflict, not a hidden 'main' plan."""
+    request, plan, _, _, _, _ = pipeline
+    request["budget"]["amount"] = 1
+    monkeypatch.setattr(planning, "generate_candidate",
+                        lambda _request, _dataset, *, previous_plans: deepcopy(plan))
+
+    response = client.post("/itineraries/pipeline", json={"request": request, "count": 1})
+
+    assert response.status_code == 200
+    result = response.json()
+    assert result["candidates"][0]["presentation"]["display"] == "HIDDEN"
+    assert result["primaryHidden"] is True
+    conflict = result["constraintConflict"]
+    assert conflict["status"] == "NO_FEASIBLE_PLAN"
+    assert conflict["conflicts"][0]["constraint"] == "BUDGET"
+    assert conflict["adjustOptions"][0]["changes"][0]["field"] == "budget.amount"
+
+
 def _copy(plan, plan_id, suffix):
     candidate = deepcopy(plan)
     candidate["planId"] = plan_id

@@ -215,7 +215,7 @@ export default function TripServices({ plan }) {
 
   return (
     <details
-      className="selected-disclosure trip-services selected-wide"
+      className={`selected-disclosure trip-services selected-wide${!hasAny ? ' is-empty' : ''}`}
       open={hasAny}
     >
       <summary className="selected-disclosure-summary">

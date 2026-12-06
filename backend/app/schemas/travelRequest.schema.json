@@ -40,6 +40,19 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 500
+    },
+    "tripId": {
+      "description": "Optional client-assigned trip identifier.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 100,
+      "pattern": "^[A-Za-z0-9_-]+$"
+    },
+    "tripName": {
+      "description": "Optional user-assigned name for the trip.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 120
     }
   },
   "$defs": {

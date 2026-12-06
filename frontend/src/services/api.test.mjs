@@ -20,6 +20,7 @@ import {
   createNameResolver,
   displayPlaceName,
   evaluateItinerary,
+  fetchBudgetSuggestion,
   fetchDestinations,
   fetchPlaceCatalog,
   formatCostRange,
@@ -362,6 +363,45 @@ test('fetchDestinations returns the backend-supported destination list', async (
   }
 
   assert.deepEqual(await fetchDestinations(), destinations)
+})
+
+test('fetchBudgetSuggestion sends query params and returns suggestion JSON or throws on error', async (t) => {
+  const originalFetch = globalThis.fetch
+  t.after(() => { globalThis.fetch = originalFetch })
+  const controller = new AbortController()
+  const mockSuggestion = {
+    basis: 'reference_band',
+    currency: 'VND',
+    durationDays: 3,
+    travelers: 4,
+    recommendedAmountVnd: 10000000,
+    tiers: [],
+  }
+  globalThis.fetch = async (url, options) => {
+    const parsed = new URL(url, 'http://localhost')
+    assert.equal(parsed.pathname, '/api/v1/requests/budget-suggestion')
+    assert.equal(parsed.searchParams.get('destination'), 'Huế')
+    assert.equal(parsed.searchParams.get('departure'), 'Hà Nội')
+    assert.equal(parsed.searchParams.get('durationDays'), '3')
+    assert.equal(parsed.searchParams.get('travelers'), '4')
+    assert.equal(options?.signal, controller.signal)
+    return Response.json(mockSuggestion)
+  }
+  const result = await fetchBudgetSuggestion({
+    destination: ' Huế ',
+    departure: ' Hà Nội ',
+    durationDays: 3,
+    travelers: 4,
+    signal: controller.signal,
+  })
+  assert.deepEqual(result, mockSuggestion)
+
+  globalThis.fetch = async () => Response.json({ detail: 'Invalid parameters.' }, { status: 400 })
+  await assert.rejects(() => fetchBudgetSuggestion({ durationDays: 2, travelers: 2 }), (error) => {
+    assert.equal(error.status, 400)
+    assert.equal(error.message, 'Invalid parameters.')
+    return true
+  })
 })
 
 
@@ -729,7 +769,7 @@ test('SelectedPlanPage shows projections and verification details for a plan', a
       /Removed from your trip/
     )
     const saveButton = dom.window.document.querySelector('.selected-summary-actions .btn-choose')
-    assert.match(saveButton?.textContent || '', /Save to your trip/)
+    assert.match(saveButton?.textContent || '', /Save to My Trips/)
     await act(async () => {
       saveButton?.click()
     })
@@ -808,6 +848,12 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
           const doc = dom.window.document
           assert.match(doc.body.textContent, /3 plans · Huế/)
           assert.match(doc.body.textContent, /Same destination, different plans/)
+          assert.deepEqual(
+            [...doc.querySelectorAll('.card-plan-name')].map((node) => node.textContent),
+            ['Relaxed Explorer', 'Balanced Highlights', 'Full Experience']
+          )
+          assert.match(doc.body.textContent, /View details/)
+          assert.match(doc.body.textContent, /Choose plan/)
           assert.match(
             doc.body.textContent,
             /Adds 2 stops no other plan includes: ATTR_H_04, ATTR_H_05\./
@@ -843,7 +889,18 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
           assert.equal(doc.querySelectorAll('.route-stop-list li').length, 9)
           assert.ok(doc.querySelectorAll('.compare-row--differs').length >= 1)
 
+          const highlightLinks = [...doc.querySelectorAll('.card-highlight-link')]
+          assert.ok(highlightLinks.length >= 3)
+          for (const link of highlightLinks) {
+            assert.equal(link.getAttribute('target'), '_blank')
+            assert.match(link.getAttribute('href') || '', /^https:\/\//)
+          }
           const { act } = await import('react')
+          await act(async () => {
+            highlightLinks[0].click()
+          })
+          assert.equal(doc.querySelectorAll('.plan-flip-card.is-flipped').length, 0)
+
           const flipCard = doc.querySelector('[data-testid="plan-card-1"]')
           await act(async () => {
             doc.querySelector('[data-testid="card-flip-1"]').click()
@@ -998,9 +1055,9 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
 
     // INFEASIBLE cannot be selected and is never called verified/recommended.
     const infeasibleCard = [...doc.querySelectorAll('.plan-card')].find((node) => node.textContent.includes('Not feasible'))
-    const selectButton = [...infeasibleCard.querySelectorAll('button')].find((node) => node.textContent.includes('Choose this plan'))
+    const selectButton = [...infeasibleCard.querySelectorAll('button')].find((node) => node.textContent.includes('Choose plan'))
     assert.equal(selectButton.disabled, true)
-    assert.equal(infeasibleCard.textContent.includes('Suggested'), false)
+    assert.equal(infeasibleCard.textContent.includes('Recommended'), false)
     assert.match(infeasibleCard.textContent, /Breaks trip constraints/)
   } finally {
     await cleanup()
@@ -1031,4 +1088,30 @@ test('getCandidateCost exposes the backend cost range', () => {
   const costRange = { min: 100, max: null, free: ['a1'], unknown: ['transport'] }
   const cost = getCandidateCost({ evaluation: { components: { cost: { known_total: 100, costRange } } } })
   assert.deepEqual(cost.range, costRange)
+})
+
+test('CandidateComparison renders Price unverified instead of 0 VND when known_total is 0 and cost is incomplete', async () => {
+  const result = evaluation('zero-known', 'UNVERIFIED')
+  result.components.cost = {
+    status: 'UNVERIFIED',
+    known_total: 0,
+    missing_costs: ['tickets', 'transport'],
+    total_cost: null,
+  }
+  const { dom, cleanup } = await renderCandidateComparison(
+    [
+      { planId: 'zero-known-1', status: 'UNVERIFIED', plan: candidatePlan('zero-known-1', 'ATTR_H_01'), evaluation: result },
+      { planId: 'zero-known-2', status: 'UNVERIFIED', plan: candidatePlan('zero-known-2', 'ATTR_H_02'), evaluation: result },
+    ],
+    { ranked: [], unscored: [], excluded: [] }
+  )
+  try {
+    const body = dom.window.document.body.textContent
+    assert.match(body, /Price unverified/)
+    assert.doesNotMatch(body, /0 VND/)
+    assert.match(body, /View details/)
+    assert.match(body, /Choose plan/)
+  } finally {
+    await cleanup()
+  }
 })

@@ -7,6 +7,7 @@ sign off and the schema is changed.
 import json
 from pathlib import Path
 
+import jsonschema
 import pytest
 from fastapi.testclient import TestClient
 
@@ -120,3 +121,24 @@ def test_proposed_cost_scope_rejects_entire_trip_as_scope():
 @pytest.mark.skip(reason="Destination confirmation step is an open product decision (api_contract.md 4.12)")
 def test_proposed_generate_requires_confirmed_destination():
     pass
+
+
+def test_json_schema_accepts_omitted_and_populated_trip_metadata():
+    schema_path = Path(__file__).resolve().parents[1] / "app" / "schemas" / "travelRequest.schema.json"
+    schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    validator = jsonschema.Draft202012Validator(schema)
+
+    base = json.loads((FIXTURES / "sampleRequest.json").read_text(encoding="utf-8"))
+    assert list(validator.iter_errors(base)) == []
+
+    populated = {**base, "tripId": "trip_Hue-01", "tripName": "Hue Trip"}
+    assert list(validator.iter_errors(populated)) == []
+
+    nulled = {**base, "tripId": None, "tripName": None}
+    assert list(validator.iter_errors(nulled)) == []
+
+    bad_id = {**base, "tripId": "bad id!"}
+    assert len(list(validator.iter_errors(bad_id))) > 0
+
+    long_name = {**base, "tripName": "x" * 121}
+    assert len(list(validator.iter_errors(long_name))) > 0

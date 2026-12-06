@@ -9,6 +9,7 @@ from pydantic import ValidationError
 
 from app.algorithms.feasibility import evaluate_feasibility
 from app.algorithms.cost_validator import trusted_supplemental_costs
+from app.algorithms.constraint_conflict import attach_constraint_conflict
 from app.algorithms.diversity import compare_plans, too_similar_to_any
 from app.algorithms.presentation import presentation, primary_candidate
 from app.algorithms.ranking import rank_candidates
@@ -429,7 +430,7 @@ def run_itinerary_pipeline(
         })
 
     primary = primary_candidate(candidates)
-    return {
+    return attach_constraint_conflict({
         "pipelineStatus": "PARTIAL" if warnings else "COMPLETE",
         "generator": "ai",
         "candidates": candidates,
@@ -440,7 +441,7 @@ def run_itinerary_pipeline(
         "status": primary["status"],
         "plan": primary["plan"],
         "evaluation": primary["evaluation"],
-    }
+    })
 
 
 def revise_and_evaluate(request: dict, plan: dict, revision: dict) -> dict:

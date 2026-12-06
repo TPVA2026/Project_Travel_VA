@@ -1,0 +1,425 @@
+/* ==========================================================================
+   Trips Shell, Navigation Badge, Safe New-Trip Modal & My Trips Cards (M2)
+   ========================================================================== */
+
+/* Navbar My Trips count badge */
+.nav-trip-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.header-nav-link.is-active .nav-trip-count {
+  background: var(--rv-terra);
+  color: #ffffff;
+}
+
+.nav-trip-count--mobile {
+  margin-left: auto;
+  margin-right: 4px;
+}
+
+/* Safe New Trip Confirmation Modal */
+.new-trip-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1450;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(14, 33, 52, 0.52);
+  backdrop-filter: blur(3px);
+  animation: new-trip-fade 0.16s ease both;
+}
+
+@keyframes new-trip-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.new-trip-dialog {
+  width: min(480px, 100%);
+  padding: 24px;
+  border: 1px solid var(--rv-line);
+  border-radius: 20px;
+  background: var(--rv-paper);
+  box-shadow: 0 24px 60px rgba(14, 33, 52, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: new-trip-in 0.2s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes new-trip-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.new-trip-dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.new-trip-dialog-eyebrow {
+  margin: 0 0 4px;
+  color: var(--rv-terra-dark);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.new-trip-dialog-head h2 {
+  margin: 0;
+  color: var(--rv-ink);
+  font-size: 1.24rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.new-trip-dialog-close {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 50%;
+  background: var(--rv-paper);
+  color: var(--rv-muted);
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.new-trip-dialog-close:hover {
+  background: var(--rv-sand);
+  color: var(--rv-ink);
+}
+
+.new-trip-dialog-copy {
+  margin: 0;
+  color: var(--rv-ink-soft);
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.new-trip-dialog-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.new-trip-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease;
+}
+
+.new-trip-btn:active {
+  transform: translateY(1px);
+}
+
+.new-trip-btn:focus-visible,
+.new-trip-dialog-close:focus-visible {
+  outline: 3px solid var(--rv-terra);
+  outline-offset: 2px;
+}
+
+.new-trip-btn--save {
+  border: 1px solid var(--rv-ink);
+  background: var(--rv-ink);
+  color: #ffffff;
+}
+
+.new-trip-btn--save:hover {
+  border-color: var(--rv-ink-deep);
+  background: var(--rv-ink-deep);
+}
+
+.new-trip-btn--discard {
+  border: 1px solid rgba(180, 35, 24, 0.35);
+  background: var(--rv-red-soft);
+  color: var(--rv-red);
+}
+
+.new-trip-btn--discard:hover {
+  border-color: var(--rv-red);
+  background: #fbdad7;
+}
+
+.new-trip-btn--cancel {
+  border: 1px solid var(--rv-line-strong);
+  background: var(--rv-paper);
+  color: var(--rv-ink-soft);
+}
+
+.new-trip-btn--cancel:hover {
+  background: var(--rv-sand);
+  color: var(--rv-ink);
+}
+
+/* My Trips Guest Optional Cloud Sync Banner */
+.my-trips-sync-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 16px;
+  background: var(--rv-sand);
+}
+
+.my-trips-sync-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 68ch;
+}
+
+.my-trips-sync-badge {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--rv-green-soft);
+  color: var(--rv-green);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.my-trips-sync-copy p {
+  margin: 0;
+  color: var(--rv-ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.my-trips-sync-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid var(--rv-ink);
+  border-radius: 999px;
+  background: var(--rv-paper);
+  color: var(--rv-ink);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.my-trips-sync-btn:hover {
+  background: var(--rv-ink);
+  color: #ffffff;
+}
+
+/* My Trips Card: Trip Metadata vs Itinerary Status */
+.my-trip-meta-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0;
+}
+
+.my-trip-meta-item {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+}
+
+.my-trip-meta-item dt {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.my-trip-meta-item dd {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  padding: 4px 10px;
+  border: 1px solid var(--rv-line);
+  border-radius: 999px;
+  background: var(--rv-sand);
+  color: var(--rv-ink-soft);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.my-trip-meta-item dd .icon {
+  color: var(--rv-muted);
+  flex-shrink: 0;
+}
+
+.my-trip-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.my-trip-status .icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.my-trip-status.is-chosen {
+  background: var(--rv-green-soft);
+  color: var(--rv-green);
+}
+
+.my-trip-status.is-draft {
+  background: var(--rv-amber-soft);
+  color: var(--rv-amber);
+}
+
+.my-trip-sync-tag {
+  margin-left: auto;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e6f0f5;
+  color: #1f5f7a;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.my-trip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--rv-line);
+}
+
+.my-trip-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 6px 12px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 10px;
+  background: var(--rv-paper);
+  color: var(--rv-ink);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.my-trip-action-btn:hover {
+  background: var(--rv-sand);
+  border-color: var(--rv-ink-soft);
+}
+
+.my-trip-action-btn--primary {
+  flex: 1 1 auto;
+  border-color: var(--rv-ink);
+  background: var(--rv-ink);
+  color: #ffffff;
+}
+
+.my-trip-action-btn--primary:hover {
+  border-color: var(--rv-terra);
+  background: var(--rv-terra);
+  color: #ffffff;
+}
+
+.my-trip-action-btn--danger {
+  margin-left: auto;
+  border-color: transparent;
+  background: transparent;
+  color: var(--rv-muted);
+}
+
+.my-trip-action-btn--danger:hover {
+  border-color: rgba(180, 35, 24, 0.25);
+  background: var(--rv-red-soft);
+  color: var(--rv-red);
+}
+
+.my-trip-action-btn:focus-visible {
+  outline: 2px solid var(--rv-terra);
+  outline-offset: 2px;
+}
+
+@media (max-width: 650px) {
+  .my-trips-sync-banner {
+    padding: 14px 16px;
+  }
+
+  .my-trips-sync-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .my-trip-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .my-trip-action-btn--danger {
+    margin-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .new-trip-backdrop,
+  .new-trip-dialog,
+  .new-trip-btn,
+  .my-trip-action-btn {
+    animation: none;
+    transition: none;
+  }
+}

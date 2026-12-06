@@ -147,6 +147,45 @@ def test_valid_request_round_trips_camel_case():
     assert "duration_days" not in dumped
 
 
+def test_trip_id_and_trip_name_are_optional_trimmed_and_validated():
+    raw = _load("sampleRequest.json")
+    omitted = validate_travel_request(raw)
+    assert omitted.trip_id is None
+    assert omitted.trip_name is None
+
+    raw["tripId"] = "  trip-hue_2026  "
+    raw["tripName"] = "  Hue Heritage Weekend  "
+    populated = validate_travel_request(raw)
+    assert populated.trip_id == "trip-hue_2026"
+    assert populated.trip_name == "Hue Heritage Weekend"
+    dumped = populated.model_dump(mode="json", by_alias=True)
+    assert dumped["tripId"] == "trip-hue_2026"
+    assert dumped["tripName"] == "Hue Heritage Weekend"
+    assert "trip_id" not in dumped
+    assert "trip_name" not in dumped
+
+    for blank in ("", "   ", "\n\t"):
+        raw["tripId"] = blank
+        raw["tripName"] = blank
+        cleared = validate_travel_request(raw)
+        assert cleared.trip_id is None
+        assert cleared.trip_name is None
+
+    for bad_id in ("trip hue", "trip@1", "x" * 101):
+        raw["tripId"] = bad_id
+        raw["tripName"] = "Valid Name"
+        with pytest.raises(ValidationError):
+            validate_travel_request(raw)
+
+    raw["tripId"] = "trip_ok"
+    raw["tripName"] = "x" * 121
+    with pytest.raises(ValidationError):
+        validate_travel_request(raw)
+
+    raw["tripName"] = "x" * 120
+    assert validate_travel_request(raw).trip_name == "x" * 120
+
+
 @pytest.mark.parametrize(
     "case",
     _load("invalidRequests.json"),

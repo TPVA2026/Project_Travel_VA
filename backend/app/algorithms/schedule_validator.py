@@ -210,6 +210,50 @@ def _transfer_text(places, previous, following, duration, estimated):
             f"Start {target} {minutes_text(duration - gap)} later.")
 
 
+def _check_repeated_stops(days, places, checks):
+    """M4-13: the same place twice in a row (A -> A) is a confirmed violation.
+
+    Two consecutive activities with the same (type, placeId) are not a real
+    itinerary: they should be one longer visit. A repeat that is not
+    consecutive (coming back after another stop) is only a REPEATED_PLACE
+    warning and does not change the status. Returns the list of warnings for
+    non-consecutive repeats.
+    """
+    for index, day in enumerate(days):
+        activities = day["activities"]
+        for position in range(1, len(activities)):
+            previous, current = activities[position - 1], activities[position]
+            if (previous["type"], previous["placeId"]) != (current["type"], current["placeId"]):
+                continue
+            name = place_label(places.get((current["type"], current["placeId"])), current["placeId"])
+            add_check(checks, "INFEASIBLE", "REPEATED_STOP", f"days.{index}.activities.{position}",
+                      f"{previous['activityId']} and {current['activityId']} are the same place in a row.",
+                      user_message=f"{name} is visited twice in a row on day {day['dayNumber']}.",
+                      fix_suggestion=f"Remove one visit to {name}, merge the two into one longer "
+                                     "visit, or replace it with another place.")
+
+    warnings, seen = [], {}
+    for index, day in enumerate(days):
+        for position, activity in enumerate(day["activities"]):
+            seen.setdefault((activity["type"], activity["placeId"]), []).append(
+                {"dayNumber": day["dayNumber"], "activityId": activity["activityId"],
+                 "position": position, "dayIndex": index})
+    for (kind, place_id), visits in seen.items():
+        # Skip visits already reported as REPEATED_STOP so they are not warned twice.
+        separate = [visit for number, visit in enumerate(visits)
+                    if number == 0 or not (visit["dayIndex"] == visits[number - 1]["dayIndex"]
+                                           and visit["position"] == visits[number - 1]["position"] + 1)]
+        if len(separate) > 1:
+            name = place_label(places.get((kind, place_id)), place_id)
+            warnings.append({
+                "code": "REPEATED_PLACE", "type": kind, "placeId": place_id,
+                "visits": len(separate),
+                "activityIds": [visit["activityId"] for visit in separate],
+                "userMessage": f"{name} appears {len(separate)} times in this plan.",
+            })
+    return warnings
+
+
 def validate_schedule(request: dict, plan: dict, dataset: dict | None = None) -> dict:
     """Kiểm tra lịch của CandidatePlan và trả status, checks, reasons.
 
@@ -247,4 +291,7 @@ def validate_schedule(request: dict, plan: dict, dataset: dict | None = None) ->
                       f"Thời gian giữa {previous['activityId']} và {following['activityId']}.",
                       estimated=bool(estimate and estimate["estimated"] and duration is not None),
                       user_message=user_message, fix_suggestion=fix)
-    return result_from_checks(checks)
+    warnings = _check_repeated_stops(plan["days"], places, checks)
+    result = result_from_checks(checks)
+    result["warnings"] = warnings
+    return result

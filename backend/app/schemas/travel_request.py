@@ -98,6 +98,12 @@ class TravelRequest(ApiModel):
     additional_requirements: Annotated[str, Field(min_length=1, max_length=500)] | None = Field(
         default=None, alias="additionalRequirements"
     )
+    trip_id: Annotated[str, Field(min_length=1, max_length=100, pattern=r"^[A-Za-z0-9_-]+$")] | None = Field(
+        default=None, alias="tripId"
+    )
+    trip_name: Annotated[str, Field(min_length=1, max_length=120)] | None = Field(
+        default=None, alias="tripName"
+    )
 
     @model_validator(mode="after")
     def duration_matches_dates(self) -> Self:

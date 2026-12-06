@@ -1,5 +1,6 @@
 from fastapi.testclient import TestClient
 
+from app.api.places import _source_metadata
 from app.main import app
 from app.services.data_service import load_dataset
 
@@ -38,4 +39,61 @@ def test_place_lookup_returns_an_openable_source_per_place():
     for place_id in ids:
         assert places[place_id]["sourceUrl"].startswith("https://")
         assert places[place_id]["source"]
+
+
+def test_source_metadata_keeps_curated_urls_and_prefers_wikipedia_over_opentripmap():
+    dataset = load_dataset()
+    all_places = [
+        place
+        for collection in ("attractions", "dining", "hotels")
+        for place in dataset.get(collection, [])
+    ]
+    by_id = {place["id"]: place for place in all_places}
+
+    for curated_id in ("ATTR_H_01", "ATTR_H_03"):
+        meta = _source_metadata(by_id[curated_id])
+        assert "vinpearl.com" in (meta["sourceUrl"] or "")
+        assert meta["source"] == "Vinpearl"
+
+    response = client.get("/api/v1/places", params=[("ids", "ATTR_H_01"), ("ids", "ATTR_H_03")])
+    assert response.status_code == 200
+    api_places = {p["id"]: p for p in response.json()["places"]}
+    assert "vinpearl.com" in api_places["ATTR_H_01"]["sourceUrl"]
+    assert "vinpearl.com" in api_places["ATTR_H_03"]["sourceUrl"]
+
+    for dest_id in ("VN_01", "VN_48"):
+        otm_with_wiki = next(
+            p
+            for p in all_places
+            if p.get("destinationId") == dest_id
+            and "opentripmap.com" in str(p.get("sourceUrl") or "")
+            and any("wikipedia.org" in str(src) for src in (p.get("introSources") or []))
+        )
+        meta = _source_metadata(otm_with_wiki)
+        assert "wikipedia.org" in (meta["sourceUrl"] or "")
+        assert meta["source"] == "Wikipedia"
+
+    synthetic_otm = {
+        "sourceUrl": "https://opentripmap.com/en/card/N123",
+        "introSources": [
+            "https://www.wikidata.org/wiki/Q123",
+            "https://en.wikipedia.org/wiki/Sample_Landmark",
+        ],
+    }
+    assert _source_metadata(synthetic_otm) == {
+        "source": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sample_Landmark",
+    }
+
+    fallback_non_osm = {
+        "introSources": [
+            "https://www.openstreetmap.org/node/12345",
+            "https://vietnam.travel/things-to-do/sample",
+        ],
+    }
+    assert _source_metadata(fallback_non_osm) == {
+        "source": "vietnam.travel",
+        "sourceUrl": "https://vietnam.travel/things-to-do/sample",
+    }
+
 

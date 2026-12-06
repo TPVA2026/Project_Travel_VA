@@ -67,6 +67,8 @@ def test_valid_request_is_normalized_before_ai(valid_request, generate_mock):
         "limits": None,
         "preferences": None,
         "additionalRequirements": None,
+        "tripId": None,
+        "tripName": None,
     })
     assert response.json() == {"status": "UNVERIFIED", "plan": generate_mock.return_value}
     # Dates are strings, field names use aliases, and all values serialize to JSON.

@@ -50,6 +50,13 @@ A field in **Limits** is optional to send. Once sent, it is a mandatory constrai
 | --- | --- |
 | `additionalRequirements` | Optional free-text string, at most 500 characters after trimming. Empty or whitespace-only values are omitted (null). This is a preference for search, not a mandatory constraint. Form-selected fields take precedence when this text conflicts with them. M3 should treat it as user preferences in the prompt and must not use it to override structured fields. |
 
+## Optional trip metadata
+
+| Field | Rule |
+| --- | --- |
+| `tripId` | Optional string (1–100 chars matching `^[A-Za-z0-9_-]+$`) or `null`. Blank strings normalize to `null`. |
+| `tripName` | Optional string (1–120 chars after trimming) or `null`. Blank strings normalize to `null`. |
+
 ## Examples
 
 - Valid dates and limits: `backend/tests/fixtures/sampleRequest.json`

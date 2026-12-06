@@ -100,6 +100,8 @@ def evaluate_feasibility(request: dict, plan: dict, dataset: dict | None = None,
     checks.extend(travel["checks"])
     result = result_from_checks(checks)
     result["planId"] = plan["planId"]
+    # M4-13: soft warnings (e.g. returning to a place) do not change the status.
+    result["warnings"] = schedule.get("warnings", [])
     result["components"] = {"cost": cost, "schedule": schedule, "travel": travel}
     return result
 

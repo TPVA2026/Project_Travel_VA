@@ -6,7 +6,7 @@ import { mkdtemp, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import React, { act } from "react";
-import { localTodayIso, addDaysIso, MAX_TRIP_DAYS } from "./travelRequest.js";
+import { localTodayIso, addDaysIso, MAX_TRIP_DAYS, computeFallbackBudgetSuggestion } from "./travelRequest.js";
 import { allProvincesSorted, POPULAR_PROVINCES } from "./provinces.js";
 
 const today = localTodayIso();
@@ -32,6 +32,18 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     fetch: async (url, options) => {
       fetchCalls.push({ url, payload: options?.body ? JSON.parse(options.body) : undefined });
       if (url === "/api/v1/requests/validate") return validateImpl(options);
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) {
+        const parsed = new URL(url, "http://localhost");
+        return {
+          ok: true,
+          json: async () => computeFallbackBudgetSuggestion({
+            destination: parsed.searchParams.get("destination") || "",
+            departure: parsed.searchParams.get("departure") || "",
+            durationDays: Number(parsed.searchParams.get("durationDays")) || 2,
+            travelers: Number(parsed.searchParams.get("travelers")) || 2,
+          }),
+        };
+      }
       throw new Error(`Unexpected fetch ${url}`);
     },
   };
@@ -90,6 +102,17 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     assert.equal(doc.activeElement, departure, "Input can still receive autofocus");
     assert.equal(listShown("departureLocation"), false, "Autofocus does not open the panel");
     assert.equal(departure.getAttribute("aria-expanded"), "false");
+    assert.equal(doc.querySelector('[aria-label="Clear departing from"]'), null, "Clear button hidden when empty");
+
+    // Clear button appears when non-empty and clears the field cleanly, and panel never flips above.
+    await fill("departureLocation", "Huế");
+    assert.equal(doc.getElementById("departureLocation-suggestions").classList.contains("request-city-panel--above"), false);
+    const clearDep = doc.querySelector('[aria-label="Clear departing from"]');
+    assert.ok(clearDep, "Clear button shown when non-empty");
+    assert.equal(clearDep.className, "request-combobox-clear");
+    await actOn(() => clearDep.click());
+    assert.equal(departure.value, "");
+    assert.equal(doc.querySelector('[aria-label="Clear departing from"]'), null);
 
     // A user click opens the browse panel: popular (5) then all 34, A–Z.
     await clickField("departureLocation");
@@ -216,8 +239,6 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     await click("Next");
     await click("2 travelers");
     await fill("budgetAmount", "9000000");
-    await click("Per person");
-    await click("Next");
     await click("Next");
     await click("Next");
     await click("Create itinerary");
@@ -240,8 +261,6 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     await click("Next");
     await click("2 travelers");
     await fill("budgetAmount", "9000000");
-    await click("Per person");
-    await click("Next");
     await click("Next");
     await click("Next");
     await click("Create itinerary");
