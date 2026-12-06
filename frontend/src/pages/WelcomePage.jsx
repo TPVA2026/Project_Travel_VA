@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Icon from '../components/common/Icon.jsx'
 import {
@@ -7,14 +7,43 @@ import {
   INTRO_STORAGE_KEY,
 } from '../components/intro/introAssets.js'
 import { getDestinationImage } from '../services/destinationImages.js'
+import { getLocalTrips, hasActiveDraftOrTrip } from '../services/planSelection.js'
 
 const previewImage = getDestinationImage('H')
 
+function readWelcomeCtaState() {
+  const hasActive = hasActiveDraftOrTrip()
+  let hasAiPlan = false
+  try {
+    hasAiPlan = Boolean(window.sessionStorage?.getItem('tpva-ai-plan'))
+  } catch {
+    hasAiPlan = false
+  }
+  const localTripsCount = getLocalTrips().length
+  return { hasActive, hasAiPlan, localTripsCount }
+}
+
 export default function WelcomePage() {
+  const [ctaState, setCtaState] = useState(readWelcomeCtaState)
+
   useEffect(() => {
     try {
       localStorage.setItem('tpva-welcome-seen', '1')
     } catch {}
+  }, [])
+
+  useEffect(() => {
+    const syncCta = () => setCtaState(readWelcomeCtaState())
+    window.addEventListener('tpva-local-trips-changed', syncCta)
+    window.addEventListener('tpva-trip-saved', syncCta)
+    window.addEventListener('tpva-plan-selected', syncCta)
+    window.addEventListener('storage', syncCta)
+    return () => {
+      window.removeEventListener('tpva-local-trips-changed', syncCta)
+      window.removeEventListener('tpva-trip-saved', syncCta)
+      window.removeEventListener('tpva-plan-selected', syncCta)
+      window.removeEventListener('storage', syncCta)
+    }
   }, [])
 
   useEffect(() => {
@@ -52,23 +81,30 @@ export default function WelcomePage() {
               Start planning
               <Icon name="arrowRight" size={17} />
             </Link>
-            <Link to="/results" className="welcome-link">
-              View your results
-              <Icon name="arrowRight" size={15} />
-            </Link>
+            {ctaState.hasActive ? (
+              <Link to={ctaState.hasAiPlan ? '/results' : '/'} className="welcome-link">
+                Continue current trip
+                <Icon name="arrowRight" size={15} />
+              </Link>
+            ) : ctaState.localTripsCount > 0 ? (
+              <Link to="/my-trips" className="welcome-link">
+                Open My Trips ({ctaState.localTripsCount})
+                <Icon name="arrowRight" size={15} />
+              </Link>
+            ) : null}
           </div>
           <ul className="welcome-facts">
             <li>
               <Icon name="check" size={14} />
-              No account needed
+              Interactive route map
             </li>
             <li>
               <Icon name="check" size={14} />
-              Saved in this browser
+              Verified cost checks
             </li>
             <li>
               <Icon name="check" size={14} />
-              Missing costs flagged
+              Optional Google sync
             </li>
           </ul>
           <div className="welcome-steps">

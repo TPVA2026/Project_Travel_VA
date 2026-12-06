@@ -1,0 +1,360 @@
+{
+  "_comment": "M4-11: Hue 3-day request with three candidates built only from places whose price, opening hours and legs are in the dataset. Transport/accommodation and dining evidence below are TEST evidence that stands in for the server quotes and verified menu prices the real dataset does not have yet (see docs/m4-11-feasible-ranking.md).",
+  "request": {
+    "travelPeriod": {
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-03"
+    },
+    "durationDays": 3,
+    "departureLocation": "Huế",
+    "travelers": {
+      "count": 2
+    },
+    "budget": {
+      "amount": 6000000,
+      "currency": "VND",
+      "scope": "group"
+    },
+    "preferences": {
+      "destination": "Huế",
+      "interests": [
+        {
+          "type": "culture",
+          "priority": 1
+        },
+        {
+          "type": "sightseeing",
+          "priority": 2
+        }
+      ]
+    }
+  },
+  "plans": [
+    {
+      "planId": "A",
+      "title": "A",
+      "destinationId": "H",
+      "missingData": [],
+      "assumptions": [],
+      "days": [
+        {
+          "dayNumber": 1,
+          "date": "2026-12-01",
+          "activities": [
+            {
+              "activityId": "Ad10",
+              "placeId": "ATTR_H_03",
+              "type": "sightseeing",
+              "startTime": "08:00",
+              "endTime": "11:00",
+              "estimatedCostVnd": 200000,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            },
+            {
+              "activityId": "Ad11",
+              "placeId": "ATTR_H_02",
+              "type": "sightseeing",
+              "startTime": "11:30",
+              "endTime": "13:00",
+              "estimatedCostVnd": 50000,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            }
+          ],
+          "travelLegs": [
+            {
+              "fromPlaceId": "ATTR_H_03",
+              "toPlaceId": "ATTR_H_02",
+              "durationMin": null,
+              "distanceKm": null
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "date": "2026-12-02",
+          "activities": [
+            {
+              "activityId": "Ad20",
+              "placeId": "ATTR_H_01",
+              "type": "sightseeing",
+              "startTime": "08:00",
+              "endTime": "10:00",
+              "estimatedCostVnd": 150000,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            }
+          ],
+          "travelLegs": []
+        },
+        {
+          "dayNumber": 3,
+          "date": "2026-12-03",
+          "activities": [
+            {
+              "activityId": "Ad30",
+              "placeId": "REST_H_02",
+              "type": "dining",
+              "startTime": "11:00",
+              "endTime": "12:00",
+              "estimatedCostVnd": 50000,
+              "costStatus": "KNOWN",
+              "reason": "Lunch"
+            },
+            {
+              "activityId": "Ad31",
+              "placeId": "REST_H_08",
+              "type": "dining",
+              "startTime": "18:00",
+              "endTime": "19:00",
+              "estimatedCostVnd": 67500,
+              "costStatus": "KNOWN",
+              "reason": "Lunch"
+            }
+          ],
+          "travelLegs": [
+            {
+              "fromPlaceId": "REST_H_02",
+              "toPlaceId": "REST_H_08",
+              "durationMin": null,
+              "distanceKm": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "planId": "B",
+      "title": "B",
+      "destinationId": "H",
+      "missingData": [],
+      "assumptions": [],
+      "days": [
+        {
+          "dayNumber": 1,
+          "date": "2026-12-01",
+          "activities": [
+            {
+              "activityId": "Bd10",
+              "placeId": "ATTR_H_09",
+              "type": "sightseeing",
+              "startTime": "08:00",
+              "endTime": "09:00",
+              "estimatedCostVnd": 0,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            },
+            {
+              "activityId": "Bd11",
+              "placeId": "ATTR_H_03",
+              "type": "sightseeing",
+              "startTime": "09:30",
+              "endTime": "12:30",
+              "estimatedCostVnd": 200000,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            }
+          ],
+          "travelLegs": [
+            {
+              "fromPlaceId": "ATTR_H_09",
+              "toPlaceId": "ATTR_H_03",
+              "durationMin": null,
+              "distanceKm": null
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "date": "2026-12-02",
+          "activities": [
+            {
+              "activityId": "Bd20",
+              "placeId": "REST_H_04",
+              "type": "dining",
+              "startTime": "07:30",
+              "endTime": "08:30",
+              "estimatedCostVnd": 17500,
+              "costStatus": "KNOWN",
+              "reason": "Lunch"
+            },
+            {
+              "activityId": "Bd21",
+              "placeId": "REST_H_02",
+              "type": "dining",
+              "startTime": "12:00",
+              "endTime": "13:00",
+              "estimatedCostVnd": 50000,
+              "costStatus": "KNOWN",
+              "reason": "Lunch"
+            }
+          ],
+          "travelLegs": [
+            {
+              "fromPlaceId": "REST_H_04",
+              "toPlaceId": "REST_H_02",
+              "durationMin": null,
+              "distanceKm": null
+            }
+          ]
+        },
+        {
+          "dayNumber": 3,
+          "date": "2026-12-03",
+          "activities": [
+            {
+              "activityId": "Bd30",
+              "placeId": "ATTR_H_02",
+              "type": "sightseeing",
+              "startTime": "08:00",
+              "endTime": "09:30",
+              "estimatedCostVnd": 50000,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            }
+          ],
+          "travelLegs": []
+        }
+      ]
+    },
+    {
+      "planId": "C",
+      "title": "C",
+      "destinationId": "H",
+      "missingData": [],
+      "assumptions": [],
+      "days": [
+        {
+          "dayNumber": 1,
+          "date": "2026-12-01",
+          "activities": [
+            {
+              "activityId": "Cd10",
+              "placeId": "ATTR_H_01",
+              "type": "sightseeing",
+              "startTime": "08:00",
+              "endTime": "10:00",
+              "estimatedCostVnd": 150000,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            },
+            {
+              "activityId": "Cd11",
+              "placeId": "ATTR_H_02",
+              "type": "sightseeing",
+              "startTime": "10:30",
+              "endTime": "12:00",
+              "estimatedCostVnd": 50000,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            },
+            {
+              "activityId": "Cd12",
+              "placeId": "ATTR_H_03",
+              "type": "sightseeing",
+              "startTime": "12:30",
+              "endTime": "15:30",
+              "estimatedCostVnd": 200000,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            }
+          ],
+          "travelLegs": [
+            {
+              "fromPlaceId": "ATTR_H_01",
+              "toPlaceId": "ATTR_H_02",
+              "durationMin": null,
+              "distanceKm": null
+            },
+            {
+              "fromPlaceId": "ATTR_H_02",
+              "toPlaceId": "ATTR_H_03",
+              "durationMin": null,
+              "distanceKm": null
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "date": "2026-12-02",
+          "activities": [
+            {
+              "activityId": "Cd20",
+              "placeId": "ATTR_H_09",
+              "type": "sightseeing",
+              "startTime": "08:00",
+              "endTime": "09:00",
+              "estimatedCostVnd": 0,
+              "costStatus": "KNOWN",
+              "reason": "Visit"
+            }
+          ],
+          "travelLegs": []
+        },
+        {
+          "dayNumber": 3,
+          "date": "2026-12-03",
+          "activities": [
+            {
+              "activityId": "Cd30",
+              "placeId": "REST_H_08",
+              "type": "dining",
+              "startTime": "11:00",
+              "endTime": "12:00",
+              "estimatedCostVnd": 67500,
+              "costStatus": "KNOWN",
+              "reason": "Lunch"
+            },
+            {
+              "activityId": "Cd31",
+              "placeId": "REST_H_04",
+              "type": "dining",
+              "startTime": "18:00",
+              "endTime": "19:00",
+              "estimatedCostVnd": 17500,
+              "costStatus": "KNOWN",
+              "reason": "Lunch"
+            }
+          ],
+          "travelLegs": [
+            {
+              "fromPlaceId": "REST_H_08",
+              "toPlaceId": "REST_H_04",
+              "durationMin": null,
+              "distanceKm": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "testEvidence": {
+    "supplementalCostsByPlan": {
+      "A": {
+        "transport": 800000,
+        "accommodation": 2400000
+      },
+      "B": {
+        "transport": 800000,
+        "accommodation": 2400000
+      },
+      "C": {
+        "transport": 800000,
+        "accommodation": 2400000
+      }
+    },
+    "verifiedDiningIds": [
+      "REST_H_02",
+      "REST_H_04",
+      "REST_H_08"
+    ]
+  },
+  "expected": {
+    "rankedOrder": [
+      "A",
+      "B",
+      "C"
+    ]
+  }
+}

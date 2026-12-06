@@ -3,6 +3,8 @@ import test from 'node:test'
 import {
   applyStopChange,
   getValidAlternatives,
+  isCuratedPlace,
+  isNoisyPlace,
   isPlaceOpenAt,
 } from './itineraryEdit.js'
 
@@ -82,6 +84,36 @@ test('valid alternatives keep the same type and destination, skip used and close
   const plan = makePlan()
   const ids = getValidAlternatives(plan, 1, 'A1', CATALOG).map((place) => place.id).sort()
   assert.deepEqual(ids, ['ATTR_H_04', 'ATTR_H_05'])
+})
+
+test('noisy OSM POIs are filtered out and curated/rich places sort ahead of OTM entries', () => {
+  const plan = makePlan()
+  const noisyAndMixedCatalog = [
+    ...CATALOG,
+    { id: 'OTM_H_1', name: 'Gate closed', type: 'sightseeing', destinationId: 'H' },
+    { id: 'OTM_H_2', name: 'Road ends?', type: 'sightseeing', destinationId: 'H' },
+    { id: 'OTM_H_3', name: 'Old Hotel!!', type: 'sightseeing', destinationId: 'H' },
+    { id: 'OTM_H_4', name: '10 May 1969 Battle for Hamburger Hill', type: 'sightseeing', destinationId: 'H' },
+    { id: 'OTM_H_5', name: 'A Clean Bridge Viewpoint', type: 'sightseeing', destinationId: 'H' },
+    { id: 'OTM_H_6', name: 'B Rich OTM Pagoda', type: 'sightseeing', destinationId: 'H', openingHours: '06:00 - 18:00', images: [{ url: '/x.jpg' }] },
+  ]
+  const alts = getValidAlternatives(plan, 1, 'A1', noisyAndMixedCatalog)
+  const ids = alts.map((p) => p.id)
+
+  assert.equal(isNoisyPlace({ name: 'Gate closed' }), true)
+  assert.equal(isNoisyPlace({ name: 'An Dinh Palace' }), false)
+  assert.equal(isCuratedPlace({ id: 'ATTR_H_04' }), true)
+  assert.equal(isCuratedPlace({ id: 'OTM_H_5' }), false)
+
+  assert.equal(ids.includes('OTM_H_1'), false)
+  assert.equal(ids.includes('OTM_H_2'), false)
+  assert.equal(ids.includes('OTM_H_3'), false)
+  assert.equal(ids.includes('OTM_H_4'), false)
+
+  // Curated ATTR_H_* entries appear before OTM_* entries, and richer OTM_H_6 beats bare OTM_H_5.
+  assert.ok(ids.indexOf('ATTR_H_04') < ids.indexOf('OTM_H_6'))
+  assert.ok(ids.indexOf('ATTR_H_05') < ids.indexOf('OTM_H_6'))
+  assert.ok(ids.indexOf('OTM_H_6') < ids.indexOf('OTM_H_5'))
 })
 
 test('a stop with no open alternative returns an empty list', () => {

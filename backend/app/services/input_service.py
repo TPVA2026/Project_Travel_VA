@@ -38,7 +38,14 @@ def normalize_travel_request(payload: dict) -> dict:
     if isinstance(data.get("departureLocation"), str):
         data["departureLocation"] = data["departureLocation"].strip()
 
-    for key in ("additionalRequirements", "additional_requirements"):
+    for key in (
+        "additionalRequirements",
+        "additional_requirements",
+        "tripId",
+        "trip_id",
+        "tripName",
+        "trip_name",
+    ):
         if key not in data:
             continue
         value = data[key]

@@ -15,6 +15,7 @@ import {
   indexPlaces,
   createNameResolver,
 } from '../services/api.js'
+import * as planSelection from '../services/planSelection.js'
 import {
   formatMissingCostList,
   getPlanEstimate,
@@ -22,6 +23,7 @@ import {
 } from '../services/tripEstimate.js'
 import { applyStopChange, getValidAlternatives } from '../services/itineraryEdit.js'
 import ItineraryTimeline from '../components/itinerary/ItineraryTimeline.jsx'
+import ItineraryMap from '../components/itinerary/ItineraryMap.jsx'
 import PlacesQuickView from '../components/itinerary/PlacesQuickView.jsx'
 import StopAlternativesDialog from '../components/itinerary/StopAlternativesDialog.jsx'
 import EstimatedTripTotal from '../components/itinerary/EstimatedTripTotal.jsx'
@@ -43,6 +45,12 @@ const STATUS_LABEL = {
   FEASIBLE: 'Feasible',
   INFEASIBLE: 'Not feasible',
   UNVERIFIED: 'Unverified',
+}
+
+const STATUS_EXPLANATION = {
+  FEASIBLE: 'All checked schedule, route, and budget constraints pass.',
+  INFEASIBLE: 'Breaks one or more trip constraints.',
+  UNVERIFIED: 'Needs review — some prices or travel times are unverified.',
 }
 
 function orderScheduleDays(days) {
@@ -74,18 +82,29 @@ export default function SelectedPlanPage() {
   const [banner, setBanner] = useState(null)
 
   const [activeScheduleDay, setActiveScheduleDay] = useState('all')
+  const [hoveredStopKey, setHoveredStopKey] = useState(null)
+  const [pinnedStopKey, setPinnedStopKey] = useState(null)
   const [celebrate, setCelebrate] = useState(false)
   const [placesById, setPlacesById] = useState(() => new Map())
   const [placeCatalogError, setPlaceCatalogError] = useState(null)
   const [checkedChecklist, setCheckedChecklist] = useState({})
   const checklistRef = useRef(null)
+  const scheduleColRef = useRef(null)
+  const mapColRef = useRef(null)
+  const mountedRef = useRef(true)
 
   const [editTarget, setEditTarget] = useState(null)
   const [editStatus, setEditStatus] = useState('idle')
   const [editError, setEditError] = useState('')
   const [editToast, setEditToast] = useState(null)
   const editTimerRef = useRef(null)
-  const redirectTimerRef = useRef(null)
+
+  useEffect(() => {
+    mountedRef.current = true
+    return () => {
+      mountedRef.current = false
+    }
+  }, [])
 
   const estimate = useMemo(() => getPlanEstimate(plan), [plan])
   const checklistItems = useMemo(() => getTripChecklistItems(plan), [plan])
@@ -104,12 +123,16 @@ export default function SelectedPlanPage() {
     setPlaceCatalogError(null)
     const ids = collectPlaceIds(plan)
     if (!ids.length) return undefined
-    fetchPlaceCatalog({ ids, destination: plan.destinationId }).then((places) => {
-      if (!cancelled) setPlacesById(indexPlaces(places))
-    }).catch(() => {
-      if (!cancelled) setPlaceCatalogError('Could not load place names. Reload the page to try again.')
-    })
-    return () => { cancelled = true }
+    fetchPlaceCatalog({ ids, destination: plan.destinationId })
+      .then((places) => {
+        if (!cancelled) setPlacesById(indexPlaces(places))
+      })
+      .catch(() => {
+        if (!cancelled) setPlaceCatalogError('Could not load place names. Reload the page to try again.')
+      })
+    return () => {
+      cancelled = true
+    }
   }, [plan])
 
   useEffect(() => {
@@ -143,23 +166,42 @@ export default function SelectedPlanPage() {
     setLoading(true)
     setError(null)
     try {
-      if (savedTripId && !user) {
-        navigate('/signin', { state: { from: `/selected?trip=${encodeURIComponent(savedTripId)}` } })
-        setPlan(null)
-        return
+      let response
+      if (savedTripId) {
+        const localTrip = planSelection.getLocalTrips?.().find(
+          (trip) => String(trip.id) === String(savedTripId)
+        )
+        if (localTrip?.selectedPlan) {
+          response = { data: { ...localTrip.selectedPlan, savedTripId: localTrip.savedTripId } }
+        } else if (!user) {
+          navigate('/signin', { state: { from: `/selected?trip=${encodeURIComponent(savedTripId)}` } })
+          setPlan(null)
+          return
+        } else {
+          response = await fetchSavedTrip(savedTripId).then((trip) => ({
+            data: { ...trip.itinerary, savedTripId: trip.id },
+          }))
+        }
+      } else {
+        response = await fetchPlanById(activePlanId)
       }
-      const response = savedTripId
-        ? await fetchSavedTrip(savedTripId).then((trip) => ({ data: { ...trip.itinerary, savedTripId: trip.id } }))
-        : await fetchPlanById(activePlanId)
+      if (!mountedRef.current) return
       setPlan(response.data)
       setActiveScheduleDay('all')
+      setHoveredStopKey(null)
+      setPinnedStopKey(null)
       const currentSelected = getSelectedPlanId()
-      setIsChosen(Boolean(savedTripId) || currentSelected === response.data.id || currentSelected === response.data.planId)
+      setIsChosen(
+        Boolean(savedTripId) ||
+          currentSelected === response.data.id ||
+          currentSelected === response.data.planId
+      )
     } catch (err) {
+      if (!mountedRef.current) return
       setError(err?.message || `Failed to load itinerary details for ID "${activePlanId}".`)
       setPlan(null)
     } finally {
-      setLoading(false)
+      if (mountedRef.current) setLoading(false)
     }
   }, [activePlanId, navigate, savedTripId, user])
 
@@ -182,32 +224,26 @@ export default function SelectedPlanPage() {
   useEffect(
     () => () => {
       if (editTimerRef.current) window.clearTimeout(editTimerRef.current)
-      if (redirectTimerRef.current) window.clearTimeout(redirectTimerRef.current)
     },
     []
   )
 
-  const scheduleRedirect = useCallback((to, options) => {
-    if (redirectTimerRef.current) window.clearTimeout(redirectTimerRef.current)
-    redirectTimerRef.current = window.setTimeout(() => {
-      redirectTimerRef.current = null
-      navigate(to, options)
-    }, 2000)
-  }, [navigate])
-
   const handleToggleChoose = async () => {
     if (!plan) return
     setActionMessage('')
-    if (!user) {
-      const returnId = plan.planId || plan.id || activePlanId
-      const returnTo = returnId ? `/selected?id=${encodeURIComponent(returnId)}` : '/selected'
-      setBanner({ kind: 'auth' })
-      scheduleRedirect('/signin', { state: { from: returnTo } })
-      return
-    }
     try {
-      const selection = await selectPlan(plan)
-      setPlan((current) => ({ ...current, savedTripId: selection.trip.id }))
+      if (user) {
+        const selection = await selectPlan(plan)
+        const savedPlan = { ...plan, savedTripId: selection.trip.id }
+        setPlan(savedPlan)
+        planSelection.saveCurrentTripSnapshot?.({
+          selectedPlan: savedPlan,
+          savedTripId: selection.trip.id,
+        })
+      } else {
+        setSelectedPlan(plan)
+        planSelection.saveCurrentTripSnapshot?.({ selectedPlan: plan })
+      }
       setIsChosen(true)
       setCelebrate(true)
       setBanner({ kind: 'saved' })
@@ -231,10 +267,11 @@ export default function SelectedPlanPage() {
   const handleCopySummary = async () => {
     if (!plan) return
     const statusLabel = STATUS_LABEL[plan.status] || plan.status
-    const destinationLabel = getDestinationLabel(plan.destinationId, plan.destination, plan.title) ||
+    const destinationLabel =
+      getDestinationLabel(plan.destinationId, plan.destination, plan.title) ||
       plan.destination ||
       ''
-    const amount = (value, empty = 'Not included') => value == null ? empty : fmtMoney(value)
+    const amount = (value, empty = 'Not included') => (value == null ? empty : fmtMoney(value))
     const missing = formatMissingCostList(estimate.missingCombined, resolveName)
     const doneCount = checklistItems.filter((item) => checkedChecklist[item.key]).length
     const summaryText = [
@@ -265,7 +302,9 @@ export default function SelectedPlanPage() {
       ),
       '',
       'Your checkmarks track personal preparation only. They do not verify prices, schedules, or travel routes.',
-    ].filter((line) => line !== null).join('\n')
+    ]
+      .filter((line) => line !== null)
+      .join('\n')
 
     try {
       await navigator.clipboard.writeText(summaryText)
@@ -276,13 +315,6 @@ export default function SelectedPlanPage() {
       setCopyFeedback(false)
       setCopyError('Could not copy the summary. Check clipboard permissions and try again.')
     }
-  }
-
-  const handleViewChecklist = () => {
-    const node = checklistRef.current
-    if (!node) return
-    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
-    node.scrollIntoView?.({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
   }
 
   const handleToggleChecklist = (itemKey) => {
@@ -318,11 +350,15 @@ export default function SelectedPlanPage() {
     try {
       const catalog = await fetchDestinationPlaceCatalog(plan.destinationId)
       const alternatives = getValidAlternatives(plan, dayNumber, activity.activityId, catalog)
-      setEditTarget((current) => current === target ? { ...target, alternatives, loading: false } : current)
+      setEditTarget((current) =>
+        current === target ? { ...target, alternatives, loading: false } : current
+      )
     } catch {
-      setEditTarget((current) => current === target
-        ? { ...target, loading: false, loadError: 'Could not load places for this destination.' }
-        : current)
+      setEditTarget((current) =>
+        current === target
+          ? { ...target, loading: false, loadError: 'Could not load places for this destination.' }
+          : current
+      )
     }
   }
 
@@ -357,11 +393,19 @@ export default function SelectedPlanPage() {
       })
       if (isChosen) {
         if (user) {
-          selectPlan(updatedPlan).catch((err) => {
-            setActionMessage(err?.message || 'The edit was applied but could not be saved.')
-          })
+          selectPlan(updatedPlan)
+            .then((sel) => {
+              planSelection.saveCurrentTripSnapshot?.({
+                selectedPlan: { ...updatedPlan, savedTripId: sel.trip.id },
+                savedTripId: sel.trip.id,
+              })
+            })
+            .catch((err) => {
+              setActionMessage(err?.message || 'The edit was applied but could not be saved.')
+            })
         } else {
           setSelectedPlan(updatedPlan)
+          planSelection.saveCurrentTripSnapshot?.({ selectedPlan: updatedPlan })
         }
       }
       setEditTarget(null)
@@ -370,6 +414,61 @@ export default function SelectedPlanPage() {
       setEditToast({ kind: 'updated', name: alternative.name })
     }, 450)
   }
+
+  const scheduleDays = useMemo(() => orderScheduleDays(plan?.days), [plan?.days])
+  const scheduleDayNumbers = useMemo(
+    () => scheduleDays.map((_, index) => index + 1),
+    [scheduleDays]
+  )
+  const selectedScheduleDay = scheduleDayNumbers.includes(activeScheduleDay)
+    ? activeScheduleDay
+    : 'all'
+
+  const diningEstimateByKey = useMemo(() => {
+    const map = new Map()
+    const items = Array.isArray(estimate?.diningItems) ? estimate.diningItems : []
+    for (const item of items) {
+      if (item?.activityId != null) {
+        map.set(String(item.activityId), item)
+      }
+    }
+    return map
+  }, [estimate?.diningItems])
+
+  const activeStopKey = hoveredStopKey || pinnedStopKey
+
+  const handleSelectDay = (dayValue) => {
+    setActiveScheduleDay(dayValue)
+    setHoveredStopKey(null)
+    setPinnedStopKey(null)
+  }
+
+  const handleSelectMapStop = useCallback(
+    (stopKey, dayNumber) => {
+      setPinnedStopKey(stopKey)
+      setHoveredStopKey(null)
+      if (selectedScheduleDay !== 'all' && selectedScheduleDay !== dayNumber) {
+        setActiveScheduleDay(dayNumber)
+      }
+      window.requestAnimationFrame(() => {
+        const cardEl = document.getElementById(`stop-card-${stopKey}`)
+        if (cardEl) {
+          const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
+          cardEl.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' })
+        }
+      })
+    },
+    [selectedScheduleDay]
+  )
+
+  const handleFocusMapStop = useCallback((stopKey) => {
+    setPinnedStopKey(stopKey)
+    setHoveredStopKey(null)
+    if (window.innerWidth <= 980 && mapColRef.current) {
+      const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
+      mapColRef.current.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' })
+    }
+  }, [])
 
   if (!activePlanId && !loading) {
     let hasCachedResults = false
@@ -389,7 +488,7 @@ export default function SelectedPlanPage() {
           <h1>Your next trip starts here</h1>
           <p className="muted">
             {hasCachedResults
-              ? 'Choose an itinerary from your results to see its day-by-day schedule, review the estimated costs, and make it your own.'
+              ? 'Choose an itinerary from your results to see its day-by-day schedule, interactive map, and estimated costs.'
               : 'Plan your dates, budget, and travel style to generate itineraries you can review, edit, and save.'}
           </p>
           <div className="empty-actions">
@@ -416,6 +515,11 @@ export default function SelectedPlanPage() {
   }
 
   const statusLabel = plan ? STATUS_LABEL[plan.status] || plan.status : null
+  const statusExplanation = plan
+    ? plan.status === 'INFEASIBLE'
+      ? plan.failReason || STATUS_EXPLANATION.INFEASIBLE
+      : STATUS_EXPLANATION[plan.status] || ''
+    : ''
   const destinationLabel = plan
     ? getDestinationLabel(plan.destinationId, plan.destination, plan.title) ||
       plan.destination ||
@@ -429,18 +533,16 @@ export default function SelectedPlanPage() {
   const dayCount = plan?.days?.length || 0
   const activityCount =
     plan?.days?.reduce((count, day) => count + (day.activities?.length || 0), 0) || 0
-  const scheduleDays = orderScheduleDays(plan?.days)
-  const scheduleDayNumbers = scheduleDays.map((_, index) => index + 1)
-  const selectedScheduleDay = scheduleDayNumbers.includes(activeScheduleDay)
-    ? activeScheduleDay
-    : 'all'
   const segmentCount = scheduleDays.length + 1
-  const segmentIndex = selectedScheduleDay === 'all'
-    ? 0
-    : scheduleDayNumbers.indexOf(selectedScheduleDay) + 1
+  const segmentIndex =
+    selectedScheduleDay === 'all' ? 0 : scheduleDayNumbers.indexOf(selectedScheduleDay) + 1
   const resolveName = plan ? createNameResolver(plan, placesById) : null
   const activitySources = plan ? collectActivitySources(plan) : new Map()
-  const checklistDone = checklistItems.filter((item) => checkedChecklist[item.key]).length
+
+  const visibleScheduleDays =
+    selectedScheduleDay === 'all'
+      ? scheduleDays
+      : scheduleDays.filter((_, index) => scheduleDayNumbers[index] === selectedScheduleDay)
 
   return (
     <div className={`selected-page-container${isChosen ? ' is-chosen' : ''}`}>
@@ -448,80 +550,9 @@ export default function SelectedPlanPage() {
       <nav className="page-back no-print" aria-label="Breadcrumb">
         <Link to="/results" className="back-link">
           <Icon name="arrowLeft" size={16} />
-          Back to all plans
+          Back to compare plans
         </Link>
       </nav>
-
-      <header className="selected-page-intro">
-        <div className="results-intro-copy">
-          <p className="page-eyebrow">Step 3 of 3 · Review</p>
-          <h1>Your trip to {destinationLabel || 'your destination'}</h1>
-          <p className="selected-lead muted">
-            {plan?.title || 'Loading your itinerary details…'}
-          </p>
-          {plan && (
-            <div className="intro-badges">
-              <span className={`badge badge-${plan.status}`}>{statusLabel}</span>
-              <span className="muted small">
-                <Icon name="calendar" size={15} />
-                {dayCount} {dayCount === 1 ? 'day' : 'days'}
-              </span>
-              <span className="muted small">
-                <Icon name="landmark" size={15} />
-                {activityCount} activities
-              </span>
-            </div>
-          )}
-        </div>
-
-        {plan && (
-          <div className="intro-actions selected-actions no-print">
-            <button
-              type="button"
-              className="action-chip"
-              onClick={() => window.print()}
-              title="Print or save as PDF"
-            >
-              <span className="action-chip-icon" aria-hidden="true">
-                <Icon name="printer" size={15} />
-              </span>
-              <span className="action-chip-text">
-                <strong>Print</strong>
-                <small>Save the plan as PDF</small>
-              </span>
-            </button>
-            <button
-              type="button"
-              className="action-chip"
-              onClick={handleCopySummary}
-              title="Copy a text summary to your clipboard"
-            >
-              <span className="action-chip-icon" aria-hidden="true">
-                <Icon name={copyFeedback ? 'check' : 'copy'} size={15} />
-              </span>
-              <span className="action-chip-text">
-                <strong>{copyFeedback ? 'Copied' : 'Copy summary'}</strong>
-                <small>{copyFeedback ? 'On your clipboard' : 'Share the plan as text'}</small>
-              </span>
-            </button>
-          </div>
-        )}
-
-        {(copyError || copyFeedback) && (
-          <span
-            className={`copy-feedback ${copyError ? 'copy-feedback--error' : ''}`}
-            role="status"
-            aria-live="polite"
-          >
-            {copyError || 'Summary copied with the estimate and checklist status.'}
-          </span>
-        )}
-        {actionMessage && (
-          <span className="action-feedback" role="status" aria-live="polite">
-            {actionMessage}
-          </span>
-        )}
-      </header>
 
       <TripProgress currentStep={3} sticky={false} />
 
@@ -546,7 +577,7 @@ export default function SelectedPlanPage() {
           {banner && (
             <div className="trip-toast">
               <div
-                className={`chosen-header-banner${banner.kind === 'removed' ? ' is-removed' : ''}${banner.kind === 'auth' ? ' is-auth' : ''}`}
+                className={`chosen-header-banner${banner.kind === 'removed' ? ' is-removed' : ''}`}
                 role="status"
               >
                 <div className="chosen-header-content">
@@ -557,232 +588,294 @@ export default function SelectedPlanPage() {
                     <strong className="chosen-header-title">
                       {banner.kind === 'removed'
                         ? 'Removed from your trip'
-                        : banner.kind === 'auth'
-                          ? 'Sign in to save this trip'
-                          : 'Saved to your trip'}
+                        : 'Saved to My Trips'}
                     </strong>
                     <p className="chosen-header-sub">
                       {banner.kind === 'removed'
-                        ? 'You can add this plan again from the trip card.'
-                        : banner.kind === 'auth'
-                          ? 'Taking you to sign in…'
-                          : 'Saved to My Trips. Compare other plans whenever you like.'}
+                        ? 'You can save this plan again anytime from the header bar.'
+                        : user
+                          ? 'Saved to your account and this browser. Compare other plans whenever you like.'
+                          : 'Saved in this browser under My Trips. Compare other plans whenever you like.'}
                     </p>
                   </div>
                 </div>
-                {banner.kind !== 'auth' && (
-                  <div className="chosen-header-actions">
-                    <Link to="/results" className="btn btn-outline chosen-compare-link">
-                      <Icon name="swap" size={16} />
-                      Compare plans
-                    </Link>
-                  </div>
-                )}
+                <div className="chosen-header-actions">
+                  <Link to="/my-trips" className="btn btn-outline chosen-compare-link">
+                    <Icon name="bookmark" size={16} />
+                    My Trips
+                  </Link>
+                </div>
               </div>
             </div>
           )}
 
-          <EstimatedTripTotal estimate={estimate} dayCount={dayCount} resolveName={resolveName} />
-
-          <section
-            className="selected-itinerary selected-wide"
-            aria-label="Trip overview and daily schedule"
-          >
-            <div className="selected">
-              <aside className="selected-left" aria-label="Trip overview">
-                <div className="img-wrap selected-img-wrap">
-                  {planImage && (
-                    <img
-                      src={planImage}
-                      alt={`${destinationLabel} landscape`}
-                      decoding="async"
-                      onError={(e) => {
-                        e.currentTarget.style.display = 'none'
-                      }}
-                    />
-                  )}
-                  {isChosen && (
-                    <div className="card-selected-ribbon">
-                      <Icon name="check" size={14} />
-                      Chosen
-                    </div>
-                  )}
-                </div>
-
-                <div className="selected-summary-body">
-                  <div className="selected-summary-head">
-                    <span className={`badge badge-${plan.status}`}>{statusLabel}</span>
-                    <h2 className="selected-title">{plan.title}</h2>
-                  </div>
-
-                  <div className="selected-quick-facts" aria-label="Trip overview">
-                    <div>
-                      <Icon name="calendar" size={16} />
-                      <span>Duration</span>
-                      <strong>{dayCount} {dayCount === 1 ? 'day' : 'days'}</strong>
-                    </div>
-                    <div>
-                      <Icon name="landmark" size={16} />
-                      <span>Activities</span>
-                      <strong>{activityCount}</strong>
-                    </div>
-                    <div>
-                      <Icon name="wallet" size={16} />
-                      <span>Estimated</span>
-                      <strong>
-                        {estimate.estimatedTotal == null
-                          ? 'Unavailable'
-                          : fmtMoney(estimate.estimatedTotal)}
-                      </strong>
-                    </div>
-                  </div>
-
-                  {plan.fit?.length > 0 && (
-                    <div className="reasons-block">
-                      <h3 className="reasons-title">
-                        <Icon name="sparkle" size={16} />
-                        Why this plan fits
-                      </h3>
-                      <ul className="reasons-list">
-                        {plan.fit.map((reason) => (
-                          <li key={reason}>
-                            <Icon name="check" size={15} />
-                            {reason}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-
-                  {plan.status === 'INFEASIBLE' && (
-                    <div className="plan-alert-box alert-infeasible">
-                      <Icon name="alert" size={16} />
-                      <span>
-                        <strong>Cannot be chosen:</strong> {plan.failReason || 'Breaks a trip constraint.'}
-                        <span className="small-tip">
-                          Adjust your budget or constraints and create a new plan.
-                        </span>
-                      </span>
-                    </div>
-                  )}
-
-                  <div className="selected-summary-actions no-print">
-                    <button
-                      type="button"
-                      className={`btn ${isChosen ? 'btn-outline btn-remove' : 'btn-primary btn-choose'}`}
-                      disabled={!isChosen && plan.status === 'INFEASIBLE'}
-                      onClick={isChosen ? handleRemove : handleToggleChoose}
-                    >
-                      <Icon name={isChosen ? 'trash' : 'check'} size={16} />
-                      {isChosen ? 'Remove from your trip' : 'Save to your trip'}
-                    </button>
-
-                    {isChosen && (
-                      <p className="chosen-notice">
-                        <Icon name="check" size={15} />
-                        Saved as your trip. Find it again under Your itinerary.
-                      </p>
-                    )}
-
-                    <Link to="/results" className="back-link selected-summary-back">
-                      <Icon name="arrowLeft" size={14} />
-                      Back to all plans
-                    </Link>
-                  </div>
-                </div>
-              </aside>
-
-              <div className="selected-right">
-                <div
-                  className="selected-right-scroll"
-                  role="region"
-                  aria-label="Daily schedule"
-                >
-                  <div className="schedule-header">
-                    <div>
-                      <h3 className="itinerary-heading">Daily schedule</h3>
-                      <p className="muted small">
-                        Tap <strong>Change</strong> on any stop to swap it for a nearby alternative.
-                      </p>
-                    </div>
-                    <div className="schedule-header-actions no-print">
-                      <button
-                        type="button"
-                        className="action-chip print-schedule-btn"
-                        onClick={() => window.print()}
-                        title="Print or save the daily schedule as PDF"
-                      >
-                        <span className="action-chip-icon" aria-hidden="true">
-                          <Icon name="printer" size={15} />
-                        </span>
-                        <span className="action-chip-text">
-                          <strong>Print</strong>
-                          <small>Save schedule as PDF</small>
-                        </span>
-                      </button>
-                    </div>
-                  </div>
-
-                  {dayCount > 1 && (
-                    <div className="schedule-day-sticky">
-                      <div
-                        className="schedule-day-controls"
-                        role="group"
-                        aria-label="Filter schedule by day"
-                        style={{
-                          '--segment-count': segmentCount,
-                          '--segment-index': segmentIndex,
-                        }}
-                      >
-                        <span className="schedule-day-thumb" aria-hidden="true" />
-                        <button
-                          type="button"
-                          className="schedule-day-button"
-                          data-testid="schedule-day-all"
-                          aria-pressed={selectedScheduleDay === 'all'}
-                          onClick={() => setActiveScheduleDay('all')}
-                        >
-                          All days
-                        </button>
-                        {scheduleDays.map((day, index) => {
-                          const dayNumber = scheduleDayNumbers[index]
-                          const stopCount = day.activities?.length || 0
-                          return (
-                            <button
-                              type="button"
-                              className="schedule-day-button"
-                              key={dayNumber}
-                              data-testid={`schedule-day-${dayNumber}`}
-                              aria-label={`Show day ${dayNumber}, ${stopCount} ${stopCount === 1 ? 'stop' : 'stops'}`}
-                              aria-pressed={selectedScheduleDay === dayNumber}
-                              onClick={() => setActiveScheduleDay(dayNumber)}
-                            >
-                              Day {dayNumber}
-                              <span>{stopCount}</span>
-                            </button>
-                          )
-                        })}
-                      </div>
-                    </div>
-                  )}
-
-                  {placeCatalogError && <p role="status" className="muted small">{placeCatalogError}</p>}
-                  <ItineraryTimeline
-                    days={
-                      selectedScheduleDay === 'all'
-                        ? scheduleDays
-                        : scheduleDays.filter(
-                            (_, index) => scheduleDayNumbers[index] === selectedScheduleDay
-                          )
-                    }
-                    placesById={placesById}
-                    activitySources={activitySources}
-                    destinationLabel={destinationLabel}
-                    onEditStop={handleEditStop}
+          <header className="selected-hero-bar selected-wide">
+            <div className="selected-hero-main">
+              {planImage && (
+                <div className="selected-hero-thumb">
+                  <img
+                    src={planImage}
+                    alt={`${destinationLabel} landscape`}
+                    decoding="async"
+                    onError={(e) => {
+                      e.currentTarget.style.display = 'none'
+                    }}
                   />
+                  {isChosen && (
+                    <span className="selected-hero-chosen-tag">
+                      <Icon name="check" size={12} />
+                      Saved
+                    </span>
+                  )}
+                </div>
+              )}
+
+              <div className="selected-hero-copy">
+                <p className="page-eyebrow">
+                  Step 3 of 3 · {destinationLabel || 'Your destination'}
+                </p>
+                <h1 className="selected-hero-title">{plan.title}</h1>
+                <div className="selected-hero-status-row">
+                  <span className={`badge badge-${plan.status}`}>{statusLabel}</span>
+                  {statusExplanation && (
+                    <span className="selected-hero-status-note">{statusExplanation}</span>
+                  )}
+                </div>
+                <div className="selected-hero-pills" aria-label="Plan quick facts">
+                  <span className="selected-hero-pill">
+                    <Icon name="calendar" size={14} />
+                    {dayCount} {dayCount === 1 ? 'day' : 'days'}
+                  </span>
+                  <span className="selected-hero-pill">
+                    <Icon name="landmark" size={14} />
+                    {activityCount} stops
+                  </span>
+                  <span className="selected-hero-pill">
+                    <Icon name="wallet" size={14} />
+                    {estimate.estimatedTotal == null
+                      ? 'Partial estimate'
+                      : fmtMoney(estimate.estimatedTotal)}
+                  </span>
                 </div>
               </div>
             </div>
+
+            <div className="selected-hero-actions selected-summary-actions no-print">
+              <button
+                type="button"
+                className={`btn ${isChosen ? 'btn-outline btn-remove' : 'btn-primary btn-choose'}`}
+                disabled={!isChosen && plan.status === 'INFEASIBLE'}
+                onClick={isChosen ? handleRemove : handleToggleChoose}
+              >
+                <Icon name={isChosen ? 'trash' : 'bookmark'} size={16} />
+                {isChosen ? 'Remove from your trip' : 'Save to My Trips'}
+              </button>
+
+              {isChosen && (
+                <p className="chosen-notice">
+                  <Icon name="check" size={14} />
+                  Saved as your trip. Find it again under Your itinerary.
+                </p>
+              )}
+
+              <div className="selected-hero-secondary">
+                <Link to="/results" className="btn btn-outline btn-sm selected-summary-back">
+                  <Icon name="swap" size={14} />
+                  Back to compare plans
+                </Link>
+                <div className="intro-actions">
+                  <button
+                    type="button"
+                    className="btn btn-outline btn-sm"
+                    onClick={() => window.print()}
+                    title="Print or save as PDF"
+                  >
+                    <Icon name="printer" size={14} />
+                    Print
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-outline btn-sm"
+                    onClick={handleCopySummary}
+                    title="Copy a text summary to your clipboard"
+                  >
+                    <Icon name={copyFeedback ? 'check' : 'copy'} size={14} />
+                    {copyFeedback ? 'Copied' : 'Copy summary'}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {(copyError || copyFeedback || actionMessage) && (
+              <div className="selected-hero-feedback">
+                {(copyError || copyFeedback) && (
+                  <span
+                    className={`copy-feedback ${copyError ? 'copy-feedback--error' : ''}`}
+                    role="status"
+                    aria-live="polite"
+                  >
+                    {copyError || 'Summary copied with the estimate and checklist status.'}
+                  </span>
+                )}
+                {actionMessage && (
+                  <span className="action-feedback" role="status" aria-live="polite">
+                    {actionMessage}
+                  </span>
+                )}
+              </div>
+            )}
+
+            {plan.fit?.length > 0 && (
+              <div className="selected-hero-fit">
+                <span className="selected-hero-fit-label">
+                  <Icon name="sparkle" size={14} />
+                  Why it fits:
+                </span>
+                <ul className="selected-hero-fit-list">
+                  {plan.fit.map((reason) => (
+                    <li key={reason}>
+                      <Icon name="check" size={13} />
+                      {reason}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {plan.status === 'INFEASIBLE' && (
+              <div className="plan-alert-box alert-infeasible">
+                <Icon name="alert" size={16} />
+                <span>
+                  <strong>Cannot be saved:</strong> {plan.failReason || 'Breaks a trip constraint.'}{' '}
+                  Adjust your budget or constraints and create a new plan.
+                </span>
+              </div>
+            )}
+          </header>
+
+          <EstimatedTripTotal estimate={estimate} dayCount={dayCount} resolveName={resolveName} />
+
+          <div className="selected-day-bar selected-wide no-print">
+            <div className="selected-day-bar-left">
+              {dayCount > 1 ? (
+                <div
+                  className="schedule-day-controls"
+                  role="group"
+                  aria-label="Filter schedule and map by day"
+                  style={{
+                    '--segment-count': segmentCount,
+                    '--segment-index': segmentIndex,
+                  }}
+                >
+                  <span className="schedule-day-thumb" aria-hidden="true" />
+                  <button
+                    type="button"
+                    className="schedule-day-button"
+                    data-testid="schedule-day-all"
+                    aria-pressed={selectedScheduleDay === 'all'}
+                    onClick={() => handleSelectDay('all')}
+                  >
+                    All days
+                  </button>
+                  {scheduleDays.map((day, index) => {
+                    const dayNumber = scheduleDayNumbers[index]
+                    const stopCount = day.activities?.length || 0
+                    return (
+                      <button
+                        type="button"
+                        className="schedule-day-button"
+                        key={dayNumber}
+                        data-testid={`schedule-day-${dayNumber}`}
+                        aria-label={`Show day ${dayNumber}, ${stopCount} ${stopCount === 1 ? 'stop' : 'stops'}`}
+                        aria-pressed={selectedScheduleDay === dayNumber}
+                        onClick={() => handleSelectDay(dayNumber)}
+                      >
+                        Day {dayNumber}
+                        <span>{stopCount}</span>
+                      </button>
+                    )
+                  })}
+                </div>
+              ) : (
+                <span className="selected-day-single-label">Day 1 schedule</span>
+              )}
+              <span className="selected-day-sync-note">Updates schedule &amp; map route</span>
+            </div>
+
+            <div className="selected-mobile-jumps">
+              <button
+                type="button"
+                className="btn btn-outline btn-sm"
+                onClick={() =>
+                  scheduleColRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+                }
+              >
+                <Icon name="calendar" size={14} />
+                Schedule
+              </button>
+              <button
+                type="button"
+                className="btn btn-outline btn-sm"
+                onClick={() =>
+                  mapColRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+                }
+              >
+                <Icon name="mapPin" size={14} />
+                Map
+              </button>
+            </div>
+          </div>
+
+          <section
+            className="selected-workspace selected-wide"
+            aria-label="Daily schedule and route map"
+          >
+            <div className="selected-schedule-col" ref={scheduleColRef}>
+              <div className="schedule-header">
+                <div>
+                  <h2 className="itinerary-heading">Daily schedule</h2>
+                  <p className="muted small">
+                    Hover a stop to preview on the map, or tap <strong>Change</strong> to swap it.
+                  </p>
+                </div>
+              </div>
+
+              {placeCatalogError && (
+                <p role="status" className="muted small">
+                  {placeCatalogError}
+                </p>
+              )}
+
+              <ItineraryTimeline
+                days={visibleScheduleDays}
+                placesById={placesById}
+                activitySources={activitySources}
+                destinationLabel={destinationLabel}
+                destinationId={plan.destinationId}
+                diningEstimateByKey={diningEstimateByKey}
+                activeStopKey={activeStopKey}
+                onHoverStop={setHoveredStopKey}
+                onFocusMapStop={handleFocusMapStop}
+                onEditStop={handleEditStop}
+              />
+            </div>
+
+            <aside className="selected-map-col no-print" ref={mapColRef} aria-label="Trip route map">
+              <ItineraryMap
+                days={scheduleDays}
+                placesById={placesById}
+                diningEstimateByKey={diningEstimateByKey}
+                destinationId={plan.destinationId}
+                destinationLabel={destinationLabel}
+                selectedScheduleDay={selectedScheduleDay}
+                activeStopKey={activeStopKey}
+                onSelectStop={handleSelectMapStop}
+                onClearActiveStop={() => {
+                  setHoveredStopKey(null)
+                  setPinnedStopKey(null)
+                }}
+              />
+            </aside>
           </section>
 
           <PlacesQuickView

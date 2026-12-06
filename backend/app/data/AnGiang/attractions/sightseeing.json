@@ -1635,25 +1635,75 @@
   {
     "id": "OTM_VN_91_N4303562091",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Tra su forest",
-    "source": "OpenTripMap",
-    "sourceId": "N4303562091",
-    "sourceUrl": "https://opentripmap.com/en/card/N4303562091",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Rừng tràm Trà Sư",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://mekongsmile.com/?p=68324",
     "latitude": 10.570107460021973,
     "longitude": 105.0473403930664,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
-    "nameEn": "Tra su forest",
-    "intro": "OpenTripMap records Tra su forest as a point of interest. A specific description is not yet available.",
-    "introEvidence": "limited_metadata",
+    "priceVnd": 120000,
+    "durationMin": 150,
+    "openingHours": "07:00 - 17:00",
+    "cityEn": "Chau Doc",
+    "nameEn": "Tra Su Cajuput Forest",
+    "intro": "Tra Su Cajuput Forest (Rừng tràm Trà Sư) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N4303562091"
-    ]
+      "https://mekongsmile.com/?p=68324"
+    ],
+    "category": "sightseeing",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N4303562091",
+      "sourceUrl": "https://opentripmap.com/en/card/N4303562091",
+      "name": "Tra su forest",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N4303562091",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 120000,
+      "child": 0
+    },
+    "priceRangeVnd": {
+      "min": 100000,
+      "max": 270000,
+      "scope": "perPerson"
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://mekongsmile.com/?p=68324",
+    "priceNotes": "Entrance 120,000 VND; children under 1.3 m free (sources differ on the band). Boats are extra; entrance plus both boat rides is 270,000 VND per adult (mekongsmile, Aug 2026). The observation tower is not included. Table: 100,000 VND plus boats 100,000 VND, 07:00 - 17:00. mekongsmile (Aug 2026): 120,000 VND, 270,000 VND with both boats, 06:30 - 18:00. Range spans both; the hours overlap is used.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": "https://mekongsmile.com/?p=68324",
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://mekongsmile.com/?p=68324",
+    "durationEstimateNote": "Source suggests 2-3 hours.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Rừng tràm Trà Sư",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Rung+Tram+Tra+Su",
+      "priceText": "100.000 VND (Vé xuồng máy + xuồng chèo 100.000 VND)",
+      "openingHoursText": "07:00 - 17:00",
+      "latitude": 10.5782,
+      "longitude": 105.0415
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Rung+Tram+Tra+Su",
+    "coordinateConflictKm": 1.1
   },
   {
     "id": "OTM_VN_91_N5226195621",
@@ -1773,25 +1823,68 @@
   {
     "id": "OTM_VN_91_N5520336324",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Floating Market",
-    "source": "OpenTripMap",
-    "sourceId": "N5520336324",
-    "sourceUrl": "https://opentripmap.com/en/card/N5520336324",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Làng bè Châu Đốc",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.706351280212402,
     "longitude": 105.14070892333984,
     "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
-    "nameEn": "Floating Market",
-    "intro": "OpenTripMap records Floating Market as a point of interest. A specific description is not yet available.",
-    "introEvidence": "limited_metadata",
+    "durationMin": 60,
+    "openingHours": "06:00 - 17:30",
+    "cityEn": "Chau Doc",
+    "nameEn": "Chau Doc Floating Village",
+    "intro": "Chau Doc Floating Village (Làng bè Châu Đốc) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N5520336324"
-    ]
+      "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    ],
+    "category": "sightseeing",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N5520336324",
+      "sourceUrl": "https://opentripmap.com/en/card/N5520336324",
+      "name": "Floating Market",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N5520336324",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "UNKNOWN",
+    "priceSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "priceNotes": "No per-person price. Boat hire is 150,000-200,000 VND per hour per boat (July 2026 guidance); the ferry is 5,000 VND each way. Source notes the fish-farm houses are not a floating market. Table: boat hire 150,000 - 300,000 VND per trip, 06:00 - 17:30. Per boat, not per person.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Làng nổi Châu Đốc",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Lang+Noi+Chau+Doc",
+      "priceText": "Thuê thuyền 150.000 - 300.000 VND/chuyến",
+      "openingHoursText": "06:00 - 17:30",
+      "latitude": 10.7135,
+      "longitude": 105.1285
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lang+Noi+Chau+Doc",
+    "coordinateConflictKm": 1.55,
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_91_N4547564790",
@@ -1838,5 +1931,113 @@
     "introSources": [
       "https://opentripmap.com/en/card/N4599335392"
     ]
+  },
+  {
+    "id": "ATTR_VN_91_CHAU_DOC_MARKET",
+    "destinationId": "VN_91",
+    "name": "Chợ Châu Đốc (Vương quốc mắm)",
+    "nameEn": "Chau Doc Market",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cho+Chau+Doc",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 05:00 - 18:00.",
+    "openingHours": "05:00 - 18:00",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 60,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chợ Châu Đốc (Vương quốc mắm)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Chau+Doc",
+      "priceText": "Miễn phí",
+      "openingHoursText": "05:00 - 18:00",
+      "latitude": 10.7085,
+      "longitude": 105.1268
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Chau Doc Market (Chợ Châu Đốc (Vương quốc mắm)) in the Chau Doc area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Cho+Chau+Doc"
+    ],
+    "missingFields": [],
+    "latitude": 10.7085,
+    "longitude": 105.1268,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Chau+Doc",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_91_TINH_BIEN_MARKET",
+    "destinationId": "VN_91",
+    "name": "Chợ Tịnh Biên",
+    "nameEn": "Tinh Bien Market",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "openingHours": "06:00 - 18:00",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 60,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chợ Tịnh Biên",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 10.6012,
+      "longitude": 104.9425
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Tinh Bien Market (Chợ Tịnh Biên) in the Chau Doc area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang"
+    ],
+    "missingFields": [],
+    "latitude": 10.6012,
+    "longitude": 104.9425,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang",
+    "coordinateKind": "USER_PROVIDED_POINT"
   }
 ]

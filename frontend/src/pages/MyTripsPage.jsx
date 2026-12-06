@@ -1,11 +1,17 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth/AuthContext.jsx'
 import { deleteSavedTrip, fetchMyTrips } from '../services/api.js'
 import Icon from '../components/common/Icon.jsx'
 import Loading from '../components/common/Loading.jsx'
 import ErrorMessage from '../components/common/ErrorMessage.jsx'
-import { resetCurrentTrip } from '../services/planSelection.js'
+import {
+  deleteLocalTrip,
+  deriveTripTitle,
+  getLocalTrips,
+  openLocalTrip,
+  resetCurrentTrip,
+} from '../services/planSelection.js'
 import { getDestinationLabel, getDestinationMedia } from '../services/destinationImages.js'
 
 const TRIP_TONES = [
@@ -30,12 +36,66 @@ function displayName(name) {
 
 function formatSavedAt(value) {
   if (!value) return ''
-  return new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(value))
+  const date = new Date(value)
+  if (Number.isNaN(date.getTime())) return ''
+  return new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' }).format(date)
 }
 
 function formatSavedDate(value) {
   if (!value) return 'No trips yet'
-  return new Intl.DateTimeFormat(undefined, { dateStyle: 'medium' }).format(new Date(value))
+  const date = new Date(value)
+  if (Number.isNaN(date.getTime())) return '—'
+  return new Intl.DateTimeFormat(undefined, { dateStyle: 'medium' }).format(date)
+}
+
+function formatShortIsoDate(iso) {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || '').trim())
+  if (!match) return ''
+  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])))
+  if (Number.isNaN(date.getTime())) return ''
+  return new Intl.DateTimeFormat('en-GB', {
+    day: 'numeric',
+    month: 'short',
+    timeZone: 'UTC',
+  }).format(date)
+}
+
+function formatDatesMeta(request, selectedPlan) {
+  const period = request?.travelPeriod
+  const start = formatShortIsoDate(period?.startDate)
+  const end = formatShortIsoDate(period?.endDate)
+  const daysNum =
+    Number(request?.durationDays) ||
+    (Array.isArray(selectedPlan?.days) && selectedPlan.days.length > 0 ? selectedPlan.days.length : 0)
+  const daysText = daysNum > 0 ? `${daysNum} ${daysNum === 1 ? 'day' : 'days'}` : ''
+
+  if (start && end) {
+    const range = start === end ? start : `${start} – ${end}`
+    return daysText ? `${range} · ${daysText}` : range
+  }
+  if (start) return daysText ? `${start} · ${daysText}` : start
+  if (period?.month) return daysText ? `${period.month} · ${daysText}` : period.month
+  return daysText || null
+}
+
+function formatTravelersMeta(request, selectedPlan) {
+  const count = Number(request?.travelers?.count ?? selectedPlan?.request?.travelers?.count)
+  if (!Number.isFinite(count) || count <= 0) return null
+  return `${count} ${count === 1 ? 'traveler' : 'travelers'}`
+}
+
+function formatBudgetMeta(request, selectedPlan) {
+  const budget = request?.budget || selectedPlan?.request?.budget
+  const amount = Number(budget?.amount)
+  if (!Number.isFinite(amount) || amount <= 0) return null
+  const scope = budget?.scope === 'perPerson' ? 'per person' : 'whole group'
+  return `${amount.toLocaleString('en-US')} VND · ${scope}`
+}
+
+function timestampValue(value) {
+  if (!value) return 0
+  const parsed = Date.parse(value)
+  return Number.isFinite(parsed) ? parsed : 0
 }
 
 function tripTone(value) {
@@ -56,38 +116,144 @@ function tripMark(trip) {
 }
 
 function destinationLabel(trip) {
-  return getDestinationLabel(trip.destination, trip.title) || withoutDiacritics(trip.destination) || 'Saved itinerary'
+  return (
+    getDestinationLabel(trip.destinationId, trip.destination, trip.title) ||
+    withoutDiacritics(trip.destination) ||
+    'Saved trip'
+  )
+}
+
+function mergeLocalAndCloudTrips(localTrips, cloudTrips) {
+  const cloudById = new Map(
+    (Array.isArray(cloudTrips) ? cloudTrips : [])
+      .filter((trip) => trip && trip.id != null)
+      .map((trip) => [String(trip.id), trip])
+  )
+  const seenCloudIds = new Set()
+
+  const merged = (Array.isArray(localTrips) ? localTrips : []).map((localTrip) => {
+    const savedTripId = localTrip.savedTripId != null ? String(localTrip.savedTripId) : null
+    const matchedCloud = savedTripId ? cloudById.get(savedTripId) || null : null
+    if (savedTripId) seenCloudIds.add(savedTripId)
+
+    const request = localTrip.request || localTrip.selectedPlan?.request || null
+    const destination =
+      localTrip.selectedPlan?.destination ||
+      request?.preferences?.destination ||
+      localTrip.destination ||
+      matchedCloud?.destination ||
+      ''
+    const destinationId =
+      localTrip.selectedPlan?.destinationId ||
+      localTrip.pipeline?.candidates?.[0]?.plan?.destinationId ||
+      ''
+    const title =
+      localTrip.title ||
+      deriveTripTitle(request, destination) ||
+      matchedCloud?.title ||
+      'Saved trip'
+
+    const updatedAt =
+      timestampValue(matchedCloud?.updatedAt) > timestampValue(localTrip.updatedAt)
+        ? matchedCloud.updatedAt
+        : localTrip.updatedAt
+
+    return {
+      key: `local:${localTrip.id}`,
+      isLocal: true,
+      localId: localTrip.id,
+      savedTripId,
+      isSynced: Boolean(matchedCloud),
+      destination,
+      destinationId,
+      title,
+      request,
+      pipeline: localTrip.pipeline || null,
+      selectedPlan: localTrip.selectedPlan || null,
+      hasChosenPlan: Boolean(localTrip.selectedPlan),
+      updatedAt,
+    }
+  })
+
+  for (const cloudTrip of cloudById.values()) {
+    const id = String(cloudTrip.id)
+    if (seenCloudIds.has(id)) continue
+    merged.push({
+      key: `cloud:${id}`,
+      isLocal: false,
+      localId: null,
+      savedTripId: id,
+      isSynced: true,
+      destination: cloudTrip.destination || '',
+      destinationId: '',
+      title: cloudTrip.title || cloudTrip.destination || 'Saved itinerary',
+      request: null,
+      pipeline: null,
+      selectedPlan: null,
+      hasChosenPlan: true,
+      updatedAt: cloudTrip.updatedAt,
+    })
+  }
+
+  return merged.sort((a, b) => timestampValue(b.updatedAt) - timestampValue(a.updatedAt))
 }
 
 export default function MyTripsPage() {
   const navigate = useNavigate()
   const { user, requestSignIn } = useAuth()
-  const [trips, setTrips] = useState([])
+  const [localTrips, setLocalTrips] = useState(() => getLocalTrips())
+  const [cloudTrips, setCloudTrips] = useState([])
   const [loading, setLoading] = useState(Boolean(user))
   const [error, setError] = useState(null)
   const [confirmingId, setConfirmingId] = useState(null)
   const [deletingId, setDeletingId] = useState(null)
   const [deleteError, setDeleteError] = useState(null)
 
-  const loadTrips = useCallback(async () => {
+  const refreshLocalTrips = useCallback(() => {
+    setLocalTrips(getLocalTrips())
+  }, [])
+
+  const loadCloudTrips = useCallback(async () => {
     if (!user) {
-      setTrips([])
+      setCloudTrips([])
       setLoading(false)
+      setError(null)
       return
     }
     setLoading(true)
     setError(null)
     try {
-      setTrips(await fetchMyTrips())
+      const data = await fetchMyTrips()
+      setCloudTrips(Array.isArray(data) ? data : [])
     } catch (err) {
-      setTrips([])
-      setError(err?.message || 'Could not load your saved trips.')
+      setCloudTrips([])
+      setError(err?.message || 'Could not load cloud-synced trips.')
     } finally {
       setLoading(false)
     }
   }, [user])
 
-  useEffect(() => { loadTrips() }, [loadTrips])
+  useEffect(() => {
+    refreshLocalTrips()
+    const onTripsChange = () => refreshLocalTrips()
+    window.addEventListener('tpva-local-trips-changed', onTripsChange)
+    window.addEventListener('tpva-trip-saved', onTripsChange)
+    window.addEventListener('storage', onTripsChange)
+    return () => {
+      window.removeEventListener('tpva-local-trips-changed', onTripsChange)
+      window.removeEventListener('tpva-trip-saved', onTripsChange)
+      window.removeEventListener('storage', onTripsChange)
+    }
+  }, [refreshLocalTrips])
+
+  useEffect(() => {
+    loadCloudTrips()
+  }, [loadCloudTrips])
+
+  const trips = useMemo(
+    () => mergeLocalAndCloudTrips(localTrips, cloudTrips),
+    [localTrips, cloudTrips]
+  )
 
   const removeTrip = async (tripId) => {
     setDeletingId(tripId)
@@ -113,40 +279,34 @@ export default function MyTripsPage() {
     navigate('/')
   }
 
-  if (!user) {
-    return (
-      <section className="my-trips-page">
-        <div className="my-trips-guest">
-          <div className="my-trips-guest-copy">
-            <p className="page-eyebrow">My Trips</p>
-            <h1>Your saved itineraries, in one place.</h1>
-            <p className="my-trips-lead">
-              Sign in once and keep every itinerary you choose, ready to reopen whenever plans change.
-            </p>
-            <ul className="my-trips-perks">
-              <li><Icon name="check" size={17} /> Reopen a chosen plan without generating it again.</li>
-              <li><Icon name="check" size={17} /> Keep your trips together across browser sessions.</li>
-              <li><Icon name="check" size={17} /> Start fresh whenever a new idea comes up.</li>
-            </ul>
-            <button type="button" className="btn btn-primary my-trips-cta my-trips-cta--ink" onClick={requestSignIn}>
-              Sign in with Google
-              <Icon name="arrowRight" size={17} />
-            </button>
-          </div>
-          <div className="my-trips-guest-art" aria-hidden="true">
-            <span className="my-trips-paper my-trips-paper--back" />
-            <span className="my-trips-paper my-trips-paper--mid" />
-            <span className="my-trips-paper my-trips-paper--front">
-              <span className="my-trips-paper-eyebrow">SAVED ITINERARY</span>
-              <span className="my-trips-paper-title">Hue, slowly</span>
-              <span className="my-trips-paper-line" />
-              <span className="my-trips-paper-line is-short" />
-              <span className="my-trips-paper-line" />
-            </span>
-          </div>
-        </div>
-      </section>
-    )
+  const handleOpenItinerary = (trip) => {
+    if (trip.isLocal) {
+      openLocalTrip(trip.localId)
+      const planId = trip.selectedPlan?.planId || trip.selectedPlan?.id
+      if (planId) {
+        navigate(`/selected?id=${encodeURIComponent(planId)}`)
+      } else if (trip.savedTripId) {
+        navigate(`/selected?trip=${encodeURIComponent(trip.savedTripId)}`)
+      } else {
+        navigate('/selected')
+      }
+      return
+    }
+    if (trip.savedTripId) {
+      navigate(`/selected?trip=${encodeURIComponent(trip.savedTripId)}`)
+    }
+  }
+
+  const handleCompareOptions = (trip) => {
+    if (!trip.isLocal) return
+    openLocalTrip(trip.localId)
+    navigate('/results')
+  }
+
+  const handleDeleteLocal = (trip) => {
+    if (!trip.isLocal) return
+    deleteLocalTrip(trip.localId)
+    refreshLocalTrips()
   }
 
   const destinationCount = new Set(trips.map((trip) => trip.destination).filter(Boolean)).size
@@ -157,9 +317,12 @@ export default function MyTripsPage() {
       <header className="my-trips-hero">
         <div className="my-trips-hero-copy">
           <p className="page-eyebrow">My Trips</p>
-          <h1>Welcome back, {displayName(user.name)}</h1>
+          <h1>
+            {user ? `Welcome back, ${displayName(user.name)}` : 'Your saved trips & drafts'}
+          </h1>
           <p className="my-trips-lead">
-            Open a saved itinerary without generating it again, or start a new plan when the next trip calls.
+            Open a chosen itinerary and map, jump back into comparing options, or start a new trip
+            whenever plans change.
           </p>
         </div>
         <div className="my-trips-hero-actions">
@@ -170,7 +333,27 @@ export default function MyTripsPage() {
         </div>
       </header>
 
-      {trips.length > 0 && !loading && !error && (
+      {!user && (
+        <aside className="my-trips-sync-banner" aria-label="Optional cloud sync">
+          <div className="my-trips-sync-copy">
+            <span className="my-trips-sync-badge">Saved in this browser</span>
+            <p>
+              <strong>No account required.</strong> Your trips stay saved in this browser. Sign in
+              with Google anytime if you want to sync chosen itineraries across devices.
+            </p>
+          </div>
+          <button
+            type="button"
+            className="btn my-trips-sync-btn"
+            onClick={requestSignIn}
+          >
+            Sign in for cloud sync
+            <Icon name="arrowRight" size={15} />
+          </button>
+        </aside>
+      )}
+
+      {trips.length > 0 && (
         <dl className="my-trips-stats">
           <div className="my-trips-stat">
             <dt>Saved trips</dt>
@@ -187,28 +370,51 @@ export default function MyTripsPage() {
         </dl>
       )}
 
-      {loading && <Loading message="Loading your saved trips…" />}
-      {!loading && error && <ErrorMessage title="Could not load My Trips" message={error} onRetry={loadTrips} />}
+      {loading && <Loading message="Syncing your account trips…" />}
+      {!loading && error && (
+        <ErrorMessage
+          title="Could not sync account trips"
+          message={`${error} Browser-saved trips are still shown below.`}
+          onRetry={loadCloudTrips}
+        />
+      )}
 
-      {!loading && !error && trips.length === 0 && (
+      {!loading && trips.length === 0 && (
         <div className="my-trips-empty">
-          <span className="my-trips-empty-icon" aria-hidden="true"><Icon name="bookmark" size={24} /></span>
+          <span className="my-trips-empty-icon" aria-hidden="true">
+            <Icon name="bookmark" size={24} />
+          </span>
           <div>
             <h2>No saved trips yet</h2>
-            <p>Plan a trip, choose an itinerary, then save it here.</p>
+            <p>
+              Plan a trip, compare generated options, or choose an itinerary — everything saves
+              right here in your browser.
+            </p>
           </div>
+          <Link to="/" className="btn btn-primary">
+            Plan a trip
+            <Icon name="arrowRight" size={16} />
+          </Link>
         </div>
       )}
 
-      {!loading && !error && trips.length > 0 && (
+      {trips.length > 0 && (
         <div className="my-trips-grid" aria-label="Saved trips">
           {trips.map((trip) => {
             const tone = tripTone(trip.destination || trip.title)
-            const media = getDestinationMedia(trip.destination, trip.title)
+            const media = getDestinationMedia(trip.destinationId, trip.destination, trip.title)
+            const candidateCount = Array.isArray(trip.pipeline?.candidates)
+              ? trip.pipeline.candidates.length
+              : 0
+            const datesMeta = formatDatesMeta(trip.request, trip.selectedPlan)
+            const travelersMeta = formatTravelersMeta(trip.request, trip.selectedPlan)
+            const budgetMeta = formatBudgetMeta(trip.request, trip.selectedPlan)
+            const chosenTitle = trip.selectedPlan?.title || (!trip.isLocal ? trip.title : '')
+
             return (
               <article
                 className="my-trip-card"
-                key={trip.id}
+                key={trip.key}
                 style={{ '--trip-accent': tone.accent, '--trip-tint': tone.tint }}
               >
                 <div className={`my-trip-cover${media?.image ? ' has-photo' : ''}`} aria-hidden="true">
@@ -216,13 +422,72 @@ export default function MyTripsPage() {
                     <img className="my-trip-cover-img" src={media.image} alt="" loading="lazy" />
                   )}
                   <span className="my-trip-cover-label">{destinationLabel(trip)}</span>
-                  <span className="my-trip-cover-mark" aria-hidden="true">{tripMark(trip)}</span>
+                  <span className="my-trip-cover-mark" aria-hidden="true">
+                    {tripMark(trip)}
+                  </span>
                 </div>
+
                 <div className="my-trip-body">
                   <h2>{trip.title}</h2>
+
+                  <dl className="my-trip-meta-list" aria-label="Trip details">
+                    {datesMeta && (
+                      <div className="my-trip-meta-item">
+                        <dt>Dates</dt>
+                        <dd>
+                          <Icon name="calendar" size={13} />
+                          <span>{datesMeta}</span>
+                        </dd>
+                      </div>
+                    )}
+                    {travelersMeta && (
+                      <div className="my-trip-meta-item">
+                        <dt>Travelers</dt>
+                        <dd>
+                          <Icon name="users" size={13} />
+                          <span>{travelersMeta}</span>
+                        </dd>
+                      </div>
+                    )}
+                    {budgetMeta && (
+                      <div className="my-trip-meta-item">
+                        <dt>Budget</dt>
+                        <dd>
+                          <Icon name="wallet" size={13} />
+                          <span>{budgetMeta}</span>
+                        </dd>
+                      </div>
+                    )}
+                    {candidateCount > 0 && (
+                      <div className="my-trip-meta-item">
+                        <dt>Options</dt>
+                        <dd>
+                          <Icon name="route" size={13} />
+                          <span>
+                            {candidateCount} {candidateCount === 1 ? 'plan' : 'plans'}
+                          </span>
+                        </dd>
+                      </div>
+                    )}
+                  </dl>
+
+                  <div
+                    className={`my-trip-status${trip.hasChosenPlan ? ' is-chosen' : ' is-draft'}`}
+                  >
+                    <Icon name={trip.hasChosenPlan ? 'check' : 'compass'} size={14} />
+                    <span>
+                      {trip.hasChosenPlan
+                        ? `Chosen itinerary: ${chosenTitle || 'Selected plan'}`
+                        : candidateCount > 0
+                          ? `Trip draft · ${candidateCount} ${candidateCount === 1 ? 'plan' : 'plans'} to compare`
+                          : 'Trip draft · Details saved'}
+                    </span>
+                  </div>
+
                   <p className="my-trip-updated">
                     <Icon name="clock" size={14} />
-                    Updated {formatSavedAt(trip.updatedAt)}
+                    <span>Updated {formatSavedAt(trip.updatedAt)}</span>
+                    {trip.isSynced && <span className="my-trip-sync-tag">Synced</span>}
                   </p>
                   {confirmingId === trip.id ? (
                     <div className="my-trip-confirm" role="group" aria-label={`Delete ${trip.title}?`}>
@@ -250,19 +515,54 @@ export default function MyTripsPage() {
                     </div>
                   ) : (
                     <div className="my-trip-actions">
-                      <Link className="my-trip-open" to={`/selected?trip=${encodeURIComponent(trip.id)}`}>
-                        Open trip
-                        <Icon name="arrowRight" size={16} />
-                      </Link>
-                      <button
-                        type="button"
-                        className="my-trip-delete"
-                        onClick={() => { setConfirmingId(trip.id); setDeleteError(null) }}
-                        aria-label={`Delete ${trip.title}`}
-                        title="Delete trip"
-                      >
-                        <Icon name="trash" size={16} />
-                      </button>
+                      {trip.hasChosenPlan ? (
+                        <button
+                          type="button"
+                          className="my-trip-action-btn my-trip-action-btn--primary"
+                          onClick={() => handleOpenItinerary(trip)}
+                        >
+                          <span>Open itinerary &amp; map</span>
+                          <Icon name="arrowRight" size={15} />
+                        </button>
+                      ) : !trip.isLocal ? (
+                        <Link className="my-trip-open" to={`/selected?trip=${encodeURIComponent(trip.id)}`}>
+                          Open trip
+                          <Icon name="arrowRight" size={16} />
+                        </Link>
+                      ) : null}
+
+                      {candidateCount > 0 && trip.isLocal && (
+                        <button
+                          type="button"
+                          className={`my-trip-action-btn${trip.hasChosenPlan ? '' : ' my-trip-action-btn--primary'}`}
+                          onClick={() => handleCompareOptions(trip)}
+                        >
+                          <Icon name="route" size={15} />
+                          <span>Compare options</span>
+                        </button>
+                      )}
+
+                      {trip.isLocal ? (
+                        <button
+                          type="button"
+                          className="my-trip-action-btn my-trip-action-btn--danger"
+                          onClick={() => handleDeleteLocal(trip)}
+                          aria-label={`Delete ${trip.title}`}
+                        >
+                          <Icon name="trash" size={14} />
+                          <span>Delete</span>
+                        </button>
+                      ) : (
+                        <button
+                          type="button"
+                          className="my-trip-delete"
+                          onClick={() => { setConfirmingId(trip.id); setDeleteError(null) }}
+                          aria-label={`Delete ${trip.title}`}
+                          title="Delete trip"
+                        >
+                          <Icon name="trash" size={16} />
+                        </button>
+                      )}
                     </div>
                   )}
                 </div>

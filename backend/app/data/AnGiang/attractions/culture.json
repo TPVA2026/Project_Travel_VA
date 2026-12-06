@@ -899,25 +899,65 @@
   {
     "id": "OTM_VN_91_N6717760888",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Tuc Dup Historic Site",
-    "source": "OpenTripMap",
-    "sourceId": "N6717760888",
-    "sourceUrl": "https://opentripmap.com/en/card/N6717760888",
-    "kinds": "cultural,urban_environment,interesting_places,installation",
-    "rate": 2,
+    "city": "Chau Doc",
+    "name": "Khu di tích lịch sử Đồi Tức Dụp",
     "latitude": 10.375604629516602,
     "longitude": 104.95670318603516,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
-    "nameEn": "Tuc Dup Historic Site",
-    "intro": "Tuc Dup Historic Site is mapped as a public artwork.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 50000,
+    "durationMin": 60,
+    "openingHours": "07:00 - 17:00",
+    "cityEn": "Chau Doc",
+    "nameEn": "Tuc Dup Hill Historic Site",
+    "intro": "Tuc Dup Hill Historic Site (Khu di tích lịch sử Đồi Tức Dụp) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/6717760888"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Doi+Tuc+Dup"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Doi+Tuc+Dup",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 50.000 VND; 07:00 - 17:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Khu di tích lịch sử Đồi Tức Dụp",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Doi+Tuc+Dup",
+      "priceText": "50.000 VND",
+      "openingHoursText": "07:00 - 17:00",
+      "latitude": 10.3785,
+      "longitude": 104.9542
+    },
+    "curatedOn": "2026-12-05",
+    "distanceNote": "In Tri Ton, about 40 km from Chau Doc. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N6717760888",
+      "sourceUrl": "https://opentripmap.com/en/card/N6717760888",
+      "kinds": "cultural,urban_environment,interesting_places,installation",
+      "rate": 2,
+      "name": "Tuc Dup Historic Site"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N6717760888",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_91_N4375004589",
@@ -1198,25 +1238,64 @@
   {
     "id": "OTM_VN_91_N1812082284",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Ta Pa Pagoda",
-    "source": "OpenTripMap",
-    "sourceId": "N1812082284",
-    "sourceUrl": "https://opentripmap.com/en/card/N1812082284",
-    "kinds": "religion,hindu_temples,interesting_places",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Chùa Tà Pạ",
     "latitude": 10.415138244628906,
     "longitude": 104.99287414550781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "06:00 - 18:00",
+    "cityEn": "Chau Doc",
     "nameEn": "Ta Pa Pagoda",
-    "intro": "Ta Pa Pagoda is mapped as a Buddhist place of worship.",
-    "introEvidence": "place_metadata",
+    "intro": "Ta Pa Pagoda (Chùa Tà Pạ) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/1812082284"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Chua+Ta+Pa+Tri+Ton"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Ta+Pa+Tri+Ton",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chùa Tà Pạ",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Ta+Pa+Tri+Ton",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 10.4165,
+      "longitude": 104.9958
+    },
+    "curatedOn": "2026-12-05",
+    "distanceNote": "In Tri Ton, about 40 km from Chau Doc. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N1812082284",
+      "sourceUrl": "https://opentripmap.com/en/card/N1812082284",
+      "kinds": "religion,hindu_temples,interesting_places",
+      "rate": 1,
+      "name": "Ta Pa Pagoda"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N1812082284",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_91_N6637048272",
@@ -1773,25 +1852,64 @@
   {
     "id": "OTM_VN_91_N6542793085",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Van Linh Pagoda",
-    "source": "OpenTripMap",
-    "sourceId": "N6542793085",
-    "sourceUrl": "https://opentripmap.com/en/card/N6542793085",
-    "kinds": "religion,buddhist_temples,interesting_places",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Hồ Thủy Liêm & Chùa Vạn Linh (Núi Cấm)",
     "latitude": 10.503334045410156,
     "longitude": 104.9808120727539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
-    "nameEn": "Van Linh Pagoda",
-    "intro": "Van Linh Pagoda is mapped as a Buddhist place of worship.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
+    "cityEn": "Chau Doc",
+    "nameEn": "Thuy Liem Lake & Van Linh Pagoda (Cam Mountain)",
+    "intro": "Thuy Liem Lake & Van Linh Pagoda (Cam Mountain) (Hồ Thủy Liêm & Chùa Vạn Linh (Núi Cấm)) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/6542793085"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Chua+Van+Linh+Nui+Cam"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Van+Linh+Nui+Cam",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Hồ Thủy Liêm & Chùa Vạn Linh (Núi Cấm)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Van+Linh+Nui+Cam",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 10.4965,
+      "longitude": 104.9995
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N6542793085",
+      "sourceUrl": "https://opentripmap.com/en/card/N6542793085",
+      "kinds": "religion,buddhist_temples,interesting_places",
+      "rate": 1,
+      "name": "Van Linh Pagoda"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N6542793085",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "coordinateConflictKm": 2.18
   },
   {
     "id": "OTM_VN_91_N4531908892",
@@ -2486,25 +2604,64 @@
   {
     "id": "OTM_VN_91_W680976906",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Phuoc Lam Pagoda",
-    "source": "OpenTripMap",
-    "sourceId": "W680976906",
-    "sourceUrl": "https://opentripmap.com/en/card/W680976906",
-    "kinds": "religion,buddhist_temples,interesting_places",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Chùa Lầu (Phước Lâm Tự)",
     "latitude": 10.6082763671875,
     "longitude": 104.96018981933594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
-    "nameEn": "Phuoc Lam Pagoda",
-    "intro": "Phuoc Lam Pagoda is mapped as a Buddhist place of worship in Tinh Bien.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "06:00 - 18:00",
+    "cityEn": "Chau Doc",
+    "nameEn": "Lau Pagoda (Phuoc Lam Pagoda)",
+    "intro": "Lau Pagoda (Phuoc Lam Pagoda) (Chùa Lầu (Phước Lâm Tự)) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/way/680976906"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Chua+Lau+Tinh+Bien+An+Giang"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Lau+Tinh+Bien+An+Giang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chùa Lầu (Phước Lâm Tự)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Lau+Tinh+Bien+An+Giang",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 10.5885,
+      "longitude": 105.0125
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W680976906",
+      "sourceUrl": "https://opentripmap.com/en/card/W680976906",
+      "kinds": "religion,buddhist_temples,interesting_places",
+      "rate": 1,
+      "name": "Phuoc Lam Pagoda"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W680976906",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "coordinateConflictKm": 6.13
   },
   {
     "id": "OTM_VN_91_W680976892",
@@ -8007,25 +8164,71 @@
   {
     "id": "OTM_VN_91_N4991925425",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Cap treo nui cam",
-    "source": "OpenTripMap",
-    "sourceId": "N4991925425",
-    "sourceUrl": "https://opentripmap.com/en/card/N4991925425",
-    "kinds": "cultural,urban_environment,interesting_places,installation",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Núi Cấm (Khu du lịch Lâm Viên Núi Cấm)",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/",
     "latitude": 10.46893310546875,
     "longitude": 105.01892852783203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
-    "nameEn": "Cap treo nui cam",
-    "intro": "Cap treo nui cam is mapped as a public artwork.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 20000,
+    "durationMin": 240,
+    "openingHours": "07:30 - 17:00",
+    "cityEn": "Chau Doc",
+    "nameEn": "Cam Mountain",
+    "intro": "Cam Mountain (Núi Cấm (Khu du lịch Lâm Viên Núi Cấm)) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/4991925425"
-    ]
+      "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N4991925425",
+      "sourceUrl": "https://opentripmap.com/en/card/N4991925425",
+      "name": "Cap treo nui cam",
+      "kinds": "cultural,urban_environment,interesting_places,installation",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N4991925425",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 20000,
+      "child": 10000
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/",
+    "priceNotes": "Gate ticket only. Cable car round trip is extra and sources disagree: 200,000-220,000 VND (Sun Paradise Land, Feb 2026) or 350,000 VND (VinWonders, Oct 2025). Table: 20,000 VND, cable car 180,000 - 200,000 VND, 07:00 - 17:30. Cable car hours 07:30 - 17:00 (Sun Paradise Land) are kept.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/cap-treo-nui-cam-kinh-nghiem-moi-nhat-2026-gia-ve-di-chuyen-va-trai-nghiem-tron-ven-34846",
+    "openingHoursNotes": "Cable car operating hours; may change with weather.",
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Núi Cấm (Thiên Cấm Sơn)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Nui+Cam",
+      "priceText": "20.000 VND (Cáp treo 180.000 - 200.000 VND)",
+      "openingHoursText": "07:00 - 17:30",
+      "latitude": 10.4958,
+      "longitude": 104.9982
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Nui+Cam",
+    "coordinateConflictKm": 3.75
   },
   {
     "id": "OTM_VN_91_W868658930",
@@ -8283,25 +8486,71 @@
   {
     "id": "OTM_VN_91_N3913935263",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Mubarak mosque",
-    "source": "OpenTripMap",
-    "sourceId": "N3913935263",
-    "sourceUrl": "https://opentripmap.com/en/card/N3913935263",
-    "kinds": "religion,mosques,interesting_places",
-    "rate": 2,
+    "city": "Chau Doc",
+    "name": "Thánh đường Mubarak",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.710273742675781,
     "longitude": 105.1287841796875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
-    "nameEn": "Mubarak mosque",
-    "intro": "Mubarak mosque is mapped as a mosque.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "07:00 - 17:00",
+    "cityEn": "Chau Doc",
+    "nameEn": "Mubarak Mosque",
+    "intro": "Mubarak Mosque (Thánh đường Mubarak) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N3913935263"
-    ]
+      "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N3913935263",
+      "sourceUrl": "https://opentripmap.com/en/card/N3913935263",
+      "name": "Mubarak mosque",
+      "kinds": "religion,mosques,interesting_places",
+      "rate": 2
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N3913935263",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": null,
+    "priceNotes": "No ticket price found; left unknown. Table: free, 07:00 - 17:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Làng Chăm Châu Giang & Thánh đường Mubarak",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Thanh+Duong+Mubarak+Chau+Giang",
+      "priceText": "Miễn phí",
+      "openingHoursText": "07:00 - 17:00",
+      "latitude": 10.7185,
+      "longitude": 105.1342
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thanh+Duong+Mubarak+Chau+Giang",
+    "coordinateConflictKm": 1.09,
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": null
+    },
+    "priceSourceType": "user_provided_table",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_91_W872194565",
@@ -8444,25 +8693,70 @@
   {
     "id": "OTM_VN_91_N4375003791",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Thoai Ngoc Hau Tomb",
-    "source": "OpenTripMap",
-    "sourceId": "N4375003791",
-    "sourceUrl": "https://opentripmap.com/en/card/N4375003791",
-    "kinds": "cultural,museums,interesting_places,other_museums",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Lăng Thoại Ngọc Hầu",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.682208061218262,
     "longitude": 105.07907104492188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
+    "priceVnd": 0,
+    "durationMin": 20,
+    "openingHours": "06:00 - 18:00",
+    "cityEn": "Chau Doc",
     "nameEn": "Thoai Ngoc Hau Tomb",
-    "intro": "Thoai Ngoc Hau Tomb is mapped as a museum.",
-    "introEvidence": "place_metadata",
+    "intro": "Thoai Ngoc Hau Tomb (Lăng Thoại Ngọc Hầu) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N4375003791"
-    ]
+      "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N4375003791",
+      "sourceUrl": "https://opentripmap.com/en/card/N4375003791",
+      "name": "Thoai Ngoc Hau Tomb",
+      "kinds": "cultural,museums,interesting_places,other_museums",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N4375003791",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": null,
+    "priceNotes": "No ticket price found; left unknown. Table: free, 06:00 - 18:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "durationEstimateNote": "Source gives 20 minutes.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Lăng Thoại Ngọc Hầu",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Lang+Thoai+Ngoc+Hau+Chau+Doc",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 10.6772,
+      "longitude": 105.0828
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lang+Thoai+Ngoc+Hau+Chau+Doc",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": null
+    },
+    "priceSourceType": "user_provided_table",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_91_W170294552",
@@ -8536,25 +8830,64 @@
   {
     "id": "OTM_VN_91_N6518773230",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Bo De Dao Trang Pagoda",
-    "source": "OpenTripMap",
-    "sourceId": "N6518773230",
-    "sourceUrl": "https://opentripmap.com/en/card/N6518773230",
-    "kinds": "religion,buddhist_temples,interesting_places",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Chùa Bồ Đề Đạo Tràng",
     "latitude": 10.682134628295898,
     "longitude": 105.0822982788086,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "06:00 - 18:00",
+    "cityEn": "Chau Doc",
     "nameEn": "Bo De Dao Trang Pagoda",
-    "intro": "Bo De Dao Trang Pagoda is mapped as a Buddhist place of worship.",
-    "introEvidence": "place_metadata",
+    "intro": "Bo De Dao Trang Pagoda (Chùa Bồ Đề Đạo Tràng) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/6518773230"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Chua+Bo+De+Dao+Trang+Chau+Doc"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Bo+De+Dao+Trang+Chau+Doc",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chùa Bồ Đề Đạo Tràng",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Bo+De+Dao+Trang+Chau+Doc",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 10.7062,
+      "longitude": 105.1255
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N6518773230",
+      "sourceUrl": "https://opentripmap.com/en/card/N6518773230",
+      "kinds": "religion,buddhist_temples,interesting_places",
+      "rate": 1,
+      "name": "Bo De Dao Trang Pagoda"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N6518773230",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "coordinateConflictKm": 5.43
   },
   {
     "id": "OTM_VN_91_W166443549",
@@ -9134,25 +9467,70 @@
   {
     "id": "OTM_VN_91_W170294233",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Ba Chua Xu Temple",
-    "source": "OpenTripMap",
-    "sourceId": "W170294233",
-    "sourceUrl": "https://opentripmap.com/en/card/W170294233",
-    "kinds": "religion,other_temples,interesting_places",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Miếu Bà Chúa Xứ Núi Sam",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.68234920501709,
     "longitude": 105.0800552368164,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "24/7",
+    "cityEn": "Chau Doc",
     "nameEn": "Ba Chua Xu Temple",
-    "intro": "Ba Chua Xu Temple is mapped as a place of worship.",
-    "introEvidence": "place_metadata",
+    "intro": "Ba Chua Xu Temple (Miếu Bà Chúa Xứ Núi Sam) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/W170294233"
-    ]
+      "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W170294233",
+      "sourceUrl": "https://opentripmap.com/en/card/W170294233",
+      "name": "Ba Chua Xu Temple",
+      "kinds": "religion,other_temples,interesting_places",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W170294233",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": null,
+    "priceNotes": "No ticket price found; left unknown. Table: free, open 24/24; Nui Sam tourist area gate ticket 20,000 VND.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "durationEstimateNote": "Source gives 45-60 minutes.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Miếu Bà Chúa Xứ Núi Sam",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Mieu+Ba+Chua+Xu+Nui+Sam",
+      "priceText": "Miễn phí (Vé cổng KDL Núi Sam 20.000 VND)",
+      "openingHoursText": "24/24",
+      "latitude": 10.6778,
+      "longitude": 105.0835
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Mieu+Ba+Chua+Xu+Nui+Sam",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": null
+    },
+    "priceSourceType": "user_provided_table",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_91_N1814476880",
@@ -9295,25 +9673,70 @@
   {
     "id": "OTM_VN_91_N1814474832",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Tay An Temple",
-    "source": "OpenTripMap",
-    "sourceId": "N1814474832",
-    "sourceUrl": "https://opentripmap.com/en/card/N1814474832",
-    "kinds": "religion,buddhist_temples,interesting_places",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Chùa Tây An",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.681341171264648,
     "longitude": 105.08097076416016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
-    "nameEn": "Tay An Temple",
-    "intro": "Tay An Temple is mapped as a Buddhist place of worship.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "06:00 - 18:00",
+    "cityEn": "Chau Doc",
+    "nameEn": "Tay An Pagoda",
+    "intro": "Tay An Pagoda (Chùa Tây An) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/1814474832"
-    ]
+      "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N1814474832",
+      "sourceUrl": "https://opentripmap.com/en/card/N1814474832",
+      "name": "Tay An Temple",
+      "kinds": "religion,buddhist_temples,interesting_places",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N1814474832",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": null,
+    "priceNotes": "No ticket price found; left unknown. Table: free, 06:00 - 18:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "durationEstimateNote": "Source gives 30 minutes.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chùa Tây An (Tây An Cổ Tự)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Tay+An+Nui+Sam",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 10.6768,
+      "longitude": 105.0842
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Tay+An+Nui+Sam",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": null
+    },
+    "priceSourceType": "user_provided_table",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_91_N8719061336",
@@ -9686,25 +10109,70 @@
   {
     "id": "OTM_VN_91_W696698299",
     "destinationId": "VN_91",
-    "city": "An Giang",
-    "name": "Phuoc Dien Tu - Hang Pagoda",
-    "source": "OpenTripMap",
-    "sourceId": "W696698299",
-    "sourceUrl": "https://opentripmap.com/en/card/W696698299",
-    "kinds": "religion,other_temples,interesting_places",
-    "rate": 1,
+    "city": "Chau Doc",
+    "name": "Chùa Hang (Phước Điền Tự)",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.677132606506348,
     "longitude": 105.07402801513672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "An Giang",
-    "nameEn": "Phuoc Dien Tu - Hang Pagoda",
-    "intro": "Phuoc Dien Tu - Hang Pagoda is mapped as a place of worship.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "06:00 - 18:00",
+    "cityEn": "Chau Doc",
+    "nameEn": "Hang Pagoda",
+    "intro": "Hang Pagoda (Chùa Hang (Phước Điền Tự)) in the Chau Doc area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/way/696698299"
-    ]
+      "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W696698299",
+      "sourceUrl": "https://opentripmap.com/en/card/W696698299",
+      "name": "Phuoc Dien Tu - Hang Pagoda",
+      "kinds": "religion,other_temples,interesting_places",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W696698299",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": null,
+    "priceNotes": "No ticket price found; left unknown. Table: free, 06:00 - 18:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "durationEstimateNote": "Source gives 30 minutes.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chùa Hang (Phước Điền Tự)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Hang+Nui+Sam+Chau+Doc",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 10.6722,
+      "longitude": 105.0815
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Hang+Nui+Sam+Chau+Doc",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": null
+    },
+    "priceSourceType": "user_provided_table",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_91_W694331965",
@@ -10579,5 +11047,59 @@
     "introSources": [
       "https://www.openstreetmap.org/way/872194568"
     ]
+  },
+  {
+    "id": "ATTR_VN_91_HUYNH_DAO_PAGODA",
+    "destinationId": "VN_91",
+    "name": "Chùa Huỳnh Đạo",
+    "nameEn": "Huynh Dao Pagoda",
+    "city": "Chau Doc",
+    "cityEn": "Chau Doc",
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "openingHours": "06:00 - 18:00",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 30,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chùa Huỳnh Đạo",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc",
+      "priceText": "Miễn phí",
+      "openingHoursText": "06:00 - 18:00",
+      "latitude": 10.6842,
+      "longitude": 105.0958
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Huynh Dao Pagoda (Chùa Huỳnh Đạo) in the Chau Doc area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc"
+    ],
+    "missingFields": [],
+    "latitude": 10.6842,
+    "longitude": 105.0958,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc",
+    "coordinateKind": "USER_PROVIDED_POINT"
   }
 ]

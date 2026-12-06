@@ -10,6 +10,7 @@
     "test": "node --test src/components/TripProgress.test.mjs src/components/input/travelRequest.test.mjs src/components/input/TravelForm.interaction.test.mjs src/components/input/TravelForm.dates.test.mjs src/components/input/TravelForm.destination.test.mjs src/components/input/TravelForm.budgetScope.test.mjs src/components/input/TravelForm.provinces.test.mjs src/components/input/provinces.test.mjs src/components/revision/revision.test.mjs src/services/api.test.mjs src/services/planComparison.test.mjs src/services/planSelection.test.mjs src/services/currentTrip.test.mjs src/services/recommendations.test.mjs src/services/tripEstimate.test.mjs src/services/itineraryEdit.test.mjs src/entryRoute.test.mjs"
   },
   "dependencies": {
+    "leaflet": "^1.9.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.18.5"

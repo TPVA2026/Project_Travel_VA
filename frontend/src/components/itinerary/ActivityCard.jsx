@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
-import { fmtMoney } from '../../services/mockData.js'
 import { safeSourceUrl } from '../../services/api.js'
 import { getPlaceImageUrl } from '../../services/placeImages.js'
+import { resolvePlaceCoords } from '../../data/curatedPlaceCoords.js'
 import Icon from '../common/Icon.jsx'
 
 const TYPE_LABEL = {
@@ -14,7 +14,7 @@ const TYPE_LABEL = {
 const COST_STATUS_LABEL = {
   KNOWN: 'Price verified',
   UNVERIFIED: 'Price unverified',
-  NO_DATA: 'Price unknown',
+  NO_DATA: 'No price data',
 }
 
 function parseClockMinutes(value) {
@@ -60,45 +60,160 @@ function formatConnectorMeta(travelLeg) {
   if (!travelLeg || typeof travelLeg !== 'object') return null
   const rawMinutes = travelLeg.durationMin ?? travelLeg.travel_minutes
   const rawDistance = travelLeg.distanceKm ?? travelLeg.distance_km
-  const minutes = rawMinutes != null && Number.isFinite(Number(rawMinutes)) && Number(rawMinutes) >= 0
-    ? Math.round(Number(rawMinutes))
-    : null
-  const distance = rawDistance != null && Number.isFinite(Number(rawDistance)) && Number(rawDistance) >= 0
-    ? Number(rawDistance)
-    : null
+  const minutes =
+    rawMinutes != null && Number.isFinite(Number(rawMinutes)) && Number(rawMinutes) >= 0
+      ? Math.round(Number(rawMinutes))
+      : null
+  const distance =
+    rawDistance != null && Number.isFinite(Number(rawDistance)) && Number(rawDistance) >= 0
+      ? Number(rawDistance)
+      : null
   const parts = []
   if (minutes != null) parts.push(`${minutes} min`)
   if (distance != null) parts.push(`${Number(distance.toFixed(1))} km`)
   return parts.length > 0 ? parts.join(' · ') : null
 }
 
-function buildGoogleMapsUrl(name, place, activity, destinationLabel) {
-  const lat = place?.lat ?? place?.latitude ?? activity?.lat ?? activity?.latitude
-  const lng = place?.lng ?? place?.longitude ?? activity?.lng ?? activity?.longitude
-  if (
-    lat != null &&
-    lng != null &&
-    Number.isFinite(Number(lat)) &&
-    Number.isFinite(Number(lng))
-  ) {
-    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${lat},${lng}`)}`
+export function buildGoogleMapsUrl(name, place, activity, destinationLabel, destinationId) {
+  const safeGoogleUrl = safeSourceUrl(place?.googlemapid)
+  if (safeGoogleUrl) return safeGoogleUrl
+  const coords = resolvePlaceCoords(activity?.placeId, place, activity, destinationId)
+  if (coords && !coords.approximate) {
+    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${coords.lat},${coords.lng}`)}`
   }
   const locationHint = place?.address || place?.city || destinationLabel || ''
   const query = [name, locationHint].filter(Boolean).join(', ')
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query || 'Vietnam')}`
 }
 
-function resolvePrice(rawCost, costStatus, referencePrice) {
-  if (rawCost == null) {
-    if (referencePrice) return { value: referencePrice, unit: '' }
-    return { value: 'No data', unit: '' }
+function positiveNum(val) {
+  if (val == null || val === '') return null
+  const num = Number(val)
+  return Number.isFinite(num) && num > 0 ? num : null
+}
+
+/**
+ * Resolve display price for an activity card or map preview.
+ * Guarantees unknown/unverified prices NEVER render as "0 VND".
+ */
+export function resolveActivityPrice(activity, place, diningEstimate = null) {
+  const rawCost = activity?.cost ?? activity?.estimatedCostVnd
+  const costStatus = activity?.costStatus || (rawCost == null ? 'NO_DATA' : 'KNOWN')
+  const numeric = rawCost == null || rawCost === '' ? null : Number(rawCost)
+
+  if (costStatus === 'KNOWN' && numeric === 0) {
+    return {
+      value: 'Free',
+      unit: '',
+      statusLabel: COST_STATUS_LABEL.KNOWN,
+      statusKey: 'known',
+    }
   }
-  const numeric = Number(rawCost)
-  if (costStatus === 'KNOWN' && numeric === 0) return { value: 'Free', unit: '' }
-  if (Number.isFinite(numeric)) {
-    return { value: numeric.toLocaleString('en-US'), unit: 'VND' }
+
+  if (numeric != null && Number.isFinite(numeric) && numeric > 0) {
+    return {
+      value: Math.round(numeric).toLocaleString('en-US'),
+      unit: 'VND',
+      statusLabel: COST_STATUS_LABEL[costStatus] || COST_STATUS_LABEL.KNOWN,
+      statusKey: costStatusClass(costStatus),
+    }
   }
-  return { value: fmtMoney(rawCost), unit: '' }
+
+  const ev = place?.diningEstimateEvidence
+  const min = positiveNum(ev?.min)
+  const max = positiveNum(ev?.max)
+  const upper = positiveNum(ev?.upperPerPersonVnd)
+  const unitPrice = positiveNum(place?.unitPriceVnd)
+  const avgPrice = positiveNum(place?.avgPricePerPersonVnd ?? place?.priceVnd)
+  const estAmount = positiveNum(diningEstimate?.perPersonVnd ?? diningEstimate?.amountVnd)
+  const ticketAdult = positiveNum(place?.ticketPricesVnd?.adult)
+
+  if (min != null && max != null) {
+    const label =
+      min === max
+        ? min.toLocaleString('en-US')
+        : `${min.toLocaleString('en-US')}–${max.toLocaleString('en-US')}`
+    return {
+      value: label,
+      unit: 'VND',
+      statusLabel: 'Estimated · Unverified',
+      statusKey: 'unverified',
+    }
+  }
+
+  if (upper != null && unitPrice != null && upper !== unitPrice) {
+    const lo = Math.min(unitPrice, upper)
+    const hi = Math.max(unitPrice, upper)
+    return {
+      value: `${lo.toLocaleString('en-US')}–${hi.toLocaleString('en-US')}`,
+      unit: 'VND',
+      statusLabel: 'Estimated · Unverified',
+      statusKey: 'unverified',
+    }
+  }
+
+  if (upper != null) {
+    return {
+      value: `Up to ${upper.toLocaleString('en-US')}`,
+      unit: 'VND',
+      statusLabel: 'Estimated · Unverified',
+      statusKey: 'unverified',
+    }
+  }
+
+  if (estAmount != null) {
+    return {
+      value: `~${Math.round(estAmount).toLocaleString('en-US')}`,
+      unit: 'VND',
+      statusLabel: 'Estimated · Unverified',
+      statusKey: 'unverified',
+    }
+  }
+
+  if (unitPrice != null) {
+    return {
+      value: unitPrice.toLocaleString('en-US'),
+      unit: 'VND',
+      statusLabel: 'Estimated · Unverified',
+      statusKey: 'unverified',
+    }
+  }
+
+  if (avgPrice != null) {
+    return {
+      value: avgPrice.toLocaleString('en-US'),
+      unit: 'VND',
+      statusLabel: 'Estimated · Unverified',
+      statusKey: 'unverified',
+    }
+  }
+
+  if (ticketAdult != null) {
+    return {
+      value: ticketAdult.toLocaleString('en-US'),
+      unit: 'VND',
+      statusLabel: 'Estimated · Unverified',
+      statusKey: 'unverified',
+    }
+  }
+
+  const ref = typeof place?.priceDisplay === 'string' ? place.priceDisplay.trim() : ''
+  if (ref && !/^0(\s*vnd)?$/i.test(ref)) {
+    return {
+      value: ref,
+      unit: '',
+      statusLabel: 'Estimated · Unverified',
+      statusKey: 'unverified',
+    }
+  }
+
+  return {
+    value: costStatus === 'UNVERIFIED' ? 'Price unverified' : 'Price unknown',
+    unit: '',
+    statusLabel: costStatus === 'UNVERIFIED' ? 'Price unverified' : 'Price unknown',
+    statusKey: costStatus === 'UNVERIFIED' ? 'unverified' : 'no-data',
+    isEmpty: true,
+  }
 }
 
 export default function ActivityCard({
@@ -108,12 +223,21 @@ export default function ActivityCard({
   prevEndTime = null,
   showConnector = Boolean(travelLeg),
   destinationLabel,
+  destinationId,
   source,
+  dayNumber = 1,
+  stopIndex,
+  stopKey,
+  isHighlighted = false,
+  diningEstimate = null,
+  onHoverStop,
+  onFocusMapStop,
   onEditStop,
 }) {
   const [thumbFailed, setThumbFailed] = useState(false)
   const [previewOpen, setPreviewOpen] = useState(false)
   const [previewAbove, setPreviewAbove] = useState(false)
+  const [detailsOpen, setDetailsOpen] = useState(false)
   const thumbRef = useRef(null)
   if (!activity) return null
 
@@ -139,10 +263,6 @@ export default function ActivityCard({
     setPreviewOpen(false)
   }
 
-  const rawCost = activity.cost ?? activity.estimatedCostVnd
-  const costStatus = activity.costStatus || (rawCost == null ? 'NO_DATA' : 'KNOWN')
-  const costStatusLabel = COST_STATUS_LABEL[costStatus] || costStatus
-
   const typeLabel = TYPE_LABEL[activity.type] || activity.type || 'Activity'
   const typeIcon = isDining ? 'utensils' : isSightseeing ? 'landmark' : 'mapPin'
   const cardTypeClass = isDining
@@ -159,14 +279,26 @@ export default function ActivityCard({
   const sourceUrl = safeSourceUrl(source?.url)
   const sourceLabel = source?.label || 'source'
   const openingHours = place?.openingHours || null
-  const referencePrice = place?.priceDisplay || null
   const connectorMeta = formatConnectorMeta(travelLeg)
   const transferWarning = formatTransferWarning(prevEndTime, startTime, travelLeg)
-  const mapsUrl = buildGoogleMapsUrl(name, place, activity, destinationLabel)
-  const price = resolvePrice(rawCost, costStatus, referencePrice)
+  const mapsUrl = buildGoogleMapsUrl(name, place, activity, destinationLabel, destinationId)
+  const price = resolveActivityPrice(activity, place, diningEstimate)
+
+  const rawIntro = place?.intro || place?.descriptionEn || place?.description || activity.reason || ''
+  const isRoboticOsmIntro = /\bis mapped as a\b/i.test(rawIntro)
+  const shortIntro = isRoboticOsmIntro ? '' : rawIntro
+  const fullDesc = place?.descriptionEn || place?.description || (isRoboticOsmIntro ? rawIntro : '')
+  const hasExtraDetails = Boolean(
+    place?.address ||
+      (fullDesc && fullDesc !== shortIntro) ||
+      place?.ticketPriceNotes ||
+      place?.priceScopeNotes ||
+      sourceUrl
+  )
+  const dayColorIndex = ((Number(dayNumber) - 1) % 4) + 1
 
   return (
-    <div className="activity-item">
+    <div className="activity-item" id={stopKey ? `stop-card-${stopKey}` : undefined}>
       {showConnector && (
         <div className="tl-connector" aria-hidden={connectorMeta ? undefined : 'true'}>
           <span className="tl-connector-line" aria-hidden="true" />
@@ -186,8 +318,17 @@ export default function ActivityCard({
       )}
 
       <div
-        className={`activity-card ${cardTypeClass}`}
+        className={`activity-card ${cardTypeClass}${isHighlighted ? ' is-highlighted' : ''}`}
         data-place-id={activity.placeId}
+        data-stop-key={stopKey}
+        onClick={(event) => {
+          if (!stopKey || !onFocusMapStop) return
+          if (event.target.closest('a, button')) return
+          onFocusMapStop(stopKey, dayNumber)
+        }}
+        onMouseEnter={() => stopKey && onHoverStop?.(stopKey)}
+        onMouseLeave={() => stopKey && onHoverStop?.(null)}
+        onFocusCapture={() => stopKey && onHoverStop?.(stopKey)}
       >
         <div className="activity-top">
           <div
@@ -198,6 +339,14 @@ export default function ActivityCard({
             onFocusCapture={openThumbPreview}
             onBlurCapture={closeThumbPreview}
           >
+            {stopIndex != null && (
+              <span
+                className={`stop-pin-badge stop-pin-badge--day-${dayColorIndex}`}
+                title={`Day ${dayNumber}, stop #${stopIndex} on map`}
+              >
+                {stopIndex}
+              </span>
+            )}
             <span className="activity-thumb-media" aria-hidden="true">
               {thumbImage ? (
                 <img
@@ -224,7 +373,14 @@ export default function ActivityCard({
           </div>
 
           <div className="activity-title-block">
-            <span className={`activity-kind ${kindClass}`}>{typeLabel}</span>
+            <div className="activity-kind-row">
+              <span className={`activity-kind ${kindClass}`}>{typeLabel}</span>
+              {place?.address && (
+                <span className="activity-address-inline" title={place.address}>
+                  {place.address}
+                </span>
+              )}
+            </div>
             <div className="activity-name-row">
               <span className="activity-name-anchor">
                 {sourceUrl ? (
@@ -240,27 +396,69 @@ export default function ActivityCard({
                     <Icon name="external" size={12} />
                   </a>
                 ) : (
-                  <span className="activity-name">{name}</span>
+                  <a
+                    className="activity-name activity-name-map-link"
+                    href={mapsUrl}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    title={`Open ${name} in Google Maps`}
+                    aria-label={`${name} — open in Google Maps`}
+                  >
+                    {name}
+                    <Icon name="external" size={12} />
+                  </a>
                 )}
               </span>
             </div>
             <div className="activity-time-row">
               <Icon name="clock" size={14} />
-              <span className="activity-time">{startTime} – {endTime}</span>
+              <span className="activity-time">
+                {startTime} – {endTime}
+              </span>
               {durationLabel && <span className="activity-duration">· {durationLabel}</span>}
             </div>
           </div>
 
           <div className="activity-price">
-            <span className="activity-price-amount">
-              <span className="activity-price-value">{price.value}</span>
-              {price.unit && <span className="activity-price-unit">{price.unit}</span>}
-            </span>
-            <span className={`activity-price-status cost-status--${costStatusClass(costStatus)}`}>
-              {costStatusLabel}
+            {!price.isEmpty && (
+              <span className="activity-price-amount">
+                <span className="activity-price-value">{price.value}</span>
+                {price.unit && <span className="activity-price-unit">{price.unit}</span>}
+              </span>
+            )}
+            <span className={`activity-price-status cost-status--${price.statusKey}`}>
+              {price.statusLabel}
             </span>
           </div>
         </div>
+
+        {shortIntro && (
+          <p className="activity-desc activity-intro-clamp">{shortIntro}</p>
+        )}
+
+        {hasExtraDetails && detailsOpen && (
+          <div className="activity-more-panel">
+            {fullDesc && fullDesc !== shortIntro && <p className="activity-more-text">{fullDesc}</p>}
+            {place?.address && (
+              <p className="activity-more-meta">
+                <strong>Address:</strong> {place.address}
+              </p>
+            )}
+            {(place?.ticketPriceNotes || place?.priceScopeNotes) && (
+              <p className="activity-more-meta">
+                <strong>Price note:</strong> {place.ticketPriceNotes || place.priceScopeNotes}
+              </p>
+            )}
+            {sourceUrl && (
+              <p className="activity-more-meta">
+                <strong>Source:</strong>{' '}
+                <a href={sourceUrl} target="_blank" rel="noreferrer noopener">
+                  {sourceLabel}
+                </a>
+              </p>
+            )}
+          </div>
+        )}
 
         <div className="activity-divider" aria-hidden="true" />
 
@@ -270,6 +468,16 @@ export default function ActivityCard({
             {openingHours ? `Open ${openingHours}` : 'Opening hours unknown'}
           </span>
           <div className="activity-actions">
+            {hasExtraDetails && (
+              <button
+                type="button"
+                className="activity-details-toggle"
+                aria-expanded={detailsOpen}
+                onClick={() => setDetailsOpen((open) => !open)}
+              >
+                {detailsOpen ? 'Less details' : 'More details'}
+              </button>
+            )}
             <a
               className="activity-maps-link"
               href={mapsUrl}

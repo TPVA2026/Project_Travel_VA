@@ -138,3 +138,33 @@ def test_additional_requirements(valid_request):
     valid_request["additionalRequirements"] = "x" * 501
     response = client.post(URL, json=valid_request)
     assert response.status_code == 422
+
+
+# TEST 11: tripId and tripName are optional, trimmed, blank->None, and validated
+def test_trip_id_and_trip_name_validation(valid_request):
+    omitted = client.post(URL, json=valid_request)
+    assert omitted.status_code == 200
+    assert omitted.json()["data"]["tripId"] is None
+    assert omitted.json()["data"]["tripName"] is None
+
+    valid_request["tripId"] = "  trip_01-Hue  "
+    valid_request["tripName"] = "  Autumn in Hue  "
+    populated = client.post(URL, json=valid_request)
+    assert populated.status_code == 200
+    assert populated.json()["data"]["tripId"] == "trip_01-Hue"
+    assert populated.json()["data"]["tripName"] == "Autumn in Hue"
+
+    valid_request["tripId"] = "   "
+    valid_request["tripName"] = "\t "
+    cleared = client.post(URL, json=valid_request)
+    assert cleared.status_code == 200
+    assert cleared.json()["data"]["tripId"] is None
+    assert cleared.json()["data"]["tripName"] is None
+
+    valid_request["tripId"] = "invalid id!"
+    valid_request["tripName"] = "Valid"
+    assert client.post(URL, json=valid_request).status_code == 422
+
+    valid_request["tripId"] = "valid-id"
+    valid_request["tripName"] = "x" * 121
+    assert client.post(URL, json=valid_request).status_code == 422

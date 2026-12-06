@@ -17,6 +17,11 @@ export default function ItineraryTimeline({
   placesById,
   activitySources,
   destinationLabel,
+  destinationId,
+  diningEstimateByKey,
+  activeStopKey = null,
+  onHoverStop,
+  onFocusMapStop,
   onEditStop,
 }) {
   if (!days || days.length === 0) {
@@ -104,17 +109,27 @@ export default function ItineraryTimeline({
 
                     const prevAct = idx > 0 ? activities[idx - 1] : null
                     const prevEndTime = prevAct?.end || prevAct?.endTime || null
+                    const stopIndex = idx + 1
+                    const stopKey = String(act.activityId || `${dayNumber}-${idx}`)
 
                     return (
                       <ActivityCard
-                        key={act.activityId || `${dayNumber}-${idx}`}
+                        key={stopKey}
                         activity={act}
                         place={place}
                         travelLeg={idx > 0 ? leg : null}
                         prevEndTime={prevEndTime}
                         showConnector={idx > 0}
                         destinationLabel={destinationLabel}
+                        destinationId={destinationId}
                         source={source}
+                        dayNumber={dayNumber}
+                        stopIndex={stopIndex}
+                        stopKey={stopKey}
+                        isHighlighted={Boolean(activeStopKey && stopKey === activeStopKey)}
+                        diningEstimate={diningEstimateByKey?.get?.(stopKey) || null}
+                        onHoverStop={onHoverStop}
+                        onFocusMapStop={onFocusMapStop}
                         onEditStop={
                           onEditStop
                             ? (activity) => onEditStop(dayNumber, activity)

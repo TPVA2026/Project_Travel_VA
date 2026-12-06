@@ -165,49 +165,143 @@
   {
     "id": "OTM_VN_44_N3093700681",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Phong Nha cave",
-    "source": "OpenTripMap",
-    "sourceId": "N3093700681",
-    "sourceUrl": "https://opentripmap.com/en/card/N3093700681",
-    "kinds": "geological_formations,natural,interesting_places,caves",
-    "rate": 3,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Động Phong Nha",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.58133888244629,
     "longitude": 106.2833251953125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Phong Nha cave",
-    "intro": "Wikidata identifies Phong Nha cave as a cave in Vietnam.",
-    "introEvidence": "wikidata",
+    "priceVnd": 150000,
+    "durationMin": 150,
+    "openingHours": "07:30 - 16:00",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Phong Nha Cave",
+    "intro": "Phong Nha Cave (Động Phong Nha) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.wikidata.org/wiki/Q3395915",
-      "https://en.wikipedia.org/wiki/Phong_Nha_Cave"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
+    ],
+    "category": "nature",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N3093700681",
+      "sourceUrl": "https://opentripmap.com/en/card/N3093700681",
+      "name": "Phong Nha cave",
+      "kinds": "geological_formations,natural,interesting_places,caves",
+      "rate": 3
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N3093700681",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 150000,
+      "child": 0
+    },
+    "priceRangeVnd": {
+      "min": 150000,
+      "max": 205000,
+      "scope": "perPerson"
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+    "priceNotes": "150,000 VND per visitor 1.3 m and over; under 1.3 m free. The boat is extra and sources disagree: 550,000 VND per round-trip boat for up to 12 people (Jungle Boss) or 55,000 VND per person (vietnamtourism.com). The range adds the per-person boat fare. Table: 150,000 VND, boat 550,000 VND per trip, 07:30 - 16:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac",
+    "durationEstimateNote": "Source gives 2-3 hours including the boat trip.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Động Phong Nha",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dong+Phong+Nha",
+      "priceText": "150.000 VND (Thuyền 550.000 VND/chuyến)",
+      "openingHoursText": "07:30 - 16:00",
+      "latitude": 17.5818,
+      "longitude": 106.2832
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Phong+Nha",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_N2733843565",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Paradise Cave",
-    "source": "OpenTripMap",
-    "sourceId": "N2733843565",
-    "sourceUrl": "https://opentripmap.com/en/card/N2733843565",
-    "kinds": "geological_formations,natural,interesting_places,caves",
-    "rate": 3,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Động Thiên Đường",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
     "latitude": 17.519201278686523,
     "longitude": 106.2230453491211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
+    "priceVnd": 250000,
+    "durationMin": 120,
+    "openingHours": "07:30 - 16:00",
+    "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Paradise Cave",
-    "intro": "Paradise Cave is mapped as a cave.",
-    "introEvidence": "place_metadata",
+    "intro": "Paradise Cave (Động Thiên Đường) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N2733843565"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh"
+    ],
+    "category": "nature",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N2733843565",
+      "sourceUrl": "https://opentripmap.com/en/card/N2733843565",
+      "name": "Paradise Cave",
+      "kinds": "geological_formations,natural,interesting_places,caves",
+      "rate": 3
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N2733843565",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 250000,
+      "child": 125000
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
+    "priceNotes": "Ticket for the 1 km walkway; electric car 20,000 VND extra. Child price for 1.1-1.3 m; under 1.1 m free. The 7 km tour is 2,000,000 VND per guest. Table: 250,000 VND, electric car 60,000 - 100,000 VND (Jungle Boss: 20,000 VND), 07:00 - 16:00. Jungle Boss winter hours 07:30 - 16:00 are kept.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
+    "openingHoursNotes": "Source gives 07:00-16:30 in summer and 07:30-16:00 in winter; the shorter winter window is used for planning.",
+    "durationStatus": "SOURCED",
+    "durationSourceUrl": "https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac",
+    "durationEstimateNote": "Sources give 1-2 hours (vietnamtourism.com) to 2-3 hours.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Động Thiên Đường",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha",
+      "priceText": "250.000 VND (Xe điện 60.000 - 100.000 VND)",
+      "openingHoursText": "07:00 - 16:00",
+      "latitude": 17.5245,
+      "longitude": 106.2235
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha"
   },
   {
     "id": "OTM_VN_44_Q28197238",
@@ -282,25 +376,70 @@
   {
     "id": "OTM_VN_44_N3499399985",
     "destinationId": "VN_44",
-    "city": "Quang Tri",
-    "name": "Tien Son cave",
-    "source": "OpenTripMap",
-    "sourceId": "N3499399985",
-    "sourceUrl": "https://opentripmap.com/en/card/N3499399985",
-    "kinds": "geological_formations,natural,interesting_places,caves",
-    "rate": 1,
+    "city": "Phong Nha - Dong Hoi",
+    "name": "Động Tiên Sơn",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.58025360107422,
     "longitude": 106.28207397460938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Quang Tri",
-    "nameEn": "Tien Son cave",
-    "intro": "Tien Son cave is mapped as a cave entrance.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 80000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 16:00",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "nameEn": "Tien Son Cave",
+    "intro": "Tien Son Cave (Động Tiên Sơn) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/3499399985"
-    ]
+      "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
+    ],
+    "category": "nature",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N3499399985",
+      "sourceUrl": "https://opentripmap.com/en/card/N3499399985",
+      "name": "Tien Son cave",
+      "kinds": "geological_formations,natural,interesting_places,caves",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N3499399985",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 80000,
+      "child": 0
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+    "priceNotes": "80,000 VND per visitor 1.3 m and over; under 1.3 m free. Usually combined with the Phong Nha Cave boat trip. Table: 80,000 VND, 07:30 - 16:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Động Tiên Sơn",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dong+Tien+Son+Phong+Nha",
+      "priceText": "80.000 VND",
+      "openingHoursText": "07:30 - 16:00",
+      "latitude": 17.5835,
+      "longitude": 106.2825
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Tien+Son+Phong+Nha",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_44_N8079921028",
@@ -462,5 +601,118 @@
     "introSources": [
       "https://opentripmap.com/en/card/W141958381"
     ]
+  },
+  {
+    "id": "ATTR_VN_44_QUANG_PHU_SAND_DUNES",
+    "destinationId": "VN_44",
+    "name": "Đồi cát Quang Phú",
+    "nameEn": "Quang Phu Sand Dunes",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "category": "nature",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí (Thuê ván trượt 30.000 VND); 24/24. Free entry; sandboard rental 30,000 VND.",
+    "openingHours": "24/7",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 90,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đồi cát Quang Phú",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
+      "priceText": "Miễn phí (Thuê ván trượt 30.000 VND)",
+      "openingHoursText": "24/24",
+      "latitude": 17.5215,
+      "longitude": 106.6052
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Quang Phu Sand Dunes (Đồi cát Quang Phú) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi"
+    ],
+    "missingFields": [],
+    "latitude": 17.5215,
+    "longitude": 106.6052,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
+    "coordinateKind": "USER_PROVIDED_POINT"
+  },
+  {
+    "id": "ATTR_VN_44_HAVA_VALLEY",
+    "destinationId": "VN_44",
+    "name": "Thung lũng Hava (Thung lũng Ngọc Bích)",
+    "nameEn": "Hava Valley",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "category": "nature",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
+    "priceVnd": null,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 150.000 - 250.000 VND; 07:30 - 16:30.",
+    "openingHours": "07:30 - 16:30",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 240,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Thung lũng Hava (Thung lũng Ngọc Bích)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
+      "priceText": "150.000 - 250.000 VND",
+      "openingHoursText": "07:30 - 16:30",
+      "latitude": 17.5525,
+      "longitude": 106.2392
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Hava Valley (Thung lũng Hava (Thung lũng Ngọc Bích)) in the Phong Nha - Dong Hoi area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha"
+    ],
+    "priceRangeVnd": {
+      "min": 150000,
+      "max": 250000,
+      "scope": "perPerson"
+    },
+    "missingFields": [],
+    "latitude": 17.5525,
+    "longitude": 106.2392,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
+    "coordinateKind": "USER_PROVIDED_POINT"
   }
 ]

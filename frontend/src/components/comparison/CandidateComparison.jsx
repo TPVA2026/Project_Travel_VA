@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   candidateStatusLabel,
@@ -9,14 +9,15 @@ import {
   getRoutingEvidence,
   normalizeCandidateStatus,
   resolveDestinationName,
+  safeSourceUrl,
 } from '../../services/api.js'
 import {
   getDestinationImage,
   getDestinationLabel,
 } from '../../services/destinationImages.js'
+import { getPlaceImageUrl } from '../../services/placeImages.js'
 import { fmtMoney } from '../../services/mockData.js'
-import { compareCandidatePlans, sharedDestination } from '../../services/planComparison.js'
-import { formatMissingCostList } from '../../services/tripEstimate.js'
+import { buildCalmCheckNotes, compareCandidatePlans, sharedDestination } from '../../services/planComparison.js'
 import Icon from '../common/Icon.jsx'
 
 function money(value) {
@@ -101,139 +102,35 @@ function ComparisonViewControl({ differencesOnly, onChange, disabled }) {
   )
 }
 
-function RankingLine({ ranking }) {
-  if (ranking.kind === 'ranked') {
-    return (
-      <p className="plan-note">
-        <Icon name="star" size={15} />
-        <span>
-          Rank #{ranking.position}
-          {ranking.score100 != null ? ` · ${Number(ranking.score100).toFixed(1)}/100` : ''}
-        </span>
-      </p>
-    )
-  }
-  if (ranking.kind === 'unscored') {
-    return (
-      <p className="plan-note plan-note--warn">
-        <Icon name="info" size={15} />
-        <span>Eligible, but missing data to score the ranking.</span>
-      </p>
-    )
-  }
-  if (ranking.kind === 'excluded') {
-    return (
-      <p className="plan-note plan-note--warn">
-        <Icon name="info" size={15} />
-        <span>Not ranked yet — unverified plans are shown without a score.</span>
-      </p>
-    )
-  }
-  return null
-}
-
-function CostRangeLine({ cost }) {
-  const range = cost.range
-  const free = range.free?.length || 0
-  const unknown = range.unknown?.length || 0
-  const notes = [
-    free > 0 && countLabel(free, 'free item'),
-    unknown > 0 && countLabel(unknown, 'unknown price'),
-  ].filter(Boolean)
+function CompactStatusBar({ sameDestinationPlans, notice }) {
   return (
-    <div className="card-cost-row card-cost-row--range">
-      <span className="cost-label">Estimated cost</span>
-      <strong className="card-cost">{formatCostRange(range)}</strong>
-      {notes.length > 0 && <span className="card-cost-excludes">{notes.join(' · ')}</span>}
-      <small className="card-cost-secondary">
-        {cost.complete ? 'Verified total' : 'Known costs so far'}: {money(cost.knownTotal)}
-      </small>
-    </div>
-  )
-}
-
-function CostLine({ cost }) {
-  // M4-7: the range is the main figure; the verified total is a secondary line.
-  if (formatCostRange(cost.range)) return <CostRangeLine cost={cost} />
-  const excluded = !cost.complete ? formatMissingCostList(cost.missing || []) : []
-  if (cost.complete) {
-    return (
-      <div className="card-cost-row">
-        <span className="cost-label">Total cost</span>
-        <strong className="card-cost">{money(cost.knownTotal)}</strong>
-      </div>
-    )
-  }
-  return (
-    <div className="card-cost-row card-cost-row--partial">
-      <div className="card-cost-partial-head">
-        <span className="cost-label">Known costs · partial</span>
-        <span className="card-cost-partial-tag">Total unavailable</span>
-      </div>
-      <div className="card-cost-partial-body">
-        <strong className="card-cost card-cost--partial">{money(cost.knownTotal)}</strong>
-        {excluded.length > 0 && (
-          <span className="card-cost-excludes">Excludes: {excluded.join(', ')}</span>
+    <div className="results-status-bar" role="note" aria-label="Comparison and status guide">
+      <div className="results-status-bar-top">
+        {sameDestinationPlans ? (
+          <p className="same-destination-note">
+            <Icon name="info" size={14} />
+            <span>
+              Same destination, different plans — route previews show what changes. Unverified
+              details stay labeled and are never counted as 0.
+            </span>
+          </p>
+        ) : (
+          <p className="results-verification-note">
+            <Icon name="info" size={14} />
+            <span>
+              Statuses, costs, and route checks reflect real verification results; unverified items
+              are never counted as 0.
+            </span>
+          </p>
         )}
       </div>
+      {notice}
     </div>
   )
 }
-
-function ChecksStrip({ evaluation, routing }) {
-  const components = evaluation?.components
-  if (!components) return null
-  const costStatus = String(components.cost?.status || '').toUpperCase()
-  const scheduleStatus = String(components.schedule?.status || '').toUpperCase()
-  const costPill =
-    costStatus === 'FEASIBLE' || costStatus === 'PASS'
-      ? { label: 'Cost OK', tone: 'ok' }
-      : costStatus === 'INFEASIBLE' || costStatus === 'FAIL'
-        ? { label: 'Over budget', tone: 'danger' }
-        : { label: 'Cost partial', tone: 'warn' }
-  const hoursPill =
-    scheduleStatus === 'FEASIBLE' || scheduleStatus === 'PASS'
-      ? { label: 'Hours OK', tone: 'ok' }
-      : scheduleStatus === 'INFEASIBLE' || scheduleStatus === 'FAIL'
-        ? { label: 'Schedule conflict', tone: 'danger' }
-        : { label: 'Hours unverified', tone: 'warn' }
-  const routePill =
-    routing?.available && routing.total > 0
-      ? routing.unverified > 0
-        ? { label: `Legs ${routing.verified}/${routing.total}`, tone: 'warn' }
-        : { label: `Legs ${routing.verified}/${routing.total}`, tone: 'ok' }
-      : { label: 'Legs not checked', tone: 'warn' }
-
-  return (
-    <div className="card-checks-strip" aria-label="Verification breakdown">
-      {[costPill, hoursPill, routePill].map((item) => (
-        <span key={item.label} className={`card-check-pill card-check-pill--${item.tone}`}>
-          <Icon name={item.tone === 'ok' ? 'check' : item.tone === 'danger' ? 'alert' : 'info'} size={12} />
-          {item.label}
-        </span>
-      ))}
-    </div>
-  )
-}
-
-function RoutingLine({ evidence }) {
-  if (!evidence.available || evidence.total === 0) return null
-  const kind = evidence.unverified > 0 ? 'plan-note plan-note--warn' : 'plan-note'
-  return (
-    <p className={kind}>
-      <Icon name="route" size={15} />
-      <span>
-        Route: {evidence.verified}/{evidence.total} legs verified
-        {evidence.unverified > 0 ? ` · ${evidence.unverified} legs need checking` : ''}
-      </span>
-    </p>
-  )
-}
-
-
 
 function BackRoutePanel({ routes, uniqueNames }) {
-  const days = Array.isArray(routes) ? routes.slice(0, 2) : []
+  const days = Array.isArray(routes) ? routes : []
   return (
     <div className="plan-back-route" data-plan-no-flip>
       <div className="plan-back-route-head">
@@ -273,23 +170,23 @@ function BackRoutePanel({ routes, uniqueNames }) {
 function CandidateCard({
   candidate,
   entry,
+  entriesCount,
   ranking,
   selected,
   placesById,
+  coverImage,
+  sharedFallbackImage,
   onSelect,
   showDifference,
   active,
-  focused,
   flipped,
   canFlip,
   onHover,
-  onToggleFocus,
   onToggleFlip,
 }) {
   const status = normalizeCandidateStatus(candidate.status)
   const plan = candidate.plan || {}
   const cost = getCandidateCost(candidate)
-  const routing = getRoutingEvidence(candidate)
   const warnings = getCandidateWarnings(candidate, ranking)
   const rank = getCandidateRanking(ranking, candidate.planId || plan.planId)
   const resolvedDestination = resolveDestinationName(plan.destinationId, placesById)
@@ -298,14 +195,27 @@ function CandidateCard({
     resolvedDestination ||
     plan.destinationId
   const image =
+    coverImage ||
+    getPlaceImageUrl(entry.leadPlaceId) ||
     plan.image ||
     getDestinationImage(plan.destinationId, destination, plan.title)
   const isInfeasible = status === 'INFEASIBLE'
   const isRecommended = status === 'FEASIBLE' && rank.kind === 'ranked'
   const activityCount =
     plan.days?.reduce((count, day) => count + (day.activities?.length || 0), 0) || 0
+  const dayCount = plan.days?.length || 0
   const detailUrl = `/selected?id=${encodeURIComponent(candidate.planId || plan.planId)}`
   const uniqueNames = entry.uniqueNames || []
+  const highlightItems =
+    entry.highlightItems?.length > 0
+      ? entry.highlightItems
+      : (entry.highlights || []).map((name) => ({
+          placeId: '',
+          name,
+          intro: '',
+          url: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, Vietnam`)}`,
+        }))
+  const calmNotes = buildCalmCheckNotes(entry, candidate)
   const flipLabel = flipped ? 'Show plan details' : 'Show what is different'
   const frontTabIndex = flipped ? -1 : undefined
   const backTabIndex = flipped ? undefined : -1
@@ -326,7 +236,11 @@ function CandidateCard({
 
   return (
     <article
-      className={`card plan-card plan-flip-card ${selected ? 'plan-card--selected' : ''} ${
+      className={`card plan-card plan-flip-card plan-card--variant-${entry.index % 3} ${
+        selected ? 'plan-card--selected' : ''
+      } ${
+        isInfeasible ? 'plan-card--infeasible' : ''
+      } ${
         active ? 'plan-card--active' : ''
       } ${active === false ? 'plan-card--dim' : ''} ${flipped ? 'is-flipped' : ''}`}
       style={{ '--plan-flip-index': entry.index }}
@@ -347,7 +261,11 @@ function CandidateCard({
       <div className="plan-flip-scene">
         <div className={`plan-flip-inner ${flipped ? 'is-flipped' : ''}`}>
           <div className="plan-face plan-face-front" aria-hidden={flipped} inert={flipped ? '' : undefined}>
-            <div className="img-wrap candidate-img-wrap">
+            <div
+              className={`img-wrap candidate-img-wrap ${
+                sharedFallbackImage ? `candidate-img-wrap--crop-${entry.index % 3}` : ''
+              }`.trim()}
+            >
               {image && (
                 <img
                   src={image}
@@ -366,7 +284,7 @@ function CandidateCard({
                 {isRecommended && (
                   <span className="badge badge-suggested" data-testid={`candidate-recommended-${candidate.planId}`}>
                     <Icon name="sparkle" size={13} />
-                    Suggested
+                    Recommended
                   </span>
                 )}
               </div>
@@ -379,85 +297,136 @@ function CandidateCard({
             </div>
 
             <div className="card-body">
-              <div className="card-index-row">
-                <span className="card-index-label">Option {entry.index + 1}</span>
-                <button
-                  type="button"
-                  className={`card-focus-button ${focused ? 'is-focused' : ''}`}
-                  data-testid={`card-focus-${entry.index + 1}`}
-                  aria-pressed={focused}
-                  tabIndex={frontTabIndex}
-                  onClick={() => onToggleFocus?.(entry.index)}
-                >
-                  <Icon name={focused ? 'check' : 'compass'} size={12} />
-                  {focused ? 'Focused' : 'Focus'}
-                </button>
-              </div>
-              <h3 className="card-destination">{destination || plan.destinationId}</h3>
-              {plan.title && <p className="card-title">{plan.title}</p>}
+              <span className="card-option-kicker">
+                {entriesCount > 1 ? `Option ${entry.index + 1}` : 'Recommended option'}
+              </span>
+              <h3 className="card-plan-name">{entry.personaTitle || plan.title || destination}</h3>
+              <p className="card-destination">
+                {destination || plan.destinationId} · {dayCount} {dayCount === 1 ? 'day' : 'days'}
+              </p>
+              {entry.bestForLine && <p className="card-best-for">{entry.bestForLine}</p>}
 
-              {showDifference && (
-                <p className={`card-difference card-difference--${entry.differenceType}`}>
-                  <Icon name={entry.differenceType === 'unique' ? 'sparkle' : 'route'} size={14} />
-                  <span>{entry.difference}</span>
-                </p>
-              )}
-
-              <div className="card-meta" aria-label="Trip summary">
-                <span>
-                  <Icon name="calendar" size={16} />
-                  {plan.days?.length || 0} {plan.days?.length === 1 ? 'day' : 'days'}
-                </span>
-                <span>
-                  <Icon name="landmark" size={16} />
-                  {activityCount} {activityCount === 1 ? 'activity' : 'activities'}
-                </span>
-                <span>
-                  <Icon name="utensils" size={16} />
-                  {entry.mix.meals} {entry.mix.meals === 1 ? 'meal' : 'meals'}
-                </span>
-                {entry.paceLabel && (
-                  <span>
-                    <Icon name="clock" size={16} />
-                    {entry.paceLabel}
+              <div className="card-key-facts">
+                <div className="card-fact">
+                  <span className="card-fact-label">Pace</span>
+                  <strong className="card-fact-value">{entry.paceLabel || 'Balanced pace'}</strong>
+                  <span className="card-fact-sub">
+                    {countLabel(activityCount, 'stop')}
+                    {entry.mix.meals > 0 ? ` · ${countLabel(entry.mix.meals, 'meal')}` : ''}
                   </span>
-                )}
+                </div>
+                <div className="card-fact">
+                  {cost.complete ? (
+                    <>
+                      <span className="card-fact-label">Total cost</span>
+                      <strong className="card-fact-value">{money(cost.knownTotal)}</strong>
+                      <span className="card-fact-sub">Verified total</span>
+                    </>
+                  ) : (
+                    <>
+                      <span className="card-fact-label">Known costs · partial</span>
+                      <strong className="card-fact-value card-fact-value--partial">
+                        {cost.knownTotal != null && cost.knownTotal > 0
+                          ? money(cost.knownTotal)
+                          : 'Price unverified'}
+                      </strong>
+                      <span className="card-fact-sub">
+                        {cost.knownTotal != null && cost.knownTotal > 0
+                          ? 'Excludes unverified items'
+                          : 'See breakdown in details'}
+                      </span>
+                    </>
+                  )}
+                </div>
               </div>
 
-              <div className="card-details">
-                <RankingLine ranking={rank} />
-                <CostLine cost={cost} />
-                <RoutingLine evidence={routing} />
-                <ChecksStrip evaluation={candidate.evaluation} routing={routing} />
-
-                {isInfeasible && warnings.length > 0 && (
-                  <p className="plan-note plan-note--danger">
-                    <Icon name="alert" size={15} />
-                    <span>Breaks trip constraints</span>
+              {highlightItems.length > 0 && (
+                <div className="card-highlights">
+                  <span className="card-section-label">Highlights</span>
+                  <p className="card-highlights-list">
+                    {highlightItems.map((item, idx) => (
+                      <Fragment key={`${item.placeId || item.name}-${idx}`}>
+                        {idx > 0 ? ' · ' : null}
+                        <a
+                          className="card-highlight-link"
+                          href={item.url}
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          data-plan-no-flip
+                          tabIndex={frontTabIndex}
+                          title={item.intro ? `${item.name} — ${item.intro}` : `Open guide for ${item.name}`}
+                        >
+                          {item.name}
+                        </a>
+                      </Fragment>
+                    ))}
                   </p>
-                )}
-              </div>
-
-              {canFlip && (
-                <button
-                  type="button"
-                  className="plan-flip-trigger"
-                  data-testid={`card-flip-${entry.index + 1}`}
-                  aria-pressed={flipped}
-                  aria-label={`Show what is different for option ${entry.index + 1}`}
-                  tabIndex={frontTabIndex}
-                  onClick={onToggleFlip}
-                >
-                  <span className="plan-flip-trigger-icon" aria-hidden="true">
-                    <Icon name="swap" size={16} />
-                  </span>
-                  <span className="plan-flip-trigger-text">
-                    <strong>What&apos;s different</strong>
-                    <small>Compare this plan</small>
-                  </span>
-                  <Icon name="arrowRight" size={15} className="plan-flip-trigger-arrow" aria-hidden="true" />
-                </button>
+                </div>
               )}
+
+              {isInfeasible && (
+                <div className="plan-infeasible-box" role="note">
+                  <p className="plan-infeasible-title">
+                    <Icon name="alert" size={15} />
+                    <span>Why this option cannot be selected</span>
+                  </p>
+                  <p className="plan-infeasible-reason">
+                    Breaks trip constraints
+                    {warnings[0]?.message || plan.failReason
+                      ? `: ${warnings[0]?.message || plan.failReason}`
+                      : '.'}
+                  </p>
+                </div>
+              )}
+
+              <details className="card-why-disclosure" data-plan-no-flip>
+                <summary className="card-why-summary">
+                  <span>Why this plan?</span>
+                  <span className="card-why-status">
+                    {status === 'FEASIBLE'
+                      ? 'Checks passed'
+                      : isInfeasible
+                        ? 'Constraint conflict'
+                        : 'Needs review'}
+                  </span>
+                </summary>
+                <div className="card-why-body">
+                  {plan.title && plan.title !== entry.personaTitle && (
+                    <p className="card-why-plan-title">{plan.title}</p>
+                  )}
+                  {showDifference && entry.difference && (
+                    <p className="card-difference">{entry.difference}</p>
+                  )}
+                  {rank.kind === 'ranked' && (
+                    <p className="card-why-rank">
+                      Rank #{rank.position}
+                      {rank.score100 != null ? ` · ${Number(rank.score100).toFixed(1)}/100` : ''}
+                    </p>
+                  )}
+                  <ul className="card-calm-notes">
+                    {calmNotes.map((note) => (
+                      <li
+                        key={`${note.title}-${note.detail}`}
+                        className={`card-calm-note card-calm-note--${note.tone}`}
+                      >
+                        <strong>{note.title}:</strong> {note.detail}
+                      </li>
+                    ))}
+                  </ul>
+                  {canFlip && (
+                    <button
+                      type="button"
+                      className="card-inline-flip"
+                      data-testid={`card-flip-${entry.index + 1}`}
+                      aria-pressed={flipped}
+                      tabIndex={frontTabIndex}
+                      onClick={onToggleFlip}
+                    >
+                      <Icon name="swap" size={14} /> Compare route by day
+                    </button>
+                  )}
+                </div>
+              </details>
             </div>
           </div>
 
@@ -501,8 +470,18 @@ function CandidateCard({
                   </div>
                   <div>
                     <span>Known cost</span>
-                    <strong>{money(cost.knownTotal)}</strong>
-                    <small>{cost.complete ? 'verified total' : 'partial total'}</small>
+                    <strong>
+                      {cost.complete || (cost.knownTotal != null && cost.knownTotal > 0)
+                        ? money(cost.knownTotal)
+                        : 'Price unverified'}
+                    </strong>
+                    <small>
+                      {cost.complete
+                        ? 'verified total'
+                        : cost.knownTotal != null && cost.knownTotal > 0
+                          ? 'partial total'
+                          : 'unverified'}
+                    </small>
                   </div>
                 </div>
 
@@ -527,34 +506,33 @@ function CandidateCard({
 
       <div className="card-footer-action">
         <div className="card-action-buttons">
+          <Link className="btn btn-sm btn-outline" to={detailUrl}>
+            View details
+          </Link>
           <button
             type="button"
             className={`btn btn-sm ${
-              selected ? 'btn-selected-active' : isInfeasible ? 'btn-disabled' : 'btn-outline'
+              selected ? 'btn-selected-active' : isInfeasible ? 'btn-disabled' : 'btn-primary'
             }`}
             disabled={isInfeasible}
             title={
               isInfeasible
-                ? 'Cannot choose an infeasible plan. Adjust your request first.'
+                ? 'Cannot select an infeasible plan. Adjust your request first.'
                 : selected
-                  ? 'This plan is selected for your trip'
-                  : 'Choose this plan for your trip'
+                  ? 'This plan is saved to My Trips'
+                  : 'Choose this plan'
             }
             onClick={() => onSelect?.(candidate)}
           >
             {selected ? (
               <>
                 <Icon name="check" size={15} />
-                Selected
+                Chosen
               </>
             ) : (
-              'Choose this plan'
+              'Choose plan'
             )}
           </button>
-          <Link className="btn btn-sm btn-primary" to={detailUrl}>
-            {selected ? 'Open details' : 'View details'}
-            <Icon name="arrowRight" size={15} />
-          </Link>
         </div>
       </div>
     </article>
@@ -576,7 +554,10 @@ function ComparisonMatrix({
     const costValues = entries.map((entry) => {
       const cost = getCandidateCost(entry.candidate)
       return {
-        display: money(cost.knownTotal),
+        display:
+          cost.complete || (cost.knownTotal != null && cost.knownTotal > 0)
+            ? money(cost.knownTotal)
+            : 'Price unverified',
         detail: cost.missing.length
           ? `${countLabel(cost.missing.length, 'cost item')} unverified`
           : 'All costs known',
@@ -786,7 +767,7 @@ function ComparisonMatrix({
   )
 }
 
-function DayByDayComparison({ entries, activeIndex, onHover }) {
+function DayByDayComparison({ entries, activeIndex, onHover, placesById }) {
   const dayNumbers = [
     ...new Set(entries.flatMap((entry) => entry.dayStats.map((day) => day.dayNumber))),
   ].sort((a, b) => a - b)
@@ -868,18 +849,37 @@ function DayByDayComparison({ entries, activeIndex, onHover }) {
                     </span>
                     {route && route.stops.length > 0 ? (
                       <ol className="route-stop-list">
-                        {route.stops.map((stop) => (
-                          <li
-                            className={stop.unique ? 'route-stop route-stop--unique' : 'route-stop'}
-                            key={`${entry.id}-${entry.index}-${stop.activityId}`}
-                          >
-                            <span className="route-stop-time">{stop.startTime}</span>
-                            <span className="route-stop-name">{stop.name}</span>
-                            {stop.unique && (
-                              <span className="route-stop-unique">Unique</span>
-                            )}
-                          </li>
-                        ))}
+                        {route.stops.map((stop) => {
+                          const place =
+                            (stop.placeId &&
+                              (placesById?.get?.(String(stop.placeId)) || placesById?.[stop.placeId])) ||
+                            null
+                          const stopSourceUrl = safeSourceUrl(place?.sourceUrl)
+                          return (
+                            <li
+                              className={stop.unique ? 'route-stop route-stop--unique' : 'route-stop'}
+                              key={`${entry.id}-${entry.index}-${stop.activityId}`}
+                            >
+                              <span className="route-stop-time">{stop.startTime}</span>
+                              {stopSourceUrl ? (
+                                <a
+                                  className="card-highlight-link route-stop-name"
+                                  href={stopSourceUrl}
+                                  target="_blank"
+                                  rel="noreferrer noopener"
+                                  title={place?.descriptionEn || place?.description || place?.intro || stop.name}
+                                >
+                                  {stop.name}
+                                </a>
+                              ) : (
+                                <span className="route-stop-name">{stop.name}</span>
+                              )}
+                              {stop.unique && (
+                                <span className="route-stop-unique">Unique</span>
+                              )}
+                            </li>
+                          )
+                        })}
                       </ol>
                     ) : (
                       <p className="route-stop-empty muted small">No stops planned.</p>
@@ -927,6 +927,67 @@ export default function CandidateComparison({
     () => compareCandidatePlans(candidates, placesById),
     [candidates, placesById]
   )
+  const cardVisuals = useMemo(() => {
+    const usedUrls = new Set()
+    const usedArchetypes = new Set()
+    const urlCounts = new Map()
+    const raw = entries.map((entry) => {
+      const plan = entry.plan || {}
+      const resolvedDestination = resolveDestinationName(plan.destinationId, placesById)
+      const destination =
+        getDestinationLabel(plan.destinationId, resolvedDestination, plan.title) ||
+        resolvedDestination ||
+        plan.destinationId
+
+      const candidatePlaceIds = [
+        entry.leadPlaceId,
+        ...(entry.uniquePlaceIds || []),
+        ...(entry.sightseeingPlaceIds || []),
+        ...(entry.placeIds || []),
+      ].filter(Boolean)
+
+      let chosen = null
+      for (const pid of candidatePlaceIds) {
+        const url = getPlaceImageUrl(pid)
+        if (url && !usedUrls.has(url)) {
+          chosen = url
+          break
+        }
+      }
+      if (!chosen && entry.leadPlaceId) {
+        chosen = getPlaceImageUrl(entry.leadPlaceId)
+      }
+      if (!chosen) {
+        chosen = plan.image || getDestinationImage(plan.destinationId, destination, plan.title)
+      }
+      if (chosen) {
+        usedUrls.add(chosen)
+        urlCounts.set(chosen, (urlCounts.get(chosen) || 0) + 1)
+      }
+
+      const archetypePool = []
+      if (entry.uniquePlaceIds?.length > 0) archetypePool.push('Explorer')
+      if (entry.paceLabel === 'Relaxed pace') archetypePool.push('Relaxed')
+      else if (entry.paceLabel === 'Packed pace') archetypePool.push('Packed')
+      else archetypePool.push('Balanced')
+      archetypePool.push('Classic', 'Scenic', 'Curated')
+      const archetype =
+        archetypePool.find((label) => !usedArchetypes.has(label)) || `Style ${entry.index + 1}`
+      usedArchetypes.add(archetype)
+
+      return { key: `${entry.id}-${entry.index}`, url: chosen, archetype }
+    })
+
+    const map = new Map()
+    for (const item of raw) {
+      map.set(item.key, {
+        url: item.url,
+        sharedFallback: Boolean(item.url && (urlCounts.get(item.url) || 0) > 1),
+        archetype: item.archetype,
+      })
+    }
+    return map
+  }, [entries, placesById])
   const [hoveredIndex, setHoveredIndex] = useState(null)
   const [focusedIndex, setFocusedIndex] = useState(null)
   const [flippedIndexes, setFlippedIndexes] = useState(() => new Set())
@@ -1014,47 +1075,32 @@ export default function CandidateComparison({
         </div>
       </div>
 
-      {sameDestinationPlans && (
-        <p className="same-destination-note">
-          <Icon name="info" size={15} />
-          <span>
-            Same destination, different plans — the route previews below show exactly which
-            stops and days change.
-          </span>
-        </p>
-      )}
-
-      <div className="results-verification">
-        <p className="results-verification-note">
-          <Icon name="info" size={15} />
-          <span>
-            Statuses, costs, and route checks reflect the verification results available for
-            each plan. Unverified details stay labeled and are never counted as confirmed.
-          </span>
-        </p>
-        {notice}
-      </div>
+      <CompactStatusBar sameDestinationPlans={sameDestinationPlans} notice={notice} />
 
       <div className="cards plan-comparison-grid">
-        {entries.map((entry) => (
-          <CandidateCard
-            key={`${entry.id}-${entry.index}`}
-            candidate={entry.candidate}
-            entry={entry}
-            ranking={ranking}
-            selected={Boolean(selectedPlanId && selectedPlanId === entry.id)}
-            placesById={placesById}
-            onSelect={onSelectPlan}
-            showDifference={entries.length > 1}
-            active={activeIndex == null ? null : activeIndex === entry.index}
-            focused={safeFocusedIndex === entry.index}
-            flipped={flippedIndexes.has(entry.index)}
-            canFlip={canFlip}
-            onHover={setHoveredIndex}
-            onToggleFocus={toggleFocus}
-            onToggleFlip={() => toggleCardFlip(entry.index)}
-          />
-        ))}
+        {entries.map((entry) => {
+          const visual = cardVisuals.get(`${entry.id}-${entry.index}`)
+          return (
+            <CandidateCard
+              key={`${entry.id}-${entry.index}`}
+              candidate={entry.candidate}
+              entry={entry}
+              entriesCount={entries.length}
+              ranking={ranking}
+              selected={Boolean(selectedPlanId && selectedPlanId === entry.id)}
+              placesById={placesById}
+              coverImage={visual?.url}
+              sharedFallbackImage={visual?.sharedFallback}
+              onSelect={onSelectPlan}
+              showDifference={entries.length > 1}
+              active={activeIndex == null ? null : activeIndex === entry.index}
+              flipped={flippedIndexes.has(entry.index)}
+              canFlip={canFlip}
+              onHover={setHoveredIndex}
+              onToggleFlip={() => toggleCardFlip(entry.index)}
+            />
+          )
+        })}
         {pendingSkeletonCount > 0 &&
           Array.from({ length: pendingSkeletonCount }, (_, idx) => (
             <PlanSkeletonCard key={`pending-skeleton-${idx}`} />
@@ -1074,6 +1120,7 @@ export default function CandidateComparison({
             entries={entries}
             activeIndex={activeIndex}
             onHover={setHoveredIndex}
+            placesById={placesById}
           />
         </>
       )}

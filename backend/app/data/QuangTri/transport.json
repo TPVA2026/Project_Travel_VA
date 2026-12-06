@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "TPVA83_QUANGTRI_TRANSPORT_01",
+    "destinationId": "VN_44",
+    "fromDestinationId": "VN_01",
+    "from": "Hanoi",
+    "to": "Dong Hoi",
+    "kindOfTransport": "flight",
+    "price": 787181,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-ha-noi-di-quang-binh.24.46.vi",
+    "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  },
+  {
+    "id": "TPVA83_QUANGTRI_TRANSPORT_02",
+    "destinationId": "VN_44",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Dong Hoi",
+    "kindOfTransport": "flight",
+    "price": 1542781,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-ho-chi-minh-di-quang-binh.29.46.vi",
+    "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  }
+]

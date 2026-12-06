@@ -1,0 +1,551 @@
+/* ==========================================================================
+   Compare Plans Page (/results) UX enhancements
+   Uses existing --rv-* tokens from index.css
+   ========================================================================== */
+
+.trip-summary-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.trip-summary-title {
+  margin: 0;
+  color: var(--rv-ink);
+  font-size: 1.12rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.trip-summary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.trip-summary-edit,
+.trip-summary-save {
+  white-space: nowrap;
+}
+
+/* Compact 1-line streaming progress bar once >=1 candidate has arrived */
+.streaming-progress-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid rgba(164, 91, 40, 0.25);
+  border-radius: var(--rv-radius-md);
+  background: linear-gradient(90deg, #fffaf6 0%, var(--rv-sand) 100%);
+  color: var(--rv-ink);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.streaming-progress-dot {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--rv-terra);
+  box-shadow: 0 0 0 4px rgba(164, 91, 40, 0.16);
+}
+
+.streaming-progress-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.streaming-progress-count {
+  flex: none;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--rv-paper);
+  border: 1px solid var(--rv-line);
+  color: var(--rv-terra-dark);
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+/* Unified compact status & verification bar above comparison cards */
+.results-status-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 11px 14px;
+  border: 1px solid var(--rv-line);
+  border-radius: var(--rv-radius-md);
+  background: var(--rv-paper);
+  box-shadow: var(--rv-shadow-sm);
+}
+
+.results-status-bar-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+}
+
+.results-status-bar .same-destination-note,
+.results-status-bar .results-verification-note {
+  flex: 1 1 280px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--rv-ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.status-guide-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.status-guide-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--rv-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Subtle visual differentiation when cards share a destination fallback image */
+.plan-card--variant-0 {
+  border-top: 3px solid var(--rv-terra);
+}
+
+.plan-card--variant-1 {
+  border-top: 3px solid var(--rv-ink);
+}
+
+.plan-card--variant-2 {
+  border-top: 3px solid var(--rv-green);
+}
+
+.plan-card .img-wrap.candidate-img-wrap {
+  height: 172px;
+}
+
+.candidate-img-wrap--crop-0 img {
+  object-position: 18% center;
+}
+
+.candidate-img-wrap--crop-1 img {
+  object-position: center 35%;
+}
+
+.candidate-img-wrap--crop-2 img {
+  object-position: 82% center;
+}
+
+.candidate-img-wrap--crop-0::after,
+.candidate-img-wrap--crop-1::after,
+.candidate-img-wrap--crop-2::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.candidate-img-wrap--crop-0::after {
+  background: linear-gradient(180deg, rgba(164, 91, 40, 0.06) 0%, rgba(23, 47, 73, 0.14) 100%);
+}
+
+.candidate-img-wrap--crop-1::after {
+  background: linear-gradient(180deg, rgba(23, 47, 73, 0.05) 0%, rgba(23, 47, 73, 0.16) 100%);
+}
+
+.candidate-img-wrap--crop-2::after {
+  background: linear-gradient(180deg, rgba(31, 122, 77, 0.06) 0%, rgba(23, 47, 73, 0.14) 100%);
+}
+
+/* Calm sentence-case badges on comparison cards */
+.plan-card .card-badges .badge,
+.plan-card .badge-FEASIBLE,
+.plan-card .badge-INFEASIBLE,
+.plan-card .badge-UNVERIFIED,
+.plan-card .badge-suggested {
+  padding: 4px 10px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+/* Redesigned card front hierarchy */
+.card-option-kicker {
+  display: inline-block;
+  color: var(--rv-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.card-plan-name {
+  margin: 4px 0 3px;
+  color: var(--rv-ink);
+  font-size: 1.22rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.plan-card .card-destination {
+  margin: 0;
+  color: var(--rv-ink-soft);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+.card-best-for {
+  margin: 6px 0 0;
+  color: var(--rv-muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.card-key-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 12px;
+  margin: 14px 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--rv-line);
+  border-bottom: 1px solid var(--rv-line);
+}
+
+.card-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.card-fact-label {
+  color: var(--rv-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.card-fact-value {
+  color: var(--rv-ink);
+  font-size: 0.96rem;
+  font-weight: 800;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.card-fact-value--partial {
+  color: var(--rv-ink-soft);
+}
+
+.card-fact-sub {
+  color: var(--rv-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.card-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0 0 12px;
+}
+
+.card-section-label {
+  color: var(--rv-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.card-highlights-list {
+  margin: 0;
+  color: var(--rv-ink);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.card-highlight-link {
+  color: var(--rv-ink);
+  text-decoration: underline;
+  text-decoration-color: rgba(164, 91, 40, 0.45);
+  text-underline-offset: 2px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.card-highlight-link:hover,
+.card-highlight-link:focus-visible {
+  color: var(--rv-terra-dark);
+  text-decoration-color: var(--rv-terra);
+}
+
+/* Collapsible "Why this plan?" disclosure */
+.card-why-disclosure {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--rv-line);
+}
+
+.card-why-summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  color: var(--rv-ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.3;
+  list-style: none;
+  cursor: pointer;
+}
+
+.card-why-summary::-webkit-details-marker {
+  display: none;
+}
+
+.card-why-summary::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-left: 2px;
+  border-right: 1.75px solid var(--rv-muted);
+  border-bottom: 1.75px solid var(--rv-muted);
+  transform: rotate(45deg) translateY(-1px);
+  transition: transform 0.18s ease;
+}
+
+.card-why-disclosure[open] .card-why-summary::after {
+  transform: rotate(-135deg) translateY(-1px);
+}
+
+.card-why-summary:focus-visible {
+  outline: 2px solid rgba(164, 91, 40, 0.45);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.card-why-status {
+  margin-left: auto;
+  color: var(--rv-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.card-why-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 0 2px;
+  color: var(--rv-ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.card-why-plan-title,
+.card-why-rank,
+.card-why-body .card-difference {
+  margin: 0;
+  color: var(--rv-ink-soft);
+  font-size: 0.79rem;
+  line-height: 1.4;
+}
+
+.card-why-plan-title {
+  color: var(--rv-ink);
+  font-weight: 700;
+}
+
+.card-why-rank {
+  color: var(--rv-terra-dark);
+  font-weight: 700;
+}
+
+.card-calm-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card-calm-note {
+  padding: 7px 10px;
+  border-left: 3px solid var(--rv-line-strong);
+  border-radius: var(--rv-radius-sm);
+  background: var(--rv-sand);
+  color: var(--rv-ink-soft);
+  font-size: 0.77rem;
+  line-height: 1.4;
+}
+
+.card-calm-note strong {
+  color: var(--rv-ink);
+}
+
+.card-calm-note--ok {
+  border-left-color: var(--rv-green);
+  background: #f5fbf7;
+}
+
+.card-calm-note--warn {
+  border-left-color: var(--rv-amber);
+  background: #fdf9ef;
+}
+
+.card-calm-note--danger {
+  border-left-color: var(--rv-red);
+  background: var(--rv-red-soft);
+}
+
+.card-calm-note--neutral {
+  border-left-color: var(--rv-line-strong);
+  background: var(--rv-sand);
+}
+
+.card-inline-flip {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  margin-top: 2px;
+  padding: 6px 10px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: var(--rv-radius-sm);
+  background: var(--rv-paper);
+  color: var(--rv-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.card-inline-flip:hover {
+  border-color: var(--rv-terra);
+  background: var(--rv-sand);
+}
+
+.card-inline-flip:focus-visible {
+  outline: 2px solid rgba(164, 91, 40, 0.45);
+  outline-offset: 2px;
+}
+
+/* Infeasible card treatment */
+.plan-card--infeasible {
+  border-color: #f2b8b2;
+  background: #fffdfd;
+}
+
+.plan-card--infeasible .img-wrap img,
+.plan-card--infeasible .plan-back-media img {
+  opacity: 0.88;
+  filter: grayscale(30%) contrast(0.96);
+}
+
+.plan-infeasible-box {
+  margin-top: 4px;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border: 1px solid #f2b8b2;
+  border-radius: var(--rv-radius-sm);
+  background: var(--rv-red-soft);
+}
+
+.plan-infeasible-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 4px;
+  color: var(--rv-red);
+  font-size: 0.71rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.plan-infeasible-reason {
+  margin: 0;
+  color: #7a1b14;
+  font-size: 0.79rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Keep streaming skeleton slots visually stable */
+.plan-card--skeleton {
+  min-height: 480px;
+}
+
+/* Allow all days on card back to scroll cleanly if 3+ days */
+.plan-back-route-days {
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.results-page .card-action-buttons {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 10px;
+}
+
+.results-page .card-action-buttons .btn-sm {
+  min-height: 42px;
+  font-size: 0.88rem;
+  line-height: 1.25;
+  white-space: normal;
+}
+
+/* Size collapsed cards by front face height instead of stretched hidden back face */
+.plan-flip-card .plan-flip-inner {
+  position: relative;
+}
+
+.plan-flip-card .plan-flip-inner:not(.is-flipped) .plan-face-back {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.plan-flip-card .plan-flip-inner.is-flipped .plan-face-front {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+@media (max-width: 1040px) {
+  .plan-comparison-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 620px) {
+  .trip-summary-head {
+    align-items: flex-start;
+  }
+
+  .trip-summary-actions {
+    width: 100%;
+  }
+}

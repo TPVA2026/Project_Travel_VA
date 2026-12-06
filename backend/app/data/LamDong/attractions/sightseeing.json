@@ -1774,25 +1774,70 @@
   {
     "id": "OTM_VN_68_W263418651",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Da Lat Railway Station",
-    "source": "OpenTripMap",
-    "sourceId": "W263418651",
-    "sourceUrl": "https://opentripmap.com/en/card/W263418651",
-    "kinds": "railway_stations,industrial_facilities,interesting_places",
-    "rate": 3,
+    "city": "Da Lat",
+    "name": "Ga Đà Lạt",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.941512107849121,
     "longitude": 108.45445251464844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
+    "priceVnd": 50000,
+    "durationMin": 45,
+    "openingHours": "07:30 - 17:00",
+    "cityEn": "Da Lat",
     "nameEn": "Da Lat Railway Station",
-    "intro": "Da Lat Railway Station is mapped as a railway station.",
-    "introEvidence": "place_metadata",
+    "intro": "Da Lat Railway Station (Ga Đà Lạt) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/W263418651"
-    ]
+      "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    ],
+    "category": "sightseeing",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W263418651",
+      "sourceUrl": "https://opentripmap.com/en/card/W263418651",
+      "name": "Da Lat Railway Station",
+      "kinds": "railway_stations,industrial_facilities,interesting_places",
+      "rate": 3
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W263418651",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "priceNotes": "No station entry price found. The optional Da Lat - Trai Mat train ride is listed at 60,000-148,000 VND per adult one way, depending on seat. Table: 50,000 VND station visit ticket; Trai Mat train ticket 150,000 VND.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Station visit allowance; the optional train ride takes about 30 minutes each way.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Ga Đà Lạt",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Ga+Da+Lat",
+      "priceText": "50.000 VND (vé tham quan) - 150.000 VND (vé tàu Trại Mát)",
+      "openingHoursText": "07:30 - 17:00",
+      "latitude": 11.9412,
+      "longitude": 108.4545
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ga+Da+Lat",
+    "ticketPricesVnd": {
+      "adult": 50000,
+      "child": null
+    },
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_68_Q74903337",
@@ -1821,25 +1866,75 @@
   {
     "id": "OTM_VN_68_N5274759821",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Dinh III",
-    "source": "OpenTripMap",
-    "sourceId": "N5274759821",
-    "sourceUrl": "https://opentripmap.com/en/card/N5274759821",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 2,
+    "city": "Da Lat",
+    "name": "Dinh III Bảo Đại",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.930047035217285,
     "longitude": 108.42967224121094,
     "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "Dinh III",
-    "intro": "OpenTripMap records Dinh III as a point of interest. A specific description is not yet available.",
-    "introEvidence": "limited_metadata",
+    "durationMin": 60,
+    "openingHours": "07:00 - 17:30",
+    "cityEn": "Da Lat",
+    "nameEn": "Bao Dai Summer Palace (Palace III)",
+    "intro": "Bao Dai Summer Palace (Palace III) (Dinh III Bảo Đại) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N5274759821"
-    ]
+      "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    ],
+    "category": "sightseeing",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N5274759821",
+      "sourceUrl": "https://opentripmap.com/en/card/N5274759821",
+      "name": "Dinh III",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 2
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N5274759821",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": null,
+      "child": 25000
+    },
+    "priceRangeVnd": {
+      "min": 40000,
+      "max": 50000,
+      "scope": "perPerson"
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "priceNotes": "Source is inconsistent: about 40,000 VND in the text, 50,000 VND in its price table. Table: 40,000 VND, 07:00 - 17:30.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Dinh Bảo Đại III (Dinh 3)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dinh+3+Bao+Dai+Da+Lat",
+      "priceText": "40.000 VND",
+      "openingHoursText": "07:00 - 17:30",
+      "latitude": 11.9308,
+      "longitude": 108.4295
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dinh+3+Bao+Dai+Da+Lat",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_68_N7004037185",
@@ -2212,25 +2307,63 @@
   {
     "id": "OTM_VN_68_N1160978736",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Tuyen Lam Lake",
-    "source": "OpenTripMap",
-    "sourceId": "N1160978736",
-    "sourceUrl": "https://opentripmap.com/en/card/N1160978736",
-    "kinds": "view_points,other,interesting_places",
-    "rate": 1,
+    "city": "Da Lat",
+    "name": "Hồ Tuyền Lâm",
     "latitude": 11.899538040161133,
     "longitude": 108.4372329711914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "24/7",
+    "cityEn": "Da Lat",
     "nameEn": "Tuyen Lam Lake",
-    "intro": "Tuyen Lam Lake is mapped as a viewpoint.",
-    "introEvidence": "place_metadata",
+    "intro": "Tuyen Lam Lake (Hồ Tuyền Lâm) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N1160978736"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat"
+    ],
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 24/24.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Hồ Tuyền Lâm",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 11.8985,
+      "longitude": 108.4285
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N1160978736",
+      "sourceUrl": "https://opentripmap.com/en/card/N1160978736",
+      "kinds": "view_points,other,interesting_places",
+      "rate": 1,
+      "name": "Tuyen Lam Lake"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N1160978736",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_68_N6193892886",
@@ -2994,25 +3127,64 @@
   {
     "id": "OTM_VN_68_W473551454",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Doi Mong Mo Tourist Site",
-    "source": "OpenTripMap",
-    "sourceId": "W473551454",
-    "sourceUrl": "https://opentripmap.com/en/card/W473551454",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Da Lat",
+    "name": "Đồi Mộng Mơ",
     "latitude": 11.979299545288086,
     "longitude": 108.44529724121094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "Doi Mong Mo Tourist Site",
-    "intro": "Doi Mong Mo Tourist Site is mapped as a resort.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 250000,
+    "durationMin": 120,
+    "openingHours": "07:30 - 17:00",
+    "cityEn": "Da Lat",
+    "nameEn": "Dream Hill (Doi Mong Mo)",
+    "intro": "Dream Hill (Doi Mong Mo) (Đồi Mộng Mơ) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/way/473551454"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat"
+    ],
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 250.000 VND; 07:30 - 17:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đồi Mộng Mơ",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
+      "priceText": "250.000 VND",
+      "openingHoursText": "07:30 - 17:00",
+      "latitude": 11.9792,
+      "longitude": 108.4465
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W473551454",
+      "sourceUrl": "https://opentripmap.com/en/card/W473551454",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1,
+      "name": "Doi Mong Mo Tourist Site"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W473551454",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_68_N5478294951",
@@ -3339,25 +3511,69 @@
   {
     "id": "OTM_VN_68_N6861462190",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Xuan Huong Lake",
-    "source": "OpenTripMap",
-    "sourceId": "N6861462190",
-    "sourceUrl": "https://opentripmap.com/en/card/N6861462190",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Da Lat",
+    "name": "Hồ Xuân Hương",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.941580772399902,
     "longitude": 108.44429779052734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "24/7",
+    "cityEn": "Da Lat",
     "nameEn": "Xuan Huong Lake",
-    "intro": "OpenTripMap records Xuan Huong Lake as a point of interest. A specific description is not yet available.",
-    "introEvidence": "limited_metadata",
+    "intro": "Xuan Huong Lake (Hồ Xuân Hương) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N6861462190"
-    ]
+      "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    ],
+    "category": "sightseeing",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N6861462190",
+      "sourceUrl": "https://opentripmap.com/en/card/N6861462190",
+      "name": "Xuan Huong Lake",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N6861462190",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": 0
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "priceNotes": "Source lists the lake as free (\"Miễn phí\"). Table: free, open 24/24.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Hồ Xuân Hương",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Xuan+Huong+Da+Lat",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 11.9438,
+      "longitude": 108.4445
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+Xuan+Huong+Da+Lat",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_68_N5872808085",
@@ -3615,25 +3831,63 @@
   {
     "id": "OTM_VN_68_W407704132",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Da Lat Night Market",
-    "source": "OpenTripMap",
-    "sourceId": "W407704132",
-    "sourceUrl": "https://opentripmap.com/en/card/W407704132",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Da Lat",
+    "name": "Chợ đêm Đà Lạt",
     "latitude": 11.942008972167969,
     "longitude": 108.43716430664062,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "17:00 - 23:59",
+    "cityEn": "Da Lat",
     "nameEn": "Da Lat Night Market",
-    "intro": "Da Lat Night Market is mapped as a market.",
-    "introEvidence": "place_metadata",
+    "intro": "Da Lat Night Market (Chợ đêm Đà Lạt) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/way/407704132"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat"
+    ],
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 17:00 - 03:00. Table gives 17:00 - 03:00; the window is cut at midnight for daily planning.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chợ đêm Đà Lạt",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat",
+      "priceText": "Miễn phí",
+      "openingHoursText": "17:00 - 03:00",
+      "latitude": 11.9424,
+      "longitude": 108.4372
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "W407704132",
+      "sourceUrl": "https://opentripmap.com/en/card/W407704132",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1,
+      "name": "Da Lat Night Market"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/W407704132",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_68_N4644382089",
@@ -4374,25 +4628,65 @@
   {
     "id": "OTM_VN_68_N5065340922",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Cau Dat Tea hill",
-    "source": "OpenTripMap",
-    "sourceId": "N5065340922",
-    "sourceUrl": "https://opentripmap.com/en/card/N5065340922",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
+    "city": "Da Lat",
+    "name": "Đồi Chè Cầu Đất",
     "latitude": 11.878737449645996,
     "longitude": 108.56082916259766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "Cau Dat Tea hill",
-    "intro": "OpenTripMap records Cau Dat Tea hill as a point of interest. A specific description is not yet available.",
-    "introEvidence": "limited_metadata",
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "07:00 - 17:30",
+    "cityEn": "Da Lat",
+    "nameEn": "Cau Dat Tea Hill",
+    "intro": "Cau Dat Tea Hill (Đồi Chè Cầu Đất) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N5065340922"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat"
+    ],
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 07:00 - 17:30.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đồi Chè Cầu Đất",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat",
+      "priceText": "Miễn phí",
+      "openingHoursText": "07:00 - 17:30",
+      "latitude": 11.9362,
+      "longitude": 108.5685
+    },
+    "curatedOn": "2026-12-05",
+    "distanceNote": "About 15-20 km from central Da Lat. Outside the main sightseeing cluster.",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N5065340922",
+      "sourceUrl": "https://opentripmap.com/en/card/N5065340922",
+      "kinds": "other,unclassified_objects,interesting_places,tourist_object",
+      "rate": 1,
+      "name": "Cau Dat Tea hill"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N5065340922",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "coordinateConflictKm": 6.44
   },
   {
     "id": "OTM_VN_68_N5662987522",
@@ -4554,5 +4848,59 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7962958985"
     ]
+  },
+  {
+    "id": "ATTR_VN_68_LAM_VIEN_SQUARE",
+    "destinationId": "VN_68",
+    "name": "Quảng trường Lâm Viên",
+    "nameEn": "Lam Vien Square",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "category": "sightseeing",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
+    "priceVnd": 0,
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 24/24.",
+    "openingHours": "24/7",
+    "openingHoursSourceType": "user_provided_table",
+    "durationMin": 45,
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Quảng trường Lâm Viên",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
+      "priceText": "Miễn phí",
+      "openingHoursText": "24/24",
+      "latitude": 11.9404,
+      "longitude": 108.4426
+    },
+    "curatedOn": "2026-12-05",
+    "intro": "Lam Vien Square (Quảng trường Lâm Viên) in the Da Lat area.",
+    "introEvidence": "curated_name",
+    "introSources": [
+      "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat"
+    ],
+    "missingFields": [],
+    "latitude": 11.9404,
+    "longitude": 108.4426,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
+    "coordinateKind": "USER_PROVIDED_POINT"
   }
 ]

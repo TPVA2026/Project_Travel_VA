@@ -1,1 +1,2304 @@
-[]
+[
+  {
+    "id": "HOTEL_VN_44_EASY_TIGER_HOSTEL_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Easy Tiger Hostel Phong Nha",
+    "nameEn": "Easy Tiger Hostel Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5812,
+    "longitude": 106.2835,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 200000,
+      "max": 450000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Easy+Tiger+Hostel+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Easy Tiger Hostel Phong Nha",
+      "priceText": "200.000 - 450.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_CENTRAL_BACKPACKERS_HOSTEL_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Central Backpackers Hostel Phong Nha",
+    "nameEn": "Central Backpackers Hostel Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5825,
+    "longitude": 106.2842,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 200000,
+      "max": 400000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Central+Backpackers+Hostel+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Central Backpackers Hostel Phong Nha",
+      "priceText": "200.000 - 400.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_NAM_ANH_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Nam Anh Hotel Đồng Hới",
+    "nameEn": "Nam Anh Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "12 Nguyễn Du, Phường Đồng Mỹ, TP. Đồng Hới",
+    "latitude": 17.4685,
+    "longitude": 106.6252,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 250000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 250000,
+      "max": 450000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nam+Anh+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nam Anh Hotel Đồng Hới",
+      "priceText": "250.000 - 450.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_DOLPHIN_HOMESTAY_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Dolphin Homestay Đồng Hới",
+    "nameEn": "Dolphin Homestay Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "42 Nguyễn Thị Định, Xã Bảo Ninh, TP. Đồng Hới",
+    "latitude": 17.4721,
+    "longitude": 106.6345,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 280000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 280000,
+      "max": 500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dolphin+Homestay+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Dolphin Homestay Đồng Hới",
+      "priceText": "280.000 - 500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_THIEN_THANH_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Thiên Thanh Hotel Đồng Hới",
+    "nameEn": "Thiên Thanh Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "33 Cô Tám, Phường Hải Đình, TP. Đồng Hới",
+    "latitude": 17.4662,
+    "longitude": 106.6238,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 300000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 300000,
+      "max": 550000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thien+Thanh+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Thiên Thanh Hotel Đồng Hới",
+      "priceText": "300.000 - 550.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_PHONG_NHA_COCO_HOUSE",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Phong Nha Coco House",
+    "nameEn": "Phong Nha Coco House",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Hà Lời, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5865,
+    "longitude": 106.2812,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 320000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 320000,
+      "max": 600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Coco+House",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Phong Nha Coco House",
+      "priceText": "320.000 - 600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_BINH_MINH_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Bình Minh Hotel Đồng Hới",
+    "nameEn": "Bình Minh Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "65 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
+    "latitude": 17.4812,
+    "longitude": 106.6258,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 350000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 350000,
+      "max": 550000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Binh+Minh+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Bình Minh Hotel Đồng Hới",
+      "priceText": "350.000 - 550.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_PHONG_NHA_RIVER_HOUSE",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Phong Nha River House",
+    "nameEn": "Phong Nha River House",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Xuân Sơn, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5842,
+    "longitude": 106.2855,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 350000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 350000,
+      "max": 650000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+River+House",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Phong Nha River House",
+      "priceText": "350.000 - 650.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_LOC_PHAT_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Lộc Phát Hotel Đồng Hới",
+    "nameEn": "Lộc Phát Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "18 Phan Bội Châu, Phường Đồng Mỹ, TP. Đồng Hới",
+    "latitude": 17.4692,
+    "longitude": 106.6225,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 380000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 380000,
+      "max": 600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Loc+Phat+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Lộc Phát Hotel Đồng Hới",
+      "priceText": "380.000 - 600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_HUONG_GIANG_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Hương Giang Hotel Đồng Hới",
+    "nameEn": "Hương Giang Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "51 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
+    "latitude": 17.4795,
+    "longitude": 106.6262,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 400000,
+      "max": 650000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Huong+Giang+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Hương Giang Hotel Đồng Hới",
+      "priceText": "400.000 - 650.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_JUNGLE_BOSS_HOMESTAY_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Jungle Boss Homestay Phong Nha",
+    "nameEn": "Jungle Boss Homestay Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5805,
+    "longitude": 106.2828,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 400000,
+      "max": 700000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Jungle+Boss+Homestay+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Jungle Boss Homestay Phong Nha",
+      "priceText": "400.000 - 700.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_GEMININ_QUANG_BINH_HOTEL",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Geminin Quang Binh Hotel",
+    "nameEn": "Geminin Quang Binh Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "56 Nguyễn Du, Phường Đồng Mỹ, TP. Đồng Hới",
+    "latitude": 17.4678,
+    "longitude": 106.6258,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 420000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 420000,
+      "max": 680000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Geminin+Quang+Binh+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Geminin Quang Binh Hotel",
+      "priceText": "420.000 - 680.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_NGUYEN_SHACK_PHONG_NHA_ECO_RESORT",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Nguyen Shack Phong Nha Eco Resort",
+    "nameEn": "Nguyen Shack Phong Nha Eco Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Cù Lạc 2, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5715,
+    "longitude": 106.2652,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 450000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 450000,
+      "max": 800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nguyen+Shack+Phong+Nha+Eco+Resort",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nguyen Shack Phong Nha Eco Resort",
+      "priceText": "450.000 - 800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_DUC_NINH_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Đức Ninh Hotel Đồng Hới",
+    "nameEn": "Đức Ninh Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "72 Trần Hưng Đạo, Phường Đồng Phú, TP. Đồng Hới",
+    "latitude": 17.4725,
+    "longitude": 106.6152,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 450000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 450000,
+      "max": 700000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Duc+Ninh+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đức Ninh Hotel Đồng Hới",
+      "priceText": "450.000 - 700.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_HERITAGE_BY_NIGHT_HOTEL_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Heritage By Night Hotel Phong Nha",
+    "nameEn": "Heritage By Night Hotel Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường ĐT20, Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5818,
+    "longitude": 106.2839,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 480000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 480000,
+      "max": 750000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Heritage+By+Night+Hotel+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Heritage By Night Hotel Phong Nha",
+      "priceText": "480.000 - 750.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_SUNRISE_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Sunrise Hotel Đồng Hới",
+    "nameEn": "Sunrise Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "201 Trương Pháp, Phường Bắc Lý, TP. Đồng Hới",
+    "latitude": 17.4935,
+    "longitude": 106.6212,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 500000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 500000,
+      "max": 750000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sunrise+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sunrise Hotel Đồng Hới",
+      "priceText": "500.000 - 750.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_PHONG_NHA_HILLSIDE_VIEW_BUNGALOW",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Phong Nha Hillside View Bungalow",
+    "nameEn": "Phong Nha Hillside View Bungalow",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5831,
+    "longitude": 106.2815,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 520000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 520000,
+      "max": 850000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Hillside+View+Bungalow",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Phong Nha Hillside View Bungalow",
+      "priceText": "520.000 - 850.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_AMANDA_HOTEL_QUANG_BINH",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Amanda Hotel Quảng Bình",
+    "nameEn": "Amanda Hotel Quảng Bình",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Trần Hưng Đạo, Xã Bảo Ninh, TP. Đồng Hới",
+    "latitude": 17.4682,
+    "longitude": 106.6328,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 550000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 550000,
+      "max": 850000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Amanda+Hotel+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Amanda Hotel Quảng Bình",
+      "priceText": "550.000 - 850.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_DOAN_GIA_RESORT_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Đoàn Gia Resort Phong Nha",
+    "nameEn": "Đoàn Gia Resort Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5798,
+    "longitude": 106.2845,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 600000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 600000,
+      "max": 950000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doan+Gia+Resort+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đoàn Gia Resort Phong Nha",
+      "priceText": "600.000 - 950.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_CAO_MINH_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Cao Minh Hotel Đồng Hới",
+    "nameEn": "Cao Minh Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "215 Trương Pháp, Phường Bắc Lý, TP. Đồng Hới",
+    "latitude": 17.4948,
+    "longitude": 106.6205,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 600000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 600000,
+      "max": 850000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cao+Minh+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Cao Minh Hotel Đồng Hới",
+      "priceText": "600.000 - 850.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_CARAMBOLA_BUNGALOW_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Carambola Bungalow Phong Nha",
+    "nameEn": "Carambola Bungalow Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Xuân Sơn, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5852,
+    "longitude": 106.2862,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 650000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 650000,
+      "max": 950000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Carambola+Bungalow+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Carambola Bungalow Phong Nha",
+      "priceText": "650.000 - 950.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_CKC_THIEN_DUONG_HOTEL",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "CKC Thiên Đường Hotel",
+    "nameEn": "CKC Thiên Đường Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "76 Đồng Hải, Phường Hải Thành, TP. Đồng Hới",
+    "latitude": 17.4765,
+    "longitude": 106.6268,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 650000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 650000,
+      "max": 900000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=CKC+Thien+Duong+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "CKC Thiên Đường Hotel",
+      "priceText": "650.000 - 900.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_PHONG_NHA_FARMSTAY",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Phong Nha Farmstay",
+    "nameEn": "Phong Nha Farmstay",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Cự Nẫm, Huyện Bố Trạch",
+    "latitude": 17.5625,
+    "longitude": 106.3412,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 700000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 700000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Farmstay",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Phong Nha Farmstay",
+      "priceText": "700.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_RIVERSIDE_HOTEL_QUANG_BINH",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Riverside Hotel Quảng Bình",
+    "nameEn": "Riverside Hotel Quảng Bình",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "15 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
+    "latitude": 17.4768,
+    "longitude": 106.6272,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 700000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 700000,
+      "max": 950000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Riverside+Hotel+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Riverside Hotel Quảng Bình",
+      "priceText": "700.000 - 950.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_BAO_NINH_BEACH_RESORT",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Bảo Ninh Beach Resort",
+    "nameEn": "Bảo Ninh Beach Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
+    "latitude": 17.4615,
+    "longitude": 106.6412,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 750000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 750000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bao+Ninh+Beach+Resort",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Bảo Ninh Beach Resort",
+      "priceText": "750.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_SEA_STAR_RESORT_QUANG_BINH",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Sea Star Resort Quảng Bình",
+    "nameEn": "Sea Star Resort Quảng Bình",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Cuối đường Trương Pháp, Xã Quang Phú, TP. Đồng Hới",
+    "latitude": 17.5142,
+    "longitude": 106.6115,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 800000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 800000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sea+Star+Resort+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sea Star Resort Quảng Bình",
+      "priceText": "800.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_MUONG_THANH_HOLIDAY_QUANG_BINH",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Mường Thanh Holiday Quảng Bình",
+    "nameEn": "Mường Thanh Holiday Quảng Bình",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "119 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
+    "latitude": 17.4852,
+    "longitude": 106.6245,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 850000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 850000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Muong+Thanh+Holiday+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Mường Thanh Holiday Quảng Bình",
+      "priceText": "850.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_SAI_GON_QUANG_BINH_HOTEL",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Sai Gon Quang Binh Hotel",
+    "nameEn": "Sai Gon Quang Binh Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "20 Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới",
+    "latitude": 17.4698,
+    "longitude": 106.6275,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 850000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 850000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sai+Gon+Quang+Binh+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sai Gon Quang Binh Hotel",
+      "priceText": "850.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_VINH_HOANG_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Vĩnh Hoàng Hotel Đồng Hới",
+    "nameEn": "Vĩnh Hoàng Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "125 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
+    "latitude": 17.4865,
+    "longitude": 106.6241,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 900000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 900000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Vinh+Hoang+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Vĩnh Hoàng Hotel Đồng Hới",
+      "priceText": "900.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_PHONG_NHA_LAKE_HOUSE_RESORT",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Phong Nha Lake House Resort",
+    "nameEn": "Phong Nha Lake House Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Khương Hà, Xã Hưng Trạch, Huyện Bố Trạch",
+    "latitude": 17.5542,
+    "longitude": 106.3285,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 900000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 900000,
+      "max": 1000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Lake+House+Resort",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Phong Nha Lake House Resort",
+      "priceText": "900.000 - 1.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_KARST_VILLAS_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Karst Villas Phong Nha",
+    "nameEn": "Karst Villas Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Cù Lạc 1, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5742,
+    "longitude": 106.2712,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1100000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1100000,
+      "max": 1600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Karst+Villas+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Karst Villas Phong Nha",
+      "priceText": "1.100.000 - 1.600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_VICTORY_ROAD_VILLAS_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Victory Road Villas Phong Nha",
+    "nameEn": "Victory Road Villas Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5828,
+    "longitude": 106.2848,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1200000,
+      "max": 2200000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Victory+Road+Villas+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Victory Road Villas Phong Nha",
+      "priceText": "1.200.000 - 2.200.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_REX_QUANG_BINH_HOTEL",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Rex Quang Binh Hotel",
+    "nameEn": "Rex Quang Binh Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "09 Bạch Đằng, Phường Đức Ninh Đông, TP. Đồng Hới",
+    "latitude": 17.4625,
+    "longitude": 106.6245,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1200000,
+      "max": 2000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Rex+Quang+Binh+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Rex Quang Binh Hotel",
+      "priceText": "1.200.000 - 2.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_MANLI_RESORT_QUANG_BINH",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Manli Resort Quảng Bình",
+    "nameEn": "Manli Resort Quảng Bình",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "379 Trương Pháp, Xã Quang Phú, TP. Đồng Hới",
+    "latitude": 17.5085,
+    "longitude": 106.6142,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1250000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1250000,
+      "max": 2100000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Manli+Resort+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Manli Resort Quảng Bình",
+      "priceText": "1.250.000 - 2.100.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_CHAY_LAP_FARMSTAY",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Chày Lập Farmstay",
+    "nameEn": "Chày Lập Farmstay",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Chày, Xã Phúc Trạch, Huyện Bố Trạch",
+    "latitude": 17.5512,
+    "longitude": 106.2385,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1300000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1300000,
+      "max": 2500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chay+Lap+Farmstay+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chày Lập Farmstay",
+      "priceText": "1.300.000 - 2.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_MUONG_THANH_LUXURY_NHAT_LE",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Mường Thanh Luxury Nhật Lệ",
+    "nameEn": "Mường Thanh Luxury Nhật Lệ",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "121 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
+    "latitude": 17.4858,
+    "longitude": 106.6243,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1350000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1350000,
+      "max": 2400000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Muong+Thanh+Luxury+Nhat+Le",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Mường Thanh Luxury Nhật Lệ",
+      "priceText": "1.350.000 - 2.400.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_COMMANDER_LODGE_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Commander Lodge Phong Nha",
+    "nameEn": "Commander Lodge Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Hà Lời, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5882,
+    "longitude": 106.2795,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1400000,
+      "max": 2200000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Commander+Lodge+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Commander Lodge Phong Nha",
+      "priceText": "1.400.000 - 2.200.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_POSEIDON_HOTEL_QUANG_BINH",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Poseidon Hotel Quảng Bình",
+    "nameEn": "Poseidon Hotel Quảng Bình",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "45 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
+    "latitude": 17.4792,
+    "longitude": 106.6265,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1400000,
+      "max": 2300000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Poseidon+Hotel+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Poseidon Hotel Quảng Bình",
+      "priceText": "1.400.000 - 2.300.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_ROYAL_QUANG_BINH_HOTEL",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Royal Quang Binh Hotel",
+    "nameEn": "Royal Quang Binh Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "46 Nguyễn Trãi, Phường Hải Đình, TP. Đồng Hới",
+    "latitude": 17.4672,
+    "longitude": 106.6235,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1450000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1450000,
+      "max": 2200000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Royal+Quang+Binh+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Royal Quang Binh Hotel",
+      "priceText": "1.450.000 - 2.200.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_SAM_QUANG_BINH_HOTEL",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Sam Quang Binh Hotel",
+    "nameEn": "Sam Quang Binh Hotel",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "118A Hữu Nghị, Phường Nam Lý, TP. Đồng Hới",
+    "latitude": 17.4785,
+    "longitude": 106.6095,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1500000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1500000,
+      "max": 2500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sam+Quang+Binh+Hotel",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sam Quang Binh Hotel",
+      "priceText": "1.500.000 - 2.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_DUY_TAN_QUANG_BINH_RESORT",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Duy Tân Quảng Bình Resort",
+    "nameEn": "Duy Tân Quảng Bình Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
+    "latitude": 17.4655,
+    "longitude": 106.6385,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1500000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1500000,
+      "max": 2600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Duy+Tan+Quang+Binh+Resort",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Duy Tân Quảng Bình Resort",
+      "priceText": "1.500.000 - 2.600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_LE_QUY_DON_BOUTIQUE_HOTEL_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Lê Quý Đôn Boutique Hotel Đồng Hới",
+    "nameEn": "Lê Quý Đôn Boutique Hotel Đồng Hới",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "12 Lê Quý Đôn, Phường Đồng Mỹ, TP. Đồng Hới",
+    "latitude": 17.4705,
+    "longitude": 106.6261,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1550000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1550000,
+      "max": 2300000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Le+Quy+Don+Boutique+Hotel+Dong+Hoi",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Lê Quý Đôn Boutique Hotel Đồng Hới",
+      "priceText": "1.550.000 - 2.300.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_OXALIS_HOME_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Oxalis Home Phong Nha",
+    "nameEn": "Oxalis Home Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn Xuân Sơn, Xã Sơn Trạch, Huyện Bố Trạch",
+    "latitude": 17.5858,
+    "longitude": 106.2868,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1600000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1600000,
+      "max": 2400000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Oxalis+Home+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Oxalis Home Phong Nha",
+      "priceText": "1.600.000 - 2.400.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_SUN_SPA_RESORT_QUANG_BINH",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Sun Spa Resort Quảng Bình",
+    "nameEn": "Sun Spa Resort Quảng Bình",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Võ Nguyên Giáp, Mỹ Cảnh, Xã Bảo Ninh, TP. Đồng Hới",
+    "latitude": 17.4752,
+    "longitude": 106.6322,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1800000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1800000,
+      "max": 3500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sun+Spa+Resort+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Sun Spa Resort Quảng Bình",
+      "priceText": "1.800.000 - 3.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_MELIA_VINPEARL_QUANG_BINH",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Meliá Vinpearl Quảng Bình",
+    "nameEn": "Meliá Vinpearl Quảng Bình",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới",
+    "latitude": 17.4688,
+    "longitude": 106.6278,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 1900000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 1900000,
+      "max": 3800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Melia+Vinpearl+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Meliá Vinpearl Quảng Bình",
+      "priceText": "1.900.000 - 3.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_GOLD_COAST_HOTEL_RESORT_SPA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Gold Coast Hotel Resort & Spa",
+    "nameEn": "Gold Coast Hotel Resort & Spa",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
+    "latitude": 17.4638,
+    "longitude": 106.6398,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 2000000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2000000,
+      "max": 3600000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Gold+Coast+Hotel+Resort+&+Spa+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Gold Coast Hotel Resort & Spa",
+      "priceText": "2.000.000 - 3.600.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_CELINA_PENINSULA_RESORT_QUANG_BINH",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Celina Peninsula Resort Quảng Bình",
+    "nameEn": "Celina Peninsula Resort Quảng Bình",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
+    "latitude": 17.4582,
+    "longitude": 106.6435,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 2200000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2200000,
+      "max": 4000000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Celina+Peninsula+Resort+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Celina Peninsula Resort Quảng Bình",
+      "priceText": "2.200.000 - 4.000.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_BLUE_DIAMOND_RETREAT_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Blue Diamond Retreat Phong Nha",
+    "nameEn": "Blue Diamond Retreat Phong Nha",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Thôn 2 Xuân Trạch, Xã Xuân Trạch, Huyện Bố Trạch",
+    "latitude": 17.6125,
+    "longitude": 106.2412,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "pricePerRoomNightVnd": 2400000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2400000,
+      "max": 3800000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Blue+Diamond+Retreat+Phong+Nha",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Blue Diamond Retreat Phong Nha",
+      "priceText": "2.400.000 - 3.800.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_TU_LAN_LODGE",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Tú Làn Lodge",
+    "nameEn": "Tú Làn Lodge",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Xã Tân Hóa, Huyện Minh Hóa",
+    "latitude": 17.7712,
+    "longitude": 106.0585,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 32 km from the Phong Nha - Dong Hoi hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 2500000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2500000,
+      "max": 4200000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tu+Lan+Lodge+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Tú Làn Lodge",
+      "priceText": "2.500.000 - 4.200.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  },
+  {
+    "id": "HOTEL_VN_44_BANG_ONSEN_SPA_RESORT",
+    "destinationId": "VN_44",
+    "city": "Phong Nha - Dong Hoi",
+    "cityEn": "Phong Nha - Dong Hoi",
+    "name": "Bang Onsen Spa & Resort",
+    "nameEn": "Bang Onsen Spa & Resort",
+    "propertyType": null,
+    "capacityAdults": null,
+    "address": "Bản Chuôn, Xã Kim Thủy, Huyện Lệ Thủy",
+    "latitude": 17.1352,
+    "longitude": 106.6215,
+    "roomType": null,
+    "coordinateSourceType": "user_provided_table",
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "distanceNote": "About 37 km from the Phong Nha - Dong Hoi hub; outside the main cluster.",
+    "pricePerRoomNightVnd": 2800000,
+    "priceType": "from",
+    "priceRangeVnd": {
+      "min": 2800000,
+      "max": 4500000,
+      "scope": "perRoomNight"
+    },
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bang+Onsen+Spa+&+Resort+Quang+Binh",
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Bang Onsen Spa & Resort",
+      "priceText": "2.800.000 - 4.500.000 VND"
+    },
+    "source": "User-provided table",
+    "sourceUrl": null,
+    "priceNotes": "Per-night room price range from the user's table (Google Maps, Booking.com, Traveloka); stay dates, taxes and occupancy not stated.",
+    "missingFields": [
+      "roomType",
+      "capacityAdults",
+      "sourceUrl"
+    ]
+  }
+]

@@ -6,7 +6,7 @@ import { mkdtemp, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import React, { act } from "react";
-import { localTodayIso, addDaysIso, MAX_TRIP_DAYS } from "./travelRequest.js";
+import { localTodayIso, addDaysIso, MAX_TRIP_DAYS, computeFallbackBudgetSuggestion } from "./travelRequest.js";
 
 const today = localTodayIso();
 const startSoon = today;
@@ -30,6 +30,18 @@ test("M1 budget scope: groups default to a total budget; solo stays per person",
     fetch: async (url, options) => {
       fetchCalls.push({ url, payload: options?.body ? JSON.parse(options.body) : undefined });
       if (url === "/api/v1/requests/validate") return validateImpl(options);
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) {
+        const parsed = new URL(url, "http://localhost");
+        return {
+          ok: true,
+          json: async () => computeFallbackBudgetSuggestion({
+            destination: parsed.searchParams.get("destination") || "",
+            departure: parsed.searchParams.get("departure") || "",
+            durationDays: Number(parsed.searchParams.get("durationDays")) || 2,
+            travelers: Number(parsed.searchParams.get("travelers")) || 2,
+          }),
+        };
+      }
       throw new Error(`Unexpected fetch ${url}`);
     },
   };
@@ -75,24 +87,26 @@ test("M1 budget scope: groups default to a total budget; solo stays per person",
 
     await mount();
     await toParty();
-    const toggle = () => doc.querySelector(".request-scope-toggle");
-    assert.equal(toggle(), null, "The switch stays hidden until there are two travelers");
+    const segmented = () => doc.querySelector(".request-scope-segmented");
+    assert.equal(segmented(), null, "Budget scope segmented toggle is removed");
     await click("1 traveler");
-    assert.equal(toggle(), null, "The switch stays hidden for one traveler");
+    assert.equal(segmented(), null);
     assert.equal(field("budgetScope").value, "perPerson");
     await fill("budgetAmount", "3000000");
+    assert.equal(doc.querySelector(".budget-per-person-hint")?.textContent, "Solo traveler · per-person budget");
     await click("Next");
     await click("Back");
-    await click("4 travelers");
-    assert.equal(toggle().textContent.trim(), "Per person");
-    assert.equal(toggle().getAttribute("aria-pressed"), "false");
-    assert.equal(field("budgetScope").value, "group", "A group defaults to a total budget");
+    await click("4+ group");
+    assert.equal(field("travelerCount").type, "number");
+    assert.equal(field("travelerCount").value, "4");
+    assert.equal(segmented(), null, "No segmented toggle shown for groups either");
+    assert.equal(field("budgetScope").value, "group", "A group silently uses group scope");
+    assert.equal(doc.querySelector(".budget-per-person-hint")?.textContent, "~750,000 VND / traveler");
     await click("Next");
     await click("Next");
-    await click("Next");
-    assert.deepEqual(visible(), [5]);
-    assert.match(doc.querySelector(".request-review > div:nth-child(5) dd").textContent, /for the group/);
-    assert.doesNotMatch(doc.querySelector(".request-review > div:nth-child(5) dd").textContent, /per person/);
+    assert.deepEqual(visible(), [4]);
+    assert.equal(doc.querySelector(".request-review > div:nth-child(5) dd").textContent, "3,000,000 VND");
+    assert.doesNotMatch(doc.querySelector(".request-review > div:nth-child(5) dd").textContent, /for the group|per person/);
     await click("Create itinerary");
     assert.equal(validateCalls().at(-1).payload.travelers.count, 4);
     assert.equal(validateCalls().at(-1).payload.budget.scope, "group");
@@ -100,28 +114,27 @@ test("M1 budget scope: groups default to a total budget; solo stays per person",
     await mount();
     await toParty();
     await click("2 travelers");
-    await fill("budgetAmount", "3000000");
-    await click("Per person");
-    assert.equal(field("budgetScope").value, "perPerson");
+    await fill("budgetAmount", "3500000");
+    assert.equal(field("budgetScope").value, "group");
+    assert.equal(doc.querySelector(".budget-per-person-hint")?.textContent, "~1,750,000 VND / traveler");
     await click("Next");
     await click("Next");
-    await click("Next");
-    assert.deepEqual(visible(), [5]);
-    assert.match(doc.querySelector(".request-review > div:nth-child(5) dd").textContent, /per person/);
-    assert.doesNotMatch(doc.querySelector(".request-review > div:nth-child(5) dd").textContent, /for the group/);
+    assert.deepEqual(visible(), [4]);
+    assert.equal(doc.querySelector(".request-review > div:nth-child(5) dd").textContent, "3,000,000 VND");
     await click("Create itinerary");
-    assert.equal(validateCalls().at(-1).payload.budget.scope, "perPerson");
+    assert.equal(validateCalls().at(-1).payload.budget.amount, 3000000);
+    assert.equal(validateCalls().at(-1).payload.budget.scope, "group");
 
     await mount();
     await toParty();
     await click("1 traveler");
-    await fill("budgetAmount", "3000000");
+    await fill("budgetAmount", "1000000");
     await click("Next");
     await click("Next");
-    await click("Next");
-    assert.doesNotMatch(doc.querySelector(".request-review > div:nth-child(5) dd").textContent, /per person/);
+    assert.equal(doc.querySelector(".request-review > div:nth-child(5) dd").textContent, "1,000,000 VND");
     await click("Create itinerary");
     assert.equal(validateCalls().at(-1).payload.travelers.count, 1);
+    assert.equal(validateCalls().at(-1).payload.budget.amount, 1000000);
     assert.equal(validateCalls().at(-1).payload.budget.scope, "perPerson");
     assert.deepEqual(runtimeErrors, []);
   } finally {

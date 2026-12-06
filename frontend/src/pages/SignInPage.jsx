@@ -31,8 +31,7 @@ function resolveGuestReturnPath(fromState) {
   if (
     typeof fromState === 'string' &&
     fromState.startsWith('/') &&
-    !fromState.startsWith('/signin') &&
-    !fromState.startsWith('/my-trips')
+    !fromState.startsWith('/signin')
   ) {
     return fromState
   }
@@ -74,11 +73,12 @@ export default function SignInPage() {
   return (
     <section className="signin-page" aria-labelledby="signin-title">
       <div className="signin-card">
-        <aside className="signin-brand" aria-label="About My Trips">
-          <p className="signin-eyebrow">My Trips</p>
-          <h2>Sign in to save your favorite itineraries.</h2>
+        <aside className="signin-brand" aria-label="About optional cloud sync">
+          <p className="signin-eyebrow">Optional cloud sync</p>
+          <h2>Sync your saved trips across devices.</h2>
           <p className="signin-lede">
-            Sign in with Google to save your itineraries in My Trips. No booking or payment needed.
+            Saving trips in this browser already works without signing in. Connect Google only if
+            you want cross-device backup for your chosen itineraries.
           </p>
 
           <section className="signin-trips" aria-label="Example of saved trips">
@@ -104,7 +104,7 @@ export default function SignInPage() {
               ))}
             </ul>
             <hr />
-            <p className="signin-trips-foot">Open them on your phone, tablet or laptop.</p>
+            <p className="signin-trips-foot">Optional backup for your phone, tablet, or laptop.</p>
           </section>
 
           <img className="signin-brand-visual" src={busImage} alt="" width="260" height="139" loading="lazy" />
@@ -112,9 +112,12 @@ export default function SignInPage() {
 
         <div className="signin-form" aria-label="Sign in form">
           <div>
-            <p className="signin-eyebrow signin-eyebrow-form">Welcome back</p>
+            <p className="signin-eyebrow signin-eyebrow-form">Optional account</p>
             <h1 id="signin-title">Sign in</h1>
-            <p className="signin-sub">Continue with your Google account to open My Trips.</p>
+            <p className="signin-sub">
+              Google Sign-In is optional for cross-device sync — saving trips in this browser works
+              without signing in.
+            </p>
           </div>
 
           {authError && (
@@ -123,8 +126,8 @@ export default function SignInPage() {
 
           {!isGoogleConfigured && (
             <p className="signin-info-note" role="status">
-              Google Sign-In is currently unavailable in this preview. You can keep planning and
-              comparing itineraries — your chosen trip stays saved in this browser.
+              Google Sign-In is unavailable in this preview. Saving trips, comparing options, and
+              viewing your itinerary in this browser still work without signing in.
             </p>
           )}
 
@@ -146,19 +149,18 @@ export default function SignInPage() {
             </div>
             <p className="signin-note">
               {isGoogleConfigured
-                ? 'A secure Google window will open. We never see your password.'
-                : 'Account sync requires Google Sign-In when enabled.'}
+                ? 'Optional cross-device sync via Google. We never see your password.'
+                : 'Cross-device sync requires Google Sign-In when enabled; browser saving still works.'}
             </p>
           </div>
 
           <div className="signin-divider" role="separator"><span>or</span></div>
 
           <div className="signin-action">
-            <Link to={guestReturnTo} className="signin-guest-btn">Continue planning without an account</Link>
+            <Link to={guestReturnTo} className="signin-guest-btn">← Back to your trip</Link>
             <p className="signin-note">
-              {guestReturnTo === '/results' || guestReturnTo.startsWith('/selected')
-                ? 'Return to your generated itineraries. Selected plans stay saved in this browser.'
-                : 'You can still compare plans. Sign in when you want to sync to My Trips.'}
+              Your drafts, comparisons, and chosen itineraries stay saved in this browser without an
+              account.
             </p>
           </div>
 

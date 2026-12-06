@@ -3062,25 +3062,63 @@
   {
     "id": "OTM_VN_68_N669359968",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Domain de Marie",
-    "source": "OpenTripMap",
-    "sourceId": "N669359968",
-    "sourceUrl": "https://opentripmap.com/en/card/N669359968",
-    "kinds": "religion,churches,interesting_places,other_churches",
-    "rate": 3,
+    "city": "Da Lat",
+    "name": "Nhà thờ Domaine de Marie",
     "latitude": 11.949907302856445,
     "longitude": 108.4305419921875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "Domain de Marie",
-    "intro": "Domain de Marie is mapped as a church.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "07:00 - 17:30",
+    "cityEn": "Da Lat",
+    "nameEn": "Domaine de Marie Church",
+    "intro": "Domaine de Marie Church (Nhà thờ Domaine de Marie) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N669359968"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Domaine+de+Marie+Da+Lat"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Domaine+de+Marie+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 07:00 - 17:30.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nhà thờ Domaine de Marie",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Domaine+de+Marie+Da+Lat",
+      "priceText": "Miễn phí",
+      "openingHoursText": "07:00 - 17:30",
+      "latitude": 11.9495,
+      "longitude": 108.4292
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N669359968",
+      "sourceUrl": "https://opentripmap.com/en/card/N669359968",
+      "kinds": "religion,churches,interesting_places,other_churches",
+      "rate": 3,
+      "name": "Domain de Marie"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N669359968",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_68_N1152350935",
@@ -3108,25 +3146,70 @@
   {
     "id": "OTM_VN_68_N1492323130",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Nga Crazy House Cave",
-    "source": "OpenTripMap",
-    "sourceId": "N1492323130",
-    "sourceUrl": "https://opentripmap.com/en/card/N1492323130",
-    "kinds": "accomodations,cultural,museums,interesting_places,other_museums,other_hotels",
-    "rate": 3,
+    "city": "Da Lat",
+    "name": "Biệt thự Hằng Nga (Crazy House)",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.934662818908691,
     "longitude": 108.4306640625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "Nga Crazy House Cave",
-    "intro": "Nga Crazy House Cave is mapped as a museum.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 80000,
+    "durationMin": 60,
+    "openingHours": "08:30 - 18:00",
+    "cityEn": "Da Lat",
+    "nameEn": "Crazy House",
+    "intro": "Crazy House (Biệt thự Hằng Nga (Crazy House)) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N1492323130"
-    ]
+      "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N1492323130",
+      "sourceUrl": "https://opentripmap.com/en/card/N1492323130",
+      "name": "Nga Crazy House Cave",
+      "kinds": "accomodations,cultural,museums,interesting_places,other_museums,other_hotels",
+      "rate": 3
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N1492323130",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 80000,
+      "child": 30000
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "priceNotes": "Source gives about 80,000 VND per adult and 30,000 VND per child (1.2-1.4 m). Table: 80,000 VND, 08:30 - 18:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Biệt thự Hằng Nga (Crazy House)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Crazy+House+Da+Lat",
+      "priceText": "80.000 VND",
+      "openingHoursText": "08:30 - 18:00",
+      "latitude": 11.9348,
+      "longitude": 108.4305
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Crazy+House+Da+Lat",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_68_N1152347611",
@@ -3200,71 +3283,197 @@
   {
     "id": "OTM_VN_68_N4004067949",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Linh Phuoc",
-    "source": "OpenTripMap",
-    "sourceId": "N4004067949",
-    "sourceUrl": "https://opentripmap.com/en/card/N4004067949",
-    "kinds": "religion,buddhist_temples,interesting_places",
-    "rate": 3,
+    "city": "Da Lat",
+    "name": "Chùa Linh Phước",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.944275856018066,
     "longitude": 108.49946594238281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "Linh Phuoc",
-    "intro": "Linh Phuoc is mapped as a Buddhist site.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "07:00 - 17:00",
+    "cityEn": "Da Lat",
+    "nameEn": "Linh Phuoc Pagoda",
+    "intro": "Linh Phuoc Pagoda (Chùa Linh Phước) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N4004067949"
-    ]
+      "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N4004067949",
+      "sourceUrl": "https://opentripmap.com/en/card/N4004067949",
+      "name": "Linh Phuoc",
+      "kinds": "religion,buddhist_temples,interesting_places",
+      "rate": 3
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N4004067949",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": 0
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "priceNotes": "Source lists the pagoda as free (\"Miễn phí\"). Table: free, 07:00 - 17:00.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Chùa Linh Phước (Chùa Ve Chai)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Linh+Phuoc+Da+Lat",
+      "priceText": "Miễn phí",
+      "openingHoursText": "07:00 - 17:00",
+      "latitude": 11.9445,
+      "longitude": 108.5012
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Linh+Phuoc+Da+Lat",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_68_N1160978725",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Truc Lam Zen Pagoda",
-    "source": "OpenTripMap",
-    "sourceId": "N1160978725",
-    "sourceUrl": "https://opentripmap.com/en/card/N1160978725",
-    "kinds": "religion,buddhist_temples,interesting_places",
-    "rate": 3,
+    "city": "Da Lat",
+    "name": "Thiền viện Trúc Lâm",
+    "source": "TPVA-83 curated",
+    "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.903631210327148,
     "longitude": 108.43562316894531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "Truc Lam Zen Pagoda",
-    "intro": "Truc Lam Zen Pagoda is mapped as a Buddhist site.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "05:00 - 21:00",
+    "cityEn": "Da Lat",
+    "nameEn": "Truc Lam Zen Monastery",
+    "intro": "Truc Lam Zen Monastery (Thiền viện Trúc Lâm) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N1160978725"
-    ]
+      "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    ],
+    "category": "culture",
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N1160978725",
+      "sourceUrl": "https://opentripmap.com/en/card/N1160978725",
+      "name": "Truc Lam Zen Pagoda",
+      "kinds": "religion,buddhist_temples,interesting_places",
+      "rate": 3
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N1160978725",
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "curatedOn": "2026-12-05",
+    "priceScope": "perPerson",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": 0
+    },
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "priceNotes": "Source lists the monastery as free (\"Miễn phí\"). Table: free, 05:00 - 21:00. Cable car 100,000 - 120,000 VND is extra.",
+    "priceCheckedOn": "2026-12-05",
+    "openingHoursSourceUrl": null,
+    "durationStatus": "ESTIMATED",
+    "durationSourceUrl": null,
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "missingFields": [],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Thiền viện Trúc Lâm",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Thien+Vien+Truc+Lam+Da+Lat",
+      "priceText": "Miễn phí (Cáp treo 100.000 - 120.000 VND)",
+      "openingHoursText": "05:00 - 21:00",
+      "latitude": 11.9032,
+      "longitude": 108.4352
+    },
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thien+Vien+Truc+Lam+Da+Lat",
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_68_N1152350044",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "St. Nicholas Cathedral",
-    "source": "OpenTripMap",
-    "sourceId": "N1152350044",
-    "sourceUrl": "https://opentripmap.com/en/card/N1152350044",
-    "kinds": "religion,cathedrals,interesting_places",
-    "rate": 3,
+    "city": "Da Lat",
+    "name": "Nhà thờ Con Gà (Nhà thờ Chánh Tòa)",
     "latitude": 11.936171531677246,
     "longitude": 108.43766021728516,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "St. Nicholas Cathedral",
-    "intro": "St. Nicholas Cathedral is mapped as a cathedral.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "05:15 - 18:30",
+    "cityEn": "Da Lat",
+    "nameEn": "Da Lat Cathedral (Chicken Church)",
+    "intro": "Da Lat Cathedral (Chicken Church) (Nhà thờ Con Gà (Nhà thờ Chánh Tòa)) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://opentripmap.com/en/card/N1152350044"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Con+Ga+Da+Lat"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Con+Ga+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: Miễn phí; 05:15 - 18:30.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Nhà thờ Con Gà (Nhà thờ Chánh Tòa)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Con+Ga+Da+Lat",
+      "priceText": "Miễn phí",
+      "openingHoursText": "05:15 - 18:30",
+      "latitude": 11.9368,
+      "longitude": 108.4375
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N1152350044",
+      "sourceUrl": "https://opentripmap.com/en/card/N1152350044",
+      "kinds": "religion,cathedrals,interesting_places",
+      "rate": 3,
+      "name": "St. Nicholas Cathedral"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N1152350044",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_68_Q73524",
@@ -3340,25 +3549,66 @@
   {
     "id": "OTM_VN_68_N1152350875",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Lam Dong Museum",
-    "source": "OpenTripMap",
-    "sourceId": "N1152350875",
-    "sourceUrl": "https://opentripmap.com/en/card/N1152350875",
-    "kinds": "cultural,museums,interesting_places,other_museums",
-    "rate": 2,
+    "city": "Da Lat",
+    "name": "Bảo tàng Lâm Đồng",
     "latitude": 11.94057559967041,
     "longitude": 108.45990753173828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
+    "priceVnd": 20000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30 & 13:30 - 17:00",
+    "cityEn": "Da Lat",
     "nameEn": "Lam Dong Museum",
-    "intro": "Lam Dong Museum is mapped as a museum.",
-    "introEvidence": "place_metadata",
+    "intro": "Lam Dong Museum (Bảo tàng Lâm Đồng) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/1152350875"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Lam+Dong+Da+Lat"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Lam+Dong+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 20.000 VND; 07:30 - 11:30 & 13:30 - 17:00. Split opening hours; the planner reads this as unknown rather than as one daily window.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Bảo tàng Lâm Đồng",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Lam+Dong+Da+Lat",
+      "priceText": "20.000 VND",
+      "openingHoursText": "07:30 - 11:30 & 13:30 - 17:00",
+      "latitude": 11.9385,
+      "longitude": 108.4625
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [
+      "openingHours"
+    ],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N1152350875",
+      "sourceUrl": "https://opentripmap.com/en/card/N1152350875",
+      "kinds": "cultural,museums,interesting_places,other_museums",
+      "rate": 2,
+      "name": "Lam Dong Museum"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N1152350875",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_68_N4961718824",
@@ -3685,25 +3935,64 @@
   {
     "id": "OTM_VN_68_N1152345096",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Bao Dai Palace 1",
-    "source": "OpenTripMap",
-    "sourceId": "N1152345096",
-    "sourceUrl": "https://opentripmap.com/en/card/N1152345096",
-    "kinds": "fortifications,historic,interesting_places,castles",
-    "rate": 1,
+    "city": "Da Lat",
+    "name": "Dinh Bảo Đại I (Dinh 1)",
     "latitude": 11.94445514678955,
     "longitude": 108.4698715209961,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "Bao Dai Palace 1",
-    "intro": "Bao Dai Palace 1 is mapped as a castle.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 90000,
+    "durationMin": 60,
+    "openingHours": "07:00 - 17:30",
+    "cityEn": "Da Lat",
+    "nameEn": "Bao Dai Palace I",
+    "intro": "Bao Dai Palace I (Dinh Bảo Đại I (Dinh 1)) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/1152345096"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Dinh+1+Bao+Dai+Da+Lat"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dinh+1+Bao+Dai+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 90.000 VND; 07:00 - 17:30.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Dinh Bảo Đại I (Dinh 1)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Dinh+1+Bao+Dai+Da+Lat",
+      "priceText": "90.000 VND",
+      "openingHoursText": "07:00 - 17:30",
+      "latitude": 11.9365,
+      "longitude": 108.4722
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N1152345096",
+      "sourceUrl": "https://opentripmap.com/en/card/N1152345096",
+      "kinds": "fortifications,historic,interesting_places,castles",
+      "rate": 1,
+      "name": "Bao Dai Palace 1"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N1152345096",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_68_W473551461",
@@ -4191,25 +4480,64 @@
   {
     "id": "OTM_VN_68_N6547332885",
     "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Duong ham dieu khac-du lich",
-    "source": "OpenTripMap",
-    "sourceId": "N6547332885",
-    "sourceUrl": "https://opentripmap.com/en/card/N6547332885",
-    "kinds": "cultural,urban_environment,interesting_places,installation",
-    "rate": 1,
+    "city": "Da Lat",
+    "name": "Đường hầm Điêu Khắc (Hồ Vô Cực)",
     "latitude": 11.88273811340332,
     "longitude": 108.4110336303711,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
-    "cityEn": "Lam Dong",
-    "nameEn": "Duong ham dieu khac-du lich",
-    "intro": "Duong ham dieu khac-du lich is mapped as a public artwork.",
-    "introEvidence": "place_metadata",
+    "priceVnd": 120000,
+    "durationMin": 90,
+    "openingHours": "07:30 - 17:00",
+    "cityEn": "Da Lat",
+    "nameEn": "Clay Tunnel (Infinity Lake)",
+    "intro": "Clay Tunnel (Infinity Lake) (Đường hầm Điêu Khắc (Hồ Vô Cực)) in the Da Lat area.",
+    "introEvidence": "curated_name",
     "introSources": [
-      "https://www.openstreetmap.org/node/6547332885"
-    ]
+      "https://www.google.com/maps/search/?api=1&query=Duong+Ham+Dieu+Khac+Da+Lat"
+    ],
+    "category": "culture",
+    "source": "TPVA-83 curated",
+    "sourceUrl": null,
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Duong+Ham+Dieu+Khac+Da+Lat",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-05",
+    "priceNotes": "Table: 120.000 VND; 07:30 - 17:00.",
+    "openingHoursSourceType": "user_provided_table",
+    "durationStatus": "ESTIMATED",
+    "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "userProvidedTable": {
+      "type": "user_provided_table",
+      "providedOn": "2026-12-05",
+      "compiledFrom": [
+        "Google Maps",
+        "Booking.com",
+        "Traveloka"
+      ],
+      "notes": "Compiled by the task assignee; no per-row source URL.",
+      "rowName": "Đường hầm Điêu Khắc (Hồ Vô Cực)",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Duong+Ham+Dieu+Khac+Da+Lat",
+      "priceText": "120.000 VND",
+      "openingHoursText": "07:30 - 17:00",
+      "latitude": 11.8812,
+      "longitude": 108.4125
+    },
+    "curatedOn": "2026-12-05",
+    "missingFields": [],
+    "importedFrom": {
+      "source": "OpenTripMap",
+      "sourceId": "N6547332885",
+      "sourceUrl": "https://opentripmap.com/en/card/N6547332885",
+      "kinds": "cultural,urban_environment,interesting_places,installation",
+      "rate": 1,
+      "name": "Duong ham dieu khac-du lich"
+    },
+    "coordinateSourceUrl": "https://opentripmap.com/en/card/N6547332885",
+    "coordinateKind": "OPENTRIPMAP_POINT"
   },
   {
     "id": "OTM_VN_68_N6548795185",

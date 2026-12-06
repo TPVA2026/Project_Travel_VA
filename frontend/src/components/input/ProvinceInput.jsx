@@ -7,13 +7,15 @@ import { allProvincesSorted, foldText, matchProvinces, POPULAR_PROVINCES, provin
 // not on programmatic or step autofocus. The text is never replaced unless the user
 // picks an option; Enter without a highlighted option keeps its normal meaning
 // (go to the next question).
-export default function ProvinceInput({ id, onPick, className, popularHeading = "Popular destinations", "aria-describedby": describedBy, ...inputProps }) {
+export default function ProvinceInput({ id, onPick, className, popularHeading = "Popular destinations", clearLabel, "aria-describedby": describedBy, ...inputProps }) {
   const inputRef = useRef(null);
   const [query, setQuery] = useState(() => String(inputProps.defaultValue ?? ""));
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
-  const [placeAbove, setPlaceAbove] = useState(false);
+  const placeAbove = false;
   const listId = `${id}-suggestions`;
+  const resolvedClearLabel = clearLabel
+    || (id === "departureLocation" ? "Clear departing from" : id === "destination" ? "Clear destination" : "Clear field");
   const browsing = !foldText(query);
   const matches = browsing ? [] : matchProvinces(query);
   const options = browsing
@@ -32,14 +34,16 @@ export default function ProvinceInput({ id, onPick, className, popularHeading = 
     setActive(-1);
   }
 
+  function clearInput() {
+    if (inputRef.current) inputRef.current.value = "";
+    setQuery("");
+    setOpen(false);
+    setActive(-1);
+    onPick("");
+    inputRef.current?.focus();
+  }
+
   function openPanel() {
-    const rect = inputRef.current?.getBoundingClientRect?.();
-    if (rect && typeof window !== "undefined" && window.innerHeight > 0) {
-      const spaceBelow = window.innerHeight - rect.bottom;
-      setPlaceAbove(spaceBelow < 260 && rect.top > 260);
-    } else {
-      setPlaceAbove(false);
-    }
     setOpen(true);
   }
 
@@ -112,6 +116,17 @@ export default function ProvinceInput({ id, onPick, className, popularHeading = 
         onKeyDown={onKeyDown}
         onBlur={() => { setOpen(false); setActive(-1); }}
       />
+      {query !== "" && (
+        <button
+          type="button"
+          className="request-combobox-clear"
+          aria-label={resolvedClearLabel}
+          onMouseDown={event => event.preventDefault()}
+          onClick={clearInput}
+        >
+          ×
+        </button>
+      )}
       <div id={listId} className={`request-city-panel${placeAbove ? " request-city-panel--above" : ""}`} role={noMatch ? undefined : "listbox"} aria-label="Province suggestions" hidden={!shown}>
         {noMatch ? (
           <p className="request-city-empty" role="status">No matching cities — you can keep what you typed.</p>
