@@ -1,0 +1,30 @@
+backend/app/api/places.py
+  h_a910a13e260132 28-32,36-42,59-70,73-81
+backend/tests/test_places.py
+  h_a910a13e260132 3,43-99
+frontend/src/components/comparison/CandidateComparison.jsx
+  h_a910a13e260132 1,11,19,172,205,208-217,286,299-306,308-314,316-337,342-364,366-379,381-389,391-428,472-483,508-510,514,522,529,532,556-559,769,851-881,1087,1122
+frontend/src/components/itinerary/ActivityCard.jsx
+  h_a910a13e260132 399-409
+frontend/src/components/itinerary/PlacesQuickView.jsx
+  h_a910a13e260132 3,174-175,258-267
+frontend/src/services/api.test.mjs
+  h_a910a13e260132 810-815,851-856,858-862,1017,1019,1025-1050
+frontend/src/services/planComparison.js
+  h_a910a13e260132 1,82-301,462-465,497-498,501-502
+frontend/src/services/planComparison.test.mjs
+  h_a910a13e260132 5-6,10,14,258-422
+frontend/src/styles/compare-ux.css
+  h_a910a13e260132 134-137,150-231,234-235,238-242,245-247,249-250,253-254,257-278,281-313,315-368,372-382,385,387-395,397,401-451,465-466,505-509,511-512,517-536,539,541,543
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f2def9d4f5ad72bfdd07a9088697185918854932",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
