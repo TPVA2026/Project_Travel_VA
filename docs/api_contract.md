@@ -596,6 +596,19 @@ or unverified plans stay in `excluded`. No missing component is invented.
 M4 additions (see 7.6): each `ranked`/`unscored` item has `travelMinutes` and
 `travelEstimated`, and the response has `diversity`.
 
+**Shared evaluation (TPVA-46).** `/evaluate` and `/rank` run the same two steps in
+`planning_service.py`: `_prepare_evaluation_inputs` (TravelRequest validation,
+CandidatePlan schema, grounding against one dataset snapshot) and
+`_evaluate_prepared_plans` (server-side trusted transport/accommodation quotes,
+then M4 `evaluate_feasibility`). For the same request and candidate, the status
+and `reasons` from `/evaluate` equal the `excluded` entry in `/rank`, and a plan
+`/evaluate` calls FEASIBLE appears in `ranked` or `unscored`. Travel times come
+only from `travel_matrix.json`; no routing service is called. Missing data gives
+`UNVERIFIED`; a dataset or evaluator failure gives HTTP 500, never FEASIBLE.
+Client-sent `status`, `score`, `evaluation` or cost fields are rejected with 422
+before M4 runs (stricter than ignoring them). Regression tests:
+`backend/tests/test_evaluate_rank_consistency.py`.
+
 ### 7.3 POST `/itineraries/revise`
 
 Request body has `request`, `plan`, and `revision`. `revision` follows

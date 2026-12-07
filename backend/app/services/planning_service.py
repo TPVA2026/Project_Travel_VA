@@ -121,6 +121,39 @@ def _evaluate_candidate(
     return evaluate_feasibility(request, plan, dataset)
 
 
+def _evaluate_prepared_plans(
+    request: dict, plans: list[dict], dataset: dict,
+    supplemental_costs_by_plan: dict | None = None,
+) -> tuple[dict, dict]:
+    """TPVA-46: the one evaluation step shared by /evaluate and /rank.
+
+    Takes the output of `_prepare_evaluation_inputs` (validated, grounded, one
+    dataset snapshot). For each plan it resolves supplemental costs from the
+    caller (server-side only) or from the dataset's trusted fares, then runs M4.
+    Returns (evaluations by planId, costs used by planId). No AI, no routing
+    service, and no status/score taken from the client.
+    """
+    if supplemental_costs_by_plan is None:
+        supplemental_costs_by_plan = {}
+    if not isinstance(supplemental_costs_by_plan, dict):
+        raise PlanningError("RANKING_ERROR", "Candidates could not be ranked.")
+    resolved_costs_by_plan = dict(supplemental_costs_by_plan)
+    for plan in plans:
+        plan_id = plan["planId"]
+        if plan_id not in resolved_costs_by_plan:
+            quote = trusted_supplemental_costs(request, plan, dataset)
+            if quote:
+                resolved_costs_by_plan[plan_id] = quote
+    evaluations_by_plan_id = {
+        plan["planId"]: _evaluate_candidate(
+            # `or {}`: costs were already resolved above; do not look them up twice.
+            request, plan, dataset, resolved_costs_by_plan.get(plan["planId"]) or {},
+        )
+        for plan in plans
+    }
+    return evaluations_by_plan_id, resolved_costs_by_plan
+
+
 def evaluate_plan(request: dict, plan: dict) -> dict:
     """Evaluate a submitted pair without AI, inferred data, or ranking.
 
@@ -131,7 +164,8 @@ def evaluate_plan(request: dict, plan: dict) -> dict:
     normalized_request, validated_plans, dataset = _prepare_evaluation_inputs(
         request, [plan], single=True
     )
-    return _evaluate_candidate(normalized_request, validated_plans[0], dataset)
+    evaluations, _ = _evaluate_prepared_plans(normalized_request, validated_plans, dataset)
+    return evaluations[validated_plans[0]["planId"]]
 
 
 def apply_revision(request: dict, revision: dict) -> dict:
@@ -259,24 +293,9 @@ def rank_candidate_plans(
     normalized_request, validated_plans, dataset = _prepare_evaluation_inputs(
         request, plans, single=False
     )
-    if supplemental_costs_by_plan is None:
-        supplemental_costs_by_plan = {}
-    if not isinstance(supplemental_costs_by_plan, dict):
-        raise PlanningError("RANKING_ERROR", "Candidates could not be ranked.")
-    resolved_costs_by_plan = dict(supplemental_costs_by_plan)
-    for plan in validated_plans:
-        plan_id = plan["planId"]
-        if plan_id not in resolved_costs_by_plan:
-            quote = trusted_supplemental_costs(normalized_request, plan, dataset)
-            if quote:
-                resolved_costs_by_plan[plan_id] = quote
-    evaluations_by_plan_id = {
-        plan["planId"]: _evaluate_candidate(
-            normalized_request, plan, dataset,
-            resolved_costs_by_plan.get(plan["planId"]),
-        )
-        for plan in validated_plans
-    }
+    evaluations_by_plan_id, resolved_costs_by_plan = _evaluate_prepared_plans(
+        normalized_request, validated_plans, dataset, supplemental_costs_by_plan,
+    )
     try:
         result = rank_candidates(
             normalized_request, validated_plans, dataset=dataset,
