@@ -1,4 +1,5 @@
 """TPVA-89: trips with id + name, drafts per trip id, plans kept for Back."""
+import itertools
 import json
 import sqlite3
 
@@ -222,13 +223,13 @@ def _fake_stream(monkeypatch, request, fail_after=None):
                         lambda x: type("R", (), {"model_dump": lambda self, **kwargs: request})())
     monkeypatch.setattr("app.services.planning_service._load_planning_dataset", lambda req: {})
     monkeypatch.setattr("app.services.ai.itinerary_generator._candidate_signature", lambda plan: plan["planId"])
-    calls = []
+    calls = itertools.count(1)  # Thread-safe enough under the GIL; plans run 2 at a time.
 
     def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False, **kwargs):
-        calls.append(1)
-        if fail_after is not None and len(calls) > fail_after:
+        index = next(calls)
+        if fail_after is not None and index > fail_after:
             raise AIError("API_ERROR", "FreeModel returned HTTP 400")
-        return {"planId": f"p{len(calls)}", "days": [{"dayNumber": 1}]}
+        return {"planId": f"p{index}", "days": [{"dayNumber": 1}]}
 
     monkeypatch.setattr(itineraries, "generate_candidate", generate)
     monkeypatch.setattr(itineraries, "evaluate_plan", lambda req, plan: {"status": "UNVERIFIED"})
@@ -255,7 +256,8 @@ def test_stream_saves_each_plan_under_the_trip_id(api, monkeypatch):
     trip = api.get("/api/trips/trip-aaaa1111").json()["trip"]
     assert trip["status"] == "planned"
     assert trip["draft"]["step"] == 4, "the draft stays for Back"
-    assert [c["planId"] for c in trip["plans"]["candidates"]] == ["p1", "p2"]
+    # Plans are generated two at a time, so their order follows completion.
+    assert sorted(c["planId"] for c in trip["plans"]["candidates"]) == ["p1", "p2"]
     assert trip["plans"]["complete"] is True
     assert trip["plans"]["result"]["pipelineStatus"] == "COMPLETE"
     assert "candidates" not in trip["plans"]["result"]
