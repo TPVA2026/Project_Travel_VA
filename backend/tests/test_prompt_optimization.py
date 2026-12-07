@@ -56,7 +56,23 @@ def test_prompt_removes_only_unknown_legs(matrix_key):
         prompt.partition("DATASET:\n")[2]
     )
 
-    assert sent["travelMatrix"] == legs[1:]
+    table = sent["travelMatrix"]
+
+    assert table["columns"] == [
+        "from", "to", "durationMin", "distanceKm"
+    ]
+
+    assert all(
+        len(row) == len(table["columns"])
+        for row in table["rows"]
+    )
+
+    restored = [
+        dict(zip(table["columns"], row))
+        for row in table["rows"]
+    ]
+
+    assert restored == legs[1:]
     assert context == original
 
 
@@ -77,7 +93,12 @@ def test_prompt_all_unknown_legs():
         prompt.partition("DATASET:\n")[2]
     )
 
-    assert sent["travelMatrix"] == []
+    assert sent["travelMatrix"] == {
+        "columns": [
+            "from", "to", "durationMin", "distanceKm"
+        ],
+        "rows": [],
+    }
     assert len(context["travelMatrix"]) == 1
 
 
@@ -87,4 +108,9 @@ def test_prompt_empty_matrix():
         prompt.partition("DATASET:\n")[2]
     )
 
-    assert sent["travelMatrix"] == []
+    assert sent["travelMatrix"] == {
+        "columns": [
+            "from", "to", "durationMin", "distanceKm"
+        ],
+        "rows": [],
+    }

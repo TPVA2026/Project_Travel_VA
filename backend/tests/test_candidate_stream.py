@@ -12,14 +12,26 @@ def test_streams_complete_candidates_before_final(monkeypatch):
     calls = []
     lock = Lock()
     barrier = Barrier(2, timeout=5)
-    def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False):
+    def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False, theme_hint=None):
         assert max_retries == 1
         with lock:
             calls.append(len(previous_plans or []))
             i = len(calls)
         if i <= 2:
             barrier.wait()
-        return {'planId': f'p{i}', 'days': [{'dayNumber': n} for n in range(1, 4)]}
+        return {
+            'planId': f'p{i}',
+            'days': [
+                {
+                    'dayNumber': n,
+                    'activities': [
+                        {'placeId': f'place-{i}-{n}-{k}'}
+                        for k in range(4)
+                    ]
+                }
+                for n in range(1, 4)
+            ]
+        }
     monkeypatch.setattr(itineraries, 'generate_candidate', generate)
     monkeypatch.setattr('app.services.ai.itinerary_generator._candidate_signature', lambda plan: plan['planId'])
     monkeypatch.setattr(itineraries, 'evaluate_plan', lambda req, plan: {'status': 'FEASIBLE'})
@@ -30,7 +42,7 @@ def test_streams_complete_candidates_before_final(monkeypatch):
     events = [json.loads(line) for line in response.text.splitlines()]
     assert [e['type'] for e in events] == ['progress', 'candidate', 'progress', 'candidate', 'progress', 'candidate', 'complete']
     assert [len(e['candidate']['plan']['days']) for e in events if e['type'] == 'candidate'] == [3, 3, 3]
-    assert calls == [0, 0, 1]
+    assert calls == [0, 0, 0]
     assert len(calls) == 3
     assert events[-1]['result']['pipelineStatus'] == 'COMPLETE'
 
@@ -42,7 +54,7 @@ def test_stream_keeps_first_candidate_on_ai_error(monkeypatch):
     monkeypatch.setattr('app.services.planning_service._load_planning_dataset', lambda req: {})
     calls = []
     lock = Lock()
-    def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False):
+    def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False, theme_hint=None):
         assert max_retries == 1
         with lock:
             calls.append(1)
@@ -79,7 +91,7 @@ def test_stream_limits_duplicate_attempts(monkeypatch):
     calls = []
     lock = Lock()
 
-    def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False):
+    def generate(req, ds, previous_plans=None, max_retries=None, repair_invalid=False, theme_hint=None):
         assert max_retries == 1
         with lock:
             calls.append(1)
@@ -153,7 +165,7 @@ def test_stream_provider_error_stops_new_calls(monkeypatch):
     lock = Lock()
 
     def generate(req, ds, previous_plans=None,
-                 max_retries=None, repair_invalid=False):
+                 max_retries=None, repair_invalid=False, theme_hint=None):
         assert max_retries == 1
 
         with lock:
@@ -211,7 +223,7 @@ def test_first_candidate_emitted_while_second_generates(
     )
 
     def generate(req, ds, previous_plans=None,
-                 max_retries=None, repair_invalid=False):
+                 max_retries=None, repair_invalid=False, theme_hint=None):
         assert max_retries == 1
 
         with lock:
@@ -227,7 +239,13 @@ def test_first_candidate_emitted_while_second_generates(
         return {
             "planId": f"p{i}",
             "days": [
-                {"dayNumber": n}
+                {
+                    "dayNumber": n,
+                    "activities": [
+                        {"placeId": f"place-{i}-{n}-{k}"}
+                        for k in range(4)
+                    ]
+                }
                 for n in range(1, 4)
             ],
         }
@@ -310,7 +328,7 @@ def test_stream_provider_error_stops_new_calls_additional_2(monkeypatch):
     lock = Lock()
 
     def generate(req, ds, previous_plans=None,
-                 max_retries=None, repair_invalid=False):
+                 max_retries=None, repair_invalid=False, theme_hint=None):
         assert max_retries == 1
 
         with lock:
@@ -368,7 +386,7 @@ def test_first_candidate_emitted_while_second_generates_additional_2(
     )
 
     def generate(req, ds, previous_plans=None,
-                 max_retries=None, repair_invalid=False):
+                 max_retries=None, repair_invalid=False, theme_hint=None):
         assert max_retries == 1
 
         with lock:
@@ -384,7 +402,13 @@ def test_first_candidate_emitted_while_second_generates_additional_2(
         return {
             "planId": f"p{i}",
             "days": [
-                {"dayNumber": n}
+                {
+                    "dayNumber": n,
+                    "activities": [
+                        {"placeId": f"place-{i}-{n}-{k}"}
+                        for k in range(4)
+                    ]
+                }
                 for n in range(1, 4)
             ],
         }
@@ -466,7 +490,7 @@ def test_stream_recovers_after_transient_503(monkeypatch):
     lock = Lock()
 
     def generate(req, ds, previous_plans=None,
-                 max_retries=None, repair_invalid=False):
+                 max_retries=None, repair_invalid=False, theme_hint=None):
 
         assert max_retries == 1
 
@@ -484,7 +508,13 @@ def test_stream_recovers_after_transient_503(monkeypatch):
         return {
             "planId": f"p{index}",
             "days": [
-                {"dayNumber": n}
+                {
+                    "dayNumber": n,
+                    "activities": [
+                        {"placeId": f"place-{index}-{n}-{k}"}
+                        for k in range(4)
+                    ]
+                }
                 for n in range(1, 4)
             ]
         }

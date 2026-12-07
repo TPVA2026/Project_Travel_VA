@@ -163,6 +163,47 @@ def check_daily_places(plan: dict) -> list[str]:
     return errors
 
 
+CANDIDATE_THEME_DIRECTIONS = (
+    "Heritage, history and cultural landmarks",
+    "Local lifestyle, food and authentic experiences",
+    "Nature, scenery and relaxation",
+    "Architecture, photography and hidden gems",
+    "Scenic exploration and distinctive local attractions",
+    "A balanced discovery route with less-used supported places",
+)
+
+
+def check_candidate_metadata(plan: dict) -> list[str]:
+    errors = []
+
+    for field in ("theme", "differenceSummary"):
+        value = plan.get(field)
+        if not isinstance(value, str) or not value.strip():
+            errors.append(f"{field} must be a nonempty string")
+
+    return errors
+
+
+def duplicate_candidate_theme(plan: dict, previous_plans: list[dict]) -> bool:
+    theme = " ".join((plan.get("theme") or "").casefold().split())
+
+    if not theme:
+        return False
+
+    return any(
+        theme == " ".join(
+            (other.get("theme") or "").casefold().split()
+        )
+        for other in previous_plans
+    )
+
+
+def candidate_theme_hint(attempt: int) -> str:
+    return CANDIDATE_THEME_DIRECTIONS[
+        attempt % len(CANDIDATE_THEME_DIRECTIONS)
+    ]
+
+
 def generate_candidate(
         request: dict,
         dataset: dict | None = None,
@@ -171,6 +212,7 @@ def generate_candidate(
         check_hours: bool = True,
         repair_invalid: bool = False,
         trip_history: list[dict] | None = None,
+        theme_hint: str | None = None,
         **client_kwargs,
     ) -> dict:
     """Return a schema-valid, dataset-grounded candidate plan (still UNVERIFIED).
@@ -208,11 +250,13 @@ def generate_candidate(
 
         trip_history = filtered_history
 
+
     text = request_text(
         build_prompt(
             request,
             context,
             previous_plans=previous_plans,
+            **({"theme_hint": theme_hint} if theme_hint else {}),
             **({"trip_history": trip_history} if trip_history else {}),
         ),
         CANDIDATE_PLAN_SCHEMA,
@@ -234,8 +278,11 @@ def generate_candidate(
             plan, context, check_hours=check_hours
         )
         errors.extend(check_daily_places(plan))
+        if theme_hint:
+            errors.extend(check_candidate_metadata(plan))
 
     if errors:
+
         if repair_invalid and isinstance(raw, dict):
             feedback = [
                 {
@@ -246,18 +293,23 @@ def generate_candidate(
                 for error in errors
             ]
 
-            repaired = generate_repaired_candidate(
-                request,
-                previous_plan=raw,
-                feedback=feedback,
-                dataset=dataset,
-                **client_kwargs,
-            )
+            try:
+                repaired = generate_repaired_candidate(
+                    request,
+                    previous_plan=raw,
+                    feedback=feedback,
+                    dataset=dataset,
+                    **client_kwargs,
+                )
+            except AIError as exc:
+                raise
 
             remaining = check_grounding(
                 repaired, context, check_hours=check_hours
             )
             remaining.extend(check_daily_places(repaired))
+            if theme_hint:
+                remaining.extend(check_candidate_metadata(repaired))
 
             if remaining:
                 raise AIError(
@@ -332,12 +384,14 @@ def generate_candidates(
 
     dataset = load_dataset(request=request) if dataset is None else dataset
 
+    from app.algorithms.diversity import too_similar_to_any
+
     candidates = []
     seen = set()
     seen_ids: set[str] = set()
     max_attempts = count * 3
 
-    for _ in range(max_attempts):
+    for attempt in range(max_attempts):
         if len(candidates) == count:
             break
 
@@ -346,6 +400,7 @@ def generate_candidates(
                 request,
                 dataset,
                 previous_plans=candidates.copy(),
+                theme_hint=candidate_theme_hint(attempt),
                 **client_kwargs,
             )
         except AIError as exc:
@@ -357,7 +412,11 @@ def generate_candidates(
 
         signature = _candidate_signature(plan)
 
-        if signature in seen:
+        if (
+            signature in seen
+            or too_similar_to_any(plan, candidates)
+            or duplicate_candidate_theme(plan, candidates)
+        ):
             continue
 
         _unique_plan_id(plan, seen_ids)

@@ -342,13 +342,19 @@ def pipeline_stream(
             return json.dumps({'type': kind, **fields}, ensure_ascii=False) + '\n'
 
         from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
-        from app.services.ai.itinerary_generator import _unique_plan_id
+        from app.services.ai.itinerary_generator import (
+            _unique_plan_id, candidate_theme_hint,
+            duplicate_candidate_theme
+        )
+        from app.algorithms.diversity import (
+            compare_plans, too_similar_to_any
+        )
 
         plans, candidates, warnings, seen = [], [], [], set()
         seen_ids = set()
         attempts = 0
         max_attempts = body.count * 3
-        concurrency = min(2, body.count)
+        concurrency = min(3, body.count)
         transient_failures = 0
         stop_generation = False
         last_generation_error = None
@@ -365,6 +371,7 @@ def pipeline_stream(
             ):
                 pending.add(pool.submit(generate_candidate, request, dataset,
                                         previous_plans=plans.copy(),
+                                        theme_hint=candidate_theme_hint(attempts),
                                         repair_invalid=True,
                                         **({"trip_history": history} if history else {}),
                                         max_retries=1))
@@ -390,9 +397,21 @@ def pipeline_stream(
                 try:
                     plan = future.result()
                     signature = _candidate_signature(plan)
+                    rejection_reasons = []
+
                     if signature in seen:
+                        rejection_reasons.append("DUPLICATE_SIGNATURE")
+
+                    if too_similar_to_any(plan, plans):
+                        rejection_reasons.append("HIGH_JACCARD")
+
+                    if duplicate_candidate_theme(plan, plans):
+                        rejection_reasons.append("DUPLICATE_THEME")
+
+                    if rejection_reasons:
                         refill()
                         continue
+
                     _unique_plan_id(plan, seen_ids)
                     seen.add(signature)
                     plans.append(plan)
@@ -512,6 +531,7 @@ def pipeline_stream(
                   'generator': 'ai', 'candidates': candidates, 'ranking': ranking,
                   'warnings': warnings, 'request': request,
                   'status': primary['status'], 'plan': primary['plan'], 'evaluation': primary['evaluation']}
+        result["diversity"] = compare_plans(plans)
         result = attach_constraint_conflict(result)
         if trip_id is not None:
             result = _with_trip(result, trip_id, _save_trip_plans(user, trip_id, request, candidates, result))
