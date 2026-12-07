@@ -838,20 +838,80 @@ FastAPI must expose:
 
 Generated OpenAPI documentation should match the implemented endpoint behavior and this agreed contract.
 
-## 9. Google Sign-In and My Trips (TPVA-66)
+## 9. Google Sign-In and My Trips (TPVA-66, TPVA-89)
 
 All `/api/trips` routes require a Google ID token in
 `Authorization: Bearer <id-token>`. The API verifies the token against
 `GOOGLE_CLIENT_ID` and derives the owner from the verified `sub` claim; no owner
 identifier is accepted in request bodies. A missing or invalid token returns
-401. Access to another owner's ID is returned as 404.
+401. Access to another owner's ID is returned as 404 on every route below,
+including writes; the other owner's data is never changed.
 
-- `POST /api/trips` with `{ "itinerary": { ...complete selected plan... } }`
-  creates a new UUID and returns HTTP 201 `{ "trip": Trip }`.
-- `GET /api/trips` returns `{ "trips": TripSummary[] }`, ordered by `updatedAt`
-  newest first; summaries omit the itinerary payload.
-- `GET /api/trips/{trip_id}` returns `{ "trip": Trip }` including its snapshot.
-- `PUT /api/trips/{trip_id}` accepts the create body and updates that owned trip.
+### 9.1 Trip object
 
-`Trip` contains `id`, `title`, `destination`, `createdAt`, `updatedAt`, and
-`itinerary`. SQLite storage is configured by `TRIPS_DATABASE_PATH`.
+| Field | Type | Notes |
+|---|---|---|
+| `id` | string | `^[A-Za-z0-9_-]{1,100}$`. The form's `tripId` (e.g. `trip-1a2b3c4d`) or a server UUID. |
+| `name` | string | User-editable, 1–120 chars. Default `"<destination> · MM/YYYY"`, e.g. `"Huế · 12/2026"`; `tripName` from the form wins. |
+| `title` | string | Same value as `name`, kept for clients written before TPVA-89. |
+| `destination` | string \| null | |
+| `status` | `draft` \| `planned` \| `selected` | Rows saved before TPVA-89 read as `selected`. |
+| `hasDraft`, `hasPlans`, `hasItinerary` | boolean | Which payloads are stored. |
+| `resume` | `{view, step}` | Where to reopen: `{view: "form", step: <int>}` for a draft, `{view: "results", step: null}` for planned, `{view: "selected", step: null}` for selected. |
+| `createdAt`, `updatedAt` | ISO 8601 string | |
+| `draft` | `{form, step}` \| null | Detail only. `form` is the wizard's own value object; `step` is 0–10 (the wizard uses 0–4). |
+| `plans` | object \| null | Detail only. `{request, candidates, result, complete}`; see 9.3. |
+| `itinerary` | object \| null | Detail only. The chosen plan snapshot. |
+
+Summaries (list) omit `draft`, `plans` and `itinerary`.
+
+Status rules: a new draft is `draft`; saving generated plans moves `draft` to
+`planned`; saving a chosen itinerary makes it `selected`. Saving a draft again
+(the user pressed Back to edit the form) never changes the status and never
+drops stored plans or itinerary.
+
+### 9.2 Routes
+
+- `GET /api/trips` returns `{ "trips": TripSummary[] }`, newest `updatedAt` first.
+  Without a query it lists only `selected` trips (unchanged behaviour). Use
+  `?status=all` for My Trips with drafts, or a comma list such as
+  `?status=draft,planned`. Unknown values return 422.
+- `GET /api/trips/{trip_id}` returns `{ "trip": Trip }` with `draft`, `plans`, `itinerary`.
+- `PUT /api/trips/{trip_id}/draft` with `{ "form": {...}, "step": 2, "name"?: "..." }`
+  creates the trip under that id (HTTP 201) or updates its draft (HTTP 200).
+  Returns `{ "trip": Trip }`. Replaces the single sessionStorage draft: one
+  draft per trip id.
+- `PATCH /api/trips/{trip_id}` with `{ "name"?: "...", "status"?: "draft"|"planned"|"selected" }`
+  (at least one) renames and/or moves the trip. `planned` without stored plans
+  returns 409 `{error: "NO_PLANS"}`; `selected` without an itinerary returns 409
+  `{error: "NO_ITINERARY"}`.
+- `POST /api/trips` with `{ "itinerary": {...}, "name"?: "..." }` saves a chosen
+  plan and returns HTTP 201 `{ "trip": Trip }` with `status: "selected"`. If
+  `itinerary.request.tripId` names a trip this account already has, that trip is
+  completed in place (same `id`, plans and draft kept) instead of duplicated.
+- `PUT /api/trips/{trip_id}` with the same body replaces the chosen itinerary;
+  the trip becomes `selected`. A user-set name is kept.
+- `DELETE /api/trips/{trip_id}` returns 204.
+
+### 9.3 Plans saved by the pipeline
+
+When the caller is signed in and `request.tripId` is set, `/itineraries/pipeline-stream`
+and `/itineraries/pipeline` store server-evaluated plans under that trip id
+(creating a `planned` trip if needed; `tripName` names it). If the id belongs to
+another account they answer 404 `{error: "TRIP_NOT_FOUND"}` before generating.
+Without sign-in nothing is stored and responses are unchanged.
+
+- Stream: each `candidate` event gains `tripId` and `tripSaved` (boolean); the
+  plans are saved after every candidate, so Back or a reload mid-stream keeps
+  what has arrived. `plans.complete` is `false` until the end.
+- `complete` (stream) and the `/pipeline` response gain `savedTripId`, or
+  `tripSaveError: "TRIP_SAVE_FAILED"` if storage failed. A storage failure does
+  not fail generation and does not change `pipelineStatus`.
+- Stored shape: `plans = {request, candidates, result, complete}`; the full
+  pipeline result is `{...plans.result, request: plans.request, candidates: plans.candidates}`.
+  Stored statuses are a snapshot: re-check with `/itineraries/rank` before
+  trusting them after data changes.
+
+SQLite storage is configured by `TRIPS_DATABASE_PATH`. Opening an existing
+database adds the TPVA-89 columns (`name`, `status`, `draft_json`, `plans_json`)
+only when missing; existing rows are kept.
