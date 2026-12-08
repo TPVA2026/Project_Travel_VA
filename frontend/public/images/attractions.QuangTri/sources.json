@@ -1,0 +1,179 @@
+{
+  "note": "Photos from Wikimedia Commons under the licence shown per file. Credit the author and licence when reusing a photo.",
+  "images": [
+    {
+      "placeId": "OTM_VN_44_Q20025373",
+      "placeName": "Chùa Hoằng Phúc",
+      "files": [
+        {
+          "file": "OTM_VN_44_Q20025373_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HoangPhucPagoda5.jpg",
+          "commonsFile": "File:HoangPhucPagoda5.jpg",
+          "authorName": "Genghiskhan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "foundBy": "wikidata:P18"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N8706712863",
+      "placeName": "Quảng Bình Quan",
+      "files": [
+        {
+          "file": "OTM_VN_44_N8706712863_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qu%E1%BA%A3ng_B%C3%ACnh_quan.jpg",
+          "commonsFile": "File:Quảng Bình quan.jpg",
+          "authorName": "Tttrung",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N8716478190",
+      "placeName": "Tượng đài Mẹ Suốt",
+      "files": [
+        {
+          "file": "OTM_VN_44_N8716478190_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_m%E1%BA%B9_Su%E1%BB%91t_b%C3%AAn_b%E1%BA%BFn_Nh%E1%BA%ADt_L%E1%BB%87_-_panoramio.jpg",
+          "commonsFile": "File:Tượng mẹ Suốt bên bến Nhật Lệ - panoramio.jpg",
+          "authorName": "ChieuTimViet",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N4323130591",
+      "placeName": "Thành cổ Đồng Hới",
+      "files": [
+        {
+          "file": "OTM_VN_44_N4323130591_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_B%C3%ACnh_-_panoramio.jpg",
+          "commonsFile": "File:Cổng thành cổ Quảng Bình - panoramio.jpg",
+          "authorName": "ChieuTimViet",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_44_N4323130591_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%E1%BB%99t_g%C3%B3c_th%C3%A0nh_%C4%90%E1%BB%93ng_H%E1%BB%9Bi.jpg",
+          "commonsFile": "File:Một góc thành Đồng Hới.jpg",
+          "authorName": "Tttrung",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N3093700681",
+      "placeName": "Động Phong Nha",
+      "files": [
+        {
+          "file": "OTM_VN_44_N3093700681_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phongnhakebang2.jpg",
+          "commonsFile": "File:Phongnhakebang2.jpg",
+          "authorName": "Genghiskhanviet",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_44_N3093700681_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cueva_Phong_Nha,_Vietnam_(38652790530).jpg",
+          "commonsFile": "File:Cueva Phong Nha, Vietnam (38652790530).jpg",
+          "authorName": "Edgardo W. Olivera from Montevideo, Uruguay",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N2733843565",
+      "placeName": "Động Thiên Đường",
+      "files": [
+        {
+          "file": "OTM_VN_44_N2733843565_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ThienDuongCave1.jpg",
+          "commonsFile": "File:ThienDuongCave1.jpg",
+          "authorName": "Genghiskhan",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_44_N2733843565_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradise_cave.JPG",
+          "commonsFile": "File:Paradise cave.JPG",
+          "authorName": "[Tycho], http://shansov.net",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_Q1320876",
+      "placeName": "Bãi Đá Nhảy",
+      "files": [
+        {
+          "file": "OTM_VN_44_Q1320876_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Nhay_Beach.jpg",
+          "commonsFile": "File:Da Nhay Beach.jpg",
+          "authorName": "Toanvungtau",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "foundBy": "wikidata:P18"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_Q1960947",
+      "placeName": "Biển Nhật Lệ",
+      "files": [
+        {
+          "file": "OTM_VN_44_Q1960947_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nhat_Le_Beach.jpg",
+          "commonsFile": "File:Nhat Le Beach.jpg",
+          "authorName": "Toanvungtau",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "foundBy": "wikidata:P18"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_44_DONG_HOI_MARKET",
+      "placeName": "Chợ Đồng Hới",
+      "files": [
+        {
+          "file": "ATTR_VN_44_DONG_HOI_MARKET_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_%C4%90%E1%BB%93ng_H%E1%BB%9Bi_-_panoramio.jpg",
+          "commonsFile": "File:Chợ Đồng Hới - panoramio.jpg",
+          "authorName": "ChieuTimViet",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "note": "Photos from Wikimedia Commons under the licence shown per file. Credit the author and licence when reusing a photo.",
+  "images": [
+    {
+      "placeId": "OTM_VN_68_N669359968",
+      "placeName": "Nhà thờ Domaine de Marie",
+      "files": [
+        {
+          "file": "OTM_VN_68_N669359968_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_00.JPG",
+          "commonsFile": "File:Domaine de Marie 00.JPG",
+          "authorName": "Diane Selwyn (talk)",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_68_N669359968_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_19.JPG",
+          "commonsFile": "File:Domaine de Marie 19.JPG",
+          "authorName": "Diane Selwyn (talk)",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "foundBy": "wikidata:P18"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N1492323130",
+      "placeName": "Biệt thự Hằng Nga (Crazy House)",
+      "files": [
+        {
+          "file": "OTM_VN_68_N1492323130_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HangNgaCrazyHouse2.jpg",
+          "commonsFile": "File:HangNgaCrazyHouse2.jpg",
+          "authorName": "Kelisi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_68_N1492323130_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crazy_House_in_Da_Lat_-_panoramio.jpg",
+          "commonsFile": "File:Crazy House in Da Lat - panoramio.jpg",
+          "authorName": "Michael Karavanov",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N4004067949",
+      "placeName": "Chùa Linh Phước",
+      "files": [
+        {
+          "file": "OTM_VN_68_N4004067949_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_-_Linh_Phuoc_Temple_03.jpg",
+          "commonsFile": "File:Da Lat - Linh Phuoc Temple 03.jpg",
+          "authorName": "P. Hughes",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_68_N4004067949_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Linh_Ph%C6%B0%E1%BB%9Bc_-_panoramio.jpg",
+          "commonsFile": "File:Chùa Linh Phước - panoramio.jpg",
+          "authorName": "The Erica Chang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N1160978725",
+      "placeName": "Thiền viện Trúc Lâm",
+      "files": [
+        {
+          "file": "OTM_VN_68_N1160978725_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ThienVienTrucLamDaLat_main_hall.JPG",
+          "commonsFile": "File:ThienVienTrucLamDaLat main hall.JPG",
+          "authorName": "Nguyễn Thanh Quang 05:43, 20 April 2007 (UTC)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_68_N1160978725_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ThienVienTrucLamDaLat_entrance_gate.JPG",
+          "commonsFile": "File:ThienVienTrucLamDaLat entrance gate.JPG",
+          "authorName": "Nguyễn Thanh Quang 05:28, 20 April 2007 (UTC)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "foundBy": "wikidata:P18"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N1152350044",
+      "placeName": "Nhà thờ Con Gà (Nhà thờ Chánh Tòa)",
+      "files": [
+        {
+          "file": "OTM_VN_68_N1152350044_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DA_LAT_CATHEDERAL_VIETNAM_JAN_2012_(6821878370).jpg",
+          "commonsFile": "File:DA LAT CATHEDERAL VIETNAM JAN 2012 (6821878370).jpg",
+          "authorName": "calflier001",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_68_N1152350044_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Shinrya_-_Giant_Chicken.jpg",
+          "commonsFile": "File:Flickr - Shinrya - Giant Chicken.jpg",
+          "authorName": "Pete Stewart from Perth, Australia",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N1152345096",
+      "placeName": "Dinh Bảo Đại I (Dinh 1)",
+      "files": [
+        {
+          "file": "OTM_VN_68_N1152345096_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_I_(23035385256).jpg",
+          "commonsFile": "File:Dinh Bao Dai I (23035385256).jpg",
+          "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_68_N1152345096_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_I_(23036365406).jpg",
+          "commonsFile": "File:Dinh Bao Dai I (23036365406).jpg",
+          "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N669403184",
+      "placeName": "Thác Pongour",
+      "files": [
+        {
+          "file": "OTM_VN_68_N669403184_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pongour_Falls_(6226122698).jpg",
+          "commonsFile": "File:Pongour Falls (6226122698).jpg",
+          "authorName": "Arian Zwegers",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "foundBy": "wikidata:P18"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N4502225092",
+      "placeName": "Thác Datanla",
+      "files": [
+        {
+          "file": "OTM_VN_68_N4502225092_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Datanla_Waterfall_1.jpg",
+          "commonsFile": "File:Datanla Waterfall 1.jpg",
+          "authorName": "Du Tran",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_68_N4502225092_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Datanla,_%C4%90%C3%A0_L%E1%BA%A1t.JPG",
+          "commonsFile": "File:Thác Datanla, Đà Lạt.JPG",
+          "authorName": "Prenn",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N4096525696",
+      "placeName": "Thác Prenn",
+      "files": [
+        {
+          "file": "OTM_VN_68_N4096525696_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_prenn.jpg",
+          "commonsFile": "File:Thác prenn.jpg",
+          "authorName": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_68_N4096525696_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Prenn,_062015.jpg",
+          "commonsFile": "File:Thác Prenn, 062015.jpg",
+          "authorName": "Prenn",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N2688028631",
+      "placeName": "Núi Langbiang",
+      "files": [
+        {
+          "file": "OTM_VN_68_N2688028631_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lang_biang_au_mois_d%27ao%C3%BBt.jpg",
+          "commonsFile": "File:Lang biang au mois d'août.jpg",
+          "authorName": "Liangu",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_68_N2688028631_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Langbiang_Mountain.JPG",
+          "commonsFile": "File:Langbiang Mountain.JPG",
+          "authorName": "Tilamdong",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N1160978736",
+      "placeName": "Hồ Tuyền Lâm",
+      "files": [
+        {
+          "file": "OTM_VN_68_N1160978736_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_%C4%90%C3%A0_L%E1%BA%A1t_-_panoramio.jpg",
+          "commonsFile": "File:Hồ Tuyền Lâm Đà Lạt - panoramio.jpg",
+          "authorName": "Lam Tr Th",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_68_N1160978736_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_%C4%90%C3%A0_L%E1%BA%A1t_-_panoramio_(2).jpg",
+          "commonsFile": "File:Hồ Tuyền Lâm Đà Lạt - panoramio (2).jpg",
+          "authorName": "Lam Tr Th",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_W473771564",
+      "placeName": "Thung lũng Tình Yêu",
+      "files": [
+        {
+          "file": "OTM_VN_68_W473771564_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thung_L%C5%A9ng_T%C3%ACnh_Y%C3%AAu.JPG",
+          "commonsFile": "File:Thung Lũng Tình Yêu.JPG",
+          "authorName": "Ho Tuan KIet",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "wikidata:P18"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_Q10752061",
+      "placeName": "Vườn hoa thành phố Đà Lạt",
+      "files": [
+        {
+          "file": "OTM_VN_68_Q10752061_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C6%B0%E1%BB%9Dn_hoa_%C4%90%C3%A0_L%E1%BA%A1t_(16559287442).jpg",
+          "commonsFile": "File:Vườn hoa Đà Lạt (16559287442).jpg",
+          "authorName": "Thai Ho from Ho Chi MInh, Viet Nam",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_68_Q10752061_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_V%C6%B0%E1%BB%9Dn_Hoa_-_panoramio.jpg",
+          "commonsFile": "File:Cổng Vườn Hoa - panoramio.jpg",
+          "authorName": "Lam Tr Th",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_W473551454",
+      "placeName": "Đồi Mộng Mơ",
+      "files": [
+        {
+          "file": "OTM_VN_68_W473551454_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_M%E1%BB%99ng_M%C6%A1_-_panoramio.jpg",
+          "commonsFile": "File:Đồi Mộng Mơ - panoramio.jpg",
+          "authorName": "Lam Tr Th",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_68_W473551454_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_M%E1%BB%99ng_M%C6%A1_-_panoramio_(1).jpg",
+          "commonsFile": "File:Đồi Mộng Mơ - panoramio (1).jpg",
+          "authorName": "Lam Tr Th",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_W263418651",
+      "placeName": "Ga Đà Lạt",
+      "files": [
+        {
+          "file": "OTM_VN_68_W263418651_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_37.jpg",
+          "commonsFile": "File:Da Lat train station 37.jpg",
+          "authorName": "Diane Selwyn",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "wikidata:P18"
+        },
+        {
+          "file": "OTM_VN_68_W263418651_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_02.JPG",
+          "commonsFile": "File:Da Lat train station 02.JPG",
+          "authorName": "Diane Selwyn (talk)",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N5274759821",
+      "placeName": "Dinh III Bảo Đại",
+      "files": [
+        {
+          "file": "OTM_VN_68_N5274759821_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22439223804).jpg",
+          "commonsFile": "File:Dinh Bao Dai III (22439223804).jpg",
+          "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_68_N5274759821_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22643712918).jpg",
+          "commonsFile": "File:Dinh Bao Dai III (22643712918).jpg",
+          "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N6861462190",
+      "placeName": "Hồ Xuân Hương",
+      "files": [
+        {
+          "file": "OTM_VN_68_N6861462190_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng,_032016.jpg",
+          "commonsFile": "File:Hồ Xuân Hương, 032016.jpg",
+          "authorName": "Prenn",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_68_N6861462190_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_in_Da_Lat_(28219543381).jpg",
+          "commonsFile": "File:Xuan Huong Lake in Da Lat (28219543381).jpg",
+          "authorName": "Le Anh Tuan",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_W407704132",
+      "placeName": "Chợ đêm Đà Lạt",
+      "files": [
+        {
+          "file": "OTM_VN_68_W407704132_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio.jpg",
+          "commonsFile": "File:Dalat night market - panoramio.jpg",
+          "authorName": "The Erica Chang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_68_W407704132_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio_(1).jpg",
+          "commonsFile": "File:Dalat night market - panoramio (1).jpg",
+          "authorName": "The Erica Chang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    }
+  ]
+}
