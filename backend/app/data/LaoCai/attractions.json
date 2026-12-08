@@ -48,6 +48,14 @@
   },
   {
     "id": "OTM_VN_15_N991996791",
+    "category": "culture",
+    "description": "Đường bậc đá qua nhà bản, gian hàng thủ công và những đoạn suối trong thung lũng.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 150000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Cat Cat Village",
@@ -59,6 +67,7 @@
     "latitude": 22.327959060668945,
     "longitude": 103.83428192138672,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -69,6 +78,10 @@
       "https://www.wikidata.org/wiki/Q10743160",
       "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_C%C3%A1t_C%C3%A1t"
     ]
+=======
+    "durationMin": 120,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_W717858676",
@@ -141,6 +154,14 @@
   },
   {
     "id": "OTM_VN_15_N6114429389",
+    "category": "culture",
+    "description": "Đường làng đi qua ruộng bậc thang và khu nhà ở, thích hợp để tìm hiểu đời sống trong thung lũng Mường Hoa.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 100000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Ta Van",
@@ -152,6 +173,7 @@
     "latitude": 22.303857803344727,
     "longitude": 103.89022064208984,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -161,9 +183,17 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6114429389"
     ]
+=======
+    "durationMin": 90,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N4697774189",
+    "category": "culture",
+    "description": "Các khối đá có dấu khắc nằm trong thung lũng Mường Hoa, có thể ghé trong tuyến qua các bản.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Sapa Ancient Tock Field",
@@ -175,6 +205,7 @@
     "latitude": 22.304269790649414,
     "longitude": 103.89402770996094,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -184,6 +215,10 @@
     "introSources": [
       "https://scov.gov.vn/dat-nuoc-con-nguoi/bi-an-bai-da-co-sapa.html"
     ]
+=======
+    "durationMin": 45,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N6092047686",
@@ -394,6 +429,14 @@
   },
   {
     "id": "OTM_VN_15_N7041239590",
+    "category": "sightseeing",
+    "description": "Điểm dừng trên đèo để ngắm sườn núi và những đoạn đường uốn quanh Hoàng Liên Sơn.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 0,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Tran Ton Pass",
@@ -405,6 +448,7 @@
     "latitude": 22.345579147338867,
     "longitude": 103.82449340820312,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -414,9 +458,21 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7041239590"
     ]
+=======
+    "durationMin": 40,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N4138096289",
+    "category": "nature",
+    "description": "Tuyến cáp treo nhìn xuống thung lũng và sườn núi. Khu trên cao có các sân, bậc đá và điểm ngắm cảnh.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 850000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Fansipan Legend",
@@ -428,6 +484,7 @@
     "latitude": 22.337081909179688,
     "longitude": 103.82433319091797,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -437,9 +494,21 @@
     "introSources": [
       "https://opentripmap.com/en/card/N4138096289"
     ]
+=======
+    "durationMin": 240,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N989240427",
+    "category": "culture",
+    "description": "Nhà thờ đá nằm cạnh quảng trường trung tâm. Lịch mẫu dành cho ngắm kiến trúc bên ngoài.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 0,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Our Lady of Rosary Church - Sapa Catholic Parish",
@@ -451,6 +520,7 @@
     "latitude": 22.335285186767578,
     "longitude": 103.84222412109375,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -460,9 +530,21 @@
     "introSources": [
       "https://opentripmap.com/en/card/N989240427"
     ]
+=======
+    "durationMin": 30,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N5918784285",
+    "category": "nature",
+    "description": "Thung lũng có ruộng bậc thang, suối và đường dạo qua các bản. Chi phí dự trù chỉ tính phần tham quan cơ bản.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 100000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Muong hoa valley",
@@ -474,6 +556,7 @@
     "latitude": 22.336177825927734,
     "longitude": 103.83956146240234,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -483,6 +566,10 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5918784285"
     ]
+=======
+    "durationMin": 120,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N6484971887",
@@ -509,6 +596,14 @@
   },
   {
     "id": "OTM_VN_15_N4841433821",
+    "category": "nature",
+    "description": "Đường dạo qua vườn hoa và các mỏm đá dẫn lên điểm nhìn xuống trung tâm Sa Pa.",
+    "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/canh-dep-sapa/579671",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 70000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "HamRong mountain",
@@ -520,6 +615,7 @@
     "latitude": 22.33363151550293,
     "longitude": 103.84679412841797,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -529,6 +625,10 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4841433821"
     ]
+=======
+    "durationMin": 100,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N6873081194",
@@ -555,6 +655,14 @@
   },
   {
     "id": "OTM_VN_15_N2024643568",
+    "category": "culture",
+    "description": "Di tích tu viện nằm trong khu vực Tả Phìn, có các bức tường đá còn lại để quan sát từ bên ngoài.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 0,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Ta Phin Monastery",
@@ -566,6 +674,7 @@
     "latitude": 22.377500534057617,
     "longitude": 103.85155487060547,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -575,6 +684,10 @@
     "introSources": [
       "https://www.openstreetmap.org/node/2024643568"
     ]
+=======
+    "durationMin": 40,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N5466976221",
@@ -831,6 +944,14 @@
   },
   {
     "id": "OTM_VN_15_N2440165324",
+    "category": "nature",
+    "description": "Các bậc đi bộ bên đường dẫn đến góc nhìn thác đổ qua sườn núi.",
+    "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/canh-dep-sapa/579671",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 30000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Silver Waterfall",
@@ -842,6 +963,7 @@
     "latitude": 22.364473342895508,
     "longitude": 103.7755126953125,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -851,6 +973,10 @@
     "introSources": [
       "https://opentripmap.com/en/card/N2440165324"
     ]
+=======
+    "durationMin": 45,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N5052483821",
@@ -946,6 +1072,14 @@
   },
   {
     "id": "OTM_VN_15_N7041239786",
+    "category": "nature",
+    "description": "Lối đi qua rừng và men theo dòng suối để tới chân thác.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 70000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
     "destinationId": "VN_15",
     "city": "Lao Cai",
     "name": "Love waterfall",
@@ -957,6 +1091,7 @@
     "latitude": 22.367338180541992,
     "longitude": 103.86811828613281,
     "priceVnd": null,
+<<<<<<< HEAD
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
@@ -966,6 +1101,10 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7041239786"
     ]
+=======
+    "durationMin": 90,
+    "openingHours": null
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   },
   {
     "id": "OTM_VN_15_N3668724311",
@@ -2409,6 +2548,7 @@
     "longitude": 105.00531005859375,
     "priceVnd": null,
     "durationMin": null,
+<<<<<<< HEAD
     "openingHours": null,
     "cityEn": "Lao Cai",
     "nameEn": "Waterfall",
@@ -2417,5 +2557,84 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6897790885"
     ]
+=======
+    "openingHours": null
+  },
+  {
+    "id": "ATTR_LC_LAO_CHAI",
+    "destinationId": "VN_15",
+    "city": "Sa Pa",
+    "name": "Lao Chải Village",
+    "category": "culture",
+    "description": "Bản nằm bên các sườn ruộng bậc thang. Có thể kết hợp đi bộ qua bản với tuyến sang Tả Van.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 100000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
+    "sourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "latitude": null,
+    "longitude": null,
+    "priceVnd": null,
+    "openingHours": null,
+    "durationMin": 75
+  },
+  {
+    "id": "ATTR_LC_SIN_CHAI",
+    "destinationId": "VN_15",
+    "city": "Sa Pa",
+    "name": "Sín Chải Village",
+    "category": "culture",
+    "description": "Bản dưới chân dãy Hoàng Liên có nhà dân và cảnh núi, phù hợp cho một đoạn dạo ngắn.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "sourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "latitude": null,
+    "longitude": null,
+    "priceVnd": null,
+    "openingHours": null,
+    "durationMin": 60
+  },
+  {
+    "id": "ATTR_LC_HEAVEN_GATE",
+    "destinationId": "VN_15",
+    "city": "Sa Pa",
+    "name": "Ô Quy Hồ Heaven Gate",
+    "category": "sightseeing",
+    "description": "Điểm ngắm cảnh cao trên tuyến đèo, có tầm nhìn ra thung lũng và dãy núi.",
+    "descriptionSourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 120000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
+    "sourceUrl": "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-sapa-v15805.aspx",
+    "latitude": null,
+    "longitude": null,
+    "priceVnd": null,
+    "openingHours": null,
+    "durationMin": 60
+  },
+  {
+    "id": "ATTR_LC_SWING",
+    "destinationId": "VN_15",
+    "city": "Sa Pa",
+    "name": "Swing Sa Pa",
+    "category": "relaxation",
+    "description": "Khu chụp ảnh có các tiểu cảnh ngoài trời nhìn ra núi và ruộng bậc thang.",
+    "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/canh-dep-sapa/579671",
+    "durationStatus": "ESTIMATED",
+    "estimatedPriceVnd": 100000,
+    "estimatedPriceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "estimatedPriceBasis": "Manual sample itinerary allowance. Use once when a ticket covers multiple stops on the same route.",
+    "sourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/canh-dep-sapa/579671",
+    "latitude": null,
+    "longitude": null,
+    "priceVnd": null,
+    "openingHours": null,
+    "durationMin": 60
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
   }
 ]

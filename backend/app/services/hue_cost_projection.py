@@ -70,6 +70,13 @@ def project_hue_costs(request, plan, dataset, cost):
                           "note": hotel["note"]})
             uncovered = [x for x in uncovered if x != "accommodation"]
     dining = {p["id"]: p for p in dataset.get("dining", [])}
+    meal_ranges = {
+        estimate["activityId"]: estimate
+        for estimate in cost.get("estimatedRanges", [])
+        if estimate["category"] == "dining"
+        and estimate["originalScope"] == "perPerson"
+        and estimate["maxVnd"] is not None
+    }
     for day in plan["days"]:
         for activity in day["activities"]:
             if activity["type"] != "dining":
@@ -78,15 +85,23 @@ def project_hue_costs(request, plan, dataset, cost):
             if activity["activityId"] not in uncovered:
                 continue
             place = dining.get(activity["placeId"], {})
-            evidence = place.get("diningEstimateEvidence", {})
-            amount = place.get("avgPricePerPersonVnd")
-            if amount is None or place.get("priceStatus") != "ESTIMATED":
-                continue
+            estimate = meal_ranges.get(activity["activityId"])
+            if estimate is not None:
+                minimum, maximum = estimate["minVnd"], estimate["maxVnd"]
+                midpoint = minimum + (maximum - minimum) / 2
+                details = {"amountVnd": midpoint, "perPersonVnd": midpoint / count,
+                           "minVnd": minimum, "maxVnd": maximum, "sourceUrl": estimate["source"],
+                           "checkedOn": estimate.get("checkedOn"), "note": estimate.get("note")}
+            else:
+                amount = place.get("avgPricePerPersonVnd")
+                if amount is None or place.get("priceStatus") != "ESTIMATED":
+                    continue
+                evidence = place.get("diningEstimateEvidence", {})
+                details = {"amountVnd": amount * count, "perPersonVnd": amount,
+                           "sourceUrl": evidence.get("sourceUrl"), "note": evidence.get("basis")}
             items.append({"category": "dining", "activityId": activity["activityId"],
-                          "name": place["name"], "amountVnd": amount * count,
-                          "perPersonVnd": amount, "travelers": count,
-                          "sourceUrl": evidence.get("sourceUrl"), "status": "ESTIMATED",
-                          "note": evidence.get("basis")})
+                          "name": place["name"], "travelers": count, "status": "ESTIMATED",
+                          **details})
             uncovered.remove(activity["activityId"])
     known = cost.get("known_total")
     if "transport" in uncovered and breakdown.get("transport") is None:
@@ -95,10 +110,18 @@ def project_hue_costs(request, plan, dataset, cost):
             items.append(transport)
             uncovered.remove("transport")
     subtotal = known + sum(i["amountVnd"] for i in items) if known is not None else None
+    subtotal_range = None
+    if known is not None and any(i.get("minVnd") != i.get("maxVnd") for i in items):
+        subtotal_range = {
+            "min": known + sum(i.get("minVnd", i["amountVnd"]) for i in items),
+            "max": known + sum(i.get("maxVnd", i["amountVnd"]) for i in items),
+        }
     return {"status": "ESTIMATED", "currency": "VND", "items": items,
             "subtotalVnd": subtotal, "totalVnd": subtotal if not uncovered else None,
+            "subtotalRangeVnd": subtotal_range,
+            "totalRangeVnd": subtotal_range if not uncovered else None,
             "uncovered": uncovered,
-            "assumptions": ["Midpoint of published ranges is a demo estimate, not a measured mean.",
+            "assumptions": ["Dining ranges use the recorded portion assumptions for each place. The midpoint is a planning estimate.",
                             "Only meals scheduled in this plan are counted; a snack may not be a full meal.",
                             "Hotel nights = durationDays - 1; travelers share rooms as adults up to published capacity.",
                             "Hotel from-price is not a dated booking; taxes, surcharges and availability remain unconfirmed.",

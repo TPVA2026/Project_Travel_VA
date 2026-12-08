@@ -1,0 +1,83 @@
+{
+  "originPlaceId": "ATTR_H_08",
+  "destinationPlaceId": "ATTR_H_01",
+  "requestedAt": "2026-11-17T14:14:44.018967+00:00",
+  "providerBaseUrl": "https://router.project-osrm.org",
+  "profile": "driving",
+  "inputs": [
+    {
+      "placeId": "ATTR_H_08",
+      "latitude": 16.435666231330973,
+      "longitude": 107.56214866403045,
+      "reviewed": false,
+      "reviewReason": "USER_SUPPLIED_POI_NOT_ACCESS_REVIEWED"
+    },
+    {
+      "placeId": "ATTR_H_01",
+      "latitude": 16.399231378333848,
+      "longitude": 107.59024185053673,
+      "reviewed": false,
+      "reviewReason": "USER_SUPPLIED_POI_NOT_ACCESS_REVIEWED"
+    }
+  ],
+  "httpStatus": 200,
+  "providerResponse": {
+    "code": "Ok",
+    "routes": [
+      {
+        "legs": [
+          {
+            "steps": [],
+            "weight": 478.8,
+            "summary": "",
+            "duration": 478.8,
+            "distance": 7063.7
+          }
+        ],
+        "weight_name": "routability",
+        "weight": 478.8,
+        "duration": 478.8,
+        "distance": 7063.7
+      }
+    ],
+    "waypoints": [
+      {
+        "hint": "1M9bgQwjkoQDAAAAJAAAAAAAAAAAAAAAdXdYQKAVIUIAAAAAAAAAAAMAAAAkAAAAAAAAAAAAAAC1KgEAdkVpBhbK-gClRGkG0sn6AAAAXxUAAAAA",
+        "location": [
+          107.562358,
+          16.435734
+        ],
+        "name": "Huyền Trân Công Chúa",
+        "distance": 23.55656056
+      },
+      {
+        "hint": "MSmShAGetYkNAAAAAAAAABAAAADTAAAAeqqkQQAAAACYychB5GygQw0AAAAAAAAAEAAAANMAAAC1KgEAJbBpBvU6-gBismkGfzv6AAQADwAAAAAA",
+        "location": [
+          107.589669,
+          16.399093
+        ],
+        "name": "Đại Nam",
+        "distance": 63.09115468
+      }
+    ]
+  },
+  "evaluation": {
+    "status": "ROUTE_REVIEW_REQUIRED",
+    "originPlaceId": "ATTR_H_08",
+    "destinationPlaceId": "ATTR_H_01",
+    "distanceKm": 7.0637,
+    "durationMin": 7.98,
+    "transportMode": "driving",
+    "provider": "OSRM",
+    "profile": "driving",
+    "evidenceStatus": "PROVISIONAL",
+    "originReviewed": false,
+    "destinationReviewed": false,
+    "diagnostic": {
+      "code": "ENDPOINT_REVIEW_REQUIRED",
+      "message": "Endpoint review required (USER_SUPPLIED_POI_NOT_ACCESS_REVIEWED)."
+    },
+    "originSnappedDistanceMeters": 23.56336361446099,
+    "destinationSnappedDistanceMeters": 63.014200121094305
+  }
+}

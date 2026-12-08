@@ -47,6 +47,40 @@ def test_demo_estimates_cannot_become_known_costs(m4_case):
     assert result["projection"]["items"][-1]["amountVnd"] == 100000
 
 
+def test_dining_range_is_projected_for_the_group_and_keeps_its_evidence(m4_case):
+    request, plan, _, _ = m4_case
+    dataset = load_dataset()
+    plan["destinationId"] = "H"
+    meal = plan["days"][0]["activities"][1]
+    meal.update(placeId="REST_H_05", estimatedCostVnd=None, costStatus="UNVERIFIED")
+
+    result = evaluate_candidate_costs(request, plan, dataset)
+
+    assert result["breakdown"]["dining"] is None
+    projection = result["projection"]
+    item = next(item for item in projection["items"] if item["category"] == "dining")
+    assert (item["minVnd"], item["maxVnd"]) == (50_000, 120_000)
+    assert item["checkedOn"] == "2026-12-07"
+    assert item["sourceUrl"] == "https://vietnammm.com/bun-bo-me-keo-hue/"
+    assert projection["subtotalRangeVnd"]["max"] - projection["subtotalRangeVnd"]["min"] == 70_000
+    assert projection["totalRangeVnd"] is None
+
+
+def test_ambiguous_serving_range_leaves_the_meal_uncovered(m4_case):
+    request, plan, _, _ = m4_case
+    dataset = load_dataset()
+    plan["destinationId"] = "H"
+    meal = plan["days"][0]["activities"][1]
+    meal.update(placeId="REST_H_01", estimatedCostVnd=None, costStatus="NO_DATA")
+
+    result = evaluate_candidate_costs(request, plan, dataset)
+
+    serving = next(estimate for estimate in result["estimatedRanges"] if estimate["category"] == "dining")
+    assert (serving["minVnd"], serving["maxVnd"], serving["scope"]) == (25_000, 45_000, "perServing")
+    assert meal["activityId"] in result["projection"]["uncovered"]
+    assert not any(item["category"] == "dining" for item in result["projection"]["items"])
+
+
 def test_other_destinations_do_not_receive_hue_hotel():
     request, plan, dataset, cost = projection_case()
     dataset["demoCostPolicy"] = {"status": "ESTIMATED"}

@@ -1,6 +1,10 @@
 [
   {
     "id": "ATTR_H_01",
+    "latitude": 16.3990174,
+    "longitude": 107.5903393,
+    "coordinateSource": "https://www.openstreetmap.org/way/175035807",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Tomb of Khai Dinh",
@@ -321,6 +325,10 @@
   },
   {
     "id": "ATTR_H_02",
+    "latitude": 16.4566343,
+    "longitude": 107.5983094,
+    "coordinateSource": "https://mapcarta.com/W1172897446",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "An Dinh Palace",
@@ -652,6 +660,11 @@
   },
   {
     "id": "ATTR_H_03",
+    "latitude": 16.46768,
+    "longitude": 107.57918,
+    "coordinateSource": "https://mapcarta.com/W172657562",
+    "coordinateCheckedOn": "2026-12-07",
+    "coordinateNote": "Meridian Gate (Ngọ Môn), the map marker for Đại Nội.",
     "destinationId": "H",
     "city": "Hue",
     "name": "Hue Imperial City",
@@ -971,6 +984,10 @@
   },
   {
     "id": "ATTR_H_04",
+    "latitude": 16.4770521,
+    "longitude": 107.5948485,
+    "coordinateSource": "https://nangtrip.com/activities/ben-xua-vy-da",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Ben Xua Vy Da",
@@ -1254,6 +1271,10 @@
   },
   {
     "id": "ATTR_H_05",
+    "latitude": 16.4724474,
+    "longitude": 107.5886452,
+    "coordinateSource": "https://www.openstreetmap.org/way/161714451",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Dong Ba Market",
@@ -1261,7 +1282,20 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chợ+Đông+Ba+Huế",
     "openingHours": "07:00 - 19:00",
     "priceVnd": 0,
+    "priceStatus": "VERIFIED",
     "priceScope": "perPerson",
+    "priceRangeVnd": {
+      "min": 50000,
+      "max": 150000,
+      "scope": "perPerson",
+      "source": "https://blog.govietnam.app/an-gi-o-cho-dong-ba-top-mon-ngon-va-dac-san-hue-nen-thu/",
+      "supportingSources": [
+        "https://www.vietnamtourism.com/vi/cho-dong-ba-hue-lich-su-tham-quan-gi-an-gi-mua-gi-va-cach"
+      ],
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-07",
+      "note": "Ngân sách tùy chọn mỗi người cho một lượt ghé: khoảng 50.000 VND khi ăn nhẹ hoặc ăn một món kèm đồ uống, đến 150.000 VND khi ăn và mua thêm một món đặc sản nhỏ. Số tiền thực trả tùy món, số lượng và sạp. Phí vào chợ là 0 VND."
+    },
     "ticketPricesVnd": {
       "adult": 0,
       "child": 0
@@ -1462,23 +1496,47 @@
         "reportedValues": {
           "address": "Tran Hung Dao, by the Perfume River, Hue"
         }
+      },
+      {
+        "url": "https://www.vietnamtourism.com/vi/cho-dong-ba-hue-lich-su-tham-quan-gi-an-gi-mua-gi-va-cach",
+        "publisher": "VietnamTourism.com",
+        "accessedOn": "2026-12-07",
+        "verificationStatus": "verified",
+        "accessStatus": "read",
+        "fields": [
+          "priceVnd",
+          "priceScope",
+          "ticketPricesVnd.adult",
+          "ticketPricesVnd.child"
+        ],
+        "notes": "Nguồn ghi vào chợ miễn phí.",
+        "reportedValues": {
+          "priceVnd": 0,
+          "priceScope": "perPerson",
+          "ticketPricesVnd.adult": 0,
+          "ticketPricesVnd.child": 0
+        }
       }
     ],
     "dataReviewNotes": [
+<<<<<<< HEAD
       "The supplied article does not confirm the stored 07:00–19:00 hours or free admission."
+=======
+      "Giờ 07:00–19:00 chưa được xác nhận. VietnamTourism.com xác nhận vào chợ miễn phí."
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
     ],
     "preferredSourceUrl": "https://vinpearl.com/vi/cho-dong-ba-hue-trai-nghiem-tron-ven-mot-vong-mua-sam-an-uong",
     "unverifiedFields": [
       "openingHours",
-      "priceVnd",
-      "priceScope",
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin",
-      "ticketPricesVnd.adult",
-      "ticketPricesVnd.child"
+      "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
+<<<<<<< HEAD
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
+=======
+    "sourceAlignmentNote": "Đối chiếu địa chỉ với Vinpearl và phí vào cửa với VietnamTourism.com. Các trường còn thiếu bằng chứng được liệt kê trong unverifiedFields.",
+>>>>>>> 2a0800e (TPVA-86: Update destination data and cost projection)
     "source": "https://vinpearl.com/vi/cho-dong-ba-hue-trai-nghiem-tron-ven-mot-vong-mua-sam-an-uong",
     "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
     "interestTags": [
@@ -1546,6 +1604,11 @@
   },
   {
     "id": "ATTR_H_06",
+    "latitude": 16.45,
+    "longitude": 107.66667,
+    "coordinateSource": "https://mapcarta.com/15529934",
+    "coordinateCheckedOn": "2026-12-07",
+    "coordinateNote": "Approximate marker for Ấp Tây Hồ. The craft village visitor entrance is unverified.",
     "destinationId": "H",
     "city": "Hue",
     "name": "Tay Ho Conical Hat Village",
@@ -1874,6 +1937,10 @@
   },
   {
     "id": "ATTR_H_07",
+    "latitude": 16.459535,
+    "longitude": 107.5838074,
+    "coordinateSource": "https://www.openstreetmap.org/way/695775622",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Quoc Hoc Hue High School",
@@ -2174,6 +2241,11 @@
   },
   {
     "id": "ATTR_H_08",
+    "latitude": 16.4334584,
+    "longitude": 107.5626509,
+    "coordinateSource": "https://mapstr.com/place/YBL6HViycu",
+    "coordinateCheckedOn": "2026-12-07",
+    "coordinateNote": "Cô Hoa shop, a map marker within the incense village.",
     "destinationId": "H",
     "city": "Hue",
     "name": "Thuy Xuan Incense Village",
@@ -2466,6 +2538,10 @@
   },
   {
     "id": "ATTR_H_09",
+    "latitude": 16.4537195,
+    "longitude": 107.5445808,
+    "coordinateSource": "https://www.openstreetmap.org/way/205794912",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Thien Mu Pagoda",
@@ -2763,6 +2839,10 @@
   },
   {
     "id": "ATTR_H_10",
+    "latitude": 16.4688873,
+    "longitude": 107.5888672,
+    "coordinateSource": "https://www.openstreetmap.org/node/14379527273",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Truong Tien Bridge",

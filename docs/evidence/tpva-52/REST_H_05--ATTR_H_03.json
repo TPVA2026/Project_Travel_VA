@@ -1,0 +1,83 @@
+{
+  "originPlaceId": "REST_H_05",
+  "destinationPlaceId": "ATTR_H_03",
+  "requestedAt": "2026-11-17T14:14:42.012695+00:00",
+  "providerBaseUrl": "https://router.project-osrm.org",
+  "profile": "driving",
+  "inputs": [
+    {
+      "placeId": "REST_H_05",
+      "latitude": 16.47521311345907,
+      "longitude": 107.58866771349076,
+      "reviewed": false,
+      "reviewReason": "USER_SUPPLIED_POI_NOT_ACCESS_REVIEWED"
+    },
+    {
+      "placeId": "ATTR_H_03",
+      "latitude": 16.469732756945657,
+      "longitude": 107.57738907937481,
+      "reviewed": false,
+      "reviewReason": "USER_SUPPLIED_POI_NOT_ACCESS_REVIEWED"
+    }
+  ],
+  "httpStatus": 200,
+  "providerResponse": {
+    "code": "Ok",
+    "routes": [
+      {
+        "legs": [
+          {
+            "steps": [],
+            "weight": 255.1,
+            "summary": "",
+            "duration": 255.1,
+            "distance": 2373.6
+          }
+        ],
+        "weight_name": "routability",
+        "weight": 255.1,
+        "duration": 255.1,
+        "distance": 2373.6
+      }
+    ],
+    "waypoints": [
+      {
+        "hint": "cC-EgdJOhIFRAAAAFAAAABQAAAAAAAAAVe-1Qq3KqkHQLq9BAAAAAFEAAAAUAAAAFAAAAAAAAAC1KgEAuKtpBuZj-wA8rGkGTWT7AAQADxQAAAAA",
+        "location": [
+          107.588536,
+          16.47511
+        ],
+        "name": "Bạch Đằng",
+        "distance": 18.12684249
+      },
+      {
+        "hint": "ojTSkZTu0ZMNAAAAAAAAAIkAAAAAAAAAoHGsQAAAAADgemNCAAAAAA0AAAAAAAAAiQAAAAAAAAC1KgEAp3tpBldY-wAtgGkG5U77ABAAvwcAAAAA",
+        "location": [
+          107.576231,
+          16.472151
+        ],
+        "name": "",
+        "distance": 294.7720721
+      }
+    ]
+  },
+  "evaluation": {
+    "status": "ROUTE_REVIEW_REQUIRED",
+    "originPlaceId": "REST_H_05",
+    "destinationPlaceId": "ATTR_H_03",
+    "distanceKm": 2.3735999999999997,
+    "durationMin": 4.251666666666667,
+    "transportMode": "driving",
+    "provider": "OSRM",
+    "profile": "driving",
+    "evidenceStatus": "PROVISIONAL",
+    "originReviewed": false,
+    "destinationReviewed": false,
+    "diagnostic": {
+      "code": "ENDPOINT_REVIEW_REQUIRED",
+      "message": "Endpoint review required (USER_SUPPLIED_POI_NOT_ACCESS_REVIEWED)."
+    },
+    "originSnappedDistanceMeters": 18.130405308348546,
+    "destinationSnappedDistanceMeters": 295.8962427145256
+  }
+}

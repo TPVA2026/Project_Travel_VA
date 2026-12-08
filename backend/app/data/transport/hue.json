@@ -1,0 +1,26 @@
+[
+  {
+    "from": "Ho Chi Minh City",
+    "to": "Hue City",
+    "kindOfTransport": "coach",
+    "price": 565000
+  },
+  {
+    "from": "Ho Chi Minh City",
+    "to": "Hue City ",
+    "kindOfTransport": "train",
+    "price": 765000
+  },
+  {
+    "from": "Ho Chi Minh City",
+    "to": "Hue City",
+    "kindOfTransport": "plane",
+    "price": 1400000
+  },
+  {
+    "from": "Ho Chi Minh City",
+    "to": "Hue City",
+    "kindOfTransport": "motorbike",
+    "price": 500000
+  }
+]

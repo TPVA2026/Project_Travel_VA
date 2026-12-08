@@ -196,7 +196,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
                              "source": place.get("source"),
                              "knownGroupAmountVnd": costs[category][-1]["amount"]})
             price_range = place.get("priceRangeVnd")
-            if isinstance(price_range, dict):
+            if isinstance(price_range, dict) and price_range.get("status") in (None, "ESTIMATED", "KNOWN", "VERIFIED"):
                 low, high = _amount(price_range.get("min")), _amount(price_range.get("max"))
                 scope = price_range.get("scope", place.get("priceScope"))
                 source = price_range.get("source", place.get("source"))
@@ -205,7 +205,8 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
                     estimates.append({"activityId": activity["activityId"], "category": category,
                                       "minVnd": low * factor, "maxVnd": high * factor if high is not None else None,
                                       "scope": "group" if scope in ("perPerson", "group") else scope,
-                                      "originalScope": scope, "source": source, "currency": "VND"})
+                                      "originalScope": scope, "source": source, "currency": "VND",
+                                      "checkedOn": price_range.get("checkedOn"), "note": price_range.get("note")})
 
     # Không có hoạt động của một nhóm không chứng minh cả chuyến không tốn tiền.
     for category in ("dining", "activities"):
