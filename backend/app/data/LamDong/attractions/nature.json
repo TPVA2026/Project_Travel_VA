@@ -464,8 +464,8 @@
     "openingHours": "07:00 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Pongour Waterfall",
-    "intro": "Pongour Waterfall (Thác Pongour) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A wide, multi-tiered waterfall at its best in the rainy season, about 45 km from Da Lat.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Thac+Pongour+Da+Lat"
     ],
@@ -512,7 +512,49 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N669403184",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "coordinateConflictKm": 7.47
+    "coordinateConflictKm": 7.47,
+    "address": "Xã Tân Hội, Huyện Đức Trọng, Lâm Đồng",
+    "addressEn": "Tan Hoi Commune, Duc Trong District, Lam Dong",
+    "description": "Thác nước nhiều tầng đá rộng, đẹp nhất mùa mưa, cách Đà Lạt khoảng 45 km.",
+    "descriptionEn": "A wide, multi-tiered waterfall at its best in the rainy season, about 45 km from Da Lat.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "20,000 VND per person",
+    "openingHoursEn": "07:00 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N669403184_01.jpg",
+        "alt": "Pongour Waterfall",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pongour_Falls_(6226122698).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Arian Zwegers",
+        "license": "CC BY 2.0",
+        "credit": "Arian Zwegers",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Thac+Pongour+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Pongour_Falls_(6226122698).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thac+Pongour+Da+Lat"
   },
   {
     "id": "OTM_VN_68_N2706917665",
@@ -554,8 +596,8 @@
     "openingHours": "07:00 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Datanla Waterfall",
-    "intro": "Datanla Waterfall (Thác Datanla) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A forest waterfall close to town, reached by an alpine coaster through the pines.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -605,7 +647,68 @@
       "longitude": 108.4492
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thac+Datanla+Da+Lat",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Đèo Prenn, Phường 3, Đà Lạt",
+    "addressEn": "Prenn Pass, Ward 3, Da Lat",
+    "description": "Thác nước giữa rừng thông với máng trượt xuyên rừng xuống chân thác, gần trung tâm.",
+    "descriptionEn": "A forest waterfall close to town, reached by an alpine coaster through the pines.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "50,000 VND per person",
+    "openingHoursEn": "07:00 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N4502225092_01.jpg",
+        "alt": "Datanla Waterfall",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Datanla_Waterfall_1.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Du Tran",
+        "license": "CC BY 2.0",
+        "credit": "Du Tran",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N4502225092_02.jpg",
+        "alt": "Datanla Waterfall",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Datanla,_%C4%90%C3%A0_L%E1%BA%A1t.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Prenn",
+        "license": "CC BY-SA 3.0",
+        "credit": "Prenn",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Thac+Datanla+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Datanla_Waterfall_1.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Datanla,_%C4%90%C3%A0_L%E1%BA%A1t.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_N4096525696",
@@ -619,8 +722,8 @@
     "openingHours": "07:30 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Prenn Waterfall",
-    "intro": "Prenn Waterfall (Thác Prenn) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A waterfall at the city gateway, with a path behind the falling water and a rope bridge.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Thac+Prenn+Da+Lat"
     ],
@@ -666,7 +769,64 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N4096525696",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "coordinateConflictKm": 2.05
+    "coordinateConflictKm": 2.05,
+    "address": "Quốc lộ 20, Đèo Prenn, Đà Lạt",
+    "addressEn": "Highway 20, Prenn Pass, Da Lat",
+    "description": "Thác nước ở cửa ngõ Đà Lạt, có lối đi sau màn nước và cầu treo qua suối.",
+    "descriptionEn": "A waterfall at the city gateway, with a path behind the falling water and a rope bridge.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "50,000 VND per person",
+    "openingHoursEn": "07:30 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N4096525696_01.jpg",
+        "alt": "Prenn Waterfall",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_prenn.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Bùi Thụy Đào Nguyên",
+        "license": "CC BY-SA 3.0",
+        "credit": "Bùi Thụy Đào Nguyên",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N4096525696_02.jpg",
+        "alt": "Prenn Waterfall",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Prenn,_062015.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Prenn",
+        "license": "CC BY-SA 4.0",
+        "credit": "Prenn",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Thac+Prenn+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_prenn.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Prenn,_062015.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thac+Prenn+Da+Lat"
   },
   {
     "id": "OTM_VN_68_N5801773753",
@@ -1007,8 +1167,8 @@
     "openingHours": "07:00 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Langbiang Mountain",
-    "intro": "Langbiang Mountain (Núi Langbiang) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A peak of about 2,170 m; jeeps climb to Radar Peak for views over Da Lat.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -1063,7 +1223,68 @@
       "max": 60000,
       "scope": "perPerson"
     },
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Thị trấn Lạc Dương, Lâm Đồng",
+    "addressEn": "Lac Duong Town, Lam Dong",
+    "description": "Đỉnh núi cao gần 2.170 m, có xe jeep lên đỉnh Radar ngắm toàn cảnh Đà Lạt.",
+    "descriptionEn": "A peak of about 2,170 m; jeeps climb to Radar Peak for views over Da Lat.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "60,000 VND per person",
+    "openingHoursEn": "07:00 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N2688028631_01.jpg",
+        "alt": "Langbiang Mountain",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lang_biang_au_mois_d%27ao%C3%BBt.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Liangu",
+        "license": "CC BY-SA 3.0",
+        "credit": "Liangu",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N2688028631_02.jpg",
+        "alt": "Langbiang Mountain",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Langbiang_Mountain.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Tilamdong",
+        "license": "Public domain",
+        "credit": "Tilamdong",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Langbiang+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Lang_biang_au_mois_d%27ao%C3%BBt.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Langbiang_Mountain.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_Q3217169",
@@ -1253,8 +1474,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Da Lat",
     "nameEn": "Tuyen Lam Lake",
-    "intro": "Tuyen Lam Lake (Hồ Tuyền Lâm) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A large lake among pine forests, with boat rides and lakeside trails.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat"
     ],
@@ -1299,7 +1520,65 @@
       "name": "Tuyen Lam Lake"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N1160978736",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "Phường 3 và 4, Đà Lạt",
+    "addressEn": "Wards 3 and 4, Da Lat",
+    "description": "Hồ nước lớn giữa rừng thông, có thuyền dạo hồ và đường đi bộ ven hồ.",
+    "descriptionEn": "A large lake among pine forests, with boat rides and lakeside trails.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature",
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1160978736_01.jpg",
+        "alt": "Tuyen Lam Lake",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_%C4%90%C3%A0_L%E1%BA%A1t_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Lam Tr Th",
+        "license": "CC BY-SA 3.0",
+        "credit": "Lam Tr Th",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1160978736_02.jpg",
+        "alt": "Tuyen Lam Lake",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_%C4%90%C3%A0_L%E1%BA%A1t_-_panoramio_(2).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Lam Tr Th",
+        "license": "CC BY-SA 3.0",
+        "credit": "Lam Tr Th",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_%C4%90%C3%A0_L%E1%BA%A1t_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_%C4%90%C3%A0_L%E1%BA%A1t_-_panoramio_(2).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat"
   },
   {
     "id": "OTM_VN_68_N5065340922",
@@ -1313,8 +1592,8 @@
     "openingHours": "07:00 - 17:30",
     "cityEn": "Da Lat",
     "nameEn": "Cau Dat Tea Hill",
-    "intro": "Cau Dat Tea Hill (Đồi Chè Cầu Đất) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "Rolling tea hills dating from the French era, with cafes overlooking the slopes and an old tea factory.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat"
     ],
@@ -1361,6 +1640,32 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N5065340922",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "coordinateConflictKm": 6.44
+    "coordinateConflictKm": 6.44,
+    "address": "Xã Xuân Trường, TP. Đà Lạt",
+    "addressEn": "Xuan Truong Commune, Da Lat",
+    "description": "Đồi chè trải dài từ thời Pháp, có quán cà phê nhìn ra đồi và nhà máy chè cũ.",
+    "descriptionEn": "Rolling tea hills dating from the French era, with cafes overlooking the slopes and an old tea factory.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 17:30",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat"
   }
 ]

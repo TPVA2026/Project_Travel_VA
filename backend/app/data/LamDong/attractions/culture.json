@@ -3337,8 +3337,8 @@
     "openingHours": "07:00 - 17:30",
     "cityEn": "Da Lat",
     "nameEn": "Domaine de Marie Church",
-    "intro": "Domaine de Marie Church (Nhà thờ Domaine de Marie) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A pink 1940s church that blends French design with a Central Highlands roofline, set in a flower garden.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Domaine+de+Marie+Da+Lat"
     ],
@@ -3383,7 +3383,64 @@
       "name": "Domain de Marie"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N669359968",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "1 Ngô Quyền, Phường 6, Đà Lạt",
+    "addressEn": "1 Ngo Quyen, Ward 6, Da Lat",
+    "description": "Nhà thờ màu hồng xây những năm 1940, kết hợp kiến trúc Pháp và mái nhà sàn Tây Nguyên, khuôn viên nhiều hoa.",
+    "descriptionEn": "A pink 1940s church that blends French design with a Central Highlands roofline, set in a flower garden.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 17:30",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N669359968_01.jpg",
+        "alt": "Domaine de Marie Church",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_00.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Diane Selwyn (talk)",
+        "license": "Public domain",
+        "credit": "Diane Selwyn (talk)",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N669359968_02.jpg",
+        "alt": "Domaine de Marie Church",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_19.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Diane Selwyn (talk)",
+        "license": "Public domain",
+        "credit": "Diane Selwyn (talk)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Domaine+de+Marie+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_00.JPG",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_19.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Domaine+de+Marie+Da+Lat"
   },
   {
     "id": "OTM_VN_68_N1152350935",
@@ -3424,8 +3481,8 @@
     "openingHours": "08:30 - 18:00",
     "cityEn": "Da Lat",
     "nameEn": "Crazy House",
-    "intro": "Crazy House (Biệt thự Hằng Nga (Crazy House)) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A surreal building shaped like trees and caves, with winding walkways and animal-themed guest rooms.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -3475,7 +3532,69 @@
       "longitude": 108.4305
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Crazy+House+Da+Lat",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "3 Huỳnh Thúc Kháng, Phường 4, Đà Lạt",
+    "addressEn": "3 Huynh Thuc Khang, Ward 4, Da Lat",
+    "description": "Công trình kiến trúc kỳ lạ mô phỏng thân cây và hang động, có lối đi uốn lượn và phòng nghỉ theo chủ đề con vật.",
+    "descriptionEn": "A surreal building shaped like trees and caves, with winding walkways and animal-themed guest rooms.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "80,000 VND per person",
+    "openingHoursEn": "08:30 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1492323130_01.jpg",
+        "alt": "Crazy House",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HangNgaCrazyHouse2.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Kelisi",
+        "license": "CC BY-SA 3.0",
+        "credit": "Kelisi",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1492323130_02.jpg",
+        "alt": "Crazy House",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crazy_House_in_Da_Lat_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Michael Karavanov",
+        "license": "CC BY-SA 3.0",
+        "credit": "Michael Karavanov",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Crazy+House+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:HangNgaCrazyHouse2.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Crazy_House_in_Da_Lat_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_N1152347611",
@@ -3566,8 +3685,8 @@
     "openingHours": "07:00 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Linh Phuoc Pagoda",
-    "intro": "Linh Phuoc Pagoda (Chùa Linh Phước) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A pagoda covered in mosaic from broken pottery and bottles, with a dragon sculpture and a tall bell tower.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -3617,7 +3736,68 @@
       "longitude": 108.5012
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Linh+Phuoc+Da+Lat",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "120 Tự Phước, Phường 11, Đà Lạt",
+    "addressEn": "120 Tu Phuoc, Ward 11, Da Lat",
+    "description": "Ngôi chùa khảm sành sứ, có rồng làm từ chai vỡ và tháp chuông nhiều tầng, cách trung tâm khoảng 8 km.",
+    "descriptionEn": "A pagoda covered in mosaic from broken pottery and bottles, with a dragon sculpture and a tall bell tower.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N4004067949_01.jpg",
+        "alt": "Linh Phuoc Pagoda",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_-_Linh_Phuoc_Temple_03.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "P. Hughes",
+        "license": "CC BY 4.0",
+        "credit": "P. Hughes",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N4004067949_02.jpg",
+        "alt": "Linh Phuoc Pagoda",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Linh_Ph%C6%B0%E1%BB%9Bc_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "The Erica Chang",
+        "license": "CC BY 3.0",
+        "credit": "The Erica Chang",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Chua+Linh+Phuoc+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Da_Lat_-_Linh_Phuoc_Temple_03.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Linh_Ph%C6%B0%E1%BB%9Bc_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_N1160978725",
@@ -3633,8 +3813,8 @@
     "openingHours": "05:00 - 21:00",
     "cityEn": "Da Lat",
     "nameEn": "Truc Lam Zen Monastery",
-    "intro": "Truc Lam Zen Monastery (Thiền viện Trúc Lâm) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A large Zen monastery on Phoenix Mountain above Tuyen Lam Lake, reachable by cable car from Robin Hill.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -3684,7 +3864,69 @@
       "longitude": 108.4352
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thien+Vien+Truc+Lam+Da+Lat",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Đèo Prenn, Phường 3, Đà Lạt",
+    "addressEn": "Prenn Pass, Ward 3, Da Lat",
+    "description": "Thiền viện lớn trên núi Phụng Hoàng nhìn xuống hồ Tuyền Lâm, có vườn hoa và cáp treo từ đồi Robin.",
+    "descriptionEn": "A large Zen monastery on Phoenix Mountain above Tuyen Lam Lake, reachable by cable car from Robin Hill.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "05:00 - 21:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1160978725_01.jpg",
+        "alt": "Truc Lam Zen Monastery",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ThienVienTrucLamDaLat_main_hall.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Nguyễn Thanh Quang 05:43, 20 April 2007 (UTC)",
+        "license": "CC BY-SA 3.0",
+        "credit": "Nguyễn Thanh Quang 05:43, 20 April 2007 (UTC)",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1160978725_02.jpg",
+        "alt": "Truc Lam Zen Monastery",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ThienVienTrucLamDaLat_entrance_gate.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Nguyễn Thanh Quang 05:28, 20 April 2007 (UTC)",
+        "license": "CC BY-SA 3.0",
+        "credit": "Nguyễn Thanh Quang 05:28, 20 April 2007 (UTC)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Thien+Vien+Truc+Lam+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:ThienVienTrucLamDaLat_main_hall.JPG",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:ThienVienTrucLamDaLat_entrance_gate.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_N1152350044",
@@ -3698,8 +3940,8 @@
     "openingHours": "05:15 - 18:30",
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Cathedral (Chicken Church)",
-    "intro": "Da Lat Cathedral (Chicken Church) (Nhà thờ Con Gà (Nhà thờ Chánh Tòa)) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "Da Lat's cathedral, built 1931–1942, known for the bronze rooster on top of its bell tower.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Con+Ga+Da+Lat"
     ],
@@ -3744,7 +3986,64 @@
       "name": "St. Nicholas Cathedral"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N1152350044",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "15 Trần Phú, Phường 3, Đà Lạt",
+    "addressEn": "15 Tran Phu, Ward 3, Da Lat",
+    "description": "Nhà thờ chính tòa xây năm 1931–1942, nổi tiếng với con gà đồng trên đỉnh tháp chuông.",
+    "descriptionEn": "Da Lat's cathedral, built 1931–1942, known for the bronze rooster on top of its bell tower.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "05:15 - 18:30",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1152350044_01.jpg",
+        "alt": "Da Lat Cathedral (Chicken Church)",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DA_LAT_CATHEDERAL_VIETNAM_JAN_2012_(6821878370).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "calflier001",
+        "license": "CC BY-SA 2.0",
+        "credit": "calflier001",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1152350044_02.jpg",
+        "alt": "Da Lat Cathedral (Chicken Church)",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Shinrya_-_Giant_Chicken.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Pete Stewart from Perth, Australia",
+        "license": "CC BY-SA 2.0",
+        "credit": "Pete Stewart from Perth, Australia",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Con+Ga+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:DA_LAT_CATHEDERAL_VIETNAM_JAN_2012_(6821878370).jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Shinrya_-_Giant_Chicken.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Con+Ga+Da+Lat"
   },
   {
     "id": "OTM_VN_68_Q73524",
@@ -3835,8 +4134,8 @@
     "openingHours": "07:30 - 11:30 ; 13:30 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Lam Dong Museum",
-    "intro": "Lam Dong Museum (Bảo tàng Lâm Đồng) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "The provincial museum on Central Highlands peoples, gong culture and the history of Da Lat.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Lam+Dong+Da+Lat"
     ],
@@ -3883,7 +4182,33 @@
       "name": "Lam Dong Museum"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N1152350875",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "4 Hùng Vương, Phường 10, Đà Lạt",
+    "addressEn": "4 Hung Vuong, Ward 10, Da Lat",
+    "description": "Bảo tàng tỉnh giới thiệu văn hóa các dân tộc Tây Nguyên, cồng chiêng và lịch sử hình thành Đà Lạt.",
+    "descriptionEn": "The provincial museum on Central Highlands peoples, gong culture and the history of Da Lat.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "20,000 VND per person",
+    "openingHoursEn": "07:30 - 11:30 ; 13:30 - 17:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Lam+Dong+Da+Lat",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Lam+Dong+Da+Lat"
   },
   {
     "id": "OTM_VN_68_N4961718824",
@@ -4247,8 +4572,8 @@
     "openingHours": "07:00 - 17:30",
     "cityEn": "Da Lat",
     "nameEn": "Bao Dai Palace I",
-    "intro": "Bao Dai Palace I (Dinh Bảo Đại I (Dinh 1)) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "Bao Dai's first palace in Da Lat, on a pine-covered hill, displaying royal furniture and belongings.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Dinh+1+Bao+Dai+Da+Lat"
     ],
@@ -4293,7 +4618,64 @@
       "name": "Bao Dai Palace 1"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N1152345096",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "Đường Hùng Vương, Phường 10, Đà Lạt",
+    "addressEn": "Hung Vuong Street, Ward 10, Da Lat",
+    "description": "Dinh thự đầu tiên của vua Bảo Đại tại Đà Lạt, nằm trên đồi thông, trưng bày đồ dùng hoàng gia.",
+    "descriptionEn": "Bao Dai's first palace in Da Lat, on a pine-covered hill, displaying royal furniture and belongings.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "90,000 VND per person",
+    "openingHoursEn": "07:00 - 17:30",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1152345096_01.jpg",
+        "alt": "Bao Dai Palace I",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_I_(23035385256).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "license": "CC BY-SA 2.0",
+        "credit": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1152345096_02.jpg",
+        "alt": "Bao Dai Palace I",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_I_(23036365406).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "license": "CC BY-SA 2.0",
+        "credit": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dinh+1+Bao+Dai+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_I_(23035385256).jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_I_(23036365406).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Dinh+1+Bao+Dai+Da+Lat"
   },
   {
     "id": "OTM_VN_68_W473551461",
@@ -4832,8 +5214,8 @@
     "openingHours": "07:30 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Clay Tunnel (Infinity Lake)",
-    "intro": "Clay Tunnel (Infinity Lake) (Đường hầm Điêu Khắc (Hồ Vô Cực)) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A tunnel of red-clay sculptures telling Da Lat's history, next to the mirror-like Infinity Lake.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Duong+Ham+Dieu+Khac+Da+Lat"
     ],
@@ -4878,7 +5260,34 @@
       "name": "Duong ham dieu khac-du lich"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N6547332885",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "Khu du lịch Hồ Tuyền Lâm, Phường 4, Đà Lạt",
+    "addressEn": "Tuyen Lam Lake tourist area, Ward 4, Da Lat",
+    "description": "Đường hầm điêu khắc bằng đất đỏ kể lịch sử Đà Lạt, kết hợp hồ Vô Cực với góc chụp phản chiếu.",
+    "descriptionEn": "A tunnel of red-clay sculptures telling Da Lat's history, next to the mirror-like Infinity Lake.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "120,000 VND per person",
+    "openingHoursEn": "07:30 - 17:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Duong+Ham+Dieu+Khac+Da+Lat",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Duong+Ham+Dieu+Khac+Da+Lat"
   },
   {
     "id": "OTM_VN_68_N6548795185",

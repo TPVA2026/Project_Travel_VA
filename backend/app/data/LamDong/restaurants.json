@@ -7,7 +7,7 @@
     "name": "Nha Chung Bánh Căn",
     "nameEn": "Nha Chung Bánh Căn",
     "nameVi": "Bánh căn Nhà Chung",
-    "description": "Bánh căn quail-egg rice cakes with meatball dipping sauce.",
+    "description": "Quán bánh căn lâu năm gần nhà thờ Con Gà, bánh nướng khuôn đất ăn với xíu mại và nước chấm.",
     "address": "1 Nhà Chung, Đà Lạt",
     "latitude": 11.9437,
     "longitude": 108.4355,
@@ -17,7 +17,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Bánh căn quail-egg rice cakes with meatball dipping sauce.",
+    "addressEn": "1 Nhà Chung, Đà Lạt",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20c%C4%83n%20Nh%C3%A0%20Chung%201%20Nh%C3%A0%20Chung%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+    "priceDisplay": "About 50,000 VND per person",
+    "priceDisplayEn": "About 50,000 VND per person",
+    "openingHoursEn": "06:30 - 18:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_NHA_CHUNG_BANH_CAN_01.jpg",
+        "alt": "Signature dish served at Nha Chung Bánh Căn",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_c%C4%83n_in_phan_rang,_vietnam.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Saigon Time",
+        "license": "CC0",
+        "credit": "Saigon Time",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20c%C4%83n%20Nh%C3%A0%20Chung%201%20Nh%C3%A0%20Chung%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_c%C4%83n_in_phan_rang,_vietnam.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20c%C4%83n%20Nh%C3%A0%20Chung%201%20Nh%C3%A0%20Chung%2C%20%C4%90%C3%A0%20L%E1%BA%A1t"
   },
   {
     "id": "REST_VN_68_TAO_NGO_LAU_GA",
@@ -27,7 +66,7 @@
     "name": "Tao Ngo Chicken Hotpot",
     "nameEn": "Tao Ngo Chicken Hotpot",
     "nameVi": "Lẩu gà lá é Tao Ngộ",
-    "description": "Chicken hotpot with lá é leaves, a Da Lat speciality.",
+    "description": "Quán lẩu gà lá é đặc sản Đà Lạt, nước dùng chua cay và lá é thơm.",
     "address": "5 Đường 3 Tháng 4, Đà Lạt",
     "latitude": 11.933,
     "longitude": 108.4466,
@@ -37,7 +76,30 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Chicken hotpot with lá é leaves, a Da Lat speciality.",
+    "addressEn": "5 Đường 3 Tháng 4, Đà Lạt",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%20%C4%90%C6%B0%E1%BB%9Dng%203%20Th%C3%A1ng%204%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+    "priceDisplay": "About 150,000 VND per person",
+    "priceDisplayEn": "About 150,000 VND per person",
+    "openingHoursEn": "10:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%20%C4%90%C6%B0%E1%BB%9Dng%203%20Th%C3%A1ng%204%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%20%C4%90%C6%B0%E1%BB%9Dng%203%20Th%C3%A1ng%204%2C%20%C4%90%C3%A0%20L%E1%BA%A1t"
   },
   {
     "id": "REST_VN_68_BA_HUNG_NEM_NUONG",
@@ -47,7 +109,7 @@
     "name": "Ba Hung Grilled Pork Rolls",
     "nameEn": "Ba Hung Grilled Pork Rolls",
     "nameVi": "Nem nướng Bà Hùng",
-    "description": "Grilled pork rolls wrapped with herbs and rice paper.",
+    "description": "Quán nem nướng cuốn rau rừng và bánh tráng, nước chấm sệt đặc trưng.",
     "address": "328 Phan Đình Phùng, Đà Lạt",
     "latitude": 11.951,
     "longitude": 108.4335,
@@ -57,7 +119,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Grilled pork rolls wrapped with herbs and rice paper.",
+    "addressEn": "328 Phan Đình Phùng, Đà Lạt",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nem%20n%C6%B0%E1%BB%9Bng%20B%C3%A0%20H%C3%B9ng%20328%20Phan%20%C4%90%C3%ACnh%20Ph%C3%B9ng%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+    "priceDisplay": "About 60,000 VND per person",
+    "priceDisplayEn": "About 60,000 VND per person",
+    "openingHoursEn": "07:00 - 21:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_BA_HUNG_NEM_NUONG_01.jpg",
+        "alt": "Signature dish served at Ba Hung Grilled Pork Rolls",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nem_n%C6%B0%E1%BB%9Bng_by_Baoothersks.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Baoothersks",
+        "license": "CC BY-SA 4.0",
+        "credit": "Baoothersks",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nem%20n%C6%B0%E1%BB%9Bng%20B%C3%A0%20H%C3%B9ng%20328%20Phan%20%C4%90%C3%ACnh%20Ph%C3%B9ng%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Nem_n%C6%B0%E1%BB%9Bng_by_Baoothersks.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nem%20n%C6%B0%E1%BB%9Bng%20B%C3%A0%20H%C3%B9ng%20328%20Phan%20%C4%90%C3%ACnh%20Ph%C3%B9ng%2C%20%C4%90%C3%A0%20L%E1%BA%A1t"
   },
   {
     "id": "REST_VN_68_XIU_MAI_HOANG_DIEU",
@@ -67,7 +168,7 @@
     "name": "Hoang Dieu Meatball Banh Mi",
     "nameEn": "Hoang Dieu Meatball Banh Mi",
     "nameVi": "Bánh mì xíu mại Hoàng Diệu",
-    "description": "Breakfast banh mi with meatballs in tomato broth.",
+    "description": "Bánh mì chấm xíu mại nước sốt cà chua, món ăn sáng quen thuộc của Đà Lạt.",
     "address": "26 Hoàng Diệu, Đà Lạt",
     "latitude": 11.9372,
     "longitude": 108.4303,
@@ -77,7 +178,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Breakfast banh mi with meatballs in tomato broth.",
+    "addressEn": "26 Hoàng Diệu, Đà Lạt",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%20Ho%C3%A0ng%20Di%E1%BB%87u%2026%20Ho%C3%A0ng%20Di%E1%BB%87u%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+    "priceDisplay": "About 30,000 VND per person",
+    "priceDisplayEn": "About 30,000 VND per person",
+    "openingHoursEn": "06:00 - 11:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_XIU_MAI_HOANG_DIEU_01.jpg",
+        "alt": "Signature dish served at Hoang Dieu Meatball Banh Mi",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_x%C3%ADu_m%E1%BA%A1i-meatball-sandwich.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Nummymuffin",
+        "license": "Public domain",
+        "credit": "Nummymuffin",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%20Ho%C3%A0ng%20Di%E1%BB%87u%2026%20Ho%C3%A0ng%20Di%E1%BB%87u%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_x%C3%ADu_m%E1%BA%A1i-meatball-sandwich.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%20Ho%C3%A0ng%20Di%E1%BB%87u%2026%20Ho%C3%A0ng%20Di%E1%BB%87u%2C%20%C4%90%C3%A0%20L%E1%BA%A1t"
   },
   {
     "id": "REST_VN_68_LAU_BO_BA_TOA",
@@ -87,7 +227,7 @@
     "name": "Ba Toa Beef Hotpot",
     "nameEn": "Ba Toa Beef Hotpot",
     "nameVi": "Lẩu bò Ba Toa Quán Gỗ",
-    "description": "Beef hotpot in a wooden house, popular for dinner.",
+    "description": "Quán lẩu bò trong nhà gỗ, đông khách vào buổi tối se lạnh.",
     "address": "1/29 Hoàng Diệu, Đà Lạt",
     "latitude": 11.9366,
     "longitude": 108.429,
@@ -97,7 +237,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Beef hotpot in a wooden house, popular for dinner.",
+    "addressEn": "1/29 Hoàng Diệu, Đà Lạt",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20b%C3%B2%20Ba%20Toa%20Qu%C3%A1n%20G%E1%BB%97%201/29%20Ho%C3%A0ng%20Di%E1%BB%87u%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+    "priceDisplay": "About 130,000 VND per person",
+    "priceDisplayEn": "About 130,000 VND per person",
+    "openingHoursEn": "15:00 - 23:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_LAU_BO_BA_TOA_01.jpg",
+        "alt": "Signature dish served at Ba Toa Beef Hotpot",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%E1%BA%A9u_b%C3%B2_t%E1%BA%A1i_qu%C3%A1n_B%C3%B2_c%C6%B0%E1%BB%9Di_(3).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Phương Huy (thảo luận)",
+        "license": "Public domain",
+        "credit": "Phương Huy (thảo luận)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20b%C3%B2%20Ba%20Toa%20Qu%C3%A1n%20G%E1%BB%97%201/29%20Ho%C3%A0ng%20Di%E1%BB%87u%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:L%E1%BA%A9u_b%C3%B2_t%E1%BA%A1i_qu%C3%A1n_B%C3%B2_c%C6%B0%E1%BB%9Di_(3).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20b%C3%B2%20Ba%20Toa%20Qu%C3%A1n%20G%E1%BB%97%201/29%20Ho%C3%A0ng%20Di%E1%BB%87u%2C%20%C4%90%C3%A0%20L%E1%BA%A1t"
   },
   {
     "id": "REST_VN_68_KEM_BO_THANH_THAO",
@@ -107,7 +286,7 @@
     "name": "Thanh Thao Avocado Ice Cream",
     "nameEn": "Thanh Thao Avocado Ice Cream",
     "nameVi": "Kem bơ Thanh Thảo",
-    "description": "Avocado smoothie topped with coconut ice cream.",
+    "description": "Quán kem bơ dằm với kem dừa, món tráng miệng nổi tiếng ở Đà Lạt.",
     "address": "76 Nguyễn Văn Trỗi, Đà Lạt",
     "latitude": 11.944,
     "longitude": 108.4375,
@@ -117,7 +296,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Avocado smoothie topped with coconut ice cream.",
+    "addressEn": "76 Nguyễn Văn Trỗi, Đà Lạt",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Kem%20b%C6%A1%20Thanh%20Th%E1%BA%A3o%2076%20Nguy%E1%BB%85n%20V%C4%83n%20Tr%E1%BB%97i%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+    "priceDisplay": "About 30,000 VND per person",
+    "priceDisplayEn": "About 30,000 VND per person",
+    "openingHoursEn": "08:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_KEM_BO_THANH_THAO_01.jpg",
+        "alt": "Signature dish served at Thanh Thao Avocado Ice Cream",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinh_t%E1%BB%91_b%C6%A1.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Hoangkid (thảo luận)",
+        "license": "Public domain",
+        "credit": "Hoangkid (thảo luận)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Kem%20b%C6%A1%20Thanh%20Th%E1%BA%A3o%2076%20Nguy%E1%BB%85n%20V%C4%83n%20Tr%E1%BB%97i%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sinh_t%E1%BB%91_b%C6%A1.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20b%C6%A1%20Thanh%20Th%E1%BA%A3o%2076%20Nguy%E1%BB%85n%20V%C4%83n%20Tr%E1%BB%97i%2C%20%C4%90%C3%A0%20L%E1%BA%A1t"
   },
   {
     "id": "REST_VN_68_BANH_TRANG_DI_DINH",
@@ -127,7 +345,7 @@
     "name": "Di Dinh Grilled Rice Paper",
     "nameEn": "Di Dinh Grilled Rice Paper",
     "nameVi": "Bánh tráng nướng Dì Đinh",
-    "description": "Grilled rice paper with egg and toppings, a Da Lat street snack.",
+    "description": "Bánh tráng nướng trứng và hành phi, món ăn vặt đường phố Đà Lạt.",
     "address": "26 Hoàng Hoa Thám, Đà Lạt",
     "latitude": 11.93,
     "longitude": 108.442,
@@ -137,7 +355,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Grilled rice paper with egg and toppings, a Da Lat street snack.",
+    "addressEn": "26 Hoàng Hoa Thám, Đà Lạt",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20tr%C3%A1ng%20n%C6%B0%E1%BB%9Bng%20D%C3%AC%20%C4%90inh%2026%20Ho%C3%A0ng%20Hoa%20Th%C3%A1m%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+    "priceDisplay": "About 30,000 VND per person",
+    "priceDisplayEn": "About 30,000 VND per person",
+    "openingHoursEn": "14:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_BANH_TRANG_DI_DINH_01.jpg",
+        "alt": "Signature dish served at Di Dinh Grilled Rice Paper",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_trang_nuong_dalat.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Blueconcorde",
+        "license": "CC0",
+        "credit": "Blueconcorde",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20tr%C3%A1ng%20n%C6%B0%E1%BB%9Bng%20D%C3%AC%20%C4%90inh%2026%20Ho%C3%A0ng%20Hoa%20Th%C3%A1m%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Banh_trang_nuong_dalat.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20tr%C3%A1ng%20n%C6%B0%E1%BB%9Bng%20D%C3%AC%20%C4%90inh%2026%20Ho%C3%A0ng%20Hoa%20Th%C3%A1m%2C%20%C4%90%C3%A0%20L%E1%BA%A1t"
   },
   {
     "id": "REST_VN_68_MI_QUANG_1A_HAI_THUONG",
@@ -147,7 +404,7 @@
     "name": "1A Hai Thuong Quang Noodles",
     "nameEn": "1A Hai Thuong Quang Noodles",
     "nameVi": "Mì Quảng 1A Hải Thượng",
-    "description": "Quang noodles with shrimp, pork and peanuts.",
+    "description": "Mì Quảng tôm thịt với đậu phộng và bánh tráng mè.",
     "address": "1A Hải Thượng, Đà Lạt",
     "latitude": 11.945,
     "longitude": 108.431,
@@ -157,6 +414,45 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Quang noodles with shrimp, pork and peanuts.",
+    "addressEn": "1A Hải Thượng, Đà Lạt",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+    "priceDisplay": "About 45,000 VND per person",
+    "priceDisplayEn": "About 45,000 VND per person",
+    "openingHoursEn": "06:30 - 20:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_MI_QUANG_1A_HAI_THUONG_01.jpg",
+        "alt": "Signature dish served at 1A Hai Thuong Quang Noodles",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Jpatokal",
+        "license": "CC BY-SA 4.0",
+        "credit": "Jpatokal",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%2C%20%C4%90%C3%A0%20L%E1%BA%A1t",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%2C%20%C4%90%C3%A0%20L%E1%BA%A1t"
   }
 ]

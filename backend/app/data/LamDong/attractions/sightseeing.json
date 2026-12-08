@@ -1939,8 +1939,8 @@
     "openingHours": "07:30 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Railway Station",
-    "intro": "Da Lat Railway Station (Ga Đà Lạt) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A 1938 Art Deco station whose three pointed roofs echo the Langbiang peaks. A vintage train runs to Trai Mat.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -1990,7 +1990,69 @@
       "adult": 50000,
       "child": null
     },
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "1 Quang Trung, Phường 10, Đà Lạt",
+    "addressEn": "1 Quang Trung, Ward 10, Da Lat",
+    "description": "Nhà ga xây năm 1938 theo lối Art Deco với ba mái nhọn mô phỏng đỉnh Langbiang. Có tàu cổ chạy tuyến Đà Lạt - Trại Mát.",
+    "descriptionEn": "A 1938 Art Deco station whose three pointed roofs echo the Langbiang peaks. A vintage train runs to Trai Mat.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "50,000 VND per person",
+    "openingHoursEn": "07:30 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W263418651_01.jpg",
+        "alt": "Da Lat Railway Station",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_37.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Diane Selwyn",
+        "license": "CC BY-SA 3.0",
+        "credit": "Diane Selwyn",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W263418651_02.jpg",
+        "alt": "Da Lat Railway Station",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_02.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Diane Selwyn (talk)",
+        "license": "Public domain",
+        "credit": "Diane Selwyn (talk)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ga+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_37.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_02.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_Q74903337",
@@ -2032,8 +2094,8 @@
     "openingHours": "07:00 - 17:30",
     "cityEn": "Da Lat",
     "nameEn": "Bao Dai Summer Palace (Palace III)",
-    "intro": "Bao Dai Summer Palace (Palace III) (Dinh III Bảo Đại) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "Emperor Bao Dai's summer palace among pine hills, with its 1930s furniture and study preserved.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -2088,7 +2150,69 @@
       "longitude": 108.4295
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dinh+3+Bao+Dai+Da+Lat",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "1 Triệu Việt Vương, Phường 4, Đà Lạt",
+    "addressEn": "1 Trieu Viet Vuong, Ward 4, Da Lat",
+    "description": "Biệt điện mùa hè của vua Bảo Đại giữa đồi thông, còn giữ nội thất và phòng làm việc thập niên 1930.",
+    "descriptionEn": "Emperor Bao Dai's summer palace among pine hills, with its 1930s furniture and study preserved.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "45,000.0 VND per person",
+    "openingHoursEn": "07:00 - 17:30",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N5274759821_01.jpg",
+        "alt": "Bao Dai Summer Palace (Palace III)",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22439223804).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "license": "CC BY-SA 2.0",
+        "credit": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N5274759821_02.jpg",
+        "alt": "Bao Dai Summer Palace (Palace III)",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22643712918).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "license": "CC BY-SA 2.0",
+        "credit": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dinh+3+Bao+Dai+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22439223804).jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22643712918).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_N7004037185",
@@ -3679,8 +3803,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Da Lat",
     "nameEn": "Xuan Huong Lake",
-    "intro": "Xuan Huong Lake (Hồ Xuân Hương) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A crescent-shaped lake in central Da Lat with a walking loop, tandem bikes and swan boats.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -3730,7 +3854,69 @@
       "longitude": 108.4445
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+Xuan+Huong+Da+Lat",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Trung tâm TP. Đà Lạt",
+    "addressEn": "Da Lat city centre",
+    "description": "Hồ hình trăng lưỡi liềm ở trung tâm Đà Lạt, có đường dạo bộ quanh hồ, xe đạp đôi và thuyền thiên nga.",
+    "descriptionEn": "A crescent-shaped lake in central Da Lat with a walking loop, tandem bikes and swan boats.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N6861462190_01.jpg",
+        "alt": "Xuan Huong Lake",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng,_032016.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Prenn",
+        "license": "CC BY-SA 4.0",
+        "credit": "Prenn",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N6861462190_02.jpg",
+        "alt": "Xuan Huong Lake",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_in_Da_Lat_(28219543381).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Le Anh Tuan",
+        "license": "Public domain",
+        "credit": "Le Anh Tuan",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ho+Xuan+Huong+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng,_032016.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_in_Da_Lat_(28219543381).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_N5872808085",
@@ -4019,8 +4205,8 @@
     "openingHours": "17:00 - 23:59",
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Night Market",
-    "intro": "Da Lat Night Market (Chợ đêm Đà Lạt) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "The evening market below Da Lat Market, with wool clothes, farm produce and grilled street food after 6 pm.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat"
     ],
@@ -4065,7 +4251,65 @@
       "name": "Da Lat Night Market"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/W407704132",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "Đường Nguyễn Thị Minh Khai, Phường 1, Đà Lạt",
+    "addressEn": "Nguyen Thi Minh Khai Street, Ward 1, Da Lat",
+    "description": "Chợ đêm dưới chân chợ Đà Lạt với quầy đồ len, nông sản và món nướng, đông nhất sau 18 giờ.",
+    "descriptionEn": "The evening market below Da Lat Market, with wool clothes, farm produce and grilled street food after 6 pm.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "food"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "17:00 - 23:59",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W407704132_01.jpg",
+        "alt": "Da Lat Night Market",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "The Erica Chang",
+        "license": "CC BY 3.0",
+        "credit": "The Erica Chang",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W407704132_02.jpg",
+        "alt": "Da Lat Night Market",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio_(1).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "The Erica Chang",
+        "license": "CC BY 3.0",
+        "credit": "The Erica Chang",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio_(1).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat"
   },
   {
     "id": "OTM_VN_68_N4644382089",
@@ -5083,8 +5327,8 @@
       "longitude": 108.4426
     },
     "curatedOn": "2026-12-05",
-    "intro": "Lam Vien Square (Quảng trường Lâm Viên) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A lakeside square by Xuan Huong Lake with glass buildings shaped like a wild sunflower and an artichoke bud.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat"
     ],
@@ -5093,6 +5337,32 @@
     "longitude": 108.4426,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Đường Trần Quốc Toản, Phường 10, Đà Lạt",
+    "addressEn": "Tran Quoc Toan Street, Ward 10, Da Lat",
+    "description": "Quảng trường bên hồ Xuân Hương với hai công trình kính hình bông dã quỳ và nụ atiso, nơi tụ họp buổi tối.",
+    "descriptionEn": "A lakeside square by Xuan Huong Lake with glass buildings shaped like a wild sunflower and an artichoke bud.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat"
   }
 ]

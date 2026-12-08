@@ -7,7 +7,7 @@
     "name": "Co Thanh Chau Doc Fish Noodles",
     "nameEn": "Co Thanh Chau Doc Fish Noodles",
     "nameVi": "Bún cá Châu Đốc Cô Thanh",
-    "description": "Chau Doc fish noodle soup with turmeric broth.",
+    "description": "Bún cá Châu Đốc nước lèo nghệ vàng, ăn kèm bông điên điển.",
     "address": "Chợ Châu Đốc, An Giang",
     "latitude": 10.7052,
     "longitude": 105.117,
@@ -17,7 +17,30 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Chau Doc fish noodle soup with turmeric broth.",
+    "addressEn": "Chợ Châu Đốc, An Giang",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20c%C3%A1%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20C%C3%B4%20Thanh%20Ch%E1%BB%A3%20Ch%C3%A2u%20%C4%90%E1%BB%91c%2C%20An%20Giang",
+    "priceDisplay": "About 40,000 VND per person",
+    "priceDisplayEn": "About 40,000 VND per person",
+    "openingHoursEn": "06:00 - 13:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20c%C3%A1%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20C%C3%B4%20Thanh%20Ch%E1%BB%A3%20Ch%C3%A2u%20%C4%90%E1%BB%91c%2C%20An%20Giang",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20c%C3%A1%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20C%C3%B4%20Thanh%20Ch%E1%BB%A3%20Ch%C3%A2u%20%C4%90%E1%BB%91c%2C%20An%20Giang"
   },
   {
     "id": "REST_VN_91_BAY_BONG",
@@ -27,7 +50,7 @@
     "name": "Bay Bong Restaurant",
     "nameEn": "Bay Bong Restaurant",
     "nameVi": "Nhà hàng Bảy Bồng",
-    "description": "Family restaurant serving river fish and hotpot.",
+    "description": "Nhà hàng gia đình với cá sông, canh chua và lẩu.",
     "address": "22 Thượng Đăng Lễ, Châu Đốc",
     "latitude": 10.706,
     "longitude": 105.118,
@@ -37,7 +60,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Family restaurant serving river fish and hotpot.",
+    "addressEn": "22 Thượng Đăng Lễ, Châu Đốc",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20B%E1%BA%A3y%20B%E1%BB%93ng%2022%20Th%C6%B0%E1%BB%A3ng%20%C4%90%C4%83ng%20L%E1%BB%85%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c",
+    "priceDisplay": "About 150,000 VND per person",
+    "priceDisplayEn": "About 150,000 VND per person",
+    "openingHoursEn": "09:00 - 21:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.AnGiang/REST_VN_91_BAY_BONG_01.jpg",
+        "alt": "Signature dish served at Bay Bong Restaurant",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canh_chua_c%C3%A1_l%C3%B3c_%E1%BB%9F_Th%E1%BB%A7y_Tr%C3%BAc_Qu%C3%A1n,_%C4%91%C6%B0%E1%BB%9Dng_Nguy%E1%BB%85n_Nh%E1%BB%AF_L%C3%A3m_(4).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Phương Huy (thảo luận)",
+        "license": "Public domain",
+        "credit": "Phương Huy (thảo luận)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20B%E1%BA%A3y%20B%E1%BB%93ng%2022%20Th%C6%B0%E1%BB%A3ng%20%C4%90%C4%83ng%20L%E1%BB%85%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Canh_chua_c%C3%A1_l%C3%B3c_%E1%BB%9F_Th%E1%BB%A7y_Tr%C3%BAc_Qu%C3%A1n,_%C4%91%C6%B0%E1%BB%9Dng_Nguy%E1%BB%85n_Nh%E1%BB%AF_L%C3%A3m_(4).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20B%E1%BA%A3y%20B%E1%BB%93ng%2022%20Th%C6%B0%E1%BB%A3ng%20%C4%90%C4%83ng%20L%E1%BB%85%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c"
   },
   {
     "id": "REST_VN_91_MEKONG_CHAU_DOC",
@@ -47,7 +109,7 @@
     "name": "Mekong Restaurant Chau Doc",
     "nameEn": "Mekong Restaurant Chau Doc",
     "nameVi": "Nhà hàng Mekong Châu Đốc",
-    "description": "Riverside restaurant with Mekong Delta dishes.",
+    "description": "Nhà hàng ven sông với món ăn miền Tây trong khuôn viên nhà cổ.",
     "address": "41 Lê Lợi, Châu Đốc",
     "latitude": 10.709,
     "longitude": 105.1225,
@@ -57,7 +119,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Riverside restaurant with Mekong Delta dishes.",
+    "addressEn": "41 Lê Lợi, Châu Đốc",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Mekong%20Ch%C3%A2u%20%C4%90%E1%BB%91c%2041%20L%C3%AA%20L%E1%BB%A3i%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c",
+    "priceDisplay": "About 180,000 VND per person",
+    "priceDisplayEn": "About 180,000 VND per person",
+    "openingHoursEn": "10:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.AnGiang/REST_VN_91_MEKONG_CHAU_DOC_01.jpg",
+        "alt": "Area around Mekong Restaurant Chau Doc",
+        "subject": "area",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%B4ng_Ch%C3%A2u_%C4%90%E1%BB%91c.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Bùi Thụy Đào Nguyên",
+        "license": "CC BY-SA 3.0",
+        "credit": "Bùi Thụy Đào Nguyên",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Mekong%20Ch%C3%A2u%20%C4%90%E1%BB%91c%2041%20L%C3%AA%20L%E1%BB%A3i%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:S%C3%B4ng_Ch%C3%A2u_%C4%90%E1%BB%91c.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Mekong%20Ch%C3%A2u%20%C4%90%E1%BB%91c%2041%20L%C3%AA%20L%E1%BB%A3i%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c"
   },
   {
     "id": "REST_VN_91_LAU_MAM_CHAU_DOC",
@@ -67,7 +168,7 @@
     "name": "Chau Doc Fermented Fish Hotpot",
     "nameEn": "Chau Doc Fermented Fish Hotpot",
     "nameVi": "Lẩu mắm Châu Đốc",
-    "description": "Lẩu mắm hotpot made with Chau Doc fermented fish.",
+    "description": "Lẩu mắm nấu từ mắm Châu Đốc, ăn với nhiều loại rau đồng.",
     "address": "Đường Lê Công Thành, Châu Đốc",
     "latitude": 10.7035,
     "longitude": 105.1195,
@@ -77,7 +178,30 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Lẩu mắm hotpot made with Chau Doc fermented fish.",
+    "addressEn": "Đường Lê Công Thành, Châu Đốc",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20m%E1%BA%AFm%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20%C4%90%C6%B0%E1%BB%9Dng%20L%C3%AA%20C%C3%B4ng%20Th%C3%A0nh%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c",
+    "priceDisplay": "About 150,000 VND per person",
+    "priceDisplayEn": "About 150,000 VND per person",
+    "openingHoursEn": "10:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20m%E1%BA%AFm%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20%C4%90%C6%B0%E1%BB%9Dng%20L%C3%AA%20C%C3%B4ng%20Th%C3%A0nh%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20m%E1%BA%AFm%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20%C4%90%C6%B0%E1%BB%9Dng%20L%C3%AA%20C%C3%B4ng%20Th%C3%A0nh%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c"
   },
   {
     "id": "REST_VN_91_GA_DOT_O_THUM",
@@ -87,7 +211,7 @@
     "name": "O Thum Leaf-Roasted Chicken",
     "nameEn": "O Thum Leaf-Roasted Chicken",
     "nameVi": "Gà đốt lá chúc Ô Thum",
-    "description": "Chicken roasted with kaffir lime leaves, shared by the table.",
+    "description": "Gà đốt lá chúc ở Ô Thum, món đặc sản vùng Bảy Núi.",
     "address": "Hồ Ô Thum, Tri Tôn",
     "latitude": 10.39,
     "longitude": 104.962,
@@ -97,7 +221,30 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Chicken roasted with kaffir lime leaves, shared by the table.",
+    "addressEn": "Hồ Ô Thum, Tri Tôn",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20%C4%91%E1%BB%91t%20l%C3%A1%20ch%C3%BAc%20%C3%94%20Thum%20H%E1%BB%93%20%C3%94%20Thum%2C%20Tri%20T%C3%B4n",
+    "priceDisplay": "About 150,000 VND per person",
+    "priceDisplayEn": "About 150,000 VND per person",
+    "openingHoursEn": "09:00 - 20:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20%C4%91%E1%BB%91t%20l%C3%A1%20ch%C3%BAc%20%C3%94%20Thum%20H%E1%BB%93%20%C3%94%20Thum%2C%20Tri%20T%C3%B4n",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20%C4%91%E1%BB%91t%20l%C3%A1%20ch%C3%BAc%20%C3%94%20Thum%20H%E1%BB%93%20%C3%94%20Thum%2C%20Tri%20T%C3%B4n"
   },
   {
     "id": "REST_VN_91_BANH_XEO_NUI_SAM",
@@ -107,7 +254,7 @@
     "name": "Sam Mountain Banh Xeo",
     "nameEn": "Sam Mountain Banh Xeo",
     "nameVi": "Bánh xèo Núi Sam",
-    "description": "Crispy Mekong-style pancakes with wild herbs.",
+    "description": "Bánh xèo giòn kiểu miền Tây với rau rừng núi Sam.",
     "address": "Chân Núi Sam, Châu Đốc",
     "latitude": 10.679,
     "longitude": 105.08,
@@ -117,7 +264,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Crispy Mekong-style pancakes with wild herbs.",
+    "addressEn": "Chân Núi Sam, Châu Đốc",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20x%C3%A8o%20N%C3%BAi%20Sam%20Ch%C3%A2n%20N%C3%BAi%20Sam%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c",
+    "priceDisplay": "About 60,000 VND per person",
+    "priceDisplayEn": "About 60,000 VND per person",
+    "openingHoursEn": "08:00 - 20:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.AnGiang/REST_VN_91_BANH_XEO_NUI_SAM_01.jpg",
+        "alt": "Signature dish served at Sam Mountain Banh Xeo",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_1.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Kent Wang from Austin, TX",
+        "license": "CC BY-SA 2.0",
+        "credit": "Kent Wang from Austin, TX",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20x%C3%A8o%20N%C3%BAi%20Sam%20Ch%C3%A2n%20N%C3%BAi%20Sam%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_1.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20x%C3%A8o%20N%C3%BAi%20Sam%20Ch%C3%A2n%20N%C3%BAi%20Sam%2C%20Ch%C3%A2u%20%C4%90%E1%BB%91c"
   },
   {
     "id": "REST_VN_91_COM_TAM_LONG_XUYEN",
@@ -127,7 +313,7 @@
     "name": "Long Xuyen Broken Rice",
     "nameEn": "Long Xuyen Broken Rice",
     "nameVi": "Cơm tấm Long Xuyên",
-    "description": "Long Xuyen broken rice with grilled pork and sausage.",
+    "description": "Cơm tấm Long Xuyên với sườn nướng và lạp xưởng.",
     "address": "Trung tâm Long Xuyên, An Giang",
     "latitude": 10.386,
     "longitude": 105.435,
@@ -137,7 +323,46 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Long Xuyen broken rice with grilled pork and sausage.",
+    "addressEn": "Trung tâm Long Xuyên, An Giang",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20t%E1%BA%A5m%20Long%20Xuy%C3%AAn%20Trung%20t%C3%A2m%20Long%20Xuy%C3%AAn%2C%20An%20Giang",
+    "priceDisplay": "About 45,000 VND per person",
+    "priceDisplayEn": "About 45,000 VND per person",
+    "openingHoursEn": "06:00 - 21:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.AnGiang/REST_VN_91_COM_TAM_LONG_XUYEN_01.jpg",
+        "alt": "Signature dish served at Long Xuyen Broken Rice",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_T%E1%BA%A5m,_Da_Nang,_Vietnam.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Christopher Crouzet",
+        "license": "CC BY-SA 4.0",
+        "credit": "Christopher Crouzet",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20t%E1%BA%A5m%20Long%20Xuy%C3%AAn%20Trung%20t%C3%A2m%20Long%20Xuy%C3%AAn%2C%20An%20Giang",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_T%E1%BA%A5m,_Da_Nang,_Vietnam.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20t%E1%BA%A5m%20Long%20Xuy%C3%AAn%20Trung%20t%C3%A2m%20Long%20Xuy%C3%AAn%2C%20An%20Giang"
   },
   {
     "id": "REST_VN_91_BUN_KEN_RACH_GIA",
@@ -147,7 +372,7 @@
     "name": "Rach Gia Bun Ken",
     "nameEn": "Rach Gia Bun Ken",
     "nameVi": "Bún kèn Rạch Giá",
-    "description": "Rice noodles with fish and coconut curry broth.",
+    "description": "Bún kèn nước cốt dừa và cá, món ăn sáng miền biển.",
     "address": "Trung tâm Rạch Giá, An Giang",
     "latitude": 10.012,
     "longitude": 105.08,
@@ -157,6 +382,29 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "currency": "VND",
-    "source": "Team compiled 2026-12-08"
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Rice noodles with fish and coconut curry broth.",
+    "addressEn": "Trung tâm Rạch Giá, An Giang",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20k%C3%A8n%20R%E1%BA%A1ch%20Gi%C3%A1%20Trung%20t%C3%A2m%20R%E1%BA%A1ch%20Gi%C3%A1%2C%20An%20Giang",
+    "priceDisplay": "About 40,000 VND per person",
+    "priceDisplayEn": "About 40,000 VND per person",
+    "openingHoursEn": "06:00 - 13:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20k%C3%A8n%20R%E1%BA%A1ch%20Gi%C3%A1%20Trung%20t%C3%A2m%20R%E1%BA%A1ch%20Gi%C3%A1%2C%20An%20Giang",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20k%C3%A8n%20R%E1%BA%A1ch%20Gi%C3%A1%20Trung%20t%C3%A2m%20R%E1%BA%A1ch%20Gi%C3%A1%2C%20An%20Giang"
   }
 ]

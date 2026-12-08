@@ -1,0 +1,124 @@
+{
+  "note": "Photos from Wikimedia Commons under the licence shown per file. They show the restaurant's signature dish (subject signature_dish) or its surrounding area (subject area), not the restaurant itself. Credit the author and licence when reusing a photo.",
+  "images": [
+    {
+      "placeId": "REST_VN_68_NHA_CHUNG_BANH_CAN",
+      "placeName": "Bánh căn Nhà Chung",
+      "files": [
+        {
+          "file": "REST_VN_68_NHA_CHUNG_BANH_CAN_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_c%C4%83n_in_phan_rang,_vietnam.jpg",
+          "commonsFile": "File:Bánh căn in phan rang, vietnam.jpg",
+          "authorName": "Saigon Time",
+          "license": "CC0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:Bánh căn"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_68_BA_HUNG_NEM_NUONG",
+      "placeName": "Nem nướng Bà Hùng",
+      "files": [
+        {
+          "file": "REST_VN_68_BA_HUNG_NEM_NUONG_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nem_n%C6%B0%E1%BB%9Bng_by_Baoothersks.jpg",
+          "commonsFile": "File:Nem nướng by Baoothersks.jpg",
+          "authorName": "Baoothersks",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:nem nướng"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_68_XIU_MAI_HOANG_DIEU",
+      "placeName": "Bánh mì xíu mại Hoàng Diệu",
+      "files": [
+        {
+          "file": "REST_VN_68_XIU_MAI_HOANG_DIEU_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_x%C3%ADu_m%E1%BA%A1i-meatball-sandwich.jpg",
+          "commonsFile": "File:Bánh mì xíu mại-meatball-sandwich.jpg",
+          "authorName": "Nummymuffin",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:bánh mì xíu mại"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_68_LAU_BO_BA_TOA",
+      "placeName": "Lẩu bò Ba Toa Quán Gỗ",
+      "files": [
+        {
+          "file": "REST_VN_68_LAU_BO_BA_TOA_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%E1%BA%A9u_b%C3%B2_t%E1%BA%A1i_qu%C3%A1n_B%C3%B2_c%C6%B0%E1%BB%9Di_(3).jpg",
+          "commonsFile": "File:Lẩu bò tại quán Bò cười (3).jpg",
+          "authorName": "Phương Huy (thảo luận)",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:lẩu bò"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_68_KEM_BO_THANH_THAO",
+      "placeName": "Kem bơ Thanh Thảo",
+      "files": [
+        {
+          "file": "REST_VN_68_KEM_BO_THANH_THAO_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinh_t%E1%BB%91_b%C6%A1.jpg",
+          "commonsFile": "File:Sinh tố bơ.jpg",
+          "authorName": "Hoangkid (thảo luận)",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:sinh tố bơ"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_68_BANH_TRANG_DI_DINH",
+      "placeName": "Bánh tráng nướng Dì Đinh",
+      "files": [
+        {
+          "file": "REST_VN_68_BANH_TRANG_DI_DINH_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_trang_nuong_dalat.jpg",
+          "commonsFile": "File:Banh trang nuong dalat.jpg",
+          "authorName": "Blueconcorde",
+          "license": "CC0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:bánh tráng nướng"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_68_MI_QUANG_1A_HAI_THUONG",
+      "placeName": "Mì Quảng 1A Hải Thượng",
+      "files": [
+        {
+          "file": "REST_VN_68_MI_QUANG_1A_HAI_THUONG_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg",
+          "commonsFile": "File:Mi Quang 1A Danang.jpg",
+          "authorName": "Jpatokal",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:Mì Quảng"
+        }
+      ]
+    }
+  ]
+}

@@ -613,8 +613,8 @@
     "openingHours": "07:30 - 16:30",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Phong Nha Botanic Garden",
-    "intro": "Phong Nha Botanic Garden (Vườn thực vật Phong Nha) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A botanic garden in the Phong Nha area with forest trails and Mo Waterfall.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
     ],
@@ -665,7 +665,38 @@
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Vuon+Thuc+Vat+Phong+Nha",
     "coordinateConflictKm": 2.92,
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Xã Phúc Trạch, Huyện Bố Trạch, Quảng Trị",
+    "addressEn": "Phuc Trach Commune, Bo Trach District, Quang Tri",
+    "description": "Vườn thực vật trong vùng Phong Nha có đường mòn xuyên rừng và thác Mơ.",
+    "descriptionEn": "A botanic garden in the Phong Nha area with forest trails and Mo Waterfall.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature",
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "40,000 VND per person",
+    "openingHoursEn": "07:30 - 16:30",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Vuon+Thuc+Vat+Phong+Nha",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
   },
   {
     "id": "OTM_VN_44_N4534959790",
@@ -1329,8 +1360,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Canh Duong Mural Village",
-    "intro": "Canh Duong Mural Village (Làng bích họa Cảnh Dương) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A fishing village whose walls are painted with scenes of life at sea.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong"
     ],
@@ -1377,7 +1408,34 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N5538133321",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "coordinateConflictKm": 1.92
+    "coordinateConflictKm": 1.92,
+    "address": "Xã Cảnh Dương, Huyện Quảng Trạch, Quảng Trị",
+    "addressEn": "Canh Duong Commune, Quang Trach District, Quang Tri",
+    "description": "Làng chài với những bức tường bích họa về đời sống biển.",
+    "descriptionEn": "A fishing village whose walls are painted with scenes of life at sea.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong"
   },
   {
     "id": "OTM_VN_44_N8250669293",
@@ -1391,8 +1449,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Ngang Pass & Hoanh Son Gate",
-    "intro": "Ngang Pass & Hoanh Son Gate (Đèo Ngang & Hoành Sơn Quan) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "The famous pass with the Hoanh Son gate, overlooking the sea and the Hoanh Son range.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang"
     ],
@@ -1439,7 +1497,34 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N8250669293",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "coordinateConflictKm": 4.79
+    "coordinateConflictKm": 4.79,
+    "address": "Đèo Ngang, Huyện Quảng Trạch, Quảng Trị",
+    "addressEn": "Ngang Pass, Quang Trach District, Quang Tri",
+    "description": "Con đèo nổi tiếng với cửa ải Hoành Sơn Quan, nhìn ra biển và dãy Hoành Sơn.",
+    "descriptionEn": "The famous pass with the Hoanh Son gate, overlooking the sea and the Hoanh Son range.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "history"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang"
   },
   {
     "id": "OTM_VN_44_N5656498421",
@@ -1855,8 +1940,8 @@
     "openingHours": "07:30 - 16:30",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Chay River - Dark Cave",
-    "intro": "Chay River - Dark Cave (Sông Chày - Hang Tối) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "Kayaking on the Chay River, mud bathing in Dark Cave and a zipline.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
     ],
@@ -1912,7 +1997,38 @@
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Song+Chay+Hang+Toi",
     "coordinateConflictKm": 3.45,
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Xã Phúc Trạch, Huyện Bố Trạch, Quảng Trị",
+    "addressEn": "Phuc Trach Commune, Bo Trach District, Quang Tri",
+    "description": "Tour chèo kayak trên sông Chày, tắm bùn trong Hang Tối và đu dây zipline.",
+    "descriptionEn": "Kayaking on the Chay River, mud bathing in Dark Cave and a zipline.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "300,000.0 VND per person",
+    "openingHoursEn": "07:30 - 16:30",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Song+Chay+Hang+Toi",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
   },
   {
     "id": "OTM_VN_44_N4318938089",
@@ -3230,8 +3346,8 @@
       "longitude": 106.6265
     },
     "curatedOn": "2026-12-05",
-    "intro": "Dong Hoi Market (Chợ Đồng Hới) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A large market by the Nhat Le River with fresh seafood and local breakfasts.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi"
     ],
@@ -3240,6 +3356,49 @@
     "longitude": 106.6265,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Đường Quách Xuân Kỳ, Phường Hải Đình, Đồng Hới",
+    "addressEn": "Quach Xuan Ky Street, Hai Dinh Ward, Dong Hoi",
+    "description": "Chợ lớn ven sông Nhật Lệ, nhiều hải sản tươi và món ăn sáng địa phương.",
+    "descriptionEn": "A large market by the Nhat Le River with fresh seafood and local breakfasts.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "food"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "05:00 - 19:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_DONG_HOI_MARKET_01.jpg",
+        "alt": "Dong Hoi Market",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_%C4%90%E1%BB%93ng_H%E1%BB%9Bi_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "ChieuTimViet",
+        "license": "CC BY 3.0",
+        "credit": "ChieuTimViet",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_%C4%90%E1%BB%93ng_H%E1%BB%9Bi_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi"
   }
 ]

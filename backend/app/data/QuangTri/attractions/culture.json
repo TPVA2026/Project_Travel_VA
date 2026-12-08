@@ -113,8 +113,8 @@
     "openingHours": "07:45 - 16:30",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Mooc Spring",
-    "intro": "Mooc Spring (Suối Nước Moọc) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A clear stream in primary forest for kayaking and swimming.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh"
     ],
@@ -165,7 +165,37 @@
       "latitude": 17.5585,
       "longitude": 106.2415
     },
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Suoi+Nuoc+Mooc+Phong+Nha"
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Suoi+Nuoc+Mooc+Phong+Nha",
+    "address": "Xã Sơn Trạch, Huyện Bố Trạch, Quảng Trị",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "Suối nước trong giữa rừng nguyên sinh, đi kayak và tắm suối.",
+    "descriptionEn": "A clear stream in primary forest for kayaking and swimming.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "130,000.0 VND per person",
+    "openingHoursEn": "07:45 - 16:30",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Suoi+Nuoc+Mooc+Phong+Nha",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh"
   },
   {
     "id": "OTM_VN_44_N5512466121",
@@ -229,8 +259,8 @@
     "openingHours": "07:00 - 17:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Eight Ladies Cave (Hang Tam Co)",
-    "intro": "Eight Ladies Cave (Hang Tam Co) (Hang Tám Cô) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A cave memorial to eight young volunteers killed in 1972 on Road 20.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Hang+Tam+Co+Phong+Nha"
     ],
@@ -276,7 +306,34 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N4409318889",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "coordinateConflictKm": 6.38
+    "coordinateConflictKm": 6.38,
+    "address": "Xã Tân Trạch, Huyện Bố Trạch, Quảng Trị",
+    "addressEn": "Tan Trach Commune, Bo Trach District, Quang Tri",
+    "description": "Hang đá tưởng niệm tám thanh niên xung phong hy sinh năm 1972 trên đường 20 Quyết Thắng.",
+    "descriptionEn": "A cave memorial to eight young volunteers killed in 1972 on Road 20.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "history"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 17:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Hang+Tam+Co+Phong+Nha",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Hang+Tam+Co+Phong+Nha"
   },
   {
     "id": "OTM_VN_44_N5342669821",
@@ -590,8 +647,8 @@
     "openingHours": "07:00 - 17:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Vung Chua - Yen Island (General Vo Nguyen Giap's resting place)",
-    "intro": "Vung Chua - Yen Island (General Vo Nguyen Giap's resting place) (Vũng Chùa - Đảo Yến) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "The resting place of General Vo Nguyen Giap, facing the sea and Yen Island.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Vung+Chua+Dao+Yen"
     ],
@@ -638,7 +695,34 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N2495002567",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "coordinateConflictKm": 1.25
+    "coordinateConflictKm": 1.25,
+    "address": "Xã Quảng Đông, Huyện Quảng Trạch, Quảng Trị",
+    "addressEn": "Quang Dong Commune, Quang Trach District, Quang Tri",
+    "description": "Nơi an nghỉ của Đại tướng Võ Nguyên Giáp, nhìn ra biển và đảo Yến.",
+    "descriptionEn": "The resting place of General Vo Nguyen Giap, facing the sea and Yen Island.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "history"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 17:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Vung+Chua+Dao+Yen",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Vung+Chua+Dao+Yen"
   },
   {
     "id": "OTM_VN_44_W875471252",
@@ -1356,8 +1440,8 @@
     "openingHours": "06:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Hoang Phuc Pagoda",
-    "intro": "Hoang Phuc Pagoda (Chùa Hoằng Phúc) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A pagoda over 700 years old by the Kien Giang River, rebuilt after the war.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Chua+Hoang+Phuc+Quang+Binh"
     ],
@@ -1409,7 +1493,49 @@
     },
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Hoang+Phuc+Quang+Binh",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "coordinateSourceType": "user_provided_table"
+    "coordinateSourceType": "user_provided_table",
+    "address": "Xã Quảng Thạch, Huyện Quảng Ninh, Quảng Trị",
+    "addressEn": "Quang Thach Commune, Quang Ninh District, Quang Tri",
+    "description": "Ngôi chùa cổ hơn 700 năm bên sông Kiến Giang, được xây dựng lại sau chiến tranh.",
+    "descriptionEn": "A pagoda over 700 years old by the Kien Giang River, rebuilt after the war.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "06:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_Q20025373_01.jpg",
+        "alt": "Hoang Phuc Pagoda",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HoangPhucPagoda5.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Genghiskhan",
+        "license": "CC BY-SA 4.0",
+        "credit": "Genghiskhan",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Chua+Hoang+Phuc+Quang+Binh",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:HoangPhucPagoda5.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Hoang+Phuc+Quang+Binh"
   },
   {
     "id": "OTM_VN_44_Q1760855",
@@ -1651,8 +1777,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Quang Binh Gate",
-    "intro": "Quang Binh Gate (Quảng Bình Quan) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A 17th-century gate of the old defensive wall, a symbol of Dong Hoi.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://vinpearl.com/vi/ghe-tham-di-tich-lich-su-tram-nam-tuoi-quang-binh-quan"
     ],
@@ -1702,7 +1828,54 @@
       "adult": 0,
       "child": null
     },
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Đường Quang Trung, Phường Đồng Hải, Đồng Hới",
+    "addressEn": "Quang Trung Street, Dong Hai Ward, Dong Hoi",
+    "description": "Cổng thành cổ thế kỷ 17 của lũy Thầy, biểu tượng của Đồng Hới.",
+    "descriptionEn": "A 17th-century gate of the old defensive wall, a symbol of Dong Hoi.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "history"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N8706712863_01.jpg",
+        "alt": "Quang Binh Gate",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qu%E1%BA%A3ng_B%C3%ACnh_quan.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Tttrung",
+        "license": "CC BY 4.0",
+        "credit": "Tttrung",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://vinpearl.com/vi/ghe-tham-di-tich-lich-su-tram-nam-tuoi-quang-binh-quan",
+        "publisher": "vinpearl.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Quang+Binh+Quan+Dong+Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Qu%E1%BA%A3ng_B%C3%ACnh_quan.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://vinpearl.com/vi/ghe-tham-di-tich-lich-su-tram-nam-tuoi-quang-binh-quan"
   },
   {
     "id": "OTM_VN_44_N8716478190",
@@ -1716,8 +1889,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Me Suot Monument",
-    "intro": "Me Suot Monument (Tượng đài Mẹ Suốt) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A monument to the boatwoman who ferried soldiers across the Nhat Le River during the war.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Tuong+Dai+Me+Suot+Dong+Hoi"
     ],
@@ -1762,7 +1935,50 @@
       "name": "Me Suot Monument"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N8716478190",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "Bờ sông Nhật Lệ, Phường Hải Đình, Đồng Hới",
+    "addressEn": "Nhat Le riverbank, Hai Dinh Ward, Dong Hoi",
+    "description": "Tượng đài người mẹ chèo đò đưa bộ đội qua sông Nhật Lệ trong chiến tranh.",
+    "descriptionEn": "A monument to the boatwoman who ferried soldiers across the Nhat Le River during the war.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "history"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N8716478190_01.jpg",
+        "alt": "Me Suot Monument",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_m%E1%BA%B9_Su%E1%BB%91t_b%C3%AAn_b%E1%BA%BFn_Nh%E1%BA%ADt_L%E1%BB%87_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "ChieuTimViet",
+        "license": "CC BY 3.0",
+        "credit": "ChieuTimViet",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Tuong+Dai+Me+Suot+Dong+Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_m%E1%BA%B9_Su%E1%BB%91t_b%C3%AAn_b%E1%BA%BFn_Nh%E1%BA%ADt_L%E1%BB%87_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Tuong+Dai+Me+Suot+Dong+Hoi"
   },
   {
     "id": "OTM_VN_44_N6346469056",
@@ -1976,8 +2192,8 @@
     "openingHours": "07:30 - 11:30 ; 13:30 - 17:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Quang Binh General Museum",
-    "intro": "Quang Binh General Museum (Bảo tàng Tổng hợp Quảng Bình) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "The provincial museum on Quang Binh's history, culture and caves.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Tong+Hop+Quang+Binh"
     ],
@@ -2024,7 +2240,33 @@
       "name": "tong hop tinh Quang Binh Museum"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/W975348817",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "Quảng trường 3 tháng 2, Đồng Hới",
+    "addressEn": "3 February Square, Dong Hoi",
+    "description": "Bảo tàng tỉnh về lịch sử, văn hóa và hệ thống hang động Quảng Bình.",
+    "descriptionEn": "The provincial museum on Quang Binh's history, culture and caves.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:30 - 11:30 ; 13:30 - 17:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Tong+Hop+Quang+Binh",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Tong+Hop+Quang+Binh"
   },
   {
     "id": "OTM_VN_44_N5349083323",
@@ -2190,8 +2432,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Tam Toa Church Ruins",
-    "intro": "Tam Toa Church Ruins (Chứng tích nhà thờ Tam Tòa) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "The surviving bell tower of a church bombed in 1965, kept as a war relic.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://vinpearl.com/vi/kham-pha-ve-dep-doc-dao-cua-nha-tho-tam-toa-quang-binh"
     ],
@@ -2241,7 +2483,38 @@
       "adult": 0,
       "child": null
     },
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Phường Đồng Phú, Đồng Hới",
+    "addressEn": "Dong Phu Ward, Dong Hoi",
+    "description": "Tháp chuông còn lại của nhà thờ bị bom phá hủy năm 1965, chứng tích chiến tranh.",
+    "descriptionEn": "The surviving bell tower of a church bombed in 1965, kept as a war relic.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "history"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://vinpearl.com/vi/kham-pha-ve-dep-doc-dao-cua-nha-tho-tam-toa-quang-binh",
+        "publisher": "vinpearl.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Tam+Toa+Dong+Hoi",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://vinpearl.com/vi/kham-pha-ve-dep-doc-dao-cua-nha-tho-tam-toa-quang-binh"
   },
   {
     "id": "OTM_VN_44_W690204938",
@@ -2984,8 +3257,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Dong Hoi Citadel",
-    "intro": "Dong Hoi Citadel (Thành cổ Đồng Hới) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "An early-19th-century citadel with its gate and brick walls remaining.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Thanh+Co+Dong+Hoi"
     ],
@@ -3030,7 +3303,65 @@
       "name": "Thanh co Dong Hoi"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N4323130591",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "Phường Đồng Hải, Đồng Hới",
+    "addressEn": "Dong Hai Ward, Dong Hoi",
+    "description": "Thành cổ xây đầu thế kỷ 19, còn cổng thành và đoạn tường gạch.",
+    "descriptionEn": "An early-19th-century citadel with its gate and brick walls remaining.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "history"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N4323130591_01.jpg",
+        "alt": "Dong Hoi Citadel",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_B%C3%ACnh_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "ChieuTimViet",
+        "license": "CC BY 3.0",
+        "credit": "ChieuTimViet",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N4323130591_02.jpg",
+        "alt": "Dong Hoi Citadel",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%E1%BB%99t_g%C3%B3c_th%C3%A0nh_%C4%90%E1%BB%93ng_H%E1%BB%9Bi.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Tttrung",
+        "license": "CC BY-SA 4.0",
+        "credit": "Tttrung",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Thanh+Co+Dong+Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_B%C3%ACnh_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:M%E1%BB%99t_g%C3%B3c_th%C3%A0nh_%C4%90%E1%BB%93ng_H%E1%BB%9Bi.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thanh+Co+Dong+Hoi"
   },
   {
     "id": "ATTR_VN_44_GENERAL_VO_NGUYEN_GIAP_MEMORIAL_HOUSE",
@@ -3073,8 +3404,8 @@
       "longitude": 106.7742
     },
     "curatedOn": "2026-12-05",
-    "intro": "General Vo Nguyen Giap Memorial House (Nhà lưu niệm Đại tướng Võ Nguyên Giáp) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "The house where General Vo Nguyen Giap was born and grew up, with family memorabilia.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap"
     ],
@@ -3084,6 +3415,33 @@
     "longitude": 106.7742,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Xã Lộc Thủy, Huyện Lệ Thủy, Quảng Trị",
+    "addressEn": "Loc Thuy Commune, Le Thuy District, Quang Tri",
+    "description": "Ngôi nhà nơi Đại tướng Võ Nguyên Giáp sinh ra và lớn lên, trưng bày kỷ vật gia đình.",
+    "descriptionEn": "The house where General Vo Nguyen Giap was born and grew up, with family memorabilia.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "history"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 17:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap"
   }
 ]

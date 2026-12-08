@@ -1,0 +1,73 @@
+{
+  "note": "Photos from Wikimedia Commons under the licence shown per file. They show the restaurant's signature dish (subject signature_dish) or its surrounding area (subject area), not the restaurant itself. Credit the author and licence when reusing a photo.",
+  "images": [
+    {
+      "placeId": "REST_VN_91_BAY_BONG",
+      "placeName": "Nhà hàng Bảy Bồng",
+      "files": [
+        {
+          "file": "REST_VN_91_BAY_BONG_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canh_chua_c%C3%A1_l%C3%B3c_%E1%BB%9F_Th%E1%BB%A7y_Tr%C3%BAc_Qu%C3%A1n,_%C4%91%C6%B0%E1%BB%9Dng_Nguy%E1%BB%85n_Nh%E1%BB%AF_L%C3%A3m_(4).jpg",
+          "commonsFile": "File:Canh chua cá lóc ở Thủy Trúc Quán, đường Nguyễn Nhữ Lãm (4).jpg",
+          "authorName": "Phương Huy (thảo luận)",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:canh chua cá"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_91_MEKONG_CHAU_DOC",
+      "placeName": "Nhà hàng Mekong Châu Đốc",
+      "files": [
+        {
+          "file": "REST_VN_91_MEKONG_CHAU_DOC_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%B4ng_Ch%C3%A2u_%C4%90%E1%BB%91c.jpg",
+          "commonsFile": "File:Sông Châu Đốc.jpg",
+          "authorName": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": null,
+          "subject": "area",
+          "foundBy": "commons_search:Chau Doc river"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_91_BANH_XEO_NUI_SAM",
+      "placeName": "Bánh xèo Núi Sam",
+      "files": [
+        {
+          "file": "REST_VN_91_BANH_XEO_NUI_SAM_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_1.jpg",
+          "commonsFile": "File:Bánh xèo 1.jpg",
+          "authorName": "Kent Wang from Austin, TX",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:bánh xèo"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_91_COM_TAM_LONG_XUYEN",
+      "placeName": "Cơm tấm Long Xuyên",
+      "files": [
+        {
+          "file": "REST_VN_91_COM_TAM_LONG_XUYEN_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_T%E1%BA%A5m,_Da_Nang,_Vietnam.jpg",
+          "commonsFile": "File:Cơm Tấm, Da Nang, Vietnam.jpg",
+          "authorName": "Christopher Crouzet",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:cơm tấm"
+        }
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Easy Tiger Hostel Phong Nha",
     "nameEn": "Easy Tiger Hostel Phong Nha",
-    "propertyType": null,
+    "propertyType": "hostel",
     "capacityAdults": 2,
     "address": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5812,
@@ -43,7 +43,37 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Hostel nổi tiếng ở Phong Nha, có quầy tour và hồ bơi.",
+    "descriptionEn": "Well-known Phong Nha hostel with a tour desk and pool.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Bar",
+      "Tour desk"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Easy+Tiger+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Easy+Tiger+Hostel+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Easy+Tiger+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Easy+Tiger+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_CENTRAL_BACKPACKERS_HOSTEL_PHONG_NHA",
@@ -52,7 +82,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Central Backpackers Hostel Phong Nha",
     "nameEn": "Central Backpackers Hostel Phong Nha",
-    "propertyType": null,
+    "propertyType": "hostel",
     "capacityAdults": 2,
     "address": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5825,
@@ -89,7 +119,36 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Hostel giá rẻ ở trung tâm thị trấn Phong Nha.",
+    "descriptionEn": "Budget hostel in the centre of Phong Nha town.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
+    "amenities": [
+      "WiFi",
+      "Bar",
+      "Bicycle rental"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Central+Backpackers+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Central+Backpackers+Hostel+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Central+Backpackers+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Central+Backpackers+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_NAM_ANH_HOTEL_DONG_HOI",
@@ -98,7 +157,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Nam Anh Hotel Đồng Hới",
     "nameEn": "Nam Anh Hotel Đồng Hới",
-    "propertyType": null,
+    "propertyType": "hotel",
     "capacityAdults": 2,
     "address": "12 Nguyễn Du, Phường Đồng Mỹ, TP. Đồng Hới",
     "latitude": 17.4685,
@@ -135,7 +194,35 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Khách sạn bình dân ở trung tâm Đồng Hới.",
+    "descriptionEn": "Simple hotel in central Dong Hoi.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "12 Nguyễn Du, Phường Đồng Mỹ, TP. Đồng Hới",
+    "amenities": [
+      "WiFi",
+      "Air conditioning"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Nam+Anh+Hotel+%C4%90%E1%BB%93ng+H%E1%BB%9Bi+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nam+Anh+Hotel+Dong+Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Nam+Anh+Hotel+%C4%90%E1%BB%93ng+H%E1%BB%9Bi+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Nam+Anh+Hotel+%C4%90%E1%BB%93ng+H%E1%BB%9Bi+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_DOLPHIN_HOMESTAY_DONG_HOI",
@@ -1018,7 +1105,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Phong Nha Farmstay",
     "nameEn": "Phong Nha Farmstay",
-    "propertyType": null,
+    "propertyType": "farmstay",
     "capacityAdults": 2,
     "address": "Thôn Cự Nẫm, Huyện Bố Trạch",
     "latitude": 17.5625,
@@ -1055,7 +1142,37 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Farmstay giữa đồng lúa gần Phong Nha, có hồ bơi.",
+    "descriptionEn": "Farmstay among rice fields near Phong Nha, with a pool.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "Thôn Cự Nẫm, Huyện Bố Trạch",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Restaurant",
+      "Tour desk"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Phong+Nha+Farmstay+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Farmstay",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Phong+Nha+Farmstay+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Phong+Nha+Farmstay+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_RIVERSIDE_HOTEL_QUANG_BINH",
@@ -1202,7 +1319,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Mường Thanh Holiday Quảng Bình",
     "nameEn": "Mường Thanh Holiday Quảng Bình",
-    "propertyType": null,
+    "propertyType": "hotel",
     "capacityAdults": 2,
     "address": "119 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "latitude": 17.4852,
@@ -1239,7 +1356,37 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Khách sạn ven biển Nhật Lệ, có hồ bơi.",
+    "descriptionEn": "Hotel on Nhat Le Beach with a pool.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "119 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Restaurant",
+      "Elevator"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=M%C6%B0%E1%BB%9Dng+Thanh+Holiday+Qu%E1%BA%A3ng+B%C3%ACnh+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Muong+Thanh+Holiday+Quang+Binh",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=M%C6%B0%E1%BB%9Dng+Thanh+Holiday+Qu%E1%BA%A3ng+B%C3%ACnh+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=M%C6%B0%E1%BB%9Dng+Thanh+Holiday+Qu%E1%BA%A3ng+B%C3%ACnh+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_SAI_GON_QUANG_BINH_HOTEL",
@@ -1248,7 +1395,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Sai Gon Quang Binh Hotel",
     "nameEn": "Sai Gon Quang Binh Hotel",
-    "propertyType": null,
+    "propertyType": "hotel",
     "capacityAdults": 2,
     "address": "20 Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới",
     "latitude": 17.4698,
@@ -1285,7 +1432,37 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Khách sạn bên sông Nhật Lệ, gần trung tâm Đồng Hới.",
+    "descriptionEn": "Hotel on the Nhat Le River near central Dong Hoi.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "20 Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Restaurant",
+      "Elevator"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Sai+Gon+Quang+Binh+Hotel+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Sai+Gon+Quang+Binh+Hotel",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Sai+Gon+Quang+Binh+Hotel+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Sai+Gon+Quang+Binh+Hotel+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_VINH_HOANG_HOTEL_DONG_HOI",
@@ -1432,7 +1609,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Victory Road Villas Phong Nha",
     "nameEn": "Victory Road Villas Phong Nha",
-    "propertyType": null,
+    "propertyType": "villa",
     "capacityAdults": 2,
     "address": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5828,
@@ -1469,7 +1646,36 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Biệt thự nhỏ ven sông Son, nhìn ra núi đá vôi.",
+    "descriptionEn": "Small villas by the Son River with limestone mountain views.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Victory+Road+Villas+Phong+Nha+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Victory+Road+Villas+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Victory+Road+Villas+Phong+Nha+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victory+Road+Villas+Phong+Nha+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_REX_QUANG_BINH_HOTEL",
@@ -1570,7 +1776,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Chày Lập Farmstay",
     "nameEn": "Chày Lập Farmstay",
-    "propertyType": null,
+    "propertyType": "farmstay",
     "capacityAdults": 2,
     "address": "Thôn Chày, Xã Phúc Trạch, Huyện Bố Trạch",
     "latitude": 17.5512,
@@ -1607,7 +1813,37 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Farmstay ven sông Chày, gần các tour hang động.",
+    "descriptionEn": "Farmstay by the Chay River, close to cave tours.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "Thôn Chày, Xã Phúc Trạch, Huyện Bố Trạch",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Restaurant",
+      "Kayak"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Ch%C3%A0y+L%E1%BA%ADp+Farmstay+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Chay+Lap+Farmstay+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Ch%C3%A0y+L%E1%BA%ADp+Farmstay+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Ch%C3%A0y+L%E1%BA%ADp+Farmstay+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_MUONG_THANH_LUXURY_NHAT_LE",
@@ -2030,7 +2266,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Meliá Vinpearl Quảng Bình",
     "nameEn": "Meliá Vinpearl Quảng Bình",
-    "propertyType": null,
+    "propertyType": "hotel",
     "capacityAdults": 2,
     "address": "Đường Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới",
     "latitude": 17.4688,
@@ -2067,7 +2303,38 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Khách sạn năm sao cao tầng bên sông Nhật Lệ.",
+    "descriptionEn": "Five-star high-rise hotel by the Nhat Le River.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "Đường Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Restaurant",
+      "Gym"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Meli%C3%A1+Vinpearl+Qu%E1%BA%A3ng+B%C3%ACnh+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Melia+Vinpearl+Quang+Binh",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Meli%C3%A1+Vinpearl+Qu%E1%BA%A3ng+B%C3%ACnh+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Meli%C3%A1+Vinpearl+Qu%E1%BA%A3ng+B%C3%ACnh+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_GOLD_COAST_HOTEL_RESORT_SPA",
@@ -2076,7 +2343,7 @@
     "cityEn": "Phong Nha - Dong Hoi",
     "name": "Gold Coast Hotel Resort & Spa",
     "nameEn": "Gold Coast Hotel Resort & Spa",
-    "propertyType": null,
+    "propertyType": "resort",
     "capacityAdults": 2,
     "address": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
     "latitude": 17.4638,
@@ -2113,7 +2380,38 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Khu nghỉ dưỡng ven biển Bảo Ninh, có hồ bơi và spa.",
+    "descriptionEn": "Beach resort on Bao Ninh with a pool and spa.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Restaurant",
+      "Beach access"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Gold+Coast+Hotel+Resort+%26+Spa+Phong+Nha+-+Dong+Hoi",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Gold+Coast+Hotel+Resort+&+Spa+Quang+Binh",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Gold+Coast+Hotel+Resort+%26+Spa+Phong+Nha+-+Dong+Hoi",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Gold+Coast+Hotel+Resort+%26+Spa+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_CELINA_PENINSULA_RESORT_QUANG_BINH",

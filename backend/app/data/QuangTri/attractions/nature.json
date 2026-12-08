@@ -190,8 +190,8 @@
     "openingHours": "07:30 - 16:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Phong Nha Cave",
-    "intro": "Phong Nha Cave (Động Phong Nha) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A river cave entered by boat along the Son River, in a UNESCO World Heritage park.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
     ],
@@ -246,7 +246,68 @@
       "longitude": 106.2832
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Phong+Nha",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Xã Sơn Trạch, Huyện Bố Trạch, Quảng Trị",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "Hang động có sông ngầm, đi thuyền trên sông Son vào lòng hang, di sản UNESCO.",
+    "descriptionEn": "A river cave entered by boat along the Son River, in a UNESCO World Heritage park.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "150,000 VND per person",
+    "openingHoursEn": "07:30 - 16:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N3093700681_01.jpg",
+        "alt": "Phong Nha Cave",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phongnhakebang2.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Genghiskhanviet",
+        "license": "Public domain",
+        "credit": "Genghiskhanviet",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N3093700681_02.jpg",
+        "alt": "Phong Nha Cave",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cueva_Phong_Nha,_Vietnam_(38652790530).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Edgardo W. Olivera from Montevideo, Uruguay",
+        "license": "CC BY 2.0",
+        "credit": "Edgardo W. Olivera from Montevideo, Uruguay",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dong+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Phongnhakebang2.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cueva_Phong_Nha,_Vietnam_(38652790530).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
   },
   {
     "id": "OTM_VN_44_N2733843565",
@@ -262,8 +323,8 @@
     "openingHours": "07:30 - 16:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Paradise Cave",
-    "intro": "Paradise Cave (Động Thiên Đường) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A dry cave over 31 km long with huge stalactites and a 1 km boardwalk.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh"
     ],
@@ -313,7 +374,68 @@
       "latitude": 17.5245,
       "longitude": 106.2235
     },
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha"
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha",
+    "address": "Xã Sơn Trạch, Huyện Bố Trạch, Quảng Trị",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "Hang khô dài hơn 31 km với nhũ đá lớn, có lối đi gỗ dài khoảng 1 km.",
+    "descriptionEn": "A dry cave over 31 km long with huge stalactites and a 1 km boardwalk.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "250,000 VND per person",
+    "openingHoursEn": "07:30 - 16:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N2733843565_01.jpg",
+        "alt": "Paradise Cave",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ThienDuongCave1.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Genghiskhan",
+        "license": "CC BY-SA 3.0",
+        "credit": "Genghiskhan",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N2733843565_02.jpg",
+        "alt": "Paradise Cave",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradise_cave.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "[Tycho], http://shansov.net",
+        "license": "CC BY-SA 3.0",
+        "credit": "[Tycho], http://shansov.net",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:ThienDuongCave1.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Paradise_cave.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh"
   },
   {
     "id": "OTM_VN_44_Q28197238",
@@ -405,8 +527,8 @@
     "openingHours": "07:30 - 16:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Tien Son Cave",
-    "intro": "Tien Son Cave (Động Tiên Sơn) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A dry cave next to Phong Nha Cave, with formations that ring when tapped.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
     ],
@@ -456,7 +578,37 @@
       "longitude": 106.2825
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Tien+Son+Phong+Nha",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Xã Sơn Trạch, Huyện Bố Trạch, Quảng Trị",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "Hang khô nằm cạnh động Phong Nha, có nhũ đá ngân vang khi gõ.",
+    "descriptionEn": "A dry cave next to Phong Nha Cave, with formations that ring when tapped.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "80,000 VND per person",
+    "openingHoursEn": "07:30 - 16:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dong+Tien+Son+Phong+Nha",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
   },
   {
     "id": "OTM_VN_44_N8079921028",
@@ -674,8 +826,8 @@
       "longitude": 106.6052
     },
     "curatedOn": "2026-12-05",
-    "intro": "Quang Phu Sand Dunes (Đồi cát Quang Phú) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "White coastal sand dunes for sandboarding and sunrise views.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi"
     ],
@@ -684,7 +836,33 @@
     "longitude": 106.6052,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Xã Quang Phú, Đồng Hới",
+    "addressEn": "Quang Phu Commune, Dong Hoi",
+    "description": "Đồi cát trắng ven biển, trượt cát và ngắm bình minh.",
+    "descriptionEn": "White coastal sand dunes for sandboarding and sunrise views.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi"
   },
   {
     "id": "OTM_VN_44_Q1320876",
@@ -698,8 +876,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Da Nhay Beach",
-    "intro": "Da Nhay Beach (Bãi Đá Nhảy) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A rocky beach below Than Dinh Mountain where waves break on the boulders.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh"
     ],
@@ -751,7 +929,49 @@
     },
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "coordinateSourceType": "user_provided_table"
+    "coordinateSourceType": "user_provided_table",
+    "address": "Xã Hải Trạch, Huyện Bố Trạch, Quảng Trị",
+    "addressEn": "Hai Trach Commune, Bo Trach District, Quang Tri",
+    "description": "Bãi đá dưới chân núi Thần Đinh, sóng vỗ vào ghềnh đá.",
+    "descriptionEn": "A rocky beach below Than Dinh Mountain where waves break on the boulders.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_Q1320876_01.jpg",
+        "alt": "Da Nhay Beach",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Nhay_Beach.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Toanvungtau",
+        "license": "Public domain",
+        "credit": "Toanvungtau",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Da_Nhay_Beach.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh"
   },
   {
     "id": "ATTR_VN_44_HAVA_VALLEY",
@@ -794,8 +1014,8 @@
       "longitude": 106.2392
     },
     "curatedOn": "2026-12-05",
-    "intro": "Hava Valley (Thung lũng Hava (Thung lũng Ngọc Bích)) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A valley with a green stream, adventure games and camping.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha"
     ],
@@ -809,6 +1029,32 @@
     "longitude": 106.2392,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Xã Sơn Trạch, Huyện Bố Trạch, Quảng Trị",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "Thung lũng suối xanh với các trò chơi mạo hiểm và cắm trại.",
+    "descriptionEn": "A valley with a green stream, adventure games and camping.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "200,000.0 VND per person",
+    "openingHoursEn": "07:30 - 16:30",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha"
   }
 ]

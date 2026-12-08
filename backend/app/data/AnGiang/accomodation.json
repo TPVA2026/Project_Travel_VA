@@ -54,7 +54,42 @@
       "rowName": "Victoria Chau Doc Hotel (Hạng tiêu chuẩn)",
       "priceText": "950.000 - 1.000.000 VND"
     },
-    "nameVi": "Victoria Chau Doc Hotel"
+    "nameVi": "Victoria Chau Doc Hotel",
+    "description": "Khách sạn kiểu Pháp ở ngã ba sông, có hồ bơi và tàu riêng.",
+    "descriptionEn": "French-style hotel at the river junction with a pool and its own boats.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "1 Lê Lợi, Phường Châu Phú B, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Restaurant",
+      "Boat tours"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Chau+Doc+Hotel+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.booking.com/hotel/vn/victoria-chau-doc.html",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Victoria+Chau+Doc+Hotel",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Victoria+Chau+Doc+Hotel+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Chau+Doc+Hotel+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_CHAU_PHO",
@@ -112,7 +147,40 @@
       "rowName": "Khách sạn Châu Phố",
       "priceText": "680.000 - 950.000 VND"
     },
-    "nameVi": "Khách sạn Châu Phố"
+    "nameVi": "Khách sạn Châu Phố",
+    "description": "Khách sạn ba sao có hồ bơi và nhà hàng.",
+    "descriptionEn": "Three-star hotel with a pool and restaurant.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "88 Trưng Nữ Vương, Phường Châu Phú B, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Chau+Pho+Hotel+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.booking.com/hotel/vn/khach-san-chau-pho.html",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Khach+San+Chau+Pho+Chau+Doc",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Chau+Pho+Hotel+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Chau+Pho+Hotel+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_PARIS",
@@ -170,7 +238,40 @@
       "rowName": "Khách sạn Paris Châu Đốc",
       "priceText": "520.000 - 800.000 VND"
     },
-    "nameVi": "Khách sạn Paris Châu Đốc"
+    "nameVi": "Khách sạn Paris Châu Đốc",
+    "description": "Khách sạn tầm trung trên đường lên núi Sam.",
+    "descriptionEn": "Mid-range hotel on the road to Sam Mountain.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "168 Tân Lộ Kiều Lương, Phường Châu Phú A, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Parking",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Paris+Hotel+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.booking.com/hotel/vn/paris-chau-doc.html",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Khach+San+Paris+Chau+Doc",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Paris+Hotel+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Paris+Hotel+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_CK",
@@ -228,7 +329,40 @@
       "rowName": "Khách sạn Trung Nguyên Châu Đốc",
       "priceText": "350.000 - 600.000 VND"
     },
-    "nameVi": "Khách sạn Trung Nguyên Châu Đốc"
+    "nameVi": "Khách sạn Trung Nguyên Châu Đốc",
+    "description": "Khách sạn nhỏ ven sông Hậu, gần công viên 30/4.",
+    "descriptionEn": "Small hotel on the Hau River near 30/4 Park.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "86 Bạch Đằng, Phường Châu Phú A, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Elevator",
+      "Air conditioning"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=The+CK+Hotel+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.booking.com/hotel/vn/trung-nguyen.html",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Khach+San+Trung+Nguyen+Chau+Doc",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=The+CK+Hotel+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=The+CK+Hotel+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_DONG_BAO",
@@ -286,7 +420,40 @@
       "rowName": "Khách sạn Đồng Bảo Châu Đốc",
       "priceText": "620.000 - 880.000 VND"
     },
-    "nameVi": "Khách sạn Đồng Bảo Châu Đốc"
+    "nameVi": "Khách sạn Đồng Bảo Châu Đốc",
+    "description": "Khách sạn ở trung tâm Châu Đốc, gần bến tàu đi làng bè.",
+    "descriptionEn": "Central Chau Doc hotel near the boat pier for the floating village.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "212 Trần Hưng Đạo, Phường Châu Phú A, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Elevator",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Dong+Bao+Hotel+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.booking.com/hotel/vn/dong-bao.html",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Khach+San+Dong+Bao+Chau+Doc",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Dong+Bao+Hotel+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Dong+Bao+Hotel+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_NHA_NGHI_THANH_MAI_CHAU_DOC",
@@ -295,7 +462,7 @@
     "cityEn": "Chau Doc",
     "name": "Nhà nghỉ Thanh Mai Châu Đốc",
     "nameEn": "Nhà nghỉ Thanh Mai Châu Đốc",
-    "propertyType": null,
+    "propertyType": "guesthouse",
     "capacityAdults": 2,
     "address": "124 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc",
     "latitude": 10.7065,
@@ -332,7 +499,35 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Nhà nghỉ bình dân ở trung tâm Châu Đốc, gần chợ.",
+    "descriptionEn": "Simple guesthouse in central Chau Doc, close to the market.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "124 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Air conditioning"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Nh%C3%A0+ngh%E1%BB%89+Thanh+Mai+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nha+Nghi+Thanh+Mai+Chau+Doc",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Nh%C3%A0+ngh%E1%BB%89+Thanh+Mai+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Nh%C3%A0+ngh%E1%BB%89+Thanh+Mai+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_NHA_NGHI_NGOC_HAN_CHAU_DOC",
@@ -1169,7 +1364,7 @@
     "cityEn": "Chau Doc",
     "name": "Murray Guesthouse Châu Đốc",
     "nameEn": "Murray Guesthouse Châu Đốc",
-    "propertyType": null,
+    "propertyType": "guesthouse",
     "capacityAdults": 2,
     "address": "11-15 Trương Định, Phường Châu Phú B, TP. Châu Đốc",
     "latitude": 10.7118,
@@ -1206,7 +1401,36 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Nhà khách được khách nước ngoài ưa chuộng, có bữa sáng tự làm.",
+    "descriptionEn": "A guesthouse popular with foreign visitors, with home-made breakfast.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "11-15 Trương Định, Phường Châu Phú B, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Breakfast",
+      "Bicycle rental"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Murray+Guesthouse+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Murray+Guesthouse+Chau+Doc",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Murray+Guesthouse+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Murray+Guesthouse+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_HOMESTAY_RUNG_TRAM_TRA_SU",
@@ -1403,7 +1627,7 @@
     "cityEn": "Chau Doc",
     "name": "Victoria Nui Sam Lodge",
     "nameEn": "Victoria Nui Sam Lodge",
-    "propertyType": null,
+    "propertyType": "resort",
     "capacityAdults": 2,
     "address": "Vĩnh Đông 1, Phường Núi Sam, TP. Châu Đốc",
     "latitude": 10.6725,
@@ -1439,7 +1663,36 @@
     "missingFields": [
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Khu nghỉ trên sườn núi Sam, nhìn ra đồng lúa và biên giới.",
+    "descriptionEn": "Lodge on the slope of Sam Mountain overlooking rice fields and the border.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "Vĩnh Đông 1, Phường Núi Sam, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Nui+Sam+Lodge+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Victoria+Nui+Sam+Lodge",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Victoria+Nui+Sam+Lodge+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Nui+Sam+Lodge+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_KHACH_SAN_SAI_GON_CHAU_DOC",
@@ -1863,7 +2116,7 @@
     "cityEn": "Chau Doc",
     "name": "Mekong River View Hotel Châu Đốc",
     "nameEn": "Mekong River View Hotel Châu Đốc",
-    "propertyType": null,
+    "propertyType": "hotel",
     "capacityAdults": 2,
     "address": "12 Bạch Đằng, Phường Châu Phú A, TP. Châu Đốc",
     "latitude": 10.7092,
@@ -1900,7 +2153,36 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Khách sạn ven sông với phòng nhìn ra sông Hậu.",
+    "descriptionEn": "Riverside hotel with rooms facing the Hau River.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "12 Bạch Đằng, Phường Châu Phú A, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Elevator",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Mekong+River+View+Hotel+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Mekong+River+View+Hotel+Chau+Doc",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Mekong+River+View+Hotel+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Mekong+River+View+Hotel+Ch%C3%A2u+%C4%90%E1%BB%91c+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_KHACH_SAN_VINH_PHUOC_CHAU_DOC",
@@ -2001,7 +2283,7 @@
     "cityEn": "Chau Doc",
     "name": "MerPerle Nui Sam Resort",
     "nameEn": "MerPerle Nui Sam Resort",
-    "propertyType": null,
+    "propertyType": "resort",
     "capacityAdults": 2,
     "address": "Đường Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
     "latitude": 10.6762,
@@ -2038,7 +2320,37 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Khu nghỉ dưỡng dưới chân núi Sam, có hồ bơi và vườn.",
+    "descriptionEn": "Resort at the foot of Sam Mountain with a pool and gardens.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "Đường Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Restaurant",
+      "Garden"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=MerPerle+Nui+Sam+Resort+Chau+Doc",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=MerPerle+Nui+Sam+Resort",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=MerPerle+Nui+Sam+Resort+Chau+Doc",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=MerPerle+Nui+Sam+Resort+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_KHACH_SAN_LONG_XUYEN_PHONG_SUITE",

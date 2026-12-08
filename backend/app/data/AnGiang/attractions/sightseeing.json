@@ -1788,8 +1788,8 @@
     "openingHours": "07:00 - 17:00",
     "cityEn": "Chau Doc",
     "nameEn": "Tra Su Cajuput Forest",
-    "intro": "Tra Su Cajuput Forest (Rừng tràm Trà Sư) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "A flooded cajuput forest explored by boat through green duckweed, best in the flood season.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://mekongsmile.com/?p=68324"
     ],
@@ -1844,7 +1844,69 @@
       "longitude": 105.0415
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Rung+Tram+Tra+Su",
-    "coordinateConflictKm": 1.1
+    "coordinateConflictKm": 1.1,
+    "address": "Xã Văn Giáo, Thị xã Tịnh Biên, An Giang",
+    "addressEn": "Van Giao Commune, Tinh Bien, An Giang",
+    "description": "Rừng tràm ngập nước, đi xuồng xuyên thảm bèo xanh và ngắm chim, đẹp nhất mùa nước nổi.",
+    "descriptionEn": "A flooded cajuput forest explored by boat through green duckweed, best in the flood season.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature",
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "120,000 VND per person",
+    "openingHoursEn": "07:00 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N4303562091_01.jpg",
+        "alt": "Tra Su Cajuput Forest",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%E1%BB%ABng_Tr%C3%A0m_tr%C3%A0_s%C6%B0,_Tinh_bi%C3%AAn,_Ch%C3%A2u_%C4%91%E1%BB%91c,_Angiang_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "trungydang",
+        "license": "CC BY 3.0",
+        "credit": "trungydang",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N4303562091_02.jpg",
+        "alt": "Tra Su Cajuput Forest",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_s%E1%BA%AFt_qua_r%E1%BB%ABng_Tr%C3%A0_s%C6%B0,_tinh_bien,_angiang_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "trungydang",
+        "license": "CC BY 3.0",
+        "credit": "trungydang",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://mekongsmile.com/?p=68324",
+        "publisher": "mekongsmile.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Rung+Tram+Tra+Su",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:R%E1%BB%ABng_Tr%C3%A0m_tr%C3%A0_s%C6%B0,_Tinh_bi%C3%AAn,_Ch%C3%A2u_%C4%91%E1%BB%91c,_Angiang_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_s%E1%BA%AFt_qua_r%E1%BB%ABng_Tr%C3%A0_s%C6%B0,_tinh_bien,_angiang_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://mekongsmile.com/?p=68324"
   },
   {
     "id": "OTM_VN_91_N5226195621",
@@ -1985,8 +2047,8 @@
     "openingHours": "06:00 - 17:30",
     "cityEn": "Chau Doc",
     "nameEn": "Chau Doc Floating Village",
-    "intro": "Chau Doc Floating Village (Làng bè Châu Đốc) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "Floating fish-farm houses on the Hau River, visited by boat together with the Cham village opposite.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
     ],
@@ -2035,7 +2097,38 @@
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lang+Noi+Chau+Doc",
     "coordinateConflictKm": 1.55,
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Sông Hậu, Phường Châu Phú A, Châu Đốc",
+    "addressEn": "Hau River, Chau Phu A Ward, Chau Doc",
+    "description": "Làng bè nuôi cá trên sông Hậu, đi đò ghé nhà bè và làng Chăm bên kia sông.",
+    "descriptionEn": "Floating fish-farm houses on the Hau River, visited by boat together with the Cham village opposite.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "200,000 VND per person",
+    "openingHoursEn": "06:00 - 17:30",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+        "publisher": "vietnamtourism.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Lang+Noi+Chau+Doc",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
   },
   {
     "id": "OTM_VN_91_N4547564790",
@@ -2128,8 +2221,8 @@
       "longitude": 105.1268
     },
     "curatedOn": "2026-12-05",
-    "intro": "Chau Doc Market (Chợ Châu Đốc (Vương quốc mắm)) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "Chau Doc's central market, famous for fermented fish, dried fish and border specialities.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Cho+Chau+Doc"
     ],
@@ -2138,7 +2231,50 @@
     "longitude": 105.1268,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Chau+Doc",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Đường Bạch Đằng, Phường Châu Phú A, Châu Đốc",
+    "addressEn": "Bach Dang Street, Chau Phu A Ward, Chau Doc",
+    "description": "Chợ trung tâm Châu Đốc nổi tiếng với các loại mắm, khô cá và đặc sản biên giới.",
+    "descriptionEn": "Chau Doc's central market, famous for fermented fish, dried fish and border specialities.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "food"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "05:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_CHAU_DOC_MARKET_01.jpg",
+        "alt": "Chau Doc Market",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chau_Doc_Market_(10344053384).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "damien_farrell",
+        "license": "CC BY 2.0",
+        "credit": "damien_farrell",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Cho+Chau+Doc",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Chau_Doc_Market_(10344053384).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Chau+Doc"
   },
   {
     "id": "ATTR_VN_91_TINH_BIEN_MARKET",
@@ -2181,8 +2317,8 @@
       "longitude": 104.9425
     },
     "curatedOn": "2026-12-05",
-    "intro": "Tinh Bien Market (Chợ Tịnh Biên) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "A border market selling Thai and Cambodian goods and palm sugar.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang"
     ],
@@ -2191,6 +2327,32 @@
     "longitude": 104.9425,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Thị xã Tịnh Biên, An Giang",
+    "addressEn": "Tinh Bien Town, An Giang",
+    "description": "Chợ biên giới bán hàng Thái Lan, Campuchia và đường thốt nốt.",
+    "descriptionEn": "A border market selling Thai and Cambodian goods and palm sugar.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "06:00 - 18:00",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang"
   }
 ]

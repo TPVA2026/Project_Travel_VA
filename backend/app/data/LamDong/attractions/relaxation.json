@@ -63,8 +63,8 @@
     "openingHours": "07:30 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Valley of Love",
-    "intro": "Valley of Love (Thung lũng Tình Yêu) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A park around Da Thien Lake with flower gardens, photo spots and pedal boats.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/"
     ],
@@ -113,7 +113,54 @@
       "latitude": 11.9785,
       "longitude": 108.4482
     },
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Tinh+Yeu+Da+Lat"
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Tinh+Yeu+Da+Lat",
+    "address": "5-7 Mai Anh Đào, Phường 8, Đà Lạt",
+    "addressEn": "5-7 Mai Anh Dao, Ward 8, Da Lat",
+    "description": "Khu du lịch quanh hồ Đa Thiện với vườn hoa, tiểu cảnh và thuyền đạp vịt.",
+    "descriptionEn": "A park around Da Thien Lake with flower gardens, photo spots and pedal boats.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation",
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "250,000 VND per person",
+    "openingHoursEn": "07:30 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W473771564_01.jpg",
+        "alt": "Valley of Love",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thung_L%C5%A9ng_T%C3%ACnh_Y%C3%AAu.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Ho Tuan KIet",
+        "license": "CC BY-SA 3.0",
+        "credit": "Ho Tuan KIet",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
+        "publisher": "vinwonders.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Tinh+Yeu+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Thung_L%C5%A9ng_T%C3%ACnh_Y%C3%AAu.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/"
   },
   {
     "id": "OTM_VN_68_Q10752061",
@@ -129,8 +176,8 @@
     "openingHours": "07:00 - 18:00",
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Flower Park",
-    "intro": "Da Lat Flower Park (Vườn hoa thành phố Đà Lạt) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A flower park by Xuan Huong Lake with hundreds of species, an orchid house and garden displays.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/"
     ],
@@ -190,7 +237,69 @@
       "min": 40000,
       "max": 100000,
       "scope": "perPerson"
-    }
+    },
+    "address": "2 Phù Đổng Thiên Vương, Phường 8, Đà Lạt",
+    "addressEn": "2 Phu Dong Thien Vuong, Ward 8, Da Lat",
+    "description": "Vườn hoa ven hồ Xuân Hương với hàng trăm loài hoa, nhà kính lan và tiểu cảnh.",
+    "descriptionEn": "A flower park by Xuan Huong Lake with hundreds of species, an orchid house and garden displays.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation",
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "40,000 VND per person",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_Q10752061_01.jpg",
+        "alt": "Da Lat Flower Park",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C6%B0%E1%BB%9Dn_hoa_%C4%90%C3%A0_L%E1%BA%A1t_(16559287442).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Thai Ho from Ho Chi MInh, Viet Nam",
+        "license": "CC BY 2.0",
+        "credit": "Thai Ho from Ho Chi MInh, Viet Nam",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_Q10752061_02.jpg",
+        "alt": "Da Lat Flower Park",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_V%C6%B0%E1%BB%9Dn_Hoa_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Lam Tr Th",
+        "license": "CC BY-SA 3.0",
+        "credit": "Lam Tr Th",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
+        "publisher": "vinwonders.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Vuon+Hoa+Thanh+Pho+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:V%C6%B0%E1%BB%9Dn_hoa_%C4%90%C3%A0_L%E1%BA%A1t_(16559287442).jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_V%C6%B0%E1%BB%9Dn_Hoa_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/"
   },
   {
     "id": "OTM_VN_68_N4293297115",
@@ -255,8 +364,8 @@
     "openingHours": "07:30 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Dream Hill (Doi Mong Mo)",
-    "intro": "Dream Hill (Doi Mong Mo) (Đồi Mộng Mơ) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A landscaped hill with gardens, miniature models and photo spots.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat"
     ],
@@ -301,7 +410,64 @@
       "name": "Doi Mong Mo Tourist Site"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/W473551454",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "Đường Mai Anh Đào, Phường 8, Đà Lạt",
+    "addressEn": "Mai Anh Dao Street, Ward 8, Da Lat",
+    "description": "Đồi cảnh quan có vườn hoa, mô hình thu nhỏ và các góc chụp ảnh.",
+    "descriptionEn": "A landscaped hill with gardens, miniature models and photo spots.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "250,000 VND per person",
+    "openingHoursEn": "07:30 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W473551454_01.jpg",
+        "alt": "Dream Hill (Doi Mong Mo)",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_M%E1%BB%99ng_M%C6%A1_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Lam Tr Th",
+        "license": "CC BY-SA 3.0",
+        "credit": "Lam Tr Th",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W473551454_02.jpg",
+        "alt": "Dream Hill (Doi Mong Mo)",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_M%E1%BB%99ng_M%C6%A1_-_panoramio_(1).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Lam Tr Th",
+        "license": "CC BY-SA 3.0",
+        "credit": "Lam Tr Th",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_M%E1%BB%99ng_M%C6%A1_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_M%E1%BB%99ng_M%C6%A1_-_panoramio_(1).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat"
   },
   {
     "id": "ATTR_VN_68_FRESH_GARDEN_DA_LAT",
@@ -344,8 +510,8 @@
       "longitude": 108.4085
     },
     "curatedOn": "2026-12-05",
-    "intro": "Fresh Garden Da Lat (Fresh Garden Đà Lạt) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A European-style flower farm with greenhouses, garden scenes and a windmill.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat"
     ],
@@ -354,7 +520,33 @@
     "longitude": 108.4085,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Đường Vạn Thành, Phường 5, Đà Lạt",
+    "addressEn": "Van Thanh Street, Ward 5, Da Lat",
+    "description": "Vườn hoa và nông trại kiểu châu Âu với nhà kính, tiểu cảnh và cối xay gió.",
+    "descriptionEn": "A European-style flower farm with greenhouses, garden scenes and a windmill.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "120,000 VND per person",
+    "openingHoursEn": "07:30 - 17:30",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat"
   },
   {
     "id": "ATTR_VN_68_MONGO_LAND_DA_LAT",
@@ -397,8 +589,8 @@
       "longitude": 108.3685
     },
     "curatedOn": "2026-12-05",
-    "intro": "Mongo Land Da Lat (Mongo Land Đà Lạt) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A Mongolian-themed garden with yurts, grassy hills and windmills.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat"
     ],
@@ -412,7 +604,33 @@
     "longitude": 108.3685,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Thôn Đa Lộc, Xã Xuân Thọ, Đà Lạt",
+    "addressEn": "Da Loc, Xuan Tho Commune, Da Lat",
+    "description": "Khu vườn theo phong cách Mông Cổ với lều tròn, đồi cỏ và cối xay gió.",
+    "descriptionEn": "A Mongolian-themed garden with yurts, grassy hills and windmills.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "110,000.0 VND per person",
+    "openingHoursEn": "07:00 - 17:30",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat"
   },
   {
     "id": "ATTR_VN_68_PUPPY_FARM",
@@ -455,8 +673,8 @@
       "longitude": 108.3912
     },
     "curatedOn": "2026-12-05",
-    "intro": "Puppy Farm (Puppy Farm (Nông trại Cún)) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A farm where visitors play with puppies among vegetable and flower gardens, popular with families.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat"
     ],
@@ -465,6 +683,32 @@
     "longitude": 108.3912,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Đường Vạn Thành, Phường 5, Đà Lạt",
+    "addressEn": "Van Thanh Street, Ward 5, Da Lat",
+    "description": "Nông trại có khu chơi với cún, vườn rau và hoa, phù hợp gia đình có trẻ nhỏ.",
+    "descriptionEn": "A farm where visitors play with puppies among vegetable and flower gardens, popular with families.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "100,000 VND per person",
+    "openingHoursEn": "07:30 - 17:30",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat"
   }
 ]
