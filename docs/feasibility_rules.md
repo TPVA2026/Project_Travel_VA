@@ -109,12 +109,11 @@ Kết quả có `pricedItems` (khách sạn/di chuyển theo giá thường), `e
 và `estimated: true` khi có khoản ước tính. Khi đó check `BUDGET` có
 `estimated: true`, `notes` có `ESTIMATED_COSTS` và UI ghi "Estimated total".
 
-Dữ liệu Lâm Đồng, An Giang, Quảng Trị được nhóm bổ sung bằng
-`backend/scripts/fill_three_provinces.py`: mọi điểm tham quan có giá vé, giờ mở cửa
-và thời lượng (điểm OpenTripMap theo loại `kinds`), mỗi tỉnh 8 quán ăn, vé xe/máy
-bay còn thiếu; giá khách sạn, vé và điểm tham quan được ghi là giá thường (`KNOWN`).
-Các tỉnh khác điền giá còn trống bằng `backend/scripts/fill_estimated_prices.py`
-(giá gắn nhãn `ESTIMATED`).
+Dữ liệu Lâm Đồng, An Giang, Quảng Trị được nhóm bổ sung thẳng vào các file trong
+`backend/app/data/`: mọi điểm tham quan có giá vé, giờ mở cửa và thời lượng, mỗi tỉnh
+8 quán ăn, vé xe/máy bay còn thiếu; giá khách sạn, vé và điểm tham quan được ghi là
+giá thường (`KNOWN`). Ở các tỉnh khác, giá còn trống được điền thẳng vào file dữ liệu
+và gắn nhãn `ESTIMATED`.
 
 ### Khoảng chi phí — M4-7
 
