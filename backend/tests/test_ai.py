@@ -11,7 +11,7 @@ from fastapi.testclient import TestClient
 from app.main import app
 from app.api import itineraries
 from app.services.ai import itinerary_generator as generator
-from app.services.ai.context_builder import build_context, supported_place_ids
+from app.services.ai.context_builder import MIN_DAILY_PLACES, build_context, supported_place_ids
 from app.services.data_service import load_dataset
 from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import check_grounding, generate_candidate, validate_schema
@@ -782,3 +782,50 @@ def test_m3_keeps_curated_places_when_over_limit():
         p.get("source") == "OpenTripMap"
         for p in ctx["attractions"]
     )
+
+
+def _destination_sample(curated, imported):
+    return {
+        "destinations": [{"id": "DN", "name": "Da Nang"}],
+        "attractions": [
+            {"id": f"CURATED_{i}", "destinationId": "DN",
+             "name": f"Curated place {i}", "source": "CURATED"}
+            for i in range(curated)
+        ] + [
+            {"id": f"OTM_{i}", "destinationId": "DN",
+             "name": f"Imported place {i}", "source": "OpenTripMap"}
+            for i in range(imported)
+        ],
+        "dining": [],
+        "travelMatrix": [],
+    }
+
+
+def test_m3_tops_up_imported_places_when_curated_cannot_fill_the_days():
+    # Da Nang / Hanoi case: 2 curated places cannot give 4 per day, so imported
+    # places fill the gap instead of making every plan fail check_daily_places.
+    req = {"preferredDestination": "DN", "durationDays": 2}
+
+    ctx = build_context(req, _destination_sample(curated=2, imported=100))
+
+    ids = [p["id"] for p in ctx["attractions"]]
+    assert ids[:2] == ["CURATED_0", "CURATED_1"]
+    assert len(ids) == 2 * MIN_DAILY_PLACES * 2
+    assert len(ids) >= MIN_DAILY_PLACES * 2
+
+
+def test_m3_no_imported_places_when_curated_fill_the_days():
+    req = {"preferredDestination": "DN", "durationDays": 1}
+
+    ctx = build_context(req, _destination_sample(curated=MIN_DAILY_PLACES, imported=100))
+
+    assert not any(p.get("source") == "OpenTripMap" for p in ctx["attractions"])
+
+
+def test_m3_top_up_stays_within_imported_limit():
+    req = {"preferredDestination": "DN", "durationDays": 30}
+
+    ctx = build_context(req, _destination_sample(curated=1, imported=100))
+
+    imported = [p for p in ctx["attractions"] if p.get("source") == "OpenTripMap"]
+    assert len(imported) == 30

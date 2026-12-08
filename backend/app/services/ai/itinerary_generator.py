@@ -11,7 +11,9 @@ from pydantic import ValidationError
 
 from app.algorithms.validation_common import route_estimate
 from app.schemas.candidate_plan import CandidatePlan
-from app.services.ai.context_builder import build_context, supported_place_ids, valid_destination_ids
+from app.services.ai.context_builder import (
+    MIN_DAILY_PLACES, build_context, supported_place_ids, valid_destination_ids,
+)
 from app.services.ai.freemodel_client import AIError, request_text
 from app.services.ai.opening_hours import check_activity_hours
 from app.services.ai.prompt_templates import build_prompt
@@ -137,10 +139,6 @@ def _check_travel_legs(day: dict, places: dict, matrix: dict) -> list[str]:
             if leg[key] != expected:
                 errs.append(f"day {day['dayNumber']}: travel leg {f}->{t} {key} must be {expected} per dataset, got {leg[key]}")
     return errs
-
-
-
-MIN_DAILY_PLACES = 4
 
 
 def check_daily_places(plan: dict) -> list[str]:

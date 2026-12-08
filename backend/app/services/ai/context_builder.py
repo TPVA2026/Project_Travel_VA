@@ -32,6 +32,29 @@ log = logging.getLogger(__name__)
 
 PlaceId = Annotated[StrictStr, Field(pattern=r"^[A-Za-z0-9][A-Za-z0-9_-]*$")]
 
+# Each day needs this many distinct sightseeing places (checked in itinerary_generator).
+MIN_DAILY_PLACES = 4
+# Most imported (OpenTripMap) places sent to the model for one destination.
+IMPORTED_PLACE_LIMIT = 30
+
+
+def _imported_limit(request: dict, curated_count: int) -> int:
+    """How many imported places to add after the curated ones.
+
+    With no curated places, send up to IMPORTED_PLACE_LIMIT. With some, top up only
+    when they cannot fill the trip: aim for twice MIN_DAILY_PLACES per day so the
+    model still has a choice when opening hours rule some places out.
+    """
+    if curated_count == 0:
+        return IMPORTED_PLACE_LIMIT
+    days = request.get("durationDays") if isinstance(request, dict) else None
+    if isinstance(days, bool) or not isinstance(days, int) or days < 1:
+        days = 1
+    needed = MIN_DAILY_PLACES * days
+    if curated_count >= needed:
+        return 0
+    return min(IMPORTED_PLACE_LIMIT, 2 * needed - curated_count)
+
 
 def _num_or_none(value: Any):
     """Keep a valid non-negative finite number (0 is a real value); anything else is unknown."""
@@ -249,10 +272,9 @@ def build_context(request: dict, dataset: dict, *, limit_places: bool = True) ->
         curated = _rank_places(curated, request)
         imported = _rank_places(imported, request)
 
-        # A destination with curated places has planning evidence already.
-        # Imported POIs remain available for discovery, not automatic plans.
-        imported_limit = 0 if curated else 30
-        attractions = curated + imported[:imported_limit]
+        # Curated places come first. Imported POIs are added only when there are
+        # too few curated places to fill MIN_DAILY_PLACES on every day.
+        attractions = curated + imported[:_imported_limit(request, len(curated))]
 
     dining = _rank_places(dining, request)
 
