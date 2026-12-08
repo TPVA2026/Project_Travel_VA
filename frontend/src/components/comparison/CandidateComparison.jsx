@@ -37,6 +37,19 @@ function columnClass(index, activeIndex) {
   return index === activeIndex ? 'compare-col--active' : 'compare-col--dim'
 }
 
+function differenceTypeMeta(entry) {
+  if (entry.uniqueNames?.length > 0 || entry.differenceType === 'unique') {
+    return { label: 'Unique stops', icon: 'sparkle', tone: 'unique' }
+  }
+  if (entry.differenceType === 'order') {
+    return { label: 'New stop order', icon: 'swap', tone: 'order' }
+  }
+  if (entry.differenceType === 'same') {
+    return { label: 'Same route', icon: 'route', tone: 'same' }
+  }
+  return { label: 'Different stop mix', icon: 'compass', tone: 'mix' }
+}
+
 function ComparisonViewControl({ differencesOnly, onChange, disabled }) {
   const containerRef = useRef(null)
   const buttonsRef = useRef([])
@@ -137,7 +150,7 @@ function BackRoutePanel({ routes, uniqueNames }) {
         <span className="plan-back-route-label">Route at a glance</span>
         {uniqueNames.length > 0 && (
           <span className="plan-back-route-count">
-            {uniqueNames.length} only here
+            {uniqueNames.length} {uniqueNames.length === 1 ? 'stop' : 'stops'} only here
           </span>
         )}
       </div>
@@ -216,6 +229,8 @@ function CandidateCard({
           url: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, Vietnam`)}`,
         }))
   const calmNotes = buildCalmCheckNotes(entry, candidate)
+  const diffMeta = differenceTypeMeta(entry)
+  const hasKnownCost = cost.complete || (cost.knownTotal != null && cost.knownTotal > 0)
   const flipLabel = flipped ? 'Show plan details' : 'Show what is different'
   const frontTabIndex = flipped ? -1 : undefined
   const backTabIndex = flipped ? undefined : -1
@@ -453,32 +468,81 @@ function CandidateCard({
 
               <div className="plan-back-body">
                 <div className="plan-back-intro">
-                  <span className="plan-back-kicker">What’s different</span>
+                  <div className="plan-back-intro-head">
+                    <span className="plan-back-kicker">What’s different</span>
+                    <span className={`plan-back-diff-chip plan-back-diff-chip--${diffMeta.tone}`}>
+                      <Icon name={diffMeta.icon} size={13} />
+                      {diffMeta.label}
+                    </span>
+                  </div>
                   <p>{entry.difference}</p>
                 </div>
 
+                {uniqueNames.length > 0 && (
+                  <div className="plan-back-unique">
+                    <span className="plan-back-section-label">
+                      <Icon name="sparkle" size={13} />
+                      {uniqueNames.length === 1
+                        ? 'Only in this plan'
+                        : `Only in this plan · ${uniqueNames.length} stops`}
+                    </span>
+                    <ul className="plan-back-unique-list">
+                      {uniqueNames.slice(0, 5).map((name, idx) => (
+                        <li key={`${name}-${idx}`}>{name}</li>
+                      ))}
+                      {uniqueNames.length > 5 && (
+                        <li className="plan-back-unique-more">
+                          +{uniqueNames.length - 5} more
+                        </li>
+                      )}
+                    </ul>
+                  </div>
+                )}
+
                 <div className="plan-diff-grid">
-                  <div>
-                    <span>Only here</span>
-                    <strong>{uniqueNames.length}</strong>
-                    <small>extra stops</small>
-                  </div>
-                  <div>
-                    <span>Pace</span>
-                    <strong>{plan.days?.length || 0}</strong>
-                    <small>{countLabel(activityCount, 'activity', 'activities')}</small>
-                  </div>
-                  <div>
-                    <span>Known cost</span>
-                    <strong>
-                      {cost.complete || (cost.knownTotal != null && cost.knownTotal > 0)
-                        ? money(cost.knownTotal)
-                        : 'Price unverified'}
+                  <div className="plan-diff-cell">
+                    <span className="plan-diff-label">
+                      <Icon name="clock" size={13} />
+                      Pace
+                    </span>
+                    <strong className="plan-diff-value">
+                      {entry.paceLabel || 'Balanced pace'}
                     </strong>
-                    <small>
+                    <small className="plan-diff-sub">
+                      {countLabel(activityCount, 'activity', 'activities')} · {dayCount}{' '}
+                      {dayCount === 1 ? 'day' : 'days'}
+                    </small>
+                  </div>
+                  <div className="plan-diff-cell">
+                    <span className="plan-diff-label">
+                      <Icon name="mapPin" size={13} />
+                      Unique stops
+                    </span>
+                    <strong
+                      className={`plan-diff-value ${
+                        uniqueNames.length === 0 ? 'plan-diff-value--muted' : ''
+                      }`}
+                    >
+                      {uniqueNames.length === 0 ? 'None' : uniqueNames.length}
+                    </strong>
+                    <small className="plan-diff-sub">
+                      {uniqueNames.length === 0
+                        ? 'Shared with other plans'
+                        : 'Only in this plan'}
+                    </small>
+                  </div>
+                  <div className="plan-diff-cell">
+                    <span className="plan-diff-label">
+                      <Icon name="wallet" size={13} />
+                      Known cost
+                    </span>
+                    <strong className="plan-diff-value">
+                      {hasKnownCost ? money(cost.knownTotal) : 'Price unverified'}
+                    </strong>
+                    <small className="plan-diff-sub">
                       {cost.complete
                         ? 'verified total'
-                        : cost.knownTotal != null && cost.knownTotal > 0
+                        : hasKnownCost
                           ? 'partial total'
                           : 'unverified'}
                     </small>
@@ -645,6 +709,12 @@ function ComparisonMatrix({
   const visibleRows = differencesOnly
     ? rows.filter((row) => row.differs)
     : rows
+  const differenceSummary =
+    differentRowCount === 0
+      ? 'No differences'
+      : differentRowCount === 1
+        ? '1 row differs'
+        : `${differentRowCount} rows differ`
 
   useEffect(() => {
     if (differentRowCount === 0) setDifferencesOnly(false)
@@ -658,9 +728,7 @@ function ComparisonMatrix({
           Compare details side-by-side
         </span>
         <span className="compare-disclosure-meta muted small">
-          {differentRowCount === 1
-            ? '1 row differs'
-            : `${differentRowCount} rows differ`}
+          {differenceSummary}
         </span>
         <Icon name="chevronDown" size={18} className="compare-disclosure-chevron" />
       </summary>
@@ -670,12 +738,8 @@ function ComparisonMatrix({
           <div className="compare-matrix-tools">
             <p className="muted small" aria-live="polite">
               {focusedIndex != null
-                ? `Focused on Option ${focusedIndex + 1} · ${differentRowCount} ${
-                    differentRowCount === 1 ? 'row differs' : 'rows differ'
-                  }.`
-                : differentRowCount === 1
-                  ? '1 row differs.'
-                  : `${differentRowCount} rows differ.`}
+                ? `Focused on Option ${focusedIndex + 1} · ${differenceSummary}.`
+                : `${differenceSummary}.`}
             </p>
             {focusedIndex != null && (
               <button
@@ -760,7 +824,8 @@ function ComparisonMatrix({
         </table>
       </div>
       <p className="compare-matrix-hint muted small">
-        Hover a plan to highlight its column. Swipe to compare every option.
+        Select or hover a plan to highlight its column · scroll sideways to compare every
+        option.
       </p>
       </div>
     </details>
@@ -1020,10 +1085,16 @@ export default function CandidateComparison({
     setFocusedIndex((previous) => (previous === index ? null : index))
     setHoveredIndex(null)
     if (safeFocusedIndex !== index) {
+      const prefersReducedMotion =
+        typeof window.matchMedia === 'function' &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches
       const scroll = () => {
         document
           .getElementById(`compare-card-${index + 1}`)
-          ?.scrollIntoView?.({ behavior: 'smooth', block: 'center' })
+          ?.scrollIntoView?.({
+            behavior: prefersReducedMotion ? 'auto' : 'smooth',
+            block: 'center',
+          })
       }
       if (typeof requestAnimationFrame === 'function') requestAnimationFrame(scroll)
       else setTimeout(scroll, 0)
@@ -1041,12 +1112,17 @@ export default function CandidateComparison({
   const sameDestinationPlans = sameDestination && entries.length > 1
 
   return (
-    <section className="results-list" aria-labelledby="candidate-results-heading">
+    <section
+      className="results-list"
+      id="generated-itineraries"
+      aria-labelledby="candidate-results-heading"
+    >
       <div className="section-head">
         <div>
           <h2 id="candidate-results-heading">Find the plan that feels like you</h2>
           <p className="muted">
             Compare recommended destinations, stops, and daily pace to find your best fit.
+            Tap a card to flip and see what is different.
           </p>
         </div>
         <div className="plan-compare-actions">

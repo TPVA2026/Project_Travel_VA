@@ -465,6 +465,7 @@ export function resetCurrentTrip() {
   } finally {
     clearSelectedPlan()
   }
+  dispatchWindowEvent('tpva-trip-reset')
 }
 
 /**

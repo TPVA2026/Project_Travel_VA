@@ -415,6 +415,8 @@ export default function ResultsPage() {
   const [draftSaved, setDraftSaved] = useState(false)
   const redirectTimerRef = useRef(null)
   const lastAutoSavedRef = useRef('')
+  const previousCandidateCountRef = useRef(0)
+  const hasAutoScrolledRef = useRef(false)
 
   useEffect(() => {
     if (!actionNotice || actionNotice.kind === 'warning') return undefined
@@ -443,6 +445,41 @@ export default function ResultsPage() {
   const aiCandidates = pipeline?.candidates || []
   const shownCandidates = aiCandidates.filter((candidate) => !isHiddenCandidate(candidate))
   const hiddenCandidates = aiCandidates.filter(isHiddenCandidate)
+
+  // Bring the first generated itinerary into view, but only when the reader is
+  // still at the top of the page and has not scrolled away.
+  useEffect(() => {
+    const previousCount = previousCandidateCountRef.current
+    const currentCount = aiCandidates.length
+    previousCandidateCountRef.current = currentCount
+
+    if (currentCount === 0) {
+      hasAutoScrolledRef.current = false
+      return undefined
+    }
+    if (hasAutoScrolledRef.current || previousCount !== 0 || !aiLoading) return undefined
+
+    const scrollY = window.scrollY || window.pageYOffset || 0
+    if (scrollY > 140) return undefined
+
+    hasAutoScrolledRef.current = true
+    const prefersReducedMotion =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+    const revealResults = () => {
+      document.getElementById('generated-itineraries')?.scrollIntoView?.({
+        behavior: prefersReducedMotion ? 'auto' : 'smooth',
+        block: 'start',
+      })
+    }
+    if (typeof window.requestAnimationFrame === 'function') {
+      window.requestAnimationFrame(revealResults)
+    } else {
+      window.setTimeout(revealResults, 0)
+    }
+    return undefined
+  }, [aiCandidates.length, aiLoading])
 
   useEffect(() => {
     if (!pendingRequest || !pipeline || aiCandidates.length === 0) return

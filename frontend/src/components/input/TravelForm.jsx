@@ -249,10 +249,10 @@ function RoutePlane({ className = "request-plane" }) {
 function RouteText({ from, to }) {
   return (
     <span className="request-route-text">
-      <span>{from}</span>
+      <span className="bp-route-stop" data-label="FROM">{from}</span>
       <RoutePlane className="request-thread-plane" />
       <span className="visually-hidden"> to </span>
-      <span>{to}</span>
+      <span className="bp-route-stop" data-label="TO">{to}</span>
     </span>
   );
 }
@@ -445,6 +445,13 @@ export default function TravelForm({ onValidated } = {}) {
   useEffect(() => {
     if (formErrorFocus > 0) formRef.current?.querySelector("#request-form-error")?.focus();
   }, [formErrorFocus]);
+
+  // "New trip" can fire on the current page; reset the mounted form immediately.
+  useEffect(() => {
+    const handleTripReset = () => clearForm();
+    window.addEventListener("tpva-trip-reset", handleTripReset);
+    return () => window.removeEventListener("tpva-trip-reset", handleTripReset);
+  }, []);
 
   useEffect(() => {
     if (!focusRequest) return undefined;
@@ -931,14 +938,6 @@ export default function TravelForm({ onValidated } = {}) {
   const currentPace = values.tripPace || DEFAULT_TRIP_PACE;
   const currentPaceLabel = paceLabel(currentPace);
   const hasDraft = descriptionDraft.trim() !== "";
-  const notesPreview = hasDraft
-    ? (descriptionDraft.trim().length > 48 ? `${descriptionDraft.trim().slice(0, 48)}…` : descriptionDraft.trim())
-    : "";
-  const styleSummaryText = [
-    styleNames.length ? styleText : "",
-    `${currentPaceLabel} pace`,
-    notesPreview,
-  ].filter(Boolean).join(" · ");
   const review = [
     ["Leaving from", values.departureLocation?.trim(), PLACES, "departure", "#departureLocation"],
     ["Going to", values.destination?.trim() || NO_DESTINATION, PLACES, "destination", "#destination"],
@@ -955,13 +954,39 @@ export default function TravelForm({ onValidated } = {}) {
   const currentBudgetNum = Number(normalizeBudgetInput(values.budgetAmount));
   const perPersonHint = formatPerPersonHint(values.budgetAmount, values.travelerCount);
   const nextLabel = returnStep === REVIEW ? "Back to review" : "Next";
-  const departure = values.departureLocation?.trim() || "";
-  const destination = values.destination?.trim() || NO_DESTINATION;
-  const summaryItems = [
-    { step: PLACES, question: STEP_TITLES[PLACES], answer: <RouteText from={departure} to={destination} />, summary: `${departure} to ${destination}` },
-    { step: DATES, question: STEP_TITLES[DATES], answer: when },
-    { step: PARTY, question: STEP_TITLES[PARTY], answer: [travelers, budget].filter(Boolean).join(" · ") },
-    { step: STYLE, question: STEP_TITLES[STYLE], answer: styleSummaryText },
+  const departure = values.departureLocation?.trim() || "Not added yet";
+  const destination = values.destination?.trim() || "Not added yet";
+  const boardingAnswers = [
+    {
+      step: PLACES,
+      label: "ROUTE",
+      question: STEP_TITLES[PLACES],
+      content: <span className="boarding-pass-route-value"><RouteText from={departure} to={destination} /></span>,
+    },
+    {
+      step: DATES,
+      label: "DATES",
+      question: STEP_TITLES[DATES],
+      content: <span className="boarding-pass-value-main">{when || "Not added yet"}</span>,
+    },
+    {
+      step: PARTY,
+      label: "TRAVELERS & BUDGET",
+      question: STEP_TITLES[PARTY],
+      content: <>
+        <span className="boarding-pass-value-main">{travelers || "Not added yet"}</span>
+        <span className="boarding-pass-value-sub">{budget || "Not added yet"}</span>
+      </>,
+    },
+    {
+      step: STYLE,
+      label: "TRAVEL STYLE",
+      question: STEP_TITLES[STYLE],
+      content: <>
+        <span className="boarding-pass-value-main">{styleNames.length ? styleText : "Not added yet"}</span>
+        <span className="boarding-pass-value-sub">{currentPaceLabel}</span>
+      </>,
+    },
   ];
 
   const question = (index, art, title, children, hint, optional = false) => (
@@ -1247,44 +1272,55 @@ export default function TravelForm({ onValidated } = {}) {
           </section>
         </div>
 
-        <aside className="wizard-summary-panel" aria-label="Trip summary">
-          <ol id="request-thread-list" className="request-thread wizard-thread">
-            {summaryItems.map(item => {
+        <aside className="wizard-summary-panel boarding-pass-panel" aria-label="Trip summary">
+          <header className="boarding-pass-ticket-header">
+            <div className="boarding-pass-ticket-label">
+              <span>TRIP PLANNER</span>
+              <span className="boarding-pass-status">DRAFT</span>
+            </div>
+            <h2 className="boarding-pass-title">Boarding pass</h2>
+          </header>
+          <ol id="request-thread-list" className="request-thread wizard-thread boarding-pass-summary">
+            {boardingAnswers.map(item => {
               const isCurrent = item.step === step;
               const isReached = reached.has(item.step);
               return (
-                <li key={item.step} className={`request-thread-pair${isCurrent ? " is-current" : ""}`}>
+                <li key={item.step} className={`request-thread-pair boarding-pass-answer${isCurrent ? " is-current" : ""}${isReached ? " is-answered" : " is-upcoming"}`}>
                   {isReached ? (
                     <button
                       type="button"
-                      className={`request-thread-item${isCurrent ? " is-current" : ""}`}
+                      className={`request-thread-item boarding-pass-answer-button${isCurrent ? " is-current" : ""}`}
                       aria-current={isCurrent ? "step" : undefined}
                       onClick={() => { if (!isCurrent) goToStep(item.step, { edit: true, returnTo: step }); }}
                       aria-label={`Edit answer: ${item.question}`}
                     >
-                      <span className="request-thread-q">{item.question}</span>
-                      <span className="request-thread-a">
-                        <span className="request-thread-a-text">{item.answer}</span>
-                        <span className="request-thread-edit" aria-hidden="true">
-                          <svg viewBox="0 0 24 24" width="12" height="12" focusable="false">
-                            <path fill="currentColor" d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm17.71-10.21a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" />
-                          </svg>
-                        </span>
+                      <span className="visually-hidden">{item.question}</span>
+                      <span className="boarding-pass-answer-head">
+                        <span className="boarding-pass-answer-label">{item.label}</span>
+                        <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
                       </span>
+                      <span className="boarding-pass-answer-body">{item.content}</span>
                     </button>
                   ) : (
                     <div
-                      className={`wizard-thread-bubble ${isCurrent ? "is-active" : "is-upcoming"}`}
+                      className={`wizard-thread-bubble boarding-pass-answer-placeholder ${isCurrent ? "is-active" : "is-upcoming"}`}
                       aria-current={isCurrent ? "step" : undefined}
                     >
-                      {item.question}
+                      <span className="boarding-pass-answer-head">
+                        <span className="boarding-pass-answer-label">{item.label}</span>
+                        <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
+                      </span>
+                      <span className="boarding-pass-answer-body">{item.content}</span>
                     </div>
                   )}
                 </li>
               );
             })}
           </ol>
-          <p className="wizard-summary-note">Your answers appear here so you can review and edit them.</p>
+          <div className="boarding-pass-perforation" aria-hidden="true"><span /></div>
+          <div className="boarding-pass-stub">
+            <p className="wizard-summary-note">Review your answers before continuing.</p>
+          </div>
         </aside>
       </div>
 

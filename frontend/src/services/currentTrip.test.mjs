@@ -10,7 +10,7 @@ import {
   hasActiveDraftOrTrip,
 } from './planSelection.js'
 
-function setupMockWindow(local, session) {
+function setupMockWindow(local, session, events = []) {
   globalThis.window = {
     localStorage: {
       getItem: (key) => (local.has(key) ? local.get(key) : null),
@@ -22,7 +22,7 @@ function setupMockWindow(local, session) {
       setItem: (key, value) => session.set(key, String(value)),
       removeItem: (key) => session.delete(key),
     },
-    dispatchEvent: () => {},
+    dispatchEvent: (event) => events.push(event.type),
   }
 }
 
@@ -38,11 +38,13 @@ test('Start New Trip clears only draft state and never calls a history API', () 
   ])
   let fetchCalls = 0
   globalThis.fetch = async () => { fetchCalls += 1 }
-  setupMockWindow(local, session)
+  const events = []
+  setupMockWindow(local, session, events)
   setSelectedPlan({ id: 'candidate-1' })
 
   resetCurrentTrip()
 
+  assert.ok(events.includes('tpva-trip-reset'), 'New trip tells a mounted form to reset')
   assert.equal(session.has('tpva-travel-request'), false)
   assert.equal(session.has('tpva-ai-plan'), false)
   assert.equal(session.has('tpva-generation-id'), false)

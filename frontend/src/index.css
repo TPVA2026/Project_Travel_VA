@@ -3203,6 +3203,7 @@ textarea {
   display: flex;
   flex-direction: column;
   gap: 18px;
+  scroll-margin-top: 24px;
 }
 
 .section-head {
@@ -3649,15 +3650,15 @@ textarea {
   display: inline-flex;
   align-items: center;
   width: fit-content;
-  padding: 2px 7px;
+  margin-top: 4px;
+  padding: 2px 8px;
   border-radius: 999px;
   background: var(--rv-terra-soft);
   color: var(--rv-terra-dark);
-  font-size: 0.62rem;
+  font-size: 0.68rem;
   font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   line-height: 1.5;
-  text-transform: uppercase;
 }
 
 .compare-matrix-wrap {
@@ -3718,10 +3719,16 @@ textarea {
 .compare-row--differs th {
   background: var(--rv-terra-soft) !important;
   color: var(--rv-terra-dark) !important;
+  box-shadow: inset 3px 0 0 var(--rv-terra);
 }
 
 .compare-row--differs td {
   background: #fffaf4 !important;
+}
+
+.compare-matrix tbody tr:not(.compare-row--differs):hover th,
+.compare-matrix tbody tr:not(.compare-row--differs):hover td {
+  background: #fbf8f2;
 }
 
 .compare-row-label {
@@ -3917,6 +3924,11 @@ textarea {
   font-weight: 800;
   cursor: pointer;
   list-style: none;
+  transition: background-color 0.16s ease;
+}
+
+.route-compare-summary:hover {
+  background: var(--rv-sand);
 }
 
 .route-compare-summary::-webkit-details-marker {
@@ -9334,7 +9346,9 @@ body {
   .compare-matrix td,
   .route-compare-column,
   .compare-view-thumb,
-  .compare-view-toggle button {
+  .compare-view-toggle button,
+  .compare-disclosure-summary,
+  .route-compare-summary {
     transition: none;
   }
 }
@@ -12273,70 +12287,188 @@ body {
 .plan-back-intro {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 6px;
+}
+
+.plan-back-intro-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
 }
 
 .plan-back-kicker {
   color: var(--rv-terra-dark);
-  font-size: 0.66rem;
+  font-size: 0.68rem;
   font-weight: 800;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
+}
+
+.plan-back-diff-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.plan-back-diff-chip .icon {
+  flex: none;
+}
+
+.plan-back-diff-chip--unique {
+  border-color: rgba(164, 91, 40, 0.3);
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+}
+
+.plan-back-diff-chip--order {
+  border-color: #cfe0f2;
+  background: #eef4fb;
+  color: #1f4e78;
+}
+
+.plan-back-diff-chip--same {
+  border-color: #cfe9da;
+  background: #eef7f1;
+  color: var(--rv-green);
+}
+
+.plan-back-diff-chip--mix {
+  border-color: var(--rv-line-strong);
+  background: var(--rv-sand-deep);
+  color: var(--rv-ink-soft);
 }
 
 .plan-back-intro p {
   margin: 0;
   color: var(--rv-ink);
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 600;
-  line-height: 1.45;
+  line-height: 1.5;
   text-wrap: pretty;
 }
 
+/* Unique stops block — the strongest signal of what sets this plan apart */
+.plan-back-unique {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 10px 11px;
+  border: 1px solid rgba(164, 91, 40, 0.24);
+  border-radius: var(--rv-radius-md);
+  background: #fffaf6;
+}
+
+.plan-back-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--rv-ink-soft);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+
+.plan-back-section-label .icon {
+  flex: none;
+  color: var(--rv-terra);
+}
+
+.plan-back-unique-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plan-back-unique-list li {
+  max-width: 100%;
+  padding: 4px 9px;
+  border: 1px solid rgba(164, 91, 40, 0.28);
+  border-radius: 999px;
+  background: var(--rv-paper);
+  color: var(--rv-terra-dark);
+  font-size: 0.73rem;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.plan-back-unique-list li.plan-back-unique-more {
+  border-style: dashed;
+  border-color: var(--rv-line-strong);
+  background: transparent;
+  color: var(--rv-muted);
+}
+
+/* Difference metrics — same labeled rows on every card for easy scanning */
 .plan-diff-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   overflow: hidden;
   border: 1px solid var(--rv-line);
   border-radius: var(--rv-radius-md);
-  background: var(--rv-sand);
+  background: var(--rv-paper);
 }
 
-.plan-diff-grid > div {
+.plan-diff-cell {
   min-width: 0;
-  padding: 9px 10px;
+  padding: 10px 11px;
 }
 
-.plan-diff-grid > div + div {
+.plan-diff-cell + .plan-diff-cell {
   border-left: 1px solid var(--rv-line);
 }
 
-.plan-diff-grid span,
-.plan-diff-grid small {
-  display: block;
-  color: var(--rv-muted);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
+.plan-diff-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--rv-ink-soft);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
   line-height: 1.3;
-  text-transform: uppercase;
 }
 
-.plan-diff-grid strong {
+.plan-diff-label .icon {
+  flex: none;
+  color: var(--rv-terra);
+}
+
+.plan-diff-value {
   display: block;
-  margin: 4px 0 2px;
+  margin: 6px 0 3px;
   color: var(--rv-ink);
-  font-size: 0.88rem;
+  font-size: 0.95rem;
   font-weight: 800;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
   line-height: 1.2;
   overflow-wrap: anywhere;
 }
 
-.plan-diff-grid small {
-  font-size: 0.61rem;
-  letter-spacing: 0.01em;
-  text-transform: none;
+.plan-diff-value--muted {
+  color: var(--rv-muted);
+}
+
+.plan-diff-sub {
+  display: block;
+  color: var(--rv-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .plan-back-route {
@@ -12560,8 +12692,21 @@ body {
     padding: 12px 14px 14px;
   }
 
-  .plan-diff-grid > div {
-    padding: 8px 7px;
+  .plan-diff-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .plan-diff-cell {
+    padding: 9px 11px;
+  }
+
+  .plan-diff-cell + .plan-diff-cell {
+    border-top: 1px solid var(--rv-line);
+    border-left: 0;
+  }
+
+  .plan-diff-value {
+    margin: 4px 0 2px;
   }
 
   .plan-back-day li {
@@ -13502,6 +13647,11 @@ body {
   cursor: pointer;
   color: var(--rv-ink);
   font-weight: 700;
+  transition: background-color 0.16s ease;
+}
+
+.compare-disclosure-summary:hover {
+  background: var(--rv-sand);
 }
 
 .compare-disclosure-summary::-webkit-details-marker {

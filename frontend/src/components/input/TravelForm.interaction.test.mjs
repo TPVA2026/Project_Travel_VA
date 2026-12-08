@@ -128,6 +128,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(doc.getElementById("departureLocation-error").textContent, "This field is required.");
     assert.equal(doc.querySelector("#travelerCount-error"), null, "Later steps are not validated yet");
     await fill("departureLocation", "Hue");
+    assert.equal(doc.querySelector(".boarding-pass-route-value").textContent.replace(/\s+/g, " ").trim(), "Hue to Not added yet", "Boarding pass updates live as the route is typed");
     assert.equal(field("departureLocation").placeholder, "e.g. Hồ Chí Minh");
     assert.equal(doc.querySelector('label[for="departureLocation"]').textContent, "Departing from");
     assert.equal(field("destination").placeholder, "e.g. Huế");
@@ -143,8 +144,8 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await enter("departureLocation");
     assertStep(1, "Blank destination is allowed");
     assert.equal(field("destination").value, "");
-    const placesAnswer = doc.querySelector(".request-thread-a");
-    assert.equal(placesAnswer.textContent.replace(/\s+/g, " ").trim(), "Hue to Not chosen. We'll suggest destinations based on your trip.");
+    const placesAnswer = doc.querySelector(".boarding-pass-route-value");
+    assert.equal(placesAnswer.textContent.replace(/\s+/g, " ").trim(), "Hue to Not added yet");
     assert.ok(placesAnswer.querySelector("svg[aria-hidden='true']"), "The places history uses a plane instead of an arrow");
     assert.equal(placesAnswer.textContent.includes("→"), false);
 
@@ -300,10 +301,12 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.ok(doc.body.textContent.includes("Choose one"));
     assert.equal(doc.querySelector(".preference-tag-groups"), null, "Quick preferences tags removed from Step 3");
     assert.equal(doc.querySelector(".wizard-skip-btn"), null, "Skip optional button removed from Step 3");
-    // Summary panel shows all 4 questions with answered steps editable and current step active.
+    // Boarding pass shows all 4 answers with answered steps editable and current step active.
     assert.equal(doc.querySelectorAll("#request-thread-list .request-thread-pair").length, 4);
-    assert.equal(doc.querySelector(".wizard-thread-bubble.is-active")?.textContent, "What kind of trip should we prioritize?");
-    assert.equal(doc.querySelector(".wizard-summary-note")?.textContent, "Your answers appear here so you can review and edit them.");
+    assert.equal(doc.querySelector(".boarding-pass-title")?.textContent, "Boarding pass");
+    assert.equal(doc.querySelector(".boarding-pass-status")?.textContent, "DRAFT");
+    assert.equal(doc.querySelector(".boarding-pass-answer.is-current .boarding-pass-answer-label")?.textContent, "TRAVEL STYLE");
+    assert.equal(doc.querySelector(".wizard-summary-note")?.textContent, "Review your answers before continuing.");
     const threadItems = [...doc.querySelectorAll(".request-thread-item")];
     assert.equal(threadItems.length, 3);
     const placesItem = threadItems.find(node => node.textContent.includes("Where are you traveling"));
@@ -618,6 +621,17 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(relaxedPayload.preferences.destination, "Đà Nẵng");
     assert.match(relaxedPayload.additionalRequirements, /^Trip pace: Relaxed/);
     assert.equal(Object.hasOwn(relaxedPayload, "tripPace"), false);
+
+    // New trip on the current page resets the mounted form instead of leaving stale answers behind.
+    const oldForm = doc.querySelector("form");
+    await actOn(() => dom.window.dispatchEvent(new dom.window.CustomEvent("tpva-trip-reset")));
+    assert.equal(oldForm.isConnected, false);
+    assert.equal(sessionStorage.getItem("tpva-wizard-draft"), null);
+    assertStep(0);
+    assert.equal(active(), "departureLocation");
+    assert.equal(field("departureLocation").value, "");
+    assert.equal(field("destination").value, "");
+    assert.equal(doc.querySelector(".boarding-pass-route-value").textContent.replace(/\s+/g, " ").trim(), "Not added yet to Not added yet");
     assert.deepEqual(runtimeErrors, [], "Uncaught DOM runtime errors must fail this test");
   } finally {
     if (root) await act(async () => root.unmount());
