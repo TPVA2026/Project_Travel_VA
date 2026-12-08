@@ -1,6 +1,76 @@
 [
   {
     "id": "REST_H_01",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "guide": {
+          "url": "https://blog.govietnam.app/quan-local-noi-tieng-o-hue/",
+          "kind": "guide",
+          "publishedOn": null,
+          "note": "Bài đăng tháng 11/2026."
+        },
+        "sign": {
+          "url": "https://didau.com/thom-ngon-chuan-vi-xua-cua-xu-hue-voi-cac-loai-banh-truyen-thong-cua-o-le",
+          "kind": "signPhoto",
+          "publishedOn": null
+        }
+      },
+      "items": [
+        {
+          "name": "Bánh bèo",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "sign"
+        },
+        {
+          "name": "Bánh nậm",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "sign"
+        },
+        {
+          "name": "Bánh lọc",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "sign"
+        },
+        {
+          "name": "Ram ít",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "sign"
+        }
+      ],
+      "priceReferences": [
+        {
+          "min": 25000,
+          "max": 45000,
+          "unit": "phần",
+          "status": "ESTIMATED",
+          "sourceId": "guide",
+          "note": "Khoảng giá chung cho một phần bánh. Chưa có giá riêng theo món."
+        }
+      ]
+    },
+    "priceRangeVnd": {
+      "min": 25000,
+      "max": 45000,
+      "scope": "perServing",
+      "source": "https://blog.govietnam.app/quan-local-noi-tieng-o-hue/",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-07",
+      "note": "Khoảng giá tham khảo cho một phần bánh. Giá từng món và chi phí mỗi người chưa xác nhận."
+    },
+    "latitude": 16.4608181,
+    "longitude": 107.5594911,
+    "coordinateSource": "https://www.openstreetmap.org/node/4485096894",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "O Le Hue Rice Cakes",
@@ -326,6 +396,51 @@
   },
   {
     "id": "REST_H_02",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "reviews": {
+          "url": "https://sgotrip.com/en/post/local-food/bun-thit-nuong-banh-uot-hue-117",
+          "kind": "guideCitingReviews",
+          "publishedOn": "2026-11-04",
+          "note": "Giá do thực khách ghi nhận ở số 50 Kim Long."
+        },
+        "otherAddress": {
+          "url": "https://vnguide.vn/uploads/vnguide-content/space/huyen-anh/inline-03-dish-detail.jpg",
+          "kind": "menuPhoto",
+          "publishedOn": null,
+          "note": "Bảng giá ghi số 52 Kim Long. Chưa xác minh bảng giá này áp dụng cho số 50."
+        }
+      },
+      "items": [
+        {
+          "name": "Bánh ướt thịt nướng",
+          "unit": "phần",
+          "priceVnd": 30000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "reviews"
+        },
+        {
+          "name": "Bún thịt nướng",
+          "unit": "tô",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "reviews"
+        },
+        {
+          "name": "Nem lụi",
+          "unit": "cây",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "reviews"
+        }
+      ]
+    },
+    "latitude": 16.458896,
+    "longitude": 107.562959,
+    "coordinateSource": "https://places.vn/khu-vuc/hue?dich-vu=an-uong&view=map",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Huyen Anh Steamed Rice Rolls and Grilled Pork Noodles",
@@ -624,6 +739,7 @@
       "scope": "perPerson",
       "source": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
       "status": "ESTIMATED",
+      "checkedOn": "2026-12-07",
       "note": "One published serving per person; demo assumption, not a measured average."
     },
     "interestTags": [
@@ -688,6 +804,52 @@
   },
   {
     "id": "REST_H_03",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "report": {
+          "url": "https://thanhnien.vn/bun-giam-nuoc-hue-mon-la-hut-du-khach-185260804112210626.htm",
+          "kind": "press",
+          "publishedOn": "2026-08-04"
+        },
+        "guide": {
+          "url": "https://tripmap.vn/news-bun_giam_nuoc_hue_chi_ban_mua_he_35_000_dong_quan_me_lanh-3a6c2d3f.html",
+          "kind": "guide",
+          "publishedOn": "2026-11-30"
+        }
+      },
+      "items": [
+        {
+          "name": "Bún giấm nuốc",
+          "unit": "tô",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "report"
+        }
+      ],
+      "priceReferences": [
+        {
+          "min": 40000,
+          "max": 40000,
+          "unit": "tô",
+          "status": "ESTIMATED",
+          "sourceId": "report"
+        },
+        {
+          "min": 35000,
+          "max": 35000,
+          "unit": "tô",
+          "status": "ESTIMATED",
+          "sourceId": "guide"
+        }
+      ],
+      "note": "Hai nguồn công bố giá khác nhau. Chưa xác nhận giá hiện tại và khả năng bán món theo mùa."
+    },
+    "latitude": 16.4746008,
+    "longitude": 107.5893176,
+    "coordinateSource": "https://www.vietnamgo.net/places/bun-giam-nuoc-gia-hoi-hue",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Gia Hoi Bun Giam Nuoc",
@@ -973,32 +1135,41 @@
         }
       }
     ],
-    "priceScopeNotes": "One bowl of bun giam nuoc, a summer dish according to Kham Pha Hue.",
+    "priceScopeNotes": "Giả định một tô mỗi người. Các bài viết ghi 35.000 hoặc 40.000 đồng/tô vào các thời điểm khác nhau. Món bán theo mùa.",
     "preferredSourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Bun-Giam-Nuoc-chan-cau-Gia-Hoi.html/pid/3957/cid/383",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
-    "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
-    "priceDisplay": "30,000 VND",
-    "unitPriceVnd": 30000,
-    "priceType": "exact",
+    "sourceAlignmentNote": "Dữ liệu ưu tiên link trong link.txt; unverifiedFields là các trường chưa được link này xác nhận. Nguồn khác vẫn được giữ nguyên để đối chiếu.",
+    "priceDisplay": "35.000 - 40.000 VND/tô",
+    "unitPriceRangeVnd": {
+      "min": 35000,
+      "max": 40000
+    },
+    "priceType": "range",
     "diningEstimateEvidence": {
       "min": 35000,
-      "max": 35000,
-      "sourceUrl": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
-      "basis": "One published bowl per person. Seasonal dish; availability on the travel date is unknown."
+      "max": 40000,
+      "sourceUrl": "https://thanhnien.vn/bun-giam-nuoc-hue-mon-la-hut-du-khach-185260804112210626.htm",
+      "checkedOn": "2026-12-07",
+      "basis": "Giả định một tô mỗi người. Các bài viết ghi 35.000 hoặc 40.000 đồng/tô vào các thời điểm khác nhau. Món bán theo mùa."
     },
-    "avgPricePerPersonVnd": 35000.0,
+    "avgPricePerPersonVnd": 37500,
     "priceStatus": "ESTIMATED",
     "priceRangeVnd": {
       "min": 35000,
-      "max": 35000,
+      "max": 40000,
       "scope": "perPerson",
-      "source": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
+      "source": "https://thanhnien.vn/bun-giam-nuoc-hue-mon-la-hut-du-khach-185260804112210626.htm",
       "status": "ESTIMATED",
-      "note": "One published bowl per person. Seasonal dish; availability on the travel date is unknown."
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://tripmap.vn/news-bun_giam_nuoc_hue_chi_ban_mua_he_35_000_dong_quan_me_lanh-3a6c2d3f.html",
+        "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html"
+      ],
+      "note": "Giả định một tô mỗi người. Các bài viết ghi 35.000 hoặc 40.000 đồng/tô vào các thời điểm khác nhau. Món bán theo mùa."
     },
     "source": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Bun-Giam-Nuoc-chan-cau-Gia-Hoi.html/pid/3957/cid/383",
     "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
@@ -1051,6 +1222,84 @@
   },
   {
     "id": "REST_H_04",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "venue": {
+          "url": "https://comhenhoadong.com/",
+          "kind": "venueMenu",
+          "publishedOn": null
+        },
+        "reviews": {
+          "url": "https://sgotrip.com/en/post/local-food/com-hen-hoa-dong-hue-105",
+          "kind": "guideCitingReviews",
+          "publishedOn": "2026-11-04"
+        }
+      },
+      "items": [
+        {
+          "name": "Cơm hến",
+          "unit": "phần",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "venue"
+        },
+        {
+          "name": "Bún hến",
+          "unit": "phần",
+          "priceVnd": 15000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "reviews"
+        },
+        {
+          "name": "Mì hến",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "venue"
+        },
+        {
+          "name": "Cháo hến",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "venue"
+        },
+        {
+          "name": "Hến xào",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "venue"
+        },
+        {
+          "name": "Bánh bèo",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "venue"
+        },
+        {
+          "name": "Bánh lọc",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "venue"
+        },
+        {
+          "name": "Chè bắp",
+          "unit": null,
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "venue"
+        }
+      ]
+    },
+    "latitude": 16.479269,
+    "longitude": 107.593616,
+    "coordinateSource": "https://comhenhoadong.com/",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Hoa Dong Clam Restaurant",
@@ -1359,6 +1608,7 @@
       "scope": "perPerson",
       "source": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
       "status": "ESTIMATED",
+      "checkedOn": "2026-12-07",
       "note": "One bowl per person; article labels 64 Ung Binh, seed labels 64 kiet 7 Ung Binh. Demo name match, address should be reviewed."
     },
     "source": "https://mia.vn/cam-nang-du-lich/dung-chan-tai-com-hen-hoa-dong-quan-ngon-khong-the-bo-qua-khi-den-hue-2377",
@@ -1412,6 +1662,76 @@
   },
   {
     "id": "REST_H_05",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "guide": {
+          "url": "https://vietnammm.com/bun-bo-me-keo-hue/",
+          "kind": "guideCitingReviews",
+          "publishedOn": "2026-10-08"
+        }
+      },
+      "items": [
+        {
+          "name": "Bún bò tô thường",
+          "unit": "tô",
+          "priceVnd": null,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "guide",
+          "priceRangeVnd": {
+            "min": 25000,
+            "max": 35000
+          }
+        },
+        {
+          "name": "Bún bò thập cẩm",
+          "unit": "tô",
+          "priceVnd": null,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "guide",
+          "priceRangeVnd": {
+            "min": 40000,
+            "max": 60000
+          }
+        },
+        {
+          "name": "Chả cua thêm",
+          "unit": "phần",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "guide"
+        },
+        {
+          "name": "Giò heo thêm",
+          "unit": "phần",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "guide"
+        },
+        {
+          "name": "Nước đậu ván",
+          "unit": "ly",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "guide"
+        }
+      ],
+      "priceReferences": [
+        {
+          "min": 25000,
+          "max": 60000,
+          "unit": "tô",
+          "status": "ESTIMATED",
+          "sourceId": "guide",
+          "note": "Tùy phần ăn và món thêm."
+        }
+      ]
+    },
+    "latitude": 16.4750485,
+    "longitude": 107.5886999,
+    "coordinateSource": "https://www.vietnamgo.net/places/bun-bo-me-keo-hue",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Me Keo Hue Beef Noodle Soup",
@@ -1691,7 +2011,7 @@
         }
       }
     ],
-    "priceScopeNotes": "Reference noodle prices from MIA.vn for 20 Bach Dang Street.",
+    "priceScopeNotes": "Giả định một tô mỗi người, gồm các lựa chọn tô thường và thập cẩm tại 20 Bạch Đằng. Món thêm tính riêng.",
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
     "unverifiedFields": [
       "priceScope",
@@ -1699,18 +2019,22 @@
       "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
-    "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
-    "priceDisplay": "20,000 - 30,000 VND",
+    "sourceAlignmentNote": "Dữ liệu ưu tiên link trong link.txt; unverifiedFields là các trường chưa được link này xác nhận. Nguồn khác vẫn được giữ nguyên để đối chiếu.",
+    "priceDisplay": "25.000 - 60.000 VND/tô",
     "unitPriceRangeVnd": {
-      "min": 20000,
-      "max": 30000
+      "min": 25000,
+      "max": 60000
     },
     "priceType": "range",
     "diningEstimateEvidence": {
-      "status": "UNVERIFIED",
-      "sourceUrl": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
-      "note": "Newspaper says 94 Bach Dang while selected seed is 20 Bach Dang; other sources give different prices. Do not transfer price across an unresolved address mismatch."
+      "min": 25000,
+      "max": 60000,
+      "sourceUrl": "https://vietnammm.com/bun-bo-me-keo-hue/",
+      "checkedOn": "2026-12-07",
+      "basis": "Giả định một tô mỗi người, gồm các lựa chọn tô thường và thập cẩm tại 20 Bạch Đằng. Món thêm tính riêng."
     },
+    "avgPricePerPersonVnd": 42500,
+    "priceStatus": "ESTIMATED",
     "source": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
     "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
     "interestTags": [
@@ -1722,12 +2046,13 @@
       "sourceUrl": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322"
     },
     "priceRangeVnd": {
-      "min": 20000,
-      "max": 30000,
-      "scope": "perServing",
-      "source": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
+      "min": 25000,
+      "max": 60000,
+      "scope": "perPerson",
+      "source": "https://vietnammm.com/bun-bo-me-keo-hue/",
       "status": "ESTIMATED",
-      "note": "Preserved M2 published range; not a confirmed order or per-person meal total."
+      "checkedOn": "2026-12-07",
+      "note": "Giả định một tô mỗi người, gồm các lựa chọn tô thường và thập cẩm tại 20 Bạch Đằng. Món thêm tính riêng."
     },
     "description": "The noodle bowls in the photos have orange-red broth, meat and herbs, with vegetables and small bowls of seasoning or dipping sauce on the side.",
     "descriptionProvenance": {
@@ -1770,6 +2095,159 @@
   },
   {
     "id": "REST_H_06",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "photos": {
+          "url": "https://restaurantguru.com/Chan-tp-Hue/menu",
+          "kind": "dinerMenuPhotos",
+          "publishedOn": null,
+          "note": "Ảnh thực khách đăng năm 2026 cho nhà hàng Cơm niêu Chạn. Trang nguồn tách riêng cơ sở 2."
+        }
+      },
+      "items": [
+        {
+          "name": "Mâm cuốn Giao Thời",
+          "unit": "đĩa nhỏ",
+          "priceVnd": 120000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Mâm cuốn Giao Thời",
+          "unit": "đĩa lớn",
+          "priceVnd": 220000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Cá lóc chiên mắm xoài",
+          "unit": "món",
+          "priceVnd": 130000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Cá diêu hồng chiên mắm xoài",
+          "unit": "món",
+          "priceVnd": 130000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Cá dìa chiên mắm xoài",
+          "unit": "món",
+          "priceVnd": 150000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Cá dìa kho tiêu",
+          "unit": "món",
+          "priceVnd": 150000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Cá dìa sốt cà chua",
+          "unit": "món",
+          "priceVnd": 150000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Cá dìa rim mắm tỏi",
+          "unit": "món",
+          "priceVnd": 150000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Cá dìa hấp mồng tơi",
+          "unit": "món",
+          "priceVnd": 150000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Cá nâu hấp mồng tơi",
+          "unit": "con",
+          "priceVnd": 180000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Cá nâu kho tiêu",
+          "unit": "con",
+          "priceVnd": 180000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Bò xào lá lốt",
+          "unit": "món",
+          "priceVnd": 130000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Bò xào sả ớt",
+          "unit": "món",
+          "priceVnd": 130000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Bò xào hành cần",
+          "unit": "món",
+          "priceVnd": 130000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Bò xào cải chua",
+          "unit": "món",
+          "priceVnd": 130000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Bò bóp thấu",
+          "unit": "món",
+          "priceVnd": 150000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Chả trứng",
+          "unit": "món",
+          "priceVnd": 60000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Chả trứng thịt bằm",
+          "unit": "món",
+          "priceVnd": 85000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        },
+        {
+          "name": "Trứng hấp mắm thính ăn kèm dưa vả",
+          "unit": "món",
+          "priceVnd": 95000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "photos"
+        }
+      ],
+      "note": "Các món đọc được từ ảnh. Giá theo món, đĩa hoặc con, có thể dùng chung."
+    },
+    "latitude": 16.468294,
+    "longitude": 107.596967,
+    "coordinateSource": "https://wanderlog.com/place/details/2317194/c%C6%A1m-ni%C3%AAu-ch%E1%BA%A1n",
+    "coordinateCheckedOn": "2026-12-07",
+    "coordinateNote": "Branch at 1 Nguyễn Thái Học.",
     "destinationId": "H",
     "city": "Hue",
     "name": "Chan Clay Pot Rice",
@@ -2080,6 +2558,7 @@
       "scope": "perPerson",
       "source": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
       "status": "ESTIMATED",
+      "checkedOn": "2026-12-07",
       "note": "Published per-person meal with 4–5 dishes. A different Traveloka meal estimate is 100000–200000/person; menu and portion mix differ."
     },
     "source": "https://mia.vn/cam-nang-du-lich/ghe-ngay-quan-com-chan-de-thuong-thuc-com-nieu-mang-huong-vi-ky-uc-2391",
@@ -2133,6 +2612,214 @@
   },
   {
     "id": "REST_H_07",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "board": {
+          "url": "https://api.sovaba.travel/uploads/menu_quan_banh_mi_truong_tien_o_tho_5600e030f2.jpg",
+          "kind": "menuPhoto",
+          "publishedOn": null,
+          "note": "Bảng giá tại 14 Trần Cao Vân, trong bài Sovaba cập nhật 30/09/2025. Ngày chụp chưa rõ."
+        },
+        "review": {
+          "url": "https://foodreview.vn/restaurant/banh-mi-truong-tien-o-tho-quan-erxbhmmnp8om",
+          "kind": "dinerReview",
+          "publishedOn": "2026-11-07"
+        }
+      },
+      "items": [
+        {
+          "name": "Bánh mì thịt nướng",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì thịt xíu",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì patê chả lụa",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì patê thịt nguội",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì patê chà bông",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì trứng",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì bánh lọc",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì xúc xích",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì sữa",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì phô mai sữa",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì patê chả da",
+          "unit": "ổ",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì patê trứng",
+          "unit": "ổ",
+          "priceVnd": 12000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì patê thịt",
+          "unit": "ổ",
+          "priceVnd": 12000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì tré",
+          "unit": "ổ",
+          "priceVnd": 12000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì xíu mại",
+          "unit": "ổ",
+          "priceVnd": 15000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì lạp xưởng",
+          "unit": "ổ",
+          "priceVnd": 15000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì nem",
+          "unit": "ổ",
+          "priceVnd": 15000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì tré patê",
+          "unit": "ổ",
+          "priceVnd": 15000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì heo quay",
+          "unit": "ổ",
+          "priceVnd": 15000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì nem chả",
+          "unit": "ổ",
+          "priceVnd": 15000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì chả nướng ống tre",
+          "unit": "ổ",
+          "priceVnd": 15000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì thập cẩm",
+          "unit": "ổ",
+          "priceVnd": 15000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì đặc biệt",
+          "unit": "ổ",
+          "priceVnd": 20000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Bánh mì đặc biệt thêm lạp xưởng",
+          "unit": "ổ",
+          "priceVnd": 25000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        },
+        {
+          "name": "Topping thêm",
+          "unit": "món thêm",
+          "priceVnd": 5000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "board"
+        }
+      ],
+      "priceReferences": [
+        {
+          "min": 12000,
+          "max": 12000,
+          "unit": "ổ",
+          "status": "ESTIMATED",
+          "sourceId": "review",
+          "note": "Đánh giá không ghi rõ loại nhân."
+        }
+      ]
+    },
+    "latitude": 16.4655271,
+    "longitude": 107.5918401,
+    "coordinateSource": "https://www.openstreetmap.org/node/11747862869",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "O Tho Banh Mi",
@@ -2436,18 +3123,20 @@
     "diningEstimateEvidence": {
       "min": 10000,
       "max": 25000,
-      "sourceUrl": "https://mia.vn/cam-nang-du-lich/top-quan-banh-mi-hue-ngon-21438",
-      "basis": "Preserved M2 published per-item range; assumes one sandwich per person. Newspaper reports a from-price of 15000; not a fixed full-meal price."
+      "sourceUrl": "https://api.sovaba.travel/uploads/menu_quan_banh_mi_truong_tien_o_tho_5600e030f2.jpg",
+      "checkedOn": "2026-12-07",
+      "basis": "Giả định một ổ bánh mì mỗi người, theo bảng giá tại 14 Trần Cao Vân. Topping gọi thêm tính riêng."
     },
-    "avgPricePerPersonVnd": 17500.0,
+    "avgPricePerPersonVnd": 17500,
     "priceStatus": "ESTIMATED",
     "priceRangeVnd": {
       "min": 10000,
       "max": 25000,
       "scope": "perPerson",
-      "source": "https://mia.vn/cam-nang-du-lich/top-quan-banh-mi-hue-ngon-21438",
+      "source": "https://api.sovaba.travel/uploads/menu_quan_banh_mi_truong_tien_o_tho_5600e030f2.jpg",
       "status": "ESTIMATED",
-      "note": "Preserved M2 published per-item range; assumes one sandwich per person. Newspaper reports a from-price of 15000; not a fixed full-meal price."
+      "checkedOn": "2026-12-07",
+      "note": "Giả định một ổ bánh mì mỗi người, theo bảng giá tại 14 Trần Cao Vân. Topping gọi thêm tính riêng."
     },
     "source": "https://mia.vn/cam-nang-du-lich/top-quan-banh-mi-hue-ngon-21438",
     "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
@@ -2500,6 +3189,64 @@
   },
   {
     "id": "REST_H_08",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "review": {
+          "url": "https://foodreview.vn/restaurant/chao-vit-thuan-quan-erktesg5jcsi",
+          "kind": "dinerReview",
+          "publishedOn": "2025-07-20",
+          "note": "Giá được thực khách ghi lại ở 94 Bùi Thị Xuân."
+        },
+        "listing": {
+          "url": "https://www.foody.vn/hue/chao-vit-thuan-bui-thi-xuan",
+          "kind": "listing",
+          "publishedOn": null
+        }
+      },
+      "items": [
+        {
+          "name": "Nửa con vịt",
+          "unit": "nửa con",
+          "priceVnd": 130000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "review"
+        },
+        {
+          "name": "Xôi dăm bông",
+          "unit": "đĩa",
+          "priceVnd": 10000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "review"
+        },
+        {
+          "name": "Cháo vịt",
+          "unit": "tô",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "listing"
+        },
+        {
+          "name": "Vịt luộc",
+          "unit": "phần",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "listing"
+        },
+        {
+          "name": "Vịt quay",
+          "unit": "phần",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "listing"
+        }
+      ]
+    },
+    "latitude": 16.4559504,
+    "longitude": 107.5715741,
+    "coordinateSource": "https://foodreview.vn/restaurant/chao-vit-thuan-quan-erktesg5jcsi",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Thuan Duck Porridge",
@@ -2828,6 +3575,7 @@
       "scope": "perPerson",
       "source": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
       "status": "ESTIMATED",
+      "checkedOn": "2026-12-07",
       "note": "Published per-person dining range for 94 Bui Thi Xuan; midpoint is a demo budget estimate."
     },
     "source": "https://thanhphohue.net/dia-diem-hue/chao-vit-thuan",
@@ -2870,6 +3618,95 @@
   },
   {
     "id": "REST_H_09",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "reviews": {
+          "url": "https://foodreview.vn/restaurant/che-cam-quan-r8ehzyigqwca",
+          "kind": "dinerReviews",
+          "publishedOn": null,
+          "note": "Đánh giá từ 31/07/2026 đến 14/08/2026 ghi 20.000 đồng một ly."
+        },
+        "guide": {
+          "url": "https://tripmap.vn/news-che_hue_36_mon_che_tu_cung_dinh_den_hem_nho-287ac4f2.html",
+          "kind": "guide",
+          "publishedOn": "2026-11-15"
+        }
+      },
+      "items": [
+        {
+          "name": "Chè trôi nước",
+          "unit": "ly",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "reviews"
+        },
+        {
+          "name": "Chè khoai tía",
+          "unit": "ly",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "reviews"
+        },
+        {
+          "name": "Chè bột lọc heo quay",
+          "unit": "ly",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "reviews"
+        },
+        {
+          "name": "Chè thập cẩm",
+          "unit": "ly",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "reviews"
+        },
+        {
+          "name": "Chè chuối",
+          "unit": "ly",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "guide"
+        },
+        {
+          "name": "Chè đậu ván",
+          "unit": "ly",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "guide"
+        },
+        {
+          "name": "Chè kê",
+          "unit": "ly",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "guide"
+        }
+      ],
+      "priceReferences": [
+        {
+          "min": 20000,
+          "max": 20000,
+          "unit": "ly",
+          "status": "ESTIMATED",
+          "sourceId": "reviews"
+        },
+        {
+          "min": 10000,
+          "max": 15000,
+          "unit": "ly",
+          "status": "ESTIMATED",
+          "sourceId": "guide"
+        }
+      ],
+      "note": "Các nguồn ghi giá ly khác nhau. Chưa xác nhận giá hiện tại cho từng loại chè."
+    },
+    "latitude": 16.474703,
+    "longitude": 107.595438,
+    "coordinateSource": "https://wanderlog.com/place/details/1279647/ch%C3%A8-c%E1%BA%A7m",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Cam Sweet Soup",
@@ -3195,6 +4032,7 @@
       "scope": "perPerson",
       "source": "https://lofita.vn/vi/quan-che-cung-dinh-hue.html",
       "status": "ESTIMATED",
+      "checkedOn": "2026-12-07",
       "note": "Published range for Che Cam at 10 Nguyen Sinh Cung; assumes one cup per person, a snack rather than a complete meal."
     },
     "source": "https://www.ivivu.com/blog/2026/06/ban-do-che-hue-10-quan-che-hue-ngon-noi-tieng-nen-thu-mot-lan/",
@@ -3237,6 +4075,66 @@
   },
   {
     "id": "REST_H_10",
+    "menu": {
+      "checkedOn": "2026-12-07",
+      "currency": "VND",
+      "sources": {
+        "guide": {
+          "url": "https://wagyuikka.vn/thuy-banh-canh-nam-pho/",
+          "kind": "guide",
+          "publishedOn": null,
+          "note": "Bài đăng năm 2026 ghi giá tại 16 Phạm Hồng Thái."
+        },
+        "localGuide": {
+          "url": "https://chamhue.com/favorites/banh-canh-nam-pho-thuy",
+          "kind": "guide",
+          "publishedOn": null
+        },
+        "review": {
+          "url": "https://foodreview.vn/restaurant/thuy-banh-canh-nam-pho-quan-rezpkieqqjsm",
+          "kind": "dinerReview",
+          "publishedOn": "2026-07-07"
+        }
+      },
+      "items": [
+        {
+          "name": "Bánh canh Nam Phổ",
+          "unit": "tô",
+          "priceVnd": null,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "guide",
+          "priceRangeVnd": {
+            "min": 15000,
+            "max": 20000
+          }
+        },
+        {
+          "name": "Bánh nậm",
+          "unit": "phần",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "localGuide"
+        },
+        {
+          "name": "Bánh lọc",
+          "unit": "phần",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "localGuide"
+        },
+        {
+          "name": "Bún bò",
+          "unit": "tô",
+          "priceVnd": 35000,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "review"
+        }
+      ]
+    },
+    "latitude": 16.465109,
+    "longitude": 107.589262,
+    "coordinateSource": "https://wanderlog.com/vi/place/details/3831561/th%C3%BAy-b%C3%A1nh-canh-nam-ph%E1%BB%95",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Thuy Nam Pho Thick Noodle Soup",
@@ -3501,7 +4399,7 @@
         "notes": "The user supplied this link, but it could not be loaded or used to verify any field."
       }
     ],
-    "priceScopeNotes": "One serving. The range comes from a 2022 article. Confirm the current menu before estimating costs.",
+    "priceScopeNotes": "Giả định một tô bánh canh Nam Phổ mỗi người ở 16 Phạm Hồng Thái. Bánh gọi kèm tính riêng.",
     "dataReviewNotes": [
       "The link in link.txt still could not be loaded. Existing values and sources are retained, pending further verification."
     ],
@@ -3515,28 +4413,33 @@
       "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "pending_access",
-    "sourceAlignmentNote": "The designated link could not be read. Earlier values have not been checked against link.txt.",
-    "priceDisplay": "5,000 - 15,000 VND",
+    "sourceAlignmentNote": "Chưa đọc được link chỉ định; các giá trị giữ từ nguồn cũ chưa được đối chiếu với link.txt.",
+    "priceDisplay": "15.000 - 20.000 VND/tô",
     "unitPriceRangeVnd": {
-      "min": 5000,
-      "max": 15000
+      "min": 15000,
+      "max": 20000
     },
     "priceType": "range",
     "diningEstimateEvidence": {
-      "min": 20000,
+      "min": 15000,
       "max": 20000,
-      "sourceUrl": "https://bathaofood.com/review-thuy-banh-canh-nam-pho-hue/",
-      "basis": "Published bowl price at 16 Pham Hong Thai; assumes one bowl per person."
+      "sourceUrl": "https://chamhue.com/favorites/banh-canh-nam-pho-thuy",
+      "checkedOn": "2026-12-07",
+      "basis": "Giả định một tô bánh canh Nam Phổ mỗi người ở 16 Phạm Hồng Thái. Bánh gọi kèm tính riêng."
     },
-    "avgPricePerPersonVnd": 20000.0,
+    "avgPricePerPersonVnd": 17500,
     "priceStatus": "ESTIMATED",
     "priceRangeVnd": {
-      "min": 20000,
+      "min": 15000,
       "max": 20000,
       "scope": "perPerson",
-      "source": "https://bathaofood.com/review-thuy-banh-canh-nam-pho-hue/",
+      "source": "https://chamhue.com/favorites/banh-canh-nam-pho-thuy",
       "status": "ESTIMATED",
-      "note": "Published bowl price at 16 Pham Hong Thai; assumes one bowl per person."
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://wagyuikka.vn/thuy-banh-canh-nam-pho/"
+      ],
+      "note": "Giả định một tô bánh canh Nam Phổ mỗi người ở 16 Phạm Hồng Thái. Bánh gọi kèm tính riêng."
     },
     "source": "https://nangtrip.com/activities/thuy-banh-canh-nam-pho",
     "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
