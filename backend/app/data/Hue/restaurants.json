@@ -1140,15 +1140,15 @@
         }
       }
     ],
-    "priceScopeNotes": "Giả định một tô mỗi người. Các bài viết ghi 35.000 hoặc 40.000 đồng/tô vào các thời điểm khác nhau. Món bán theo mùa.",
+    "priceScopeNotes": "Assumes one bowl per person. Articles list 35,000 or 40,000 VND per bowl at different times. The dish is seasonal.",
     "preferredSourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Bun-Giam-Nuoc-chan-cau-Gia-Hoi.html/pid/3957/cid/383",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
-    "sourceAlignmentNote": "Dữ liệu ưu tiên link trong link.txt; unverifiedFields là các trường chưa được link này xác nhận. Nguồn khác vẫn được giữ nguyên để đối chiếu.",
-    "priceDisplay": "35.000 - 40.000 VND/tô",
+    "sourceAlignmentNote": "Data follows the link in link.txt first; unverifiedFields lists the fields that link did not confirm. Other sources are kept for comparison.",
+    "priceDisplay": "35,000 - 40,000 VND per bowl",
     "unitPriceRangeVnd": {
       "min": 35000,
       "max": 40000
@@ -2016,7 +2016,7 @@
         }
       }
     ],
-    "priceScopeNotes": "Giả định một tô mỗi người, gồm các lựa chọn tô thường và thập cẩm tại 20 Bạch Đằng. Món thêm tính riêng.",
+    "priceScopeNotes": "Assumes one bowl per person. Covers the regular and mixed bowls at 20 Bach Dang. Extra dishes are charged separately.",
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
     "unverifiedFields": [
       "priceScope",
@@ -2024,8 +2024,8 @@
       "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
-    "sourceAlignmentNote": "Dữ liệu ưu tiên link trong link.txt; unverifiedFields là các trường chưa được link này xác nhận. Nguồn khác vẫn được giữ nguyên để đối chiếu.",
-    "priceDisplay": "25.000 - 60.000 VND/tô",
+    "sourceAlignmentNote": "Data follows the link in link.txt first; unverifiedFields lists the fields that link did not confirm. Other sources are kept for comparison.",
+    "priceDisplay": "25,000 - 60,000 VND per bowl",
     "unitPriceRangeVnd": {
       "min": 25000,
       "max": 60000
@@ -2257,7 +2257,7 @@
     "longitude": 107.596967,
     "coordinateSource": "https://wanderlog.com/place/details/2317194/c%C6%A1m-ni%C3%AAu-ch%E1%BA%A1n",
     "coordinateCheckedOn": "2026-12-07",
-    "coordinateNote": "Branch at 1 Nguyễn Thái Học.",
+    "coordinateNote": "Branch at 1 Nguyen Thai Hoc.",
     "destinationId": "H",
     "city": "Hue",
     "name": "Chan Clay Pot Rice",
@@ -3550,7 +3550,7 @@
         "notes": "The page lists the name, address and price range. It does not give hours or the pricing unit."
       }
     ],
-    "priceScopeNotes": "Thanh Pho Hue NET lists VND 35,000–100,000 without a per-person, per-dish or group unit. A per-person price cannot be inferred.",
+    "priceScopeNotes": "Thanh Pho Hue NET lists VND 35,000-100,000 without a per-person, per-dish or group unit. A per-person price cannot be inferred.",
     "dataReviewNotes": [
       "The previous 11:00–20:00 hours are retained. The selected Thanh Pho Hue NET article does not publish hours.",
       "The range published on 29 September 2024 is for reference. The current price is unconfirmed."
@@ -4409,7 +4409,7 @@
         "notes": "The user supplied this link, but it could not be loaded or used to verify any field."
       }
     ],
-    "priceScopeNotes": "Giả định một tô bánh canh Nam Phổ mỗi người ở 16 Phạm Hồng Thái. Bánh gọi kèm tính riêng.",
+    "priceScopeNotes": "Assumes one bowl of Nam Pho banh canh per person at 16 Pham Hong Thai. Side cakes are charged separately.",
     "dataReviewNotes": [
       "The link in link.txt still could not be loaded. Existing values and sources are retained, pending further verification."
     ],
@@ -4423,8 +4423,8 @@
       "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "pending_access",
-    "sourceAlignmentNote": "Chưa đọc được link chỉ định; các giá trị giữ từ nguồn cũ chưa được đối chiếu với link.txt.",
-    "priceDisplay": "15.000 - 20.000 VND/tô",
+    "sourceAlignmentNote": "The given link could not be read; values kept from the earlier source have not been checked against link.txt.",
+    "priceDisplay": "15,000 - 20,000 VND per bowl",
     "unitPriceRangeVnd": {
       "min": 15000,
       "max": 20000
