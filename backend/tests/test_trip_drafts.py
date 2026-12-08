@@ -229,7 +229,21 @@ def _fake_stream(monkeypatch, request, fail_after=None):
         index = next(calls)
         if fail_after is not None and index > fail_after:
             raise AIError("API_ERROR", "FreeModel returned HTTP 400")
-        return {"planId": f"p{index}", "days": [{"dayNumber": 1}]}
+        return {
+            "planId": f"p{index}",
+            "theme": f"Theme {index}",
+            "differenceSummary": f"Distinct option {index}.",
+            "days": [{
+                "dayNumber": 1,
+                "activities": [
+                    {
+                        "placeId": f"place-{index}-{n}",
+                        "type": "sightseeing",
+                    }
+                    for n in range(1, 5)
+                ],
+            }],
+        }
 
     monkeypatch.setattr(itineraries, "generate_candidate", generate)
     monkeypatch.setattr(itineraries, "evaluate_plan", lambda req, plan: {"status": "UNVERIFIED"})

@@ -57,6 +57,8 @@ def plan_for(index):
             for a, b in zip(ids, ids[1:])]
     return {
         "planId": f"plan-{index}", "title": f"Hue option {index}", "destinationId": "HUE",
+        "theme": f"Discovery theme {index}",
+        "differenceSummary": f"Explore the distinct attractions of option {index}.",
         "missingData": [], "assumptions": [],
         "days": [{"dayNumber": 1, "date": "2026-12-12", "travelLegs": legs, "activities": activities}],
     }

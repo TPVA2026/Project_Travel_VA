@@ -160,6 +160,22 @@
       ],
       "minLength": 1,
       "description": "One main hotel ID from the dataset for the entire trip, or null when no hotel is selected."
+    },
+    "theme": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "description": "Distinct itinerary theme."
+    },
+    "differenceSummary": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "description": "One or two sentences explaining the actual itinerary differences."
     }
   }
 }

@@ -449,8 +449,11 @@ def test_m3_additional_requirements_cannot_override_form():
 
     prompt = build_prompt(request, {})
 
-    assert '"travelMonth": "2026-12"' in prompt
-    assert '"budgetVnd": 8000000' in prompt
+    request_json = prompt.partition("TRAVEL_REQUEST:")[2].partition("DATASET:")[0].strip()
+    parsed_request = json.loads(request_json)
+
+    assert parsed_request["travelMonth"] == "2026-12"
+    assert parsed_request["budgetVnd"] == 8000000
     assert "Structured request fields always take priority" in SYSTEM_PROMPT
 
 
@@ -687,8 +690,12 @@ def test_prompt_omits_bulky_place_evidence():
         }],
     })
     dataset = prompt.partition("DATASET:\n")[2]
-    assert "ATTR_H_01" in dataset and "200000" in dataset
-    assert '"costStatus": "UNVERIFIED"' in dataset
+    parsed_dataset = json.loads(dataset)
+    attraction = parsed_dataset["attractions"][0]
+
+    assert attraction["id"] == "ATTR_H_01"
+    assert attraction["priceVnd"] == 200000
+    assert attraction["costStatus"] == "UNVERIFIED"
     assert "unverifiedFields" not in dataset
     assert "distancesToAttractions" not in dataset
     assert "mapDirectionsUrl" not in dataset

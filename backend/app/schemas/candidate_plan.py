@@ -91,14 +91,17 @@ class Day(_Strict):
 class CandidatePlan(_Strict):
     planId: Id
     title: StrictStr
+    theme: Id | None = None
+    differenceSummary: Id | None = None
     destinationId: Id
     hotelId: Id | None = None
 
     @model_serializer(mode="wrap")
     def serialize_plan(self, handler):
         data = handler(self)
-        if "hotelId" not in self.model_fields_set:
-            data.pop("hotelId", None)
+        for field in ("hotelId", "theme", "differenceSummary"):
+            if field not in self.model_fields_set:
+                data.pop(field, None)
         return data
 
     days: Annotated[list[Day], Field(min_length=1)]
