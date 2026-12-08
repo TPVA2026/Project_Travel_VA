@@ -53,7 +53,7 @@
     "id": "OTM_VN_68_W473771564",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Thung lũng Tình Yêu",
+    "name": "Valley of Love",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
     "latitude": 11.982736587524414,
@@ -114,9 +114,9 @@
       "longitude": 108.4482
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Tinh+Yeu+Da+Lat",
-    "address": "5-7 Mai Anh Đào, Phường 8, Đà Lạt",
+    "address": "5-7 Mai Anh Dao, Ward 8, Da Lat",
     "addressEn": "5-7 Mai Anh Dao, Ward 8, Da Lat",
-    "description": "Khu du lịch quanh hồ Đa Thiện với vườn hoa, tiểu cảnh và thuyền đạp vịt.",
+    "description": "A park around Da Thien Lake with flower gardens, photo spots and pedal boats.",
     "descriptionEn": "A park around Da Thien Lake with flower gardens, photo spots and pedal boats.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -160,13 +160,16 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/"
+    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
+    "descriptionVi": "Khu du lịch quanh hồ Đa Thiện với vườn hoa, tiểu cảnh và thuyền đạp vịt.",
+    "nameVi": "Thung lũng Tình Yêu",
+    "addressVi": "5-7 Mai Anh Đào, Phường 8, Đà Lạt"
   },
   {
     "id": "OTM_VN_68_Q10752061",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Vườn hoa thành phố Đà Lạt",
+    "name": "Da Lat Flower Park",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
     "latitude": 11.9502,
@@ -238,9 +241,9 @@
       "max": 100000,
       "scope": "perPerson"
     },
-    "address": "2 Phù Đổng Thiên Vương, Phường 8, Đà Lạt",
+    "address": "2 Phu Dong Thien Vuong, Ward 8, Da Lat",
     "addressEn": "2 Phu Dong Thien Vuong, Ward 8, Da Lat",
-    "description": "Vườn hoa ven hồ Xuân Hương với hàng trăm loài hoa, nhà kính lan và tiểu cảnh.",
+    "description": "A flower park by Xuan Huong Lake with hundreds of species, an orchid house and garden displays.",
     "descriptionEn": "A flower park by Xuan Huong Lake with hundreds of species, an orchid house and garden displays.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -299,7 +302,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/"
+    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
+    "descriptionVi": "Vườn hoa ven hồ Xuân Hương với hàng trăm loài hoa, nhà kính lan và tiểu cảnh.",
+    "nameVi": "Vườn hoa thành phố Đà Lạt",
+    "addressVi": "2 Phù Đổng Thiên Vương, Phường 8, Đà Lạt"
   },
   {
     "id": "OTM_VN_68_N4293297115",
@@ -356,7 +362,7 @@
     "id": "OTM_VN_68_W473551454",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Đồi Mộng Mơ",
+    "name": "Dream Hill (Doi Mong Mo)",
     "latitude": 11.979299545288086,
     "longitude": 108.44529724121094,
     "priceVnd": 250000,
@@ -411,9 +417,9 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/W473551454",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "address": "Đường Mai Anh Đào, Phường 8, Đà Lạt",
+    "address": "Mai Anh Dao Street, Ward 8, Da Lat",
     "addressEn": "Mai Anh Dao Street, Ward 8, Da Lat",
-    "description": "Đồi cảnh quan có vườn hoa, mô hình thu nhỏ và các góc chụp ảnh.",
+    "description": "A landscaped hill with gardens, miniature models and photo spots.",
     "descriptionEn": "A landscaped hill with gardens, miniature models and photo spots.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -467,12 +473,15 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
+    "descriptionVi": "Đồi cảnh quan có vườn hoa, mô hình thu nhỏ và các góc chụp ảnh.",
+    "nameVi": "Đồi Mộng Mơ",
+    "addressVi": "Đường Mai Anh Đào, Phường 8, Đà Lạt"
   },
   {
     "id": "ATTR_VN_68_FRESH_GARDEN_DA_LAT",
     "destinationId": "VN_68",
-    "name": "Fresh Garden Đà Lạt",
+    "name": "Fresh Garden Da Lat",
     "nameEn": "Fresh Garden Da Lat",
     "city": "Da Lat",
     "cityEn": "Da Lat",
@@ -521,9 +530,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Đường Vạn Thành, Phường 5, Đà Lạt",
+    "address": "Van Thanh Street, Ward 5, Da Lat",
     "addressEn": "Van Thanh Street, Ward 5, Da Lat",
-    "description": "Vườn hoa và nông trại kiểu châu Âu với nhà kính, tiểu cảnh và cối xay gió.",
+    "description": "A European-style flower farm with greenhouses, garden scenes and a windmill.",
     "descriptionEn": "A European-style flower farm with greenhouses, garden scenes and a windmill.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -546,12 +555,15 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
+    "descriptionVi": "Vườn hoa và nông trại kiểu châu Âu với nhà kính, tiểu cảnh và cối xay gió.",
+    "nameVi": "Fresh Garden Đà Lạt",
+    "addressVi": "Đường Vạn Thành, Phường 5, Đà Lạt"
   },
   {
     "id": "ATTR_VN_68_MONGO_LAND_DA_LAT",
     "destinationId": "VN_68",
-    "name": "Mongo Land Đà Lạt",
+    "name": "Mongo Land Da Lat",
     "nameEn": "Mongo Land Da Lat",
     "city": "Da Lat",
     "cityEn": "Da Lat",
@@ -605,9 +617,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Thôn Đa Lộc, Xã Xuân Thọ, Đà Lạt",
+    "address": "Da Loc, Xuan Tho Commune, Da Lat",
     "addressEn": "Da Loc, Xuan Tho Commune, Da Lat",
-    "description": "Khu vườn theo phong cách Mông Cổ với lều tròn, đồi cỏ và cối xay gió.",
+    "description": "A Mongolian-themed garden with yurts, grassy hills and windmills.",
     "descriptionEn": "A Mongolian-themed garden with yurts, grassy hills and windmills.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -630,12 +642,15 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
+    "descriptionVi": "Khu vườn theo phong cách Mông Cổ với lều tròn, đồi cỏ và cối xay gió.",
+    "nameVi": "Mongo Land Đà Lạt",
+    "addressVi": "Thôn Đa Lộc, Xã Xuân Thọ, Đà Lạt"
   },
   {
     "id": "ATTR_VN_68_PUPPY_FARM",
     "destinationId": "VN_68",
-    "name": "Puppy Farm (Nông trại Cún)",
+    "name": "Puppy Farm",
     "nameEn": "Puppy Farm",
     "city": "Da Lat",
     "cityEn": "Da Lat",
@@ -684,9 +699,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Đường Vạn Thành, Phường 5, Đà Lạt",
+    "address": "Van Thanh Street, Ward 5, Da Lat",
     "addressEn": "Van Thanh Street, Ward 5, Da Lat",
-    "description": "Nông trại có khu chơi với cún, vườn rau và hoa, phù hợp gia đình có trẻ nhỏ.",
+    "description": "A farm where visitors play with puppies among vegetable and flower gardens, popular with families.",
     "descriptionEn": "A farm where visitors play with puppies among vegetable and flower gardens, popular with families.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -709,6 +724,9 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
+    "descriptionVi": "Nông trại có khu chơi với cún, vườn rau và hoa, phù hợp gia đình có trẻ nhỏ.",
+    "nameVi": "Puppy Farm (Nông trại Cún)",
+    "addressVi": "Đường Vạn Thành, Phường 5, Đà Lạt"
   }
 ]

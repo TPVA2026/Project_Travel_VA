@@ -29,7 +29,7 @@
     "id": "OTM_VN_44_Q1960947",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Biển Nhật Lệ",
+    "name": "Nhat Le Beach",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh",
     "latitude": 17.4845,
@@ -97,9 +97,9 @@
       "child": null
     },
     "openingHoursSourceType": "user_provided_table",
-    "address": "Phường Hải Thành, Đồng Hới",
+    "address": "Hai Thanh Ward, Dong Hoi",
     "addressEn": "Hai Thanh Ward, Dong Hoi",
-    "description": "Bãi biển chính của Đồng Hới, cát trắng mịn và nhiều quán hải sản.",
+    "description": "Dong Hoi's main beach, with fine white sand and seafood restaurants.",
     "descriptionEn": "Dong Hoi's main beach, with fine white sand and seafood restaurants.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -143,12 +143,15 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh"
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh",
+    "descriptionVi": "Bãi biển chính của Đồng Hới, cát trắng mịn và nhiều quán hải sản.",
+    "nameVi": "Biển Nhật Lệ",
+    "addressVi": "Phường Hải Thành, Đồng Hới"
   },
   {
     "id": "ATTR_VN_44_BAO_NINH_BEACH",
     "destinationId": "VN_44",
-    "name": "Bãi biển Bảo Ninh",
+    "name": "Bao Ninh Beach",
     "nameEn": "Bao Ninh Beach",
     "city": "Phong Nha - Dong Hoi",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -160,7 +163,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 120,
@@ -197,9 +200,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Xã Bảo Ninh, Đồng Hới",
+    "address": "Bao Ninh Commune, Dong Hoi",
     "addressEn": "Bao Ninh Commune, Dong Hoi",
-    "description": "Bãi biển dài trên bán đảo Bảo Ninh, yên tĩnh, có nhiều khu nghỉ dưỡng.",
+    "description": "A long, quiet beach on the Bao Ninh peninsula lined with resorts.",
     "descriptionEn": "A long, quiet beach on the Bao Ninh peninsula lined with resorts.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -222,12 +225,15 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
+    "descriptionVi": "Bãi biển dài trên bán đảo Bảo Ninh, yên tĩnh, có nhiều khu nghỉ dưỡng.",
+    "nameVi": "Bãi biển Bảo Ninh",
+    "addressVi": "Xã Bảo Ninh, Đồng Hới"
   },
   {
     "id": "ATTR_VN_44_OZO_PARK",
     "destinationId": "VN_44",
-    "name": "Công viên Ozo (Ozo Park)",
+    "name": "Ozo Park",
     "nameEn": "Ozo Park",
     "city": "Phong Nha - Dong Hoi",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -276,9 +282,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Xã Sơn Trạch, Huyện Bố Trạch, Quảng Trị",
+    "address": "Son Trach Commune, Bo Trach District, Quang Tri",
     "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
-    "description": "Khu vui chơi sinh thái với zipline, tắm bùn và suối.",
+    "description": "An eco-park with ziplines, mud baths and stream swimming.",
     "descriptionEn": "An eco-park with ziplines, mud baths and stream swimming.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -301,12 +307,15 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
+    "descriptionVi": "Khu vui chơi sinh thái với zipline, tắm bùn và suối.",
+    "nameVi": "Công viên Ozo (Ozo Park)",
+    "addressVi": "Xã Sơn Trạch, Huyện Bố Trạch, Quảng Trị"
   },
   {
     "id": "ATTR_VN_44_BANG_HOT_SPRING",
     "destinationId": "VN_44",
-    "name": "Suối khoáng nóng Bang",
+    "name": "Bang Hot Spring",
     "nameEn": "Bang Hot Spring",
     "city": "Phong Nha - Dong Hoi",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -344,7 +353,7 @@
       "longitude": 106.6228
     },
     "curatedOn": "2026-12-05",
-    "intro": "A natural hot spring over 100°C with onsen-style bathing.",
+    "intro": "A natural hot spring over 100 degrees C with onsen-style bathing.",
     "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh"
@@ -361,10 +370,10 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Xã Kim Thủy, Huyện Lệ Thủy, Quảng Trị",
+    "address": "Kim Thuy Commune, Le Thuy District, Quang Tri",
     "addressEn": "Kim Thuy Commune, Le Thuy District, Quang Tri",
-    "description": "Suối khoáng nóng tự nhiên trên 100°C, có khu tắm onsen.",
-    "descriptionEn": "A natural hot spring over 100°C with onsen-style bathing.",
+    "description": "A natural hot spring over 100 degrees C with onsen-style bathing.",
+    "descriptionEn": "A natural hot spring over 100 degrees C with onsen-style bathing.",
     "descriptionProvenance": {
       "method": "team_written_summary",
       "writtenOn": "2026-12-08"
@@ -386,6 +395,9 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
+    "descriptionVi": "Suối khoáng nóng tự nhiên trên 100°C, có khu tắm onsen.",
+    "nameVi": "Suối khoáng nóng Bang",
+    "addressVi": "Xã Kim Thủy, Huyện Lệ Thủy, Quảng Trị"
   }
 ]

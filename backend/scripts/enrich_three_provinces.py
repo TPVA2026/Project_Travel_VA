@@ -11,6 +11,8 @@ Run from backend/:  python scripts/enrich_three_provinces.py
 """
 
 import json
+import re
+import unicodedata
 from pathlib import Path
 from urllib.parse import quote, quote_plus
 
@@ -489,7 +491,7 @@ def enrich(folder, manifest, credits):
                 continue
             address, address_en, desc_vi, desc_en, tags = ATTRACTIONS[row["id"]]
             row["address"], row["addressEn"] = row.get("address") or address, address_en
-            row["description"], row["descriptionEn"] = desc_vi, desc_en
+            row["description"], row["descriptionEn"], row["descriptionVi"] = desc_en, desc_en, desc_vi
             row["intro"], row["introEvidence"] = desc_en, "team_written_summary"
             row["descriptionProvenance"], row["descriptionReviewStatus"] = PROVENANCE, "team_reviewed"
             row["interestTags"] = tags
@@ -507,7 +509,8 @@ def enrich(folder, manifest, credits):
     for row in rows:
         if row["id"] not in RESTAURANTS_VI:
             continue
-        row["descriptionEn"], row["description"] = row.get("descriptionEn") or row["description"], RESTAURANTS_VI[row["id"]]
+        english = DESCRIPTION_EN.get(row["id"]) or row.get("descriptionEn") or row["description"]
+        row["description"], row["descriptionEn"], row["descriptionVi"] = english, english, RESTAURANTS_VI[row["id"]]
         row["addressEn"] = row["address"]
         row["googlemapid"] = _maps(row["nameVi"], row["address"])
         row["priceDisplay"] = f'About {row["avgPricePerPersonVnd"]:,} VND per person'
@@ -527,7 +530,7 @@ def enrich(folder, manifest, credits):
             continue
         kind, desc_vi, desc_en, amenities = HOTELS[row["id"]]
         row["propertyType"] = row.get("propertyType") or kind
-        row["description"], row["descriptionEn"] = desc_vi, desc_en
+        row["description"], row["descriptionEn"], row["descriptionVi"] = desc_en, desc_en, desc_vi
         row["descriptionProvenance"], row["descriptionReviewStatus"] = PROVENANCE, "team_reviewed"
         row["addressEn"] = row["address"]
         row["amenities"] = amenities
@@ -543,11 +546,125 @@ def enrich(folder, manifest, credits):
     return counts
 
 
+
+# ---- English pass: the project shows English only, like the Hue data. ----
+DESCRIPTION_EN = {
+    "REST_VN_68_NHA_CHUNG_BANH_CAN": "Long-running banh can stall near the Rooster Church. Clay-mould rice cakes with quail egg, served with meatballs and dipping sauce.",
+    "REST_VN_68_TAO_NGO_LAU_GA": "Chicken hotpot with e leaves, a Da Lat speciality with a sour and spicy broth.",
+    "REST_VN_91_LAU_MAM_CHAU_DOC": "Hotpot made with Chau Doc fermented fish, served with many kinds of field greens.",
+}
+ROOM_TYPES = {"Hạng tiêu chuẩn": "Standard", "Hạng Deluxe/Suite": "Deluxe/Suite", "Phòng Suite": "Suite",
+              "Phòng Executive Suite": "Executive Suite", "Hạng Deluxe/Bungalow": "Deluxe/Bungalow",
+              "Hạng Deluxe River View/Suite": "Deluxe River View/Suite", "Hạng Villa/Family Suite": "Villa/Family Suite"}
+CITIES = {"Lâm Đồng": "Lam Dong", "An Giang": "An Giang", "Quảng Trị": "Quang Tri"}
+NAME_PREFIX = [("Khách sạn ", "Hotel"), ("Nhà nghỉ ", "Guesthouse"), ("Homestay ", "Homestay")]
+ADDRESS_PREFIX = [("Thành phố ", "City"), ("TP. ", "City"), ("TP ", "City"), ("Thị xã ", "Town"), ("Thị trấn ", "Town"),
+                  ("Phường ", "Ward"), ("Xã ", "Commune"), ("Huyện ", "District"), ("Quận ", "District"),
+                  ("Tỉnh ", "Province"), ("Đường ", "Street"), ("Khu phố ", "Quarter"), ("Ấp ", "Hamlet"),
+                  ("Thôn ", "Village"), ("Bản ", "Village"), ("Quốc lộ ", "National Road"), ("QL", "National Road"),
+                  ("Phân khu chức năng ", "Functional Zone"), ("KDL ", "Tourist Area"), ("Khu du lịch ", "Tourist Area"),
+                  ("Chợ ", "Market"), ("Núi ", "Mountain"), ("Hồ ", "Lake")]
+TEXT = [("Miễn phí", "free"), ("°C", " degrees C"), ("“", '"'), ("”", '"'), ("’", "'"), ("–", "-"), ("—", "-")]
+NON_ASCII = re.compile(r"[^\x00-\x7f]")
+
+
+def _ascii(text):
+    for old, new in TEXT:
+        text = text.replace(old, new)
+    text = text.replace("đ", "d").replace("Đ", "D")
+    return "".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c))
+
+
+def _en_name(name):
+    for prefix, kind in NAME_PREFIX:
+        if name.startswith(prefix) and kind != "Homestay":
+            return _ascii(f"{name[len(prefix):]} {kind}") if kind == "Guesthouse" else _ascii(_hotel(name[len(prefix):]))
+    return _ascii(name)
+
+
+def _hotel(rest):
+    # "Hong Duc Chau Doc" -> "Hong Duc Hotel Chau Doc" when the town is at the end.
+    for town in ("Châu Đốc", "Núi Sam", "An Giang", "Long Xuyên"):
+        if rest.endswith(" " + town):
+            return f"{rest[: -len(town) - 1]} Hotel {town}"
+    return f"{rest} Hotel"
+
+
+def _en_part(part):
+    part = part.strip()
+    for prefix, kind in ADDRESS_PREFIX:
+        if part.startswith(prefix):
+            rest = part[len(prefix):].strip()
+            if kind in ("Ward", "District") and rest.isdigit():
+                return f"{kind} {rest}"
+            if kind == "National Road":
+                return f"{kind} {rest}"
+            return f"{rest} {kind}"
+    return part
+
+
+ADDRESS_FIXES = [(r"\bDuong So (\d+)", r"Street No. \1"), (r"\bDuong (\d+ Thang \d+|\d+/\d+)", r"\1 Street"),
+                 (r"\bKDC ([^,]+)", r"\1 Residential Area"), (r"\bKhom (\d+)", r"Quarter \1")]
+
+
+def _en_address(address):
+    text = _ascii(", ".join(_en_part(p) for p in address.split(",")))
+    for pattern, repl in ADDRESS_FIXES:
+        text = re.sub(pattern, repl, text)
+    return text
+
+
+def _english(row):
+    name = row.get("name") or ""
+    if NON_ASCII.search(name) or NON_ASCII.search(row.get("nameEn") or ""):
+        row["nameVi"] = row.get("nameVi") or name
+        english = row.get("nameEn") if row.get("nameEn") and not NON_ASCII.search(row["nameEn"]) else _en_name(name)
+        row["name"] = row["nameEn"] = english
+    address = row.get("address")
+    if isinstance(address, str) and NON_ASCII.search(address):
+        row["addressVi"] = row.get("addressVi") or address
+        en = row.get("addressEn")
+        row["address"] = row["addressEn"] = en if en and not NON_ASCII.search(en) else _en_address(address)
+    elif isinstance(row.get("addressEn"), str) and NON_ASCII.search(row["addressEn"]):
+        row["addressEn"] = _en_address(row["addressEn"])
+    if isinstance(row.get("roomType"), str) and row["roomType"] in ROOM_TYPES:
+        row["roomTypeVi"], row["roomType"] = row["roomType"], ROOM_TYPES[row["roomType"]]
+    for key in ("city", "cityEn"):
+        if row.get(key) in CITIES:
+            row[key] = CITIES[row[key]]
+    desc = row.get("description")
+    if isinstance(desc, str) and NON_ASCII.search(desc):
+        english = DESCRIPTION_EN.get(row["id"]) or row.get("descriptionEn")
+        if english and not NON_ASCII.search(_ascii(english)) and english != desc:
+            row["descriptionVi"] = row.get("descriptionVi") or desc
+            row["description"] = english
+    if row["id"] in DESCRIPTION_EN:
+        row["description"] = row["descriptionEn"] = DESCRIPTION_EN[row["id"]]
+    for key, value in list(row.items()):
+        if isinstance(value, str) and NON_ASCII.search(value) and not key.endswith("Vi") and "http" not in value:
+            row[key] = _ascii(value)
+
+
+def english_pass(folder):
+    left = []
+    for path in [*sorted((DATA / folder / "attractions").glob("*.json")), DATA / folder / "restaurants.json",
+                 DATA / folder / "accomodation.json", DATA / folder / "transport.json"]:
+        if not path.exists():
+            continue
+        rows = _read(path)
+        for row in rows:
+            if isinstance(row, dict):
+                _english(row)
+                left += [(row["id"], k) for k, v in row.items()
+                         if isinstance(v, str) and NON_ASCII.search(v) and not k.endswith("Vi") and "http" not in v]
+        _write(path, rows)
+    return left
+
 def main():
     manifest = _read(MANIFEST)
     credits = _credits()
     for folder in FOLDERS:
-        print(folder, enrich(folder, manifest, credits))
+        print(folder, enrich(folder, manifest, credits), "non-English left:", english_pass(folder))
     missing = set(ATTRACTIONS) | set(RESTAURANTS_VI) | set(HOTELS)
     for folder in FOLDERS:
         for path in [*(DATA / folder / "attractions").glob("*.json"), DATA / folder / "restaurants.json",

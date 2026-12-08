@@ -456,7 +456,7 @@
     "id": "OTM_VN_68_N669403184",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Thác Pongour",
+    "name": "Pongour Waterfall",
     "latitude": 11.688071250915527,
     "longitude": 108.26556396484375,
     "priceVnd": 20000,
@@ -513,9 +513,9 @@
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N669403184",
     "coordinateKind": "OPENTRIPMAP_POINT",
     "coordinateConflictKm": 7.47,
-    "address": "Xã Tân Hội, Huyện Đức Trọng, Lâm Đồng",
+    "address": "Tan Hoi Commune, Duc Trong District, Lam Dong",
     "addressEn": "Tan Hoi Commune, Duc Trong District, Lam Dong",
-    "description": "Thác nước nhiều tầng đá rộng, đẹp nhất mùa mưa, cách Đà Lạt khoảng 45 km.",
+    "description": "A wide, multi-tiered waterfall at its best in the rainy season, about 45 km from Da Lat.",
     "descriptionEn": "A wide, multi-tiered waterfall at its best in the rainy season, about 45 km from Da Lat.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -554,7 +554,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thac+Pongour+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thac+Pongour+Da+Lat",
+    "descriptionVi": "Thác nước nhiều tầng đá rộng, đẹp nhất mùa mưa, cách Đà Lạt khoảng 45 km.",
+    "nameVi": "Thác Pongour",
+    "addressVi": "Xã Tân Hội, Huyện Đức Trọng, Lâm Đồng"
   },
   {
     "id": "OTM_VN_68_N2706917665",
@@ -586,7 +589,7 @@
     "id": "OTM_VN_68_N4502225092",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Thác Datanla",
+    "name": "Datanla Waterfall",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.898659706115723,
@@ -648,9 +651,9 @@
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thac+Datanla+Da+Lat",
     "openingHoursSourceType": "user_provided_table",
-    "address": "Đèo Prenn, Phường 3, Đà Lạt",
+    "address": "Prenn Pass, Ward 3, Da Lat",
     "addressEn": "Prenn Pass, Ward 3, Da Lat",
-    "description": "Thác nước giữa rừng thông với máng trượt xuyên rừng xuống chân thác, gần trung tâm.",
+    "description": "A forest waterfall close to town, reached by an alpine coaster through the pines.",
     "descriptionEn": "A forest waterfall close to town, reached by an alpine coaster through the pines.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -708,13 +711,16 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "descriptionVi": "Thác nước giữa rừng thông với máng trượt xuyên rừng xuống chân thác, gần trung tâm.",
+    "nameVi": "Thác Datanla",
+    "addressVi": "Đèo Prenn, Phường 3, Đà Lạt"
   },
   {
     "id": "OTM_VN_68_N4096525696",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Thác Prenn",
+    "name": "Prenn Waterfall",
     "latitude": 11.876519203186035,
     "longitude": 108.47010040283203,
     "priceVnd": 50000,
@@ -770,9 +776,9 @@
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N4096525696",
     "coordinateKind": "OPENTRIPMAP_POINT",
     "coordinateConflictKm": 2.05,
-    "address": "Quốc lộ 20, Đèo Prenn, Đà Lạt",
+    "address": "Highway 20, Prenn Pass, Da Lat",
     "addressEn": "Highway 20, Prenn Pass, Da Lat",
-    "description": "Thác nước ở cửa ngõ Đà Lạt, có lối đi sau màn nước và cầu treo qua suối.",
+    "description": "A waterfall at the city gateway, with a path behind the falling water and a rope bridge.",
     "descriptionEn": "A waterfall at the city gateway, with a path behind the falling water and a rope bridge.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -826,7 +832,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thac+Prenn+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thac+Prenn+Da+Lat",
+    "descriptionVi": "Thác nước ở cửa ngõ Đà Lạt, có lối đi sau màn nước và cầu treo qua suối.",
+    "nameVi": "Thác Prenn",
+    "addressVi": "Quốc lộ 20, Đèo Prenn, Đà Lạt"
   },
   {
     "id": "OTM_VN_68_N5801773753",
@@ -1157,7 +1166,7 @@
     "id": "OTM_VN_68_N2688028631",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Núi Langbiang",
+    "name": "Langbiang Mountain",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 12.047293663024902,
@@ -1224,9 +1233,9 @@
       "scope": "perPerson"
     },
     "openingHoursSourceType": "user_provided_table",
-    "address": "Thị trấn Lạc Dương, Lâm Đồng",
+    "address": "Lac Duong Town, Lam Dong",
     "addressEn": "Lac Duong Town, Lam Dong",
-    "description": "Đỉnh núi cao gần 2.170 m, có xe jeep lên đỉnh Radar ngắm toàn cảnh Đà Lạt.",
+    "description": "A peak of about 2,170 m; jeeps climb to Radar Peak for views over Da Lat.",
     "descriptionEn": "A peak of about 2,170 m; jeeps climb to Radar Peak for views over Da Lat.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -1284,7 +1293,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "descriptionVi": "Đỉnh núi cao gần 2.170 m, có xe jeep lên đỉnh Radar ngắm toàn cảnh Đà Lạt.",
+    "nameVi": "Núi Langbiang",
+    "addressVi": "Thị trấn Lạc Dương, Lâm Đồng"
   },
   {
     "id": "OTM_VN_68_Q3217169",
@@ -1466,7 +1478,7 @@
     "id": "OTM_VN_68_N1160978736",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Hồ Tuyền Lâm",
+    "name": "Tuyen Lam Lake",
     "latitude": 11.899538040161133,
     "longitude": 108.4372329711914,
     "priceVnd": 0,
@@ -1486,7 +1498,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -1521,9 +1533,9 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N1160978736",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "address": "Phường 3 và 4, Đà Lạt",
+    "address": "Wards 3 and 4, Da Lat",
     "addressEn": "Wards 3 and 4, Da Lat",
-    "description": "Hồ nước lớn giữa rừng thông, có thuyền dạo hồ và đường đi bộ ven hồ.",
+    "description": "A large lake among pine forests, with boat rides and lakeside trails.",
     "descriptionEn": "A large lake among pine forests, with boat rides and lakeside trails.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -1578,13 +1590,16 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Tuyen+Lam+Da+Lat",
+    "descriptionVi": "Hồ nước lớn giữa rừng thông, có thuyền dạo hồ và đường đi bộ ven hồ.",
+    "nameVi": "Hồ Tuyền Lâm",
+    "addressVi": "Phường 3 và 4, Đà Lạt"
   },
   {
     "id": "OTM_VN_68_N5065340922",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Đồi Chè Cầu Đất",
+    "name": "Cau Dat Tea Hill",
     "latitude": 11.878737449645996,
     "longitude": 108.56082916259766,
     "priceVnd": 0,
@@ -1604,7 +1619,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 07:00 - 17:30.",
+    "priceNotes": "Table: free; 07:00 - 17:30.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -1641,9 +1656,9 @@
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N5065340922",
     "coordinateKind": "OPENTRIPMAP_POINT",
     "coordinateConflictKm": 6.44,
-    "address": "Xã Xuân Trường, TP. Đà Lạt",
+    "address": "Xuan Truong Commune, Da Lat",
     "addressEn": "Xuan Truong Commune, Da Lat",
-    "description": "Đồi chè trải dài từ thời Pháp, có quán cà phê nhìn ra đồi và nhà máy chè cũ.",
+    "description": "Rolling tea hills dating from the French era, with cafes overlooking the slopes and an old tea factory.",
     "descriptionEn": "Rolling tea hills dating from the French era, with cafes overlooking the slopes and an old tea factory.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -1666,6 +1681,9 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat",
+    "descriptionVi": "Đồi chè trải dài từ thời Pháp, có quán cà phê nhìn ra đồi và nhà máy chè cũ.",
+    "nameVi": "Đồi Chè Cầu Đất",
+    "addressVi": "Xã Xuân Trường, TP. Đà Lạt"
   }
 ]

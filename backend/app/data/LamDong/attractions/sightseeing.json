@@ -1929,7 +1929,7 @@
     "id": "OTM_VN_68_W263418651",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Ga Đà Lạt",
+    "name": "Da Lat Railway Station",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.941512107849121,
@@ -1991,9 +1991,9 @@
       "child": null
     },
     "openingHoursSourceType": "user_provided_table",
-    "address": "1 Quang Trung, Phường 10, Đà Lạt",
+    "address": "1 Quang Trung, Ward 10, Da Lat",
     "addressEn": "1 Quang Trung, Ward 10, Da Lat",
-    "description": "Nhà ga xây năm 1938 theo lối Art Deco với ba mái nhọn mô phỏng đỉnh Langbiang. Có tàu cổ chạy tuyến Đà Lạt - Trại Mát.",
+    "description": "A 1938 Art Deco station whose three pointed roofs echo the Langbiang peaks. A vintage train runs to Trai Mat.",
     "descriptionEn": "A 1938 Art Deco station whose three pointed roofs echo the Langbiang peaks. A vintage train runs to Trai Mat.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -2052,7 +2052,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "descriptionVi": "Nhà ga xây năm 1938 theo lối Art Deco với ba mái nhọn mô phỏng đỉnh Langbiang. Có tàu cổ chạy tuyến Đà Lạt - Trại Mát.",
+    "nameVi": "Ga Đà Lạt",
+    "addressVi": "1 Quang Trung, Phường 10, Đà Lạt"
   },
   {
     "id": "OTM_VN_68_Q74903337",
@@ -2084,7 +2087,7 @@
     "id": "OTM_VN_68_N5274759821",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Dinh III Bảo Đại",
+    "name": "Bao Dai Summer Palace (Palace III)",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.930047035217285,
@@ -2151,9 +2154,9 @@
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dinh+3+Bao+Dai+Da+Lat",
     "openingHoursSourceType": "user_provided_table",
-    "address": "1 Triệu Việt Vương, Phường 4, Đà Lạt",
+    "address": "1 Trieu Viet Vuong, Ward 4, Da Lat",
     "addressEn": "1 Trieu Viet Vuong, Ward 4, Da Lat",
-    "description": "Biệt điện mùa hè của vua Bảo Đại giữa đồi thông, còn giữ nội thất và phòng làm việc thập niên 1930.",
+    "description": "Emperor Bao Dai's summer palace among pine hills, with its 1930s furniture and study preserved.",
     "descriptionEn": "Emperor Bao Dai's summer palace among pine hills, with its 1930s furniture and study preserved.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -2212,7 +2215,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "descriptionVi": "Biệt điện mùa hè của vua Bảo Đại giữa đồi thông, còn giữ nội thất và phòng làm việc thập niên 1930.",
+    "nameVi": "Dinh III Bảo Đại",
+    "addressVi": "1 Triệu Việt Vương, Phường 4, Đà Lạt"
   },
   {
     "id": "OTM_VN_68_N7004037185",
@@ -3793,7 +3799,7 @@
     "id": "OTM_VN_68_N6861462190",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Hồ Xuân Hương",
+    "name": "Xuan Huong Lake",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.941580772399902,
@@ -3827,7 +3833,7 @@
     },
     "priceStatus": "KNOWN",
     "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
-    "priceNotes": "Source lists the lake as free (\"Miễn phí\"). Table: free, open 24/24.",
+    "priceNotes": "Source lists the lake as free (\"free\"). Table: free, open 24/24.",
     "priceCheckedOn": "2026-12-05",
     "openingHoursSourceUrl": null,
     "durationStatus": "ESTIMATED",
@@ -3855,9 +3861,9 @@
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+Xuan+Huong+Da+Lat",
     "openingHoursSourceType": "user_provided_table",
-    "address": "Trung tâm TP. Đà Lạt",
+    "address": "Da Lat city centre",
     "addressEn": "Da Lat city centre",
-    "description": "Hồ hình trăng lưỡi liềm ở trung tâm Đà Lạt, có đường dạo bộ quanh hồ, xe đạp đôi và thuyền thiên nga.",
+    "description": "A crescent-shaped lake in central Da Lat with a walking loop, tandem bikes and swan boats.",
     "descriptionEn": "A crescent-shaped lake in central Da Lat with a walking loop, tandem bikes and swan boats.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -3916,7 +3922,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+    "descriptionVi": "Hồ hình trăng lưỡi liềm ở trung tâm Đà Lạt, có đường dạo bộ quanh hồ, xe đạp đôi và thuyền thiên nga.",
+    "nameVi": "Hồ Xuân Hương",
+    "addressVi": "Trung tâm TP. Đà Lạt"
   },
   {
     "id": "OTM_VN_68_N5872808085",
@@ -4197,7 +4206,7 @@
     "id": "OTM_VN_68_W407704132",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Chợ đêm Đà Lạt",
+    "name": "Da Lat Night Market",
     "latitude": 11.942008972167969,
     "longitude": 108.43716430664062,
     "priceVnd": 0,
@@ -4217,7 +4226,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 17:00 - 03:00. Table gives 17:00 - 03:00; the window is cut at midnight for daily planning.",
+    "priceNotes": "Table: free; 17:00 - 03:00. Table gives 17:00 - 03:00; the window is cut at midnight for daily planning.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -4252,9 +4261,9 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/W407704132",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "address": "Đường Nguyễn Thị Minh Khai, Phường 1, Đà Lạt",
+    "address": "Nguyen Thi Minh Khai Street, Ward 1, Da Lat",
     "addressEn": "Nguyen Thi Minh Khai Street, Ward 1, Da Lat",
-    "description": "Chợ đêm dưới chân chợ Đà Lạt với quầy đồ len, nông sản và món nướng, đông nhất sau 18 giờ.",
+    "description": "The evening market below Da Lat Market, with wool clothes, farm produce and grilled street food after 6 pm.",
     "descriptionEn": "The evening market below Da Lat Market, with wool clothes, farm produce and grilled street food after 6 pm.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -4309,7 +4318,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat",
+    "descriptionVi": "Chợ đêm dưới chân chợ Đà Lạt với quầy đồ len, nông sản và món nướng, đông nhất sau 18 giờ.",
+    "nameVi": "Chợ đêm Đà Lạt",
+    "addressVi": "Đường Nguyễn Thị Minh Khai, Phường 1, Đà Lạt"
   },
   {
     "id": "OTM_VN_68_N4644382089",
@@ -5289,7 +5301,7 @@
   {
     "id": "ATTR_VN_68_LAM_VIEN_SQUARE",
     "destinationId": "VN_68",
-    "name": "Quảng trường Lâm Viên",
+    "name": "Lam Vien Square",
     "nameEn": "Lam Vien Square",
     "city": "Da Lat",
     "cityEn": "Da Lat",
@@ -5301,7 +5313,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 45,
@@ -5338,9 +5350,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Đường Trần Quốc Toản, Phường 10, Đà Lạt",
+    "address": "Tran Quoc Toan Street, Ward 10, Da Lat",
     "addressEn": "Tran Quoc Toan Street, Ward 10, Da Lat",
-    "description": "Quảng trường bên hồ Xuân Hương với hai công trình kính hình bông dã quỳ và nụ atiso, nơi tụ họp buổi tối.",
+    "description": "A lakeside square by Xuan Huong Lake with glass buildings shaped like a wild sunflower and an artichoke bud.",
     "descriptionEn": "A lakeside square by Xuan Huong Lake with glass buildings shaped like a wild sunflower and an artichoke bud.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -5363,6 +5375,9 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
+    "descriptionVi": "Quảng trường bên hồ Xuân Hương với hai công trình kính hình bông dã quỳ và nụ atiso, nơi tụ họp buổi tối.",
+    "nameVi": "Quảng trường Lâm Viên",
+    "addressVi": "Đường Trần Quốc Toản, Phường 10, Đà Lạt"
   }
 ]

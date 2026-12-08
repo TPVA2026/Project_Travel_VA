@@ -305,7 +305,7 @@
     "id": "OTM_VN_91_N4293357289",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Núi Sam",
+    "name": "Sam Mountain",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.67708969116211,
@@ -367,9 +367,9 @@
       "child": null
     },
     "openingHoursSourceType": "user_provided_table",
-    "address": "Phường Núi Sam, Châu Đốc",
+    "address": "Nui Sam Ward, Chau Doc",
     "addressEn": "Nui Sam Ward, Chau Doc",
-    "description": "Ngọn núi nhiều đền chùa, đường lên đỉnh nhìn ra đồng lúa và biên giới Campuchia.",
+    "description": "A temple-dotted hill whose summit looks over rice fields to the Cambodian border.",
     "descriptionEn": "A temple-dotted hill whose summit looks over rice fields to the Cambodian border.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -432,12 +432,15 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "descriptionVi": "Ngọn núi nhiều đền chùa, đường lên đỉnh nhìn ra đồng lúa và biên giới Campuchia.",
+    "nameVi": "Núi Sam",
+    "addressVi": "Phường Núi Sam, Châu Đốc"
   },
   {
     "id": "ATTR_VN_91_TA_PA_LAKE",
     "destinationId": "VN_91",
-    "name": "Hồ Tà Pạ",
+    "name": "Ta Pa Lake",
     "nameEn": "Ta Pa Lake",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -449,7 +452,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
@@ -487,9 +490,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Xã Núi Tô, Huyện Tri Tôn, An Giang",
+    "address": "Nui To Commune, Tri Ton District, An Giang",
     "addressEn": "Nui To Commune, Tri Ton District, An Giang",
-    "description": "Hồ nước xanh trong lòng mỏ đá cũ dưới chân núi Tà Pạ.",
+    "description": "A turquoise lake in a former quarry below Ta Pa Mountain.",
     "descriptionEn": "A turquoise lake in a former quarry below Ta Pa Mountain.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -543,12 +546,15 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton",
+    "descriptionVi": "Hồ nước xanh trong lòng mỏ đá cũ dưới chân núi Tà Pạ.",
+    "nameVi": "Hồ Tà Pạ",
+    "addressVi": "Xã Núi Tô, Huyện Tri Tôn, An Giang"
   },
   {
     "id": "ATTR_VN_91_TRI_TON_PALM_FIELDS_SKY_GATE",
     "destinationId": "VN_91",
-    "name": "Cánh đồng Thốt Nốt & Cổng Trời Tri Tôn",
+    "name": "Tri Ton Palm Fields & Sky Gate",
     "nameEn": "Tri Ton Palm Fields & Sky Gate",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -560,7 +566,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
@@ -598,9 +604,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Huyện Tri Tôn, An Giang",
+    "address": "Tri Ton District, An Giang",
     "addressEn": "Tri Ton District, An Giang",
-    "description": "Cánh đồng thốt nốt và cổng trời, góc chụp ảnh đặc trưng vùng Bảy Núi.",
+    "description": "Sugar palm fields and a 'sky gate' frame, the signature view of the Seven Mountains area.",
     "descriptionEn": "Sugar palm fields and a 'sky gate' frame, the signature view of the Seven Mountains area.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -624,12 +630,15 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang",
+    "descriptionVi": "Cánh đồng thốt nốt và cổng trời, góc chụp ảnh đặc trưng vùng Bảy Núi.",
+    "nameVi": "Cánh đồng Thốt Nốt & Cổng Trời Tri Tôn",
+    "addressVi": "Huyện Tri Tôn, An Giang"
   },
   {
     "id": "ATTR_VN_91_SOAI_SO_LAKE",
     "destinationId": "VN_91",
-    "name": "Hồ Soài So",
+    "name": "Soai So Lake",
     "nameEn": "Soai So Lake",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -641,7 +650,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
@@ -679,9 +688,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Xã Núi Tô, Huyện Tri Tôn, An Giang",
+    "address": "Nui To Commune, Tri Ton District, An Giang",
     "addressEn": "Nui To Commune, Tri Ton District, An Giang",
-    "description": "Hồ chứa nước dưới chân núi Cô Tô, mặt nước phẳng phản chiếu núi.",
+    "description": "A reservoir at the foot of Co To Mountain whose still water reflects the hills.",
     "descriptionEn": "A reservoir at the foot of Co To Mountain whose still water reflects the hills.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -704,12 +713,15 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton",
+    "descriptionVi": "Hồ chứa nước dưới chân núi Cô Tô, mặt nước phẳng phản chiếu núi.",
+    "nameVi": "Hồ Soài So",
+    "addressVi": "Xã Núi Tô, Huyện Tri Tôn, An Giang"
   },
   {
     "id": "ATTR_VN_91_O_THUM_LAKE",
     "destinationId": "VN_91",
-    "name": "Hồ Ô Thum",
+    "name": "O Thum Lake",
     "nameEn": "O Thum Lake",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -721,7 +733,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 07:00 - 21:00.",
+    "priceNotes": "Table: free; 07:00 - 21:00.",
     "openingHours": "07:00 - 21:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
@@ -759,9 +771,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Xã Ô Lâm, Huyện Tri Tôn, An Giang",
+    "address": "O Lam Commune, Tri Ton District, An Giang",
     "addressEn": "O Lam Commune, Tri Ton District, An Giang",
-    "description": "Hồ nước giữa núi và cánh đồng, gần nơi bán gà đốt lá chúc nổi tiếng.",
+    "description": "A lake between hills and fields, near the famous leaf-roasted chicken stalls.",
     "descriptionEn": "A lake between hills and fields, near the famous leaf-roasted chicken stalls.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -784,12 +796,15 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton",
+    "descriptionVi": "Hồ nước giữa núi và cánh đồng, gần nơi bán gà đốt lá chúc nổi tiếng.",
+    "nameVi": "Hồ Ô Thum",
+    "addressVi": "Xã Ô Lâm, Huyện Tri Tôn, An Giang"
   },
   {
     "id": "ATTR_VN_91_BUNG_BINH_THIEN_LAKE",
     "destinationId": "VN_91",
-    "name": "Búng Bình Thiên (Hồ Nước Trời)",
+    "name": "Bung Binh Thien Lake",
     "nameEn": "Bung Binh Thien Lake",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -801,7 +816,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí (Thuê thuyền 100.000 - 200.000 VND); 06:00 - 18:00. Free entry; boat hire 100,000 - 200,000 VND.",
+    "priceNotes": "Table: free (Thue thuyen 100.000 - 200.000 VND); 06:00 - 18:00. Free entry; boat hire 100,000 - 200,000 VND.",
     "openingHours": "06:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 90,
@@ -839,9 +854,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Xã Nhơn Hội, Huyện An Phú, An Giang",
+    "address": "Nhon Hoi Commune, An Phu District, An Giang",
     "addressEn": "Nhon Hoi Commune, An Phu District, An Giang",
-    "description": "Hồ nước ngọt lớn gần biên giới, nước trong quanh năm, đi xuồng ngắm cảnh.",
+    "description": "A large freshwater lake near the border with clear water all year, explored by boat.",
     "descriptionEn": "A large freshwater lake near the border with clear water all year, explored by boat.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -864,6 +879,9 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang",
+    "descriptionVi": "Hồ nước ngọt lớn gần biên giới, nước trong quanh năm, đi xuồng ngắm cảnh.",
+    "nameVi": "Búng Bình Thiên (Hồ Nước Trời)",
+    "addressVi": "Xã Nhơn Hội, Huyện An Phú, An Giang"
   }
 ]

@@ -153,7 +153,7 @@
     "id": "OTM_VN_91_N6982573586",
     "destinationId": "VN_91",
     "city": "An Giang",
-    "name": "Site Labeled “No Temple”",
+    "name": "Site Labeled \"No Temple\"",
     "source": "OpenTripMap",
     "sourceId": "N6982573586",
     "sourceUrl": "https://opentripmap.com/en/card/N6982573586",
@@ -165,14 +165,15 @@
     "durationMin": 45,
     "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
-    "nameEn": "Site Labeled “No Temple”",
-    "intro": "Site Labeled “No Temple” is mapped as a public artwork in Phu Quoc.",
+    "nameEn": "Site Labeled \"No Temple\"",
+    "intro": "Site Labeled \"No Temple\" is mapped as a public artwork in Phu Quoc.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6982573586"
     ],
     "priceScope": "perPerson",
-    "priceStatus": "KNOWN"
+    "priceStatus": "KNOWN",
+    "nameVi": "Site Labeled “No Temple”"
   },
   {
     "id": "OTM_VN_91_N6873078787",
@@ -978,7 +979,7 @@
     "id": "OTM_VN_91_N6717760888",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Khu di tích lịch sử Đồi Tức Dụp",
+    "name": "Tuc Dup Hill Historic Site",
     "latitude": 10.375604629516602,
     "longitude": 104.95670318603516,
     "priceVnd": 50000,
@@ -1034,9 +1035,9 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N6717760888",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "address": "Xã An Tức, Huyện Tri Tôn, An Giang",
+    "address": "An Tuc Commune, Tri Ton District, An Giang",
     "addressEn": "An Tuc Commune, Tri Ton District, An Giang",
-    "description": "Di tích kháng chiến trên đồi đá với hang động và lối đi lên đỉnh ngắm đồng lúa.",
+    "description": "A wartime resistance site on a rocky hill, with caves and a trail to a viewpoint over rice fields.",
     "descriptionEn": "A wartime resistance site on a rocky hill, with caves and a trail to a viewpoint over rice fields.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -1060,7 +1061,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Doi+Tuc+Dup"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Doi+Tuc+Dup",
+    "descriptionVi": "Di tích kháng chiến trên đồi đá với hang động và lối đi lên đỉnh ngắm đồng lúa.",
+    "nameVi": "Khu di tích lịch sử Đồi Tức Dụp",
+    "addressVi": "Xã An Tức, Huyện Tri Tôn, An Giang"
   },
   {
     "id": "OTM_VN_91_N4375004589",
@@ -1366,7 +1370,7 @@
     "id": "OTM_VN_91_N1812082284",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Chùa Tà Pạ",
+    "name": "Ta Pa Pagoda",
     "latitude": 10.415138244628906,
     "longitude": 104.99287414550781,
     "priceVnd": 0,
@@ -1386,7 +1390,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "priceNotes": "Table: free; 06:00 - 18:00.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -1422,9 +1426,9 @@
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N1812082284",
     "coordinateKind": "OPENTRIPMAP_POINT",
-    "address": "Xã Núi Tô, Huyện Tri Tôn, An Giang",
+    "address": "Nui To Commune, Tri Ton District, An Giang",
     "addressEn": "Nui To Commune, Tri Ton District, An Giang",
-    "description": "Chùa Khmer trên núi Tô với kiến trúc đá và tầm nhìn ra cánh đồng thốt nốt.",
+    "description": "A Khmer pagoda on To Mountain with stone architecture and views over the palm fields.",
     "descriptionEn": "A Khmer pagoda on To Mountain with stone architecture and views over the palm fields.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -1447,7 +1451,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Ta+Pa+Tri+Ton"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Ta+Pa+Tri+Ton",
+    "descriptionVi": "Chùa Khmer trên núi Tô với kiến trúc đá và tầm nhìn ra cánh đồng thốt nốt.",
+    "nameVi": "Chùa Tà Pạ",
+    "addressVi": "Xã Núi Tô, Huyện Tri Tôn, An Giang"
   },
   {
     "id": "OTM_VN_91_N6637048272",
@@ -2053,7 +2060,7 @@
     "id": "OTM_VN_91_N6542793085",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Hồ Thủy Liêm & Chùa Vạn Linh (Núi Cấm)",
+    "name": "Thuy Liem Lake & Van Linh Pagoda (Cam Mountain)",
     "latitude": 10.503334045410156,
     "longitude": 104.9808120727539,
     "priceVnd": 0,
@@ -2073,7 +2080,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "priceNotes": "Table: free; 06:00 - 18:00.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -2109,9 +2116,9 @@
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N6542793085",
     "coordinateKind": "OPENTRIPMAP_POINT",
     "coordinateConflictKm": 2.18,
-    "address": "Núi Cấm, Thị xã Tịnh Biên, An Giang",
+    "address": "Cam Mountain, Tinh Bien, An Giang",
     "addressEn": "Cam Mountain, Tinh Bien, An Giang",
-    "description": "Hồ nước trên núi Cấm cạnh chùa Vạn Linh với bảo tháp và tượng Phật Di Lặc lớn.",
+    "description": "A lake on Cam Mountain next to Van Linh Pagoda, its stupa and the giant Maitreya Buddha.",
     "descriptionEn": "A lake on Cam Mountain next to Van Linh Pagoda, its stupa and the giant Maitreya Buddha.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -2151,7 +2158,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Van+Linh+Nui+Cam"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Van+Linh+Nui+Cam",
+    "descriptionVi": "Hồ nước trên núi Cấm cạnh chùa Vạn Linh với bảo tháp và tượng Phật Di Lặc lớn.",
+    "nameVi": "Hồ Thủy Liêm & Chùa Vạn Linh (Núi Cấm)",
+    "addressVi": "Núi Cấm, Thị xã Tịnh Biên, An Giang"
   },
   {
     "id": "OTM_VN_91_N4531908892",
@@ -2907,7 +2917,7 @@
     "id": "OTM_VN_91_W680976906",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Chùa Lầu (Phước Lâm Tự)",
+    "name": "Lau Pagoda (Phuoc Lam Pagoda)",
     "latitude": 10.6082763671875,
     "longitude": 104.96018981933594,
     "priceVnd": 0,
@@ -2927,7 +2937,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "priceNotes": "Table: free; 06:00 - 18:00.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -2963,9 +2973,9 @@
     "coordinateSourceUrl": "https://opentripmap.com/en/card/W680976906",
     "coordinateKind": "OPENTRIPMAP_POINT",
     "coordinateConflictKm": 6.13,
-    "address": "Xã Thới Sơn, Thị xã Tịnh Biên, An Giang",
+    "address": "Thoi Son Commune, Tinh Bien, An Giang",
     "addressEn": "Thoi Son Commune, Tinh Bien, An Giang",
-    "description": "Ngôi chùa nhiều tầng mái cổ kính ở chân núi, kiến trúc Hoa - Việt.",
+    "description": "A multi-storey pagoda at the foot of the hills, in a Chinese-Vietnamese style.",
     "descriptionEn": "A multi-storey pagoda at the foot of the hills, in a Chinese-Vietnamese style.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -2988,7 +2998,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Lau+Tinh+Bien+An+Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Lau+Tinh+Bien+An+Giang",
+    "descriptionVi": "Ngôi chùa nhiều tầng mái cổ kính ở chân núi, kiến trúc Hoa - Việt.",
+    "nameVi": "Chùa Lầu (Phước Lâm Tự)",
+    "addressVi": "Xã Thới Sơn, Thị xã Tịnh Biên, An Giang"
   },
   {
     "id": "OTM_VN_91_W680976892",
@@ -8970,7 +8983,7 @@
     "id": "OTM_VN_91_N4991925425",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Núi Cấm (Khu du lịch Lâm Viên Núi Cấm)",
+    "name": "Cam Mountain",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/",
     "latitude": 10.46893310546875,
@@ -9033,9 +9046,9 @@
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Nui+Cam",
     "coordinateConflictKm": 3.75,
-    "address": "Xã An Hảo, Thị xã Tịnh Biên, An Giang",
+    "address": "An Hao Commune, Tinh Bien, An Giang",
     "addressEn": "An Hao Commune, Tinh Bien, An Giang",
-    "description": "Ngọn núi cao nhất miền Tây với cáp treo, tượng Phật Di Lặc và khí hậu mát mẻ.",
+    "description": "The highest mountain in the Mekong Delta, with a cable car, the Maitreya Buddha and a cool climate.",
     "descriptionEn": "The highest mountain in the Mekong Delta, with a cable car, the Maitreya Buddha and a cool climate.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -9063,7 +9076,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/"
+    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/",
+    "descriptionVi": "Ngọn núi cao nhất miền Tây với cáp treo, tượng Phật Di Lặc và khí hậu mát mẻ.",
+    "nameVi": "Núi Cấm (Khu du lịch Lâm Viên Núi Cấm)",
+    "addressVi": "Xã An Hảo, Thị xã Tịnh Biên, An Giang"
   },
   {
     "id": "OTM_VN_91_W868658930",
@@ -9344,7 +9360,7 @@
     "id": "OTM_VN_91_N3913935263",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Thánh đường Mubarak",
+    "name": "Mubarak Mosque",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.710273742675781,
@@ -9407,9 +9423,9 @@
       "child": null
     },
     "openingHoursSourceType": "user_provided_table",
-    "address": "Ấp Phũm Soài, Xã Châu Phong, Tân Châu",
+    "address": "Phum Soai, Chau Phong Commune, Tan Chau",
     "addressEn": "Phum Soai, Chau Phong Commune, Tan Chau",
-    "description": "Thánh đường Hồi giáo của cộng đồng Chăm với mái vòm trắng, đi đò từ Châu Đốc.",
+    "description": "A white-domed mosque of the Cham community, reached by boat from Chau Doc.",
     "descriptionEn": "A white-domed mosque of the Cham community, reached by boat from Chau Doc.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -9436,7 +9452,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "descriptionVi": "Thánh đường Hồi giáo của cộng đồng Chăm với mái vòm trắng, đi đò từ Châu Đốc.",
+    "nameVi": "Thánh đường Mubarak",
+    "addressVi": "Ấp Phũm Soài, Xã Châu Phong, Tân Châu"
   },
   {
     "id": "OTM_VN_91_W872194565",
@@ -9592,7 +9611,7 @@
     "id": "OTM_VN_91_N4375003791",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Lăng Thoại Ngọc Hầu",
+    "name": "Thoai Ngoc Hau Tomb",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.682208061218262,
@@ -9654,9 +9673,9 @@
       "child": null
     },
     "openingHoursSourceType": "user_provided_table",
-    "address": "Núi Sam, Phường Núi Sam, Châu Đốc",
+    "address": "Sam Mountain, Nui Sam Ward, Chau Doc",
     "addressEn": "Sam Mountain, Nui Sam Ward, Chau Doc",
-    "description": "Lăng mộ Thoại Ngọc Hầu, người có công đào kênh Vĩnh Tế, kiến trúc đá ong cổ.",
+    "description": "The laterite tomb of Thoai Ngoc Hau, who dug the Vinh Te Canal.",
     "descriptionEn": "The laterite tomb of Thoai Ngoc Hau, who dug the Vinh Te Canal.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -9715,7 +9734,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "descriptionVi": "Lăng mộ Thoại Ngọc Hầu, người có công đào kênh Vĩnh Tế, kiến trúc đá ong cổ.",
+    "nameVi": "Lăng Thoại Ngọc Hầu",
+    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
   },
   {
     "id": "OTM_VN_91_W170294552",
@@ -9796,7 +9818,7 @@
     "id": "OTM_VN_91_N6518773230",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Chùa Bồ Đề Đạo Tràng",
+    "name": "Bo De Dao Trang Pagoda",
     "latitude": 10.682134628295898,
     "longitude": 105.0822982788086,
     "priceVnd": 0,
@@ -9816,7 +9838,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "priceNotes": "Table: free; 06:00 - 18:00.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -9852,9 +9874,9 @@
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N6518773230",
     "coordinateKind": "OPENTRIPMAP_POINT",
     "coordinateConflictKm": 5.43,
-    "address": "Núi Sam, Phường Núi Sam, Châu Đốc",
+    "address": "Sam Mountain, Nui Sam Ward, Chau Doc",
     "addressEn": "Sam Mountain, Nui Sam Ward, Chau Doc",
-    "description": "Chùa ở sườn núi Sam với tượng Phật lớn và lối lên núi.",
+    "description": "A hillside pagoda on Sam Mountain with a large Buddha statue and a path up the hill.",
     "descriptionEn": "A hillside pagoda on Sam Mountain with a large Buddha statue and a path up the hill.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -9877,7 +9899,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Bo+De+Dao+Trang+Chau+Doc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Bo+De+Dao+Trang+Chau+Doc",
+    "descriptionVi": "Chùa ở sườn núi Sam với tượng Phật lớn và lối lên núi.",
+    "nameVi": "Chùa Bồ Đề Đạo Tràng",
+    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
   },
   {
     "id": "OTM_VN_91_W166443549",
@@ -10508,7 +10533,7 @@
     "id": "OTM_VN_91_W170294233",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Miếu Bà Chúa Xứ Núi Sam",
+    "name": "Ba Chua Xu Temple",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.68234920501709,
@@ -10570,9 +10595,9 @@
       "child": null
     },
     "openingHoursSourceType": "user_provided_table",
-    "address": "Núi Sam, Phường Núi Sam, Châu Đốc",
+    "address": "Sam Mountain, Nui Sam Ward, Chau Doc",
     "addressEn": "Sam Mountain, Nui Sam Ward, Chau Doc",
-    "description": "Miếu thờ Bà Chúa Xứ, nơi hành hương lớn nhất miền Tây, lễ hội vía Bà tháng 4 âm lịch.",
+    "description": "The Lady of the Realm Temple, the Mekong Delta's largest pilgrimage site, with a festival in the fourth lunar month.",
     "descriptionEn": "The Lady of the Realm Temple, the Mekong Delta's largest pilgrimage site, with a festival in the fourth lunar month.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -10630,7 +10655,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "descriptionVi": "Miếu thờ Bà Chúa Xứ, nơi hành hương lớn nhất miền Tây, lễ hội vía Bà tháng 4 âm lịch.",
+    "nameVi": "Miếu Bà Chúa Xứ Núi Sam",
+    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
   },
   {
     "id": "OTM_VN_91_N1814476880",
@@ -10786,7 +10814,7 @@
     "id": "OTM_VN_91_N1814474832",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Chùa Tây An",
+    "name": "Tay An Pagoda",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.681341171264648,
@@ -10848,9 +10876,9 @@
       "child": null
     },
     "openingHoursSourceType": "user_provided_table",
-    "address": "Núi Sam, Phường Núi Sam, Châu Đốc",
+    "address": "Sam Mountain, Nui Sam Ward, Chau Doc",
     "addressEn": "Sam Mountain, Nui Sam Ward, Chau Doc",
-    "description": "Ngôi chùa có kiến trúc pha trộn Ấn Độ và Việt Nam, xây từ thế kỷ 19.",
+    "description": "A 19th-century pagoda mixing Indian and Vietnamese architecture.",
     "descriptionEn": "A 19th-century pagoda mixing Indian and Vietnamese architecture.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -10877,7 +10905,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "descriptionVi": "Ngôi chùa có kiến trúc pha trộn Ấn Độ và Việt Nam, xây từ thế kỷ 19.",
+    "nameVi": "Chùa Tây An",
+    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
   },
   {
     "id": "OTM_VN_91_N8719061336",
@@ -11283,7 +11314,7 @@
     "id": "OTM_VN_91_W696698299",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Chùa Hang (Phước Điền Tự)",
+    "name": "Hang Pagoda",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.677132606506348,
@@ -11345,9 +11376,9 @@
       "child": null
     },
     "openingHoursSourceType": "user_provided_table",
-    "address": "Núi Sam, Phường Núi Sam, Châu Đốc",
+    "address": "Sam Mountain, Nui Sam Ward, Chau Doc",
     "addressEn": "Sam Mountain, Nui Sam Ward, Chau Doc",
-    "description": "Chùa trên sườn núi Sam, có hang đá và đàn chim quanh chùa.",
+    "description": "A cliffside pagoda on Sam Mountain with a rock cave and resident birds.",
     "descriptionEn": "A cliffside pagoda on Sam Mountain with a rock cave and resident birds.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -11406,7 +11437,10 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+    "descriptionVi": "Chùa trên sườn núi Sam, có hang đá và đàn chim quanh chùa.",
+    "nameVi": "Chùa Hang (Phước Điền Tự)",
+    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
   },
   {
     "id": "OTM_VN_91_W694331965",
@@ -12361,7 +12395,7 @@
   {
     "id": "ATTR_VN_91_HUYNH_DAO_PAGODA",
     "destinationId": "VN_91",
-    "name": "Chùa Huỳnh Đạo",
+    "name": "Huynh Dao Pagoda",
     "nameEn": "Huynh Dao Pagoda",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -12373,7 +12407,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
+    "priceNotes": "Table: free; 06:00 - 18:00.",
     "openingHours": "06:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 30,
@@ -12410,9 +12444,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Phường Núi Sam, Châu Đốc",
+    "address": "Nui Sam Ward, Chau Doc",
     "addressEn": "Nui Sam Ward, Chau Doc",
-    "description": "Chùa có tượng Quan Âm lớn và khuôn viên rộng gần núi Sam.",
+    "description": "A pagoda with a large Guanyin statue and spacious grounds near Sam Mountain.",
     "descriptionEn": "A pagoda with a large Guanyin statue and spacious grounds near Sam Mountain.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -12435,6 +12469,9 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc",
+    "descriptionVi": "Chùa có tượng Quan Âm lớn và khuôn viên rộng gần núi Sam.",
+    "nameVi": "Chùa Huỳnh Đạo",
+    "addressVi": "Phường Núi Sam, Châu Đốc"
   }
 ]

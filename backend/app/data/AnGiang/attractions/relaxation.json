@@ -328,7 +328,7 @@
   {
     "id": "ATTR_VN_91_30_4_PARK_CHAU_DOC_RIVER_JUNCTION",
     "destinationId": "VN_91",
-    "name": "Công viên 30/4 & Ngã ba sông Châu Đốc",
+    "name": "30/4 Park & Chau Doc River Junction",
     "nameEn": "30/4 Park & Chau Doc River Junction",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -340,7 +340,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 45,
@@ -377,9 +377,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+30+4+Chau+Doc",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Đường Lê Lợi, Phường Châu Phú B, Châu Đốc",
+    "address": "Le Loi Street, Chau Phu B Ward, Chau Doc",
     "addressEn": "Le Loi Street, Chau Phu B Ward, Chau Doc",
-    "description": "Công viên ven sông nhìn ra ngã ba sông Hậu và sông Châu Đốc, đẹp lúc hoàng hôn.",
+    "description": "A riverside park facing the junction of the Hau and Chau Doc rivers, best at sunset.",
     "descriptionEn": "A riverside park facing the junction of the Hau and Chau Doc rivers, best at sunset.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -418,12 +418,15 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+30+4+Chau+Doc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+30+4+Chau+Doc",
+    "descriptionVi": "Công viên ven sông nhìn ra ngã ba sông Hậu và sông Châu Đốc, đẹp lúc hoàng hôn.",
+    "nameVi": "Công viên 30/4 & Ngã ba sông Châu Đốc",
+    "addressVi": "Đường Lê Lợi, Phường Châu Phú B, Châu Đốc"
   },
   {
     "id": "ATTR_VN_91_THANH_LONG_WATER_PARK_CAM_MOUNTAIN",
     "destinationId": "VN_91",
-    "name": "Công viên nước Thanh Long (Núi Cấm)",
+    "name": "Thanh Long Water Park (Cam Mountain)",
     "nameEn": "Thanh Long Water Park (Cam Mountain)",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -477,9 +480,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Nuoc+Thanh+Long+Nui+Cam",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Núi Cấm, Thị xã Tịnh Biên, An Giang",
+    "address": "Cam Mountain, Tinh Bien, An Giang",
     "addressEn": "Cam Mountain, Tinh Bien, An Giang",
-    "description": "Công viên nước trên núi Cấm với hồ bơi và cầu trượt.",
+    "description": "A water park on Cam Mountain with pools and slides.",
     "descriptionEn": "A water park on Cam Mountain with pools and slides.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -502,6 +505,9 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Nuoc+Thanh+Long+Nui+Cam"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Nuoc+Thanh+Long+Nui+Cam",
+    "descriptionVi": "Công viên nước trên núi Cấm với hồ bơi và cầu trượt.",
+    "nameVi": "Công viên nước Thanh Long (Núi Cấm)",
+    "addressVi": "Núi Cấm, Thị xã Tịnh Biên, An Giang"
   }
 ]

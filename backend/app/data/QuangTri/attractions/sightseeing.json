@@ -603,7 +603,7 @@
     "id": "OTM_VN_44_N4801183023",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Vườn thực vật Phong Nha",
+    "name": "Phong Nha Botanic Garden",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.54798126220703,
@@ -666,9 +666,9 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Vuon+Thuc+Vat+Phong+Nha",
     "coordinateConflictKm": 2.92,
     "openingHoursSourceType": "user_provided_table",
-    "address": "Xã Phúc Trạch, Huyện Bố Trạch, Quảng Trị",
+    "address": "Phuc Trach Commune, Bo Trach District, Quang Tri",
     "addressEn": "Phuc Trach Commune, Bo Trach District, Quang Tri",
-    "description": "Vườn thực vật trong vùng Phong Nha có đường mòn xuyên rừng và thác Mơ.",
+    "description": "A botanic garden in the Phong Nha area with forest trails and Mo Waterfall.",
     "descriptionEn": "A botanic garden in the Phong Nha area with forest trails and Mo Waterfall.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -696,7 +696,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+    "descriptionVi": "Vườn thực vật trong vùng Phong Nha có đường mòn xuyên rừng và thác Mơ.",
+    "nameVi": "Vườn thực vật Phong Nha",
+    "addressVi": "Xã Phúc Trạch, Huyện Bố Trạch, Quảng Trị"
   },
   {
     "id": "OTM_VN_44_N4534959790",
@@ -1352,7 +1355,7 @@
     "id": "OTM_VN_44_N5538133321",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Làng bích họa Cảnh Dương",
+    "name": "Canh Duong Mural Village",
     "latitude": 17.87148666381836,
     "longitude": 106.44782257080078,
     "priceVnd": 0,
@@ -1372,7 +1375,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -1409,9 +1412,9 @@
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N5538133321",
     "coordinateKind": "OPENTRIPMAP_POINT",
     "coordinateConflictKm": 1.92,
-    "address": "Xã Cảnh Dương, Huyện Quảng Trạch, Quảng Trị",
+    "address": "Canh Duong Commune, Quang Trach District, Quang Tri",
     "addressEn": "Canh Duong Commune, Quang Trach District, Quang Tri",
-    "description": "Làng chài với những bức tường bích họa về đời sống biển.",
+    "description": "A fishing village whose walls are painted with scenes of life at sea.",
     "descriptionEn": "A fishing village whose walls are painted with scenes of life at sea.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -1435,13 +1438,16 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong",
+    "descriptionVi": "Làng chài với những bức tường bích họa về đời sống biển.",
+    "nameVi": "Làng bích họa Cảnh Dương",
+    "addressVi": "Xã Cảnh Dương, Huyện Quảng Trạch, Quảng Trị"
   },
   {
     "id": "OTM_VN_44_N8250669293",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Đèo Ngang & Hoành Sơn Quan",
+    "name": "Ngang Pass & Hoanh Son Gate",
     "latitude": 17.956344604492188,
     "longitude": 106.46968841552734,
     "priceVnd": 0,
@@ -1461,7 +1467,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -1498,9 +1504,9 @@
     "coordinateSourceUrl": "https://opentripmap.com/en/card/N8250669293",
     "coordinateKind": "OPENTRIPMAP_POINT",
     "coordinateConflictKm": 4.79,
-    "address": "Đèo Ngang, Huyện Quảng Trạch, Quảng Trị",
+    "address": "Ngang Pass, Quang Trach District, Quang Tri",
     "addressEn": "Ngang Pass, Quang Trach District, Quang Tri",
-    "description": "Con đèo nổi tiếng với cửa ải Hoành Sơn Quan, nhìn ra biển và dãy Hoành Sơn.",
+    "description": "The famous pass with the Hoanh Son gate, overlooking the sea and the Hoanh Son range.",
     "descriptionEn": "The famous pass with the Hoanh Son gate, overlooking the sea and the Hoanh Son range.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -1524,7 +1530,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang",
+    "descriptionVi": "Con đèo nổi tiếng với cửa ải Hoành Sơn Quan, nhìn ra biển và dãy Hoành Sơn.",
+    "nameVi": "Đèo Ngang & Hoành Sơn Quan",
+    "addressVi": "Đèo Ngang, Huyện Quảng Trạch, Quảng Trị"
   },
   {
     "id": "OTM_VN_44_N5656498421",
@@ -1930,7 +1939,7 @@
     "id": "OTM_VN_44_N5063396623",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Sông Chày - Hang Tối",
+    "name": "Chay River - Dark Cave",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.57378387451172,
@@ -1969,7 +1978,7 @@
     },
     "priceStatus": "KNOWN",
     "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
-    "priceNotes": "Standard tour (tour phổ thông): 150,000 VND low season to 270,000 VND peak season for visitors 1.3 m and over; child (1.1-1.3 m) 65,000-110,000 VND. The exploration tour with zipline and mud bath is 254,000-450,000 VND. vietnamtourism.com gives a single 350,000 VND fee. Table: 270,000 - 450,000 VND, 07:30 - 16:30. Jungle Boss low-season standard tour from 150,000 VND. Range spans both.",
+    "priceNotes": "Standard tour (tour pho thong): 150,000 VND low season to 270,000 VND peak season for visitors 1.3 m and over; child (1.1-1.3 m) 65,000-110,000 VND. The exploration tour with zipline and mud bath is 254,000-450,000 VND. vietnamtourism.com gives a single 350,000 VND fee. Table: 270,000 - 450,000 VND, 07:30 - 16:30. Jungle Boss low-season standard tour from 150,000 VND. Range spans both.",
     "priceCheckedOn": "2026-12-05",
     "openingHoursSourceUrl": null,
     "durationStatus": "SOURCED",
@@ -1998,9 +2007,9 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Song+Chay+Hang+Toi",
     "coordinateConflictKm": 3.45,
     "openingHoursSourceType": "user_provided_table",
-    "address": "Xã Phúc Trạch, Huyện Bố Trạch, Quảng Trị",
+    "address": "Phuc Trach Commune, Bo Trach District, Quang Tri",
     "addressEn": "Phuc Trach Commune, Bo Trach District, Quang Tri",
-    "description": "Tour chèo kayak trên sông Chày, tắm bùn trong Hang Tối và đu dây zipline.",
+    "description": "Kayaking on the Chay River, mud bathing in Dark Cave and a zipline.",
     "descriptionEn": "Kayaking on the Chay River, mud bathing in Dark Cave and a zipline.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -2028,7 +2037,10 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+    "descriptionVi": "Tour chèo kayak trên sông Chày, tắm bùn trong Hang Tối và đu dây zipline.",
+    "nameVi": "Sông Chày - Hang Tối",
+    "addressVi": "Xã Phúc Trạch, Huyện Bố Trạch, Quảng Trị"
   },
   {
     "id": "OTM_VN_44_N4318938089",
@@ -3308,7 +3320,7 @@
   {
     "id": "ATTR_VN_44_DONG_HOI_MARKET",
     "destinationId": "VN_44",
-    "name": "Chợ Đồng Hới",
+    "name": "Dong Hoi Market",
     "nameEn": "Dong Hoi Market",
     "city": "Phong Nha - Dong Hoi",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -3320,7 +3332,7 @@
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 05:00 - 19:00.",
+    "priceNotes": "Table: free; 05:00 - 19:00.",
     "openingHours": "05:00 - 19:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
@@ -3357,9 +3369,9 @@
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "address": "Đường Quách Xuân Kỳ, Phường Hải Đình, Đồng Hới",
+    "address": "Quach Xuan Ky Street, Hai Dinh Ward, Dong Hoi",
     "addressEn": "Quach Xuan Ky Street, Hai Dinh Ward, Dong Hoi",
-    "description": "Chợ lớn ven sông Nhật Lệ, nhiều hải sản tươi và món ăn sáng địa phương.",
+    "description": "A large market by the Nhat Le River with fresh seafood and local breakfasts.",
     "descriptionEn": "A large market by the Nhat Le River with fresh seafood and local breakfasts.",
     "descriptionProvenance": {
       "method": "team_written_summary",
@@ -3399,6 +3411,9 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi",
+    "descriptionVi": "Chợ lớn ven sông Nhật Lệ, nhiều hải sản tươi và món ăn sáng địa phương.",
+    "nameVi": "Chợ Đồng Hới",
+    "addressVi": "Đường Quách Xuân Kỳ, Phường Hải Đình, Đồng Hới"
   }
 ]
