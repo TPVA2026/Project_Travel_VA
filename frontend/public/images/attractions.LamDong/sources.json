@@ -1,5 +1,5 @@
 {
-  "note": "Photos from Wikimedia Commons under the licence shown per file. Credit the author and licence when reusing a photo.",
+  "note": "Photos from Wikimedia Commons (licence shown per file) and lead images of the travel articles named per file (sourceType web, rights stay with the publisher). Credit the source when reusing a photo.",
   "images": [
     {
       "placeId": "OTM_VN_68_N669359968",
@@ -446,6 +446,146 @@
           "license": "CC BY 3.0",
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_68_FRESH_GARDEN_DA_LAT",
+      "placeName": "Fresh Garden Da Lat",
+      "files": [
+        {
+          "file": "ATTR_VN_68_FRESH_GARDEN_DA_LAT_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.vietnambooking.com/du-lich/blog-du-lich/fresh-garden-da-lat.html",
+          "publisher": "vietnambooking.com",
+          "articleTitle": "Fresh Garden Đà Lạt cùng những thông tin thú vị bạn nên biết",
+          "imageUrl": "https://www.vietnambooking.com/wp-content/uploads/2023/08/fresh-garden-da-lat-1.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_68_LAM_VIEN_SQUARE",
+      "placeName": "Lam Vien Square",
+      "files": [
+        {
+          "file": "ATTR_VN_68_LAM_VIEN_SQUARE_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-1340",
+          "publisher": "mia.vn",
+          "articleTitle": "Quảng trường Lâm Viên - Biểu tượng của thành phố Đà Lạt thơ mộng",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-1634561275.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_68_MONGO_LAND_DA_LAT",
+      "placeName": "Mongo Land Da Lat",
+      "files": [
+        {
+          "file": "ATTR_VN_68_MONGO_LAND_DA_LAT_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.vietnambooking.com/du-lich/blog-du-lich/mongo-land-da-lat.html",
+          "publisher": "vietnambooking.com",
+          "articleTitle": "Khám phá “Tiểu vương quốc” Mongo Land Đà Lạt thơ mộng, xinh đẹp",
+          "imageUrl": "https://www.vietnambooking.com/wp-content/uploads/2023/08/mongo-land-da-lat-5.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_68_PUPPY_FARM",
+      "placeName": "Puppy Farm",
+      "files": [
+        {
+          "file": "ATTR_VN_68_PUPPY_FARM_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/nong-trai-cun-puppy-farm/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Nông trại cún Puppy Farm Đà Lạt có gì ngoài những chú chó dễ thương? – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/nong-trai-cun-puppy-farm-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N1152350875",
+      "placeName": "Lam Dong Museum",
+      "files": [
+        {
+          "file": "OTM_VN_68_N1152350875_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/bao-tang-lam-dong-da-lat/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Trải nghiệm các giá trị văn hóa đầy ấn tượng tại bảo tàng Lâm Đồng Đà Lạt – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/bao-tang-lam-dong-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N5065340922",
+      "placeName": "Cau Dat Tea Hill",
+      "files": [
+        {
+          "file": "OTM_VN_68_N5065340922_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/doi-che-cau-dat/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Đồi chè Cầu Đất – thiên đường săn mây và check in HOT nhất Đà Lạt – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/optimize_doi-che-cau-dat-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_68_N6547332885",
+      "placeName": "Clay Tunnel (Infinity Lake)",
+      "files": [
+        {
+          "file": "OTM_VN_68_N6547332885_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/duong-ham-dieu-khac-19769",
+          "publisher": "mia.vn",
+          "articleTitle": "Đường Hầm Điêu Khắc: Tuyệt tác kiến trúc phố núi mộng mơ",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/duong-ham-dieu-khac-tuyet-tac-kien-truc-pho-nui-mong-mo-1764990326.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
         }
       ]
     }

@@ -218,11 +218,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_BAO_NINH_BEACH_01.webp",
+        "alt": "Bao Ninh Beach",
+        "subject": "place",
+        "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/bien-bao-ninh",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "junglebosstours.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/bien-bao-ninh",
+        "publisher": "junglebosstours.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
@@ -300,11 +316,27 @@
     },
     "priceDisplay": "200,000 VND per person",
     "openingHoursEn": "08:00 - 16:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_OZO_PARK_01.webp",
+        "alt": "Ozo Park",
+        "subject": "place",
+        "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/ozo-park-quang-binh",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "junglebosstours.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/ozo-park-quang-binh",
+        "publisher": "junglebosstours.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
@@ -386,13 +418,29 @@
       "method": "team_assigned",
       "assignedOn": "2026-12-08"
     },
-    "priceDisplay": "225,000.0 VND per person",
+    "priceDisplay": "225,000 VND per person",
     "openingHoursEn": "07:00 - 21:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_BANG_HOT_SPRING_01.jpg",
+        "alt": "Bang Hot Spring",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/nghi-duong-tai-suoi-nuoc-nong-bang-quang-binh-dep-tua-chon-bong-lai-tien-canh-5990",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/nghi-duong-tai-suoi-nuoc-nong-bang-quang-binh-dep-tua-chon-bong-lai-tien-canh-5990",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",

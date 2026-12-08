@@ -94,11 +94,27 @@
       "writtenOn": "2026-12-08"
     },
     "descriptionReviewStatus": "team_reviewed",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_TAO_NGO_LAU_GA_01.jpg",
+        "alt": "Signature dish served at Tao Ngo Chicken Hotpot",
+        "subject": "signature_dish",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/quan-lau-ga-la-e-tao-ngo-da-lat-16331",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%203%20Thang%204%20Street%2C%20Da%20Lat",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/quan-lau-ga-la-e-tao-ngo-da-lat-16331",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%203%20Thang%204%20Street%2C%20Da%20Lat",

@@ -548,11 +548,27 @@
     },
     "priceDisplay": "120,000 VND per person",
     "openingHoursEn": "07:30 - 17:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/ATTR_VN_68_FRESH_GARDEN_DA_LAT_01.jpg",
+        "alt": "Fresh Garden Da Lat",
+        "subject": "place",
+        "sourceUrl": "https://www.vietnambooking.com/du-lich/blog-du-lich/fresh-garden-da-lat.html",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vietnambooking.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/fresh-garden-da-lat.html",
+        "publisher": "vietnambooking.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
@@ -633,13 +649,29 @@
       "method": "team_assigned",
       "assignedOn": "2026-12-08"
     },
-    "priceDisplay": "110,000.0 VND per person",
+    "priceDisplay": "110,000 VND per person",
     "openingHoursEn": "07:00 - 17:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/ATTR_VN_68_MONGO_LAND_DA_LAT_01.jpg",
+        "alt": "Mongo Land Da Lat",
+        "subject": "place",
+        "sourceUrl": "https://www.vietnambooking.com/du-lich/blog-du-lich/mongo-land-da-lat.html",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vietnambooking.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/mongo-land-da-lat.html",
+        "publisher": "vietnambooking.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
@@ -717,11 +749,27 @@
     },
     "priceDisplay": "100,000 VND per person",
     "openingHoursEn": "07:30 - 17:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/ATTR_VN_68_PUPPY_FARM_01.jpg",
+        "alt": "Puppy Farm",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/nong-trai-cun-puppy-farm/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/nong-trai-cun-puppy-farm/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",

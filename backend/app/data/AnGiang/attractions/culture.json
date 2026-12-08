@@ -1054,11 +1054,27 @@
     },
     "priceDisplay": "50,000 VND per person",
     "openingHoursEn": "07:00 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N6717760888_01.jpg",
+        "alt": "Tuc Dup Hill Historic Site",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-doi-tuc-dup-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Doi+Tuc+Dup",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-doi-tuc-dup-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Doi+Tuc+Dup",
@@ -1444,11 +1460,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "06:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N1812082284_01.jpg",
+        "alt": "Ta Pa Pagoda",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/chua-ta-pa-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Chua+Ta+Pa+Tri+Ton",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/chua-ta-pa-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Ta+Pa+Tri+Ton",
@@ -2991,11 +3023,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "06:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_W680976906_01.jpg",
+        "alt": "Lau Pagoda (Phuoc Lam Pagoda)",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/phuoc-lam-tu-chua-lau-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Chua+Lau+Tinh+Bien+An+Giang",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/phuoc-lam-tu-chua-lau-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Lau+Tinh+Bien+An+Giang",
@@ -9065,7 +9113,19 @@
     },
     "priceDisplay": "20,000 VND per person",
     "openingHoursEn": "07:30 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N4991925425_01.jpg",
+        "alt": "Cam Mountain",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/hanh-huong-nui-cam-tim-ve-noi-linh-thieng-va-ky-bi-o-vung-nam-bo-8401",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/",
@@ -9074,6 +9134,10 @@
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Nui+Cam",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/hanh-huong-nui-cam-tim-ve-noi-linh-thieng-va-ky-bi-o-vung-nam-bo-8401",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/",
@@ -9441,7 +9505,19 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N3913935263_01.jpg",
+        "alt": "Mubarak Mosque",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/thanh-duong-hoi-giao-mubarak-diem-den-linh-thieng-vung-chau-giang-11603",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
@@ -9450,6 +9526,10 @@
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Thanh+Duong+Mubarak+Chau+Giang",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/thanh-duong-hoi-giao-mubarak-diem-den-linh-thieng-vung-chau-giang-11603",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
@@ -10894,7 +10974,19 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "06:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N1814474832_01.jpg",
+        "alt": "Tay An Pagoda",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/chua-tay-an-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
@@ -10903,6 +10995,10 @@
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Chua+Tay+An+Nui+Sam",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/chua-tay-an-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
@@ -12462,11 +12558,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "06:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_HUYNH_DAO_PAGODA_01.jpg",
+        "alt": "Huynh Dao Pagoda",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/chua-huynh-dao-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/chua-huynh-dao-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc",

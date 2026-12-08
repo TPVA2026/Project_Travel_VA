@@ -444,9 +444,11 @@ def _photos(place_id, name, manifest, credits):
     out = []
     for url in manifest.get(place_id, []):
         credit = credits.get(url, {})
-        out.append({"url": url, "alt": ALT[credit.get("subject", "place")].format(name), "subject": credit.get("subject", "place"), "sourceUrl": credit.get("page"),
-                    "sourceType": "wikimedia_commons", "authorName": credit.get("author"),
-                    "license": credit.get("license"), "credit": credit.get("author"),
+        web = credit.get("sourceType") == "web"
+        out.append({"url": url, "alt": ALT[credit.get("subject", "place")].format(name), "subject": credit.get("subject", "place"),
+                    "sourceUrl": credit.get("page"), "sourceType": credit.get("sourceType", "wikimedia_commons"),
+                    "authorName": credit.get("author"), "license": credit.get("license"),
+                    "credit": credit.get("publisher") if web else credit.get("author"),
                     "verificationStatus": "reviewed"})
     return out
 
@@ -464,7 +466,8 @@ def _credits():
                     continue
                 found[f"/images/{path.parent.name}/{row['file']}"] = {
                     "page": row.get("sourceUrl"), "author": row.get("authorName"),
-                    "license": row.get("license"), "subject": row.get("subject", "place")}
+                    "license": row.get("license"), "subject": row.get("subject", "place"),
+                    "sourceType": row.get("sourceType", "wikimedia_commons"), "publisher": row.get("publisher")}
     return found
 
 
@@ -497,7 +500,7 @@ def enrich(folder, manifest, credits):
             row["interestTags"] = tags
             row["interestTagProvenance"] = {"method": "team_assigned", "assignedOn": WRITTEN_ON}
             row["googlemapid"] = row.get("googlemapid") or _maps(row["name"], address)
-            row["priceDisplay"] = "Free" if row["priceVnd"] == 0 else f'{row["priceVnd"]:,} VND per person'
+            row["priceDisplay"] = "Free" if row["priceVnd"] == 0 else f'{round(row["priceVnd"]):,} VND per person'
             row["openingHoursEn"] = row.get("openingHours")
             row["images"] = _photos(row["id"], row.get("nameEn") or row["name"], manifest, credits)
             row["sources"] = _sources(row, [row["googlemapid"], *(i["sourceUrl"] for i in row["images"] if i["sourceUrl"])])
@@ -513,7 +516,7 @@ def enrich(folder, manifest, credits):
         row["description"], row["descriptionEn"], row["descriptionVi"] = english, english, RESTAURANTS_VI[row["id"]]
         row["addressEn"] = row["address"]
         row["googlemapid"] = _maps(row["nameVi"], row["address"])
-        row["priceDisplay"] = f'About {row["avgPricePerPersonVnd"]:,} VND per person'
+        row["priceDisplay"] = f'About {round(row["avgPricePerPersonVnd"]):,} VND per person'
         row["priceDisplayEn"] = row["priceDisplay"]
         row["openingHoursEn"] = row["openingHours"]
         row["interestTags"] = CUISINE_TAGS
@@ -539,7 +542,7 @@ def enrich(folder, manifest, credits):
         row["googlemapid"] = row.get("googlemapid") or _maps(row["name"], row["address"])
         row["priceScope"] = "perRoomNight"
         row["images"] = _photos(row["id"], row.get("nameEn") or row["name"], manifest, credits)
-        row["sources"] = _sources(row, [row["googlemapid"], row["bookingUrl"]])
+        row["sources"] = _sources(row, [row["googlemapid"], row["bookingUrl"], *(i["sourceUrl"] for i in row["images"] if i["sourceUrl"])])
         row["preferredSourceUrl"] = row["bookingUrl"]
         counts["hotels"] += 1
     _write(path, rows)

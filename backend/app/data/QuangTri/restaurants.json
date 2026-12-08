@@ -139,11 +139,27 @@
       "writtenOn": "2026-12-08"
     },
     "descriptionReviewStatus": "team_reviewed",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/restaurants.QuangTri/REST_VN_44_CHAO_CANH_DONG_HOI_01.jpg",
+        "alt": "Signature dish served at Dong Hoi Chao Canh",
+        "subject": "signature_dish",
+        "sourceUrl": "https://mytour.vn/vi/blog/bai-viet/kham-pha-huong-vi-dac-san-chao-canh-tai-quang-binh.html",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mytour.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20canh%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Dong%20Hoi%20Market%2C%20Dong%20Hoi",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mytour.vn/vi/blog/bai-viet/kham-pha-huong-vi-dac-san-chao-canh-tai-quang-binh.html",
+        "publisher": "mytour.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20canh%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Dong%20Hoi%20Market%2C%20Dong%20Hoi",

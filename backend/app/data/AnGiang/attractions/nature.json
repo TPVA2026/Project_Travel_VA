@@ -623,11 +623,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_TRI_TON_PALM_FIELDS_SKY_GATE_01.jpg",
+        "alt": "Tri Ton Palm Fields & Sky Gate",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/cong-troi-tri-ton-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/cong-troi-tri-ton-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang",
@@ -706,11 +722,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_SOAI_SO_LAKE_01.jpg",
+        "alt": "Soai So Lake",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/ho-soai-so-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/ho-soai-so-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton",
@@ -789,11 +821,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 21:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_O_THUM_LAKE_01.jpg",
+        "alt": "O Thum Lake",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/ho-o-thum-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/ho-o-thum-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton",
@@ -872,11 +920,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "06:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_BUNG_BINH_THIEN_LAKE_01.jpg",
+        "alt": "Bung Binh Thien Lake",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/bung-binh-thien-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/bung-binh-thien-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang",

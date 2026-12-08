@@ -1,5 +1,5 @@
 {
-  "note": "Photos from Wikimedia Commons under the licence shown per file. Credit the author and licence when reusing a photo.",
+  "note": "Photos from Wikimedia Commons (licence shown per file) and lead images of the travel articles named per file (sourceType web, rights stay with the publisher). Credit the source when reusing a photo.",
   "images": [
     {
       "placeId": "OTM_VN_91_N6542793085",
@@ -202,6 +202,286 @@
           "license": "CC BY 2.0",
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_BUNG_BINH_THIEN_LAKE",
+      "placeName": "Bung Binh Thien Lake",
+      "files": [
+        {
+          "file": "ATTR_VN_91_BUNG_BINH_THIEN_LAKE_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/bung-binh-thien-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Kinh nghiệm đi Búng Bình Thiên: Hồ nước trời giữa lòng An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/11/bung-binh-thien-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_HUYNH_DAO_PAGODA",
+      "placeName": "Huynh Dao Pagoda",
+      "files": [
+        {
+          "file": "ATTR_VN_91_HUYNH_DAO_PAGODA_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/chua-huynh-dao-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Chiêm bái chùa Huỳnh Đạo: Ngôi chùa rồng độc đáo ở An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/10/chua-huynh-dao-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_O_THUM_LAKE",
+      "placeName": "O Thum Lake",
+      "files": [
+        {
+          "file": "ATTR_VN_91_O_THUM_LAKE_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/ho-o-thum-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Khám phá hồ Ô Thum: Viên ngọc ẩn giữa lòng An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/09/ho-o-thum-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_SOAI_SO_LAKE",
+      "placeName": "Soai So Lake",
+      "files": [
+        {
+          "file": "ATTR_VN_91_SOAI_SO_LAKE_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/ho-soai-so-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Hồ Soài So – Viên ngọc xanh giữa lòng Tri Tôn An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/10/ho-soai-so-thumb-1.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_THANH_LONG_WATER_PARK_CAM_MOUNTAIN",
+      "placeName": "Thanh Long Water Park (Cam Mountain)",
+      "files": [
+        {
+          "file": "ATTR_VN_91_THANH_LONG_WATER_PARK_CAM_MOUNTAIN_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/cong-vien-nuoc-thanh-long-nui-cam-moi-la-giua-long-thien-gam-son-8419",
+          "publisher": "mia.vn",
+          "articleTitle": "Công viên nước Thanh Long Núi Cấm mới lạ giữa lòng Thiên Gấm Sơn",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/cong-vien-nuoc-thanh-long-nui-cam-moi-la-giua-long-thien-gam-son-1661135393.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_TINH_BIEN_MARKET",
+      "placeName": "Tinh Bien Market",
+      "files": [
+        {
+          "file": "ATTR_VN_91_TINH_BIEN_MARKET_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/cho-tinh-bien-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Chợ Tịnh Biên: Thiên đường mua sắm vùng biên An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/11/cho-tinh-bien-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_TRI_TON_PALM_FIELDS_SKY_GATE",
+      "placeName": "Tri Ton Palm Fields & Sky Gate",
+      "files": [
+        {
+          "file": "ATTR_VN_91_TRI_TON_PALM_FIELDS_SKY_GATE_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/cong-troi-tri-ton-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Cổng trời Tri Tôn: Điểm check-in siêu HOT ở An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/10/cong-troi-tri-ton-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_N1812082284",
+      "placeName": "Ta Pa Pagoda",
+      "files": [
+        {
+          "file": "OTM_VN_91_N1812082284_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/chua-ta-pa-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Chùa Tà Pạ: Ngôi chùa Khmer tuyệt đẹp giữa lòng An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/09/chua-ta-pa-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_N1814474832",
+      "placeName": "Tay An Pagoda",
+      "files": [
+        {
+          "file": "OTM_VN_91_N1814474832_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/chua-tay-an-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Chùa Tây An: Cổ tự có kiến trúc độc đáo tại núi Sam An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/10/chua-Tay-An-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_N3913935263",
+      "placeName": "Mubarak Mosque",
+      "files": [
+        {
+          "file": "OTM_VN_91_N3913935263_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/thanh-duong-hoi-giao-mubarak-diem-den-linh-thieng-vung-chau-giang-11603",
+          "publisher": "mia.vn",
+          "articleTitle": "Thánh đường Hồi giáo Mubarak, điểm đến linh thiêng vùng Châu Giang",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/thanh-duong-hoi-giao-mubarak-diem-den-linh-thieng-vung-chau-giang-1668536497.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_N4991925425",
+      "placeName": "Cam Mountain",
+      "files": [
+        {
+          "file": "OTM_VN_91_N4991925425_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/hanh-huong-nui-cam-tim-ve-noi-linh-thieng-va-ky-bi-o-vung-nam-bo-8401",
+          "publisher": "mia.vn",
+          "articleTitle": "Hành hương Núi Cấm, tìm về nơi linh thiêng và kỳ bí ở vùng Nam Bộ",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/hanh-huong-nui-cam-tim-ve-noi-linh-thieng-va-ky-bi-o-vung-nam-bo-1660155708.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_N5520336324",
+      "placeName": "Chau Doc Floating Village",
+      "files": [
+        {
+          "file": "OTM_VN_91_N5520336324_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.vietnambooking.com/du-lich/blog-du-lich/lang-be-chau-doc.html",
+          "publisher": "vietnambooking.com",
+          "articleTitle": "Làng bè Châu Đốc có gì? Trọn bộ kinh nghiệm du lịch cho bạn",
+          "imageUrl": "https://www.vietnambooking.com/wp-content/uploads/2023/10/lang-be-chau-doc-2.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_N6717760888",
+      "placeName": "Tuc Dup Hill Historic Site",
+      "files": [
+        {
+          "file": "OTM_VN_91_N6717760888_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-doi-tuc-dup-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Cẩm nang đi Khu du lịch Đồi Tức Dụp nổi tiếng An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/10/khu-du-lich-doi-tuc-dup-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_W680976906",
+      "placeName": "Lau Pagoda (Phuoc Lam Pagoda)",
+      "files": [
+        {
+          "file": "OTM_VN_91_W680976906_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/phuoc-lam-tu-chua-lau-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Phước Lâm Tự – chùa Lầu: Ngôi chùa độc đáo ở An Giang – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/10/phuoc-lam-tu-chua-lau-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
         }
       ]
     }

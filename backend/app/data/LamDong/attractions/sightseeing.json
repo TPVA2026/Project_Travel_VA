@@ -2171,7 +2171,7 @@
       "method": "team_assigned",
       "assignedOn": "2026-12-08"
     },
-    "priceDisplay": "45,000.0 VND per person",
+    "priceDisplay": "45,000 VND per person",
     "openingHoursEn": "07:00 - 17:30",
     "images": [
       {
@@ -5368,11 +5368,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/ATTR_VN_68_LAM_VIEN_SQUARE_01.jpg",
+        "alt": "Lam Vien Square",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-1340",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-1340",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",

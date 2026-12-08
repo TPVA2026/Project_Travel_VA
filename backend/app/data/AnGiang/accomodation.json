@@ -74,7 +74,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Chau+Doc+Hotel+Chau+Doc",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.AnGiang/HOTEL_VN_91_VICTORIA_01.jpg",
+        "alt": "Victoria Chau Doc Hotel",
+        "subject": "place",
+        "sourceUrl": "https://www.trip.com/hotels/chau-doc-hotel-detail-3108696/victoria-chau-doc-hotel/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.booking.com/hotel/vn/victoria-chau-doc.html",
@@ -87,6 +99,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Victoria+Chau+Doc+Hotel+Chau+Doc",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.trip.com/hotels/chau-doc-hotel-detail-3108696/victoria-chau-doc-hotel/",
+        "publisher": "trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Chau+Doc+Hotel+Chau+Doc",
@@ -261,7 +277,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Paris+Hotel+Chau+Doc+Chau+Doc",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.AnGiang/HOTEL_VN_91_PARIS_01.jpg",
+        "alt": "Paris Hotel Chau Doc",
+        "subject": "place",
+        "sourceUrl": "https://sg.trip.com/hotels/chau-doc-hotel-detail-117602405/paris-hotel/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.booking.com/hotel/vn/paris-chau-doc.html",
@@ -274,6 +302,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Paris+Hotel+Chau+Doc+Chau+Doc",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://sg.trip.com/hotels/chau-doc-hotel-detail-117602405/paris-hotel/",
+        "publisher": "sg.trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Paris+Hotel+Chau+Doc+Chau+Doc",
@@ -354,7 +386,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=The+CK+Hotel+Chau+Doc",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.AnGiang/HOTEL_VN_91_CK_01.jpg",
+        "alt": "The CK Hotel",
+        "subject": "place",
+        "sourceUrl": "https://www.trip.com/hotels/chau-doc-hotel-detail-9715283/trung-nguyen-hotel/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.booking.com/hotel/vn/trung-nguyen.html",
@@ -367,6 +411,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=The+CK+Hotel+Chau+Doc",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.trip.com/hotels/chau-doc-hotel-detail-9715283/trung-nguyen-hotel/",
+        "publisher": "trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=The+CK+Hotel+Chau+Doc",
@@ -447,7 +495,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Dong+Bao+Hotel+Chau+Doc",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.AnGiang/HOTEL_VN_91_DONG_BAO_01.jpg",
+        "alt": "Dong Bao Hotel",
+        "subject": "place",
+        "sourceUrl": "https://sg.trip.com/hotels/chau-doc-hotel-detail-10934842/dong-bao-hotel-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.booking.com/hotel/vn/dong-bao.html",
@@ -460,6 +520,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Dong+Bao+Hotel+Chau+Doc",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://sg.trip.com/hotels/chau-doc-hotel-detail-10934842/dong-bao-hotel-an-giang/",
+        "publisher": "sg.trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Dong+Bao+Hotel+Chau+Doc",
@@ -1487,7 +1551,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Murray+Guesthouse+Chau+Doc+Chau+Doc",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.AnGiang/HOTEL_VN_91_MURRAY_GUESTHOUSE_CHAU_DOC_01.jpg",
+        "alt": "Murray Guesthouse Chau Doc",
+        "subject": "place",
+        "sourceUrl": "https://www.trip.com/hotels/chau-doc-hotel-detail-3690166/murray-guesthouse/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Murray+Guesthouse+Chau+Doc",
@@ -1496,6 +1572,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Murray+Guesthouse+Chau+Doc+Chau+Doc",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.trip.com/hotels/chau-doc-hotel-detail-3690166/murray-guesthouse/",
+        "publisher": "trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Murray+Guesthouse+Chau+Doc+Chau+Doc",
@@ -1764,7 +1844,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Nui+Sam+Lodge+Chau+Doc",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.AnGiang/HOTEL_VN_91_VICTORIA_NUI_SAM_LODGE_HANG_TIEU_CHUAN_01.jpg",
+        "alt": "Victoria Nui Sam Lodge",
+        "subject": "place",
+        "sourceUrl": "https://www.trip.com/hotels/chau-doc-hotel-detail-1470510/victoria-nui-sam-lodge/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Victoria+Nui+Sam+Lodge",
@@ -1773,6 +1865,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Victoria+Nui+Sam+Lodge+Chau+Doc",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.trip.com/hotels/chau-doc-hotel-detail-1470510/victoria-nui-sam-lodge/",
+        "publisher": "trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Nui+Sam+Lodge+Chau+Doc",

@@ -1,0 +1,125 @@
+{
+  "note": "Photos from Wikimedia Commons (licence shown per file) and lead images of the travel articles named per file (sourceType web, rights stay with the publisher). Credit the source when reusing a photo.",
+  "images": [
+    {
+      "placeId": "HOTEL_VN_91_CK",
+      "placeName": "The CK Hotel",
+      "files": [
+        {
+          "file": "HOTEL_VN_91_CK_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.trip.com/hotels/chau-doc-hotel-detail-9715283/trung-nguyen-hotel/",
+          "publisher": "trip.com",
+          "articleTitle": "The CK Hotel (Chau Doc) - Prices, Reviews & Deals 2026 | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0585z12000ht8nhs2EECB_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_91_DONG_BAO",
+      "placeName": "Dong Bao Hotel",
+      "files": [
+        {
+          "file": "HOTEL_VN_91_DONG_BAO_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://sg.trip.com/hotels/chau-doc-hotel-detail-10934842/dong-bao-hotel-an-giang/",
+          "publisher": "trip.com",
+          "articleTitle": "Dong Bao Hotel, Chau Doc: Price & 2026 Deals | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0223612000ud8xaqy6DA0_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_91_MURRAY_GUESTHOUSE_CHAU_DOC",
+      "placeName": "Murray Guesthouse Chau Doc",
+      "files": [
+        {
+          "file": "HOTEL_VN_91_MURRAY_GUESTHOUSE_CHAU_DOC_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.trip.com/hotels/chau-doc-hotel-detail-3690166/murray-guesthouse/",
+          "publisher": "trip.com",
+          "articleTitle": "Murray Guesthouse (Chau Doc) - Prices, Reviews & Deals 2026 | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0220e12000l0p7u5dB8F1_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_91_PARIS",
+      "placeName": "Paris Hotel Chau Doc",
+      "files": [
+        {
+          "file": "HOTEL_VN_91_PARIS_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://sg.trip.com/hotels/chau-doc-hotel-detail-117602405/paris-hotel/",
+          "publisher": "trip.com",
+          "articleTitle": "Paris Hotel, Chau Doc: Price & 2026 Deals | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0220812000kymthp0D316_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_91_VICTORIA",
+      "placeName": "Victoria Chau Doc Hotel",
+      "files": [
+        {
+          "file": "HOTEL_VN_91_VICTORIA_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.trip.com/hotels/chau-doc-hotel-detail-3108696/victoria-chau-doc-hotel/",
+          "publisher": "trip.com",
+          "articleTitle": "Victoria Chau Doc Hotel in Chau Doc - Rates, Reviews, and Deals | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/1mc5012000bd4cw2k88FF_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_91_VICTORIA_NUI_SAM_LODGE_HANG_TIEU_CHUAN",
+      "placeName": "Victoria Nui Sam Lodge",
+      "files": [
+        {
+          "file": "HOTEL_VN_91_VICTORIA_NUI_SAM_LODGE_HANG_TIEU_CHUAN_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.trip.com/hotels/chau-doc-hotel-detail-1470510/victoria-nui-sam-lodge/",
+          "publisher": "trip.com",
+          "articleTitle": "Victoria Nui Sam Lodge in Vinh Te - Rates, Reviews, and Deals | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/1mc0e12000bdaipyo8F68_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}

@@ -182,9 +182,21 @@
       "method": "team_assigned",
       "assignedOn": "2026-12-08"
     },
-    "priceDisplay": "130,000.0 VND per person",
+    "priceDisplay": "130,000 VND per person",
     "openingHoursEn": "07:45 - 16:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N4387487189_01.jpg",
+        "alt": "Mooc Spring",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/chiem-nguong-suoi-nuoc-mooc-quang-binh-dep-nhu-tien-canh-5989",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
@@ -193,6 +205,10 @@
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Suoi+Nuoc+Mooc+Phong+Nha",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/chiem-nguong-suoi-nuoc-mooc-quang-binh-dep-nhu-tien-canh-5989",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
@@ -329,11 +345,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N4409318889_01.jpg",
+        "alt": "Eight Ladies Cave (Hang Tam Co)",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/hang-tam-co-quang-binh-bi-trang-anh-hung-tuoi-20-6040",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Hang+Tam+Co+Phong+Nha",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/hang-tam-co-quang-binh-bi-trang-anh-hung-tuoi-20-6040",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Hang+Tam+Co+Phong+Nha",
@@ -721,11 +753,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N2495002567_01.jpg",
+        "alt": "Vung Chua - Yen Island (General Vo Nguyen Giap's resting place)",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/vung-chua-dao-yen-quang-binh-vung-dat-yen-binh-khien-bao-nguoi-me-dam-5764",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Vung+Chua+Dao+Yen",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/vung-chua-dao-yen-quang-binh-vung-dat-yen-binh-khien-bao-nguoi-me-dam-5764",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Vung+Chua+Dao+Yen",
@@ -2277,11 +2325,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:30 - 11:30 ; 13:30 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_W975348817_01.jpg",
+        "alt": "Quang Binh General Museum",
+        "subject": "place",
+        "sourceUrl": "https://vtcnews.vn/anh-dau-tu-hang-chuc-ty-dong-bao-tang-o-quang-binh-xay-xong-lai-bo-hoang-ar429024.html",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vtcnews.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Tong+Hop+Quang+Binh",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vtcnews.vn/anh-dau-tu-hang-chuc-ty-dong-bao-tang-o-quang-binh-xay-xong-lai-bo-hoang-ar429024.html",
+        "publisher": "vtcnews.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Tong+Hop+Quang+Binh",
@@ -2524,7 +2588,19 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_W343077412_01.jpg",
+        "alt": "Tam Toa Church Ruins",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/nha-tho-tam-toa-quang-binh-voi-ve-dep-co-kinh-ben-dong-nhat-le-5966",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://vinpearl.com/vi/kham-pha-ve-dep-doc-dao-cua-nha-tho-tam-toa-quang-binh",
@@ -2533,6 +2609,10 @@
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Tam+Toa+Dong+Hoi",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/nha-tho-tam-toa-quang-binh-voi-ve-dep-co-kinh-ben-dong-nhat-le-5966",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://vinpearl.com/vi/kham-pha-ve-dep-doc-dao-cua-nha-tho-tam-toa-quang-binh",
@@ -3462,11 +3542,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_GENERAL_VO_NGUYEN_GIAP_MEMORIAL_HOUSE_01.jpg",
+        "alt": "General Vo Nguyen Giap Memorial House",
+        "subject": "place",
+        "sourceUrl": "https://plo.vn/nguoi-gan-50-nam-giu-lua-nha-luu-niem-dai-tuong-vo-nguyen-giap-post775633.html",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "plo.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://plo.vn/nguoi-gan-50-nam-giu-lua-nha-luu-niem-dai-tuong-vo-nguyen-giap-post775633.html",
+        "publisher": "plo.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap",

@@ -1,5 +1,5 @@
 {
-  "note": "Photos from Wikimedia Commons under the licence shown per file. Credit the author and licence when reusing a photo.",
+  "note": "Photos from Wikimedia Commons (licence shown per file) and lead images of the travel articles named per file (sourceType web, rights stay with the publisher). Credit the source when reusing a photo.",
   "images": [
     {
       "placeId": "OTM_VN_44_Q20025373",
@@ -172,6 +172,326 @@
           "license": "CC BY 3.0",
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_44_BANG_HOT_SPRING",
+      "placeName": "Bang Hot Spring",
+      "files": [
+        {
+          "file": "ATTR_VN_44_BANG_HOT_SPRING_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/nghi-duong-tai-suoi-nuoc-nong-bang-quang-binh-dep-tua-chon-bong-lai-tien-canh-5990",
+          "publisher": "mia.vn",
+          "articleTitle": "Nghỉ dưỡng tại Suối nước nóng Bang Quảng Bình đẹp tựa chốn bồng lai tiên cảnh",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/nghi-duong-tai-suoi-nuoc-nong-bang-quang-binh-dep-tua-chon-bong-lai-tien-canh-1653413722.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_44_BAO_NINH_BEACH",
+      "placeName": "Bao Ninh Beach",
+      "files": [
+        {
+          "file": "ATTR_VN_44_BAO_NINH_BEACH_01.webp",
+          "sourceType": "web",
+          "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/bien-bao-ninh",
+          "publisher": "junglebosstours.com",
+          "articleTitle": "Biển Bảo Ninh Đồng Hới có gì chơi? Cẩm nang du lịch năm 2026",
+          "imageUrl": "https://cms.junglebosstours.com/assets/5ab70b15-fe10-4c43-a048-bf71dab5b2c8.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_44_GENERAL_VO_NGUYEN_GIAP_MEMORIAL_HOUSE",
+      "placeName": "General Vo Nguyen Giap Memorial House",
+      "files": [
+        {
+          "file": "ATTR_VN_44_GENERAL_VO_NGUYEN_GIAP_MEMORIAL_HOUSE_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://plo.vn/nguoi-gan-50-nam-giu-lua-nha-luu-niem-dai-tuong-vo-nguyen-giap-post775633.html",
+          "publisher": "plo.vn",
+          "articleTitle": "Người gần 50 năm 'giữ lửa' Nhà lưu niệm Đại tướng Võ Nguyên Giáp",
+          "imageUrl": "https://cdn2.tuoitre.vn/plo/image/Uploaded/baothienctv/2024_02_07/nguoi-50-nam-giu-lua-nha-luu-niem-dai-tuong-vo-nguyen-giap-6256.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_44_HAVA_VALLEY",
+      "placeName": "Hava Valley",
+      "files": [
+        {
+          "file": "ATTR_VN_44_HAVA_VALLEY_01.webp",
+          "sourceType": "web",
+          "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/hava-quang-binh",
+          "publisher": "junglebosstours.com",
+          "articleTitle": "Thung Lũng Hava Quảng Bình 2026: Giá Vé, Chơi Gì & Kinh Nghiệm",
+          "imageUrl": "https://cms.junglebosstours.com/assets/9dedd9be-1e88-477a-8d76-2c48bdaf72f9.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_44_OZO_PARK",
+      "placeName": "Ozo Park",
+      "files": [
+        {
+          "file": "ATTR_VN_44_OZO_PARK_01.webp",
+          "sourceType": "web",
+          "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/ozo-park-quang-binh",
+          "publisher": "junglebosstours.com",
+          "articleTitle": "Review Ozo Park Quảng Bình: Giá vé, các trò chơi & kinh nghiệm",
+          "imageUrl": "https://cms.junglebosstours.com/assets/1e075592-7127-4f30-b853-5bca6fe659f9.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_44_QUANG_PHU_SAND_DUNES",
+      "placeName": "Quang Phu Sand Dunes",
+      "files": [
+        {
+          "file": "ATTR_VN_44_QUANG_PHU_SAND_DUNES_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/con-cat-quang-phu-thien-duong-cat-voi-nhung-khoanh-khac-vo-cung-dang-nho-5817",
+          "publisher": "mia.vn",
+          "articleTitle": "Đồi cát Quang Phú, “tiểu sa mạc” giữa lòng Quảng Bình",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/con-cat-quang-phu-thien-duong-cat-voi-nhung-khoanh-khac-vo-cung-dang-nho-1652817245.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N2495002567",
+      "placeName": "Vung Chua - Yen Island (General Vo Nguyen Giap's resting place)",
+      "files": [
+        {
+          "file": "OTM_VN_44_N2495002567_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/vung-chua-dao-yen-quang-binh-vung-dat-yen-binh-khien-bao-nguoi-me-dam-5764",
+          "publisher": "mia.vn",
+          "articleTitle": "Vũng Chùa - Đảo Yến Quảng Bình, vùng đất yên bình khiến bao người mê đắm",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/vung-chua-dao-yen-quang-binh-vung-dat-yen-binh-khien-bao-nguoi-me-dam-1652780218.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N3499399985",
+      "placeName": "Tien Son Cave",
+      "files": [
+        {
+          "file": "OTM_VN_44_N3499399985_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/dong-tien-son-quang-binh-19622",
+          "publisher": "mia.vn",
+          "articleTitle": "Động Tiên Sơn Quảng Bình: Tuyệt tác cho người mê thiên nhiên",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/dong-tien-son-quang-binh-tuyet-tac-cho-nguoi-me-thien-nhien-1763110409.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N4387487189",
+      "placeName": "Mooc Spring",
+      "files": [
+        {
+          "file": "OTM_VN_44_N4387487189_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/chiem-nguong-suoi-nuoc-mooc-quang-binh-dep-nhu-tien-canh-5989",
+          "publisher": "mia.vn",
+          "articleTitle": "Chiêm ngưỡng Suối nước Moọc Quảng Bình đẹp như tiên cảnh",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/chiem-nguong-suoi-nuoc-mooc-quang-binh-dep-nhu-tien-canh-1653413107.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N4409318889",
+      "placeName": "Eight Ladies Cave (Hang Tam Co)",
+      "files": [
+        {
+          "file": "OTM_VN_44_N4409318889_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/hang-tam-co-quang-binh-bi-trang-anh-hung-tuoi-20-6040",
+          "publisher": "mia.vn",
+          "articleTitle": "Hang Tám Cô Quảng Bình, bi tráng anh hùng tuổi 20",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/hang-tam-co-quang-binh-bi-trang-anh-hung-tuoi-20-1653916600.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N4801183023",
+      "placeName": "Phong Nha Botanic Garden",
+      "files": [
+        {
+          "file": "OTM_VN_44_N4801183023_01.webp",
+          "sourceType": "web",
+          "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-thuc-vat-phong-nha",
+          "publisher": "junglebosstours.com",
+          "articleTitle": "Kinh nghiệm khám phá vườn thực vật Phong Nha chi tiết 2026",
+          "imageUrl": "https://cms.junglebosstours.com/assets/75a29caf-cad5-4565-90e9-959596d8bb9d.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N5063396623",
+      "placeName": "Chay River - Dark Cave",
+      "files": [
+        {
+          "file": "OTM_VN_44_N5063396623_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/song-chay-hang-toi",
+          "publisher": "junglebosstours.com",
+          "articleTitle": "Sông Chày - Hang Tối Phong Nha: Giá vé, trò chơi và kinh nghiệm mới nhất",
+          "imageUrl": "https://cms.junglebosstours.com/assets/46b909de-98ef-4319-b851-6bf2cf6e8c88.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N5538133321",
+      "placeName": "Canh Duong Mural Village",
+      "files": [
+        {
+          "file": "OTM_VN_44_N5538133321_01.webp",
+          "sourceType": "web",
+          "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/lang-bich-hoa-canh-duong",
+          "publisher": "junglebosstours.com",
+          "articleTitle": "Cẩm nang du lịch Làng bích họa Cảnh Dương Quảng Trị 2026",
+          "imageUrl": "https://cms.junglebosstours.com/assets/68a4884c-0a87-4e82-9c55-40ef811b9732.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_N8250669293",
+      "placeName": "Ngang Pass & Hoanh Son Gate",
+      "files": [
+        {
+          "file": "OTM_VN_44_N8250669293_01.webp",
+          "sourceType": "web",
+          "sourceUrl": "https://nhandan.vn/qua-deo-ngang-ghe-hoanh-son-quan-post806655.html",
+          "publisher": "nhandan.vn",
+          "articleTitle": "Qua đèo Ngang ghé Hoành Sơn quan",
+          "imageUrl": "https://cdn.nhandan.vn/images/IvCZyovHroGqKo00FqhL-N-aOWj8wihIwVjITpin9sMGGSLtp2JZxiwsuLBieYyTDbHhCLpUuJCdW_tMrwnilg/112-8798.jpg.webp",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_W343077412",
+      "placeName": "Tam Toa Church Ruins",
+      "files": [
+        {
+          "file": "OTM_VN_44_W343077412_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/nha-tho-tam-toa-quang-binh-voi-ve-dep-co-kinh-ben-dong-nhat-le-5966",
+          "publisher": "mia.vn",
+          "articleTitle": "Nhà thờ Tam Tòa Quảng Bình với vẻ đẹp cổ kính bên dòng Nhật Lệ",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/nha-tho-tam-toa-quang-binh-voi-ve-dep-co-kinh-ben-dong-nhat-le-1653390881.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_44_W975348817",
+      "placeName": "Quang Binh General Museum",
+      "files": [
+        {
+          "file": "OTM_VN_44_W975348817_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vtcnews.vn/anh-dau-tu-hang-chuc-ty-dong-bao-tang-o-quang-binh-xay-xong-lai-bo-hoang-ar429024.html",
+          "publisher": "vtcnews.vn",
+          "articleTitle": "Ảnh: Đầu tư hàng chục tỷ đồng, bảo tàng ở Quảng Bình xây xong lại bỏ không",
+          "imageUrl": "https://cdn-i.vtcnews.vn/files/vanvuong/2018/09/28/_mg_3991-1551251.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
         }
       ]
     }

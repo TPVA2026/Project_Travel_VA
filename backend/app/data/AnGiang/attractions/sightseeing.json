@@ -2120,7 +2120,19 @@
     },
     "priceDisplay": "200,000 VND per person",
     "openingHoursEn": "06:00 - 17:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N5520336324_01.jpg",
+        "alt": "Chau Doc Floating Village",
+        "subject": "place",
+        "sourceUrl": "https://www.vietnambooking.com/du-lich/blog-du-lich/lang-be-chau-doc.html",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vietnambooking.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
@@ -2129,6 +2141,10 @@
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Lang+Noi+Chau+Doc",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/lang-be-chau-doc.html",
+        "publisher": "vietnambooking.com"
       }
     ],
     "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
@@ -2355,11 +2371,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "06:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_TINH_BIEN_MARKET_01.jpg",
+        "alt": "Tinh Bien Market",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/cho-tinh-bien-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/cho-tinh-bien-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang",

@@ -685,7 +685,19 @@
     },
     "priceDisplay": "40,000 VND per person",
     "openingHoursEn": "07:30 - 16:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N4801183023_01.webp",
+        "alt": "Phong Nha Botanic Garden",
+        "subject": "place",
+        "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-thuc-vat-phong-nha",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "junglebosstours.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
@@ -694,6 +706,10 @@
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Vuon+Thuc+Vat+Phong+Nha",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-thuc-vat-phong-nha",
+        "publisher": "junglebosstours.com"
       }
     ],
     "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
@@ -1431,11 +1447,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N5538133321_01.webp",
+        "alt": "Canh Duong Mural Village",
+        "subject": "place",
+        "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/lang-bich-hoa-canh-duong",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "junglebosstours.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/lang-bich-hoa-canh-duong",
+        "publisher": "junglebosstours.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong",
@@ -1523,11 +1555,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N8250669293_01.webp",
+        "alt": "Ngang Pass & Hoanh Son Gate",
+        "subject": "place",
+        "sourceUrl": "https://nhandan.vn/qua-deo-ngang-ghe-hoanh-son-quan-post806655.html",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "nhandan.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://nhandan.vn/qua-deo-ngang-ghe-hoanh-son-quan-post806655.html",
+        "publisher": "nhandan.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang",
@@ -2024,9 +2072,21 @@
       "method": "team_assigned",
       "assignedOn": "2026-12-08"
     },
-    "priceDisplay": "300,000.0 VND per person",
+    "priceDisplay": "300,000 VND per person",
     "openingHoursEn": "07:30 - 16:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N5063396623_01.jpg",
+        "alt": "Chay River - Dark Cave",
+        "subject": "place",
+        "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/song-chay-hang-toi",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "junglebosstours.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
@@ -2035,6 +2095,10 @@
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Song+Chay+Hang+Toi",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/song-chay-hang-toi",
+        "publisher": "junglebosstours.com"
       }
     ],
     "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",

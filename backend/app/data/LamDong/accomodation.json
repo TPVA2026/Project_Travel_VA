@@ -722,7 +722,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Ken%27s+House+Backpackers+Da+Lat",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_KEN_S_HOUSE_BACKPACKERS_01.jpg",
+        "alt": "Ken's House Backpackers",
+        "subject": "place",
+        "sourceUrl": "https://us.trip.com/hotels/dalat-hotel-detail-3506209/ken-s-house-backpackers-downtown/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Kens+House+Backpackers+Da+Lat",
@@ -731,6 +743,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Ken%27s+House+Backpackers+Da+Lat",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://us.trip.com/hotels/dalat-hotel-detail-3506209/ken-s-house-backpackers-downtown/",
+        "publisher": "us.trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Ken%27s+House+Backpackers+Da+Lat",
@@ -1120,7 +1136,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Iris+Dalat+Hotel+Da+Lat",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_IRIS_DALAT_HOTEL_01.jpg",
+        "alt": "Iris Dalat Hotel",
+        "subject": "place",
+        "sourceUrl": "https://us.trip.com/hotels/dalat-hotel-detail-6133811/iris-dalat-hotel/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Iris+Dalat+Hotel",
@@ -1129,6 +1157,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Iris+Dalat+Hotel+Da+Lat",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://us.trip.com/hotels/dalat-hotel-detail-6133811/iris-dalat-hotel/",
+        "publisher": "us.trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Iris+Dalat+Hotel+Da+Lat",
@@ -1616,7 +1648,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Du+Parc+Hotel+Dalat+Da+Lat",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_DU_PARC_HOTEL_DALAT_01.jpg",
+        "alt": "Du Parc Hotel Dalat",
+        "subject": "place",
+        "sourceUrl": "https://ph.trip.com/hotels/dalat-hotel-detail-993584/du-parc-hotel-dalat",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Du+Parc+Hotel+Dalat",
@@ -1625,6 +1669,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Du+Parc+Hotel+Dalat+Da+Lat",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://ph.trip.com/hotels/dalat-hotel-detail-993584/du-parc-hotel-dalat",
+        "publisher": "ph.trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Du+Parc+Hotel+Dalat+Da+Lat",
@@ -1838,7 +1886,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Saphir+Dalat+Hotel+Da+Lat",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_SAPHIR_DALAT_HOTEL_01.jpg",
+        "alt": "Saphir Dalat Hotel",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/mot-saphir-dalat-hotel-noi-bat-kien-truc-phap-co-xua-6103",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Saphir+Dalat+Hotel",
@@ -1847,6 +1907,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Saphir+Dalat+Hotel+Da+Lat",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/mot-saphir-dalat-hotel-noi-bat-kien-truc-phap-co-xua-6103",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Saphir+Dalat+Hotel+Da+Lat",
@@ -2112,7 +2176,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Swiss-Belresort+Tuyen+Lam+Da+Lat",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_SWISS_BELRESORT_TUYEN_LAM_01.jpg",
+        "alt": "Swiss-Belresort Tuyen Lam",
+        "subject": "place",
+        "sourceUrl": "https://www.trip.com/hotels/dalat-hotel-detail-4122962/swiss-belresort-tuyen-lam/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Swiss-Belresort+Tuyen+Lam+Da+Lat",
@@ -2121,6 +2197,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Swiss-Belresort+Tuyen+Lam+Da+Lat",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.trip.com/hotels/dalat-hotel-detail-4122962/swiss-belresort-tuyen-lam/",
+        "publisher": "trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Swiss-Belresort+Tuyen+Lam+Da+Lat",
@@ -2483,7 +2563,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Dalat+Palace+Heritage+Hotel+Da+Lat",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_DALAT_PALACE_HERITAGE_HOTEL_01.jpg",
+        "alt": "Dalat Palace Heritage Hotel",
+        "subject": "place",
+        "sourceUrl": "https://ph.trip.com/hotels/dalat-hotel-detail-993587/dalat-palace-heritage-hotel",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Dalat+Palace+Heritage+Hotel",
@@ -2492,6 +2584,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Dalat+Palace+Heritage+Hotel+Da+Lat",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://ph.trip.com/hotels/dalat-hotel-detail-993587/dalat-palace-heritage-hotel",
+        "publisher": "ph.trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Dalat+Palace+Heritage+Hotel+Da+Lat",
@@ -2561,7 +2657,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Ana+Mandara+Villas+Dalat+Resort+%26+Spa+Da+Lat",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_ANA_MANDARA_VILLAS_DALAT_RESORT_SPA_01.jpg",
+        "alt": "Ana Mandara Villas Dalat Resort & Spa",
+        "subject": "place",
+        "sourceUrl": "https://www.anamandara-resort.com/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "anamandara-resort.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Ana+Mandara+Villas+Dalat+Resort+&+Spa",
@@ -2570,6 +2678,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Ana+Mandara+Villas+Dalat+Resort+%26+Spa+Da+Lat",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.anamandara-resort.com/",
+        "publisher": "anamandara-resort.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Ana+Mandara+Villas+Dalat+Resort+%26+Spa+Da+Lat",

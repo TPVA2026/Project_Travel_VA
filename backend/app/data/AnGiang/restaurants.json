@@ -33,11 +33,27 @@
       "writtenOn": "2026-12-08"
     },
     "descriptionReviewStatus": "team_reviewed",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/restaurants.AnGiang/REST_VN_91_BUN_CA_CO_THANH_01.jpg",
+        "alt": "Signature dish served at Co Thanh Chau Doc Fish Noodles",
+        "subject": "signature_dish",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/bun-ca-chau-doc-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20c%C3%A1%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20C%C3%B4%20Thanh%20Chau%20Doc%20Market%2C%20An%20Giang",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/bun-ca-chau-doc-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20c%C3%A1%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20C%C3%B4%20Thanh%20Chau%20Doc%20Market%2C%20An%20Giang",
@@ -200,11 +216,27 @@
       "writtenOn": "2026-12-08"
     },
     "descriptionReviewStatus": "team_reviewed",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/restaurants.AnGiang/REST_VN_91_LAU_MAM_CHAU_DOC_01.jpg",
+        "alt": "Signature dish served at Chau Doc Fermented Fish Hotpot",
+        "subject": "signature_dish",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/lau-mam-chau-doc-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20m%E1%BA%AFm%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20Le%20Cong%20Thanh%20Street%2C%20Chau%20Doc",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/lau-mam-chau-doc-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20m%E1%BA%AFm%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20Le%20Cong%20Thanh%20Street%2C%20Chau%20Doc",
@@ -245,11 +277,27 @@
       "writtenOn": "2026-12-08"
     },
     "descriptionReviewStatus": "team_reviewed",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/restaurants.AnGiang/REST_VN_91_GA_DOT_O_THUM_01.jpg",
+        "alt": "Signature dish served at O Thum Leaf-Roasted Chicken",
+        "subject": "signature_dish",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/ga-dot-o-thum-dac-san-nuc-tieng-tai-vung-dat-tri-ton-tinh-an-giang-8501",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20%C4%91%E1%BB%91t%20l%C3%A1%20ch%C3%BAc%20%C3%94%20Thum%20O%20Thum%20Lake%2C%20Tri%20Ton",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/ga-dot-o-thum-dac-san-nuc-tieng-tai-vung-dat-tri-ton-tinh-an-giang-8501",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20%C4%91%E1%BB%91t%20l%C3%A1%20ch%C3%BAc%20%C3%94%20Thum%20O%20Thum%20Lake%2C%20Tri%20Ton",
@@ -412,11 +460,27 @@
       "writtenOn": "2026-12-08"
     },
     "descriptionReviewStatus": "team_reviewed",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/restaurants.AnGiang/REST_VN_91_BUN_KEN_RACH_GIA_01.jpg",
+        "alt": "Signature dish served at Rach Gia Bun Ken",
+        "subject": "signature_dish",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/bun-ken-chau-doc-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20k%C3%A8n%20R%E1%BA%A1ch%20Gi%C3%A1%20Trung%20tam%20Rach%20Gia%2C%20An%20Giang",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/bun-ken-chau-doc-an-giang/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20k%C3%A8n%20R%E1%BA%A1ch%20Gi%C3%A1%20Trung%20tam%20Rach%20Gia%2C%20An%20Giang",

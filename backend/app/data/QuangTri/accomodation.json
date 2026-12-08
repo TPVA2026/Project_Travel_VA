@@ -139,7 +139,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Central+Backpackers+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.QuangTri/HOTEL_VN_44_CENTRAL_BACKPACKERS_HOSTEL_PHONG_NHA_01.jpg",
+        "alt": "Central Backpackers Hostel Phong Nha",
+        "subject": "place",
+        "sourceUrl": "https://www.hostelworld.com/hostels/p/294453/central-backpackers-hostel-phong-nha/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "hostelworld.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Central+Backpackers+Hostel+Phong+Nha",
@@ -148,6 +160,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Central+Backpackers+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.hostelworld.com/hostels/p/294453/central-backpackers-hostel-phong-nha/",
+        "publisher": "hostelworld.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Central+Backpackers+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi",
@@ -1217,7 +1233,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Phong+Nha+Farmstay+Phong+Nha+-+Dong+Hoi",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.QuangTri/HOTEL_VN_44_PHONG_NHA_FARMSTAY_01.jpg",
+        "alt": "Phong Nha Farmstay",
+        "subject": "place",
+        "sourceUrl": "https://www.hostelworld.com/hostels/p/314204/phong-nha-farmstay/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "hostelworld.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Farmstay",
@@ -1226,6 +1254,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Phong+Nha+Farmstay+Phong+Nha+-+Dong+Hoi",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.hostelworld.com/hostels/p/314204/phong-nha-farmstay/",
+        "publisher": "hostelworld.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Phong+Nha+Farmstay+Phong+Nha+-+Dong+Hoi",
@@ -1442,7 +1474,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Muong+Thanh+Holiday+Quang+Binh+Phong+Nha+-+Dong+Hoi",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.QuangTri/HOTEL_VN_44_MUONG_THANH_HOLIDAY_QUANG_BINH_01.jpg",
+        "alt": "Muong Thanh Holiday Quang Binh",
+        "subject": "place",
+        "sourceUrl": "https://holidayquangbinh.muongthanh.com/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "holidayquangbinh.muongthanh.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Muong+Thanh+Holiday+Quang+Binh",
@@ -1451,6 +1495,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Muong+Thanh+Holiday+Quang+Binh+Phong+Nha+-+Dong+Hoi",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://holidayquangbinh.muongthanh.com/",
+        "publisher": "holidayquangbinh.muongthanh.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Muong+Thanh+Holiday+Quang+Binh+Phong+Nha+-+Dong+Hoi",
@@ -1521,7 +1569,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Sai+Gon+Quang+Binh+Hotel+Phong+Nha+-+Dong+Hoi",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.QuangTri/HOTEL_VN_44_SAI_GON_QUANG_BINH_HOTEL_01.jpg",
+        "alt": "Sai Gon Quang Binh Hotel",
+        "subject": "place",
+        "sourceUrl": "https://www.trip.com/hotels/dong-hoi-hotel-detail-713661/sai-gon-quang-binh-hotel/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Sai+Gon+Quang+Binh+Hotel",
@@ -1530,6 +1590,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Sai+Gon+Quang+Binh+Hotel+Phong+Nha+-+Dong+Hoi",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.trip.com/hotels/dong-hoi-hotel-detail-713661/sai-gon-quang-binh-hotel/",
+        "publisher": "trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Sai+Gon+Quang+Binh+Hotel+Phong+Nha+-+Dong+Hoi",
@@ -1743,7 +1807,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Victory+Road+Villas+Phong+Nha+Phong+Nha+-+Dong+Hoi",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.QuangTri/HOTEL_VN_44_VICTORY_ROAD_VILLAS_PHONG_NHA_01.jpg",
+        "alt": "Victory Road Villas Phong Nha",
+        "subject": "place",
+        "sourceUrl": "https://nz.trip.com/hotels/son-trach-hotel-detail-9935480/victory-road-villas",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Victory+Road+Villas+Phong+Nha",
@@ -1752,6 +1828,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Victory+Road+Villas+Phong+Nha+Phong+Nha+-+Dong+Hoi",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://nz.trip.com/hotels/son-trach-hotel-detail-9935480/victory-road-villas",
+        "publisher": "nz.trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victory+Road+Villas+Phong+Nha+Phong+Nha+-+Dong+Hoi",
@@ -1918,7 +1998,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Chay+Lap+Farmstay+Phong+Nha+-+Dong+Hoi",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.QuangTri/HOTEL_VN_44_CHAY_LAP_FARMSTAY_01.webp",
+        "alt": "Chay Lap Farmstay",
+        "subject": "place",
+        "sourceUrl": "https://chaylapfarmstay.com/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "chaylapfarmstay.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Chay+Lap+Farmstay+Phong+Nha",
@@ -1927,6 +2019,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Chay+Lap+Farmstay+Phong+Nha+-+Dong+Hoi",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://chaylapfarmstay.com/",
+        "publisher": "chaylapfarmstay.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Chay+Lap+Farmstay+Phong+Nha+-+Dong+Hoi",
@@ -2435,7 +2531,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Melia+Vinpearl+Quang+Binh+Phong+Nha+-+Dong+Hoi",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.QuangTri/HOTEL_VN_44_MELIA_VINPEARL_QUANG_BINH_01.jpg",
+        "alt": "Melia Vinpearl Quang Binh",
+        "subject": "place",
+        "sourceUrl": "https://us.trip.com/hotels/dong-hoi-hotel-detail-23963648/melia-vinpearl-quang-binh",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Melia+Vinpearl+Quang+Binh",
@@ -2444,6 +2552,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Melia+Vinpearl+Quang+Binh+Phong+Nha+-+Dong+Hoi",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://us.trip.com/hotels/dong-hoi-hotel-detail-23963648/melia-vinpearl-quang-binh",
+        "publisher": "us.trip.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Melia+Vinpearl+Quang+Binh+Phong+Nha+-+Dong+Hoi",
@@ -2515,7 +2627,19 @@
     "checkOutBy": "12:00",
     "bookingUrl": "https://www.booking.com/searchresults.html?ss=Gold+Coast+Hotel+Resort+%26+Spa+Phong+Nha+-+Dong+Hoi",
     "priceScope": "perRoomNight",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/accomodation.QuangTri/HOTEL_VN_44_GOLD_COAST_HOTEL_RESORT_SPA_01.jpg",
+        "alt": "Gold Coast Hotel Resort & Spa",
+        "subject": "place",
+        "sourceUrl": "https://www.vietnambooking.com/hotel/vietnam/gold-coast-hotel-resort-spa.html",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vietnambooking.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Gold+Coast+Hotel+Resort+&+Spa+Quang+Binh",
@@ -2524,6 +2648,10 @@
       {
         "url": "https://www.booking.com/searchresults.html?ss=Gold+Coast+Hotel+Resort+%26+Spa+Phong+Nha+-+Dong+Hoi",
         "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.vietnambooking.com/hotel/vietnam/gold-coast-hotel-resort-spa.html",
+        "publisher": "vietnambooking.com"
       }
     ],
     "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Gold+Coast+Hotel+Resort+%26+Spa+Phong+Nha+-+Dong+Hoi",

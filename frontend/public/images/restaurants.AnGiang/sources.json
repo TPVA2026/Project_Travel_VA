@@ -1,5 +1,5 @@
 {
-  "note": "Photos from Wikimedia Commons under the licence shown per file. They show the restaurant's signature dish (subject signature_dish) or its surrounding area (subject area), not the restaurant itself. Credit the author and licence when reusing a photo.",
+  "note": "Photos from Wikimedia Commons (licence shown per file) and lead images of the travel articles named per file (sourceType web, rights stay with the publisher). Credit the source when reusing a photo.",
   "images": [
     {
       "placeId": "REST_VN_91_BAY_BONG",
@@ -66,6 +66,86 @@
           "licenseUrl": null,
           "subject": "signature_dish",
           "foundBy": "commons_search:cơm tấm"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_91_BUN_CA_CO_THANH",
+      "placeName": "Co Thanh Chau Doc Fish Noodles",
+      "files": [
+        {
+          "file": "REST_VN_91_BUN_CA_CO_THANH_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/bun-ca-chau-doc-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Bún cá Châu Đốc: Top 5 quán ngon và cách nấu chuẩn vị – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/09/bun-ca-chau-doc-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_91_BUN_KEN_RACH_GIA",
+      "placeName": "Rach Gia Bun Ken",
+      "files": [
+        {
+          "file": "REST_VN_91_BUN_KEN_RACH_GIA_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/bun-ken-chau-doc-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Bún kèn Châu Đốc: Địa chỉ thưởng thức & cách nấu ngon chuẩn vị – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/11/bun-ken-chau-doc-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_91_GA_DOT_O_THUM",
+      "placeName": "O Thum Leaf-Roasted Chicken",
+      "files": [
+        {
+          "file": "REST_VN_91_GA_DOT_O_THUM_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/ga-dot-o-thum-dac-san-nuc-tieng-tai-vung-dat-tri-ton-tinh-an-giang-8501",
+          "publisher": "mia.vn",
+          "articleTitle": "Gà đốt Ô Thum, đặc sản nức tiếng vùng đất Tri Tôn An Giang",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/ga-dot-o-thum-dac-san-nuc-tieng-tai-vung-dat-tri-ton-tinh-an-giang-1660497941.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_91_LAU_MAM_CHAU_DOC",
+      "placeName": "Chau Doc Fermented Fish Hotpot",
+      "files": [
+        {
+          "file": "REST_VN_91_LAU_MAM_CHAU_DOC_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/lau-mam-chau-doc-an-giang/",
+          "publisher": "vinwonders.com",
+          "articleTitle": "Gợi ý 7 quán lẩu mắm Châu Đốc thơm ngon, đậm đà chuẩn vị – VinWonders",
+          "imageUrl": "https://static.vinwonders.com/production/2025/10/lau-mam-chau-doc-thumb.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
         }
       ]
     }

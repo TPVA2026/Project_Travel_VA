@@ -496,13 +496,29 @@
       "method": "team_assigned",
       "assignedOn": "2026-12-08"
     },
-    "priceDisplay": "125,000.0 VND per person",
+    "priceDisplay": "125,000 VND per person",
     "openingHoursEn": "08:00 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_THANH_LONG_WATER_PARK_CAM_MOUNTAIN_01.jpg",
+        "alt": "Thanh Long Water Park (Cam Mountain)",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/cong-vien-nuoc-thanh-long-nui-cam-moi-la-giua-long-thien-gam-son-8419",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Nuoc+Thanh+Long+Nui+Cam",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/cong-vien-nuoc-thanh-long-nui-cam-moi-la-giua-long-thien-gam-son-8419",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Nuoc+Thanh+Long+Nui+Cam",

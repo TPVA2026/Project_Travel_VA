@@ -1674,11 +1674,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 17:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N5065340922_01.jpg",
+        "alt": "Cau Dat Tea Hill",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/doi-che-cau-dat/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/doi-che-cau-dat/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Che+Cau+Dat+Da+Lat",

@@ -1,5 +1,5 @@
 {
-  "note": "Photos from Wikimedia Commons under the licence shown per file. They show the restaurant's signature dish (subject signature_dish) or its surrounding area (subject area), not the restaurant itself. Credit the author and licence when reusing a photo.",
+  "note": "Photos from Wikimedia Commons (licence shown per file) and lead images of the travel articles named per file (sourceType web, rights stay with the publisher). Credit the source when reusing a photo.",
   "images": [
     {
       "placeId": "REST_VN_44_HEO_DEN_PHONG_NHA",
@@ -83,6 +83,26 @@
           "licenseUrl": null,
           "subject": "area",
           "foundBy": "commons_search:Cửa Tùng"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_44_CHAO_CANH_DONG_HOI",
+      "placeName": "Dong Hoi Chao Canh",
+      "files": [
+        {
+          "file": "REST_VN_44_CHAO_CANH_DONG_HOI_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mytour.vn/vi/blog/bai-viet/kham-pha-huong-vi-dac-san-chao-canh-tai-quang-binh.html",
+          "publisher": "mytour.vn",
+          "articleTitle": "Khám phá ẩm thực đặc sản cháo canh ở Quảng Bình",
+          "imageUrl": "https://gcs.tripi.vn/public-tripi/tripi-feed/img/473572XMJ/ghe-cac-quan-chao-canh-o-quang-binh-thuong-thuc-dac-san-nuc-tieng-quen-ma-la1693923192.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
         }
       ]
     }

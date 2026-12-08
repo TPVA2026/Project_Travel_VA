@@ -4216,11 +4216,27 @@
     },
     "priceDisplay": "20,000 VND per person",
     "openingHoursEn": "07:30 - 11:30 ; 13:30 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N1152350875_01.jpg",
+        "alt": "Lam Dong Museum",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/bao-tang-lam-dong-da-lat/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Lam+Dong+Da+Lat",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/bao-tang-lam-dong-da-lat/",
+        "publisher": "vinwonders.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Lam+Dong+Da+Lat",
@@ -5301,11 +5317,27 @@
     },
     "priceDisplay": "120,000 VND per person",
     "openingHoursEn": "07:30 - 17:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N6547332885_01.jpg",
+        "alt": "Clay Tunnel (Infinity Lake)",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/duong-ham-dieu-khac-19769",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Duong+Ham+Dieu+Khac+Da+Lat",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/duong-ham-dieu-khac-19769",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Duong+Ham+Dieu+Khac+Da+Lat",

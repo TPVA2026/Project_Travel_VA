@@ -603,7 +603,19 @@
     },
     "priceDisplay": "80,000 VND per person",
     "openingHoursEn": "07:30 - 16:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N3499399985_01.jpg",
+        "alt": "Tien Son Cave",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/dong-tien-son-quang-binh-19622",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
@@ -612,6 +624,10 @@
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Dong+Tien+Son+Phong+Nha",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/dong-tien-son-quang-binh-19622",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
@@ -864,11 +880,27 @@
     },
     "priceDisplay": "Free",
     "openingHoursEn": "07:00 - 18:00",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_QUANG_PHU_SAND_DUNES_01.jpg",
+        "alt": "Quang Phu Sand Dunes",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/con-cat-quang-phu-thien-duong-cat-voi-nhung-khoanh-khac-vo-cung-dang-nho-5817",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/con-cat-quang-phu-thien-duong-cat-voi-nhung-khoanh-khac-vo-cung-dang-nho-5817",
+        "publisher": "mia.vn"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
@@ -1061,13 +1093,29 @@
       "method": "team_assigned",
       "assignedOn": "2026-12-08"
     },
-    "priceDisplay": "200,000.0 VND per person",
+    "priceDisplay": "200,000 VND per person",
     "openingHoursEn": "07:30 - 16:30",
-    "images": [],
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_HAVA_VALLEY_01.webp",
+        "alt": "Hava Valley",
+        "subject": "place",
+        "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/hava-quang-binh",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "junglebosstours.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
         "publisher": "Google Maps"
+      },
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/hava-quang-binh",
+        "publisher": "junglebosstours.com"
       }
     ],
     "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
