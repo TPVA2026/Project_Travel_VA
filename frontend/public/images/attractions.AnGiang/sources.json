@@ -1,0 +1,209 @@
+{
+  "note": "Photos from Wikimedia Commons under the licence shown per file. Credit the author and licence when reusing a photo.",
+  "images": [
+    {
+      "placeId": "OTM_VN_91_N6542793085",
+      "placeName": "Hồ Thủy Liêm & Chùa Vạn Linh (Núi Cấm)",
+      "files": [
+        {
+          "file": "OTM_VN_91_N6542793085_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_V%E1%BA%A1n_Linh_tr%C3%AAn_%C4%91%E1%BB%89nh_n%C3%BAi_C%E1%BA%A5m.jpg",
+          "commonsFile": "File:Chùa Vạn Linh trên đỉnh núi Cấm.jpg",
+          "authorName": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_N4375003791",
+      "placeName": "Lăng Thoại Ngọc Hầu",
+      "files": [
+        {
+          "file": "OTM_VN_91_N4375003791_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_mausol%C3%A9e_de_Thoai_Ngoc_Hau_(Chau_Doc,_Vietnam)_(6614165581).jpg",
+          "commonsFile": "File:Le mausolée de Thoai Ngoc Hau (Chau Doc, Vietnam) (6614165581).jpg",
+          "authorName": "Jean-Pierre Dalbéra from Paris, France",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_91_N4375003791_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_mausol%C3%A9e_de_Thoai_Ngoc_Hau_(Chau_Doc,_Vietnam)_(6614171717).jpg",
+          "commonsFile": "File:Le mausolée de Thoai Ngoc Hau (Chau Doc, Vietnam) (6614171717).jpg",
+          "authorName": "Jean-Pierre Dalbéra from Paris, France",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_W170294233",
+      "placeName": "Miếu Bà Chúa Xứ Núi Sam",
+      "files": [
+        {
+          "file": "OTM_VN_91_W170294233_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chua_ba_chua_xu-_chau_doc_-_panoramio.jpg",
+          "commonsFile": "File:Chua ba chua xu- chau doc - panoramio.jpg",
+          "authorName": "trungydang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_91_W170294233_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cong_chua_ba_chua_xu_-_chau_doc_-_panoramio.jpg",
+          "commonsFile": "File:Cong chua ba chua xu - chau doc - panoramio.jpg",
+          "authorName": "trungydang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_W696698299",
+      "placeName": "Chùa Hang (Phước Điền Tự)",
+      "files": [
+        {
+          "file": "OTM_VN_91_W696698299_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Ph%C6%B0%E1%BB%9Bc_%C4%90i%E1%BB%81n-_Ch%C3%B9a_hang-_V%C4%A9nh_T%C3%A2y_1,_N%C3%BAi_Sam,_Ch%C3%A2u_%C4%90%E1%BB%91c,_An_Giang,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+          "commonsFile": "File:Chùa Phước Điền- Chùa hang- Vĩnh Tây 1, Núi Sam, Châu Đốc, An Giang, Việt Nam - panoramio.jpg",
+          "authorName": "trungydang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_91_W696698299_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_ph%C6%B0%E1%BB%9Bc_%C4%90i%E1%BB%81n-_Ch%C3%B9a_hang-_N%C3%BAi_Sam_,_Ch%C3%A2u_%C4%90%E1%BB%91c,_An_giang,_Vietnam_-_panoramio.jpg",
+          "commonsFile": "File:Chùa phước Điền- Chùa hang- Núi Sam , Châu Đốc, An giang, Vietnam - panoramio.jpg",
+          "authorName": "trungydang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_N4293357289",
+      "placeName": "Núi Sam",
+      "files": [
+        {
+          "file": "OTM_VN_91_N4293357289_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnam_08_-_152_-_Chau_Doc_-_Sam_Peak_(3186478431).jpg",
+          "commonsFile": "File:Vietnam 08 - 152 - Chau Doc - Sam Peak (3186478431).jpg",
+          "authorName": "McKay Savage from London, UK",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_91_N4293357289_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Mont_Sam_et_les_Sept_Montagnes_(Province_dAn_Giang,_Vietnam)_(6627638239).jpg",
+          "commonsFile": "File:Le Mont Sam et les Sept Montagnes (Province dAn Giang, Vietnam) (6627638239).jpg",
+          "authorName": "Jean-Pierre Dalbéra from Paris, France",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_TA_PA_LAKE",
+      "placeName": "Hồ Tà Pạ",
+      "files": [
+        {
+          "file": "ATTR_VN_91_TA_PA_LAKE_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_%C4%91%C3%A1_%C4%91%E1%BB%93i_T%C3%A0_p%E1%BA%A1-_Ba_chuc-_Tri_ton_an_giang-_Vietnam_-_panoramio.jpg",
+          "commonsFile": "File:Hồ đá đồi Tà pạ- Ba chuc- Tri ton an giang- Vietnam - panoramio.jpg",
+          "authorName": "trungydang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "ATTR_VN_91_TA_PA_LAKE_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_%C4%91%C3%A1_%C4%91%E1%BB%91i_T%C3%A0_p%E1%BA%A1,Huy%E1%BB%87n_tri_t%C3%B4n,Chau_doc_.Angiang_-_panoramio.jpg",
+          "commonsFile": "File:Hồ đá đối Tà pạ,Huyện tri tôn,Chau doc .Angiang - panoramio.jpg",
+          "authorName": "trungydang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_30_4_PARK_CHAU_DOC_RIVER_JUNCTION",
+      "placeName": "Công viên 30/4 & Ngã ba sông Châu Đốc",
+      "files": [
+        {
+          "file": "ATTR_VN_91_30_4_PARK_CHAU_DOC_RIVER_JUNCTION_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%E1%BB%9D_S%C3%B4ng_Ch%C3%A2u_%C4%91%E1%BB%91c,_L%C3%AA_l%E1%BB%A3i,_Tp_Chaudoc,_angiang_-_panoramio.jpg",
+          "commonsFile": "File:Bờ Sông Châu đốc, Lê lợi, Tp Chaudoc, angiang - panoramio.jpg",
+          "authorName": "trungydang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "OTM_VN_91_N4303562091",
+      "placeName": "Rừng tràm Trà Sư",
+      "files": [
+        {
+          "file": "OTM_VN_91_N4303562091_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%E1%BB%ABng_Tr%C3%A0m_tr%C3%A0_s%C6%B0,_Tinh_bi%C3%AAn,_Ch%C3%A2u_%C4%91%E1%BB%91c,_Angiang_-_panoramio.jpg",
+          "commonsFile": "File:Rừng Tràm trà sư, Tinh biên, Châu đốc, Angiang - panoramio.jpg",
+          "authorName": "trungydang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        },
+        {
+          "file": "OTM_VN_91_N4303562091_02.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_s%E1%BA%AFt_qua_r%E1%BB%ABng_Tr%C3%A0_s%C6%B0,_tinh_bien,_angiang_-_panoramio.jpg",
+          "commonsFile": "File:Cầu sắt qua rừng Trà sư, tinh bien, angiang - panoramio.jpg",
+          "authorName": "trungydang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    },
+    {
+      "placeId": "ATTR_VN_91_CHAU_DOC_MARKET",
+      "placeName": "Chợ Châu Đốc (Vương quốc mắm)",
+      "files": [
+        {
+          "file": "ATTR_VN_91_CHAU_DOC_MARKET_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chau_Doc_Market_(10344053384).jpg",
+          "commonsFile": "File:Chau Doc Market (10344053384).jpg",
+          "authorName": "damien_farrell",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "foundBy": "commons:near"
+        }
+      ]
+    }
+  ]
+}
