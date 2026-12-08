@@ -829,7 +829,7 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
         assert.equal(sectionHeading.textContent.trim(), 'Find the plan that feels like you')
         assert.equal(
           sectionHeading.nextElementSibling.textContent.trim(),
-          'Compare recommended destinations, stops, and daily pace to find your best fit.'
+          'Compare recommended destinations, stops, and daily pace to find your best fit. Tap a card to flip and see what is different.'
         )
         assert.doesNotMatch(dom.window.document.body.textContent, /3 plan comparison/i)
 
