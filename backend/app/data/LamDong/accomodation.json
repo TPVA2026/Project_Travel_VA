@@ -72,9 +72,7 @@
         "publisher": "Booking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Sleep+Box+Dalat+Da+Lat",
-    "descriptionVi": "Nhà nghỉ kiểu giường hộp giá rẻ ở trung tâm Đà Lạt, phù hợp khách đi một mình.",
-    "addressVi": "E2 Mạc Đĩnh Chi, Phường 5, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Sleep+Box+Dalat+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_DA_LAT_NOTE_HOSTEL",
@@ -121,8 +119,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Đà Lạt Note Hostel",
-    "addressVi": "3R/2 Thông Thiên Học, Phường 2, TP. Đà Lạt",
     "addressEn": "3R/2 Thong Thien Hoc, Ward 2, Da Lat City"
   },
   {
@@ -170,8 +166,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Cú Trên Cây Homestay",
-    "addressVi": "37 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
     "addressEn": "37 Dang Thai Than, Ward 3, Da Lat City"
   },
   {
@@ -219,7 +213,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "27B Đường 3/4, Phường 3, TP. Đà Lạt",
     "addressEn": "27B 3/4 Street, Ward 3, Da Lat City"
   },
   {
@@ -267,8 +260,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Légume Homestay Đà Lạt",
-    "addressVi": "12A Bạch Đằng, Phường 7, TP. Đà Lạt",
     "addressEn": "12A Bach Dang, Ward 7, Da Lat City"
   },
   {
@@ -316,8 +307,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Nhà Gió Đà Lạt Homestay",
-    "addressVi": "50 Nguyễn An Ninh, Phường 6, TP. Đà Lạt",
     "addressEn": "50 Nguyen An Ninh, Ward 6, Da Lat City"
   },
   {
@@ -365,8 +354,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "In The Pines Đà Lạt",
-    "addressVi": "86 Xô Viết Nghệ Tĩnh, Phường 8, TP. Đà Lạt",
     "addressEn": "86 Xo Viet Nghe Tinh, Ward 8, Da Lat City"
   },
   {
@@ -414,8 +401,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Đợi Một Người Homestay",
-    "addressVi": "Tổ dân phố 65, Khởi Nghĩa Bắc Sơn, Phường 10, TP. Đà Lạt",
     "addressEn": "To dan pho 65, Khoi Nghia Bac Son, Ward 10, Da Lat City"
   },
   {
@@ -463,8 +448,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Second House Đà Lạt",
-    "addressVi": "8 Hồ Tùng Mậu, Phường 3, TP. Đà Lạt",
     "addressEn": "8 Ho Tung Mau, Ward 3, Da Lat City"
   },
   {
@@ -512,7 +495,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "10A Triệu Việt Vương, Phường 3, TP. Đà Lạt",
     "addressEn": "10A Trieu Viet Vuong, Ward 3, Da Lat City"
   },
   {
@@ -560,8 +542,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Bình Yên House",
-    "addressVi": "Tổ 7, Thôn Đa Lộc, Xã Xuân Thọ, TP. Đà Lạt",
     "addressEn": "To 7, Da Loc Village, Xuan Tho Commune, Da Lat City"
   },
   {
@@ -609,7 +589,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "37B Triệu Việt Vương, Phường 3, TP. Đà Lạt",
     "addressEn": "37B Trieu Viet Vuong, Ward 3, Da Lat City"
   },
   {
@@ -657,7 +636,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "16/1 Khởi Nghĩa Bắc Sơn, Phường 10, TP. Đà Lạt",
     "addressEn": "16/1 Khoi Nghia Bac Son, Ward 10, Da Lat City"
   },
   {
@@ -749,9 +727,7 @@
         "publisher": "us.trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Ken%27s+House+Backpackers+Da+Lat",
-    "descriptionVi": "Hostel cho khách balo gần hồ Xuân Hương, có bữa tối chung.",
-    "addressVi": "57 Nam Kỳ Khởi Nghĩa, Phường 1, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Ken%27s+House+Backpackers+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_DALAT_LACASA_HOMESTAY_II",
@@ -798,7 +774,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "59 Thủ Khoa Huân, Phường 1, TP. Đà Lạt",
     "addressEn": "59 Thu Khoa Huan, Ward 1, Da Lat City"
   },
   {
@@ -874,10 +849,7 @@
         "publisher": "Booking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Tam+An+Hotel+Da+Lat+Da+Lat",
-    "descriptionVi": "Khách sạn nhỏ yên tĩnh, phòng sạch, gần chợ Đà Lạt.",
-    "nameVi": "Tâm An Hotel Đà Lạt",
-    "addressVi": "26B Hai Bà Trưng, Phường 6, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Tam+An+Hotel+Da+Lat+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_THE_KUPID_HILL_DA_LAT",
@@ -924,8 +896,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "The Kupid Hill Đà Lạt",
-    "addressVi": "47 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
     "addressEn": "47 Dang Thai Than, Ward 3, Da Lat City"
   },
   {
@@ -973,8 +943,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Le Bleu Nhà Trong Xóm",
-    "addressVi": "Lý Tự Trọng, Phường 2, TP. Đà Lạt",
     "addressEn": "Ly Tu Trong, Ward 2, Da Lat City"
   },
   {
@@ -1022,8 +990,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Tulip Hotel 3 Đà Lạt",
-    "addressVi": "65 Đường 3/2, Phường 1, TP. Đà Lạt",
     "addressEn": "65 3/2 Street, Ward 1, Da Lat City"
   },
   {
@@ -1071,7 +1037,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "57/4 Hoàng Hoa Thám, Phường 10, TP. Đà Lạt",
     "addressEn": "57/4 Hoang Hoa Tham, Ward 10, Da Lat City"
   },
   {
@@ -1163,9 +1128,7 @@
         "publisher": "us.trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Iris+Dalat+Hotel+Da+Lat",
-    "descriptionVi": "Khách sạn tầm trung ở khu trung tâm, đi bộ ra hồ Xuân Hương.",
-    "addressVi": "20 Phan Như Thạch, Phường 1, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Iris+Dalat+Hotel+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_TTR_CENTRAL_HOTEL",
@@ -1212,7 +1175,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "16 Nguyễn Chí Thanh, Phường 1, TP. Đà Lạt",
     "addressEn": "16 Nguyen Chi Thanh, Ward 1, Da Lat City"
   },
   {
@@ -1260,8 +1222,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Minh Chiến Hotel Đà Lạt",
-    "addressVi": "31 Thiện Mỹ, Phường 4, TP. Đà Lạt",
     "addressEn": "31 Thien My, Ward 4, Da Lat City"
   },
   {
@@ -1309,8 +1269,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Nature Hotel - Phan Như Thạch",
-    "addressVi": "62 Phan Như Thạch, Phường 1, TP. Đà Lạt",
     "addressEn": "62 Phan Nhu Thach, Ward 1, Da Lat City"
   },
   {
@@ -1358,7 +1316,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "21-23 Thủ Khoa Huân, Phường 1, TP. Đà Lạt",
     "addressEn": "21-23 Thu Khoa Huan, Ward 1, Da Lat City"
   },
   {
@@ -1435,9 +1392,7 @@
         "publisher": "Booking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Best+Western+Dalat+Plaza+Hotel+Da+Lat",
-    "descriptionVi": "Khách sạn chuỗi quốc tế ngay trung tâm, có nhà hàng và quầy bar.",
-    "addressVi": "19 Lê Đại Hành, Phường 1, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Best+Western+Dalat+Plaza+Hotel+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_TTC_HOTEL_PREMIUM_DA_LAT",
@@ -1484,8 +1439,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "TTC Hotel - Premium Đà Lạt",
-    "addressVi": "4 Phan Bội Châu, Phường 1, TP. Đà Lạt",
     "addressEn": "4 Phan Boi Chau, Ward 1, Da Lat City"
   },
   {
@@ -1533,8 +1486,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Rum Vàng II Hotel Đà Lạt",
-    "addressVi": "24 Lê Đại Hành, Phường 3, TP. Đà Lạt",
     "addressEn": "24 Le Dai Hanh, Ward 3, Da Lat City"
   },
   {
@@ -1582,8 +1533,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "La Sapinette Hotel Đà Lạt",
-    "addressVi": "1 Phan Chu Trinh, Phường 9, TP. Đà Lạt",
     "addressEn": "1 Phan Chu Trinh, Ward 9, Da Lat City"
   },
   {
@@ -1675,9 +1624,7 @@
         "publisher": "ph.trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Du+Parc+Hotel+Dalat+Da+Lat",
-    "descriptionVi": "Khách sạn cổ thời Pháp đối diện Dalat Palace, nội thất cổ điển.",
-    "addressVi": "15 Trần Phú, Phường 3, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Du+Parc+Hotel+Dalat+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_GOLDIENT_BOUTIQUE_HOTEL",
@@ -1724,7 +1671,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "26 Tô Hiến Thành, Phường 3, TP. Đà Lạt",
     "addressEn": "26 To Hien Thanh, Ward 3, Da Lat City"
   },
   {
@@ -1772,7 +1718,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "36 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
     "addressEn": "36 Dang Thai Than, Ward 3, Da Lat City"
   },
   {
@@ -1820,7 +1765,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "12 Tăng Bạt Hổ, Phường 1, TP. Đà Lạt",
     "addressEn": "12 Tang Bat Ho, Ward 1, Da Lat City"
   },
   {
@@ -1913,9 +1857,7 @@
         "publisher": "mia.vn"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Saphir+Dalat+Hotel+Da+Lat",
-    "descriptionVi": "Khách sạn bốn sao gần chợ, có hồ bơi trong nhà và spa.",
-    "addressVi": "22-24 Phan Như Thạch, Phường 1, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Saphir+Dalat+Hotel+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_MUONG_THANH_HOLIDAY_DA_LAT_HOTEL",
@@ -1962,8 +1904,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Mường Thanh Holiday Đà Lạt Hotel",
-    "addressVi": "42 Phan Bội Châu, Phường 1, TP. Đà Lạt",
     "addressEn": "42 Phan Boi Chau, Ward 1, Da Lat City"
   },
   {
@@ -2011,7 +1951,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "10 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
     "addressEn": "10 Bui Thi Xuan, Ward 2, Da Lat City"
   },
   {
@@ -2059,8 +1998,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Sam Tuyền Lâm Resort",
-    "addressVi": "Phân khu chức năng 7 & 8, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
     "addressEn": "7 & 8 Functional Zone, Ho Tuyen Lam Tourist Area, Ward 3, Da Lat City"
   },
   {
@@ -2108,8 +2045,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "TTC Hotel Premium - Ngọc Lan",
-    "addressVi": "42 Nguyễn Chí Thanh, Phường 1, TP. Đà Lạt",
     "addressEn": "42 Nguyen Chi Thanh, Ward 1, Da Lat City"
   },
   {
@@ -2203,10 +2138,7 @@
         "publisher": "trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Swiss-Belresort+Tuyen+Lam+Da+Lat",
-    "descriptionVi": "Khu nghỉ dưỡng bên hồ Tuyền Lâm, cạnh sân golf và rừng thông.",
-    "nameVi": "Swiss-Belresort Tuyền Lâm",
-    "addressVi": "Phân khu chức năng 7 & 8, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Swiss-Belresort+Tuyen+Lam+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_DALAT_WONDER_RESORT",
@@ -2253,7 +2185,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "19 Hoa Hồng, KDL Hồ Tuyền Lâm, Phường 4, TP. Đà Lạt",
     "addressEn": "19 Hoa Hong, Ho Tuyen Lam Tourist Area, Ward 4, Da Lat City"
   },
   {
@@ -2301,8 +2232,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Terracotta Hotel & Resort Đà Lạt",
-    "addressVi": "Phân khu chức năng 7.9, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
     "addressEn": "7.9 Functional Zone, Ho Tuyen Lam Tourist Area, Ward 3, Da Lat City"
   },
   {
@@ -2350,8 +2279,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Hotel Colline Đà Lạt",
-    "addressVi": "10 Phan Bội Châu, Phường 1, TP. Đà Lạt",
     "addressEn": "10 Phan Boi Chau, Ward 1, Da Lat City"
   },
   {
@@ -2399,8 +2326,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Golf Valley Hotel Đà Lạt",
-    "addressVi": "94 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
     "addressEn": "94 Bui Thi Xuan, Ward 2, Da Lat City"
   },
   {
@@ -2448,8 +2373,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Le Récit Boutique Hotel de Dalat",
-    "addressVi": "117 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
     "addressEn": "117 Bui Thi Xuan, Ward 2, Da Lat City"
   },
   {
@@ -2497,7 +2420,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "1 Hùng Vương, Phường 10, TP. Đà Lạt",
     "addressEn": "1 Hung Vuong, Ward 10, Da Lat City"
   },
   {
@@ -2590,9 +2512,7 @@
         "publisher": "ph.trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Dalat+Palace+Heritage+Hotel+Da+Lat",
-    "descriptionVi": "Khách sạn di sản xây năm 1922, nhìn ra hồ Xuân Hương.",
-    "addressVi": "2 Trần Phú, Phường 3, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Dalat+Palace+Heritage+Hotel+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_ANA_MANDARA_VILLAS_DALAT_RESORT_SPA",
@@ -2684,9 +2604,7 @@
         "publisher": "anamandara-resort.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Ana+Mandara+Villas+Dalat+Resort+%26+Spa+Da+Lat",
-    "descriptionVi": "Quần thể biệt thự Pháp cổ trên đồi thông, có spa và hồ bơi.",
-    "addressVi": "2 Lê Lai, Phường 5, TP. Đà Lạt"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Ana+Mandara+Villas+Dalat+Resort+%26+Spa+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_DALAT_EDENSEE_LAKE_RESORT_SPA",
@@ -2733,7 +2651,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Khu VII.2, KDL Hồ Tuyền Lâm, Phường 4, TP. Đà Lạt",
     "addressEn": "Khu VII.2, Ho Tuyen Lam Tourist Area, Ward 4, Da Lat City"
   },
   {
@@ -2781,7 +2698,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "3 Nguyễn Du, Phường 9, TP. Đà Lạt",
     "addressEn": "3 Nguyen Du, Ward 9, Da Lat City"
   },
   {
@@ -2829,8 +2745,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Golden Imperial Hotel Đà Lạt",
-    "addressVi": "Lô A1, Khu Trung Tâm Thương Mại Quốc Tế, Phường 10, TP. Đà Lạt",
     "addressEn": "Lo A1, Khu Trung Tam Thuong Mai Quoc Te, Ward 10, Da Lat City"
   }
 ]

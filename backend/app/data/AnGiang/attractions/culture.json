@@ -172,8 +172,7 @@
       "https://www.openstreetmap.org/node/6982573586"
     ],
     "priceScope": "perPerson",
-    "priceStatus": "KNOWN",
-    "nameVi": "Site Labeled “No Temple”"
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6873078787",
@@ -1077,10 +1076,7 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Doi+Tuc+Dup",
-    "descriptionVi": "Di tích kháng chiến trên đồi đá với hang động và lối đi lên đỉnh ngắm đồng lúa.",
-    "nameVi": "Khu di tích lịch sử Đồi Tức Dụp",
-    "addressVi": "Xã An Tức, Huyện Tri Tôn, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Khu+Du+Lich+Doi+Tuc+Dup"
   },
   {
     "id": "OTM_VN_91_N4375004589",
@@ -1483,10 +1479,7 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Ta+Pa+Tri+Ton",
-    "descriptionVi": "Chùa Khmer trên núi Tô với kiến trúc đá và tầm nhìn ra cánh đồng thốt nốt.",
-    "nameVi": "Chùa Tà Pạ",
-    "addressVi": "Xã Núi Tô, Huyện Tri Tôn, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Ta+Pa+Tri+Ton"
   },
   {
     "id": "OTM_VN_91_N6637048272",
@@ -2190,10 +2183,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Van+Linh+Nui+Cam",
-    "descriptionVi": "Hồ nước trên núi Cấm cạnh chùa Vạn Linh với bảo tháp và tượng Phật Di Lặc lớn.",
-    "nameVi": "Hồ Thủy Liêm & Chùa Vạn Linh (Núi Cấm)",
-    "addressVi": "Núi Cấm, Thị xã Tịnh Biên, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Van+Linh+Nui+Cam"
   },
   {
     "id": "OTM_VN_91_N4531908892",
@@ -3046,10 +3036,7 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Lau+Tinh+Bien+An+Giang",
-    "descriptionVi": "Ngôi chùa nhiều tầng mái cổ kính ở chân núi, kiến trúc Hoa - Việt.",
-    "nameVi": "Chùa Lầu (Phước Lâm Tự)",
-    "addressVi": "Xã Thới Sơn, Thị xã Tịnh Biên, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Lau+Tinh+Bien+An+Giang"
   },
   {
     "id": "OTM_VN_91_W680976892",
@@ -9140,10 +9127,7 @@
         "publisher": "mia.vn"
       }
     ],
-    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/",
-    "descriptionVi": "Ngọn núi cao nhất miền Tây với cáp treo, tượng Phật Di Lặc và khí hậu mát mẻ.",
-    "nameVi": "Núi Cấm (Khu du lịch Lâm Viên Núi Cấm)",
-    "addressVi": "Xã An Hảo, Thị xã Tịnh Biên, An Giang"
+    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/khu-du-lich-lam-vien-nui-cam-an-giang/"
   },
   {
     "id": "OTM_VN_91_W868658930",
@@ -9532,10 +9516,7 @@
         "publisher": "mia.vn"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
-    "descriptionVi": "Thánh đường Hồi giáo của cộng đồng Chăm với mái vòm trắng, đi đò từ Châu Đốc.",
-    "nameVi": "Thánh đường Mubarak",
-    "addressVi": "Ấp Phũm Soài, Xã Châu Phong, Tân Châu"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
   },
   {
     "id": "OTM_VN_91_W872194565",
@@ -9814,10 +9795,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
-    "descriptionVi": "Lăng mộ Thoại Ngọc Hầu, người có công đào kênh Vĩnh Tế, kiến trúc đá ong cổ.",
-    "nameVi": "Lăng Thoại Ngọc Hầu",
-    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
   },
   {
     "id": "OTM_VN_91_W170294552",
@@ -9979,10 +9957,7 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Bo+De+Dao+Trang+Chau+Doc",
-    "descriptionVi": "Chùa ở sườn núi Sam với tượng Phật lớn và lối lên núi.",
-    "nameVi": "Chùa Bồ Đề Đạo Tràng",
-    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Bo+De+Dao+Trang+Chau+Doc"
   },
   {
     "id": "OTM_VN_91_W166443549",
@@ -10735,10 +10710,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
-    "descriptionVi": "Miếu thờ Bà Chúa Xứ, nơi hành hương lớn nhất miền Tây, lễ hội vía Bà tháng 4 âm lịch.",
-    "nameVi": "Miếu Bà Chúa Xứ Núi Sam",
-    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
   },
   {
     "id": "OTM_VN_91_N1814476880",
@@ -11001,10 +10973,7 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
-    "descriptionVi": "Ngôi chùa có kiến trúc pha trộn Ấn Độ và Việt Nam, xây từ thế kỷ 19.",
-    "nameVi": "Chùa Tây An",
-    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
   },
   {
     "id": "OTM_VN_91_N8719061336",
@@ -11533,10 +11502,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
-    "descriptionVi": "Chùa trên sườn núi Sam, có hang đá và đàn chim quanh chùa.",
-    "nameVi": "Chùa Hang (Phước Điền Tự)",
-    "addressVi": "Núi Sam, Phường Núi Sam, Châu Đốc"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
   },
   {
     "id": "OTM_VN_91_W694331965",
@@ -12581,9 +12547,6 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc",
-    "descriptionVi": "Chùa có tượng Quan Âm lớn và khuôn viên rộng gần núi Sam.",
-    "nameVi": "Chùa Huỳnh Đạo",
-    "addressVi": "Phường Núi Sam, Châu Đốc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Huynh+Dao+Chau+Doc"
   }
 ]

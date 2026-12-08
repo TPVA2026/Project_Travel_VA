@@ -6,7 +6,6 @@
     "cityEn": "An Giang",
     "name": "Co Thanh Chau Doc Fish Noodles",
     "nameEn": "Co Thanh Chau Doc Fish Noodles",
-    "nameVi": "Bún cá Châu Đốc Cô Thanh",
     "description": "Chau Doc fish noodle soup with turmeric broth.",
     "address": "Chau Doc Market, An Giang",
     "latitude": 10.7052,
@@ -56,9 +55,7 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20c%C3%A1%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20C%C3%B4%20Thanh%20Chau%20Doc%20Market%2C%20An%20Giang",
-    "descriptionVi": "Bún cá Châu Đốc nước lèo nghệ vàng, ăn kèm bông điên điển.",
-    "addressVi": "Chợ Châu Đốc, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20c%C3%A1%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20C%C3%B4%20Thanh%20Chau%20Doc%20Market%2C%20An%20Giang"
   },
   {
     "id": "REST_VN_91_BAY_BONG",
@@ -67,7 +64,6 @@
     "cityEn": "An Giang",
     "name": "Bay Bong Restaurant",
     "nameEn": "Bay Bong Restaurant",
-    "nameVi": "Nhà hàng Bảy Bồng",
     "description": "Family restaurant serving river fish and hotpot.",
     "address": "22 Thuong Dang Le, Chau Doc",
     "latitude": 10.706,
@@ -117,9 +113,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20B%E1%BA%A3y%20B%E1%BB%93ng%2022%20Thuong%20Dang%20Le%2C%20Chau%20Doc",
-    "descriptionVi": "Nhà hàng gia đình với cá sông, canh chua và lẩu.",
-    "addressVi": "22 Thượng Đăng Lễ, Châu Đốc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20B%E1%BA%A3y%20B%E1%BB%93ng%2022%20Thuong%20Dang%20Le%2C%20Chau%20Doc"
   },
   {
     "id": "REST_VN_91_MEKONG_CHAU_DOC",
@@ -128,7 +122,6 @@
     "cityEn": "An Giang",
     "name": "Mekong Restaurant Chau Doc",
     "nameEn": "Mekong Restaurant Chau Doc",
-    "nameVi": "Nhà hàng Mekong Châu Đốc",
     "description": "Riverside restaurant with Mekong Delta dishes.",
     "address": "41 Le Loi, Chau Doc",
     "latitude": 10.709,
@@ -178,9 +171,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Mekong%20Ch%C3%A2u%20%C4%90%E1%BB%91c%2041%20Le%20Loi%2C%20Chau%20Doc",
-    "descriptionVi": "Nhà hàng ven sông với món ăn miền Tây trong khuôn viên nhà cổ.",
-    "addressVi": "41 Lê Lợi, Châu Đốc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Mekong%20Ch%C3%A2u%20%C4%90%E1%BB%91c%2041%20Le%20Loi%2C%20Chau%20Doc"
   },
   {
     "id": "REST_VN_91_LAU_MAM_CHAU_DOC",
@@ -189,7 +180,6 @@
     "cityEn": "An Giang",
     "name": "Chau Doc Fermented Fish Hotpot",
     "nameEn": "Chau Doc Fermented Fish Hotpot",
-    "nameVi": "Lẩu mắm Châu Đốc",
     "description": "Hotpot made with Chau Doc fermented fish, served with many kinds of field greens.",
     "address": "Le Cong Thanh Street, Chau Doc",
     "latitude": 10.7035,
@@ -239,9 +229,7 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20m%E1%BA%AFm%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20Le%20Cong%20Thanh%20Street%2C%20Chau%20Doc",
-    "descriptionVi": "Lẩu mắm nấu từ mắm Châu Đốc, ăn với nhiều loại rau đồng.",
-    "addressVi": "Đường Lê Công Thành, Châu Đốc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20m%E1%BA%AFm%20Ch%C3%A2u%20%C4%90%E1%BB%91c%20Le%20Cong%20Thanh%20Street%2C%20Chau%20Doc"
   },
   {
     "id": "REST_VN_91_GA_DOT_O_THUM",
@@ -250,7 +238,6 @@
     "cityEn": "An Giang",
     "name": "O Thum Leaf-Roasted Chicken",
     "nameEn": "O Thum Leaf-Roasted Chicken",
-    "nameVi": "Gà đốt lá chúc Ô Thum",
     "description": "Chicken roasted with kaffir lime leaves, shared by the table.",
     "address": "O Thum Lake, Tri Ton",
     "latitude": 10.39,
@@ -300,9 +287,7 @@
         "publisher": "mia.vn"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20%C4%91%E1%BB%91t%20l%C3%A1%20ch%C3%BAc%20%C3%94%20Thum%20O%20Thum%20Lake%2C%20Tri%20Ton",
-    "descriptionVi": "Gà đốt lá chúc ở Ô Thum, món đặc sản vùng Bảy Núi.",
-    "addressVi": "Hồ Ô Thum, Tri Tôn"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20%C4%91%E1%BB%91t%20l%C3%A1%20ch%C3%BAc%20%C3%94%20Thum%20O%20Thum%20Lake%2C%20Tri%20Ton"
   },
   {
     "id": "REST_VN_91_BANH_XEO_NUI_SAM",
@@ -311,7 +296,6 @@
     "cityEn": "An Giang",
     "name": "Sam Mountain Banh Xeo",
     "nameEn": "Sam Mountain Banh Xeo",
-    "nameVi": "Bánh xèo Núi Sam",
     "description": "Crispy Mekong-style pancakes with wild herbs.",
     "address": "Chan Nui Sam, Chau Doc",
     "latitude": 10.679,
@@ -361,9 +345,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20x%C3%A8o%20N%C3%BAi%20Sam%20Chan%20Nui%20Sam%2C%20Chau%20Doc",
-    "descriptionVi": "Bánh xèo giòn kiểu miền Tây với rau rừng núi Sam.",
-    "addressVi": "Chân Núi Sam, Châu Đốc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20x%C3%A8o%20N%C3%BAi%20Sam%20Chan%20Nui%20Sam%2C%20Chau%20Doc"
   },
   {
     "id": "REST_VN_91_COM_TAM_LONG_XUYEN",
@@ -372,7 +354,6 @@
     "cityEn": "An Giang",
     "name": "Long Xuyen Broken Rice",
     "nameEn": "Long Xuyen Broken Rice",
-    "nameVi": "Cơm tấm Long Xuyên",
     "description": "Long Xuyen broken rice with grilled pork and sausage.",
     "address": "Trung tam Long Xuyen, An Giang",
     "latitude": 10.386,
@@ -422,9 +403,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20t%E1%BA%A5m%20Long%20Xuy%C3%AAn%20Trung%20tam%20Long%20Xuyen%2C%20An%20Giang",
-    "descriptionVi": "Cơm tấm Long Xuyên với sườn nướng và lạp xưởng.",
-    "addressVi": "Trung tâm Long Xuyên, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20t%E1%BA%A5m%20Long%20Xuy%C3%AAn%20Trung%20tam%20Long%20Xuyen%2C%20An%20Giang"
   },
   {
     "id": "REST_VN_91_BUN_KEN_RACH_GIA",
@@ -433,7 +412,6 @@
     "cityEn": "An Giang",
     "name": "Rach Gia Bun Ken",
     "nameEn": "Rach Gia Bun Ken",
-    "nameVi": "Bún kèn Rạch Giá",
     "description": "Rice noodles with fish and coconut curry broth.",
     "address": "Trung tam Rach Gia, An Giang",
     "latitude": 10.012,
@@ -483,8 +461,6 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20k%C3%A8n%20R%E1%BA%A1ch%20Gi%C3%A1%20Trung%20tam%20Rach%20Gia%2C%20An%20Giang",
-    "descriptionVi": "Bún kèn nước cốt dừa và cá, món ăn sáng miền biển.",
-    "addressVi": "Trung tâm Rạch Giá, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20k%C3%A8n%20R%E1%BA%A1ch%20Gi%C3%A1%20Trung%20tam%20Rach%20Gia%2C%20An%20Giang"
   }
 ]

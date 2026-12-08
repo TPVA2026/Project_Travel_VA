@@ -205,7 +205,7 @@ def fill_restaurants(folder):
             continue
         rows.append({
             "id": rid, "destinationId": FOLDERS[folder], "city": CITY[folder], "cityEn": CITY[folder],
-            "name": name_en, "nameEn": name_en, "nameVi": name_vi, "description": description,
+            "name": name_en, "nameEn": name_en, "description": description,
             "address": address, "latitude": lat, "longitude": lng, "openingHours": hours,
             "durationMin": minutes, "avgPricePerPersonVnd": price, "priceScope": "perPerson",
             "priceStatus": "KNOWN", "currency": "VND", "source": COMPILED,

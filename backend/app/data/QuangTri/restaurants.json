@@ -6,7 +6,6 @@
     "cityEn": "Quang Tri",
     "name": "Bamboo Cafe Phong Nha",
     "nameEn": "Bamboo Cafe Phong Nha",
-    "nameVi": "Bamboo Café Phong Nha",
     "description": "Backpacker cafe serving Vietnamese and Western dishes.",
     "address": "Son Trach, Phong Nha",
     "latitude": 17.611,
@@ -40,9 +39,7 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bamboo%20Caf%C3%A9%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha",
-    "descriptionVi": "Quán cà phê và nhà hàng cho du khách ở Phong Nha, món Việt và Âu.",
-    "addressVi": "Sơn Trạch, Phong Nha"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bamboo%20Caf%C3%A9%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha"
   },
   {
     "id": "REST_VN_44_HEO_DEN_PHONG_NHA",
@@ -51,7 +48,6 @@
     "cityEn": "Quang Tri",
     "name": "Phong Nha Black Pig BBQ",
     "nameEn": "Phong Nha Black Pig BBQ",
-    "nameVi": "Quán heo đen nướng Phong Nha",
     "description": "Grilled local black pig, a Phong Nha speciality.",
     "address": "Son Trach, Phong Nha",
     "latitude": 17.609,
@@ -101,9 +97,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20heo%20%C4%91en%20n%C6%B0%E1%BB%9Bng%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha",
-    "descriptionVi": "Thịt heo đen nướng, đặc sản vùng Phong Nha.",
-    "addressVi": "Sơn Trạch, Phong Nha"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20heo%20%C4%91en%20n%C6%B0%E1%BB%9Bng%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha"
   },
   {
     "id": "REST_VN_44_CHAO_CANH_DONG_HOI",
@@ -112,7 +106,6 @@
     "cityEn": "Quang Tri",
     "name": "Dong Hoi Chao Canh",
     "nameEn": "Dong Hoi Chao Canh",
-    "nameVi": "Cháo canh Đồng Hới",
     "description": "Thick noodle soup with fish, a Quang Binh breakfast.",
     "address": "Dong Hoi Market, Dong Hoi",
     "latitude": 17.471,
@@ -162,9 +155,7 @@
         "publisher": "mytour.vn"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20canh%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Dong%20Hoi%20Market%2C%20Dong%20Hoi",
-    "descriptionVi": "Cháo canh cá lóc, món ăn sáng quen thuộc của người Quảng Bình.",
-    "addressVi": "Chợ Đồng Hới, Đồng Hới"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20canh%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Dong%20Hoi%20Market%2C%20Dong%20Hoi"
   },
   {
     "id": "REST_VN_44_HAI_SAN_BAO_NINH",
@@ -173,7 +164,6 @@
     "cityEn": "Quang Tri",
     "name": "Bao Ninh Seafood",
     "nameEn": "Bao Ninh Seafood",
-    "nameVi": "Hải sản Bảo Ninh",
     "description": "Seafood restaurant by the Nhat Le estuary.",
     "address": "Bao Ninh, Dong Hoi",
     "latitude": 17.462,
@@ -207,9 +197,7 @@
         "publisher": "Google Maps"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20B%E1%BA%A3o%20Ninh%20Bao%20Ninh%2C%20Dong%20Hoi",
-    "descriptionVi": "Nhà hàng hải sản ven cửa sông Nhật Lệ.",
-    "addressVi": "Bảo Ninh, Đồng Hới"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20B%E1%BA%A3o%20Ninh%20Bao%20Ninh%2C%20Dong%20Hoi"
   },
   {
     "id": "REST_VN_44_BANH_BOT_LOC_DONG_HOI",
@@ -218,7 +206,6 @@
     "cityEn": "Quang Tri",
     "name": "Dong Hoi Banh Bot Loc",
     "nameEn": "Dong Hoi Banh Bot Loc",
-    "nameVi": "Bánh bột lọc Đồng Hới",
     "description": "Tapioca dumplings with shrimp and pork.",
     "address": "Trung tam Dong Hoi",
     "latitude": 17.468,
@@ -268,9 +255,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Trung%20tam%20Dong%20Hoi",
-    "descriptionVi": "Bánh bột lọc nhân tôm thịt, ăn với nước mắm ớt.",
-    "addressVi": "Trung tâm Đồng Hới"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Trung%20tam%20Dong%20Hoi"
   },
   {
     "id": "REST_VN_44_BANH_CANH_DONG_HA",
@@ -279,7 +264,6 @@
     "cityEn": "Quang Tri",
     "name": "Dong Ha Banh Canh",
     "nameEn": "Dong Ha Banh Canh",
-    "nameVi": "Bánh canh Đông Hà",
     "description": "Thick rice noodle soup, a Quang Tri staple.",
     "address": "Trung tam Dong Ha, Quang Tri",
     "latitude": 16.8165,
@@ -329,9 +313,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20canh%20%C4%90%C3%B4ng%20H%C3%A0%20Trung%20tam%20Dong%20Ha%2C%20Quang%20Tri",
-    "descriptionVi": "Bánh canh sợi bột gạo, món ăn sáng ở Đông Hà.",
-    "addressVi": "Trung tâm Đông Hà, Quảng Trị"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20canh%20%C4%90%C3%B4ng%20H%C3%A0%20Trung%20tam%20Dong%20Ha%2C%20Quang%20Tri"
   },
   {
     "id": "REST_VN_44_BANH_BOT_LOC_THANH_CO",
@@ -340,7 +322,6 @@
     "cityEn": "Quang Tri",
     "name": "Citadel Banh Bot Loc",
     "nameEn": "Citadel Banh Bot Loc",
-    "nameVi": "Bánh bột lọc Thành Cổ",
     "description": "Tapioca dumplings near the Quang Tri Citadel.",
     "address": "Gan Thanh Co Quang Tri",
     "latitude": 16.7475,
@@ -390,9 +371,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20Th%C3%A0nh%20C%E1%BB%95%20Gan%20Thanh%20Co%20Quang%20Tri",
-    "descriptionVi": "Bánh bột lọc gần Thành cổ Quảng Trị.",
-    "addressVi": "Gần Thành Cổ Quảng Trị"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20Th%C3%A0nh%20C%E1%BB%95%20Gan%20Thanh%20Co%20Quang%20Tri"
   },
   {
     "id": "REST_VN_44_HAI_SAN_CUA_TUNG",
@@ -401,7 +380,6 @@
     "cityEn": "Quang Tri",
     "name": "Cua Tung Seafood",
     "nameEn": "Cua Tung Seafood",
-    "nameVi": "Hải sản Cửa Tùng",
     "description": "Seafood restaurant by Cua Tung beach.",
     "address": "Bai bien Cua Tung, Quang Tri",
     "latitude": 17.015,
@@ -451,8 +429,6 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20C%E1%BB%ADa%20T%C3%B9ng%20Bai%20bien%20Cua%20Tung%2C%20Quang%20Tri",
-    "descriptionVi": "Nhà hàng hải sản cạnh bãi biển Cửa Tùng.",
-    "addressVi": "Bãi biển Cửa Tùng, Quảng Trị"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20C%E1%BB%ADa%20T%C3%B9ng%20Bai%20bien%20Cua%20Tung%2C%20Quang%20Tri"
   }
 ]

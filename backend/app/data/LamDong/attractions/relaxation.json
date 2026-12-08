@@ -160,10 +160,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
-    "descriptionVi": "Khu du lịch quanh hồ Đa Thiện với vườn hoa, tiểu cảnh và thuyền đạp vịt.",
-    "nameVi": "Thung lũng Tình Yêu",
-    "addressVi": "5-7 Mai Anh Đào, Phường 8, Đà Lạt"
+    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/"
   },
   {
     "id": "OTM_VN_68_Q10752061",
@@ -302,10 +299,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
-    "descriptionVi": "Vườn hoa ven hồ Xuân Hương với hàng trăm loài hoa, nhà kính lan và tiểu cảnh.",
-    "nameVi": "Vườn hoa thành phố Đà Lạt",
-    "addressVi": "2 Phù Đổng Thiên Vương, Phường 8, Đà Lạt"
+    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/"
   },
   {
     "id": "OTM_VN_68_N4293297115",
@@ -473,10 +467,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
-    "descriptionVi": "Đồi cảnh quan có vườn hoa, mô hình thu nhỏ và các góc chụp ảnh.",
-    "nameVi": "Đồi Mộng Mơ",
-    "addressVi": "Đường Mai Anh Đào, Phường 8, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat"
   },
   {
     "id": "ATTR_VN_68_FRESH_GARDEN_DA_LAT",
@@ -571,10 +562,7 @@
         "publisher": "vietnambooking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
-    "descriptionVi": "Vườn hoa và nông trại kiểu châu Âu với nhà kính, tiểu cảnh và cối xay gió.",
-    "nameVi": "Fresh Garden Đà Lạt",
-    "addressVi": "Đường Vạn Thành, Phường 5, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat"
   },
   {
     "id": "ATTR_VN_68_MONGO_LAND_DA_LAT",
@@ -674,10 +662,7 @@
         "publisher": "vietnambooking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
-    "descriptionVi": "Khu vườn theo phong cách Mông Cổ với lều tròn, đồi cỏ và cối xay gió.",
-    "nameVi": "Mongo Land Đà Lạt",
-    "addressVi": "Thôn Đa Lộc, Xã Xuân Thọ, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat"
   },
   {
     "id": "ATTR_VN_68_PUPPY_FARM",
@@ -772,9 +757,6 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
-    "descriptionVi": "Nông trại có khu chơi với cún, vườn rau và hoa, phù hợp gia đình có trẻ nhỏ.",
-    "nameVi": "Puppy Farm (Nông trại Cún)",
-    "addressVi": "Đường Vạn Thành, Phường 5, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat"
   }
 ]

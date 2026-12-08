@@ -6,7 +6,6 @@
     "cityEn": "Lam Dong",
     "name": "Nha Chung Banh Can",
     "nameEn": "Nha Chung Banh Can",
-    "nameVi": "Bánh căn Nhà Chung",
     "description": "Long-running banh can stall near the Rooster Church. Clay-mould rice cakes with quail egg, served with meatballs and dipping sauce.",
     "address": "1 Nha Chung, Da Lat",
     "latitude": 11.9437,
@@ -56,9 +55,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20c%C4%83n%20Nh%C3%A0%20Chung%201%20Nha%20Chung%2C%20Da%20Lat",
-    "descriptionVi": "Quán bánh căn lâu năm gần nhà thờ Con Gà, bánh nướng khuôn đất ăn với xíu mại và nước chấm.",
-    "addressVi": "1 Nhà Chung, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20c%C4%83n%20Nh%C3%A0%20Chung%201%20Nha%20Chung%2C%20Da%20Lat"
   },
   {
     "id": "REST_VN_68_TAO_NGO_LAU_GA",
@@ -67,7 +64,6 @@
     "cityEn": "Lam Dong",
     "name": "Tao Ngo Chicken Hotpot",
     "nameEn": "Tao Ngo Chicken Hotpot",
-    "nameVi": "Lẩu gà lá é Tao Ngộ",
     "description": "Chicken hotpot with e leaves, a Da Lat speciality with a sour and spicy broth.",
     "address": "5 3 Thang 4 Street, Da Lat",
     "latitude": 11.933,
@@ -117,9 +113,7 @@
         "publisher": "mia.vn"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%203%20Thang%204%20Street%2C%20Da%20Lat",
-    "descriptionVi": "Quán lẩu gà lá é đặc sản Đà Lạt, nước dùng chua cay và lá é thơm.",
-    "addressVi": "5 Đường 3 Tháng 4, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%203%20Thang%204%20Street%2C%20Da%20Lat"
   },
   {
     "id": "REST_VN_68_BA_HUNG_NEM_NUONG",
@@ -128,7 +122,6 @@
     "cityEn": "Lam Dong",
     "name": "Ba Hung Grilled Pork Rolls",
     "nameEn": "Ba Hung Grilled Pork Rolls",
-    "nameVi": "Nem nướng Bà Hùng",
     "description": "Grilled pork rolls wrapped with herbs and rice paper.",
     "address": "328 Phan Dinh Phung, Da Lat",
     "latitude": 11.951,
@@ -178,9 +171,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nem%20n%C6%B0%E1%BB%9Bng%20B%C3%A0%20H%C3%B9ng%20328%20Phan%20Dinh%20Phung%2C%20Da%20Lat",
-    "descriptionVi": "Quán nem nướng cuốn rau rừng và bánh tráng, nước chấm sệt đặc trưng.",
-    "addressVi": "328 Phan Đình Phùng, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nem%20n%C6%B0%E1%BB%9Bng%20B%C3%A0%20H%C3%B9ng%20328%20Phan%20Dinh%20Phung%2C%20Da%20Lat"
   },
   {
     "id": "REST_VN_68_XIU_MAI_HOANG_DIEU",
@@ -189,7 +180,6 @@
     "cityEn": "Lam Dong",
     "name": "Hoang Dieu Meatball Banh Mi",
     "nameEn": "Hoang Dieu Meatball Banh Mi",
-    "nameVi": "Bánh mì xíu mại Hoàng Diệu",
     "description": "Breakfast banh mi with meatballs in tomato broth.",
     "address": "26 Hoang Dieu, Da Lat",
     "latitude": 11.9372,
@@ -239,9 +229,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%20Ho%C3%A0ng%20Di%E1%BB%87u%2026%20Hoang%20Dieu%2C%20Da%20Lat",
-    "descriptionVi": "Bánh mì chấm xíu mại nước sốt cà chua, món ăn sáng quen thuộc của Đà Lạt.",
-    "addressVi": "26 Hoàng Diệu, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%20Ho%C3%A0ng%20Di%E1%BB%87u%2026%20Hoang%20Dieu%2C%20Da%20Lat"
   },
   {
     "id": "REST_VN_68_LAU_BO_BA_TOA",
@@ -250,7 +238,6 @@
     "cityEn": "Lam Dong",
     "name": "Ba Toa Beef Hotpot",
     "nameEn": "Ba Toa Beef Hotpot",
-    "nameVi": "Lẩu bò Ba Toa Quán Gỗ",
     "description": "Beef hotpot in a wooden house, popular for dinner.",
     "address": "1/29 Hoang Dieu, Da Lat",
     "latitude": 11.9366,
@@ -300,9 +287,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20b%C3%B2%20Ba%20Toa%20Qu%C3%A1n%20G%E1%BB%97%201/29%20Hoang%20Dieu%2C%20Da%20Lat",
-    "descriptionVi": "Quán lẩu bò trong nhà gỗ, đông khách vào buổi tối se lạnh.",
-    "addressVi": "1/29 Hoàng Diệu, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20b%C3%B2%20Ba%20Toa%20Qu%C3%A1n%20G%E1%BB%97%201/29%20Hoang%20Dieu%2C%20Da%20Lat"
   },
   {
     "id": "REST_VN_68_KEM_BO_THANH_THAO",
@@ -311,7 +296,6 @@
     "cityEn": "Lam Dong",
     "name": "Thanh Thao Avocado Ice Cream",
     "nameEn": "Thanh Thao Avocado Ice Cream",
-    "nameVi": "Kem bơ Thanh Thảo",
     "description": "Avocado smoothie topped with coconut ice cream.",
     "address": "76 Nguyen Van Troi, Da Lat",
     "latitude": 11.944,
@@ -361,9 +345,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20b%C6%A1%20Thanh%20Th%E1%BA%A3o%2076%20Nguyen%20Van%20Troi%2C%20Da%20Lat",
-    "descriptionVi": "Quán kem bơ dằm với kem dừa, món tráng miệng nổi tiếng ở Đà Lạt.",
-    "addressVi": "76 Nguyễn Văn Trỗi, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20b%C6%A1%20Thanh%20Th%E1%BA%A3o%2076%20Nguyen%20Van%20Troi%2C%20Da%20Lat"
   },
   {
     "id": "REST_VN_68_BANH_TRANG_DI_DINH",
@@ -372,7 +354,6 @@
     "cityEn": "Lam Dong",
     "name": "Di Dinh Grilled Rice Paper",
     "nameEn": "Di Dinh Grilled Rice Paper",
-    "nameVi": "Bánh tráng nướng Dì Đinh",
     "description": "Grilled rice paper with egg and toppings, a Da Lat street snack.",
     "address": "26 Hoang Hoa Tham, Da Lat",
     "latitude": 11.93,
@@ -422,9 +403,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20tr%C3%A1ng%20n%C6%B0%E1%BB%9Bng%20D%C3%AC%20%C4%90inh%2026%20Hoang%20Hoa%20Tham%2C%20Da%20Lat",
-    "descriptionVi": "Bánh tráng nướng trứng và hành phi, món ăn vặt đường phố Đà Lạt.",
-    "addressVi": "26 Hoàng Hoa Thám, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20tr%C3%A1ng%20n%C6%B0%E1%BB%9Bng%20D%C3%AC%20%C4%90inh%2026%20Hoang%20Hoa%20Tham%2C%20Da%20Lat"
   },
   {
     "id": "REST_VN_68_MI_QUANG_1A_HAI_THUONG",
@@ -433,7 +412,6 @@
     "cityEn": "Lam Dong",
     "name": "1A Hai Thuong Quang Noodles",
     "nameEn": "1A Hai Thuong Quang Noodles",
-    "nameVi": "Mì Quảng 1A Hải Thượng",
     "description": "Quang noodles with shrimp, pork and peanuts.",
     "address": "1A Hai Thuong, Da Lat",
     "latitude": 11.945,
@@ -483,8 +461,6 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%201A%20Hai%20Thuong%2C%20Da%20Lat",
-    "descriptionVi": "Mì Quảng tôm thịt với đậu phộng và bánh tráng mè.",
-    "addressVi": "1A Hải Thượng, Đà Lạt"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%201A%20Hai%20Thuong%2C%20Da%20Lat"
   }
 ]

@@ -54,7 +54,6 @@
       "rowName": "Victoria Chau Doc Hotel (Hạng tiêu chuẩn)",
       "priceText": "950.000 - 1.000.000 VND"
     },
-    "nameVi": "Victoria Chau Doc Hotel",
     "description": "French-style hotel at the river junction with a pool and its own boats.",
     "descriptionEn": "French-style hotel at the river junction with a pool and its own boats.",
     "descriptionProvenance": {
@@ -105,10 +104,7 @@
         "publisher": "trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Chau+Doc+Hotel+Chau+Doc",
-    "descriptionVi": "Khách sạn kiểu Pháp ở ngã ba sông, có hồ bơi và tàu riêng.",
-    "addressVi": "1 Lê Lợi, Phường Châu Phú B, TP. Châu Đốc",
-    "roomTypeVi": "Hạng tiêu chuẩn"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Chau+Doc+Hotel+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_CHAU_PHO",
@@ -166,7 +162,6 @@
       "rowName": "Khách sạn Châu Phố",
       "priceText": "680.000 - 950.000 VND"
     },
-    "nameVi": "Khách sạn Châu Phố",
     "description": "Three-star hotel with a pool and restaurant.",
     "descriptionEn": "Three-star hotel with a pool and restaurant.",
     "descriptionProvenance": {
@@ -199,9 +194,7 @@
         "publisher": "Booking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Chau+Pho+Hotel+Chau+Doc",
-    "descriptionVi": "Khách sạn ba sao có hồ bơi và nhà hàng.",
-    "addressVi": "88 Trưng Nữ Vương, Phường Châu Phú B, TP. Châu Đốc"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Chau+Pho+Hotel+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_PARIS",
@@ -259,7 +252,6 @@
       "rowName": "Khách sạn Paris Châu Đốc",
       "priceText": "520.000 - 800.000 VND"
     },
-    "nameVi": "Khách sạn Paris Châu Đốc",
     "description": "Mid-range hotel on the road to Sam Mountain.",
     "descriptionEn": "Mid-range hotel on the road to Sam Mountain.",
     "descriptionProvenance": {
@@ -308,9 +300,7 @@
         "publisher": "sg.trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Paris+Hotel+Chau+Doc+Chau+Doc",
-    "descriptionVi": "Khách sạn tầm trung trên đường lên núi Sam.",
-    "addressVi": "168 Tân Lộ Kiều Lương, Phường Châu Phú A, TP. Châu Đốc"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Paris+Hotel+Chau+Doc+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_CK",
@@ -368,7 +358,6 @@
       "rowName": "Khách sạn Trung Nguyên Châu Đốc",
       "priceText": "350.000 - 600.000 VND"
     },
-    "nameVi": "Khách sạn Trung Nguyên Châu Đốc",
     "description": "Small hotel on the Hau River near 30/4 Park.",
     "descriptionEn": "Small hotel on the Hau River near 30/4 Park.",
     "descriptionProvenance": {
@@ -417,9 +406,7 @@
         "publisher": "trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=The+CK+Hotel+Chau+Doc",
-    "descriptionVi": "Khách sạn nhỏ ven sông Hậu, gần công viên 30/4.",
-    "addressVi": "86 Bạch Đằng, Phường Châu Phú A, TP. Châu Đốc"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=The+CK+Hotel+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_DONG_BAO",
@@ -477,7 +464,6 @@
       "rowName": "Khách sạn Đồng Bảo Châu Đốc",
       "priceText": "620.000 - 880.000 VND"
     },
-    "nameVi": "Khách sạn Đồng Bảo Châu Đốc",
     "description": "Central Chau Doc hotel near the boat pier for the floating village.",
     "descriptionEn": "Central Chau Doc hotel near the boat pier for the floating village.",
     "descriptionProvenance": {
@@ -526,9 +512,7 @@
         "publisher": "sg.trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Dong+Bao+Hotel+Chau+Doc",
-    "descriptionVi": "Khách sạn ở trung tâm Châu Đốc, gần bến tàu đi làng bè.",
-    "addressVi": "212 Trần Hưng Đạo, Phường Châu Phú A, TP. Châu Đốc"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Dong+Bao+Hotel+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_NHA_NGHI_THANH_MAI_CHAU_DOC",
@@ -602,10 +586,7 @@
         "publisher": "Booking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Thanh+Mai+Chau+Doc+Guesthouse+Chau+Doc",
-    "descriptionVi": "Nhà nghỉ bình dân ở trung tâm Châu Đốc, gần chợ.",
-    "nameVi": "Nhà nghỉ Thanh Mai Châu Đốc",
-    "addressVi": "124 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Thanh+Mai+Chau+Doc+Guesthouse+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_NHA_NGHI_NGOC_HAN_CHAU_DOC",
@@ -652,8 +633,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Nhà nghỉ Ngọc Hân Châu Đốc",
-    "addressVi": "45 Trưng Nữ Vương, Phường Châu Phú B, TP. Châu Đốc",
     "addressEn": "45 Trung Nu Vuong, Chau Phu B Ward, Chau Doc City"
   },
   {
@@ -701,8 +680,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Hồng Đức Châu Đốc",
-    "addressVi": "89 Lê Lợi, Phường Châu Phú B, TP. Châu Đốc",
     "addressEn": "89 Le Loi, Chau Phu B Ward, Chau Doc City"
   },
   {
@@ -750,8 +727,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Nhà nghỉ Hải Châu Châu Đốc",
-    "addressVi": "18 Chi Lăng, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "18 Chi Lang, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -799,8 +774,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Á Châu Châu Đốc",
-    "addressVi": "52 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "52 Nguyen Van Thoai, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -848,8 +821,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Nhà nghỉ Mỹ Hạnh Núi Sam",
-    "addressVi": "Đường Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
     "addressEn": "Tan Lo Kieu Luong Street, Nui Sam Ward, Chau Doc City"
   },
   {
@@ -897,8 +868,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Thái Bình Châu Đốc",
-    "addressVi": "36 Hoàng Diệu, Phường Châu Phú B, TP. Châu Đốc",
     "addressEn": "36 Hoang Dieu, Chau Phu B Ward, Chau Doc City"
   },
   {
@@ -946,8 +915,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Homestay Nhà Mình Châu Đốc",
-    "addressVi": "112 Thủ Khoa Huân, Phường Châu Phú B, TP. Châu Đốc",
     "addressEn": "112 Thu Khoa Huan, Chau Phu B Ward, Chau Doc City"
   },
   {
@@ -995,8 +962,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Thuận Lợi Châu Đốc",
-    "addressVi": "18 Trần Hưng Đạo, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "18 Tran Hung Dao, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -1044,8 +1009,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Đồng Xanh Châu Đốc",
-    "addressVi": "227 Nguyễn Tri Phương, Phường Vĩnh Mỹ, TP. Châu Đốc",
     "addressEn": "227 Nguyen Tri Phuong, Vinh My Ward, Chau Doc City"
   },
   {
@@ -1093,8 +1056,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Lâm Hưng Ký",
-    "addressVi": "71 Chi Lăng, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "71 Chi Lang, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -1142,8 +1103,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Bến Đá Núi Sam",
-    "addressVi": "Quốc lộ 91, Phường Núi Sam, TP. Châu Đốc",
     "addressEn": "National Road 91, Nui Sam Ward, Chau Doc City"
   },
   {
@@ -1191,8 +1150,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Hùng Cường Châu Đốc",
-    "addressVi": "96 Đống Đa, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "96 Dong Da, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -1240,8 +1197,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Hoàng Mai Châu Đốc",
-    "addressVi": "158 Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
     "addressEn": "158 Tan Lo Kieu Luong, Nui Sam Ward, Chau Doc City"
   },
   {
@@ -1289,8 +1244,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Trường Huy Châu Đốc",
-    "addressVi": "55 Phan Văn Vàng, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "55 Phan Van Vang, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -1338,8 +1291,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Hạ Long Châu Đốc",
-    "addressVi": "125 Trưng Nữ Vương, Phường Châu Phú B, TP. Châu Đốc",
     "addressEn": "125 Trung Nu Vuong, Chau Phu B Ward, Chau Doc City"
   },
   {
@@ -1387,8 +1338,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Phương Nam Châu Đốc",
-    "addressVi": "75 Đường Số 1, KDC Sao Mai, Phường Vĩnh Mỹ, TP. Châu Đốc",
     "addressEn": "75 Street No. 1, Sao Mai Residential Area, Vinh My Ward, Chau Doc City"
   },
   {
@@ -1436,8 +1385,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Little Saigon Boutique Hotel Châu Đốc",
-    "addressVi": "38 Phan Đình Phùng, Phường Châu Phú B, TP. Châu Đốc",
     "addressEn": "38 Phan Dinh Phung, Chau Phu B Ward, Chau Doc City"
   },
   {
@@ -1485,8 +1432,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Hoàng Đức Châu Đốc",
-    "addressVi": "56 Đường Số 3, KDC Khóm 8, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "56 Street No. 3, Quarter 8 Residential Area, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -1578,10 +1523,7 @@
         "publisher": "trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Murray+Guesthouse+Chau+Doc+Chau+Doc",
-    "descriptionVi": "Nhà khách được khách nước ngoài ưa chuộng, có bữa sáng tự làm.",
-    "nameVi": "Murray Guesthouse Châu Đốc",
-    "addressVi": "11-15 Trương Định, Phường Châu Phú B, TP. Châu Đốc"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Murray+Guesthouse+Chau+Doc+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_HOMESTAY_RUNG_TRAM_TRA_SU",
@@ -1629,8 +1571,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Homestay Rừng Tràm Trà Sư",
-    "addressVi": "Ấp Văn Trà, Xã Văn Giáo, Thị xã Tịnh Biên",
     "addressEn": "Van Tra Hamlet, Van Giao Commune, Tinh Bien Town"
   },
   {
@@ -1679,8 +1619,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Sang Như Ngọc Resort",
-    "addressVi": "Tổ 3, Ấp An Hòa, Xã An Hảo, Thị xã Tịnh Biên",
     "addressEn": "To 3, An Hoa Hamlet, An Hao Commune, Tinh Bien Town"
   },
   {
@@ -1729,8 +1667,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Đông Xuyên",
-    "addressVi": "9A Lương Văn Cù, Phường Mỹ Long, TP. Long Xuyên (An Giang)",
     "addressEn": "9A Luong Van Cu, My Long Ward, Long Xuyen (An Giang) City"
   },
   {
@@ -1779,8 +1715,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Hòa Bình 1 An Giang",
-    "addressVi": "130 Trần Hưng Đạo, Phường Mỹ Bình, TP. Long Xuyên (An Giang)",
     "addressEn": "130 Tran Hung Dao, My Binh Ward, Long Xuyen (An Giang) City"
   },
   {
@@ -1871,10 +1805,7 @@
         "publisher": "trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Nui+Sam+Lodge+Chau+Doc",
-    "descriptionVi": "Khu nghỉ trên sườn núi Sam, nhìn ra đồng lúa và biên giới.",
-    "addressVi": "Vĩnh Đông 1, Phường Núi Sam, TP. Châu Đốc",
-    "roomTypeVi": "Hạng tiêu chuẩn"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victoria+Nui+Sam+Lodge+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_KHACH_SAN_SAI_GON_CHAU_DOC",
@@ -1921,8 +1852,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Sài Gòn Châu Đốc",
-    "addressVi": "158 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "158 Nguyen Van Thoai, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -1970,8 +1899,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Vạn Hương Mai",
-    "addressVi": "Quốc lộ 91, Khóm Vĩnh Đông, Phường Núi Sam, TP. Châu Đốc",
     "addressEn": "National Road 91, Khom Vinh Dong, Nui Sam Ward, Chau Doc City"
   },
   {
@@ -2019,8 +1946,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn An Giang Star",
-    "addressVi": "35 Đường Số 2, KDC Sao Mai, Phường Vĩnh Mỹ, TP. Châu Đốc",
     "addressEn": "35 Street No. 2, Sao Mai Residential Area, Vinh My Ward, Chau Doc City"
   },
   {
@@ -2067,10 +1992,7 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Đông Nam Hotel Châu Đốc",
-    "addressVi": "368 Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
-    "addressEn": "368 Tan Lo Kieu Luong, Nui Sam Ward, Chau Doc City",
-    "roomTypeVi": "Hạng Deluxe/Suite"
+    "addressEn": "368 Tan Lo Kieu Luong, Nui Sam Ward, Chau Doc City"
   },
   {
     "id": "HOTEL_VN_91_KHACH_SAN_BONG_HONG_CHAU_DOC",
@@ -2117,8 +2039,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Bông Hồng Châu Đốc",
-    "addressVi": "22 Nguyễn Văn Thoại, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "22 Nguyen Van Thoai, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -2167,8 +2087,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Lâm Viên Hotel & Retreat Núi Cấm",
-    "addressVi": "Ấp An Hòa, Xã An Hảo, Thị xã Tịnh Biên, An Giang",
     "addressEn": "An Hoa Hamlet, An Hao Commune, Tinh Bien Town, An Giang"
   },
   {
@@ -2217,8 +2135,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Rồng Vàng Resort Tri Tôn",
-    "addressVi": "Đường Nguyễn Trãi, Thị trấn Tri Tôn, Huyện Tri Tôn, An Giang",
     "addressEn": "Nguyen Trai Street, Tri Ton Town, Tri Ton District, An Giang"
   },
   {
@@ -2266,8 +2182,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Đăng Khôi 1 Núi Sam",
-    "addressVi": "Đường Châu Thị Tế, Phường Núi Sam, TP. Châu Đốc",
     "addressEn": "Chau Thi Te Street, Nui Sam Ward, Chau Doc City"
   },
   {
@@ -2315,8 +2229,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Marina Châu Đốc",
-    "addressVi": "05 Lê Lợi, Phường Châu Phú B, TP. Châu Đốc",
     "addressEn": "05 Le Loi, Chau Phu B Ward, Chau Doc City"
   },
   {
@@ -2392,10 +2304,7 @@
         "publisher": "Booking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Mekong+River+View+Hotel+Chau+Doc+Chau+Doc",
-    "descriptionVi": "Khách sạn ven sông với phòng nhìn ra sông Hậu.",
-    "nameVi": "Mekong River View Hotel Châu Đốc",
-    "addressVi": "12 Bạch Đằng, Phường Châu Phú A, TP. Châu Đốc"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Mekong+River+View+Hotel+Chau+Doc+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_KHACH_SAN_VINH_PHUOC_CHAU_DOC",
@@ -2442,8 +2351,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Vĩnh Phước Châu Đốc",
-    "addressVi": "24 Quang Trung, Phường Châu Phú A, TP. Châu Đốc",
     "addressEn": "24 Quang Trung, Chau Phu A Ward, Chau Doc City"
   },
   {
@@ -2491,7 +2398,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Đường Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc",
     "addressEn": "Tan Lo Kieu Luong Street, Nui Sam Ward, Chau Doc City"
   },
   {
@@ -2568,9 +2474,7 @@
         "publisher": "Booking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=MerPerle+Nui+Sam+Resort+Chau+Doc",
-    "descriptionVi": "Khu nghỉ dưỡng dưới chân núi Sam, có hồ bơi và vườn.",
-    "addressVi": "Đường Tân Lộ Kiều Lương, Phường Núi Sam, TP. Châu Đốc"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=MerPerle+Nui+Sam+Resort+Chau+Doc"
   },
   {
     "id": "HOTEL_VN_91_KHACH_SAN_LONG_XUYEN_PHONG_SUITE",
@@ -2617,10 +2521,7 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Long Xuyên",
-    "addressVi": "19 Nguyễn Văn Cừ, Phường Mỹ Long, TP. Long Xuyên, An Giang",
-    "addressEn": "19 Nguyen Van Cu, My Long Ward, Long Xuyen City, An Giang",
-    "roomTypeVi": "Phòng Suite"
+    "addressEn": "19 Nguyen Van Cu, My Long Ward, Long Xuyen City, An Giang"
   },
   {
     "id": "HOTEL_VN_91_KHACH_SAN_DONG_XUYEN_PHONG_EXECUTIVE_SUITE",
@@ -2667,10 +2568,7 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Khách sạn Đông Xuyên",
-    "addressVi": "9A Lương Văn Cù, Phường Mỹ Long, TP. Long Xuyên, An Giang",
-    "addressEn": "9A Luong Van Cu, My Long Ward, Long Xuyen City, An Giang",
-    "roomTypeVi": "Phòng Executive Suite"
+    "addressEn": "9A Luong Van Cu, My Long Ward, Long Xuyen City, An Giang"
   },
   {
     "id": "HOTEL_VN_91_AN_GIANG_RIVERSIDE_RESORT",
@@ -2718,7 +2616,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Đường Tôn Đức Thắng, Phường Mỹ Bình, TP. Long Xuyên, An Giang",
     "addressEn": "Ton Duc Thang Street, My Binh Ward, Long Xuyen City, An Giang"
   },
   {
@@ -2765,9 +2662,7 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Vĩnh Đông 1, Phường Núi Sam, TP. Châu Đốc",
-    "addressEn": "Vinh Dong 1, Nui Sam Ward, Chau Doc City",
-    "roomTypeVi": "Hạng Deluxe/Bungalow"
+    "addressEn": "Vinh Dong 1, Nui Sam Ward, Chau Doc City"
   },
   {
     "id": "HOTEL_VN_91_NUI_CAM_ECO_LODGE_VILLA",
@@ -2815,8 +2710,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Núi Cấm Eco-Lodge & Villa",
-    "addressVi": "KDL Núi Cấm, Xã An Hảo, Thị xã Tịnh Biên, An Giang",
     "addressEn": "Nui Cam Tourist Area, An Hao Commune, Tinh Bien Town, An Giang"
   },
   {
@@ -2863,9 +2756,7 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "1 Lê Lợi, Phường Châu Phú B, TP. Châu Đốc",
-    "addressEn": "1 Le Loi, Chau Phu B Ward, Chau Doc City",
-    "roomTypeVi": "Hạng Deluxe River View/Suite"
+    "addressEn": "1 Le Loi, Chau Phu B Ward, Chau Doc City"
   },
   {
     "id": "HOTEL_VN_91_SANG_NHU_NGOC_RESORT_HANG_VILLA_FAMILY_SUITE",
@@ -2912,9 +2803,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Sang Như Ngọc Resort",
-    "addressVi": "Tổ 3, Ấp An Hòa, Xã An Hảo, Thị xã Tịnh Biên, An Giang",
-    "addressEn": "To 3, An Hoa Hamlet, An Hao Commune, Tinh Bien Town, An Giang",
-    "roomTypeVi": "Hạng Villa/Family Suite"
+    "addressEn": "To 3, An Hoa Hamlet, An Hao Commune, Tinh Bien Town, An Giang"
   }
 ]

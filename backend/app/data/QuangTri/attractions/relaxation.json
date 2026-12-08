@@ -143,10 +143,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh",
-    "descriptionVi": "Bãi biển chính của Đồng Hới, cát trắng mịn và nhiều quán hải sản.",
-    "nameVi": "Biển Nhật Lệ",
-    "addressVi": "Phường Hải Thành, Đồng Hới"
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh"
   },
   {
     "id": "ATTR_VN_44_BAO_NINH_BEACH",
@@ -241,10 +238,7 @@
         "publisher": "junglebosstours.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
-    "descriptionVi": "Bãi biển dài trên bán đảo Bảo Ninh, yên tĩnh, có nhiều khu nghỉ dưỡng.",
-    "nameVi": "Bãi biển Bảo Ninh",
-    "addressVi": "Xã Bảo Ninh, Đồng Hới"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi"
   },
   {
     "id": "ATTR_VN_44_OZO_PARK",
@@ -339,10 +333,7 @@
         "publisher": "junglebosstours.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
-    "descriptionVi": "Khu vui chơi sinh thái với zipline, tắm bùn và suối.",
-    "nameVi": "Công viên Ozo (Ozo Park)",
-    "addressVi": "Xã Sơn Trạch, Huyện Bố Trạch, Quảng Trị"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha"
   },
   {
     "id": "ATTR_VN_44_BANG_HOT_SPRING",
@@ -443,9 +434,6 @@
         "publisher": "mia.vn"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
-    "descriptionVi": "Suối khoáng nóng tự nhiên trên 100°C, có khu tắm onsen.",
-    "nameVi": "Suối khoáng nóng Bang",
-    "addressVi": "Xã Kim Thủy, Huyện Lệ Thủy, Quảng Trị"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh"
   }
 ]

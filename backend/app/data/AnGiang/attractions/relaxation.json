@@ -418,10 +418,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+30+4+Chau+Doc",
-    "descriptionVi": "Công viên ven sông nhìn ra ngã ba sông Hậu và sông Châu Đốc, đẹp lúc hoàng hôn.",
-    "nameVi": "Công viên 30/4 & Ngã ba sông Châu Đốc",
-    "addressVi": "Đường Lê Lợi, Phường Châu Phú B, Châu Đốc"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+30+4+Chau+Doc"
   },
   {
     "id": "ATTR_VN_91_THANH_LONG_WATER_PARK_CAM_MOUNTAIN",
@@ -521,9 +518,6 @@
         "publisher": "mia.vn"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Nuoc+Thanh+Long+Nui+Cam",
-    "descriptionVi": "Công viên nước trên núi Cấm với hồ bơi và cầu trượt.",
-    "nameVi": "Công viên nước Thanh Long (Núi Cấm)",
-    "addressVi": "Núi Cấm, Thị xã Tịnh Biên, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Nuoc+Thanh+Long+Nui+Cam"
   }
 ]

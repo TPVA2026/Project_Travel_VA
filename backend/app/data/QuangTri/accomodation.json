@@ -73,9 +73,7 @@
         "publisher": "Booking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Easy+Tiger+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Hostel nổi tiếng ở Phong Nha, có quầy tour và hồ bơi.",
-    "addressVi": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Easy+Tiger+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_CENTRAL_BACKPACKERS_HOSTEL_PHONG_NHA",
@@ -166,9 +164,7 @@
         "publisher": "hostelworld.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Central+Backpackers+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Hostel giá rẻ ở trung tâm thị trấn Phong Nha.",
-    "addressVi": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Central+Backpackers+Hostel+Phong+Nha+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_NAM_ANH_HOTEL_DONG_HOI",
@@ -242,10 +238,7 @@
         "publisher": "Booking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Nam+Anh+Hotel+Dong+Hoi+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Khách sạn bình dân ở trung tâm Đồng Hới.",
-    "nameVi": "Nam Anh Hotel Đồng Hới",
-    "addressVi": "12 Nguyễn Du, Phường Đồng Mỹ, TP. Đồng Hới"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Nam+Anh+Hotel+Dong+Hoi+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_DOLPHIN_HOMESTAY_DONG_HOI",
@@ -292,8 +285,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Dolphin Homestay Đồng Hới",
-    "addressVi": "42 Nguyễn Thị Định, Xã Bảo Ninh, TP. Đồng Hới",
     "addressEn": "42 Nguyen Thi Dinh, Bao Ninh Commune, Dong Hoi City"
   },
   {
@@ -341,8 +332,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Thiên Thanh Hotel Đồng Hới",
-    "addressVi": "33 Cô Tám, Phường Hải Đình, TP. Đồng Hới",
     "addressEn": "33 Co Tam, Hai Dinh Ward, Dong Hoi City"
   },
   {
@@ -390,7 +379,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn Hà Lời, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "Ha Loi Village, Son Trach Commune, Bo Trach District"
   },
   {
@@ -438,8 +426,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Bình Minh Hotel Đồng Hới",
-    "addressVi": "65 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "addressEn": "65 Truong Phap, Hai Thanh Ward, Dong Hoi City"
   },
   {
@@ -487,7 +473,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn Xuân Sơn, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "Xuan Son Village, Son Trach Commune, Bo Trach District"
   },
   {
@@ -535,8 +520,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Lộc Phát Hotel Đồng Hới",
-    "addressVi": "18 Phan Bội Châu, Phường Đồng Mỹ, TP. Đồng Hới",
     "addressEn": "18 Phan Boi Chau, Dong My Ward, Dong Hoi City"
   },
   {
@@ -584,8 +567,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Hương Giang Hotel Đồng Hới",
-    "addressVi": "51 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "addressEn": "51 Truong Phap, Hai Thanh Ward, Dong Hoi City"
   },
   {
@@ -633,7 +614,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "DT20 Street, Son Trach Commune, Bo Trach District"
   },
   {
@@ -681,7 +661,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "56 Nguyễn Du, Phường Đồng Mỹ, TP. Đồng Hới",
     "addressEn": "56 Nguyen Du, Dong My Ward, Dong Hoi City"
   },
   {
@@ -729,7 +708,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn Cù Lạc 2, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "Cu Lac 2 Village, Son Trach Commune, Bo Trach District"
   },
   {
@@ -777,8 +755,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Đức Ninh Hotel Đồng Hới",
-    "addressVi": "72 Trần Hưng Đạo, Phường Đồng Phú, TP. Đồng Hới",
     "addressEn": "72 Tran Hung Dao, Dong Phu Ward, Dong Hoi City"
   },
   {
@@ -826,7 +802,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Đường ĐT20, Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "DT20 Street, Xuan Tien Village, Son Trach Commune, Bo Trach District"
   },
   {
@@ -874,8 +849,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Sunrise Hotel Đồng Hới",
-    "addressVi": "201 Trương Pháp, Phường Bắc Lý, TP. Đồng Hới",
     "addressEn": "201 Truong Phap, Bac Ly Ward, Dong Hoi City"
   },
   {
@@ -923,7 +896,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "Xuan Tien Village, Son Trach Commune, Bo Trach District"
   },
   {
@@ -971,8 +943,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Amanda Hotel Quảng Bình",
-    "addressVi": "Đường Trần Hưng Đạo, Xã Bảo Ninh, TP. Đồng Hới",
     "addressEn": "Tran Hung Dao Street, Bao Ninh Commune, Dong Hoi City"
   },
   {
@@ -1020,8 +990,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Đoàn Gia Resort Phong Nha",
-    "addressVi": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "DT20 Street, Son Trach Commune, Bo Trach District"
   },
   {
@@ -1069,8 +1037,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Cao Minh Hotel Đồng Hới",
-    "addressVi": "215 Trương Pháp, Phường Bắc Lý, TP. Đồng Hới",
     "addressEn": "215 Truong Phap, Bac Ly Ward, Dong Hoi City"
   },
   {
@@ -1118,7 +1084,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn Xuân Sơn, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "Xuan Son Village, Son Trach Commune, Bo Trach District"
   },
   {
@@ -1166,8 +1131,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "CKC Thiên Đường Hotel",
-    "addressVi": "76 Đồng Hải, Phường Hải Thành, TP. Đồng Hới",
     "addressEn": "76 Dong Hai, Hai Thanh Ward, Dong Hoi City"
   },
   {
@@ -1260,9 +1223,7 @@
         "publisher": "hostelworld.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Phong+Nha+Farmstay+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Farmstay giữa đồng lúa gần Phong Nha, có hồ bơi.",
-    "addressVi": "Thôn Cự Nẫm, Huyện Bố Trạch"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Phong+Nha+Farmstay+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_RIVERSIDE_HOTEL_QUANG_BINH",
@@ -1309,8 +1270,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Riverside Hotel Quảng Bình",
-    "addressVi": "15 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "addressEn": "15 Truong Phap, Hai Thanh Ward, Dong Hoi City"
   },
   {
@@ -1358,8 +1317,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Bảo Ninh Beach Resort",
-    "addressVi": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
     "addressEn": "Vo Nguyen Giap Street, Bao Ninh Commune, Dong Hoi City"
   },
   {
@@ -1407,8 +1364,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Sea Star Resort Quảng Bình",
-    "addressVi": "Cuối đường Trương Pháp, Xã Quang Phú, TP. Đồng Hới",
     "addressEn": "Cuoi duong Truong Phap, Quang Phu Commune, Dong Hoi City"
   },
   {
@@ -1501,10 +1456,7 @@
         "publisher": "holidayquangbinh.muongthanh.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Muong+Thanh+Holiday+Quang+Binh+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Khách sạn ven biển Nhật Lệ, có hồ bơi.",
-    "nameVi": "Mường Thanh Holiday Quảng Bình",
-    "addressVi": "119 Trương Pháp, Phường Hải Thành, TP. Đồng Hới"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Muong+Thanh+Holiday+Quang+Binh+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_SAI_GON_QUANG_BINH_HOTEL",
@@ -1596,9 +1548,7 @@
         "publisher": "trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Sai+Gon+Quang+Binh+Hotel+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Khách sạn bên sông Nhật Lệ, gần trung tâm Đồng Hới.",
-    "addressVi": "20 Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Sai+Gon+Quang+Binh+Hotel+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_VINH_HOANG_HOTEL_DONG_HOI",
@@ -1645,8 +1595,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Vĩnh Hoàng Hotel Đồng Hới",
-    "addressVi": "125 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "addressEn": "125 Truong Phap, Hai Thanh Ward, Dong Hoi City"
   },
   {
@@ -1694,7 +1642,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn Khương Hà, Xã Hưng Trạch, Huyện Bố Trạch",
     "addressEn": "Khuong Ha Village, Hung Trach Commune, Bo Trach District"
   },
   {
@@ -1742,7 +1689,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn Cù Lạc 1, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "Cu Lac 1 Village, Son Trach Commune, Bo Trach District"
   },
   {
@@ -1834,9 +1780,7 @@
         "publisher": "nz.trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victory+Road+Villas+Phong+Nha+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Biệt thự nhỏ ven sông Son, nhìn ra núi đá vôi.",
-    "addressVi": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Victory+Road+Villas+Phong+Nha+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_REX_QUANG_BINH_HOTEL",
@@ -1883,7 +1827,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "09 Bạch Đằng, Phường Đức Ninh Đông, TP. Đồng Hới",
     "addressEn": "09 Bach Dang, Duc Ninh Dong Ward, Dong Hoi City"
   },
   {
@@ -1931,8 +1874,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Manli Resort Quảng Bình",
-    "addressVi": "379 Trương Pháp, Xã Quang Phú, TP. Đồng Hới",
     "addressEn": "379 Truong Phap, Quang Phu Commune, Dong Hoi City"
   },
   {
@@ -2025,10 +1966,7 @@
         "publisher": "chaylapfarmstay.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Chay+Lap+Farmstay+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Farmstay ven sông Chày, gần các tour hang động.",
-    "nameVi": "Chày Lập Farmstay",
-    "addressVi": "Thôn Chày, Xã Phúc Trạch, Huyện Bố Trạch"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Chay+Lap+Farmstay+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_MUONG_THANH_LUXURY_NHAT_LE",
@@ -2075,8 +2013,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Mường Thanh Luxury Nhật Lệ",
-    "addressVi": "121 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "addressEn": "121 Truong Phap, Hai Thanh Ward, Dong Hoi City"
   },
   {
@@ -2124,7 +2060,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn Hà Lời, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "Ha Loi Village, Son Trach Commune, Bo Trach District"
   },
   {
@@ -2172,8 +2107,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Poseidon Hotel Quảng Bình",
-    "addressVi": "45 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "addressEn": "45 Truong Phap, Hai Thanh Ward, Dong Hoi City"
   },
   {
@@ -2221,7 +2154,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "46 Nguyễn Trãi, Phường Hải Đình, TP. Đồng Hới",
     "addressEn": "46 Nguyen Trai, Hai Dinh Ward, Dong Hoi City"
   },
   {
@@ -2269,7 +2201,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "118A Hữu Nghị, Phường Nam Lý, TP. Đồng Hới",
     "addressEn": "118A Huu Nghi, Nam Ly Ward, Dong Hoi City"
   },
   {
@@ -2317,8 +2248,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Duy Tân Quảng Bình Resort",
-    "addressVi": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
     "addressEn": "Vo Nguyen Giap Street, Bao Ninh Commune, Dong Hoi City"
   },
   {
@@ -2366,8 +2295,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Lê Quý Đôn Boutique Hotel Đồng Hới",
-    "addressVi": "12 Lê Quý Đôn, Phường Đồng Mỹ, TP. Đồng Hới",
     "addressEn": "12 Le Quy Don, Dong My Ward, Dong Hoi City"
   },
   {
@@ -2415,7 +2342,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn Xuân Sơn, Xã Sơn Trạch, Huyện Bố Trạch",
     "addressEn": "Xuan Son Village, Son Trach Commune, Bo Trach District"
   },
   {
@@ -2463,8 +2389,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Sun Spa Resort Quảng Bình",
-    "addressVi": "Đường Võ Nguyên Giáp, Mỹ Cảnh, Xã Bảo Ninh, TP. Đồng Hới",
     "addressEn": "Vo Nguyen Giap Street, My Canh, Bao Ninh Commune, Dong Hoi City"
   },
   {
@@ -2558,10 +2482,7 @@
         "publisher": "us.trip.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Melia+Vinpearl+Quang+Binh+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Khách sạn năm sao cao tầng bên sông Nhật Lệ.",
-    "nameVi": "Meliá Vinpearl Quảng Bình",
-    "addressVi": "Đường Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Melia+Vinpearl+Quang+Binh+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_GOLD_COAST_HOTEL_RESORT_SPA",
@@ -2654,9 +2575,7 @@
         "publisher": "vietnambooking.com"
       }
     ],
-    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Gold+Coast+Hotel+Resort+%26+Spa+Phong+Nha+-+Dong+Hoi",
-    "descriptionVi": "Khu nghỉ dưỡng ven biển Bảo Ninh, có hồ bơi và spa.",
-    "addressVi": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới"
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Gold+Coast+Hotel+Resort+%26+Spa+Phong+Nha+-+Dong+Hoi"
   },
   {
     "id": "HOTEL_VN_44_CELINA_PENINSULA_RESORT_QUANG_BINH",
@@ -2703,8 +2622,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Celina Peninsula Resort Quảng Bình",
-    "addressVi": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
     "addressEn": "Vo Nguyen Giap Street, Bao Ninh Commune, Dong Hoi City"
   },
   {
@@ -2752,7 +2669,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Thôn 2 Xuân Trạch, Xã Xuân Trạch, Huyện Bố Trạch",
     "addressEn": "2 Xuan Trach Village, Xuan Trach Commune, Bo Trach District"
   },
   {
@@ -2801,8 +2717,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "nameVi": "Tú Làn Lodge",
-    "addressVi": "Xã Tân Hóa, Huyện Minh Hóa",
     "addressEn": "Tan Hoa Commune, Minh Hoa District"
   },
   {
@@ -2851,7 +2765,6 @@
       "capacityAdults",
       "sourceUrl"
     ],
-    "addressVi": "Bản Chuôn, Xã Kim Thủy, Huyện Lệ Thủy",
     "addressEn": "Chuon Village, Kim Thuy Commune, Le Thuy District"
   }
 ]

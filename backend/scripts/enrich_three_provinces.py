@@ -494,7 +494,7 @@ def enrich(folder, manifest, credits):
                 continue
             address, address_en, desc_vi, desc_en, tags = ATTRACTIONS[row["id"]]
             row["address"], row["addressEn"] = row.get("address") or address, address_en
-            row["description"], row["descriptionEn"], row["descriptionVi"] = desc_en, desc_en, desc_vi
+            row["description"], row["descriptionEn"] = desc_en, desc_en
             row["intro"], row["introEvidence"] = desc_en, "team_written_summary"
             row["descriptionProvenance"], row["descriptionReviewStatus"] = PROVENANCE, "team_reviewed"
             row["interestTags"] = tags
@@ -513,9 +513,9 @@ def enrich(folder, manifest, credits):
         if row["id"] not in RESTAURANTS_VI:
             continue
         english = DESCRIPTION_EN.get(row["id"]) or row.get("descriptionEn") or row["description"]
-        row["description"], row["descriptionEn"], row["descriptionVi"] = english, english, RESTAURANTS_VI[row["id"]]
+        row["description"], row["descriptionEn"] = english, english
         row["addressEn"] = row["address"]
-        row["googlemapid"] = _maps(row["nameVi"], row["address"])
+        row["googlemapid"] = row.get("googlemapid") or _maps(row["name"], row["address"])
         row["priceDisplay"] = f'About {round(row["avgPricePerPersonVnd"]):,} VND per person'
         row["priceDisplayEn"] = row["priceDisplay"]
         row["openingHoursEn"] = row["openingHours"]
@@ -533,7 +533,7 @@ def enrich(folder, manifest, credits):
             continue
         kind, desc_vi, desc_en, amenities = HOTELS[row["id"]]
         row["propertyType"] = row.get("propertyType") or kind
-        row["description"], row["descriptionEn"], row["descriptionVi"] = desc_en, desc_en, desc_vi
+        row["description"], row["descriptionEn"] = desc_en, desc_en
         row["descriptionProvenance"], row["descriptionReviewStatus"] = PROVENANCE, "team_reviewed"
         row["addressEn"] = row["address"]
         row["amenities"] = amenities
@@ -620,18 +620,16 @@ def _en_address(address):
 def _english(row):
     name = row.get("name") or ""
     if NON_ASCII.search(name) or NON_ASCII.search(row.get("nameEn") or ""):
-        row["nameVi"] = row.get("nameVi") or name
         english = row.get("nameEn") if row.get("nameEn") and not NON_ASCII.search(row["nameEn"]) else _en_name(name)
         row["name"] = row["nameEn"] = english
     address = row.get("address")
     if isinstance(address, str) and NON_ASCII.search(address):
-        row["addressVi"] = row.get("addressVi") or address
         en = row.get("addressEn")
         row["address"] = row["addressEn"] = en if en and not NON_ASCII.search(en) else _en_address(address)
     elif isinstance(row.get("addressEn"), str) and NON_ASCII.search(row["addressEn"]):
         row["addressEn"] = _en_address(row["addressEn"])
     if isinstance(row.get("roomType"), str) and row["roomType"] in ROOM_TYPES:
-        row["roomTypeVi"], row["roomType"] = row["roomType"], ROOM_TYPES[row["roomType"]]
+        row["roomType"] = ROOM_TYPES[row["roomType"]]
     for key in ("city", "cityEn"):
         if row.get(key) in CITIES:
             row[key] = CITIES[row[key]]
@@ -639,12 +637,13 @@ def _english(row):
     if isinstance(desc, str) and NON_ASCII.search(desc):
         english = DESCRIPTION_EN.get(row["id"]) or row.get("descriptionEn")
         if english and not NON_ASCII.search(_ascii(english)) and english != desc:
-            row["descriptionVi"] = row.get("descriptionVi") or desc
             row["description"] = english
     if row["id"] in DESCRIPTION_EN:
         row["description"] = row["descriptionEn"] = DESCRIPTION_EN[row["id"]]
+    for key in [k for k in row if k.endswith("Vi")]:
+        del row[key]  # English only: no Vietnamese copies of name, address or description
     for key, value in list(row.items()):
-        if isinstance(value, str) and NON_ASCII.search(value) and not key.endswith("Vi") and "http" not in value:
+        if isinstance(value, str) and NON_ASCII.search(value) and "http" not in value:
             row[key] = _ascii(value)
 
 
@@ -659,7 +658,7 @@ def english_pass(folder):
             if isinstance(row, dict):
                 _english(row)
                 left += [(row["id"], k) for k, v in row.items()
-                         if isinstance(v, str) and NON_ASCII.search(v) and not k.endswith("Vi") and "http" not in v]
+                         if isinstance(v, str) and NON_ASCII.search(v) and "http" not in v]
         _write(path, rows)
     return left
 

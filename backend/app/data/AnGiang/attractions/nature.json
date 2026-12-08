@@ -432,10 +432,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
-    "descriptionVi": "Ngọn núi nhiều đền chùa, đường lên đỉnh nhìn ra đồng lúa và biên giới Campuchia.",
-    "nameVi": "Núi Sam",
-    "addressVi": "Phường Núi Sam, Châu Đốc"
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
   },
   {
     "id": "ATTR_VN_91_TA_PA_LAKE",
@@ -546,10 +543,7 @@
         "publisher": "Wikimedia Commons"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton",
-    "descriptionVi": "Hồ nước xanh trong lòng mỏ đá cũ dưới chân núi Tà Pạ.",
-    "nameVi": "Hồ Tà Pạ",
-    "addressVi": "Xã Núi Tô, Huyện Tri Tôn, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton"
   },
   {
     "id": "ATTR_VN_91_TRI_TON_PALM_FIELDS_SKY_GATE",
@@ -646,10 +640,7 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang",
-    "descriptionVi": "Cánh đồng thốt nốt và cổng trời, góc chụp ảnh đặc trưng vùng Bảy Núi.",
-    "nameVi": "Cánh đồng Thốt Nốt & Cổng Trời Tri Tôn",
-    "addressVi": "Huyện Tri Tôn, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang"
   },
   {
     "id": "ATTR_VN_91_SOAI_SO_LAKE",
@@ -745,10 +736,7 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton",
-    "descriptionVi": "Hồ chứa nước dưới chân núi Cô Tô, mặt nước phẳng phản chiếu núi.",
-    "nameVi": "Hồ Soài So",
-    "addressVi": "Xã Núi Tô, Huyện Tri Tôn, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton"
   },
   {
     "id": "ATTR_VN_91_O_THUM_LAKE",
@@ -844,10 +832,7 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton",
-    "descriptionVi": "Hồ nước giữa núi và cánh đồng, gần nơi bán gà đốt lá chúc nổi tiếng.",
-    "nameVi": "Hồ Ô Thum",
-    "addressVi": "Xã Ô Lâm, Huyện Tri Tôn, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton"
   },
   {
     "id": "ATTR_VN_91_BUNG_BINH_THIEN_LAKE",
@@ -943,9 +928,6 @@
         "publisher": "vinwonders.com"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang",
-    "descriptionVi": "Hồ nước ngọt lớn gần biên giới, nước trong quanh năm, đi xuồng ngắm cảnh.",
-    "nameVi": "Búng Bình Thiên (Hồ Nước Trời)",
-    "addressVi": "Xã Nhơn Hội, Huyện An Phú, An Giang"
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang"
   }
 ]
