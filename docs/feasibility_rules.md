@@ -45,6 +45,13 @@ kèm số cụ thể khi có, và `fixSuggestion` khi có cách sửa cụ thể
   at 06:30." / "Move the visit to start at 07:00 or later."
 - `TRANSFER_GAP`: "About 25 minutes are needed to travel from A to B, but there
   are only 10 minutes between them." / "Start B 15 minutes later."
+  M4 có hàm dời giờ `retime_for_travel(request, plan, dataset)` trong
+  `app/algorithms/retime.py`: hoạt động thiếu thời gian di chuyển được lùi giờ
+  (làm tròn lên 5 phút, giữ thời lượng), các hoạt động sau chỉ lùi khi cần. Một
+  ngày chỉ nhận giờ mới khi số check INFEASIBLE giảm, nên dời giờ không bao giờ làm
+  lịch tệ hơn (ví dụ trễ giờ đóng cửa hay qua nửa đêm thì giữ giờ AI). Ngày được
+  dời có thêm một dòng trong `assumptions`. Hàm không sửa plan đầu vào; M3 gọi nó
+  ngay sau khi AI sinh plan. `/evaluate` không dời giờ plan người dùng gửi.
 - `VISIT_DURATION`, `TRAVEL_LIMIT`, `OPENING_HOURS`, `UNSUPPORTED_LEG`: nêu số đo
   hoặc dữ liệu đang thiếu.
 
