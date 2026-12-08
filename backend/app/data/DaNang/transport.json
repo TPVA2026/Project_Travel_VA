@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "id": "EST_DANANG_TRANSPORT_01",
+    "destinationId": "VN_48",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Da Nang",
+    "fromEn": "Hanoi",
+    "toEn": "Da Nang",
+    "kindOfTransport": "flight",
+    "price": 1200000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_DANANG_TRANSPORT_02",
+    "destinationId": "VN_48",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Da Nang",
+    "fromEn": "Hanoi",
+    "toEn": "Da Nang",
+    "kindOfTransport": "train",
+    "price": 900000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_DANANG_TRANSPORT_03",
+    "destinationId": "VN_48",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Nang",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Da Nang",
+    "kindOfTransport": "flight",
+    "price": 1200000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_DANANG_TRANSPORT_04",
+    "destinationId": "VN_48",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Nang",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Da Nang",
+    "kindOfTransport": "train",
+    "price": 950000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  }
+]

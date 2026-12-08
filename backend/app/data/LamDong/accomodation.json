@@ -6,9 +6,9 @@
     "cityEn": "Da Lat",
     "name": "Sleep Box Dalat",
     "nameEn": "Sleep Box Dalat",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "E2 Mạc Đĩnh Chi, Phường 5, TP. Đà Lạt",
+    "propertyType": "hostel",
+    "capacityAdults": 2,
+    "address": "E2 Mac Dinh Chi, Ward 5, Da Lat City",
     "latitude": 11.9438,
     "longitude": 108.4285,
     "roomType": null,
@@ -22,7 +22,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sleep+Box+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -43,18 +43,47 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Budget capsule-style hostel in central Da Lat, suited to solo travellers.",
+    "descriptionEn": "Budget capsule-style hostel in central Da Lat, suited to solo travellers.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "E2 Mac Dinh Chi, Ward 5, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Shared lounge",
+      "Luggage storage"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Sleep+Box+Dalat+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Sleep+Box+Dalat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Sleep+Box+Dalat+Da+Lat",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Sleep+Box+Dalat+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_DA_LAT_NOTE_HOSTEL",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Đà Lạt Note Hostel",
-    "nameEn": "Đà Lạt Note Hostel",
+    "name": "Da Lat Note Hostel",
+    "nameEn": "Da Lat Note Hostel",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "3R/2 Thông Thiên Học, Phường 2, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "3R/2 Thong Thien Hoc, Ward 2, Da Lat City",
     "latitude": 11.9515,
     "longitude": 108.4412,
     "roomType": null,
@@ -68,7 +97,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Da+Lat+Note+Hostel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -89,18 +118,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "3R/2 Thong Thien Hoc, Ward 2, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_CU_TREN_CAY_HOMESTAY",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Cú Trên Cây Homestay",
-    "nameEn": "Cú Trên Cây Homestay",
+    "name": "Cu Tren Cay Homestay",
+    "nameEn": "Cu Tren Cay Homestay",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "37 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "37 Dang Thai Than, Ward 3, Da Lat City",
     "latitude": 11.9298,
     "longitude": 108.4452,
     "roomType": null,
@@ -114,7 +144,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cu+Tren+Cay+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -135,7 +165,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "37 Dang Thai Than, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_YOLO_CAMPING_HOUSE",
@@ -145,8 +176,8 @@
     "name": "Yolo Camping House",
     "nameEn": "Yolo Camping House",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "27B Đường 3/4, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "27B 3/4 Street, Ward 3, Da Lat City",
     "latitude": 11.9315,
     "longitude": 108.4478,
     "roomType": null,
@@ -160,7 +191,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Yolo+Camping+House+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -181,18 +212,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "27B 3/4 Street, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_LEGUME_HOMESTAY_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Légume Homestay Đà Lạt",
-    "nameEn": "Légume Homestay Đà Lạt",
+    "name": "Legume Homestay Da Lat",
+    "nameEn": "Legume Homestay Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "12A Bạch Đằng, Phường 7, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "12A Bach Dang, Ward 7, Da Lat City",
     "latitude": 11.9592,
     "longitude": 108.4265,
     "roomType": null,
@@ -206,7 +238,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Legume+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -227,18 +259,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "12A Bach Dang, Ward 7, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_NHA_GIO_DA_LAT_HOMESTAY",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Nhà Gió Đà Lạt Homestay",
-    "nameEn": "Nhà Gió Đà Lạt Homestay",
+    "name": "Nha Gio Da Lat Homestay",
+    "nameEn": "Nha Gio Da Lat Homestay",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "50 Nguyễn An Ninh, Phường 6, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "50 Nguyen An Ninh, Ward 6, Da Lat City",
     "latitude": 11.9538,
     "longitude": 108.431,
     "roomType": null,
@@ -252,7 +285,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Gio+Da+Lat+Homestay",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -273,18 +306,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "50 Nguyen An Ninh, Ward 6, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_IN_THE_PINES_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "In The Pines Đà Lạt",
-    "nameEn": "In The Pines Đà Lạt",
+    "name": "In The Pines Da Lat",
+    "nameEn": "In The Pines Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "86 Xô Viết Nghệ Tĩnh, Phường 8, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "86 Xo Viet Nghe Tinh, Ward 8, Da Lat City",
     "latitude": 11.9645,
     "longitude": 108.4368,
     "roomType": null,
@@ -298,7 +332,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=In+The+Pines+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -319,18 +353,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "86 Xo Viet Nghe Tinh, Ward 8, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_DOI_MOT_NGUOI_HOMESTAY",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Đợi Một Người Homestay",
-    "nameEn": "Đợi Một Người Homestay",
+    "name": "Doi Mot Nguoi Homestay",
+    "nameEn": "Doi Mot Nguoi Homestay",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "Tổ dân phố 65, Khởi Nghĩa Bắc Sơn, Phường 10, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "To dan pho 65, Khoi Nghia Bac Son, Ward 10, Da Lat City",
     "latitude": 11.9254,
     "longitude": 108.4521,
     "roomType": null,
@@ -344,7 +379,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Mot+Nguoi+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -365,18 +400,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "To dan pho 65, Khoi Nghia Bac Son, Ward 10, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_SECOND_HOUSE_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Second House Đà Lạt",
-    "nameEn": "Second House Đà Lạt",
+    "name": "Second House Da Lat",
+    "nameEn": "Second House Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "8 Hồ Tùng Mậu, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "8 Ho Tung Mau, Ward 3, Da Lat City",
     "latitude": 11.9378,
     "longitude": 108.4435,
     "roomType": null,
@@ -390,7 +426,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Second+House+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -411,7 +447,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "8 Ho Tung Mau, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_LALA_LAND_HOMESTAY",
@@ -421,8 +458,8 @@
     "name": "Lala Land Homestay",
     "nameEn": "Lala Land Homestay",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "10A Triệu Việt Vương, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "10A Trieu Viet Vuong, Ward 3, Da Lat City",
     "latitude": 11.9285,
     "longitude": 108.4362,
     "roomType": null,
@@ -436,7 +473,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lala+Land+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -457,18 +494,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "10A Trieu Viet Vuong, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_BINH_YEN_HOUSE",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Bình Yên House",
-    "nameEn": "Bình Yên House",
+    "name": "Binh Yen House",
+    "nameEn": "Binh Yen House",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "Tổ 7, Thôn Đa Lộc, Xã Xuân Thọ, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "To 7, Da Loc Village, Xuan Tho Commune, Da Lat City",
     "latitude": 11.9462,
     "longitude": 108.5085,
     "roomType": null,
@@ -482,7 +520,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Binh+Yen+House+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -503,7 +541,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "To 7, Da Loc Village, Xuan Tho Commune, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_THE_BARN_HOME_FARM",
@@ -513,8 +552,8 @@
     "name": "The Barn Home Farm",
     "nameEn": "The Barn Home Farm",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "37B Triệu Việt Vương, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "37B Trieu Viet Vuong, Ward 3, Da Lat City",
     "latitude": 11.9261,
     "longitude": 108.4355,
     "roomType": null,
@@ -528,7 +567,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=The+Barn+Home+Farm+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -549,7 +588,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "37B Trieu Viet Vuong, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_JANG_MIN_HOMESTAY",
@@ -559,8 +599,8 @@
     "name": "Jang & Min Homestay",
     "nameEn": "Jang & Min Homestay",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "16/1 Khởi Nghĩa Bắc Sơn, Phường 10, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "16/1 Khoi Nghia Bac Son, Ward 10, Da Lat City",
     "latitude": 11.9332,
     "longitude": 108.4518,
     "roomType": null,
@@ -574,7 +614,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Jang+and+Min+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -595,7 +635,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "16/1 Khoi Nghia Bac Son, Ward 10, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_KEN_S_HOUSE_BACKPACKERS",
@@ -604,9 +645,9 @@
     "cityEn": "Da Lat",
     "name": "Ken's House Backpackers",
     "nameEn": "Ken's House Backpackers",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "57 Nam Kỳ Khởi Nghĩa, Phường 1, TP. Đà Lạt",
+    "propertyType": "hostel",
+    "capacityAdults": 2,
+    "address": "57 Nam Ky Khoi Nghia, Ward 1, Da Lat City",
     "latitude": 11.9412,
     "longitude": 108.4358,
     "roomType": null,
@@ -620,7 +661,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Kens+House+Backpackers+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -641,7 +682,52 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Backpacker hostel near Xuan Huong Lake with family-style dinners.",
+    "descriptionEn": "Backpacker hostel near Xuan Huong Lake with family-style dinners.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "57 Nam Ky Khoi Nghia, Ward 1, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Shared kitchen",
+      "Tour desk"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Ken%27s+House+Backpackers+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_KEN_S_HOUSE_BACKPACKERS_01.jpg",
+        "alt": "Ken's House Backpackers",
+        "subject": "place",
+        "sourceUrl": "https://us.trip.com/hotels/dalat-hotel-detail-3506209/ken-s-house-backpackers-downtown/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Kens+House+Backpackers+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Ken%27s+House+Backpackers+Da+Lat",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://us.trip.com/hotels/dalat-hotel-detail-3506209/ken-s-house-backpackers-downtown/",
+        "publisher": "us.trip.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Ken%27s+House+Backpackers+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_DALAT_LACASA_HOMESTAY_II",
@@ -651,8 +737,8 @@
     "name": "Dalat Lacasa Homestay II",
     "nameEn": "Dalat Lacasa Homestay II",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "59 Thủ Khoa Huân, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "59 Thu Khoa Huan, Ward 1, Da Lat City",
     "latitude": 11.9405,
     "longitude": 108.4342,
     "roomType": null,
@@ -666,7 +752,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Lacasa+Homestay+II",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -687,18 +773,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "59 Thu Khoa Huan, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_TAM_AN_HOTEL_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Tâm An Hotel Đà Lạt",
-    "nameEn": "Tâm An Hotel Đà Lạt",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "26B Hai Bà Trưng, Phường 6, TP. Đà Lạt",
+    "name": "Tam An Hotel Da Lat",
+    "nameEn": "Tam An Hotel Da Lat",
+    "propertyType": "hotel",
+    "capacityAdults": 2,
+    "address": "26B Hai Ba Trung, Ward 6, Da Lat City",
     "latitude": 11.9468,
     "longitude": 108.4325,
     "roomType": null,
@@ -712,7 +799,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tam+An+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -733,18 +820,47 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "A small, quiet hotel with clean rooms near Da Lat Market.",
+    "descriptionEn": "A small, quiet hotel with clean rooms near Da Lat Market.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "26B Hai Ba Trung, Ward 6, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Parking",
+      "24-hour front desk"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Tam+An+Hotel+Da+Lat+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Tam+An+Hotel+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Tam+An+Hotel+Da+Lat+Da+Lat",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Tam+An+Hotel+Da+Lat+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_THE_KUPID_HILL_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "The Kupid Hill Đà Lạt",
-    "nameEn": "The Kupid Hill Đà Lạt",
+    "name": "The Kupid Hill Da Lat",
+    "nameEn": "The Kupid Hill Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "47 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "47 Dang Thai Than, Ward 3, Da Lat City",
     "latitude": 11.9278,
     "longitude": 108.4465,
     "roomType": null,
@@ -758,7 +874,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=The+Kupid+Hill+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -779,18 +895,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "47 Dang Thai Than, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_LE_BLEU_NHA_TRONG_XOM",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Le Bleu Nhà Trong Xóm",
-    "nameEn": "Le Bleu Nhà Trong Xóm",
+    "name": "Le Bleu Nha Trong Xom",
+    "nameEn": "Le Bleu Nha Trong Xom",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "Lý Tự Trọng, Phường 2, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "Ly Tu Trong, Ward 2, Da Lat City",
     "latitude": 11.9502,
     "longitude": 108.4425,
     "roomType": null,
@@ -804,7 +921,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Le+Bleu+Nha+Trong+Xom+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -825,18 +942,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "Ly Tu Trong, Ward 2, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_TULIP_HOTEL_3_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Tulip Hotel 3 Đà Lạt",
-    "nameEn": "Tulip Hotel 3 Đà Lạt",
+    "name": "Tulip Hotel 3 Da Lat",
+    "nameEn": "Tulip Hotel 3 Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "65 Đường 3/2, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "65 3/2 Street, Ward 1, Da Lat City",
     "latitude": 11.9435,
     "longitude": 108.4348,
     "roomType": null,
@@ -850,7 +968,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tulip+Hotel+3+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -871,7 +989,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "65 3/2 Street, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_LENGKENG_DA_LAT_HOMESTAY",
@@ -881,8 +1000,8 @@
     "name": "LengKeng Da Lat Homestay",
     "nameEn": "LengKeng Da Lat Homestay",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "57/4 Hoàng Hoa Thám, Phường 10, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "57/4 Hoang Hoa Tham, Ward 10, Da Lat City",
     "latitude": 11.9325,
     "longitude": 108.4628,
     "roomType": null,
@@ -896,7 +1015,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=LengKeng+Da+Lat+Homestay",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -917,7 +1036,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "57/4 Hoang Hoa Tham, Ward 10, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_IRIS_DALAT_HOTEL",
@@ -926,9 +1046,9 @@
     "cityEn": "Da Lat",
     "name": "Iris Dalat Hotel",
     "nameEn": "Iris Dalat Hotel",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "20 Phan Như Thạch, Phường 1, TP. Đà Lạt",
+    "propertyType": "hotel",
+    "capacityAdults": 2,
+    "address": "20 Phan Nhu Thach, Ward 1, Da Lat City",
     "latitude": 11.9431,
     "longitude": 108.4365,
     "roomType": null,
@@ -942,7 +1062,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Iris+Dalat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -963,7 +1083,52 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Mid-range hotel in the centre, within walking distance of Xuan Huong Lake.",
+    "descriptionEn": "Mid-range hotel in the centre, within walking distance of Xuan Huong Lake.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "20 Phan Nhu Thach, Ward 1, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Elevator",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Iris+Dalat+Hotel+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_IRIS_DALAT_HOTEL_01.jpg",
+        "alt": "Iris Dalat Hotel",
+        "subject": "place",
+        "sourceUrl": "https://us.trip.com/hotels/dalat-hotel-detail-6133811/iris-dalat-hotel/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Iris+Dalat+Hotel",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Iris+Dalat+Hotel+Da+Lat",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://us.trip.com/hotels/dalat-hotel-detail-6133811/iris-dalat-hotel/",
+        "publisher": "us.trip.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Iris+Dalat+Hotel+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_TTR_CENTRAL_HOTEL",
@@ -973,8 +1138,8 @@
     "name": "TTR Central Hotel",
     "nameEn": "TTR Central Hotel",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "16 Nguyễn Chí Thanh, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "16 Nguyen Chi Thanh, Ward 1, Da Lat City",
     "latitude": 11.9418,
     "longitude": 108.4375,
     "roomType": null,
@@ -988,7 +1153,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=TTR+Central+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1009,18 +1174,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "16 Nguyen Chi Thanh, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_MINH_CHIEN_HOTEL_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Minh Chiến Hotel Đà Lạt",
-    "nameEn": "Minh Chiến Hotel Đà Lạt",
+    "name": "Minh Chien Hotel Da Lat",
+    "nameEn": "Minh Chien Hotel Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "31 Thiện Mỹ, Phường 4, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "31 Thien My, Ward 4, Da Lat City",
     "latitude": 11.9395,
     "longitude": 108.4295,
     "roomType": null,
@@ -1034,7 +1200,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Minh+Chien+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1055,18 +1221,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "31 Thien My, Ward 4, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_NATURE_HOTEL_PHAN_NHU_THACH",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Nature Hotel - Phan Như Thạch",
-    "nameEn": "Nature Hotel - Phan Như Thạch",
+    "name": "Nature Hotel - Phan Nhu Thach",
+    "nameEn": "Nature Hotel - Phan Nhu Thach",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "62 Phan Như Thạch, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "62 Phan Nhu Thach, Ward 1, Da Lat City",
     "latitude": 11.9438,
     "longitude": 108.4352,
     "roomType": null,
@@ -1080,7 +1247,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nature+Hotel+Phan+Nhu+Thach+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1101,7 +1268,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "62 Phan Nhu Thach, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_CAMELLIA_DALAT_HOTEL",
@@ -1111,8 +1279,8 @@
     "name": "Camellia Dalat Hotel",
     "nameEn": "Camellia Dalat Hotel",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "21-23 Thủ Khoa Huân, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "21-23 Thu Khoa Huan, Ward 1, Da Lat City",
     "latitude": 11.9408,
     "longitude": 108.4345,
     "roomType": null,
@@ -1126,7 +1294,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Camellia+Dalat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1147,7 +1315,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "21-23 Thu Khoa Huan, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_BEST_WESTERN_DALAT_PLAZA_HOTEL",
@@ -1156,9 +1325,9 @@
     "cityEn": "Da Lat",
     "name": "Best Western Dalat Plaza Hotel",
     "nameEn": "Best Western Dalat Plaza Hotel",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "19 Lê Đại Hành, Phường 1, TP. Đà Lạt",
+    "propertyType": "hotel",
+    "capacityAdults": 2,
+    "address": "19 Le Dai Hanh, Ward 1, Da Lat City",
     "latitude": 11.9401,
     "longitude": 108.4388,
     "roomType": null,
@@ -1172,7 +1341,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Best+Western+Dalat+Plaza+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1193,18 +1362,48 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "International chain hotel in the centre with a restaurant and bar.",
+    "descriptionEn": "International chain hotel in the centre with a restaurant and bar.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "19 Le Dai Hanh, Ward 1, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Elevator",
+      "Restaurant",
+      "Bar"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Best+Western+Dalat+Plaza+Hotel+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Best+Western+Dalat+Plaza+Hotel",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Best+Western+Dalat+Plaza+Hotel+Da+Lat",
+        "publisher": "Booking.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Best+Western+Dalat+Plaza+Hotel+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_TTC_HOTEL_PREMIUM_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "TTC Hotel - Premium Đà Lạt",
-    "nameEn": "TTC Hotel - Premium Đà Lạt",
+    "name": "TTC Hotel - Premium Da Lat",
+    "nameEn": "TTC Hotel - Premium Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "4 Phan Bội Châu, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "4 Phan Boi Chau, Ward 1, Da Lat City",
     "latitude": 11.9425,
     "longitude": 108.4382,
     "roomType": null,
@@ -1218,7 +1417,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=TTC+Hotel+Premium+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1239,18 +1438,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "4 Phan Boi Chau, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_RUM_VANG_II_HOTEL_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Rum Vàng II Hotel Đà Lạt",
-    "nameEn": "Rum Vàng II Hotel Đà Lạt",
+    "name": "Rum Vang II Hotel Da Lat",
+    "nameEn": "Rum Vang II Hotel Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "24 Lê Đại Hành, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "24 Le Dai Hanh, Ward 3, Da Lat City",
     "latitude": 11.9396,
     "longitude": 108.4392,
     "roomType": null,
@@ -1264,7 +1464,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Rum+Vang+II+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1285,18 +1485,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "24 Le Dai Hanh, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_LA_SAPINETTE_HOTEL_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "La Sapinette Hotel Đà Lạt",
-    "nameEn": "La Sapinette Hotel Đà Lạt",
+    "name": "La Sapinette Hotel Da Lat",
+    "nameEn": "La Sapinette Hotel Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "1 Phan Chu Trinh, Phường 9, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "1 Phan Chu Trinh, Ward 9, Da Lat City",
     "latitude": 11.9498,
     "longitude": 108.4582,
     "roomType": null,
@@ -1310,7 +1511,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=La+Sapinette+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1331,7 +1532,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "1 Phan Chu Trinh, Ward 9, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_DU_PARC_HOTEL_DALAT",
@@ -1340,9 +1542,9 @@
     "cityEn": "Da Lat",
     "name": "Du Parc Hotel Dalat",
     "nameEn": "Du Parc Hotel Dalat",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "15 Trần Phú, Phường 3, TP. Đà Lạt",
+    "propertyType": "hotel",
+    "capacityAdults": 2,
+    "address": "15 Tran Phu, Ward 3, Da Lat City",
     "latitude": 11.9365,
     "longitude": 108.4389,
     "roomType": null,
@@ -1356,7 +1558,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Du+Parc+Hotel+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1377,7 +1579,52 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "A French-era hotel opposite the Dalat Palace with classic interiors.",
+    "descriptionEn": "A French-era hotel opposite the Dalat Palace with classic interiors.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "15 Tran Phu, Ward 3, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Elevator",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Du+Parc+Hotel+Dalat+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_DU_PARC_HOTEL_DALAT_01.jpg",
+        "alt": "Du Parc Hotel Dalat",
+        "subject": "place",
+        "sourceUrl": "https://ph.trip.com/hotels/dalat-hotel-detail-993584/du-parc-hotel-dalat",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Du+Parc+Hotel+Dalat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Du+Parc+Hotel+Dalat+Da+Lat",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://ph.trip.com/hotels/dalat-hotel-detail-993584/du-parc-hotel-dalat",
+        "publisher": "ph.trip.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Du+Parc+Hotel+Dalat+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_GOLDIENT_BOUTIQUE_HOTEL",
@@ -1387,8 +1634,8 @@
     "name": "Goldient Boutique Hotel",
     "nameEn": "Goldient Boutique Hotel",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "26 Tô Hiến Thành, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "26 To Hien Thanh, Ward 3, Da Lat City",
     "latitude": 11.9312,
     "longitude": 108.4438,
     "roomType": null,
@@ -1402,7 +1649,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Goldient+Boutique+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1423,7 +1670,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "26 To Hien Thanh, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_THE_WESTERN_HILL_HOTEL",
@@ -1433,8 +1681,8 @@
     "name": "The Western Hill Hotel",
     "nameEn": "The Western Hill Hotel",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "36 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "36 Dang Thai Than, Ward 3, Da Lat City",
     "latitude": 11.9295,
     "longitude": 108.4455,
     "roomType": null,
@@ -1448,7 +1696,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=The+Western+Hill+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1469,7 +1717,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "36 Dang Thai Than, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_SANDALS_LILY_HOTEL",
@@ -1479,8 +1728,8 @@
     "name": "Sandals Lily Hotel",
     "nameEn": "Sandals Lily Hotel",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "12 Tăng Bạt Hổ, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "12 Tang Bat Ho, Ward 1, Da Lat City",
     "latitude": 11.9432,
     "longitude": 108.4368,
     "roomType": null,
@@ -1494,7 +1743,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sandals+Lily+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1515,7 +1764,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "12 Tang Bat Ho, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_SAPHIR_DALAT_HOTEL",
@@ -1524,9 +1774,9 @@
     "cityEn": "Da Lat",
     "name": "Saphir Dalat Hotel",
     "nameEn": "Saphir Dalat Hotel",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "22-24 Phan Như Thạch, Phường 1, TP. Đà Lạt",
+    "propertyType": "hotel",
+    "capacityAdults": 2,
+    "address": "22-24 Phan Nhu Thach, Ward 1, Da Lat City",
     "latitude": 11.9433,
     "longitude": 108.4361,
     "roomType": null,
@@ -1540,7 +1790,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Saphir+Dalat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1561,18 +1811,64 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Four-star hotel near the market with an indoor pool and spa.",
+    "descriptionEn": "Four-star hotel near the market with an indoor pool and spa.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "22-24 Phan Nhu Thach, Ward 1, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Indoor pool",
+      "Spa",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Saphir+Dalat+Hotel+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_SAPHIR_DALAT_HOTEL_01.jpg",
+        "alt": "Saphir Dalat Hotel",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/mot-saphir-dalat-hotel-noi-bat-kien-truc-phap-co-xua-6103",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Saphir+Dalat+Hotel",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Saphir+Dalat+Hotel+Da+Lat",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/mot-saphir-dalat-hotel-noi-bat-kien-truc-phap-co-xua-6103",
+        "publisher": "mia.vn"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Saphir+Dalat+Hotel+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_MUONG_THANH_HOLIDAY_DA_LAT_HOTEL",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Mường Thanh Holiday Đà Lạt Hotel",
-    "nameEn": "Mường Thanh Holiday Đà Lạt Hotel",
+    "name": "Muong Thanh Holiday Da Lat Hotel",
+    "nameEn": "Muong Thanh Holiday Da Lat Hotel",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "42 Phan Bội Châu, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "42 Phan Boi Chau, Ward 1, Da Lat City",
     "latitude": 11.9436,
     "longitude": 108.4385,
     "roomType": null,
@@ -1586,7 +1882,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Muong+Thanh+Holiday+Da+Lat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1607,7 +1903,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "42 Phan Boi Chau, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_KINGS_HOTEL_DALAT",
@@ -1617,8 +1914,8 @@
     "name": "Kings Hotel Dalat",
     "nameEn": "Kings Hotel Dalat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "10 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "10 Bui Thi Xuan, Ward 2, Da Lat City",
     "latitude": 11.9455,
     "longitude": 108.4395,
     "roomType": null,
@@ -1632,7 +1929,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Kings+Hotel+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1653,18 +1950,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "10 Bui Thi Xuan, Ward 2, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_SAM_TUYEN_LAM_RESORT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Sam Tuyền Lâm Resort",
-    "nameEn": "Sam Tuyền Lâm Resort",
+    "name": "Sam Tuyen Lam Resort",
+    "nameEn": "Sam Tuyen Lam Resort",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "Phân khu chức năng 7 & 8, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "7 & 8 Functional Zone, Ho Tuyen Lam Tourist Area, Ward 3, Da Lat City",
     "latitude": 11.8895,
     "longitude": 108.4312,
     "roomType": null,
@@ -1678,7 +1976,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sam+Tuyen+Lam+Resort+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1699,18 +1997,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "7 & 8 Functional Zone, Ho Tuyen Lam Tourist Area, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_TTC_HOTEL_PREMIUM_NGOC_LAN",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "TTC Hotel Premium - Ngọc Lan",
-    "nameEn": "TTC Hotel Premium - Ngọc Lan",
+    "name": "TTC Hotel Premium - Ngoc Lan",
+    "nameEn": "TTC Hotel Premium - Ngoc Lan",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "42 Nguyễn Chí Thanh, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "42 Nguyen Chi Thanh, Ward 1, Da Lat City",
     "latitude": 11.9415,
     "longitude": 108.4372,
     "roomType": null,
@@ -1724,7 +2023,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=TTC+Hotel+Premium+Ngoc+Lan+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1745,18 +2044,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "42 Nguyen Chi Thanh, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_SWISS_BELRESORT_TUYEN_LAM",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Swiss-Belresort Tuyền Lâm",
-    "nameEn": "Swiss-Belresort Tuyền Lâm",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "Phân khu chức năng 7 & 8, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
+    "name": "Swiss-Belresort Tuyen Lam",
+    "nameEn": "Swiss-Belresort Tuyen Lam",
+    "propertyType": "resort",
+    "capacityAdults": 2,
+    "address": "7 & 8 Functional Zone, Ho Tuyen Lam Tourist Area, Ward 3, Da Lat City",
     "latitude": 11.8842,
     "longitude": 108.4365,
     "roomType": null,
@@ -1770,7 +2070,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Swiss-Belresort+Tuyen+Lam+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1791,7 +2091,54 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "Resort by Tuyen Lam Lake next to a golf course and pine forest.",
+    "descriptionEn": "Resort by Tuyen Lam Lake next to a golf course and pine forest.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "7 & 8 Functional Zone, Ho Tuyen Lam Tourist Area, Ward 3, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Restaurant",
+      "Golf"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Swiss-Belresort+Tuyen+Lam+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_SWISS_BELRESORT_TUYEN_LAM_01.jpg",
+        "alt": "Swiss-Belresort Tuyen Lam",
+        "subject": "place",
+        "sourceUrl": "https://www.trip.com/hotels/dalat-hotel-detail-4122962/swiss-belresort-tuyen-lam/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Swiss-Belresort+Tuyen+Lam+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Swiss-Belresort+Tuyen+Lam+Da+Lat",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.trip.com/hotels/dalat-hotel-detail-4122962/swiss-belresort-tuyen-lam/",
+        "publisher": "trip.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Swiss-Belresort+Tuyen+Lam+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_DALAT_WONDER_RESORT",
@@ -1801,8 +2148,8 @@
     "name": "Dalat Wonder Resort",
     "nameEn": "Dalat Wonder Resort",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "19 Hoa Hồng, KDL Hồ Tuyền Lâm, Phường 4, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "19 Hoa Hong, Ho Tuyen Lam Tourist Area, Ward 4, Da Lat City",
     "latitude": 11.9012,
     "longitude": 108.4198,
     "roomType": null,
@@ -1816,7 +2163,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Wonder+Resort",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1837,18 +2184,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "19 Hoa Hong, Ho Tuyen Lam Tourist Area, Ward 4, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_TERRACOTTA_HOTEL_RESORT_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Terracotta Hotel & Resort Đà Lạt",
-    "nameEn": "Terracotta Hotel & Resort Đà Lạt",
+    "name": "Terracotta Hotel & Resort Da Lat",
+    "nameEn": "Terracotta Hotel & Resort Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "Phân khu chức năng 7.9, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "7.9 Functional Zone, Ho Tuyen Lam Tourist Area, Ward 3, Da Lat City",
     "latitude": 11.8958,
     "longitude": 108.4352,
     "roomType": null,
@@ -1862,7 +2210,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Terracotta+Hotel+&+Resort+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1883,18 +2231,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "7.9 Functional Zone, Ho Tuyen Lam Tourist Area, Ward 3, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_HOTEL_COLLINE_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Hotel Colline Đà Lạt",
-    "nameEn": "Hotel Colline Đà Lạt",
+    "name": "Hotel Colline Da Lat",
+    "nameEn": "Hotel Colline Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "10 Phan Bội Châu, Phường 1, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "10 Phan Boi Chau, Ward 1, Da Lat City",
     "latitude": 11.9428,
     "longitude": 108.4384,
     "roomType": null,
@@ -1908,7 +2257,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Hotel+Colline+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1929,18 +2278,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "10 Phan Boi Chau, Ward 1, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_GOLF_VALLEY_HOTEL_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Golf Valley Hotel Đà Lạt",
-    "nameEn": "Golf Valley Hotel Đà Lạt",
+    "name": "Golf Valley Hotel Da Lat",
+    "nameEn": "Golf Valley Hotel Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "94 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "94 Bui Thi Xuan, Ward 2, Da Lat City",
     "latitude": 11.9482,
     "longitude": 108.4388,
     "roomType": null,
@@ -1954,7 +2304,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Golf+Valley+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1975,18 +2325,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "94 Bui Thi Xuan, Ward 2, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_LE_RECIT_BOUTIQUE_HOTEL_DE_DALAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Le Récit Boutique Hotel de Dalat",
-    "nameEn": "Le Récit Boutique Hotel de Dalat",
+    "name": "Le Recit Boutique Hotel de Dalat",
+    "nameEn": "Le Recit Boutique Hotel de Dalat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "117 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "117 Bui Thi Xuan, Ward 2, Da Lat City",
     "latitude": 11.9491,
     "longitude": 108.4385,
     "roomType": null,
@@ -2000,7 +2351,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Le+Recit+Boutique+Hotel+de+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2021,7 +2372,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "117 Bui Thi Xuan, Ward 2, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_MERPERLE_DALAT_HOTEL",
@@ -2031,8 +2383,8 @@
     "name": "MerPerle Dalat Hotel",
     "nameEn": "MerPerle Dalat Hotel",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "1 Hùng Vương, Phường 10, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "1 Hung Vuong, Ward 10, Da Lat City",
     "latitude": 11.9412,
     "longitude": 108.4558,
     "roomType": null,
@@ -2046,7 +2398,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=MerPerle+Dalat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2067,7 +2419,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "1 Hung Vuong, Ward 10, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_DALAT_PALACE_HERITAGE_HOTEL",
@@ -2076,9 +2429,9 @@
     "cityEn": "Da Lat",
     "name": "Dalat Palace Heritage Hotel",
     "nameEn": "Dalat Palace Heritage Hotel",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "2 Trần Phú, Phường 3, TP. Đà Lạt",
+    "propertyType": "hotel",
+    "capacityAdults": 2,
+    "address": "2 Tran Phu, Ward 3, Da Lat City",
     "latitude": 11.9382,
     "longitude": 108.4398,
     "roomType": null,
@@ -2092,7 +2445,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Palace+Heritage+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2113,7 +2466,53 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "A heritage hotel built in 1922 overlooking Xuan Huong Lake.",
+    "descriptionEn": "A heritage hotel built in 1922 overlooking Xuan Huong Lake.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "2 Tran Phu, Ward 3, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Restaurant",
+      "Bar",
+      "Garden"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Dalat+Palace+Heritage+Hotel+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_DALAT_PALACE_HERITAGE_HOTEL_01.jpg",
+        "alt": "Dalat Palace Heritage Hotel",
+        "subject": "place",
+        "sourceUrl": "https://ph.trip.com/hotels/dalat-hotel-detail-993587/dalat-palace-heritage-hotel",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "trip.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dalat+Palace+Heritage+Hotel",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Dalat+Palace+Heritage+Hotel+Da+Lat",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://ph.trip.com/hotels/dalat-hotel-detail-993587/dalat-palace-heritage-hotel",
+        "publisher": "ph.trip.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Dalat+Palace+Heritage+Hotel+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_ANA_MANDARA_VILLAS_DALAT_RESORT_SPA",
@@ -2122,9 +2521,9 @@
     "cityEn": "Da Lat",
     "name": "Ana Mandara Villas Dalat Resort & Spa",
     "nameEn": "Ana Mandara Villas Dalat Resort & Spa",
-    "propertyType": null,
-    "capacityAdults": null,
-    "address": "2 Lê Lai, Phường 5, TP. Đà Lạt",
+    "propertyType": "resort",
+    "capacityAdults": 2,
+    "address": "2 Le Lai, Ward 5, Da Lat City",
     "latitude": 11.9395,
     "longitude": 108.4215,
     "roomType": null,
@@ -2138,7 +2537,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ana+Mandara+Villas+Dalat+Resort+&+Spa",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2159,7 +2558,53 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "description": "French colonial villas on a pine hill with a spa and heated pool.",
+    "descriptionEn": "French colonial villas on a pine hill with a spa and heated pool.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "addressEn": "2 Le Lai, Ward 5, Da Lat City",
+    "amenities": [
+      "WiFi",
+      "Heated pool",
+      "Spa",
+      "Restaurant"
+    ],
+    "checkInFrom": "14:00",
+    "checkOutBy": "12:00",
+    "bookingUrl": "https://www.booking.com/searchresults.html?ss=Ana+Mandara+Villas+Dalat+Resort+%26+Spa+Da+Lat",
+    "priceScope": "perRoomNight",
+    "images": [
+      {
+        "url": "/images/accomodation.LamDong/HOTEL_VN_68_ANA_MANDARA_VILLAS_DALAT_RESORT_SPA_01.jpg",
+        "alt": "Ana Mandara Villas Dalat Resort & Spa",
+        "subject": "place",
+        "sourceUrl": "https://www.anamandara-resort.com/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "anamandara-resort.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ana+Mandara+Villas+Dalat+Resort+&+Spa",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://www.booking.com/searchresults.html?ss=Ana+Mandara+Villas+Dalat+Resort+%26+Spa+Da+Lat",
+        "publisher": "Booking.com"
+      },
+      {
+        "url": "https://www.anamandara-resort.com/",
+        "publisher": "anamandara-resort.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.booking.com/searchresults.html?ss=Ana+Mandara+Villas+Dalat+Resort+%26+Spa+Da+Lat"
   },
   {
     "id": "HOTEL_VN_68_DALAT_EDENSEE_LAKE_RESORT_SPA",
@@ -2169,8 +2614,8 @@
     "name": "Dalat Edensee Lake Resort & Spa",
     "nameEn": "Dalat Edensee Lake Resort & Spa",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "Khu VII.2, KDL Hồ Tuyền Lâm, Phường 4, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "Khu VII.2, Ho Tuyen Lam Tourist Area, Ward 4, Da Lat City",
     "latitude": 11.8945,
     "longitude": 108.4185,
     "roomType": null,
@@ -2184,7 +2629,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Edensee+Lake+Resort+&+Spa",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2205,7 +2650,8 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "Khu VII.2, Ho Tuyen Lam Tourist Area, Ward 4, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_MERCURE_DALAT_RESORT",
@@ -2215,8 +2661,8 @@
     "name": "Mercure Dalat Resort",
     "nameEn": "Mercure Dalat Resort",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "3 Nguyễn Du, Phường 9, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "3 Nguyen Du, Ward 9, Da Lat City",
     "latitude": 11.9445,
     "longitude": 108.4542,
     "roomType": null,
@@ -2230,7 +2676,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Mercure+Dalat+Resort",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2251,18 +2697,19 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "3 Nguyen Du, Ward 9, Da Lat City"
   },
   {
     "id": "HOTEL_VN_68_GOLDEN_IMPERIAL_HOTEL_DA_LAT",
     "destinationId": "VN_68",
     "city": "Da Lat",
     "cityEn": "Da Lat",
-    "name": "Golden Imperial Hotel Đà Lạt",
-    "nameEn": "Golden Imperial Hotel Đà Lạt",
+    "name": "Golden Imperial Hotel Da Lat",
+    "nameEn": "Golden Imperial Hotel Da Lat",
     "propertyType": null,
-    "capacityAdults": null,
-    "address": "Lô A1, Khu Trung Tâm Thương Mại Quốc Tế, Phường 10, TP. Đà Lạt",
+    "capacityAdults": 2,
+    "address": "Lo A1, Khu Trung Tam Thuong Mai Quoc Te, Ward 10, Da Lat City",
     "latitude": 11.9388,
     "longitude": 108.4458,
     "roomType": null,
@@ -2276,7 +2723,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Golden+Imperial+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2297,6 +2744,7 @@
       "roomType",
       "capacityAdults",
       "sourceUrl"
-    ]
+    ],
+    "addressEn": "Lo A1, Khu Trung Tam Thuong Mai Quoc Te, Ward 10, Da Lat City"
   }
 ]

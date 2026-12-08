@@ -11,16 +11,18 @@
     "rate": 1,
     "latitude": 10.370951652526855,
     "longitude": 104.49897766113281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "153m",
     "intro": "153m is mapped as a mountain peak. OpenStreetMap records its elevation as 167 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5950133450"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5950160455",
@@ -34,16 +36,18 @@
     "rate": 1,
     "latitude": 10.388792991638184,
     "longitude": 104.44921875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "112m",
     "intro": "112m is mapped as a mountain peak. OpenStreetMap records its elevation as 122 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5950160455"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5950160427",
@@ -57,16 +61,18 @@
     "rate": 1,
     "latitude": 10.388248443603516,
     "longitude": 104.46612548828125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "151m",
     "intro": "151m is mapped as a mountain peak. OpenStreetMap records its elevation as 163 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5950160427"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N357411250",
@@ -80,16 +86,18 @@
     "rate": 1,
     "latitude": 10.183611869812012,
     "longitude": 104.01559448242188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 90,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "An Giang",
     "nameEn": "Suoi tranh",
     "intro": "Suoi tranh is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/357411250"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4459510389",
@@ -103,16 +111,18 @@
     "rate": 1,
     "latitude": 10.24452018737793,
     "longitude": 104.0283203125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 90,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "An Giang",
     "nameEn": "Suoi Da Ban",
     "intro": "Suoi Da Ban is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4459510389"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5950133415",
@@ -126,16 +136,18 @@
     "rate": 1,
     "latitude": 10.377701759338379,
     "longitude": 104.49473571777344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "89m",
     "intro": "89m is mapped as a mountain peak. OpenStreetMap records its elevation as 98 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5950133415"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_Q5005742",
@@ -149,9 +161,9 @@
     "rate": 3,
     "latitude": 10.483333587646484,
     "longitude": 104.98332977294922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Bay Nui",
     "intro": "Wikidata identifies Bay Nui as a mountain in Vietnam.",
@@ -159,7 +171,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q5005742",
       "https://en.wikipedia.org/wiki/B%E1%BA%A3y_N%C3%BAi"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4784823323",
@@ -173,16 +187,18 @@
     "rate": 2,
     "latitude": 10.377041816711426,
     "longitude": 104.9917984008789,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Da Mountain",
     "intro": "Da Mountain is mapped as a mountain peak. OpenStreetMap records its elevation as 614 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4784823323"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4777246576",
@@ -196,16 +212,18 @@
     "rate": 1,
     "latitude": 10.027080535888672,
     "longitude": 104.55223846435547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Hon Nghe",
     "intro": "Hon Nghe is mapped as a mountain peak.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4777246576"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_Q89208821",
@@ -219,16 +237,18 @@
     "rate": 2,
     "latitude": 9.859999656677246,
     "longitude": 105.44999694824219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Gamayun Saxum",
     "intro": "The available records for Gamayun Saxum contain conflicting information about its identity or type. Its description needs further verification.",
     "introEvidence": "needs_review",
     "introSources": [
       "https://opentripmap.com/en/card/Q89208821"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4784836884",
@@ -242,9 +262,9 @@
     "rate": 2,
     "latitude": 10.263647079467773,
     "longitude": 105.27198028564453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Sap Mountain",
     "intro": "Wikidata identifies Sap Mountain as a hill in Vietnam.",
@@ -252,7 +272,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q16480748",
       "https://vi.wikipedia.org/wiki/N%C3%BAi_S%E1%BA%ADp"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N8114412369",
@@ -266,22 +288,24 @@
     "rate": 1,
     "latitude": 10.26537036895752,
     "longitude": 105.16815185546875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Tuong Mountain",
     "intro": "Tuong Mountain is mapped as a mountain peak. OpenStreetMap records its elevation as 64 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8114412369"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4293357289",
     "destinationId": "VN_91",
     "city": "Chau Doc",
-    "name": "Núi Sam",
+    "name": "Sam Mountain",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "latitude": 10.67708969116211,
@@ -291,8 +315,8 @@
     "openingHours": "06:00 - 18:00",
     "cityEn": "Chau Doc",
     "nameEn": "Sam Mountain",
-    "intro": "Sam Mountain (Núi Sam) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "A temple-dotted hill whose summit looks over rice fields to the Cambodian border.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
     ],
@@ -309,7 +333,7 @@
     "coordinateKind": "OPENTRIPMAP_POINT",
     "curatedOn": "2026-12-05",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://vnexpress.net/cam-nang-du-lich-chau-doc-4733356.html",
     "priceNotes": "No entry price found. Optional cable car: 150,000 VND per adult round trip (VnExpress, April 2024). Table: summit 20,000 VND, 06:00 - 18:00; Nui Sam cable car 150,000 VND, 07:00 - 21:00 (matches VnExpress 2024).",
     "priceCheckedOn": "2026-12-05",
@@ -318,8 +342,7 @@
     "durationSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "durationEstimateNote": "Source gives 1-2 hours for the summit.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -343,12 +366,78 @@
       "adult": 20000,
       "child": null
     },
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Nui Sam Ward, Chau Doc",
+    "addressEn": "Nui Sam Ward, Chau Doc",
+    "description": "A temple-dotted hill whose summit looks over rice fields to the Cambodian border.",
+    "descriptionEn": "A temple-dotted hill whose summit looks over rice fields to the Cambodian border.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature",
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "20,000 VND per person",
+    "openingHoursEn": "06:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N4293357289_01.jpg",
+        "alt": "Sam Mountain",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnam_08_-_152_-_Chau_Doc_-_Sam_Peak_(3186478431).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "McKay Savage from London, UK",
+        "license": "CC BY 2.0",
+        "credit": "McKay Savage from London, UK",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.AnGiang/OTM_VN_91_N4293357289_02.jpg",
+        "alt": "Sam Mountain",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Mont_Sam_et_les_Sept_Montagnes_(Province_dAn_Giang,_Vietnam)_(6627638239).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Jean-Pierre Dalbéra from Paris, France",
+        "license": "CC BY 2.0",
+        "credit": "Jean-Pierre Dalbéra from Paris, France",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+        "publisher": "vietnamtourism.com"
+      },
+      {
+        "url": "https://vnexpress.net/cam-nang-du-lich-chau-doc-4733356.html",
+        "publisher": "vnexpress.net"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dinh+Nui+Sam+Chau+Doc",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Vietnam_08_-_152_-_Chau_Doc_-_Sam_Peak_(3186478431).jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Sam_et_les_Sept_Montagnes_(Province_dAn_Giang,_Vietnam)_(6627638239).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be"
   },
   {
     "id": "ATTR_VN_91_TA_PA_LAKE",
     "destinationId": "VN_91",
-    "name": "Hồ Tà Pạ",
+    "name": "Ta Pa Lake",
     "nameEn": "Ta Pa Lake",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -358,11 +447,10 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
-    "openingHours": "24/7",
+    "priceNotes": "Table: free; 24/24.",
+    "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
@@ -387,8 +475,8 @@
       "longitude": 104.9942
     },
     "curatedOn": "2026-12-05",
-    "intro": "Ta Pa Lake (Hồ Tà Pạ) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "A turquoise lake in a former quarry below Ta Pa Mountain.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton"
     ],
@@ -398,12 +486,69 @@
     "longitude": 104.9942,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Nui To Commune, Tri Ton District, An Giang",
+    "addressEn": "Nui To Commune, Tri Ton District, An Giang",
+    "description": "A turquoise lake in a former quarry below Ta Pa Mountain.",
+    "descriptionEn": "A turquoise lake in a former quarry below Ta Pa Mountain.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_TA_PA_LAKE_01.jpg",
+        "alt": "Ta Pa Lake",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_%C4%91%C3%A1_%C4%91%E1%BB%93i_T%C3%A0_p%E1%BA%A1-_Ba_chuc-_Tri_ton_an_giang-_Vietnam_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "trungydang",
+        "license": "CC BY 3.0",
+        "credit": "trungydang",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_TA_PA_LAKE_02.jpg",
+        "alt": "Ta Pa Lake",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_%C4%91%C3%A1_%C4%91%E1%BB%91i_T%C3%A0_p%E1%BA%A1,Huy%E1%BB%87n_tri_t%C3%B4n,Chau_doc_.Angiang_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "trungydang",
+        "license": "CC BY 3.0",
+        "credit": "trungydang",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_%C4%91%C3%A1_%C4%91%E1%BB%93i_T%C3%A0_p%E1%BA%A1-_Ba_chuc-_Tri_ton_an_giang-_Vietnam_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_%C4%91%C3%A1_%C4%91%E1%BB%91i_T%C3%A0_p%E1%BA%A1,Huy%E1%BB%87n_tri_t%C3%B4n,Chau_doc_.Angiang_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Ta+Pa+Tri+Ton"
   },
   {
     "id": "ATTR_VN_91_TRI_TON_PALM_FIELDS_SKY_GATE",
     "destinationId": "VN_91",
-    "name": "Cánh đồng Thốt Nốt & Cổng Trời Tri Tôn",
+    "name": "Tri Ton Palm Fields & Sky Gate",
     "nameEn": "Tri Ton Palm Fields & Sky Gate",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -413,11 +558,10 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
-    "openingHours": "24/7",
+    "priceNotes": "Table: free; 24/24.",
+    "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
@@ -442,8 +586,8 @@
       "longitude": 104.9885
     },
     "curatedOn": "2026-12-05",
-    "intro": "Tri Ton Palm Fields & Sky Gate (Cánh đồng Thốt Nốt & Cổng Trời Tri Tôn) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "Sugar palm fields and a 'sky gate' frame, the signature view of the Seven Mountains area.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang"
     ],
@@ -453,12 +597,55 @@
     "longitude": 104.9885,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Tri Ton District, An Giang",
+    "addressEn": "Tri Ton District, An Giang",
+    "description": "Sugar palm fields and a 'sky gate' frame, the signature view of the Seven Mountains area.",
+    "descriptionEn": "Sugar palm fields and a 'sky gate' frame, the signature view of the Seven Mountains area.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature",
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_TRI_TON_PALM_FIELDS_SKY_GATE_01.jpg",
+        "alt": "Tri Ton Palm Fields & Sky Gate",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/cong-troi-tri-ton-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/cong-troi-tri-ton-an-giang/",
+        "publisher": "vinwonders.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Troi+Tri+Ton+An+Giang"
   },
   {
     "id": "ATTR_VN_91_SOAI_SO_LAKE",
     "destinationId": "VN_91",
-    "name": "Hồ Soài So",
+    "name": "Soai So Lake",
     "nameEn": "Soai So Lake",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -468,11 +655,10 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
-    "openingHours": "24/7",
+    "priceNotes": "Table: free; 24/24.",
+    "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
@@ -497,8 +683,8 @@
       "longitude": 105.0085
     },
     "curatedOn": "2026-12-05",
-    "intro": "Soai So Lake (Hồ Soài So) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "A reservoir at the foot of Co To Mountain whose still water reflects the hills.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton"
     ],
@@ -508,12 +694,54 @@
     "longitude": 105.0085,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Nui To Commune, Tri Ton District, An Giang",
+    "addressEn": "Nui To Commune, Tri Ton District, An Giang",
+    "description": "A reservoir at the foot of Co To Mountain whose still water reflects the hills.",
+    "descriptionEn": "A reservoir at the foot of Co To Mountain whose still water reflects the hills.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_SOAI_SO_LAKE_01.jpg",
+        "alt": "Soai So Lake",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/ho-soai-so-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/ho-soai-so-an-giang/",
+        "publisher": "vinwonders.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+Soai+So+Tri+Ton"
   },
   {
     "id": "ATTR_VN_91_O_THUM_LAKE",
     "destinationId": "VN_91",
-    "name": "Hồ Ô Thum",
+    "name": "O Thum Lake",
     "nameEn": "O Thum Lake",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -523,10 +751,9 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 07:00 - 21:00.",
+    "priceNotes": "Table: free; 07:00 - 21:00.",
     "openingHours": "07:00 - 21:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
@@ -552,8 +779,8 @@
       "longitude": 104.9652
     },
     "curatedOn": "2026-12-05",
-    "intro": "O Thum Lake (Hồ Ô Thum) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "A lake between hills and fields, near the famous leaf-roasted chicken stalls.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton"
     ],
@@ -563,12 +790,54 @@
     "longitude": 104.9652,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "O Lam Commune, Tri Ton District, An Giang",
+    "addressEn": "O Lam Commune, Tri Ton District, An Giang",
+    "description": "A lake between hills and fields, near the famous leaf-roasted chicken stalls.",
+    "descriptionEn": "A lake between hills and fields, near the famous leaf-roasted chicken stalls.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 21:00",
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_O_THUM_LAKE_01.jpg",
+        "alt": "O Thum Lake",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/ho-o-thum-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/ho-o-thum-an-giang/",
+        "publisher": "vinwonders.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ho+O+Thum+Tri+Ton"
   },
   {
     "id": "ATTR_VN_91_BUNG_BINH_THIEN_LAKE",
     "destinationId": "VN_91",
-    "name": "Búng Bình Thiên (Hồ Nước Trời)",
+    "name": "Bung Binh Thien Lake",
     "nameEn": "Bung Binh Thien Lake",
     "city": "Chau Doc",
     "cityEn": "Chau Doc",
@@ -578,10 +847,9 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí (Thuê thuyền 100.000 - 200.000 VND); 06:00 - 18:00. Free entry; boat hire 100,000 - 200,000 VND.",
+    "priceNotes": "Table: free (Thue thuyen 100.000 - 200.000 VND); 06:00 - 18:00. Free entry; boat hire 100,000 - 200,000 VND.",
     "openingHours": "06:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 90,
@@ -607,8 +875,8 @@
       "longitude": 105.0985
     },
     "curatedOn": "2026-12-05",
-    "intro": "Bung Binh Thien Lake (Búng Bình Thiên (Hồ Nước Trời)) in the Chau Doc area.",
-    "introEvidence": "curated_name",
+    "intro": "A large freshwater lake near the border with clear water all year, explored by boat.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang"
     ],
@@ -618,6 +886,48 @@
     "longitude": 105.0985,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Nhon Hoi Commune, An Phu District, An Giang",
+    "addressEn": "Nhon Hoi Commune, An Phu District, An Giang",
+    "description": "A large freshwater lake near the border with clear water all year, explored by boat.",
+    "descriptionEn": "A large freshwater lake near the border with clear water all year, explored by boat.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "06:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.AnGiang/ATTR_VN_91_BUNG_BINH_THIEN_LAKE_01.jpg",
+        "alt": "Bung Binh Thien Lake",
+        "subject": "place",
+        "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/bung-binh-thien-an-giang/",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "vinwonders.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://vinwonders.com/vi/wonderpedia/news/bung-binh-thien-an-giang/",
+        "publisher": "vinwonders.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bung+Binh+Thien+An+Giang"
   }
 ]

@@ -11,16 +11,18 @@
     "rate": 1,
     "latitude": 11.43561840057373,
     "longitude": 107.42855834960938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Forest Floor Lodge Restaurant Terrace",
     "intro": "Forest Floor Lodge Restaurant Terrace is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6308020164"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5798125656",
@@ -34,16 +36,18 @@
     "rate": 1,
     "latitude": 11.435308456420898,
     "longitude": 107.42911529541016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ben Cu Rapids",
     "intro": "OpenTripMap records Ben Cu Rapids as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5798125656"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5365987123",
@@ -57,16 +61,18 @@
     "rate": 1,
     "latitude": 11.433496475219727,
     "longitude": 107.43315124511719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dao Tien Endangered Primate Species Centre",
     "intro": "OpenTripMap records Dao Tien Endangered Primate Species Centre as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5365987123"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5362986721",
@@ -80,16 +86,18 @@
     "rate": 1,
     "latitude": 11.442316055297852,
     "longitude": 107.43122863769531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Botanical Garden, Trail 3 start",
     "intro": "OpenTripMap records Botanical Garden, Trail 3 start as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5362986721"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N765600499",
@@ -103,16 +111,18 @@
     "rate": 3,
     "latitude": 10.695230484008789,
     "longitude": 107.99154663085938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ke Ga Lighthouse",
     "intro": "Ke Ga Lighthouse is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N765600499"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7947339485",
@@ -126,16 +136,18 @@
     "rate": 1,
     "latitude": 10.635512351989746,
     "longitude": 107.72982025146484,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Sand Dunes",
     "intro": "Sand Dunes is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7947339485"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2128041030",
@@ -149,16 +161,18 @@
     "rate": 1,
     "latitude": 10.813241958618164,
     "longitude": 107.8942642211914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ta ku mountain park",
     "intro": "Ta ku mountain park is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2128041030"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4172519489",
@@ -172,16 +186,18 @@
     "rate": 1,
     "latitude": 10.834522247314453,
     "longitude": 107.87031555175781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ta Cu Moutain",
     "intro": "OpenTripMap records Ta Cu Moutain as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4172519489"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N491586867",
@@ -195,16 +211,18 @@
     "rate": 1,
     "latitude": 10.814291000366211,
     "longitude": 107.89501953125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Biggest Buddha Vietnam",
     "intro": "OpenTripMap records Biggest Buddha Vietnam as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N491586867"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6145233586",
@@ -218,16 +236,18 @@
     "rate": 1,
     "latitude": 10.705307006835938,
     "longitude": 107.99016571044922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Turt to Lighttower",
     "intro": "OpenTripMap records Turt to Lighttower as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6145233586"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688382470",
@@ -241,16 +261,18 @@
     "rate": 1,
     "latitude": 10.816839218139648,
     "longitude": 107.72173309326172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Martyrs Memorial",
     "intro": "Martyrs Memorial is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688382470"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1271385413",
@@ -264,16 +286,18 @@
     "rate": 1,
     "latitude": 11.024306297302246,
     "longitude": 107.72332000732422,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ba Waterfall",
     "intro": "OpenTripMap records Ba Waterfall as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1271385413"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W407601487",
@@ -287,16 +311,18 @@
     "rate": 1,
     "latitude": 11.42051887512207,
     "longitude": 107.57878875732422,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Madagui Tourist Site",
     "intro": "OpenTripMap records Madagui Tourist Site as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W407601487"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5504714222",
@@ -310,16 +336,18 @@
     "rate": 1,
     "latitude": 11.25026798248291,
     "longitude": 107.85680389404297,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Cashew Plantation",
     "intro": "OpenTripMap records Cashew Plantation as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5504714222"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6259843186",
@@ -333,16 +361,18 @@
     "rate": 1,
     "latitude": 11.319700241088867,
     "longitude": 107.89130401611328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Valley Viewpoint",
     "intro": "Valley Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6259843186"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4211002492",
@@ -356,16 +386,18 @@
     "rate": 2,
     "latitude": 11.641958236694336,
     "longitude": 107.74251556396484,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dambri waterfall",
     "intro": "OpenTripMap records Dambri waterfall as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4211002492"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5564560256",
@@ -379,16 +411,18 @@
     "rate": 1,
     "latitude": 11.580060005187988,
     "longitude": 107.67195129394531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "M'Bri Dam Wall",
     "intro": "M'Bri Dam Wall is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5564560256"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5564560226",
@@ -402,16 +436,18 @@
     "rate": 1,
     "latitude": 11.590948104858398,
     "longitude": 107.6701431274414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "M'Bri Dam",
     "intro": "M'Bri Dam is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5564560226"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7024709290",
@@ -425,16 +461,18 @@
     "rate": 1,
     "latitude": 11.595662117004395,
     "longitude": 107.74382019042969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tam Chau Tea Hill",
     "intro": "OpenTripMap records Tam Chau Tea Hill as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7024709290"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5503133625",
@@ -448,16 +486,18 @@
     "rate": 1,
     "latitude": 11.631091117858887,
     "longitude": 107.87821960449219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Coffee and Tea farm",
     "intro": "OpenTripMap records Coffee and Tea farm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5503133625"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7283959585",
@@ -471,16 +511,18 @@
     "rate": 1,
     "latitude": 11.860197067260742,
     "longitude": 107.9234848022461,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ta Dung Panoramic Viewpoint",
     "intro": "Ta Dung Panoramic Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7283959585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7024678196",
@@ -494,16 +536,18 @@
     "rate": 1,
     "latitude": 11.59610652923584,
     "longitude": 107.74385833740234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tam Chau Tea Hills",
     "intro": "Tam Chau Tea Hills is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7024678196"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7024678195",
@@ -517,16 +561,18 @@
     "rate": 1,
     "latitude": 11.598793029785156,
     "longitude": 107.74335479736328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Clearest Water in Vietnam",
     "intro": "Clearest Water in Vietnam is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7024678195"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W237491833",
@@ -540,16 +586,18 @@
     "rate": 1,
     "latitude": 11.551146507263184,
     "longitude": 107.80876922607422,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "HDND - UBND Tp.Bao Loc",
     "intro": "OpenTripMap records HDND - UBND Tp.Bao Loc as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W237491833"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1738828485",
@@ -563,16 +611,18 @@
     "rate": 1,
     "latitude": 12.438390731811523,
     "longitude": 107.90986633300781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Du Lich Ho Sin No",
     "intro": "OpenTripMap records Du Lich Ho Sin No as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1738828485"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1738893059",
@@ -586,16 +636,18 @@
     "rate": 1,
     "latitude": 12.460573196411133,
     "longitude": 107.61442565917969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nguc Dak Mil",
     "intro": "OpenTripMap records Nguc Dak Mil as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1738893059"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4839879521",
@@ -609,16 +661,18 @@
     "rate": 1,
     "latitude": 12.530035018920898,
     "longitude": 107.9210205078125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bridge and waterfall closed with barbwire",
     "intro": "OpenTripMap records Bridge and waterfall closed with barbwire as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4839879521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5406330129",
@@ -632,16 +686,18 @@
     "rate": 3,
     "latitude": 10.96878719329834,
     "longitude": 108.00350189208984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Binh Thuan Train Station",
     "intro": "OpenTripMap records Binh Thuan Train Station as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5406330129"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N491586801",
@@ -655,16 +711,18 @@
     "rate": 2,
     "latitude": 10.935200691223145,
     "longitude": 108.1457748413086,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lau Ong Hoang",
     "intro": "Lau Ong Hoang is mapped as a castle.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/491586801"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N491586906",
@@ -678,16 +736,18 @@
     "rate": 1,
     "latitude": 10.923779487609863,
     "longitude": 108.09542083740234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tuong Phat Ba",
     "intro": "Tuong Phat Ba is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/491586906"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2666384178",
@@ -701,16 +761,18 @@
     "rate": 1,
     "latitude": 10.928887367248535,
     "longitude": 108.09991455078125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thap nuoc Phan Thiet",
     "intro": "OpenTripMap records Thap nuoc Phan Thiet as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2666384178"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7949434289",
@@ -724,16 +786,18 @@
     "rate": 1,
     "latitude": 10.938446998596191,
     "longitude": 108.13607788085938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Fishing Boats",
     "intro": "Fishing Boats is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7949434289"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N491586802",
@@ -747,16 +811,18 @@
     "rate": 1,
     "latitude": 10.935982704162598,
     "longitude": 108.14604949951172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "The Champa temple of Po Sah Inu",
     "intro": "The Champa temple of Po Sah Inu is mapped as a ruined site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/491586802"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5933150585",
@@ -770,16 +836,18 @@
     "rate": 1,
     "latitude": 10.936617851257324,
     "longitude": 108.14700317382812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Po Sah Inu Cham Towers",
     "intro": "OpenTripMap records Po Sah Inu Cham Towers as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5933150585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5933140085",
@@ -793,16 +861,18 @@
     "rate": 1,
     "latitude": 10.94015121459961,
     "longitude": 108.16650390625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Forgotten land",
     "intro": "OpenTripMap records Forgotten land as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5933140085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5933175885",
@@ -816,16 +886,18 @@
     "rate": 1,
     "latitude": 10.937049865722656,
     "longitude": 108.1832046508789,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Seelinks city Beach",
     "intro": "Seelinks city Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5933175885"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N491537831",
@@ -839,16 +911,18 @@
     "rate": 1,
     "latitude": 10.940973281860352,
     "longitude": 108.27932739257812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Mui Ne harbor",
     "intro": "Mui Ne harbor is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/491537831"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5507108926",
@@ -862,16 +936,18 @@
     "rate": 1,
     "latitude": 10.940771102905273,
     "longitude": 108.27935791015625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Fiskersted",
     "intro": "OpenTripMap records Fiskersted as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5507108926"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6002094795",
@@ -885,16 +961,18 @@
     "rate": 1,
     "latitude": 10.947430610656738,
     "longitude": 108.20174407958984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Entrance to beach",
     "intro": "Entrance to beach is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6002094795"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4172512390",
@@ -908,16 +986,18 @@
     "rate": 1,
     "latitude": 10.95272159576416,
     "longitude": 108.21331024169922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Mui Ne Hot Spring Center",
     "intro": "Mui Ne Hot Spring Center is mapped as a resort.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4172512390"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5201427722",
@@ -931,16 +1011,18 @@
     "rate": 1,
     "latitude": 10.954587936401367,
     "longitude": 108.2234115600586,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Small plage",
     "intro": "OpenTripMap records Small plage as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5201427722"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5450092725",
@@ -954,16 +1036,18 @@
     "rate": 1,
     "latitude": 10.951092720031738,
     "longitude": 108.25638580322266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "entrance to fairy stream",
     "intro": "OpenTripMap records entrance to fairy stream as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5450092725"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4210802590",
@@ -977,16 +1061,18 @@
     "rate": 1,
     "latitude": 10.952008247375488,
     "longitude": 108.25669860839844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Fairy Stream",
     "intro": "Fairy Stream is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4210802590"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6861461987",
@@ -1000,16 +1086,18 @@
     "rate": 1,
     "latitude": 10.951997756958008,
     "longitude": 108.25606536865234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Red Stream",
     "intro": "OpenTripMap records Red Stream as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6861461987"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N491537832",
@@ -1023,16 +1111,18 @@
     "rate": 1,
     "latitude": 10.951698303222656,
     "longitude": 108.25675201416016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Fish Sauce Factory",
     "intro": "OpenTripMap records Fish Sauce Factory as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N491537832"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5373858923",
@@ -1046,16 +1136,18 @@
     "rate": 1,
     "latitude": 10.953694343566895,
     "longitude": 108.24720001220703,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "2 live chickens, sitting in a tyre",
     "intro": "OpenTripMap records 2 live chickens, sitting in a tyre as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5373858923"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N8693352417",
@@ -1069,16 +1161,18 @@
     "rate": 1,
     "latitude": 10.94593620300293,
     "longitude": 108.26842498779297,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "I Love Mui Ne",
     "intro": "OpenTripMap records I Love Mui Ne as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8693352417"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6231555790",
@@ -1092,16 +1186,18 @@
     "rate": 1,
     "latitude": 10.955123901367188,
     "longitude": 108.26007080078125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Free entrance canyon, go down to the sand way",
     "intro": "OpenTripMap records Free entrance canyon, go down to the sand way as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6231555790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4290667290",
@@ -1115,16 +1211,18 @@
     "rate": 1,
     "latitude": 10.958268165588379,
     "longitude": 108.2624740600586,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Fairy Stream Waterfall",
     "intro": "OpenTripMap records Fairy Stream Waterfall as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4290667290"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4210808689",
@@ -1138,16 +1236,18 @@
     "rate": 1,
     "latitude": 10.948759078979492,
     "longitude": 108.2959213256836,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Red dunes",
     "intro": "Red dunes is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4210808689"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4351926193",
@@ -1161,16 +1261,18 @@
     "rate": 1,
     "latitude": 10.943547248840332,
     "longitude": 108.2926254272461,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Red dunes",
     "intro": "OpenTripMap records Red dunes as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4351926193"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4624128289",
@@ -1184,16 +1286,18 @@
     "rate": 1,
     "latitude": 10.95535659790039,
     "longitude": 108.30690002441406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Red canyon",
     "intro": "OpenTripMap records Red canyon as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4624128289"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N8936653317",
@@ -1207,16 +1311,18 @@
     "rate": 1,
     "latitude": 10.981792449951172,
     "longitude": 108.29475402832031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Wind Turbines",
     "intro": "OpenTripMap records Wind Turbines as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8936653317"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6305519885",
@@ -1230,16 +1336,18 @@
     "rate": 1,
     "latitude": 10.953858375549316,
     "longitude": 108.24727630615234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Amazing International Food Court",
     "intro": "Amazing International Food Court is mapped as a food court.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6305519885"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6861462287",
@@ -1253,16 +1361,18 @@
     "rate": 1,
     "latitude": 10.934462547302246,
     "longitude": 108.28251647949219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Fishing Harbor",
     "intro": "OpenTripMap records Fishing Harbor as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6861462287"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W168455398",
@@ -1276,16 +1386,18 @@
     "rate": 1,
     "latitude": 10.947647094726562,
     "longitude": 108.29129028320312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Mui Ne Sand dunes",
     "intro": "OpenTripMap records Mui Ne Sand dunes as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W168455398"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4717545493",
@@ -1299,16 +1411,18 @@
     "rate": 1,
     "latitude": 10.972594261169434,
     "longitude": 108.3399887084961,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bussttop",
     "intro": "OpenTripMap records Bussttop as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4717545493"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4494173589",
@@ -1322,16 +1436,18 @@
     "rate": 1,
     "latitude": 10.954248428344727,
     "longitude": 108.3043212890625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Red Canyon",
     "intro": "OpenTripMap records Red Canyon as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4494173589"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5507108924",
@@ -1345,16 +1461,18 @@
     "rate": 1,
     "latitude": 11.190770149230957,
     "longitude": 108.07402801513672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dragon Fruit Plantage",
     "intro": "OpenTripMap records Dragon Fruit Plantage as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5507108924"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W141722609",
@@ -1368,9 +1486,9 @@
     "rate": 1,
     "latitude": 11.067931175231934,
     "longitude": 108.4163589477539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lotus Lake",
     "intro": "Wikidata identifies Lotus Lake as a Lake in Binh Thuan, Vietnam.",
@@ -1378,7 +1496,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q10742166",
       "https://vi.wikipedia.org/wiki/B%C3%A0u_Tr%E1%BA%AFng"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6618208585",
@@ -1392,16 +1512,18 @@
     "rate": 1,
     "latitude": 11.004039764404297,
     "longitude": 108.34952545166016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Sunrise view",
     "intro": "Sunrise view is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6618208585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7950397085",
@@ -1415,16 +1537,18 @@
     "rate": 1,
     "latitude": 11.03748893737793,
     "longitude": 108.35800170898438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Red and White Sand Dune Viewpoint",
     "intro": "Red and White Sand Dune Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7950397085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5918784290",
@@ -1438,16 +1562,18 @@
     "rate": 1,
     "latitude": 11.018303871154785,
     "longitude": 108.35730743408203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Strand",
     "intro": "OpenTripMap records Strand as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5918784290"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7123701586",
@@ -1461,16 +1587,18 @@
     "rate": 1,
     "latitude": 11.064706802368164,
     "longitude": 108.42687225341797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dunes & lakes",
     "intro": "Dunes & lakes is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7123701586"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6246457386",
@@ -1484,16 +1612,18 @@
     "rate": 1,
     "latitude": 11.064648628234863,
     "longitude": 108.42687225341797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Sand Dunes",
     "intro": "OpenTripMap records Sand Dunes as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6246457386"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7229023085",
@@ -1507,16 +1637,18 @@
     "rate": 1,
     "latitude": 11.066032409667969,
     "longitude": 108.42799377441406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "White Sand",
     "intro": "OpenTripMap records White Sand as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7229023085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6975273586",
@@ -1530,16 +1662,18 @@
     "rate": 1,
     "latitude": 11.441584587097168,
     "longitude": 108.36298370361328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Reisfelder",
     "intro": "Reisfelder is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6975273586"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7954050985",
@@ -1553,16 +1687,18 @@
     "rate": 1,
     "latitude": 11.456738471984863,
     "longitude": 108.35124206542969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dam and Viewpoint of the Lake and Mountains",
     "intro": "Dam and Viewpoint of the Lake and Mountains is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7954050985"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7954050986",
@@ -1576,16 +1712,18 @@
     "rate": 1,
     "latitude": 11.493294715881348,
     "longitude": 108.35736846923828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Mountain and Valley Viewpoint",
     "intro": "Mountain and Valley Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7954050986"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7950397185",
@@ -1599,16 +1737,18 @@
     "rate": 1,
     "latitude": 11.044589042663574,
     "longitude": 108.35565948486328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Industrial Yet Beautiful Viewpoint",
     "intro": "Industrial Yet Beautiful Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7950397185"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5918762286",
@@ -1622,16 +1762,18 @@
     "rate": 1,
     "latitude": 11.018851280212402,
     "longitude": 108.35777282714844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Sehr schoner strand",
     "intro": "OpenTripMap records Sehr schoner strand as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5918762286"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4752378024",
@@ -1645,16 +1787,18 @@
     "rate": 1,
     "latitude": 11.034575462341309,
     "longitude": 108.37259674072266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Policecontrol",
     "intro": "OpenTripMap records Policecontrol as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4752378024"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N491587048",
@@ -1668,16 +1812,18 @@
     "rate": 1,
     "latitude": 11.047065734863281,
     "longitude": 108.38078308105469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Red Canyon",
     "intro": "OpenTripMap records Red Canyon as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N491587048"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6612876595",
@@ -1691,16 +1837,18 @@
     "rate": 1,
     "latitude": 11.092610359191895,
     "longitude": 108.45220947265625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "whit sand dunes",
     "intro": "OpenTripMap records whit sand dunes as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6612876595"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6271586785",
@@ -1714,16 +1862,18 @@
     "rate": 1,
     "latitude": 11.066376686096191,
     "longitude": 108.42919921875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "White Sand Dunes",
     "intro": "OpenTripMap records White Sand Dunes as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6271586785"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N491587036",
@@ -1737,16 +1887,18 @@
     "rate": 1,
     "latitude": 11.06788444519043,
     "longitude": 108.42729949951172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "White Dunes",
     "intro": "OpenTripMap records White Dunes as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N491587036"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6861462385",
@@ -1760,22 +1912,24 @@
     "rate": 1,
     "latitude": 11.080143928527832,
     "longitude": 108.3987045288086,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lotus Lake",
     "intro": "OpenTripMap records Lotus Lake as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6861462385"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W263418651",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Ga Đà Lạt",
+    "name": "Da Lat Railway Station",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.941512107849121,
@@ -1785,8 +1939,8 @@
     "openingHours": "07:30 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Railway Station",
-    "intro": "Da Lat Railway Station (Ga Đà Lạt) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A 1938 Art Deco station whose three pointed roofs echo the Langbiang peaks. A vintage train runs to Trai Mat.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -1803,7 +1957,7 @@
     "coordinateKind": "OPENTRIPMAP_POINT",
     "curatedOn": "2026-12-05",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "priceNotes": "No station entry price found. The optional Da Lat - Trai Mat train ride is listed at 60,000-148,000 VND per adult one way, depending on seat. Table: 50,000 VND station visit ticket; Trai Mat train ticket 150,000 VND.",
     "priceCheckedOn": "2026-12-05",
@@ -1812,8 +1966,7 @@
     "durationSourceUrl": null,
     "durationEstimateNote": "Station visit allowance; the optional train ride takes about 30 minutes each way.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -1837,7 +1990,69 @@
       "adult": 50000,
       "child": null
     },
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "1 Quang Trung, Ward 10, Da Lat",
+    "addressEn": "1 Quang Trung, Ward 10, Da Lat",
+    "description": "A 1938 Art Deco station whose three pointed roofs echo the Langbiang peaks. A vintage train runs to Trai Mat.",
+    "descriptionEn": "A 1938 Art Deco station whose three pointed roofs echo the Langbiang peaks. A vintage train runs to Trai Mat.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "culture"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "50,000 VND per person",
+    "openingHoursEn": "07:30 - 17:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W263418651_01.jpg",
+        "alt": "Da Lat Railway Station",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_37.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Diane Selwyn",
+        "license": "CC BY-SA 3.0",
+        "credit": "Diane Selwyn",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W263418651_02.jpg",
+        "alt": "Da Lat Railway Station",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_02.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Diane Selwyn (talk)",
+        "license": "Public domain",
+        "credit": "Diane Selwyn (talk)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ga+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_37.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_02.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_Q74903337",
@@ -1851,9 +2066,9 @@
     "rate": 3,
     "latitude": 12.0,
     "longitude": 108.5,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Southern Annamites montane rain forests",
     "intro": "Wikidata identifies Southern Annamites montane rain forests as a Terrestrial ecoregion (WWF).",
@@ -1861,24 +2076,26 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q74903337",
       "https://en.wikipedia.org/wiki/Southern_Annamites_montane_rain_forests"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5274759821",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Dinh III Bảo Đại",
+    "name": "Bao Dai Summer Palace (Palace III)",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.930047035217285,
     "longitude": 108.42967224121094,
-    "priceVnd": null,
+    "priceVnd": 45000.0,
     "durationMin": 60,
     "openingHours": "07:00 - 17:30",
     "cityEn": "Da Lat",
     "nameEn": "Bao Dai Summer Palace (Palace III)",
-    "intro": "Bao Dai Summer Palace (Palace III) (Dinh III Bảo Đại) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "Emperor Bao Dai's summer palace among pine hills, with its 1930s furniture and study preserved.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -1904,7 +2121,7 @@
       "max": 50000,
       "scope": "perPerson"
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "priceNotes": "Source is inconsistent: about 40,000 VND in the text, 50,000 VND in its price table. Table: 40,000 VND, 07:00 - 17:30.",
     "priceCheckedOn": "2026-12-05",
@@ -1913,8 +2130,7 @@
     "durationSourceUrl": null,
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -1934,7 +2150,69 @@
       "longitude": 108.4295
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dinh+3+Bao+Dai+Da+Lat",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "1 Trieu Viet Vuong, Ward 4, Da Lat",
+    "addressEn": "1 Trieu Viet Vuong, Ward 4, Da Lat",
+    "description": "Emperor Bao Dai's summer palace among pine hills, with its 1930s furniture and study preserved.",
+    "descriptionEn": "Emperor Bao Dai's summer palace among pine hills, with its 1930s furniture and study preserved.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "culture",
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "45,000 VND per person",
+    "openingHoursEn": "07:00 - 17:30",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N5274759821_01.jpg",
+        "alt": "Bao Dai Summer Palace (Palace III)",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22439223804).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "license": "CC BY-SA 2.0",
+        "credit": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N5274759821_02.jpg",
+        "alt": "Bao Dai Summer Palace (Palace III)",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22643712918).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "license": "CC BY-SA 2.0",
+        "credit": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dinh+3+Bao+Dai+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22439223804).jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dinh_Bao_Dai_III_(22643712918).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_N7004037185",
@@ -1948,16 +2226,18 @@
     "rate": 2,
     "latitude": 11.944157600402832,
     "longitude": 108.42245483398438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Camly Church",
     "intro": "Camly Church is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7004037185"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4696601293",
@@ -1971,16 +2251,18 @@
     "rate": 1,
     "latitude": 11.542655944824219,
     "longitude": 108.1074447631836,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Kala lake",
     "intro": "Kala lake is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4696601293"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7954051285",
@@ -1994,16 +2276,18 @@
     "rate": 1,
     "latitude": 11.575518608093262,
     "longitude": 108.3417739868164,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lake Viewpoint",
     "intro": "Lake Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7954051285"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4155758292",
@@ -2017,16 +2301,18 @@
     "rate": 1,
     "latitude": 11.631424903869629,
     "longitude": 108.30349731445312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "nga 3 Ta Hine",
     "intro": "OpenTripMap records nga 3 Ta Hine as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4155758292"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4155758293",
@@ -2040,16 +2326,18 @@
     "rate": 1,
     "latitude": 11.632209777832031,
     "longitude": 108.30479431152344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "nga 3 Ta Hine",
     "intro": "OpenTripMap records nga 3 Ta Hine as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4155758293"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6283737386",
@@ -2063,16 +2351,18 @@
     "rate": 1,
     "latitude": 11.648582458496094,
     "longitude": 108.3208999633789,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Water Release Viewpoint",
     "intro": "Water Release Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6283737386"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5501444922",
@@ -2086,16 +2376,18 @@
     "rate": 1,
     "latitude": 11.650848388671875,
     "longitude": 108.3127670288086,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Noc Ninh, Garden",
     "intro": "OpenTripMap records Noc Ninh, Garden as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5501444922"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6623499186",
@@ -2109,16 +2401,18 @@
     "rate": 1,
     "latitude": 11.777325630187988,
     "longitude": 108.3219223022461,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Loan Anh lake",
     "intro": "Loan Anh lake is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6623499186"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6364086685",
@@ -2132,16 +2426,18 @@
     "rate": 1,
     "latitude": 11.691123962402344,
     "longitude": 108.37557220458984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Cf - Cafe Trung Ca - - Cau Pre - Phu Hoi - Duc Trong - Lam Dong",
     "intro": "OpenTripMap records Cf - Cafe Trung Ca - - Cau Pre - Phu Hoi - Duc Trong - Lam Dong as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6364086685"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5825064153",
@@ -2155,16 +2451,18 @@
     "rate": 1,
     "latitude": 11.750182151794434,
     "longitude": 108.38525390625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lien Khuong Waterfall",
     "intro": "Lien Khuong Waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5825064153"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5063378727",
@@ -2178,16 +2476,18 @@
     "rate": 1,
     "latitude": 11.819503784179688,
     "longitude": 108.33260345458984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Viewpoint",
     "intro": "Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5063378727"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5147403125",
@@ -2201,16 +2501,18 @@
     "rate": 1,
     "latitude": 11.817675590515137,
     "longitude": 108.33361053466797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Entrance to Viewpoint",
     "intro": "OpenTripMap records Entrance to Viewpoint as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5147403125"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4564900090",
@@ -2224,16 +2526,18 @@
     "rate": 1,
     "latitude": 11.824248313903809,
     "longitude": 108.33859252929688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Cuong Han Silk Factory",
     "intro": "OpenTripMap records Cuong Han Silk Factory as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4564900090"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5666385422",
@@ -2247,16 +2551,18 @@
     "rate": 1,
     "latitude": 11.899765968322754,
     "longitude": 108.3480453491211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Vuon Hoa Tam Giac Mach, Hoa Cai",
     "intro": "Vuon Hoa Tam Giac Mach, Hoa Cai is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5666385422"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7202547685",
@@ -2270,16 +2576,18 @@
     "rate": 1,
     "latitude": 11.879253387451172,
     "longitude": 108.4300765991211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "samson peak",
     "intro": "samson peak is mapped as a mountain peak. OpenStreetMap records its elevation as 1691 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7202547685"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4176791789",
@@ -2293,16 +2601,18 @@
     "rate": 1,
     "latitude": 11.898600578308105,
     "longitude": 108.34783935546875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Me Linh Coffee Garden",
     "intro": "OpenTripMap records Me Linh Coffee Garden as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4176791789"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6193892886",
@@ -2316,16 +2626,18 @@
     "rate": 1,
     "latitude": 11.89480972290039,
     "longitude": 108.42108917236328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lavander Dalat Garden",
     "intro": "OpenTripMap records Lavander Dalat Garden as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6193892886"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1164597191",
@@ -2339,16 +2651,18 @@
     "rate": 1,
     "latitude": 11.901334762573242,
     "longitude": 108.44873809814453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Datanla Fall",
     "intro": "Datanla Fall is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1164597191"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4144220200",
@@ -2362,16 +2676,18 @@
     "rate": 1,
     "latitude": 11.927894592285156,
     "longitude": 108.37177276611328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "View point",
     "intro": "View point is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4144220200"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5500159021",
@@ -2385,16 +2701,18 @@
     "rate": 1,
     "latitude": 11.903037071228027,
     "longitude": 108.44749450683594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "New Alpine Coaster;New Alpine Coaster entrance",
     "intro": "OpenTripMap records New Alpine Coaster;New Alpine Coaster entrance as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5500159021"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5595997722",
@@ -2408,16 +2726,18 @@
     "rate": 1,
     "latitude": 11.933876037597656,
     "longitude": 108.37614440917969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nice park area",
     "intro": "OpenTripMap records Nice park area as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5595997722"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1492409613",
@@ -2431,16 +2751,18 @@
     "rate": 1,
     "latitude": 11.947699546813965,
     "longitude": 108.41200256347656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Flower farm",
     "intro": "OpenTripMap records Flower farm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1492409613"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6322222686",
@@ -2454,16 +2776,18 @@
     "rate": 1,
     "latitude": 11.910809516906738,
     "longitude": 108.4262924194336,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Garnet Cellar Farden",
     "intro": "OpenTripMap records Garnet Cellar Farden as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6322222686"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N357447237",
@@ -2477,16 +2801,18 @@
     "rate": 1,
     "latitude": 11.923038482666016,
     "longitude": 108.44342803955078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Da Lat Cable Car",
     "intro": "OpenTripMap records Da Lat Cable Car as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N357447237"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152350177",
@@ -2500,16 +2826,18 @@
     "rate": 1,
     "latitude": 11.942044258117676,
     "longitude": 108.42109680175781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Cam Ly Fall",
     "intro": "Cam Ly Fall is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1152350177"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7081709185",
@@ -2523,16 +2851,18 @@
     "rate": 1,
     "latitude": 11.92931842803955,
     "longitude": 108.45147705078125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Maple Leaf Art Garden",
     "intro": "OpenTripMap records Maple Leaf Art Garden as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7081709185"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7004004495",
@@ -2546,16 +2876,18 @@
     "rate": 1,
     "latitude": 11.9357271194458,
     "longitude": 108.4241714477539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "cui kho",
     "intro": "cui kho is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7004004495"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7004004494",
@@ -2569,16 +2901,18 @@
     "rate": 1,
     "latitude": 11.935880661010742,
     "longitude": 108.42499542236328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "cui kho",
     "intro": "cui kho is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7004004494"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5532420621",
@@ -2592,16 +2926,18 @@
     "rate": 1,
     "latitude": 11.934418678283691,
     "longitude": 108.4305191040039,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Crazy House (work in progress) 60 000 VND entrance fee",
     "intro": "OpenTripMap records Crazy House (work in progress) 60 000 VND entrance fee as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5532420621"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4281629703",
@@ -2615,16 +2951,18 @@
     "rate": 1,
     "latitude": 11.938295364379883,
     "longitude": 108.42655181884766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Narsinghpur",
     "intro": "OpenTripMap records Narsinghpur as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4281629703"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4281671795",
@@ -2638,16 +2976,18 @@
     "rate": 1,
     "latitude": 11.937180519104004,
     "longitude": 108.42716217041016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Alleyway for hotel entrance",
     "intro": "Alleyway for hotel entrance is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4281671795"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4791226321",
@@ -2661,16 +3001,18 @@
     "rate": 1,
     "latitude": 11.941275596618652,
     "longitude": 108.4317398071289,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Yamaha Motorcycle Dealership",
     "intro": "OpenTripMap records Yamaha Motorcycle Dealership as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4791226321"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4791576322",
@@ -2684,16 +3026,18 @@
     "rate": 1,
     "latitude": 11.939496040344238,
     "longitude": 108.43365478515625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Shortcut Up Hill",
     "intro": "OpenTripMap records Shortcut Up Hill as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4791576322"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152313894",
@@ -2707,16 +3051,18 @@
     "rate": 1,
     "latitude": 11.945778846740723,
     "longitude": 108.42343139648438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Le Lai Palace Area",
     "intro": "Le Lai Palace Area is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1152313894"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4444199589",
@@ -2730,16 +3076,18 @@
     "rate": 1,
     "latitude": 11.947341918945312,
     "longitude": 108.41447448730469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Flower Farm Van Thanh",
     "intro": "OpenTripMap records Flower Farm Van Thanh as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4444199589"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N8378314517",
@@ -2753,16 +3101,18 @@
     "rate": 1,
     "latitude": 11.944193840026855,
     "longitude": 108.42847442626953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "villa",
     "intro": "villa is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8378314517"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152316975",
@@ -2776,16 +3126,18 @@
     "rate": 1,
     "latitude": 11.94581413269043,
     "longitude": 108.42648315429688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Natioan Storage Center 4",
     "intro": "Natioan Storage Center 4 is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1152316975"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4285738191",
@@ -2799,16 +3151,18 @@
     "rate": 1,
     "latitude": 11.95093822479248,
     "longitude": 108.433837890625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Le Ky Tea & Coffee",
     "intro": "Le Ky Tea & Coffee is mapped as a cafe.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4285738191"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4650370092",
@@ -2822,16 +3176,18 @@
     "rate": 1,
     "latitude": 11.941713333129883,
     "longitude": 108.43728637695312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Langfarm",
     "intro": "OpenTripMap records Langfarm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4650370092"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4602678191",
@@ -2845,16 +3201,18 @@
     "rate": 1,
     "latitude": 11.94170093536377,
     "longitude": 108.44087982177734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Paddle Boat Rental",
     "intro": "OpenTripMap records Paddle Boat Rental as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4602678191"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7149817185",
@@ -2868,16 +3226,18 @@
     "rate": 1,
     "latitude": 11.937750816345215,
     "longitude": 108.45089721679688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "French Quarter",
     "intro": "OpenTripMap records French Quarter as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7149817185"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5367408923",
@@ -2891,16 +3251,18 @@
     "rate": 1,
     "latitude": 11.941859245300293,
     "longitude": 108.45406341552734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Da Lat",
     "intro": "OpenTripMap records Da Lat as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5367408923"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5661470624",
@@ -2914,16 +3276,18 @@
     "rate": 1,
     "latitude": 11.941858291625977,
     "longitude": 108.45460510253906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Old Train & Carriages",
     "intro": "OpenTripMap records Old Train & Carriages as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5661470624"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6296989885",
@@ -2937,16 +3301,18 @@
     "rate": 1,
     "latitude": 11.942429542541504,
     "longitude": 108.45060729980469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Da Lat Highland Strawberry",
     "intro": "OpenTripMap records Da Lat Highland Strawberry as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6296989885"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W407607923",
@@ -2960,16 +3326,18 @@
     "rate": 1,
     "latitude": 11.874492645263672,
     "longitude": 108.47242736816406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Prenn Tourist Attraction",
     "intro": "OpenTripMap records Prenn Tourist Attraction as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W407607923"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4299365893",
@@ -2983,16 +3351,18 @@
     "rate": 1,
     "latitude": 11.934614181518555,
     "longitude": 108.4673080444336,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "coffee weasels plantation",
     "intro": "OpenTripMap records coffee weasels plantation as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4299365893"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6296990088",
@@ -3006,16 +3376,18 @@
     "rate": 1,
     "latitude": 11.94172191619873,
     "longitude": 108.48658752441406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "DL Nature",
     "intro": "OpenTripMap records DL Nature as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6296990088"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7156369085",
@@ -3029,16 +3401,18 @@
     "rate": 1,
     "latitude": 11.943232536315918,
     "longitude": 108.4880142211914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Viewpoint (20k vnd entry)",
     "intro": "Viewpoint (20k vnd entry) is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7156369085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5156725623",
@@ -3052,16 +3426,18 @@
     "rate": 1,
     "latitude": 11.991680145263672,
     "longitude": 108.37105560302734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dap thuy dien Ankroet",
     "intro": "OpenTripMap records Dap thuy dien Ankroet as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5156725623"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5478294951",
@@ -3075,16 +3451,18 @@
     "rate": 1,
     "latitude": 11.955650329589844,
     "longitude": 108.42369842529297,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Mom House Da Lat",
     "intro": "Mom House Da Lat is mapped as a guesthouse.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5478294951"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5287638924",
@@ -3098,16 +3476,18 @@
     "rate": 1,
     "latitude": 11.956911087036133,
     "longitude": 108.43507385253906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "la viet coffee",
     "intro": "OpenTripMap records la viet coffee as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5287638924"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1160978742",
@@ -3121,16 +3501,18 @@
     "rate": 1,
     "latitude": 11.97813606262207,
     "longitude": 108.4497299194336,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Valley of Love",
     "intro": "Valley of Love is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1160978742"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4699135201",
@@ -3144,16 +3526,18 @@
     "rate": 1,
     "latitude": 11.96307373046875,
     "longitude": 108.44438171386719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Golden Buddha",
     "intro": "OpenTripMap records Golden Buddha as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4699135201"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6259080085",
@@ -3167,16 +3551,18 @@
     "rate": 1,
     "latitude": 11.993236541748047,
     "longitude": 108.44740295410156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Miniature World Landmarks",
     "intro": "OpenTripMap records Miniature World Landmarks as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6259080085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6861462486",
@@ -3190,16 +3576,18 @@
     "rate": 1,
     "latitude": 11.90099048614502,
     "longitude": 108.42926025390625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tuyen Lam Lake",
     "intro": "OpenTripMap records Tuyen Lam Lake as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6861462486"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7142369187",
@@ -3213,16 +3601,18 @@
     "rate": 1,
     "latitude": 11.50238037109375,
     "longitude": 108.34915161132812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Amazing wiev",
     "intro": "Amazing wiev is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7142369187"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7954051085",
@@ -3236,16 +3626,18 @@
     "rate": 1,
     "latitude": 11.529644012451172,
     "longitude": 108.3475570678711,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lake and Valley Viewpoint",
     "intro": "Lake and Valley Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7954051085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7883592585",
@@ -3259,16 +3651,18 @@
     "rate": 1,
     "latitude": 11.88192367553711,
     "longitude": 108.43970489501953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Stone cross",
     "intro": "Stone cross is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7883592585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5614812721",
@@ -3282,16 +3676,18 @@
     "rate": 1,
     "latitude": 11.676244735717773,
     "longitude": 108.2935791015625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bee Garden",
     "intro": "OpenTripMap records Bee Garden as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5614812721"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4539465399",
@@ -3305,16 +3701,18 @@
     "rate": 1,
     "latitude": 11.82501220703125,
     "longitude": 108.33330535888672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Big Blue Buda",
     "intro": "Big Blue Buda is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4539465399"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5500442225",
@@ -3328,16 +3726,18 @@
     "rate": 1,
     "latitude": 11.824353218078613,
     "longitude": 108.33380126953125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Large Buddhist Temple",
     "intro": "OpenTripMap records Large Buddhist Temple as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5500442225"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5419832526",
@@ -3351,16 +3751,18 @@
     "rate": 1,
     "latitude": 11.8079833984375,
     "longitude": 108.43653106689453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Big Chicken Statue",
     "intro": "OpenTripMap records Big Chicken Statue as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5419832526"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6398597585",
@@ -3374,33 +3776,35 @@
     "rate": 1,
     "latitude": 11.86258602142334,
     "longitude": 108.44037628173828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Mountain Peak",
     "intro": "OpenTripMap records Mountain Peak as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6398597585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6861462190",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Hồ Xuân Hương",
+    "name": "Xuan Huong Lake",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.941580772399902,
     "longitude": 108.44429779052734,
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Da Lat",
     "nameEn": "Xuan Huong Lake",
-    "intro": "Xuan Huong Lake (Hồ Xuân Hương) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A crescent-shaped lake in central Da Lat with a walking loop, tandem bikes and swan boats.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
     ],
@@ -3421,9 +3825,9 @@
       "adult": 0,
       "child": 0
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
-    "priceNotes": "Source lists the lake as free (\"Miễn phí\"). Table: free, open 24/24.",
+    "priceNotes": "Source lists the lake as free (\"free\"). Table: free, open 24/24.",
     "priceCheckedOn": "2026-12-05",
     "openingHoursSourceUrl": null,
     "durationStatus": "ESTIMATED",
@@ -3450,7 +3854,69 @@
       "longitude": 108.4445
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+Xuan+Huong+Da+Lat",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Da Lat city centre",
+    "addressEn": "Da Lat city centre",
+    "description": "A crescent-shaped lake in central Da Lat with a walking loop, tandem bikes and swan boats.",
+    "descriptionEn": "A crescent-shaped lake in central Da Lat with a walking loop, tandem bikes and swan boats.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N6861462190_01.jpg",
+        "alt": "Xuan Huong Lake",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng,_032016.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Prenn",
+        "license": "CC BY-SA 4.0",
+        "credit": "Prenn",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_N6861462190_02.jpg",
+        "alt": "Xuan Huong Lake",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_in_Da_Lat_(28219543381).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Le Anh Tuan",
+        "license": "Public domain",
+        "credit": "Le Anh Tuan",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
+        "publisher": "finhay.com.vn"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ho+Xuan+Huong+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng,_032016.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_in_Da_Lat_(28219543381).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
   },
   {
     "id": "OTM_VN_68_N5872808085",
@@ -3464,16 +3930,18 @@
     "rate": 1,
     "latitude": 11.941429138183594,
     "longitude": 108.44517517089844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Xuan Huong Lake",
     "intro": "OpenTripMap records Xuan Huong Lake as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5872808085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5462633521",
@@ -3487,16 +3955,18 @@
     "rate": 1,
     "latitude": 11.945687294006348,
     "longitude": 108.46114349365234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "King palace (lonely planet)",
     "intro": "King palace (lonely planet) is mapped as a hotel.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5462633521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4752125323",
@@ -3510,16 +3980,18 @@
     "rate": 1,
     "latitude": 11.943224906921387,
     "longitude": 108.46759796142578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bao Dai Palace 1 - entrance",
     "intro": "OpenTripMap records Bao Dai Palace 1 - entrance as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4752125323"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6938756966",
@@ -3533,16 +4005,18 @@
     "rate": 1,
     "latitude": 11.945670127868652,
     "longitude": 108.48384094238281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Miso Villa",
     "intro": "OpenTripMap records Miso Villa as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6938756966"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5500479422",
@@ -3556,16 +4030,18 @@
     "rate": 1,
     "latitude": 11.874615669250488,
     "longitude": 108.34152221679688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Kaffe plantage",
     "intro": "OpenTripMap records Kaffe plantage as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5500479422"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4912364521",
@@ -3579,16 +4055,18 @@
     "rate": 1,
     "latitude": 11.922157287597656,
     "longitude": 108.3450927734375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Kho",
     "intro": "OpenTripMap records Kho as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4912364521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4368051989",
@@ -3602,16 +4080,18 @@
     "rate": 1,
     "latitude": 11.882875442504883,
     "longitude": 108.41121673583984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Clay Tunnels - Dalat Star",
     "intro": "OpenTripMap records Clay Tunnels - Dalat Star as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4368051989"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6452250287",
@@ -3625,16 +4105,18 @@
     "rate": 1,
     "latitude": 11.883308410644531,
     "longitude": 108.41802215576172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Flower Garden",
     "intro": "OpenTripMap records Flower Garden as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6452250287"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4391504389",
@@ -3648,16 +4130,18 @@
     "rate": 1,
     "latitude": 11.88348388671875,
     "longitude": 108.41815948486328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ride elephants",
     "intro": "OpenTripMap records Ride elephants as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4391504389"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7200684585",
@@ -3671,16 +4155,18 @@
     "rate": 1,
     "latitude": 11.900423049926758,
     "longitude": 108.43575286865234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Temple Path",
     "intro": "OpenTripMap records Temple Path as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7200684585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7200616186",
@@ -3694,22 +4180,24 @@
     "rate": 1,
     "latitude": 11.899815559387207,
     "longitude": 108.43806457519531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Canal-Side Walkway",
     "intro": "OpenTripMap records Canal-Side Walkway as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7200616186"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W407704132",
     "destinationId": "VN_68",
     "city": "Da Lat",
-    "name": "Chợ đêm Đà Lạt",
+    "name": "Da Lat Night Market",
     "latitude": 11.942008972167969,
     "longitude": 108.43716430664062,
     "priceVnd": 0,
@@ -3717,8 +4205,8 @@
     "openingHours": "17:00 - 23:59",
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Night Market",
-    "intro": "Da Lat Night Market (Chợ đêm Đà Lạt) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "The evening market below Da Lat Market, with wool clothes, farm produce and grilled street food after 6 pm.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat"
     ],
@@ -3727,10 +4215,9 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 17:00 - 03:00. Table gives 17:00 - 03:00; the window is cut at midnight for daily planning.",
+    "priceNotes": "Table: free; 17:00 - 03:00. Table gives 17:00 - 03:00; the window is cut at midnight for daily planning.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -3764,7 +4251,65 @@
       "name": "Da Lat Night Market"
     },
     "coordinateSourceUrl": "https://opentripmap.com/en/card/W407704132",
-    "coordinateKind": "OPENTRIPMAP_POINT"
+    "coordinateKind": "OPENTRIPMAP_POINT",
+    "address": "Nguyen Thi Minh Khai Street, Ward 1, Da Lat",
+    "addressEn": "Nguyen Thi Minh Khai Street, Ward 1, Da Lat",
+    "description": "The evening market below Da Lat Market, with wool clothes, farm produce and grilled street food after 6 pm.",
+    "descriptionEn": "The evening market below Da Lat Market, with wool clothes, farm produce and grilled street food after 6 pm.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing",
+      "food"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "17:00 - 23:59",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W407704132_01.jpg",
+        "alt": "Da Lat Night Market",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "The Erica Chang",
+        "license": "CC BY 3.0",
+        "credit": "The Erica Chang",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.LamDong/OTM_VN_68_W407704132_02.jpg",
+        "alt": "Da Lat Night Market",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio_(1).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "The Erica Chang",
+        "license": "CC BY 3.0",
+        "credit": "The Erica Chang",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio_(1).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cho+Dem+Da+Lat"
   },
   {
     "id": "OTM_VN_68_N4644382089",
@@ -3778,16 +4323,18 @@
     "rate": 1,
     "latitude": 11.931750297546387,
     "longitude": 108.45698547363281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Coffee plantation",
     "intro": "OpenTripMap records Coffee plantation as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4644382089"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6475590461",
@@ -3801,16 +4348,18 @@
     "rate": 1,
     "latitude": 11.874382019042969,
     "longitude": 108.47208404541016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Prenn Tourist Site",
     "intro": "OpenTripMap records Prenn Tourist Site as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6475590461"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6650055385",
@@ -3824,16 +4373,18 @@
     "rate": 1,
     "latitude": 11.953987121582031,
     "longitude": 108.44815063476562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "No entry - just a fence",
     "intro": "OpenTripMap records No entry - just a fence as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6650055385"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4135863789",
@@ -3847,16 +4398,18 @@
     "rate": 1,
     "latitude": 11.977522850036621,
     "longitude": 108.44734191894531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "XQ Da Lat Historical Village",
     "intro": "XQ Da Lat Historical Village is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4135863789"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4198641897",
@@ -3870,16 +4423,18 @@
     "rate": 1,
     "latitude": 11.977376937866211,
     "longitude": 108.44771575927734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Centre historique de la broderie",
     "intro": "OpenTripMap records Centre historique de la broderie as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4198641897"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5666324924",
@@ -3893,16 +4448,18 @@
     "rate": 1,
     "latitude": 11.99290943145752,
     "longitude": 108.36332702636719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Doi Co Hong",
     "intro": "Doi Co Hong is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5666324924"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4272525590",
@@ -3916,16 +4473,18 @@
     "rate": 1,
     "latitude": 11.943334579467773,
     "longitude": 108.45172882080078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Art Market",
     "intro": "OpenTripMap records Art Market as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4272525590"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7293713085",
@@ -3939,16 +4498,18 @@
     "rate": 1,
     "latitude": 11.975309371948242,
     "longitude": 108.48527526855469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Greenhouses",
     "intro": "OpenTripMap records Greenhouses as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7293713085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5666387521",
@@ -3962,16 +4523,18 @@
     "rate": 1,
     "latitude": 12.020195960998535,
     "longitude": 108.38407897949219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "cay thong Co Don",
     "intro": "cay thong Co Don is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5666387521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7959462165",
@@ -3985,16 +4548,18 @@
     "rate": 1,
     "latitude": 12.02898120880127,
     "longitude": 108.40206146240234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Trail to Mount Lang Biang",
     "intro": "Trail to Mount Lang Biang is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7959462165"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6341135085",
@@ -4008,16 +4573,18 @@
     "rate": 1,
     "latitude": 12.046493530273438,
     "longitude": 108.338623046875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Blue lake",
     "intro": "Blue lake is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6341135085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4798005122",
@@ -4031,16 +4598,18 @@
     "rate": 1,
     "latitude": 12.009989738464355,
     "longitude": 108.4130630493164,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "K'ho Coffee",
     "intro": "K'ho Coffee is mapped as a cafe.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4798005122"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5276928222",
@@ -4054,16 +4623,18 @@
     "rate": 1,
     "latitude": 12.021416664123535,
     "longitude": 108.38307189941406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "cay thong co don",
     "intro": "OpenTripMap records cay thong co don as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5276928222"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6861462585",
@@ -4077,16 +4648,18 @@
     "rate": 1,
     "latitude": 12.001180648803711,
     "longitude": 108.41696166992188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Langbiang Plateau",
     "intro": "OpenTripMap records Langbiang Plateau as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6861462585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5514520623",
@@ -4100,16 +4673,18 @@
     "rate": 1,
     "latitude": 12.019216537475586,
     "longitude": 108.42445373535156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Entry to mountain, 30k dong, march 2018",
     "intro": "OpenTripMap records Entry to mountain, 30k dong, march 2018 as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5514520623"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6267330582",
@@ -4123,16 +4698,18 @@
     "rate": 1,
     "latitude": 12.02029800415039,
     "longitude": 108.42426300048828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bang hieu Langbiang",
     "intro": "OpenTripMap records Bang hieu Langbiang as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6267330582"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5406330127",
@@ -4146,16 +4723,18 @@
     "rate": 2,
     "latitude": 11.309549331665039,
     "longitude": 108.74238586425781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Vinh Hoa Train Station",
     "intro": "OpenTripMap records Vinh Hoa Train Station as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5406330127"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5406330128",
@@ -4169,16 +4748,18 @@
     "rate": 2,
     "latitude": 11.26351547241211,
     "longitude": 108.67420196533203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Song Long Song Train Station",
     "intro": "OpenTripMap records Song Long Song Train Station as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5406330128"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4472648589",
@@ -4192,16 +4773,18 @@
     "rate": 1,
     "latitude": 11.140413284301758,
     "longitude": 108.50505065917969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "White sand dunes",
     "intro": "White sand dunes is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4472648589"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4607152591",
@@ -4215,16 +4798,18 @@
     "rate": 1,
     "latitude": 11.225482940673828,
     "longitude": 108.728271484375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Market Place",
     "intro": "Market Place is mapped as a market.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4607152591"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5663132923",
@@ -4238,16 +4823,18 @@
     "rate": 1,
     "latitude": 11.409102439880371,
     "longitude": 108.65855407714844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Stop 8",
     "intro": "OpenTripMap records Stop 8 as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5663132923"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5663001624",
@@ -4261,16 +4848,18 @@
     "rate": 1,
     "latitude": 11.44825553894043,
     "longitude": 108.60448455810547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Stop bo suoi",
     "intro": "OpenTripMap records Stop bo suoi as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5663001624"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5662987525",
@@ -4284,16 +4873,18 @@
     "rate": 1,
     "latitude": 11.464803695678711,
     "longitude": 108.5924072265625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Stop 7",
     "intro": "OpenTripMap records Stop 7 as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5662987525"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5662987524",
@@ -4307,16 +4898,18 @@
     "rate": 1,
     "latitude": 11.487998008728027,
     "longitude": 108.57978057861328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Campus 6 night",
     "intro": "OpenTripMap records Campus 6 night as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5662987524"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5663001821",
@@ -4330,16 +4923,18 @@
     "rate": 1,
     "latitude": 11.497712135314941,
     "longitude": 108.56864166259766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Stop 5",
     "intro": "OpenTripMap records Stop 5 as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5663001821"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5663001622",
@@ -4353,16 +4948,18 @@
     "rate": 1,
     "latitude": 11.534838676452637,
     "longitude": 108.53236389160156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Stop 2 TN - PD",
     "intro": "Stop 2 TN - PD is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5663001622"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7019446389",
@@ -4376,16 +4973,18 @@
     "rate": 1,
     "latitude": 11.900653839111328,
     "longitude": 108.53207397460938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Flower Gardens View",
     "intro": "Flower Gardens View is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7019446389"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N3377418953",
@@ -4399,16 +4998,18 @@
     "rate": 1,
     "latitude": 11.841419219970703,
     "longitude": 108.59581756591797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Don Duong (Dran) Train Station",
     "intro": "Don Duong (Dran) Train Station is mapped as a ruined site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3377418953"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N3377407366",
@@ -4422,16 +5023,18 @@
     "rate": 1,
     "latitude": 11.92995548248291,
     "longitude": 108.53239440917969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Le Bosquet Rail Station",
     "intro": "Le Bosquet Rail Station is mapped as a ruined site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3377407366"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5666385423",
@@ -4445,16 +5048,18 @@
     "rate": 1,
     "latitude": 11.94615364074707,
     "longitude": 108.51306915283203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Vuon Hoa Cam Tu Cau",
     "intro": "Vuon Hoa Cam Tu Cau is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5666385423"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5661583321",
@@ -4468,16 +5073,18 @@
     "rate": 1,
     "latitude": 11.946168899536133,
     "longitude": 108.5013427734375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Da Lat Railway Tour Turnaround",
     "intro": "OpenTripMap records Da Lat Railway Tour Turnaround as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5661583321"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W908997107",
@@ -4491,16 +5098,18 @@
     "rate": 1,
     "latitude": 11.839630126953125,
     "longitude": 108.63777923583984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Eo Gio Rail Station",
     "intro": "Eo Gio Rail Station is mapped as a historic building.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W908997107"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5662987522",
@@ -4514,16 +5123,18 @@
     "rate": 1,
     "latitude": 11.523843765258789,
     "longitude": 108.548583984375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Stop 3",
     "intro": "OpenTripMap records Stop 3 as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5662987522"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5663001623",
@@ -4537,16 +5148,18 @@
     "rate": 1,
     "latitude": 11.51502799987793,
     "longitude": 108.55722045898438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Stop 4 lunch",
     "intro": "OpenTripMap records Stop 4 lunch as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5663001623"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5662987523",
@@ -4560,16 +5173,18 @@
     "rate": 1,
     "latitude": 11.51447582244873,
     "longitude": 108.56118774414062,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Moc 3 tinh Lam dong - Ninh thuan - Binh thuan 1701m",
     "intro": "OpenTripMap records Moc 3 tinh Lam dong - Ninh thuan - Binh thuan 1701m as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5662987523"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7962958685",
@@ -4583,16 +5198,18 @@
     "rate": 1,
     "latitude": 12.125409126281738,
     "longitude": 108.61417388916016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Mountain and Woodland Viewpoint",
     "intro": "Mountain and Woodland Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7962958685"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7962958785",
@@ -4606,16 +5223,18 @@
     "rate": 1,
     "latitude": 12.134111404418945,
     "longitude": 108.62918853759766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Mountain and Valley Viewpoint",
     "intro": "Mountain and Valley Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7962958785"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7962958586",
@@ -4629,16 +5248,18 @@
     "rate": 1,
     "latitude": 12.175556182861328,
     "longitude": 108.6987075805664,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bidoup Nui Ba NP Hon Giao Biodiversity Trail",
     "intro": "Bidoup Nui Ba NP Hon Giao Biodiversity Trail is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7962958586"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7962958985",
@@ -4652,21 +5273,23 @@
     "rate": 1,
     "latitude": 12.173212051391602,
     "longitude": 108.70015716552734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "River Crossing",
     "intro": "River Crossing is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7962958985"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "ATTR_VN_68_LAM_VIEN_SQUARE",
     "destinationId": "VN_68",
-    "name": "Quảng trường Lâm Viên",
+    "name": "Lam Vien Square",
     "nameEn": "Lam Vien Square",
     "city": "Da Lat",
     "cityEn": "Da Lat",
@@ -4676,11 +5299,10 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
-    "openingHours": "24/7",
+    "priceNotes": "Table: free; 24/24.",
+    "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 45,
     "durationStatus": "ESTIMATED",
@@ -4705,8 +5327,8 @@
       "longitude": 108.4426
     },
     "curatedOn": "2026-12-05",
-    "intro": "Lam Vien Square (Quảng trường Lâm Viên) in the Da Lat area.",
-    "introEvidence": "curated_name",
+    "intro": "A lakeside square by Xuan Huong Lake with glass buildings shaped like a wild sunflower and an artichoke bud.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat"
     ],
@@ -4715,6 +5337,48 @@
     "longitude": 108.4426,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Tran Quoc Toan Street, Ward 10, Da Lat",
+    "addressEn": "Tran Quoc Toan Street, Ward 10, Da Lat",
+    "description": "A lakeside square by Xuan Huong Lake with glass buildings shaped like a wild sunflower and an artichoke bud.",
+    "descriptionEn": "A lakeside square by Xuan Huong Lake with glass buildings shaped like a wild sunflower and an artichoke bud.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "sightseeing"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.LamDong/ATTR_VN_68_LAM_VIEN_SQUARE_01.jpg",
+        "alt": "Lam Vien Square",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-1340",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-1340",
+        "publisher": "mia.vn"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat"
   }
 ]

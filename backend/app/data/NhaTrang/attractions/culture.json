@@ -11,7 +11,7 @@
     "latitude": 12.246769905090332,
     "longitude": 109.1881332397461,
     "distanceKm": 0.699,
-    "priceVnd": null,
+    "priceVnd": 0,
     "durationMin": 45,
     "openingHours": null,
     "nameEn": "Nha Trang Cathedral",
@@ -22,7 +22,12 @@
     "sightseeingName": "Nhà thờ Đá Nha Trang",
     "sightseeingSourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "importedSource": "OpenTripMap",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Working church; no entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "OTM_NT_Q73695",
@@ -2858,9 +2863,14 @@
     "coordinateStatus": "UNVERIFIED",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 700000,
     "nameEn": "Đó Theater",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical standard-seat show ticket.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "openingHoursSourceUrl": "https://dulichso.khanhhoa.gov.vn/article/hon-chong-hon-do-a0a",

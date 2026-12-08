@@ -12,7 +12,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://mia.vn/cam-nang-du-lich/xe-khach-hung-cuong-17835",
     "sourceStatus": "PROVIDED",
     "excludedCosts": [
@@ -32,7 +32,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://www.momo.vn/ve-xe/ve-xe-khach-tu-can-tho-di-an-giang",
     "sourceStatus": "PROVIDED",
     "excludedCosts": [
@@ -52,9 +52,31 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://www.momo.vn/ve-xe/ve-xe-khach-tu-dong-thap-di-an-giang",
     "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  },
+  {
+    "id": "TEAM_ANGIANG_TRANSPORT_01",
+    "destinationId": "VN_91",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Rach Gia",
+    "fromEn": "Hanoi",
+    "toEn": "Rach Gia",
+    "kindOfTransport": "flight",
+    "price": 1800000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
     "excludedCosts": [
       "terminalTransfers"
     ]

@@ -202,7 +202,7 @@
     "capacityAdults": 2,
     "publishedRoomPriceVnd": 1000000,
     "currency": "VND",
-    "priceStatus": "UNVERIFIED",
+    "priceStatus": "ESTIMATED",
     "sourceUrl": "https://rosaleenhotel.com/en/product/deluxe-family-suite-with-window/",
     "checkedOn": "2026-11-12",
     "demoDefault": false,
@@ -267,7 +267,11 @@
     "cityEn": "Hue",
     "nameEn": "Rosaleen Boutique Hotel",
     "descriptionEn": "A photographed room combines cream tones and wood with a double bed, large curtains and a vanity. Other views show a food counter and an outdoor pool with loungers and umbrellas.",
-    "addressEn": "34–36 Chu Van An, Hue"
+    "addressEn": "34–36 Chu Van An, Hue",
+    "pricePerRoomNightVnd": 650000,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_01",
@@ -437,7 +441,13 @@
     "cityEn": "Hue",
     "nameEn": "Magnolia Boutique Hotel",
     "descriptionEn": "The photos show a double bed, wooden furniture and patterned floor tiles, with doors opening onto a balcony. A separate sitting area has a sofa, and the bathroom has a glass partition.",
-    "addressEn": "10 Tran Huu Duc, Hue"
+    "addressEn": "10 Tran Huu Duc, Hue",
+    "pricePerRoomNightVnd": 700000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_02",
@@ -598,7 +608,13 @@
     "cityEn": "Hue",
     "nameEn": "Bailey Hotel Hue",
     "descriptionEn": "The photos show a long covered pool beside glass doors. The rooms use light colors with gold and red accents, and another view shows a small dining area by the windows.",
-    "addressEn": "5/28 Vo Thi Sau, Phu Hoi, Hue"
+    "addressEn": "5/28 Vo Thi Sau, Phu Hoi, Hue",
+    "pricePerRoomNightVnd": 550000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_03",
@@ -759,7 +775,13 @@
     "nameEn": "Lumiere Boutique Vy Da",
     "descriptionEn": "The rooms pictured feature wooden floors and furniture with orange headboard accents or tall arches. The dining area has wooden tables, a bar and windows looking onto greenery.",
     "addressEn": "98 Pham Van Dong, Vy Da, Hue",
-    "sourceAlignmentNote": "The property name and type come from the label of the supplied URL. Page details and similarly named Codo properties have not been matched."
+    "sourceAlignmentNote": "The property name and type come from the label of the supplied URL. Page details and similarly named Codo properties have not been matched.",
+    "pricePerRoomNightVnd": 700000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_04",
@@ -919,7 +941,13 @@
     "cityEn": "Hue",
     "nameEn": "Century Riverside Hotel Hue",
     "descriptionEn": "The photographed room has two beds, wood floors and a large window facing the water. Another photo shows terrace dining with coconut palms and a river view.",
-    "addressEn": "49 Le Loi, Phu Hoi, Hue"
+    "addressEn": "49 Le Loi, Phu Hoi, Hue",
+    "pricePerRoomNightVnd": 900000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_05",
@@ -1106,7 +1134,13 @@
     "cityEn": "Hue",
     "nameEn": "Deluxe Villa Hue",
     "descriptionEn": "The kitchen and dining area combine light surfaces and dark cabinets. The terrace has greenery and outdoor furniture, while the bedroom features a double bed and large glass doors.",
-    "addressEn": "20 Ly Tu Trong, Xuan Phu, Hue"
+    "addressEn": "20 Ly Tu Trong, Xuan Phu, Hue",
+    "pricePerRoomNightVnd": 1200000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_06",
@@ -1299,7 +1333,13 @@
     "nameEn": "Sankofa Village Hill Resort & Spa",
     "descriptionEn": "The outdoor pool is framed by palms and loungers. The room uses wood across its floor, walls and ceiling, and a green path follows the river.",
     "addressEn": "08 Ngoc Ho, Kim Long Ward, Hue",
-    "sourceAlignmentNote": "Supplementary information is from Traveloka's Deluxe Villa listing. Confirm that Agoda property h49389055 refers to the same property before booking."
+    "sourceAlignmentNote": "Supplementary information is from Traveloka's Deluxe Villa listing. Confirm that Agoda property h49389055 refers to the same property before booking.",
+    "pricePerRoomNightVnd": 1300000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_07",
@@ -1471,7 +1511,13 @@
     "cityEn": "Hue",
     "nameEn": "La Vela Hue Hotel",
     "descriptionEn": "The room photos show two beds, padded headboards and large city-facing windows. The restaurant photos show a buffet and dark dining decor with green accents.",
-    "addressEn": "17, Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue"
+    "addressEn": "17, Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue",
+    "pricePerRoomNightVnd": 1300000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_08",
@@ -1640,7 +1686,13 @@
     "cityEn": "Hue",
     "nameEn": "Indochine Palace",
     "descriptionEn": "The spacious room has a double bed, separate seating, wood furniture and cream-gold tones. The restaurant photos show wooden chairs, decorative lighting and a food display.",
-    "addressEn": "105A Hung Vuong, Thuan Hoa Ward, Hue"
+    "addressEn": "105A Hung Vuong, Thuan Hoa Ward, Hue",
+    "pricePerRoomNightVnd": 2000000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_09",
@@ -1795,7 +1847,13 @@
     "cityEn": "Hue",
     "nameEn": "Melia Vinpearl Hue",
     "descriptionEn": "A covered pool with large windows and loungers overlooks the city at sunset. The rooms shown feature modern furniture, patterned carpet and bright accents.",
-    "addressEn": "50A Hung Vuong, Phu Nhuan, Hue"
+    "addressEn": "50A Hung Vuong, Phu Nhuan, Hue",
+    "pricePerRoomNightVnd": 1800000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ACCOM_H_10",
@@ -1952,6 +2010,12 @@
     "cityEn": "Hue",
     "nameEn": "Azerai La Residence Hue",
     "descriptionEn": "A light-colored building curves around a leafy garden. The photos show dark wood furnishings and balcony doors, with the river visible behind the property after dark.",
-    "addressEn": "05 Le Loi, Vinh Ninh, Hue"
+    "addressEn": "05 Le Loi, Vinh Ninh, Hue",
+    "pricePerRoomNightVnd": 4500000,
+    "capacityAdults": 2,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

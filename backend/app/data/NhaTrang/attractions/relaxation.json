@@ -91,9 +91,14 @@
     "longitude": null,
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 100000,
     "nameEn": "Twin Beach",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical beach entry fee.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_DOC_LET",
@@ -111,9 +116,14 @@
     "longitude": null,
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 30000,
     "nameEn": "Dốc Lết Beach",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical beach entry fee.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_BAI_DAI",
@@ -132,9 +142,14 @@
     "coordinateSourceUrl": "https://maps.app.goo.gl/cY8SvVeFrtfiE5Li8",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 0,
     "nameEn": "Bãi Dài Beach",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Public beach; no entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_BAI_TRANH",
@@ -152,9 +167,14 @@
     "longitude": null,
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 100000,
     "nameEn": "Tranh Beach",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical beach entry fee.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_HON_TAM_MUD",
@@ -174,9 +194,14 @@
     "coordinateStatus": "UNVERIFIED",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 400000,
     "nameEn": "Hòn Tằm Mud Baths",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical mud-bath package.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_KONG_FOREST",
@@ -196,9 +221,14 @@
     "coordinateStatus": "UNVERIFIED",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 150000,
     "nameEn": "Kong Forest",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical adult entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_GALINA_MUD",
@@ -219,8 +249,13 @@
     "coordinateStatus": "UNVERIFIED",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 350000,
     "nameEn": "Galina Hotel & Spa Mud Baths",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical mud-bath package.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

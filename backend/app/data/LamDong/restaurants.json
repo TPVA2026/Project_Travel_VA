@@ -1,1 +1,466 @@
-[]
+[
+  {
+    "id": "REST_VN_68_NHA_CHUNG_BANH_CAN",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "cityEn": "Lam Dong",
+    "name": "Nha Chung Banh Can",
+    "nameEn": "Nha Chung Banh Can",
+    "description": "Long-running banh can stall near the Rooster Church. Clay-mould rice cakes with quail egg, served with meatballs and dipping sauce.",
+    "address": "1 Nha Chung, Da Lat",
+    "latitude": 11.9437,
+    "longitude": 108.4355,
+    "openingHours": "06:30 - 18:00",
+    "durationMin": 45,
+    "avgPricePerPersonVnd": 50000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Long-running banh can stall near the Rooster Church. Clay-mould rice cakes with quail egg, served with meatballs and dipping sauce.",
+    "addressEn": "1 Nha Chung, Da Lat",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20c%C4%83n%20Nh%C3%A0%20Chung%201%20Nha%20Chung%2C%20Da%20Lat",
+    "priceDisplay": "About 50,000 VND per person",
+    "priceDisplayEn": "About 50,000 VND per person",
+    "openingHoursEn": "06:30 - 18:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_NHA_CHUNG_BANH_CAN_01.jpg",
+        "alt": "Signature dish served at Nha Chung Banh Can",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_c%C4%83n_in_phan_rang,_vietnam.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Saigon Time",
+        "license": "CC0",
+        "credit": "Saigon Time",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20c%C4%83n%20Nh%C3%A0%20Chung%201%20Nha%20Chung%2C%20Da%20Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_c%C4%83n_in_phan_rang,_vietnam.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20c%C4%83n%20Nh%C3%A0%20Chung%201%20Nha%20Chung%2C%20Da%20Lat"
+  },
+  {
+    "id": "REST_VN_68_TAO_NGO_LAU_GA",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "cityEn": "Lam Dong",
+    "name": "Tao Ngo Chicken Hotpot",
+    "nameEn": "Tao Ngo Chicken Hotpot",
+    "description": "Chicken hotpot with e leaves, a Da Lat speciality with a sour and spicy broth.",
+    "address": "5 3 Thang 4 Street, Da Lat",
+    "latitude": 11.933,
+    "longitude": 108.4466,
+    "openingHours": "10:00 - 22:00",
+    "durationMin": 75,
+    "avgPricePerPersonVnd": 150000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Chicken hotpot with e leaves, a Da Lat speciality with a sour and spicy broth.",
+    "addressEn": "5 3 Thang 4 Street, Da Lat",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%203%20Thang%204%20Street%2C%20Da%20Lat",
+    "priceDisplay": "About 150,000 VND per person",
+    "priceDisplayEn": "About 150,000 VND per person",
+    "openingHoursEn": "10:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_TAO_NGO_LAU_GA_01.jpg",
+        "alt": "Signature dish served at Tao Ngo Chicken Hotpot",
+        "subject": "signature_dish",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/quan-lau-ga-la-e-tao-ngo-da-lat-16331",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%203%20Thang%204%20Street%2C%20Da%20Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/quan-lau-ga-la-e-tao-ngo-da-lat-16331",
+        "publisher": "mia.vn"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20g%C3%A0%20l%C3%A1%20%C3%A9%20Tao%20Ng%E1%BB%99%205%203%20Thang%204%20Street%2C%20Da%20Lat"
+  },
+  {
+    "id": "REST_VN_68_BA_HUNG_NEM_NUONG",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "cityEn": "Lam Dong",
+    "name": "Ba Hung Grilled Pork Rolls",
+    "nameEn": "Ba Hung Grilled Pork Rolls",
+    "description": "Grilled pork rolls wrapped with herbs and rice paper.",
+    "address": "328 Phan Dinh Phung, Da Lat",
+    "latitude": 11.951,
+    "longitude": 108.4335,
+    "openingHours": "07:00 - 21:00",
+    "durationMin": 45,
+    "avgPricePerPersonVnd": 60000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Grilled pork rolls wrapped with herbs and rice paper.",
+    "addressEn": "328 Phan Dinh Phung, Da Lat",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nem%20n%C6%B0%E1%BB%9Bng%20B%C3%A0%20H%C3%B9ng%20328%20Phan%20Dinh%20Phung%2C%20Da%20Lat",
+    "priceDisplay": "About 60,000 VND per person",
+    "priceDisplayEn": "About 60,000 VND per person",
+    "openingHoursEn": "07:00 - 21:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_BA_HUNG_NEM_NUONG_01.jpg",
+        "alt": "Signature dish served at Ba Hung Grilled Pork Rolls",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nem_n%C6%B0%E1%BB%9Bng_by_Baoothersks.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Baoothersks",
+        "license": "CC BY-SA 4.0",
+        "credit": "Baoothersks",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Nem%20n%C6%B0%E1%BB%9Bng%20B%C3%A0%20H%C3%B9ng%20328%20Phan%20Dinh%20Phung%2C%20Da%20Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Nem_n%C6%B0%E1%BB%9Bng_by_Baoothersks.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Nem%20n%C6%B0%E1%BB%9Bng%20B%C3%A0%20H%C3%B9ng%20328%20Phan%20Dinh%20Phung%2C%20Da%20Lat"
+  },
+  {
+    "id": "REST_VN_68_XIU_MAI_HOANG_DIEU",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "cityEn": "Lam Dong",
+    "name": "Hoang Dieu Meatball Banh Mi",
+    "nameEn": "Hoang Dieu Meatball Banh Mi",
+    "description": "Breakfast banh mi with meatballs in tomato broth.",
+    "address": "26 Hoang Dieu, Da Lat",
+    "latitude": 11.9372,
+    "longitude": 108.4303,
+    "openingHours": "06:00 - 11:00",
+    "durationMin": 30,
+    "avgPricePerPersonVnd": 30000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Breakfast banh mi with meatballs in tomato broth.",
+    "addressEn": "26 Hoang Dieu, Da Lat",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%20Ho%C3%A0ng%20Di%E1%BB%87u%2026%20Hoang%20Dieu%2C%20Da%20Lat",
+    "priceDisplay": "About 30,000 VND per person",
+    "priceDisplayEn": "About 30,000 VND per person",
+    "openingHoursEn": "06:00 - 11:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_XIU_MAI_HOANG_DIEU_01.jpg",
+        "alt": "Signature dish served at Hoang Dieu Meatball Banh Mi",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_x%C3%ADu_m%E1%BA%A1i-meatball-sandwich.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Nummymuffin",
+        "license": "Public domain",
+        "credit": "Nummymuffin",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%20Ho%C3%A0ng%20Di%E1%BB%87u%2026%20Hoang%20Dieu%2C%20Da%20Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_x%C3%ADu_m%E1%BA%A1i-meatball-sandwich.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%20Ho%C3%A0ng%20Di%E1%BB%87u%2026%20Hoang%20Dieu%2C%20Da%20Lat"
+  },
+  {
+    "id": "REST_VN_68_LAU_BO_BA_TOA",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "cityEn": "Lam Dong",
+    "name": "Ba Toa Beef Hotpot",
+    "nameEn": "Ba Toa Beef Hotpot",
+    "description": "Beef hotpot in a wooden house, popular for dinner.",
+    "address": "1/29 Hoang Dieu, Da Lat",
+    "latitude": 11.9366,
+    "longitude": 108.429,
+    "openingHours": "15:00 - 23:00",
+    "durationMin": 75,
+    "avgPricePerPersonVnd": 130000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Beef hotpot in a wooden house, popular for dinner.",
+    "addressEn": "1/29 Hoang Dieu, Da Lat",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20b%C3%B2%20Ba%20Toa%20Qu%C3%A1n%20G%E1%BB%97%201/29%20Hoang%20Dieu%2C%20Da%20Lat",
+    "priceDisplay": "About 130,000 VND per person",
+    "priceDisplayEn": "About 130,000 VND per person",
+    "openingHoursEn": "15:00 - 23:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_LAU_BO_BA_TOA_01.jpg",
+        "alt": "Signature dish served at Ba Toa Beef Hotpot",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%E1%BA%A9u_b%C3%B2_t%E1%BA%A1i_qu%C3%A1n_B%C3%B2_c%C6%B0%E1%BB%9Di_(3).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Phương Huy (thảo luận)",
+        "license": "Public domain",
+        "credit": "Phương Huy (thảo luận)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20b%C3%B2%20Ba%20Toa%20Qu%C3%A1n%20G%E1%BB%97%201/29%20Hoang%20Dieu%2C%20Da%20Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:L%E1%BA%A9u_b%C3%B2_t%E1%BA%A1i_qu%C3%A1n_B%C3%B2_c%C6%B0%E1%BB%9Di_(3).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20b%C3%B2%20Ba%20Toa%20Qu%C3%A1n%20G%E1%BB%97%201/29%20Hoang%20Dieu%2C%20Da%20Lat"
+  },
+  {
+    "id": "REST_VN_68_KEM_BO_THANH_THAO",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "cityEn": "Lam Dong",
+    "name": "Thanh Thao Avocado Ice Cream",
+    "nameEn": "Thanh Thao Avocado Ice Cream",
+    "description": "Avocado smoothie topped with coconut ice cream.",
+    "address": "76 Nguyen Van Troi, Da Lat",
+    "latitude": 11.944,
+    "longitude": 108.4375,
+    "openingHours": "08:00 - 22:00",
+    "durationMin": 30,
+    "avgPricePerPersonVnd": 30000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Avocado smoothie topped with coconut ice cream.",
+    "addressEn": "76 Nguyen Van Troi, Da Lat",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Kem%20b%C6%A1%20Thanh%20Th%E1%BA%A3o%2076%20Nguyen%20Van%20Troi%2C%20Da%20Lat",
+    "priceDisplay": "About 30,000 VND per person",
+    "priceDisplayEn": "About 30,000 VND per person",
+    "openingHoursEn": "08:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_KEM_BO_THANH_THAO_01.jpg",
+        "alt": "Signature dish served at Thanh Thao Avocado Ice Cream",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinh_t%E1%BB%91_b%C6%A1.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Hoangkid (thảo luận)",
+        "license": "Public domain",
+        "credit": "Hoangkid (thảo luận)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Kem%20b%C6%A1%20Thanh%20Th%E1%BA%A3o%2076%20Nguyen%20Van%20Troi%2C%20Da%20Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sinh_t%E1%BB%91_b%C6%A1.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20b%C6%A1%20Thanh%20Th%E1%BA%A3o%2076%20Nguyen%20Van%20Troi%2C%20Da%20Lat"
+  },
+  {
+    "id": "REST_VN_68_BANH_TRANG_DI_DINH",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "cityEn": "Lam Dong",
+    "name": "Di Dinh Grilled Rice Paper",
+    "nameEn": "Di Dinh Grilled Rice Paper",
+    "description": "Grilled rice paper with egg and toppings, a Da Lat street snack.",
+    "address": "26 Hoang Hoa Tham, Da Lat",
+    "latitude": 11.93,
+    "longitude": 108.442,
+    "openingHours": "14:00 - 22:00",
+    "durationMin": 40,
+    "avgPricePerPersonVnd": 30000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Grilled rice paper with egg and toppings, a Da Lat street snack.",
+    "addressEn": "26 Hoang Hoa Tham, Da Lat",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20tr%C3%A1ng%20n%C6%B0%E1%BB%9Bng%20D%C3%AC%20%C4%90inh%2026%20Hoang%20Hoa%20Tham%2C%20Da%20Lat",
+    "priceDisplay": "About 30,000 VND per person",
+    "priceDisplayEn": "About 30,000 VND per person",
+    "openingHoursEn": "14:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_BANH_TRANG_DI_DINH_01.jpg",
+        "alt": "Signature dish served at Di Dinh Grilled Rice Paper",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_trang_nuong_dalat.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Blueconcorde",
+        "license": "CC0",
+        "credit": "Blueconcorde",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20tr%C3%A1ng%20n%C6%B0%E1%BB%9Bng%20D%C3%AC%20%C4%90inh%2026%20Hoang%20Hoa%20Tham%2C%20Da%20Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Banh_trang_nuong_dalat.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20tr%C3%A1ng%20n%C6%B0%E1%BB%9Bng%20D%C3%AC%20%C4%90inh%2026%20Hoang%20Hoa%20Tham%2C%20Da%20Lat"
+  },
+  {
+    "id": "REST_VN_68_MI_QUANG_1A_HAI_THUONG",
+    "destinationId": "VN_68",
+    "city": "Lam Dong",
+    "cityEn": "Lam Dong",
+    "name": "1A Hai Thuong Quang Noodles",
+    "nameEn": "1A Hai Thuong Quang Noodles",
+    "description": "Quang noodles with shrimp, pork and peanuts.",
+    "address": "1A Hai Thuong, Da Lat",
+    "latitude": 11.945,
+    "longitude": 108.431,
+    "openingHours": "06:30 - 20:00",
+    "durationMin": 40,
+    "avgPricePerPersonVnd": 45000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Quang noodles with shrimp, pork and peanuts.",
+    "addressEn": "1A Hai Thuong, Da Lat",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%201A%20Hai%20Thuong%2C%20Da%20Lat",
+    "priceDisplay": "About 45,000 VND per person",
+    "priceDisplayEn": "About 45,000 VND per person",
+    "openingHoursEn": "06:30 - 20:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.LamDong/REST_VN_68_MI_QUANG_1A_HAI_THUONG_01.jpg",
+        "alt": "Signature dish served at 1A Hai Thuong Quang Noodles",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Jpatokal",
+        "license": "CC BY-SA 4.0",
+        "credit": "Jpatokal",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%201A%20Hai%20Thuong%2C%20Da%20Lat",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%201A%20H%E1%BA%A3i%20Th%C6%B0%E1%BB%A3ng%201A%20Hai%20Thuong%2C%20Da%20Lat"
+  }
+]

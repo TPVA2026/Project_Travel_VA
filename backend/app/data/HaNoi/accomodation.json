@@ -186,9 +186,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 848500,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -206,7 +206,10 @@
       "priceVnd": 848500,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 848500
+    "travelokaListingPriceVnd": 848500,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_2104BCBA076D86",
@@ -219,9 +222,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "NO_DATA",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 650000,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -236,7 +239,10 @@
       "rating": 8.6,
       "ratingScale": 10,
       "reviewCount": 36
-    }
+    },
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_57C51D7F383C86",
@@ -249,9 +255,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 464637,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -269,7 +275,10 @@
       "priceVnd": 464637,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 464637
+    "travelokaListingPriceVnd": 464637,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_9FF07248262470",
@@ -282,9 +291,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 585372,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -302,7 +311,10 @@
       "priceVnd": 585372,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 585372
+    "travelokaListingPriceVnd": 585372,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_1783D8D432B012",
@@ -315,9 +327,9 @@
     "propertyType": "apartment",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 575326,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -335,7 +347,10 @@
       "priceVnd": 575326,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 575326
+    "travelokaListingPriceVnd": 575326,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_941FC65F12BD8D",
@@ -348,9 +363,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 780448,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -368,7 +383,10 @@
       "priceVnd": 780448,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 780448
+    "travelokaListingPriceVnd": 780448,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_EAAEE5F4ABBF0D",
@@ -381,9 +399,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 899286,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -401,7 +419,10 @@
       "priceVnd": 899286,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 899286
+    "travelokaListingPriceVnd": 899286,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_F5AADB3599DD59",
@@ -414,9 +435,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 491515,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -434,7 +455,10 @@
       "priceVnd": 491515,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 491515
+    "travelokaListingPriceVnd": 491515,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_3F7C8A9C4136E1",
@@ -447,9 +471,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 520706,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -467,7 +491,10 @@
       "priceVnd": 520706,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 520706
+    "travelokaListingPriceVnd": 520706,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_3BA474BDD16511",
@@ -480,9 +507,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 1608823,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -500,7 +527,10 @@
       "priceVnd": 1608823,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 1608823
+    "travelokaListingPriceVnd": 1608823,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_6D59DB14C00BA9",
@@ -513,9 +543,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 728310,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -533,7 +563,10 @@
       "priceVnd": 728310,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 728310
+    "travelokaListingPriceVnd": 728310,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_930D85BD91877D",
@@ -546,9 +579,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 1384662,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -566,7 +599,10 @@
       "priceVnd": 1384662,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 1384662
+    "travelokaListingPriceVnd": 1384662,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_46AAE3D77B47CF",
@@ -579,9 +615,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 710319,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -599,7 +635,10 @@
       "priceVnd": 710319,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 710319
+    "travelokaListingPriceVnd": 710319,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_60E4B23E7B3AE1",
@@ -612,9 +651,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 766055,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -632,7 +671,10 @@
       "priceVnd": 766055,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 766055
+    "travelokaListingPriceVnd": 766055,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_54216EB56F8080",
@@ -645,9 +687,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 491279,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -665,7 +707,10 @@
       "priceVnd": 491279,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 491279
+    "travelokaListingPriceVnd": 491279,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_C73A6A3C564CB6",
@@ -678,9 +723,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 1569347,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -698,7 +743,10 @@
       "priceVnd": 1569347,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 1569347
+    "travelokaListingPriceVnd": 1569347,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_C08460962EF7BC",
@@ -711,9 +759,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 2505087,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -731,7 +779,10 @@
       "priceVnd": 2505087,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 2505087
+    "travelokaListingPriceVnd": 2505087,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_97F9C3DCC05141",
@@ -744,9 +795,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 719883,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -764,7 +815,10 @@
       "priceVnd": 719883,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 719883
+    "travelokaListingPriceVnd": 719883,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_C2AE5A26D0610E",
@@ -777,9 +831,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 2098108,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -797,7 +851,10 @@
       "priceVnd": 2098108,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 2098108
+    "travelokaListingPriceVnd": 2098108,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HANOI_TRAVELOKA_5BE87A73554A39",
@@ -810,9 +867,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 2745783,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/hanoi-10009843",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -830,6 +887,9 @@
       "priceVnd": 2745783,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 2745783
+    "travelokaListingPriceVnd": 2745783,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

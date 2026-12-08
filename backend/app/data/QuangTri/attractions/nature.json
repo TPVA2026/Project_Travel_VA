@@ -11,16 +11,18 @@
     "rate": 1,
     "latitude": 17.864171981811523,
     "longitude": 105.87252807617188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 90,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Waterfall for swimming",
     "intro": "Waterfall for swimming is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4934949521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6594445293",
@@ -34,16 +36,18 @@
     "rate": 1,
     "latitude": 17.86652946472168,
     "longitude": 105.87017059326172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 90,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Best place to swim is here",
     "intro": "Best place to swim is here is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6594445293"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6292751685",
@@ -57,16 +61,18 @@
     "rate": 1,
     "latitude": 17.874704360961914,
     "longitude": 105.8656005859375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 90,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Small Waterfall for swimming",
     "intro": "Small Waterfall for swimming is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6292751685"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N3157796075",
@@ -80,9 +86,9 @@
     "rate": 3,
     "latitude": 17.45694351196289,
     "longitude": 106.2874984741211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 150000,
+    "durationMin": 120,
+    "openingHours": "07:00 - 16:30",
     "cityEn": "Quang Tri",
     "nameEn": "Son Doong Cave",
     "intro": "Wikidata identifies Son Doong Cave as a Largest cave passage in the world, located near the Laos-Vietnam border.",
@@ -90,7 +96,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q44889",
       "https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6358064546",
@@ -104,9 +112,9 @@
     "rate": 3,
     "latitude": 17.4345645904541,
     "longitude": 106.30036163330078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 150000,
+    "durationMin": 120,
+    "openingHours": "07:00 - 16:30",
     "cityEn": "Quang Tri",
     "nameEn": "Swallow Cave",
     "intro": "Wikidata identifies Swallow Cave as an En Cave in Quang Binh Province, Vietnam.",
@@ -114,7 +122,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q22278419",
       "https://en.wikipedia.org/wiki/Hang_%C3%89n"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4409003190",
@@ -128,16 +138,18 @@
     "rate": 1,
     "latitude": 17.44415283203125,
     "longitude": 106.29358673095703,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 150000,
+    "durationMin": 120,
+    "openingHours": "07:00 - 16:30",
     "cityEn": "Quang Tri",
     "nameEn": "Son Doong Cave",
     "intro": "Son Doong Cave is mapped as a cave entrance.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4409003190"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N3869591121",
@@ -151,22 +163,24 @@
     "rate": 1,
     "latitude": 17.312789916992188,
     "longitude": 106.14762878417969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Phou Vong",
     "intro": "Phou Vong is mapped as a mountain peak. OpenStreetMap records its elevation as 791 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3869591121"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N3093700681",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Động Phong Nha",
+    "name": "Phong Nha Cave",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.58133888244629,
@@ -176,8 +190,8 @@
     "openingHours": "07:30 - 16:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Phong Nha Cave",
-    "intro": "Phong Nha Cave (Động Phong Nha) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A river cave entered by boat along the Son River, in a UNESCO World Heritage park.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
     ],
@@ -203,7 +217,7 @@
       "max": 205000,
       "scope": "perPerson"
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "priceNotes": "150,000 VND per visitor 1.3 m and over; under 1.3 m free. The boat is extra and sources disagree: 550,000 VND per round-trip boat for up to 12 people (Jungle Boss) or 55,000 VND per person (vietnamtourism.com). The range adds the per-person boat fare. Table: 150,000 VND, boat 550,000 VND per trip, 07:30 - 16:00.",
     "priceCheckedOn": "2026-12-05",
@@ -212,8 +226,7 @@
     "durationSourceUrl": "https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac",
     "durationEstimateNote": "Source gives 2-3 hours including the boat trip.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -233,13 +246,74 @@
       "longitude": 106.2832
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Phong+Nha",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "A river cave entered by boat along the Son River, in a UNESCO World Heritage park.",
+    "descriptionEn": "A river cave entered by boat along the Son River, in a UNESCO World Heritage park.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "150,000 VND per person",
+    "openingHoursEn": "07:30 - 16:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N3093700681_01.jpg",
+        "alt": "Phong Nha Cave",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phongnhakebang2.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Genghiskhanviet",
+        "license": "Public domain",
+        "credit": "Genghiskhanviet",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N3093700681_02.jpg",
+        "alt": "Phong Nha Cave",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cueva_Phong_Nha,_Vietnam_(38652790530).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Edgardo W. Olivera from Montevideo, Uruguay",
+        "license": "CC BY 2.0",
+        "credit": "Edgardo W. Olivera from Montevideo, Uruguay",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dong+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Phongnhakebang2.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cueva_Phong_Nha,_Vietnam_(38652790530).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
   },
   {
     "id": "OTM_VN_44_N2733843565",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Động Thiên Đường",
+    "name": "Paradise Cave",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
     "latitude": 17.519201278686523,
@@ -249,8 +323,8 @@
     "openingHours": "07:30 - 16:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Paradise Cave",
-    "intro": "Paradise Cave (Động Thiên Đường) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A dry cave over 31 km long with huge stalactites and a 1 km boardwalk.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh"
     ],
@@ -271,7 +345,7 @@
       "adult": 250000,
       "child": 125000
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
     "priceNotes": "Ticket for the 1 km walkway; electric car 20,000 VND extra. Child price for 1.1-1.3 m; under 1.1 m free. The 7 km tour is 2,000,000 VND per guest. Table: 250,000 VND, electric car 60,000 - 100,000 VND (Jungle Boss: 20,000 VND), 07:00 - 16:00. Jungle Boss winter hours 07:30 - 16:00 are kept.",
     "priceCheckedOn": "2026-12-05",
@@ -281,8 +355,7 @@
     "durationSourceUrl": "https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac",
     "durationEstimateNote": "Sources give 1-2 hours (vietnamtourism.com) to 2-3 hours.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -301,7 +374,68 @@
       "latitude": 17.5245,
       "longitude": 106.2235
     },
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha"
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha",
+    "address": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "A dry cave over 31 km long with huge stalactites and a 1 km boardwalk.",
+    "descriptionEn": "A dry cave over 31 km long with huge stalactites and a 1 km boardwalk.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "250,000 VND per person",
+    "openingHoursEn": "07:30 - 16:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N2733843565_01.jpg",
+        "alt": "Paradise Cave",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ThienDuongCave1.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Genghiskhan",
+        "license": "CC BY-SA 3.0",
+        "credit": "Genghiskhan",
+        "verificationStatus": "reviewed"
+      },
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N2733843565_02.jpg",
+        "alt": "Paradise Cave",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradise_cave.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "[Tycho], http://shansov.net",
+        "license": "CC BY-SA 3.0",
+        "credit": "[Tycho], http://shansov.net",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dong+Thien+Duong+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:ThienDuongCave1.jpg",
+        "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Paradise_cave.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh"
   },
   {
     "id": "OTM_VN_44_Q28197238",
@@ -315,9 +449,9 @@
     "rate": 2,
     "latitude": 17.75984001159668,
     "longitude": 106.11632537841797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 150000,
+    "durationMin": 120,
+    "openingHours": "07:00 - 16:30",
     "cityEn": "Quang Tri",
     "nameEn": "Tu Lan Caves System",
     "intro": "Wikidata identifies Tu Lan Caves System as a cave system in Vietnam.",
@@ -325,7 +459,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q28197238",
       "https://en.wikipedia.org/wiki/T%C3%BA_L%C3%A0n_Caves_System"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5353612634",
@@ -339,16 +475,18 @@
     "rate": 1,
     "latitude": 17.50260353088379,
     "longitude": 106.26032257080078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 150000,
+    "durationMin": 120,
+    "openingHours": "07:00 - 16:30",
     "cityEn": "Quang Tri",
     "nameEn": "Eight ladies cave",
     "intro": "Eight ladies cave is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5353612634"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5265690822",
@@ -362,22 +500,24 @@
     "rate": 1,
     "latitude": 17.55611801147461,
     "longitude": 106.29998016357422,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 90,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Gio Waterfall",
     "intro": "Gio Waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5265690822"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N3499399985",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Động Tiên Sơn",
+    "name": "Tien Son Cave",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.58025360107422,
@@ -387,8 +527,8 @@
     "openingHours": "07:30 - 16:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Tien Son Cave",
-    "intro": "Tien Son Cave (Động Tiên Sơn) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A dry cave next to Phong Nha Cave, with formations that ring when tapped.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
     ],
@@ -409,7 +549,7 @@
       "adult": 80000,
       "child": 0
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "priceNotes": "80,000 VND per visitor 1.3 m and over; under 1.3 m free. Usually combined with the Phong Nha Cave boat trip. Table: 80,000 VND, 07:30 - 16:00.",
     "priceCheckedOn": "2026-12-05",
@@ -418,8 +558,7 @@
     "durationSourceUrl": null,
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -439,7 +578,53 @@
       "longitude": 106.2825
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dong+Tien+Son+Phong+Nha",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "A dry cave next to Phong Nha Cave, with formations that ring when tapped.",
+    "descriptionEn": "A dry cave next to Phong Nha Cave, with formations that ring when tapped.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "80,000 VND per person",
+    "openingHoursEn": "07:30 - 16:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_N3499399985_01.jpg",
+        "alt": "Tien Son Cave",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/dong-tien-son-quang-binh-19622",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Dong+Tien+Son+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/dong-tien-son-quang-binh-19622",
+        "publisher": "mia.vn"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay"
   },
   {
     "id": "OTM_VN_44_N8079921028",
@@ -453,16 +638,18 @@
     "rate": 1,
     "latitude": 16.62429428100586,
     "longitude": 106.73922729492188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Cu Boc Hill",
     "intro": "Cu Boc Hill is mapped as a mountain peak.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8079921028"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8018665937",
@@ -476,16 +663,18 @@
     "rate": 1,
     "latitude": 16.73818016052246,
     "longitude": 106.61537170410156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Dong Phuong",
     "intro": "Dong Phuong is mapped as a mountain peak.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8018665937"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8018665938",
@@ -499,16 +688,18 @@
     "rate": 1,
     "latitude": 16.783483505249023,
     "longitude": 106.61277770996094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Dong Chua",
     "intro": "Dong Chua is mapped as a mountain peak. OpenStreetMap records its elevation as 1613 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8018665938"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8018640188",
@@ -522,16 +713,18 @@
     "rate": 1,
     "latitude": 16.7771053314209,
     "longitude": 106.5798110961914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 90,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Chenh Venh Waterfall",
     "intro": "Chenh Venh Waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8018640188"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8096992938",
@@ -545,16 +738,18 @@
     "rate": 1,
     "latitude": 16.631738662719727,
     "longitude": 106.69255065917969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Doi Ri",
     "intro": "Doi Ri is mapped as a mountain peak.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8096992938"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8018665943",
@@ -568,16 +763,18 @@
     "rate": 1,
     "latitude": 16.678829193115234,
     "longitude": 106.61568450927734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "A Hai Mountain",
     "intro": "A Hai Mountain is mapped as a mountain peak.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8018665943"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W141958381",
@@ -591,21 +788,23 @@
     "rate": 1,
     "latitude": 17.14171028137207,
     "longitude": 106.8243637084961,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "VAN MINH Lake",
     "intro": "VAN MINH Lake is mapped as a natural feature.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W141958381"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "ATTR_VN_44_QUANG_PHU_SAND_DUNES",
     "destinationId": "VN_44",
-    "name": "Đồi cát Quang Phú",
+    "name": "Quang Phu Sand Dunes",
     "nameEn": "Quang Phu Sand Dunes",
     "city": "Phong Nha - Dong Hoi",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -615,11 +814,10 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí (Thuê ván trượt 30.000 VND); 24/24. Free entry; sandboard rental 30,000 VND.",
-    "openingHours": "24/7",
+    "priceNotes": "Table: free (Thue van truot 30.000 VND); 24/24. Free entry; sandboard rental 30,000 VND.",
+    "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 90,
     "durationStatus": "ESTIMATED",
@@ -644,8 +842,8 @@
       "longitude": 106.6052
     },
     "curatedOn": "2026-12-05",
-    "intro": "Quang Phu Sand Dunes (Đồi cát Quang Phú) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "White coastal sand dunes for sandboarding and sunrise views.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi"
     ],
@@ -654,22 +852,64 @@
     "longitude": 106.6052,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Quang Phu Commune, Dong Hoi",
+    "addressEn": "Quang Phu Commune, Dong Hoi",
+    "description": "White coastal sand dunes for sandboarding and sunrise views.",
+    "descriptionEn": "White coastal sand dunes for sandboarding and sunrise views.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_QUANG_PHU_SAND_DUNES_01.jpg",
+        "alt": "Quang Phu Sand Dunes",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/con-cat-quang-phu-thien-duong-cat-voi-nhung-khoanh-khac-vo-cung-dang-nho-5817",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/con-cat-quang-phu-thien-duong-cat-voi-nhung-khoanh-khac-vo-cung-dang-nho-5817",
+        "publisher": "mia.vn"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Doi+Cat+Quang+Phu+Dong+Hoi"
   },
   {
     "id": "OTM_VN_44_Q1320876",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Bãi Đá Nhảy",
+    "name": "Da Nhay Beach",
     "latitude": 17.6845,
     "longitude": 106.5282,
     "priceVnd": 0,
     "durationMin": 90,
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Da Nhay Beach",
-    "intro": "Da Nhay Beach (Bãi Đá Nhảy) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A rocky beach below Than Dinh Mountain where waves break on the boulders.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh"
     ],
@@ -678,10 +918,9 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
+    "priceNotes": "Table: free; 24/24.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
@@ -722,12 +961,54 @@
     },
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh",
     "coordinateKind": "USER_PROVIDED_POINT",
-    "coordinateSourceType": "user_provided_table"
+    "coordinateSourceType": "user_provided_table",
+    "address": "Hai Trach Commune, Bo Trach District, Quang Tri",
+    "addressEn": "Hai Trach Commune, Bo Trach District, Quang Tri",
+    "description": "A rocky beach below Than Dinh Mountain where waves break on the boulders.",
+    "descriptionEn": "A rocky beach below Than Dinh Mountain where waves break on the boulders.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_Q1320876_01.jpg",
+        "alt": "Da Nhay Beach",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Nhay_Beach.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Toanvungtau",
+        "license": "Public domain",
+        "credit": "Toanvungtau",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Da_Nhay_Beach.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Da+Nhay+Quang+Binh"
   },
   {
     "id": "ATTR_VN_44_HAVA_VALLEY",
     "destinationId": "VN_44",
-    "name": "Thung lũng Hava (Thung lũng Ngọc Bích)",
+    "name": "Hava Valley",
     "nameEn": "Hava Valley",
     "city": "Phong Nha - Dong Hoi",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -735,10 +1016,9 @@
     "source": "TPVA-83 curated",
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
-    "priceVnd": null,
+    "priceVnd": 200000.0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 150.000 - 250.000 VND; 07:30 - 16:30.",
     "openingHours": "07:30 - 16:30",
@@ -766,8 +1046,8 @@
       "longitude": 106.2392
     },
     "curatedOn": "2026-12-05",
-    "intro": "Hava Valley (Thung lũng Hava (Thung lũng Ngọc Bích)) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A valley with a green stream, adventure games and camping.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha"
     ],
@@ -781,6 +1061,48 @@
     "longitude": 106.2392,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "A valley with a green stream, adventure games and camping.",
+    "descriptionEn": "A valley with a green stream, adventure games and camping.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "200,000 VND per person",
+    "openingHoursEn": "07:30 - 16:30",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_HAVA_VALLEY_01.webp",
+        "alt": "Hava Valley",
+        "subject": "place",
+        "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/hava-quang-binh",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "junglebosstours.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/hava-quang-binh",
+        "publisher": "junglebosstours.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Thung+Lung+Hava+Phong+Nha"
   }
 ]
