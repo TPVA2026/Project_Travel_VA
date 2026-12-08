@@ -86,6 +86,36 @@ văn bản, đoán mức vé trẻ em hoặc tự nhân số đêm cho một gi�
 Transport/accommodation lấy từ `supplemental_costs` đã xác nhận cho cả chuyến.
 Chi tiết hợp đồng ở `backend/app/algorithms/README.md`.
 
+### Giá ước tính — cách A
+
+Mục tiêu nhóm ghi chi phí là "ước tính dựa trên dataset", nên khi một khoản
+không có giá đã xác minh, `evaluate_candidate_costs` dùng giá ước tính
+(`backend/app/algorithms/cost_estimates.py`) và vẫn tính vào tổng:
+
+- Vé/bữa ăn: giá `priceStatus: ESTIMATED` có nguồn (`sourceUrl`, `source`,
+  `priceSourceType` hoặc `priceBasis`); thiếu số nhưng có `priceRangeVnd` thì lấy
+  điểm giữa. Địa điểm OpenTripMap không có giá theo `kinds`: chùa, công viên,
+  điểm ngắm cảnh, di tích -> 0; bảo tàng -> 40.000 VND/người; công viên giải
+  trí, sở thú, spa -> vẫn chưa biết.
+- Khách sạn (`hotelId` của plan): giá/phòng/đêm × số phòng
+  (`ceil(số người / capacityAdults)`, mặc định 2 người/phòng) × `durationDays - 1` đêm.
+- Di chuyển: vé một chiều rẻ nhất từ nơi xuất phát tới điểm đến trong
+  `transport.json` (theo phương tiện người dùng chọn nếu có) × số người × 2 chiều.
+  Xuất phát ngay tại điểm đến -> 0.
+- Ăn uống khi plan không xếp bữa nào: 2 bữa/ngày × số ngày × số người × giá
+  trung vị của nhà hàng trong dataset (ít hơn 3 nhà hàng -> 80.000 VND/bữa).
+- Giá không có nguồn không bao giờ được dùng; khoản thiếu vẫn không tính là 0.
+
+Kết quả có `estimated: true` và `estimatedItems` (từng khoản, số tiền, cơ sở ước
+tính). Check `BUDGET` có `estimated: true` và `notes` có `ESTIMATED_COSTS`, nên
+plan có thể `FEASIBLE` (ước tính) hoặc `INFEASIBLE` khi ước tính vượt ngân sách.
+`costEvidence[].knownGroupAmountVnd` vẫn chỉ là giá đã xác minh. UI ghi
+"Estimated total / Includes estimated prices" thay cho "Verified total".
+
+Giá còn trống trong dataset được điền bằng `backend/scripts/fill_estimated_prices.py`:
+mỗi bản ghi có `priceStatus: ESTIMATED`, `priceSourceType: assistant_estimate`,
+`priceBasis` và `priceCheckedOn`. Khách sạn có giá niêm yết Traveloka thì dùng giá đó.
+
 ### Khoảng chi phí — M4-7
 
 Một con số tổng gộp hai trường hợp khác nhau: `0` là **miễn phí**, `null` là
@@ -105,8 +135,9 @@ tách hai trường hợp này:
 - `min` cộng mọi cận dưới đã biết (khoản chưa biết tính tối thiểu 0). `max` là
   `null` ngay khi có một khoản không có cận trên: UI ghi "From X VND", không tự
   đặt trần.
-- Kết luận ngân sách (`status`, `total_cost`, `missing_costs`) không đổi và vẫn
-  chỉ dùng giá đã xác minh; khoảng chi phí chỉ để hiển thị và so sánh.
+- Kết luận ngân sách (`status`, `total_cost`, `missing_costs`) dùng giá đã xác
+  minh, rồi đến giá ước tính có nguồn (xem "Giá ước tính"); khoảng chi phí chỉ để
+  hiển thị và so sánh.
 - UI: khoảng là con số chính trên thẻ kế hoạch; tổng đã xác minh hoặc tổng đã
   biết là dòng phụ.
 

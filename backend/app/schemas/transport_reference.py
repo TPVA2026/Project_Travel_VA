@@ -28,3 +28,7 @@ class TransportReference(BaseModel):
     sourceUrl: StrictStr | None
     sourceStatus: Literal["PENDING", "PROVIDED"]
     excludedCosts: list[Literal["terminalTransfers"]]
+    # Labelled estimates without a source URL say how the fare was estimated.
+    priceSourceType: Literal["assistant_estimate"] | None = None
+    priceBasis: Text | None = None
+    priceCheckedOn: Text | None = None

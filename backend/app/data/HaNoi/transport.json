@@ -1,1 +1,77 @@
-[]
+[
+  {
+    "id": "EST_HANOI_TRANSPORT_01",
+    "destinationId": "VN_01",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Ha Noi",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Ha Noi",
+    "kindOfTransport": "flight",
+    "price": 1500000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_HANOI_TRANSPORT_02",
+    "destinationId": "VN_01",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Ha Noi",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Ha Noi",
+    "kindOfTransport": "train",
+    "price": 1300000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_HANOI_TRANSPORT_03",
+    "destinationId": "VN_01",
+    "fromDestinationId": "VN_48",
+    "from": "Da Nang",
+    "to": "Ha Noi",
+    "fromEn": "Da Nang",
+    "toEn": "Ha Noi",
+    "kindOfTransport": "flight",
+    "price": 1200000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  }
+]

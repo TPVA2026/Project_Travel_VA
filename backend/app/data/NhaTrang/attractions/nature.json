@@ -376,9 +376,14 @@
     "longitude": null,
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 650000,
     "nameEn": "Hòn Tằm Island",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical island day package including the boat.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_HANG_HEO",
@@ -398,9 +403,14 @@
     "coordinateStatus": "UNVERIFIED",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 0,
     "nameEn": "Hang Heo Coastal Viewpoint",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Open coastal viewpoint; no entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_ROBINSON",
@@ -420,9 +430,14 @@
     "coordinateStatus": "UNVERIFIED",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 300000,
     "nameEn": "Robinson Island",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical island entry with boat transfer.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_DAO_YEN",
@@ -441,9 +456,14 @@
     "coordinateSourceUrl": "https://maps.app.goo.gl/1CMv8wWygGrpnvwf9",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 300000,
     "nameEn": "Yến Island",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical boat sightseeing ticket around the island.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_DIEP_SON",
@@ -462,9 +482,14 @@
     "coordinateSourceUrl": "https://maps.app.goo.gl/UYKcZDhmQVyAvhbb7",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 450000,
     "nameEn": "Điệp Sơn Island",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical day tour price including the boat.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_VINH_SAN_HO",
@@ -484,9 +509,14 @@
     "coordinateStatus": "UNVERIFIED",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 300000,
     "nameEn": "Coral Bay",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical adult entry ticket including the boat.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_NHA_PHU",
@@ -505,9 +535,14 @@
     "coordinateSourceUrl": "https://maps.app.goo.gl/7xvNBtK11yryMsB96",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 450000,
     "nameEn": "Nha Phu Bay",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical shared island-hopping tour price.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_HON_MUN",
@@ -526,9 +561,14 @@
     "coordinateSourceUrl": "https://maps.app.goo.gl/oravsyinw2K7Sm7w7",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 450000,
     "nameEn": "Hòn Mun Island",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical snorkelling tour price including the marine park fee.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_HON_MOT",
@@ -547,8 +587,13 @@
     "coordinateSourceUrl": "https://maps.app.goo.gl/fTmjhS2hzhhkD2vr8",
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 400000,
     "nameEn": "Hòn Một Island",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical shared island-hopping tour price.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

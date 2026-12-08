@@ -814,12 +814,15 @@ export function candidateStatusLabel(status) {
 export function getCandidateCost(candidate) {
   const cost = candidate?.evaluation?.components?.cost
   if (!cost || typeof cost !== "object") {
-    return { knownTotal: null, missing: [], complete: false, budget: null, remaining: null }
+    return { knownTotal: null, missing: [], complete: false, estimated: false, estimatedItems: [], budget: null, remaining: null }
   }
   return {
     knownTotal: cost.known_total ?? null,
     missing: Array.isArray(cost.missing_costs) ? cost.missing_costs : [],
     complete: cost.total_cost != null,
+    // True when the total includes estimated dataset prices (not booking quotes).
+    estimated: cost.estimated === true,
+    estimatedItems: Array.isArray(cost.estimatedItems) ? cost.estimatedItems : [],
     budget: cost.budget ?? null,
     remaining: cost.remaining_budget ?? null,
     range: cost.costRange && typeof cost.costRange === 'object' ? cost.costRange : null,

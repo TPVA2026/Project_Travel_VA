@@ -7,7 +7,7 @@
     "address": "9/17, alley 104 Kim Long, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20b%C3%A1nh%20O%20L%C3%A9%209%2F17%20ki%E1%BB%87t%20104%20Kim%20Long%20Hu%E1%BA%BF",
     "openingHours": "11:00 - 20:00",
-    "priceScope": "perServing",
+    "priceScope": "perPerson",
     "priceScopeNotes": "Traveloka gives a reference price of about VND 35,000 per rice cake set.",
     "distanceFromCenter": {
       "distanceKm": 3.5,
@@ -322,7 +322,12 @@
     "descriptionEn": "Small plates of rice cakes come with individual dipping bowls. The covered tiled courtyard has low tables and greenery.",
     "addressEn": "9/17, alley 104 Kim Long, Hue",
     "openingHoursEn": "11:00 - 20:00",
-    "priceDisplayEn": "35,000 VND"
+    "priceDisplayEn": "35,000 VND",
+    "avgPricePerPersonVnd": 40000,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: One rice-cake set per person (published about 35,000 VND).",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "REST_H_02",
@@ -1418,7 +1423,7 @@
     "address": "20 Bach Dang, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bún+bò+mệ+Kéo+Hue",
     "openingHours": "06:00 - 10:00",
-    "priceScope": "perServing",
+    "priceScope": "perPerson",
     "distanceFromCenter": {
       "distanceKm": 1.5,
       "durationMin": 5,
@@ -1766,7 +1771,12 @@
     "descriptionEn": "The noodle bowls in the photos have orange-red broth, meat and herbs, with vegetables and small bowls of seasoning or dipping sauce on the side.",
     "addressEn": "20 Bach Dang, Hue",
     "openingHoursEn": "06:00 - 10:00",
-    "priceDisplayEn": "20,000 - 30,000 VND"
+    "priceDisplayEn": "20,000 - 30,000 VND",
+    "avgPricePerPersonVnd": 50000,
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: One bowl of beef noodle soup per person.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "REST_H_06",

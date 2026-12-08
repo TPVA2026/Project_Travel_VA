@@ -420,3 +420,21 @@ test('buildCalmCheckNotes emits calm human notes without raw uppercase status co
     assert.doesNotMatch(`${note.title} ${note.detail}`, /\b(FEASIBLE|INFEASIBLE|UNVERIFIED|FAIL|PASS)\b/)
   }
 })
+
+test('buildCalmCheckNotes says when a complete total uses estimated prices', () => {
+  const estimated = {
+    evaluation: {
+      components: {
+        schedule: { status: 'FEASIBLE' },
+        cost: { known_total: 3000000, missing_costs: [], total_cost: 3000000, estimated: true },
+      },
+    },
+  }
+  const verified = structuredClone(estimated)
+  verified.evaluation.components.cost.estimated = false
+  const titles = (candidate) => buildCalmCheckNotes({ dayStats: [] }, candidate).map((note) => note.title)
+  assert.ok(titles(estimated).includes('Estimated prices'))
+  assert.ok(!titles(verified).includes('Estimated prices'))
+  const details = buildCalmCheckNotes({ dayStats: [] }, estimated).map((note) => note.detail).join(' ')
+  assert.ok(!details.includes('left out of known costs'))
+})

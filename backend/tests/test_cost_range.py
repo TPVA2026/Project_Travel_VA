@@ -69,7 +69,9 @@ def test_free_place_is_free_but_missing_price_is_unknown(m4_case):
     assert items["a1"] == {"name": "a1", "category": "activities", "min": 0, "max": 0, "priceStatus": "FREE"}
     assert items["a2"]["priceStatus"] == "UNKNOWN" and items["a2"]["min"] is None
     assert result["costRange"]["free"] == ["a1"]
-    assert result["costRange"]["unknown"] == ["transport", "accommodation", "a2"]
+    # Departure is the destination itself, so transport is an estimated 0.
+    assert items["transport"]["priceStatus"] == "ESTIMATED" and items["transport"]["max"] == 0
+    assert result["costRange"]["unknown"] == ["accommodation", "a2"]
     assert result["costRange"]["max"] is None
 
 

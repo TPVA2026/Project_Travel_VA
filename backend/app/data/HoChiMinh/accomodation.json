@@ -187,9 +187,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 380427,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -207,7 +207,10 @@
       "priceVnd": 380427,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 380427
+    "travelokaListingPriceVnd": 380427,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_6CA647DB526CB9",
@@ -220,9 +223,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 296243,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -240,7 +243,10 @@
       "priceVnd": 296243,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 296243
+    "travelokaListingPriceVnd": 296243,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_984AB39177DC55",
@@ -253,9 +259,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "NO_DATA",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 550000,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -270,7 +276,10 @@
       "rating": 8.0,
       "ratingScale": 10,
       "reviewCount": 546
-    }
+    },
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_840C162A26AA34",
@@ -283,9 +292,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 464610,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -303,7 +312,10 @@
       "priceVnd": 464610,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 464610
+    "travelokaListingPriceVnd": 464610,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_E89FB5A27F32E2",
@@ -316,9 +328,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "NO_DATA",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 550000,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -333,7 +345,10 @@
       "rating": 8.6,
       "ratingScale": 10,
       "reviewCount": 119
-    }
+    },
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_27FE294DFF4184",
@@ -346,9 +361,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 369810,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -366,7 +381,10 @@
       "priceVnd": 369810,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 369810
+    "travelokaListingPriceVnd": 369810,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_0FDC40C323818D",
@@ -379,9 +397,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 388371,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -399,7 +417,10 @@
       "priceVnd": 388371,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 388371
+    "travelokaListingPriceVnd": 388371,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_12A96359149B79",
@@ -412,9 +433,9 @@
     "propertyType": "apartment",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 604732,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -432,7 +453,10 @@
       "priceVnd": 604732,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 604732
+    "travelokaListingPriceVnd": 604732,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_A8EAD7ED995214",
@@ -445,9 +469,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 843638,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -465,7 +489,10 @@
       "priceVnd": 843638,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 843638
+    "travelokaListingPriceVnd": 843638,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_2D620AE5C4B6D5",
@@ -478,9 +505,9 @@
     "propertyType": "apartment",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 381347,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -498,7 +525,10 @@
       "priceVnd": 381347,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 381347
+    "travelokaListingPriceVnd": 381347,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_A0A39107283789",
@@ -511,9 +541,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 198171,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -531,7 +561,10 @@
       "priceVnd": 198171,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 198171
+    "travelokaListingPriceVnd": 198171,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_0DF0FF812AB9A0",
@@ -544,9 +577,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 342424,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -564,7 +597,10 @@
       "priceVnd": 342424,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 342424
+    "travelokaListingPriceVnd": 342424,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_76FFD63FDADF50",
@@ -577,9 +613,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 397402,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -597,7 +633,10 @@
       "priceVnd": 397402,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 397402
+    "travelokaListingPriceVnd": 397402,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_3B9480C02868BA",
@@ -610,9 +649,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 442216,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -630,7 +669,10 @@
       "priceVnd": 442216,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 442216
+    "travelokaListingPriceVnd": 442216,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_123825B5436B18",
@@ -643,9 +685,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 503655,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -663,7 +705,10 @@
       "priceVnd": 503655,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 503655
+    "travelokaListingPriceVnd": 503655,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_9D2F3C6C5901F4",
@@ -676,9 +721,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 459893,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -696,7 +741,10 @@
       "priceVnd": 459893,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 459893
+    "travelokaListingPriceVnd": 459893,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_04EB69CB42221F",
@@ -709,9 +757,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 567456,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -729,7 +777,10 @@
       "priceVnd": 567456,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 567456
+    "travelokaListingPriceVnd": 567456,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_D718D54F43B3C8",
@@ -742,9 +793,9 @@
     "propertyType": "apartment",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 434933,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -762,7 +813,10 @@
       "priceVnd": 434933,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 434933
+    "travelokaListingPriceVnd": 434933,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_4B33CBDD6704DA",
@@ -775,9 +829,9 @@
     "propertyType": "apartment",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 376480,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -795,7 +849,10 @@
       "priceVnd": 376480,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 376480
+    "travelokaListingPriceVnd": 376480,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_HOCHIMINH_TRAVELOKA_77765BF1404366",
@@ -808,9 +865,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "NO_DATA",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 700000,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ho-chi-minh-10009794",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -825,6 +882,9 @@
       "rating": 6.8,
       "ratingScale": 10,
       "reviewCount": 306
-    }
+    },
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

@@ -159,9 +159,13 @@
     "coordinateKind": "AREA_POINT",
     "openingHours": null,
     "durationMin": 60,
-    "priceVnd": null,
+    "priceVnd": 0,
     "nameEn": "Bãi Cháy Beach",
-    "cityEn": "Quang Ninh"
+    "cityEn": "Quang Ninh",
+    "priceScope": "perPerson",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Public beach; no entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_QN_HON_GAI_BEACH",
@@ -183,9 +187,13 @@
     "coordinateKind": "AREA_POINT",
     "openingHours": null,
     "durationMin": 60,
-    "priceVnd": null,
+    "priceVnd": 0,
     "nameEn": "Hòn Gai Beach",
-    "cityEn": "Quang Ninh"
+    "cityEn": "Quang Ninh",
+    "priceScope": "perPerson",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Public beach; no entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_QN_HA_LONG_FLOWER_PARK",
@@ -208,8 +216,12 @@
     "coordinateSource": "User-provided Plus Code",
     "openingHours": null,
     "durationMin": 45,
-    "priceVnd": null,
+    "priceVnd": 0,
     "nameEn": "Hạ Long Flower Park",
-    "cityEn": "Quang Ninh"
+    "cityEn": "Quang Ninh",
+    "priceScope": "perPerson",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Public park; no entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

@@ -38,5 +38,105 @@
     "excludedCosts": [
       "terminalTransfers"
     ]
+  },
+  {
+    "id": "EST_QUANGTRI_TRANSPORT_01",
+    "destinationId": "VN_44",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Dong Ha",
+    "fromEn": "Hanoi",
+    "toEn": "Dong Ha",
+    "kindOfTransport": "train",
+    "price": 650000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_QUANGTRI_TRANSPORT_02",
+    "destinationId": "VN_44",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Dong Ha",
+    "fromEn": "Hanoi",
+    "toEn": "Dong Ha",
+    "kindOfTransport": "bus",
+    "price": 400000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_QUANGTRI_TRANSPORT_03",
+    "destinationId": "VN_44",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Dong Ha",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Dong Ha",
+    "kindOfTransport": "train",
+    "price": 1000000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_QUANGTRI_TRANSPORT_04",
+    "destinationId": "VN_44",
+    "fromDestinationId": "VN_48",
+    "from": "Da Nang",
+    "to": "Dong Ha",
+    "fromEn": "Da Nang",
+    "toEn": "Dong Ha",
+    "kindOfTransport": "bus",
+    "price": 150000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

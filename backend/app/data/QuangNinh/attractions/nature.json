@@ -466,9 +466,14 @@
     "coordinateKind": "AREA_POINT",
     "openingHours": null,
     "durationMin": 240,
-    "priceVnd": null,
+    "priceVnd": 500000,
     "nameEn": "Hạ Long Bay",
-    "cityEn": "Quang Ninh"
+    "cityEn": "Quang Ninh",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Bay entrance fee plus a shared sightseeing-boat seat.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_QN_SUNG_SOT",
@@ -486,9 +491,14 @@
     "coordinateKind": "AREA_POINT",
     "openingHours": null,
     "durationMin": 60,
-    "priceVnd": null,
+    "priceVnd": 290000,
     "nameEn": "Sửng Sốt Cave",
-    "cityEn": "Quang Ninh"
+    "cityEn": "Quang Ninh",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Bay route entrance fee that covers the cave; overlaps with a Ha Long Bay ticket.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_QN_TI_TOP",
@@ -506,8 +516,13 @@
     "coordinateKind": "AREA_POINT",
     "openingHours": null,
     "durationMin": 75,
-    "priceVnd": null,
+    "priceVnd": 290000,
     "nameEn": "Ti Tốp Island",
-    "cityEn": "Quang Ninh"
+    "cityEn": "Quang Ninh",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Bay route entrance fee that covers the island; overlaps with a Ha Long Bay ticket.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

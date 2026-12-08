@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "id": "EST_QUANGNINH_TRANSPORT_01",
+    "destinationId": "VN_22",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Ha Long",
+    "fromEn": "Hanoi",
+    "toEn": "Ha Long",
+    "kindOfTransport": "bus",
+    "price": 200000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_QUANGNINH_TRANSPORT_02",
+    "destinationId": "VN_22",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Van Don",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Van Don",
+    "kindOfTransport": "flight",
+    "price": 1700000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  }
+]

@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "id": "EST_NHATRANG_TRANSPORT_01",
+    "destinationId": "NT",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Nha Trang",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Nha Trang",
+    "kindOfTransport": "bus",
+    "price": 300000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_NHATRANG_TRANSPORT_02",
+    "destinationId": "NT",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Nha Trang",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Nha Trang",
+    "kindOfTransport": "train",
+    "price": 600000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_NHATRANG_TRANSPORT_03",
+    "destinationId": "NT",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Nha Trang",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Nha Trang",
+    "kindOfTransport": "flight",
+    "price": 1300000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_NHATRANG_TRANSPORT_04",
+    "destinationId": "NT",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Nha Trang",
+    "fromEn": "Hanoi",
+    "toEn": "Nha Trang",
+    "kindOfTransport": "flight",
+    "price": 1600000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
+  }
+]

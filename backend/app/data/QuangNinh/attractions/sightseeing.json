@@ -846,8 +846,12 @@
     "coordinateSource": "User-provided Plus Code",
     "openingHours": null,
     "durationMin": 60,
-    "priceVnd": null,
+    "priceVnd": 0,
     "nameEn": "Hạ Long Night Market",
-    "cityEn": "Quang Ninh"
+    "cityEn": "Quang Ninh",
+    "priceScope": "perPerson",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Public market; no entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]
