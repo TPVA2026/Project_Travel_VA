@@ -30,8 +30,15 @@ awesome-design-md/
 /.playwright/
 /frontend/.taste-skill/
 /.taste-skill/
+
+# Agent/UI skills (local tooling only — never commit)
+/.opencode/skills/
+/.agents/skills/
+/.claude/skills/
+/.qwen/skills/
 /UI_SKILL_TONG_HOP.md
 /VERCEL_DESIGN_SKILL_TONG_HOP.md
 /download_images.py
 /9de63/
 graphify-out/
+.opencode/

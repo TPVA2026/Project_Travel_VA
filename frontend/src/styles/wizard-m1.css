@@ -346,6 +346,244 @@
   outline-offset: 1px;
 }
 
+.wizard-summary-panel.boarding-pass-panel {
+  position: relative;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 0;
+  gap: 0;
+  padding: 0;
+  border: 1px solid #efe9df;
+  border-radius: 20px;
+  background: #f8f5ef;
+  overflow: visible;
+}
+
+.boarding-pass-ticket-header {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 15px 18px 17px;
+  border-radius: 19px 19px 0 0;
+  background: #16263b;
+  color: #ffffff;
+}
+
+.boarding-pass-ticket-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 15px;
+  letter-spacing: 0.01em;
+}
+
+.boarding-pass-status {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #16263b;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 13px;
+}
+
+.plan-page .planner .boarding-pass-title {
+  display: block;
+  margin: 0;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 33px;
+  letter-spacing: -0.01em;
+}
+
+.plan-page .question-form .request-thread.wizard-thread.boarding-pass-summary {
+  gap: 4px;
+  padding: 10px 14px 12px;
+  background: #f8f5ef;
+}
+
+.plan-page .question-form .request-thread-pair.boarding-pass-answer {
+  animation: none;
+}
+
+.plan-page .question-form .boarding-pass-answer-button,
+.plan-page .question-form .boarding-pass-answer-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  gap: 5px;
+  width: 100%;
+  padding: 9px 7px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #172f49;
+  text-align: left;
+}
+
+.plan-page .question-form .boarding-pass-answer-button:hover,
+.plan-page .question-form .boarding-pass-answer-button.is-current,
+.plan-page .question-form .boarding-pass-answer-placeholder.is-active {
+  padding: 9px 7px;
+  border: 1px solid transparent;
+  background: #ffffff;
+  color: #172f49;
+  box-shadow: none;
+}
+
+.plan-page .question-form .boarding-pass-answer-button:focus-visible {
+  outline: 3px solid rgba(164, 91, 40, 0.45);
+  outline-offset: 2px;
+}
+
+.plan-page .question-form .boarding-pass-answer-placeholder.is-upcoming {
+  background: #f3efe8;
+  color: #566371;
+}
+
+.boarding-pass-answer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+}
+
+.boarding-pass-answer-label {
+  color: #566371;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 15px;
+}
+
+.boarding-pass-edit {
+  flex: none;
+  color: #8c5a3c;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+.boarding-pass-answer-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  min-width: 0;
+}
+
+.boarding-pass-value-main {
+  color: #172f49;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  overflow-wrap: anywhere;
+}
+
+.boarding-pass-value-sub {
+  color: #172f49;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 19px;
+  overflow-wrap: anywhere;
+}
+
+.plan-page .question-form .boarding-pass-route-value {
+  display: flex;
+  align-self: stretch;
+  align-items: center;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #172f49;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+.plan-page .question-form .boarding-pass-route-value .request-route-text {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.plan-page .question-form .boarding-pass-route-value .bp-route-stop {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.plan-page .question-form .boarding-pass-route-value .bp-route-stop::before {
+  content: attr(data-label);
+  color: #566371;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 13px;
+}
+
+.plan-page .question-form .boarding-pass-route-value .request-thread-plane {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  color: #8c5a3c;
+}
+
+.boarding-pass-perforation {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 1px;
+  padding: 0 17px;
+}
+
+.boarding-pass-perforation > span {
+  flex: 1;
+  border-top: 1px dashed #d7d1c5;
+}
+
+.boarding-pass-perforation::before,
+.boarding-pass-perforation::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  transform: translateY(-50%);
+}
+
+.boarding-pass-perforation::before {
+  left: -10px;
+}
+
+.boarding-pass-perforation::after {
+  right: -10px;
+}
+
+.boarding-pass-stub {
+  padding: 15px 18px 16px;
+}
+
+.boarding-pass-stub .wizard-summary-note {
+  margin: 0;
+  color: #566371;
+  font-size: 12px;
+  line-height: 17.4px;
+}
+
 @media (max-width: 640px) {
   .budget-tier-pills {
     grid-template-columns: minmax(0, 1fr);
