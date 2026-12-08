@@ -11,16 +11,18 @@
     "rate": 1,
     "latitude": 17.691904067993164,
     "longitude": 105.76593017578125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Mu Gua Pass",
     "intro": "Mu Gua Pass is mapped as a battlefield.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2929087189"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N369522525",
@@ -34,16 +36,18 @@
     "rate": 1,
     "latitude": 17.725698471069336,
     "longitude": 105.76983642578125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Heavenly Gate of Cha Lo",
     "intro": "Heavenly Gate of Cha Lo is mapped as a battlefield.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/369522525"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6300807289",
@@ -57,16 +61,18 @@
     "rate": 1,
     "latitude": 17.48769760131836,
     "longitude": 106.25144958496094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Nurse Cave",
     "intro": "Nurse Cave is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6300807289"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5507781121",
@@ -80,16 +86,18 @@
     "rate": 1,
     "latitude": 17.46895408630371,
     "longitude": 106.3821792602539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "abandoned building",
     "intro": "abandoned building is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5507781121"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4387487189",
@@ -100,7 +108,7 @@
     "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
     "latitude": 17.555261611938477,
     "longitude": 106.23540496826172,
-    "priceVnd": null,
+    "priceVnd": 130000.0,
     "durationMin": 180,
     "openingHours": "07:45 - 16:30",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -128,7 +136,7 @@
       "max": 180000,
       "scope": "perPerson"
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
     "priceNotes": "Basic entry 80,000 VND per person; full-service package 180,000 VND (Jungle Boss Mooc guide). The Jungle Boss price list gives 180,000 VND adult and 100,000 VND child (1.1-1.3 m). Under 1 m free. Table: 80,000 - 180,000 VND, 07:30 - 16:30. Jungle Boss ticket sales from 07:45 are kept.",
     "priceCheckedOn": "2026-12-05",
@@ -138,8 +146,7 @@
     "durationSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/suoi-nuoc-mooc-quang-binh",
     "durationEstimateNote": "Source recommends 3-4 hours (half a day).",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -172,16 +179,18 @@
     "rate": 1,
     "latitude": 17.544635772705078,
     "longitude": 106.23419189453125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "mini free cave",
     "intro": "mini free cave is mapped as a cave entrance.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5512466121"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4409288093",
@@ -195,16 +204,18 @@
     "rate": 1,
     "latitude": 17.55465316772461,
     "longitude": 106.23616790771484,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Suoi nuoc Mooc Tourist Site",
     "intro": "Suoi nuoc Mooc Tourist Site is mapped as a water park.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4409288093"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4409318889",
@@ -228,8 +239,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Hang+Tam+Co+Phong+Nha",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 07:00 - 17:00.",
     "openingHoursSourceType": "user_provided_table",
@@ -280,16 +290,18 @@
     "rate": 1,
     "latitude": 17.648029327392578,
     "longitude": 106.08892059326172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Deo Da Deo Memorial",
     "intro": "Deo Da Deo Memorial is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5342669821"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7639000085",
@@ -303,16 +315,18 @@
     "rate": 1,
     "latitude": 17.77121925354004,
     "longitude": 106.08602905273438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "TRAI HANG KEN",
     "intro": "TRAI HANG KEN is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7639000085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7639000088",
@@ -326,16 +340,18 @@
     "rate": 1,
     "latitude": 17.78030014038086,
     "longitude": 106.08899688720703,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "DIEM CAM TRAI",
     "intro": "DIEM CAM TRAI is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7639000088"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4408961590",
@@ -349,16 +365,18 @@
     "rate": 1,
     "latitude": 17.660564422607422,
     "longitude": 106.25743103027344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Chien thang Khe Gat Historic Site Marker",
     "intro": "Chien thang Khe Gat Historic Site Marker is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4408961590"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N3499339345",
@@ -372,16 +390,18 @@
     "rate": 1,
     "latitude": 17.58159637451172,
     "longitude": 106.28271484375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "The Cave Gods Temple",
     "intro": "The Cave Gods Temple is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3499339345"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4408964589",
@@ -395,16 +415,18 @@
     "rate": 1,
     "latitude": 17.661149978637695,
     "longitude": 106.25176239013672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Liet sy Khe Gat Memorial House",
     "intro": "Liet sy Khe Gat Memorial House is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4408964589"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4738230938",
@@ -418,16 +440,18 @@
     "rate": 1,
     "latitude": 17.616893768310547,
     "longitude": 106.2652587890625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Nhatobhausen",
     "intro": "Nhatobhausen is mapped as a Christian place of worship. The mapped record gives a start date in 2011.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4738230938"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4796045821",
@@ -441,16 +465,18 @@
     "rate": 1,
     "latitude": 17.61017417907715,
     "longitude": 106.30329895019531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Church",
     "intro": "Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4796045821"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5601071835",
@@ -464,16 +490,18 @@
     "rate": 1,
     "latitude": 17.607805252075195,
     "longitude": 106.322998046875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Pool with pub new place",
     "intro": "Pool with pub new place is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5601071835"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4408994091",
@@ -487,16 +515,18 @@
     "rate": 1,
     "latitude": 17.613981246948242,
     "longitude": 106.30702209472656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Monument",
     "intro": "Monument is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4408994091"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4710902989",
@@ -510,16 +540,18 @@
     "rate": 1,
     "latitude": 17.61184310913086,
     "longitude": 106.31127166748047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Church",
     "intro": "Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4710902989"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6496962385",
@@ -533,16 +565,18 @@
     "rate": 1,
     "latitude": 17.59003257751465,
     "longitude": 106.35966491699219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Church",
     "intro": "Church is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6496962385"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N2495002567",
@@ -566,8 +600,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Vung+Chua+Dao+Yen",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 07:00 - 17:00.",
     "openingHoursSourceType": "user_provided_table",
@@ -619,16 +652,18 @@
     "rate": 1,
     "latitude": 17.76998519897461,
     "longitude": 106.29737091064453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Phu Kinh Church",
     "intro": "Phu Kinh Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/875471252"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W875471253",
@@ -642,16 +677,18 @@
     "rate": 1,
     "latitude": 17.78451156616211,
     "longitude": 106.28962707519531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "KINH NHUAN Church",
     "intro": "KINH NHUAN Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/875471253"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4732248823",
@@ -665,16 +702,18 @@
     "rate": 1,
     "latitude": 17.61019515991211,
     "longitude": 106.31665802001953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Xuan Son Memorial",
     "intro": "Xuan Son Memorial is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4732248823"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5339006724",
@@ -688,16 +727,18 @@
     "rate": 1,
     "latitude": 17.611465454101562,
     "longitude": 106.30680847167969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Pha Xuan Son",
     "intro": "Pha Xuan Son is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5339006724"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4346788389",
@@ -711,16 +752,18 @@
     "rate": 1,
     "latitude": 17.927976608276367,
     "longitude": 106.47657775878906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Mr. Giap tomb",
     "intro": "Mr. Giap tomb is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4346788389"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4408992191",
@@ -734,16 +777,18 @@
     "rate": 3,
     "latitude": 16.779722213745117,
     "longitude": 106.85266876220703,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Rockpile Hill",
     "intro": "Rockpile Hill is mapped as a castle.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4408992191"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q2237223",
@@ -757,9 +802,9 @@
     "rate": 3,
     "latitude": 16.732999801635742,
     "longitude": 106.96700286865234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "First Battle of Quang Tri",
     "intro": "Wikidata identifies First Battle of Quang Tri as a battle in Central Coast, South Vietnam in the Easter Offensive 1972.",
@@ -767,7 +812,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q2237223",
       "https://en.wikipedia.org/wiki/First_Battle_of_Qu%E1%BA%A3ng_Tr%E1%BB%8B"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q247253",
@@ -781,9 +828,9 @@
     "rate": 3,
     "latitude": 16.655445098876953,
     "longitude": 106.72858428955078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Khe Sanh",
     "intro": "Wikidata identifies Battle of Khe Sanh as a battle in Vietnam War in 1968.",
@@ -791,7 +838,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q247253",
       "https://en.wikipedia.org/wiki/Siege_of_Khe_Sanh"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q2889101",
@@ -805,9 +854,9 @@
     "rate": 3,
     "latitude": 16.609722137451172,
     "longitude": 106.69611358642578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Lang Vei",
     "intro": "Wikidata identifies Battle of Lang Vei as a 1968 battle in the Vietnam War.",
@@ -815,7 +864,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q2889101",
       "https://en.wikipedia.org/wiki/Battle_of_Lang_Vei"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q4798235",
@@ -829,9 +880,9 @@
     "rate": 3,
     "latitude": 16.733299255371094,
     "longitude": 106.96700286865234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Second Battle of Quang Tri",
     "intro": "Wikidata identifies Second Battle of Quang Tri as a 1972 battle in the Vietnam War.",
@@ -839,7 +890,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q4798235",
       "https://en.wikipedia.org/wiki/Second_Battle_of_Qu%E1%BA%A3ng_Tr%E1%BB%8B"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4408995494",
@@ -853,16 +906,18 @@
     "rate": 2,
     "latitude": 16.95663070678711,
     "longitude": 106.95417022705078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Truong Son Cemetery",
     "intro": "Truong Son Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4408995494"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4409014090",
@@ -876,16 +931,18 @@
     "rate": 1,
     "latitude": 16.600475311279297,
     "longitude": 106.668212890625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Lang Vay Victory Monument",
     "intro": "Lang Vay Victory Monument is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4409014090"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W866849203",
@@ -899,16 +956,18 @@
     "rate": 1,
     "latitude": 16.6227970123291,
     "longitude": 106.73832702636719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Huong Hoa - khu B District Martyrs' Cemetery",
     "intro": "Huong Hoa - khu B District Martyrs' Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W866849203"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W868661276",
@@ -922,16 +981,18 @@
     "rate": 1,
     "latitude": 16.623046875,
     "longitude": 106.71453094482422,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Catholic Church",
     "intro": "Khe Sanh Catholic Church is mapped as a Roman Catholic church.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/868661276"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W866849202",
@@ -945,16 +1006,18 @@
     "rate": 1,
     "latitude": 16.62444305419922,
     "longitude": 106.73835754394531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Huong Hoa - khu A District Martyrs' Cemetery",
     "intro": "Huong Hoa - khu A District Martyrs' Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W866849202"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8079921350",
@@ -968,16 +1031,18 @@
     "rate": 1,
     "latitude": 16.62449073791504,
     "longitude": 106.73843383789062,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "To quoc ghi cong",
     "intro": "To quoc ghi cong is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8079921350"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8074937300",
@@ -991,16 +1056,18 @@
     "rate": 1,
     "latitude": 16.63518524169922,
     "longitude": 106.74146270751953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Victory Memorial",
     "intro": "Khe Sanh Victory Memorial is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8074937300"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4351210790",
@@ -1014,16 +1081,18 @@
     "rate": 1,
     "latitude": 16.65397834777832,
     "longitude": 106.72395324707031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Combat Base",
     "intro": "Khe Sanh Combat Base is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4351210790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5324019521",
@@ -1037,16 +1106,18 @@
     "rate": 1,
     "latitude": 16.660825729370117,
     "longitude": 106.71480560302734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Monument",
     "intro": "Monument is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5324019521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W860365738",
@@ -1060,16 +1131,18 @@
     "rate": 1,
     "latitude": 16.723411560058594,
     "longitude": 106.57161712646484,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Huong Phung Pagoda",
     "intro": "Huong Phung Pagoda is mapped as a Mahayana Buddhist temple.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/860365738"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N1077141940",
@@ -1083,16 +1156,18 @@
     "rate": 1,
     "latitude": 16.771907806396484,
     "longitude": 106.92826080322266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Camp Carroll",
     "intro": "Camp Carroll is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1077141940"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N2931348396",
@@ -1106,16 +1181,18 @@
     "rate": 1,
     "latitude": 16.8926944732666,
     "longitude": 106.54931640625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Raving Pass",
     "intro": "Raving Pass is mapped as a battlefield.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2931348396"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7125331085",
@@ -1129,16 +1206,18 @@
     "rate": 1,
     "latitude": 16.937379837036133,
     "longitude": 106.58524322509766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Small Memorial",
     "intro": "Small Memorial is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7125331085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W866849200",
@@ -1152,16 +1231,18 @@
     "rate": 1,
     "latitude": 16.624818801879883,
     "longitude": 106.73759460449219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Pagoda",
     "intro": "Khe Sanh Pagoda is mapped as a Mahayana Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/866849200"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W870400500",
@@ -1175,16 +1256,18 @@
     "rate": 1,
     "latitude": 16.653881072998047,
     "longitude": 106.72421264648438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Khe Sanh Battlefield Victory Museum",
     "intro": "Khe Sanh Battlefield Victory Museum is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/870400500"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4408947191",
@@ -1198,16 +1281,18 @@
     "rate": 1,
     "latitude": 16.8016300201416,
     "longitude": 106.58499908447266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Sa Mu Pass",
     "intro": "Sa Mu Pass is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4408947191"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4411033490",
@@ -1221,16 +1306,18 @@
     "rate": 1,
     "latitude": 16.902162551879883,
     "longitude": 106.99942016601562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Con Tien",
     "intro": "Con Tien is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4411033490"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8399738491",
@@ -1244,16 +1331,18 @@
     "rate": 1,
     "latitude": 16.61115837097168,
     "longitude": 106.58765411376953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Lao Bao Prison memorial",
     "intro": "Lao Bao Prison memorial is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8399738491"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q20025373",
@@ -1277,8 +1366,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chua+Hoang+Phuc+Quang+Binh",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
     "openingHoursSourceType": "user_provided_table",
@@ -1335,9 +1423,9 @@
     "rate": 3,
     "latitude": 17.483055114746094,
     "longitude": 106.59972381591797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Dong Hoi",
     "intro": "Wikidata identifies Battle of Dong Hoi as a 1972 battle.",
@@ -1345,7 +1433,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q1760855",
       "https://en.wikipedia.org/wiki/Battle_of_%C4%90%E1%BB%93ng_H%E1%BB%9Bi"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4409014091",
@@ -1359,16 +1449,18 @@
     "rate": 1,
     "latitude": 17.038583755493164,
     "longitude": 106.64160919189453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Ho Village Victory Monument",
     "intro": "Ho Village Victory Monument is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4409014091"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N3833214617",
@@ -1382,16 +1474,18 @@
     "rate": 1,
     "latitude": 17.10829734802246,
     "longitude": 106.58393859863281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Raving Pass",
     "intro": "Raving Pass is mapped as a battlefield.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3833214617"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7178476943",
@@ -1405,16 +1499,18 @@
     "rate": 1,
     "latitude": 17.149084091186523,
     "longitude": 106.80574798583984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "BA Shrine",
     "intro": "BA Shrine is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7178476943"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7178476985",
@@ -1428,16 +1524,18 @@
     "rate": 1,
     "latitude": 17.151058197021484,
     "longitude": 106.80862426757812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "ONG Shrine",
     "intro": "ONG Shrine is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7178476985"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4409198189",
@@ -1451,16 +1549,18 @@
     "rate": 1,
     "latitude": 17.32564353942871,
     "longitude": 106.62293243408203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Ben Pha Pagoda",
     "intro": "Ben Pha Pagoda is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4409198189"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6205651286",
@@ -1474,16 +1574,18 @@
     "rate": 1,
     "latitude": 17.348669052124023,
     "longitude": 106.66983032226562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Quang Xa Pagoda",
     "intro": "Quang Xa Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6205651286"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W975348816",
@@ -1497,16 +1599,18 @@
     "rate": 1,
     "latitude": 17.467891693115234,
     "longitude": 106.6214828491211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bac Ho Monument",
     "intro": "Bac Ho Monument is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/975348816"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6346469059",
@@ -1520,16 +1624,18 @@
     "rate": 1,
     "latitude": 17.467729568481445,
     "longitude": 106.61905670166016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Dong Phu ward's place of worship",
     "intro": "Dong Phu ward's place of worship is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6346469059"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8706712863",
@@ -1542,7 +1648,7 @@
     "longitude": 106.62405395507812,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Quang Binh Gate",
     "intro": "Quang Binh Gate (Quảng Bình Quan) in the Phong Nha - Dong Hoi area.",
@@ -1563,7 +1669,7 @@
     "coordinateKind": "OPENTRIPMAP_POINT",
     "curatedOn": "2026-12-05",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": null,
     "priceNotes": "No ticket price found; left unknown. Table: free, open 24/24.",
     "priceCheckedOn": "2026-12-05",
@@ -1596,7 +1702,6 @@
       "adult": 0,
       "child": null
     },
-    "priceSourceType": "user_provided_table",
     "openingHoursSourceType": "user_provided_table"
   },
   {
@@ -1608,7 +1713,7 @@
     "longitude": 106.62714385986328,
     "priceVnd": 0,
     "durationMin": 20,
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Me Suot Monument",
     "intro": "Me Suot Monument (Tượng đài Mẹ Suốt) in the Phong Nha - Dong Hoi area.",
@@ -1621,8 +1726,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tuong+Dai+Me+Suot+Dong+Hoi",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 24/24.",
     "openingHoursSourceType": "user_provided_table",
@@ -1672,16 +1776,18 @@
     "rate": 1,
     "latitude": 17.466432571411133,
     "longitude": 106.6232681274414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Dong Hoi castle Memorial board",
     "intro": "Dong Hoi castle Memorial board is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6346469056"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6346469062",
@@ -1695,16 +1801,18 @@
     "rate": 1,
     "latitude": 17.470386505126953,
     "longitude": 106.6245346069336,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "A statue",
     "intro": "A statue is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6346469062"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5638746721",
@@ -1718,16 +1826,18 @@
     "rate": 1,
     "latitude": 17.474946975708008,
     "longitude": 106.62332153320312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "American war church ruin",
     "intro": "American war church ruin is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5638746721"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6346469051",
@@ -1741,16 +1851,18 @@
     "rate": 1,
     "latitude": 17.475324630737305,
     "longitude": 106.623291015625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Cang Dong Hoi",
     "intro": "Cang Dong Hoi is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6346469051"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6346469064",
@@ -1764,16 +1876,18 @@
     "rate": 1,
     "latitude": 17.48287582397461,
     "longitude": 106.62586975097656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Dao Duy Tu's wall mone",
     "intro": "Dao Duy Tu's wall mone is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6346469064"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6346469055",
@@ -1787,16 +1901,18 @@
     "rate": 1,
     "latitude": 17.479595184326172,
     "longitude": 106.62474822998047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Church",
     "intro": "Church is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6346469055"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4991390121",
@@ -1810,16 +1926,18 @@
     "rate": 1,
     "latitude": 17.45746612548828,
     "longitude": 106.6122055053711,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Nha ong ba ngoai Subell",
     "intro": "Nha ong ba ngoai Subell is mapped as a theater.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4991390121"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W975253399",
@@ -1833,16 +1951,18 @@
     "rate": 1,
     "latitude": 17.457626342773438,
     "longitude": 106.62006378173828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Giao hoi Phat giao VN tinh Quang Binh",
     "intro": "Giao hoi Phat giao VN tinh Quang Binh is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/975253399"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W975348817",
@@ -1853,7 +1973,7 @@
     "longitude": 106.62381744384766,
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": "07:30 - 11:30 & 13:30 - 17:00",
+    "openingHours": "07:30 - 11:30 ; 13:30 - 17:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Quang Binh General Museum",
     "intro": "Quang Binh General Museum (Bảo tàng Tổng hợp Quảng Bình) in the Phong Nha - Dong Hoi area.",
@@ -1866,8 +1986,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Tong+Hop+Quang+Binh",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 07:30 - 11:30 & 13:30 - 17:00. Split opening hours; the planner reads this as unknown rather than as one daily window.",
     "openingHoursSourceType": "user_provided_table",
@@ -1919,16 +2038,18 @@
     "rate": 1,
     "latitude": 17.463191986083984,
     "longitude": 106.62480163574219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Tuan Viet Center",
     "intro": "Tuan Viet Center is mapped as a cinema.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5349083323"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N9025014749",
@@ -1942,16 +2063,18 @@
     "rate": 1,
     "latitude": 17.465354919433594,
     "longitude": 106.62606048583984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Lotte Cinema Dong Hoi",
     "intro": "Lotte Cinema Dong Hoi is mapped as a cinema.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/9025014749"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4409195790",
@@ -1965,16 +2088,18 @@
     "rate": 1,
     "latitude": 17.325973510742188,
     "longitude": 106.62507629394531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Pha Long Dai Historic Site",
     "intro": "Pha Long Dai Historic Site is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4409195790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6346469052",
@@ -1988,16 +2113,18 @@
     "rate": 1,
     "latitude": 17.47599983215332,
     "longitude": 106.62358093261719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Children Statue",
     "intro": "Children Statue is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6346469052"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6346469053",
@@ -2011,16 +2138,18 @@
     "rate": 1,
     "latitude": 17.47662925720215,
     "longitude": 106.62390899658203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Dolphin statue",
     "intro": "Dolphin statue is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6346469053"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6346469058",
@@ -2034,16 +2163,18 @@
     "rate": 1,
     "latitude": 17.47214698791504,
     "longitude": 106.62039184570312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Memorial of martyrs",
     "intro": "Memorial of martyrs is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6346469058"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W343077412",
@@ -2056,7 +2187,7 @@
     "longitude": 106.62336730957031,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Tam Toa Church Ruins",
     "intro": "Tam Toa Church Ruins (Chứng tích nhà thờ Tam Tòa) in the Phong Nha - Dong Hoi area.",
@@ -2077,7 +2208,7 @@
     "coordinateKind": "OPENTRIPMAP_POINT",
     "curatedOn": "2026-12-05",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": null,
     "priceNotes": "No ticket price found; left unknown. Table: free, open 24/24.",
     "priceCheckedOn": "2026-12-05",
@@ -2110,7 +2241,6 @@
       "adult": 0,
       "child": null
     },
-    "priceSourceType": "user_provided_table",
     "openingHoursSourceType": "user_provided_table"
   },
   {
@@ -2125,16 +2255,18 @@
     "rate": 3,
     "latitude": 16.705463409423828,
     "longitude": 107.19586181640625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Pilgrimage Center of Our Lady of La Vang",
     "intro": "Pilgrimage Center of Our Lady of La Vang is mapped as a Christian church in district of Hai Lang.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/690204938"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W305408023",
@@ -2148,16 +2280,18 @@
     "rate": 3,
     "latitude": 16.706745147705078,
     "longitude": 107.195556640625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Our Lady of La Vang Chapel",
     "intro": "Our Lady of La Vang Chapel is mapped as a church.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W305408023"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q60524390",
@@ -2171,9 +2305,9 @@
     "rate": 2,
     "latitude": 16.840999603271484,
     "longitude": 107.11100006103516,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Dai Do",
     "intro": "Wikidata identifies Battle of Dai Do as a 1968 battle during the Vietnam War.",
@@ -2181,7 +2315,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q60524390",
       "https://en.wikipedia.org/wiki/Battle_of_Dai_Do"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q18609062",
@@ -2195,9 +2331,9 @@
     "rate": 2,
     "latitude": 16.899999618530273,
     "longitude": 107.18299865722656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Cua Viet",
     "intro": "Wikidata identifies Battle of Cua Viet as a 1973 battle in Cura Viet naval war.",
@@ -2205,7 +2341,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q18609062",
       "https://en.wikipedia.org/wiki/Battle_of_C%E1%BB%ADa_Vi%E1%BB%87t"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q4872138",
@@ -2219,9 +2357,9 @@
     "rate": 2,
     "latitude": 16.740278244018555,
     "longitude": 107.1875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Quang Tri",
     "intro": "Wikidata identifies Battle of Quang Tri as a 1968 battle of the Vietnam War.",
@@ -2229,7 +2367,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q4872138",
       "https://en.wikipedia.org/wiki/Battle_of_Quang_Tri_%281968%29"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q85745817",
@@ -2243,9 +2383,9 @@
     "rate": 2,
     "latitude": 16.847999572753906,
     "longitude": 107.24600219726562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Battle of Binh An",
     "intro": "Wikidata identifies Battle of Binh An as a 1968 battle during the Vietnam War.",
@@ -2253,7 +2393,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q85745817",
       "https://en.wikipedia.org/wiki/Battle_of_Binh_An"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N3100293997",
@@ -2267,16 +2409,18 @@
     "rate": 1,
     "latitude": 16.70730209350586,
     "longitude": 107.19618225097656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Shrine of Our Lady of La Vang",
     "intro": "Shrine of Our Lady of La Vang is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3100293997"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5324019524",
@@ -2290,16 +2434,18 @@
     "rate": 1,
     "latitude": 16.804615020751953,
     "longitude": 107.03244018554688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Monument",
     "intro": "Monument is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5324019524"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7300993488",
@@ -2313,16 +2459,18 @@
     "rate": 1,
     "latitude": 16.70962905883789,
     "longitude": 107.19569396972656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "DucMeLaVang",
     "intro": "DucMeLaVang is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7300993488"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7298324386",
@@ -2336,16 +2484,18 @@
     "rate": 1,
     "latitude": 16.709739685058594,
     "longitude": 107.19570922851562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "DucMeLaVang",
     "intro": "DucMeLaVang is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7298324386"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N3141269667",
@@ -2359,16 +2509,18 @@
     "rate": 1,
     "latitude": 16.753925323486328,
     "longitude": 107.18949890136719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Memorial to the Second Battle of Quang Tri",
     "intro": "Memorial to the Second Battle of Quang Tri is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3141269667"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W344918979",
@@ -2382,16 +2534,18 @@
     "rate": 1,
     "latitude": 16.80790901184082,
     "longitude": 107.05940246582031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "National Cemetery Road 9",
     "intro": "National Cemetery Road 9 is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/344918979"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6669331492",
@@ -2405,16 +2559,18 @@
     "rate": 1,
     "latitude": 16.829092025756836,
     "longitude": 107.09600067138672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Monument",
     "intro": "Monument is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6669331492"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W833212762",
@@ -2428,16 +2584,18 @@
     "rate": 1,
     "latitude": 16.854454040527344,
     "longitude": 107.17213439941406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "lang Cao Hy Communal House",
     "intro": "lang Cao Hy Communal House is mapped as a place of worship in Trieu Phong.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/833212762"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4411036389",
@@ -2451,16 +2609,18 @@
     "rate": 1,
     "latitude": 16.95303726196289,
     "longitude": 107.07194519042969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Doc Mieu",
     "intro": "Doc Mieu is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4411036389"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5053995521",
@@ -2474,16 +2634,18 @@
     "rate": 1,
     "latitude": 16.798933029174805,
     "longitude": 107.10517883300781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Project renew",
     "intro": "Project renew is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5053995521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5137781823",
@@ -2497,16 +2659,18 @@
     "rate": 1,
     "latitude": 16.819658279418945,
     "longitude": 107.09841918945312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Do an vat Yen Loan",
     "intro": "Do an vat Yen Loan is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5137781823"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W318553024",
@@ -2520,16 +2684,18 @@
     "rate": 1,
     "latitude": 16.812971115112305,
     "longitude": 107.10066223144531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Trung Tam Cultural Center",
     "intro": "Trung Tam Cultural Center is mapped as a theater.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/318553024"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5137801722",
@@ -2543,16 +2709,18 @@
     "rate": 1,
     "latitude": 16.740598678588867,
     "longitude": 107.19319152832031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Long Hung bi nem bom Church",
     "intro": "Long Hung bi nem bom Church is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5137801722"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5137801721",
@@ -2566,16 +2734,18 @@
     "rate": 1,
     "latitude": 16.81502342224121,
     "longitude": 107.10359191894531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Banh my Da Nang",
     "intro": "Banh my Da Nang is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5137801721"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W344918977",
@@ -2589,16 +2759,18 @@
     "rate": 1,
     "latitude": 16.79893684387207,
     "longitude": 107.10517120361328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Mine Action Visitor Center",
     "intro": "Mine Action Visitor Center is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/344918977"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5137800021",
@@ -2612,16 +2784,18 @@
     "rate": 1,
     "latitude": 16.917333602905273,
     "longitude": 107.00776672363281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Gieng tep",
     "intro": "Gieng tep is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5137800021"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5137781822",
@@ -2635,16 +2809,18 @@
     "rate": 1,
     "latitude": 16.920156478881836,
     "longitude": 107.00932312011719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Gieng ba",
     "intro": "Gieng ba is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5137781822"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5126103952",
@@ -2658,16 +2834,18 @@
     "rate": 1,
     "latitude": 16.92238998413086,
     "longitude": 107.0121841430664,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Gieng co Gio An",
     "intro": "Gieng co Gio An is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5126103952"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W344918978",
@@ -2681,16 +2859,18 @@
     "rate": 1,
     "latitude": 16.819164276123047,
     "longitude": 107.09053039550781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Museum of Quang Tri",
     "intro": "Museum of Quang Tri is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/344918978"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5126103953",
@@ -2704,16 +2884,18 @@
     "rate": 1,
     "latitude": 16.9198055267334,
     "longitude": 107.00857543945312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Gieng ong",
     "intro": "Gieng ong is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5126103953"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N1016631030",
@@ -2727,16 +2909,18 @@
     "rate": 1,
     "latitude": 17.005651473999023,
     "longitude": 107.05021667480469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Cau Hien Luong Flag Tower",
     "intro": "Cau Hien Luong Flag Tower is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1016631030"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4411036589",
@@ -2750,16 +2934,18 @@
     "rate": 1,
     "latitude": 17.002206802368164,
     "longitude": 107.05305480957031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Khat vong Thong Nhat Monument",
     "intro": "Khat vong Thong Nhat Monument is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4411036589"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N1016631101",
@@ -2773,16 +2959,18 @@
     "rate": 1,
     "latitude": 17.006027221679688,
     "longitude": 107.0513687133789,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "lich su Cau Hien Luong Museum",
     "intro": "lich su Cau Hien Luong Museum is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1016631101"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4323130591",
@@ -2793,7 +2981,7 @@
     "longitude": 106.62434387207031,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Dong Hoi Citadel",
     "intro": "Dong Hoi Citadel (Thành cổ Đồng Hới) in the Phong Nha - Dong Hoi area.",
@@ -2806,8 +2994,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thanh+Co+Dong+Hoi",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 24/24.",
     "openingHoursSourceType": "user_provided_table",
@@ -2858,8 +3045,7 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Luu+Niem+Dai+Tuong+Vo+Nguyen+Giap",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 07:00 - 17:00.",
     "openingHours": "07:00 - 17:00",

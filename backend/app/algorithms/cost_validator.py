@@ -7,7 +7,7 @@ evaluate_candidate_costs: chuyển TravelRequest/CandidatePlan sang các nhóm �
 from math import isfinite
 
 from app.algorithms.cost_estimates import (estimated_accommodation, estimated_place_cost,
-                                           estimated_transport, meal_allowance)
+                                           estimated_transport)
 from app.algorithms.cost_range import item_range, trip_range
 from app.services.price_evidence import price_evidence_status
 
@@ -248,20 +248,23 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
         if not costs[category]:
             costs[category] = None
     request_json = travel_request.model_dump(mode="json", by_alias=True)
+    # Hotel and transport come from the dataset when no verified quote was supplied.
     verified_fixed = {category: costs[category] for category in ("transport", "accommodation")}
-    for category, estimator in (("transport", estimated_transport), ("accommodation", estimated_accommodation)):
+    priced_items = []
+    for category, lookup in (("transport", estimated_transport), ("accommodation", estimated_accommodation)):
         if costs[category] is None:
-            item = estimator(request_json, candidate, dataset)
+            item = lookup(request_json, candidate, dataset)
             if item is not None:
                 costs[category] = item["amountVnd"]
-                estimated_items.append(item)
-    if costs["dining"] is None:
-        item = meal_allowance(request_json, dataset)
-        costs["dining"] = item["amountVnd"]
-        estimated_items.append(item)
+                if item.pop("estimated"):
+                    estimated_items.append(item)
+                else:
+                    priced_items.append(item)
+                    verified_fixed[category] = item["amountVnd"]
     result = validate_cost_budget({"budget": budget}, {"costs": costs})
     result["estimated"] = bool(estimated_items)
     result["estimatedItems"] = estimated_items
+    result["pricedItems"] = priced_items
     if estimated_items and result["status"] == "FEASIBLE":
         result["reasons"] = ["Total includes estimated prices from the dataset; check them before booking."]
     result["estimatedRanges"] = estimates
@@ -288,9 +291,6 @@ def _cost_range(verified_fixed, estimated_items, range_inputs, projection):
         estimate = fixed_estimates.get(category, projected.get(category))
         items.append({"name": category, "category": category, **item_range(
             verified=verified, estimate=estimate)})
-    if "dining" in fixed_estimates:
-        items.append({"name": "meals", "category": "dining",
-                      **item_range(estimate=fixed_estimates["dining"])})
     for entry in range_inputs:
         estimate = entry.get("estimate")
         items.append({"name": entry["name"], "category": entry["category"], **item_range(

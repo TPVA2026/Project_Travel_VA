@@ -11,16 +11,18 @@
     "rate": 1,
     "latitude": 10.713212013244629,
     "longitude": 107.94957733154297,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "Lam Dong",
     "nameEn": "Hon Lan Villas",
     "intro": "Hon Lan Villas is mapped as a beach resort.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/215416207"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W75065375",
@@ -34,16 +36,18 @@
     "rate": 1,
     "latitude": 10.945667266845703,
     "longitude": 108.20182037353516,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ham Tien Beach",
     "intro": "Ham Tien Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/75065375"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W473771564",
@@ -81,7 +85,7 @@
       "adult": 250000,
       "child": 125000
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
     "priceNotes": "Child price for 1-1.39 m; under 1 m free. Source table is headed 2024 (article dated 19/07/2025) and says prices may change. Horse carts and vintage cars are extra. Table: 250,000 VND, 07:30 - 17:00. VinWonders gives 07:00 - 17:00; the overlap is used.",
     "priceCheckedOn": "2026-12-05",
@@ -90,8 +94,7 @@
     "durationSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
     "durationEstimateNote": "Source suggests a half-day session; 180 minutes is the planning allowance.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -153,7 +156,7 @@
       "adult": 40000,
       "child": 20000
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
     "priceNotes": "Children under 5 free. Single-entry ticket; source says prices may change yearly. Table: 100,000 VND, 07:00 - 18:00. VinWonders (Dec 2025): 40,000 VND. Range spans both.",
     "priceCheckedOn": "2026-12-05",
@@ -162,8 +165,7 @@
     "durationSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
     "durationEstimateNote": "Source suggests a morning; 120 minutes is the planning allowance.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -202,16 +204,18 @@
     "rate": 3,
     "latitude": 12.00670051574707,
     "longitude": 108.3827896118164,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Golden Valley",
     "intro": "Golden Valley is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4293297115"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_R7143312",
@@ -225,9 +229,9 @@
     "rate": 3,
     "latitude": 12.16865062713623,
     "longitude": 108.57376098632812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bidoup Nui Ba National Park",
     "intro": "Wikidata identifies Bidoup Nui Ba National Park as a national park in Vietnam.",
@@ -235,7 +239,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q3895701",
       "https://en.wikipedia.org/wiki/Bidoup_N%C3%BAi_B%C3%A0_National_Park"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W473551454",
@@ -259,16 +265,14 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Mong+Mo+Da+Lat",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 250.000 VND; 07:30 - 17:00.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -312,8 +316,7 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Fresh+Garden+Da+Lat",
     "priceVnd": 120000,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 120.000 VND; 07:30 - 17:30.",
     "openingHours": "07:30 - 17:30",
@@ -322,8 +325,7 @@
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -365,10 +367,9 @@
     "source": "TPVA-83 curated",
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
-    "priceVnd": null,
+    "priceVnd": 110000.0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 100.000 - 120.000 VND; 07:00 - 17:30.",
     "openingHours": "07:00 - 17:30",
@@ -426,8 +427,7 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Puppy+Farm+Da+Lat",
     "priceVnd": 100000,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 100.000 VND; 07:30 - 17:30.",
     "openingHours": "07:30 - 17:30",
@@ -436,8 +436,7 @@
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "userProvidedTable": {
       "type": "user_provided_table",

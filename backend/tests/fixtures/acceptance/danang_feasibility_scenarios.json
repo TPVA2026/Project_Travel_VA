@@ -76,6 +76,10 @@
         "status": "UNVERIFIED",
         "requiredReasons": [
           {
+            "code": "BUDGET",
+            "path": "costs"
+          },
+          {
             "code": "OPENING_HOURS",
             "path": "days.0.activities.0"
           }

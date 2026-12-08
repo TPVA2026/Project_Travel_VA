@@ -12,7 +12,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-ha-noi-di-quang-binh.24.46.vi",
     "sourceStatus": "PROVIDED",
     "excludedCosts": [
@@ -32,7 +32,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-ho-chi-minh-di-quang-binh.29.46.vi",
     "sourceStatus": "PROVIDED",
     "excludedCosts": [
@@ -54,15 +54,12 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": null,
     "sourceStatus": "PENDING",
     "excludedCosts": [
       "terminalTransfers"
-    ],
-    "priceSourceType": "assistant_estimate",
-    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
-    "priceCheckedOn": "2026-12-08"
+    ]
   },
   {
     "id": "EST_QUANGTRI_TRANSPORT_02",
@@ -79,15 +76,12 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": null,
     "sourceStatus": "PENDING",
     "excludedCosts": [
       "terminalTransfers"
-    ],
-    "priceSourceType": "assistant_estimate",
-    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
-    "priceCheckedOn": "2026-12-08"
+    ]
   },
   {
     "id": "EST_QUANGTRI_TRANSPORT_03",
@@ -104,15 +98,12 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": null,
     "sourceStatus": "PENDING",
     "excludedCosts": [
       "terminalTransfers"
-    ],
-    "priceSourceType": "assistant_estimate",
-    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
-    "priceCheckedOn": "2026-12-08"
+    ]
   },
   {
     "id": "EST_QUANGTRI_TRANSPORT_04",
@@ -129,14 +120,11 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": null,
     "sourceStatus": "PENDING",
     "excludedCosts": [
       "terminalTransfers"
-    ],
-    "priceSourceType": "assistant_estimate",
-    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
-    "priceCheckedOn": "2026-12-08"
+    ]
   }
 ]

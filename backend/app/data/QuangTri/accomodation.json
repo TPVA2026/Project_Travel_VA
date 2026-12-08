@@ -7,7 +7,7 @@
     "name": "Easy Tiger Hostel Phong Nha",
     "nameEn": "Easy Tiger Hostel Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5812,
     "longitude": 106.2835,
@@ -22,7 +22,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Easy+Tiger+Hostel+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -53,7 +53,7 @@
     "name": "Central Backpackers Hostel Phong Nha",
     "nameEn": "Central Backpackers Hostel Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5825,
     "longitude": 106.2842,
@@ -68,7 +68,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Central+Backpackers+Hostel+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -99,7 +99,7 @@
     "name": "Nam Anh Hotel Đồng Hới",
     "nameEn": "Nam Anh Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "12 Nguyễn Du, Phường Đồng Mỹ, TP. Đồng Hới",
     "latitude": 17.4685,
     "longitude": 106.6252,
@@ -114,7 +114,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nam+Anh+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -145,7 +145,7 @@
     "name": "Dolphin Homestay Đồng Hới",
     "nameEn": "Dolphin Homestay Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "42 Nguyễn Thị Định, Xã Bảo Ninh, TP. Đồng Hới",
     "latitude": 17.4721,
     "longitude": 106.6345,
@@ -160,7 +160,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dolphin+Homestay+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -191,7 +191,7 @@
     "name": "Thiên Thanh Hotel Đồng Hới",
     "nameEn": "Thiên Thanh Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "33 Cô Tám, Phường Hải Đình, TP. Đồng Hới",
     "latitude": 17.4662,
     "longitude": 106.6238,
@@ -206,7 +206,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thien+Thanh+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -237,7 +237,7 @@
     "name": "Phong Nha Coco House",
     "nameEn": "Phong Nha Coco House",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Hà Lời, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5865,
     "longitude": 106.2812,
@@ -252,7 +252,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Coco+House",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -283,7 +283,7 @@
     "name": "Bình Minh Hotel Đồng Hới",
     "nameEn": "Bình Minh Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "65 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "latitude": 17.4812,
     "longitude": 106.6258,
@@ -298,7 +298,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Binh+Minh+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -329,7 +329,7 @@
     "name": "Phong Nha River House",
     "nameEn": "Phong Nha River House",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Xuân Sơn, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5842,
     "longitude": 106.2855,
@@ -344,7 +344,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+River+House",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -375,7 +375,7 @@
     "name": "Lộc Phát Hotel Đồng Hới",
     "nameEn": "Lộc Phát Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "18 Phan Bội Châu, Phường Đồng Mỹ, TP. Đồng Hới",
     "latitude": 17.4692,
     "longitude": 106.6225,
@@ -390,7 +390,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Loc+Phat+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -421,7 +421,7 @@
     "name": "Hương Giang Hotel Đồng Hới",
     "nameEn": "Hương Giang Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "51 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "latitude": 17.4795,
     "longitude": 106.6262,
@@ -436,7 +436,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Huong+Giang+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -467,7 +467,7 @@
     "name": "Jungle Boss Homestay Phong Nha",
     "nameEn": "Jungle Boss Homestay Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5805,
     "longitude": 106.2828,
@@ -482,7 +482,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Jungle+Boss+Homestay+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -513,7 +513,7 @@
     "name": "Geminin Quang Binh Hotel",
     "nameEn": "Geminin Quang Binh Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "56 Nguyễn Du, Phường Đồng Mỹ, TP. Đồng Hới",
     "latitude": 17.4678,
     "longitude": 106.6258,
@@ -528,7 +528,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Geminin+Quang+Binh+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -559,7 +559,7 @@
     "name": "Nguyen Shack Phong Nha Eco Resort",
     "nameEn": "Nguyen Shack Phong Nha Eco Resort",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Cù Lạc 2, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5715,
     "longitude": 106.2652,
@@ -574,7 +574,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nguyen+Shack+Phong+Nha+Eco+Resort",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -605,7 +605,7 @@
     "name": "Đức Ninh Hotel Đồng Hới",
     "nameEn": "Đức Ninh Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "72 Trần Hưng Đạo, Phường Đồng Phú, TP. Đồng Hới",
     "latitude": 17.4725,
     "longitude": 106.6152,
@@ -620,7 +620,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Duc+Ninh+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -651,7 +651,7 @@
     "name": "Heritage By Night Hotel Phong Nha",
     "nameEn": "Heritage By Night Hotel Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường ĐT20, Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5818,
     "longitude": 106.2839,
@@ -666,7 +666,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Heritage+By+Night+Hotel+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -697,7 +697,7 @@
     "name": "Sunrise Hotel Đồng Hới",
     "nameEn": "Sunrise Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "201 Trương Pháp, Phường Bắc Lý, TP. Đồng Hới",
     "latitude": 17.4935,
     "longitude": 106.6212,
@@ -712,7 +712,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sunrise+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -743,7 +743,7 @@
     "name": "Phong Nha Hillside View Bungalow",
     "nameEn": "Phong Nha Hillside View Bungalow",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5831,
     "longitude": 106.2815,
@@ -758,7 +758,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Hillside+View+Bungalow",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -789,7 +789,7 @@
     "name": "Amanda Hotel Quảng Bình",
     "nameEn": "Amanda Hotel Quảng Bình",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường Trần Hưng Đạo, Xã Bảo Ninh, TP. Đồng Hới",
     "latitude": 17.4682,
     "longitude": 106.6328,
@@ -804,7 +804,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Amanda+Hotel+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -835,7 +835,7 @@
     "name": "Đoàn Gia Resort Phong Nha",
     "nameEn": "Đoàn Gia Resort Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường ĐT20, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5798,
     "longitude": 106.2845,
@@ -850,7 +850,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doan+Gia+Resort+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -881,7 +881,7 @@
     "name": "Cao Minh Hotel Đồng Hới",
     "nameEn": "Cao Minh Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "215 Trương Pháp, Phường Bắc Lý, TP. Đồng Hới",
     "latitude": 17.4948,
     "longitude": 106.6205,
@@ -896,7 +896,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cao+Minh+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -927,7 +927,7 @@
     "name": "Carambola Bungalow Phong Nha",
     "nameEn": "Carambola Bungalow Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Xuân Sơn, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5852,
     "longitude": 106.2862,
@@ -942,7 +942,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Carambola+Bungalow+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -973,7 +973,7 @@
     "name": "CKC Thiên Đường Hotel",
     "nameEn": "CKC Thiên Đường Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "76 Đồng Hải, Phường Hải Thành, TP. Đồng Hới",
     "latitude": 17.4765,
     "longitude": 106.6268,
@@ -988,7 +988,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=CKC+Thien+Duong+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1019,7 +1019,7 @@
     "name": "Phong Nha Farmstay",
     "nameEn": "Phong Nha Farmstay",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Cự Nẫm, Huyện Bố Trạch",
     "latitude": 17.5625,
     "longitude": 106.3412,
@@ -1034,7 +1034,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Farmstay",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1065,7 +1065,7 @@
     "name": "Riverside Hotel Quảng Bình",
     "nameEn": "Riverside Hotel Quảng Bình",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "15 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "latitude": 17.4768,
     "longitude": 106.6272,
@@ -1080,7 +1080,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Riverside+Hotel+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1111,7 +1111,7 @@
     "name": "Bảo Ninh Beach Resort",
     "nameEn": "Bảo Ninh Beach Resort",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
     "latitude": 17.4615,
     "longitude": 106.6412,
@@ -1126,7 +1126,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bao+Ninh+Beach+Resort",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1157,7 +1157,7 @@
     "name": "Sea Star Resort Quảng Bình",
     "nameEn": "Sea Star Resort Quảng Bình",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Cuối đường Trương Pháp, Xã Quang Phú, TP. Đồng Hới",
     "latitude": 17.5142,
     "longitude": 106.6115,
@@ -1172,7 +1172,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sea+Star+Resort+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1203,7 +1203,7 @@
     "name": "Mường Thanh Holiday Quảng Bình",
     "nameEn": "Mường Thanh Holiday Quảng Bình",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "119 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "latitude": 17.4852,
     "longitude": 106.6245,
@@ -1218,7 +1218,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Muong+Thanh+Holiday+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1249,7 +1249,7 @@
     "name": "Sai Gon Quang Binh Hotel",
     "nameEn": "Sai Gon Quang Binh Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "20 Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới",
     "latitude": 17.4698,
     "longitude": 106.6275,
@@ -1264,7 +1264,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sai+Gon+Quang+Binh+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1295,7 +1295,7 @@
     "name": "Vĩnh Hoàng Hotel Đồng Hới",
     "nameEn": "Vĩnh Hoàng Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "125 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "latitude": 17.4865,
     "longitude": 106.6241,
@@ -1310,7 +1310,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Vinh+Hoang+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1341,7 +1341,7 @@
     "name": "Phong Nha Lake House Resort",
     "nameEn": "Phong Nha Lake House Resort",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Khương Hà, Xã Hưng Trạch, Huyện Bố Trạch",
     "latitude": 17.5542,
     "longitude": 106.3285,
@@ -1356,7 +1356,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Lake+House+Resort",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1387,7 +1387,7 @@
     "name": "Karst Villas Phong Nha",
     "nameEn": "Karst Villas Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Cù Lạc 1, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5742,
     "longitude": 106.2712,
@@ -1402,7 +1402,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Karst+Villas+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1433,7 +1433,7 @@
     "name": "Victory Road Villas Phong Nha",
     "nameEn": "Victory Road Villas Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Xuân Tiến, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5828,
     "longitude": 106.2848,
@@ -1448,7 +1448,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Victory+Road+Villas+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1479,7 +1479,7 @@
     "name": "Rex Quang Binh Hotel",
     "nameEn": "Rex Quang Binh Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "09 Bạch Đằng, Phường Đức Ninh Đông, TP. Đồng Hới",
     "latitude": 17.4625,
     "longitude": 106.6245,
@@ -1494,7 +1494,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Rex+Quang+Binh+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1525,7 +1525,7 @@
     "name": "Manli Resort Quảng Bình",
     "nameEn": "Manli Resort Quảng Bình",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "379 Trương Pháp, Xã Quang Phú, TP. Đồng Hới",
     "latitude": 17.5085,
     "longitude": 106.6142,
@@ -1540,7 +1540,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Manli+Resort+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1571,7 +1571,7 @@
     "name": "Chày Lập Farmstay",
     "nameEn": "Chày Lập Farmstay",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Chày, Xã Phúc Trạch, Huyện Bố Trạch",
     "latitude": 17.5512,
     "longitude": 106.2385,
@@ -1586,7 +1586,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chay+Lap+Farmstay+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1617,7 +1617,7 @@
     "name": "Mường Thanh Luxury Nhật Lệ",
     "nameEn": "Mường Thanh Luxury Nhật Lệ",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "121 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "latitude": 17.4858,
     "longitude": 106.6243,
@@ -1632,7 +1632,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Muong+Thanh+Luxury+Nhat+Le",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1663,7 +1663,7 @@
     "name": "Commander Lodge Phong Nha",
     "nameEn": "Commander Lodge Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Hà Lời, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5882,
     "longitude": 106.2795,
@@ -1678,7 +1678,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Commander+Lodge+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1709,7 +1709,7 @@
     "name": "Poseidon Hotel Quảng Bình",
     "nameEn": "Poseidon Hotel Quảng Bình",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "45 Trương Pháp, Phường Hải Thành, TP. Đồng Hới",
     "latitude": 17.4792,
     "longitude": 106.6265,
@@ -1724,7 +1724,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Poseidon+Hotel+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1755,7 +1755,7 @@
     "name": "Royal Quang Binh Hotel",
     "nameEn": "Royal Quang Binh Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "46 Nguyễn Trãi, Phường Hải Đình, TP. Đồng Hới",
     "latitude": 17.4672,
     "longitude": 106.6235,
@@ -1770,7 +1770,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Royal+Quang+Binh+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1801,7 +1801,7 @@
     "name": "Sam Quang Binh Hotel",
     "nameEn": "Sam Quang Binh Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "118A Hữu Nghị, Phường Nam Lý, TP. Đồng Hới",
     "latitude": 17.4785,
     "longitude": 106.6095,
@@ -1816,7 +1816,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sam+Quang+Binh+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1847,7 +1847,7 @@
     "name": "Duy Tân Quảng Bình Resort",
     "nameEn": "Duy Tân Quảng Bình Resort",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
     "latitude": 17.4655,
     "longitude": 106.6385,
@@ -1862,7 +1862,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Duy+Tan+Quang+Binh+Resort",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1893,7 +1893,7 @@
     "name": "Lê Quý Đôn Boutique Hotel Đồng Hới",
     "nameEn": "Lê Quý Đôn Boutique Hotel Đồng Hới",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "12 Lê Quý Đôn, Phường Đồng Mỹ, TP. Đồng Hới",
     "latitude": 17.4705,
     "longitude": 106.6261,
@@ -1908,7 +1908,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Le+Quy+Don+Boutique+Hotel+Dong+Hoi",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1939,7 +1939,7 @@
     "name": "Oxalis Home Phong Nha",
     "nameEn": "Oxalis Home Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn Xuân Sơn, Xã Sơn Trạch, Huyện Bố Trạch",
     "latitude": 17.5858,
     "longitude": 106.2868,
@@ -1954,7 +1954,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Oxalis+Home+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1985,7 +1985,7 @@
     "name": "Sun Spa Resort Quảng Bình",
     "nameEn": "Sun Spa Resort Quảng Bình",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường Võ Nguyên Giáp, Mỹ Cảnh, Xã Bảo Ninh, TP. Đồng Hới",
     "latitude": 17.4752,
     "longitude": 106.6322,
@@ -2000,7 +2000,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sun+Spa+Resort+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2031,7 +2031,7 @@
     "name": "Meliá Vinpearl Quảng Bình",
     "nameEn": "Meliá Vinpearl Quảng Bình",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường Quách Xuân Kỳ, Phường Đồng Mỹ, TP. Đồng Hới",
     "latitude": 17.4688,
     "longitude": 106.6278,
@@ -2046,7 +2046,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Melia+Vinpearl+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2077,7 +2077,7 @@
     "name": "Gold Coast Hotel Resort & Spa",
     "nameEn": "Gold Coast Hotel Resort & Spa",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
     "latitude": 17.4638,
     "longitude": 106.6398,
@@ -2092,7 +2092,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Gold+Coast+Hotel+Resort+&+Spa+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2123,7 +2123,7 @@
     "name": "Celina Peninsula Resort Quảng Bình",
     "nameEn": "Celina Peninsula Resort Quảng Bình",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Đường Võ Nguyên Giáp, Xã Bảo Ninh, TP. Đồng Hới",
     "latitude": 17.4582,
     "longitude": 106.6435,
@@ -2138,7 +2138,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Celina+Peninsula+Resort+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2169,7 +2169,7 @@
     "name": "Blue Diamond Retreat Phong Nha",
     "nameEn": "Blue Diamond Retreat Phong Nha",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Thôn 2 Xuân Trạch, Xã Xuân Trạch, Huyện Bố Trạch",
     "latitude": 17.6125,
     "longitude": 106.2412,
@@ -2184,7 +2184,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Blue+Diamond+Retreat+Phong+Nha",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2215,7 +2215,7 @@
     "name": "Tú Làn Lodge",
     "nameEn": "Tú Làn Lodge",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Xã Tân Hóa, Huyện Minh Hóa",
     "latitude": 17.7712,
     "longitude": 106.0585,
@@ -2231,7 +2231,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tu+Lan+Lodge+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2262,7 +2262,7 @@
     "name": "Bang Onsen Spa & Resort",
     "nameEn": "Bang Onsen Spa & Resort",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Bản Chuôn, Xã Kim Thủy, Huyện Lệ Thủy",
     "latitude": 17.1352,
     "longitude": 106.6215,
@@ -2278,7 +2278,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bang+Onsen+Spa+&+Resort+Quang+Binh",
     "userProvidedTable": {
       "type": "user_provided_table",

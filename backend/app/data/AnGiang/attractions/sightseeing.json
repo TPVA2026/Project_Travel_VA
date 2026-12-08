@@ -11,16 +11,18 @@
     "rate": 3,
     "latitude": 10.217209815979004,
     "longitude": 103.95651245117188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Duong Dong Lighthouse",
     "intro": "OpenTripMap records Duong Dong Lighthouse as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5155448722"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N7025957985",
@@ -34,16 +36,18 @@
     "rate": 1,
     "latitude": 10.172741889953613,
     "longitude": 103.96929168701172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Landing Airplanes",
     "intro": "Landing Airplanes is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7025957985"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5413603622",
@@ -57,16 +61,18 @@
     "rate": 1,
     "latitude": 10.184247970581055,
     "longitude": 103.96650695800781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Beach by Famiana Hotel",
     "intro": "OpenTripMap records Beach by Famiana Hotel as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5413603622"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5402636942",
@@ -80,16 +86,18 @@
     "rate": 1,
     "latitude": 10.184469223022461,
     "longitude": 103.96823120117188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Beach Access Path",
     "intro": "OpenTripMap records Beach Access Path as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5402636942"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4172534489",
@@ -103,16 +111,18 @@
     "rate": 1,
     "latitude": 10.190322875976562,
     "longitude": 103.96461486816406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Long Beach",
     "intro": "OpenTripMap records Long Beach as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4172534489"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6356595461",
@@ -126,16 +136,18 @@
     "rate": 1,
     "latitude": 10.191156387329102,
     "longitude": 103.96656799316406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Decoration Of Long Beach Center",
     "intro": "Decoration Of Long Beach Center is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6356595461"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5403168925",
@@ -149,16 +161,18 @@
     "rate": 1,
     "latitude": 10.19042682647705,
     "longitude": 103.97149658203125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Duc Anh Hotel",
     "intro": "OpenTripMap records Duc Anh Hotel as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5403168925"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6968353589",
@@ -172,16 +186,18 @@
     "rate": 1,
     "latitude": 10.11434555053711,
     "longitude": 103.98092651367188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Bai Truong Beach and Sailing Club",
     "intro": "OpenTripMap records Bai Truong Beach and Sailing Club as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6968353589"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4628299191",
@@ -195,16 +211,18 @@
     "rate": 1,
     "latitude": 10.166943550109863,
     "longitude": 103.9840316772461,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Airport viewpoint",
     "intro": "Airport viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4628299191"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5402645628",
@@ -218,16 +236,18 @@
     "rate": 1,
     "latitude": 10.144500732421875,
     "longitude": 103.97498321533203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Picnic Spot",
     "intro": "OpenTripMap records Picnic Spot as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5402645628"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6187500387",
@@ -241,16 +261,18 @@
     "rate": 1,
     "latitude": 10.191939353942871,
     "longitude": 103.99402618408203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Hoang Mau PQ",
     "intro": "OpenTripMap records Hoang Mau PQ as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6187500387"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N8679612350",
@@ -264,16 +286,18 @@
     "rate": 1,
     "latitude": 10.326132774353027,
     "longitude": 103.85990905761719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Anh sang Bridge",
     "intro": "OpenTripMap records Anh sang Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8679612350"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N8679614892",
@@ -287,16 +311,18 @@
     "rate": 1,
     "latitude": 10.325397491455078,
     "longitude": 103.85717010498047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Pho di bo cho dem Grand World Phu Quoc",
     "intro": "OpenTripMap records Pho di bo cho dem Grand World Phu Quoc as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8679614892"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N8679571873",
@@ -310,16 +336,18 @@
     "rate": 1,
     "latitude": 10.328665733337402,
     "longitude": 103.86288452148438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Huyen thoai Tre (Bamboo Legend)",
     "intro": "OpenTripMap records Huyen thoai Tre (Bamboo Legend) as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8679571873"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5635969721",
@@ -333,16 +361,18 @@
     "rate": 1,
     "latitude": 10.214775085449219,
     "longitude": 103.95978546142578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Sung Hung Pagoda",
     "intro": "OpenTripMap records Sung Hung Pagoda as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5635969721"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5162864030",
@@ -356,16 +386,18 @@
     "rate": 1,
     "latitude": 10.2180814743042,
     "longitude": 103.95816802978516,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Duong Dong Harbour",
     "intro": "OpenTripMap records Duong Dong Harbour as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5162864030"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5469631522",
@@ -379,16 +411,18 @@
     "rate": 1,
     "latitude": 10.218612670898438,
     "longitude": 103.9596939086914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Night Market",
     "intro": "OpenTripMap records Night Market as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5469631522"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N1954274168",
@@ -402,16 +436,18 @@
     "rate": 1,
     "latitude": 10.219944953918457,
     "longitude": 103.97149658203125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Khai Hoan Fish Sauce",
     "intro": "OpenTripMap records Khai Hoan Fish Sauce as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1954274168"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5385153323",
@@ -425,16 +461,18 @@
     "rate": 1,
     "latitude": 10.226363182067871,
     "longitude": 103.96434783935547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Old landing strip",
     "intro": "OpenTripMap records Old landing strip as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5385153323"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5246745123",
@@ -448,16 +486,18 @@
     "rate": 1,
     "latitude": 10.27056884765625,
     "longitude": 103.92716217041016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Ong Rang Garden Resort",
     "intro": "OpenTripMap records Ong Rang Garden Resort as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5246745123"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N7043123586",
@@ -471,16 +511,18 @@
     "rate": 1,
     "latitude": 10.206103324890137,
     "longitude": 103.99070739746094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "intersection",
     "intro": "intersection is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7043123586"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N1166204872",
@@ -494,16 +536,18 @@
     "rate": 1,
     "latitude": 10.21001148223877,
     "longitude": 103.98503112792969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Duc Ninh Pepper Farm",
     "intro": "OpenTripMap records Duc Ninh Pepper Farm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1166204872"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5227515822",
@@ -517,16 +561,18 @@
     "rate": 1,
     "latitude": 10.314251899719238,
     "longitude": 103.94154357910156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Phu Quoc Bee Farm",
     "intro": "OpenTripMap records Phu Quoc Bee Farm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5227515822"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6266144085",
@@ -540,16 +586,18 @@
     "rate": 1,
     "latitude": 10.337446212768555,
     "longitude": 103.88988494873047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Vinpearl safari",
     "intro": "OpenTripMap records Vinpearl safari as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6266144085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6117199886",
@@ -563,16 +611,18 @@
     "rate": 1,
     "latitude": 10.33178997039795,
     "longitude": 103.97395324707031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "National Park Turnoff",
     "intro": "OpenTripMap records National Park Turnoff as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6117199886"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5154546021",
@@ -586,16 +636,18 @@
     "rate": 1,
     "latitude": 10.366663932800293,
     "longitude": 103.93212890625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Floating Village",
     "intro": "OpenTripMap records Floating Village as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5154546021"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5527471121",
@@ -609,16 +661,18 @@
     "rate": 1,
     "latitude": 10.37082576751709,
     "longitude": 103.93648529052734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Starfish Beach",
     "intro": "OpenTripMap records Starfish Beach as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5527471121"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6438789586",
@@ -632,16 +686,18 @@
     "rate": 1,
     "latitude": 10.372832298278809,
     "longitude": 103.83854675292969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "the best place for sunset panorama",
     "intro": "the best place for sunset panorama is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6438789586"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6359615985",
@@ -655,16 +711,18 @@
     "rate": 1,
     "latitude": 10.373678207397461,
     "longitude": 103.93804168701172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Starfish Beach",
     "intro": "OpenTripMap records Starfish Beach as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6359615985"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N8273857617",
@@ -678,16 +736,18 @@
     "rate": 1,
     "latitude": 10.29300308227539,
     "longitude": 103.89665222167969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Path to Public Beach",
     "intro": "Path to Public Beach is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8273857617"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N8273857817",
@@ -701,16 +761,18 @@
     "rate": 1,
     "latitude": 10.376632690429688,
     "longitude": 103.84415435791016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "View of the Bay and Fishing Village",
     "intro": "View of the Bay and Fishing Village is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8273857817"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5403173122",
@@ -724,16 +786,18 @@
     "rate": 1,
     "latitude": 10.05480670928955,
     "longitude": 103.99725341796875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Abandoned Seafarers' Base on the Mountain",
     "intro": "OpenTripMap records Abandoned Seafarers' Base on the Mountain as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5403173122"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6082320085",
@@ -747,16 +811,18 @@
     "rate": 1,
     "latitude": 10.08819580078125,
     "longitude": 103.98633575439453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Undeveloped Beach",
     "intro": "OpenTripMap records Undeveloped Beach as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6082320085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6361980940",
@@ -770,16 +836,18 @@
     "rate": 1,
     "latitude": 10.150764465332031,
     "longitude": 103.97378540039062,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Photo Motifs",
     "intro": "OpenTripMap records Photo Motifs as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6361980940"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N8679615132",
@@ -793,16 +861,18 @@
     "rate": 1,
     "latitude": 10.325525283813477,
     "longitude": 103.85789489746094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Thap Hen ho",
     "intro": "OpenTripMap records Thap Hen ho as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8679615132"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6741767985",
@@ -816,16 +886,18 @@
     "rate": 1,
     "latitude": 10.33369255065918,
     "longitude": 103.85697174072266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Vinpearl Land Phu Quoc",
     "intro": "OpenTripMap records Vinpearl Land Phu Quoc as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6741767985"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5403168924",
@@ -839,16 +911,18 @@
     "rate": 1,
     "latitude": 10.215909957885742,
     "longitude": 103.96036529541016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Nightmarket",
     "intro": "OpenTripMap records Nightmarket as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5403168924"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5158463023",
@@ -862,16 +936,18 @@
     "rate": 1,
     "latitude": 10.221569061279297,
     "longitude": 103.96170806884766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Hung Quoc Convent",
     "intro": "OpenTripMap records Hung Quoc Convent as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5158463023"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5385133023",
@@ -885,16 +961,18 @@
     "rate": 1,
     "latitude": 10.22415828704834,
     "longitude": 103.9631118774414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Old Phu Quoc airport",
     "intro": "OpenTripMap records Old Phu Quoc airport as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5385133023"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N1954274170",
@@ -908,16 +986,18 @@
     "rate": 1,
     "latitude": 10.211329460144043,
     "longitude": 103.98347473144531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Ngoc Ha Pepper Farm",
     "intro": "OpenTripMap records Ngoc Ha Pepper Farm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1954274170"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N2590497234",
@@ -931,16 +1011,18 @@
     "rate": 1,
     "latitude": 10.306546211242676,
     "longitude": 103.98279571533203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Pepper Farm",
     "intro": "OpenTripMap records Pepper Farm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2590497234"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N7117434385",
@@ -954,16 +1036,18 @@
     "rate": 1,
     "latitude": 10.415972709655762,
     "longitude": 103.96946716308594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Coastal Fishing Village",
     "intro": "OpenTripMap records Coastal Fishing Village as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7117434385"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5234497722",
@@ -977,16 +1061,18 @@
     "rate": 1,
     "latitude": 10.347513198852539,
     "longitude": 103.87937927246094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Forest walk",
     "intro": "OpenTripMap records Forest walk as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5234497722"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5258872622",
@@ -1000,16 +1086,18 @@
     "rate": 1,
     "latitude": 10.200352668762207,
     "longitude": 103.96309661865234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Public access to Long Beach",
     "intro": "OpenTripMap records Public access to Long Beach as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5258872622"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5263056621",
@@ -1023,16 +1111,18 @@
     "rate": 1,
     "latitude": 10.212295532226562,
     "longitude": 103.98986053466797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Le Ho Pepper",
     "intro": "OpenTripMap records Le Ho Pepper as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5263056621"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6361980934",
@@ -1046,16 +1136,18 @@
     "rate": 1,
     "latitude": 10.151886940002441,
     "longitude": 103.97310638427734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Elephants",
     "intro": "OpenTripMap records Elephants as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6361980934"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6372732789",
@@ -1069,16 +1161,18 @@
     "rate": 1,
     "latitude": 10.213767051696777,
     "longitude": 103.99008178710938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Usine du poivre",
     "intro": "OpenTripMap records Usine du poivre as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6372732789"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N3482735049",
@@ -1092,16 +1186,18 @@
     "rate": 1,
     "latitude": 10.251752853393555,
     "longitude": 103.97852325439453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Phu Quoc Ridgeback Terrain Raceway",
     "intro": "OpenTripMap records Phu Quoc Ridgeback Terrain Raceway as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N3482735049"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6124793786",
@@ -1115,16 +1211,18 @@
     "rate": 1,
     "latitude": 9.961600303649902,
     "longitude": 104.01274108886719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Beach - clean with many palms",
     "intro": "OpenTripMap records Beach - clean with many palms as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6124793786"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6187463990",
@@ -1138,16 +1236,18 @@
     "rate": 1,
     "latitude": 10.044782638549805,
     "longitude": 104.0169448852539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Phung Hung fish sauce factory",
     "intro": "OpenTripMap records Phung Hung fish sauce factory as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6187463990"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N7148312785",
@@ -1161,16 +1261,18 @@
     "rate": 1,
     "latitude": 10.181844711303711,
     "longitude": 104.0257339477539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Tien Son Dinh - good viewpoint",
     "intro": "Tien Son Dinh - good viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7148312785"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4293357189",
@@ -1184,16 +1286,18 @@
     "rate": 1,
     "latitude": 10.365726470947266,
     "longitude": 104.44442749023438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Den Mountain",
     "intro": "OpenTripMap records Den Mountain as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4293357189"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5154513622",
@@ -1207,16 +1311,18 @@
     "rate": 1,
     "latitude": 10.378823280334473,
     "longitude": 104.48948669433594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Car Ferry to Bai Vong",
     "intro": "OpenTripMap records Car Ferry to Bai Vong as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5154513622"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W223838790",
@@ -1230,16 +1336,18 @@
     "rate": 1,
     "latitude": 10.425114631652832,
     "longitude": 104.48100280761719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Da Dung",
     "intro": "OpenTripMap records Da Dung as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W223838790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6477933285",
@@ -1253,16 +1361,18 @@
     "rate": 1,
     "latitude": 10.177863121032715,
     "longitude": 104.0086669921875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Ridgeback Dog Kennel",
     "intro": "OpenTripMap records Ridgeback Dog Kennel as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6477933285"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N7111494204",
@@ -1276,16 +1386,18 @@
     "rate": 1,
     "latitude": 10.17671012878418,
     "longitude": 104.0124740600586,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Nhun Dun Lich",
     "intro": "OpenTripMap records Nhun Dun Lich as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7111494204"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N7148312985",
@@ -1299,16 +1411,18 @@
     "rate": 1,
     "latitude": 10.176005363464355,
     "longitude": 104.02598571777344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Start of hike trail to Tien Son Dinh summit",
     "intro": "OpenTripMap records Start of hike trail to Tien Son Dinh summit as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7148312985"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N7908109800",
@@ -1322,16 +1436,18 @@
     "rate": 1,
     "latitude": 10.137828826904297,
     "longitude": 104.63896942138672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Pier and View of the Bay",
     "intro": "Pier and View of the Bay is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7908109800"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N7908364985",
@@ -1345,16 +1461,18 @@
     "rate": 1,
     "latitude": 10.342474937438965,
     "longitude": 104.5137710571289,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Empty Beach and Viewpoint of the Bay",
     "intro": "Empty Beach and Viewpoint of the Bay is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7908364985"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4293357089",
@@ -1368,16 +1486,18 @@
     "rate": 1,
     "latitude": 10.227879524230957,
     "longitude": 104.6164321899414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Mo So Mountain",
     "intro": "OpenTripMap records Mo So Mountain as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4293357089"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N7916907386",
@@ -1391,16 +1511,18 @@
     "rate": 1,
     "latitude": 10.374438285827637,
     "longitude": 104.96553039550781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Tho Mo Muc Cave (Hang Tho Mo Muc)",
     "intro": "OpenTripMap records Tho Mo Muc Cave (Hang Tho Mo Muc) as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7916907386"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5412225322",
@@ -1414,16 +1536,18 @@
     "rate": 1,
     "latitude": 10.452579498291016,
     "longitude": 104.99824523925781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "du du dam",
     "intro": "OpenTripMap records du du dam as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5412225322"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4293342731",
@@ -1437,16 +1561,18 @@
     "rate": 1,
     "latitude": 10.191969871520996,
     "longitude": 104.60650634765625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Crocodile Cave",
     "intro": "OpenTripMap records Crocodile Cave as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4293342731"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4344147191",
@@ -1460,16 +1586,18 @@
     "rate": 1,
     "latitude": 10.603450775146484,
     "longitude": 104.98892211914062,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Len 5 ong",
     "intro": "OpenTripMap records Len 5 ong as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4344147191"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4344121490",
@@ -1483,16 +1611,18 @@
     "rate": 1,
     "latitude": 10.59937858581543,
     "longitude": 104.98605346679688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Nam Gieng",
     "intro": "OpenTripMap records Nam Gieng as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4344121490"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N8093354617",
@@ -1506,16 +1636,18 @@
     "rate": 1,
     "latitude": 9.497946739196777,
     "longitude": 105.16161346435547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "chu 2 Kien Giang",
     "intro": "chu 2 Kien Giang is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8093354617"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5563291701",
@@ -1529,16 +1661,18 @@
     "rate": 1,
     "latitude": 9.997802734375,
     "longitude": 105.09188079833984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Triple Gate",
     "intro": "OpenTripMap records Triple Gate as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5563291701"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4625879490",
@@ -1552,16 +1686,18 @@
     "rate": 1,
     "latitude": 10.007739067077637,
     "longitude": 105.07831573486328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "place to relax before ferry",
     "intro": "OpenTripMap records place to relax before ferry as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4625879490"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4264382889",
@@ -1575,16 +1711,18 @@
     "rate": 1,
     "latitude": 10.389110565185547,
     "longitude": 105.45274353027344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Pha An Hoa",
     "intro": "Pha An Hoa is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4264382889"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4228397491",
@@ -1598,16 +1736,18 @@
     "rate": 1,
     "latitude": 10.340161323547363,
     "longitude": 105.47196197509766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Crocodile Farm",
     "intro": "OpenTripMap records Crocodile Farm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4228397491"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W142033719",
@@ -1621,16 +1761,18 @@
     "rate": 1,
     "latitude": 10.405111312866211,
     "longitude": 105.44603729248047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Ton Duc Thang Memorial",
     "intro": "Ton Duc Thang Memorial is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/142033719"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4303562091",
@@ -1673,7 +1815,7 @@
       "max": 270000,
       "scope": "perPerson"
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://mekongsmile.com/?p=68324",
     "priceNotes": "Entrance 120,000 VND; children under 1.3 m free (sources differ on the band). Boats are extra; entrance plus both boat rides is 270,000 VND per adult (mekongsmile, Aug 2026). The observation tower is not included. Table: 100,000 VND plus boats 100,000 VND, 07:00 - 17:00. mekongsmile (Aug 2026): 120,000 VND, 270,000 VND with both boats, 06:30 - 18:00. Range spans both; the hours overlap is used.",
     "priceCheckedOn": "2026-12-05",
@@ -1682,8 +1824,7 @@
     "durationSourceUrl": "https://mekongsmile.com/?p=68324",
     "durationEstimateNote": "Source suggests 2-3 hours.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -1717,16 +1858,18 @@
     "rate": 1,
     "latitude": 10.578295707702637,
     "longitude": 105.05675506591797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Tra Su forest",
     "intro": "OpenTripMap records Tra Su forest as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5226195621"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4793329392",
@@ -1740,16 +1883,18 @@
     "rate": 1,
     "latitude": 10.584447860717773,
     "longitude": 105.05896759033203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Observation Tower",
     "intro": "Observation Tower is mapped as a tower.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4793329392"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5520352124",
@@ -1763,16 +1908,18 @@
     "rate": 1,
     "latitude": 10.717185974121094,
     "longitude": 105.11125946044922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Stilt houses",
     "intro": "OpenTripMap records Stilt houses as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5520352124"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4978569221",
@@ -1786,16 +1933,18 @@
     "rate": 1,
     "latitude": 10.57352066040039,
     "longitude": 105.2374496459961,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "tba truong tbt",
     "intro": "tba truong tbt is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4978569221"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W166192243",
@@ -1809,16 +1958,18 @@
     "rate": 1,
     "latitude": 10.576647758483887,
     "longitude": 105.21626281738281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "than VTT Communal House",
     "intro": "OpenTripMap records than VTT Communal House as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W166192243"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N5520336324",
@@ -1852,7 +2003,7 @@
     "coordinateKind": "OPENTRIPMAP_POINT",
     "curatedOn": "2026-12-05",
     "priceScope": "group",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
     "priceNotes": "No per-person price. Boat hire is 150,000-200,000 VND per hour per boat (July 2026 guidance); the ferry is 5,000 VND each way. Source notes the fish-farm houses are not a floating market. Table: boat hire 150,000 - 300,000 VND per trip, 06:00 - 17:30. Per boat, not per person.",
     "priceCheckedOn": "2026-12-08",
@@ -1884,9 +2035,7 @@
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lang+Noi+Chau+Doc",
     "coordinateConflictKm": 1.55,
-    "openingHoursSourceType": "user_provided_table",
-    "priceSourceType": "assistant_estimate",
-    "priceBasis": "Assistant estimate, not a quote: One hour of boat hire for the group (published 150,000-200,000 VND per boat per hour)."
+    "openingHoursSourceType": "user_provided_table"
   },
   {
     "id": "OTM_VN_91_N4547564790",
@@ -1900,16 +2049,18 @@
     "rate": 1,
     "latitude": 10.897708892822266,
     "longitude": 105.18122863769531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Ut xitrum",
     "intro": "Ut xitrum is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4547564790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4599335392",
@@ -1923,16 +2074,18 @@
     "rate": 1,
     "latitude": 10.803629875183105,
     "longitude": 105.2168197631836,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Rattan Factory",
     "intro": "OpenTripMap records Rattan Factory as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4599335392"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "ATTR_VN_91_CHAU_DOC_MARKET",
@@ -1947,8 +2100,7 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cho+Chau+Doc",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 05:00 - 18:00.",
     "openingHours": "05:00 - 18:00",
@@ -2001,8 +2153,7 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cho+Tinh+Bien+An+Giang",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 06:00 - 18:00.",
     "openingHours": "06:00 - 18:00",

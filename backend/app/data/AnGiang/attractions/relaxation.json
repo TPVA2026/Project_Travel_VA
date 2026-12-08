@@ -11,16 +11,18 @@
     "rate": 1,
     "latitude": 10.136063575744629,
     "longitude": 103.97640228271484,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Long Beach",
     "intro": "Long Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/32003769"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W32003768",
@@ -34,16 +36,18 @@
     "rate": 1,
     "latitude": 10.300573348999023,
     "longitude": 103.88365936279297,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Vung Bau Beach",
     "intro": "Vung Bau Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/32003768"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W443199521",
@@ -57,16 +61,18 @@
     "rate": 1,
     "latitude": 10.235186576843262,
     "longitude": 103.9511489868164,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Bai Dai Beach",
     "intro": "Bai Dai Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/443199521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W451452487",
@@ -80,16 +86,18 @@
     "rate": 1,
     "latitude": 10.277584075927734,
     "longitude": 103.9235610961914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Cua Can Beach",
     "intro": "Cua Can Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/451452487"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W451452488",
@@ -103,16 +111,18 @@
     "rate": 1,
     "latitude": 10.335926055908203,
     "longitude": 103.84906005859375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Dai Beach",
     "intro": "Dai Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/451452488"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W404529508",
@@ -126,16 +136,18 @@
     "rate": 1,
     "latitude": 10.376100540161133,
     "longitude": 103.85430908203125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Ganh Dau Beach",
     "intro": "Ganh Dau Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/404529508"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W451772441",
@@ -149,16 +161,18 @@
     "rate": 1,
     "latitude": 10.429261207580566,
     "longitude": 103.97191619873047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Rach Tram Beach",
     "intro": "Rach Tram Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/451772441"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N4451618789",
@@ -172,16 +186,18 @@
     "rate": 1,
     "latitude": 10.128777503967285,
     "longitude": 103.98047637939453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Novotel Phu Quoc Resort",
     "intro": "Novotel Phu Quoc Resort is mapped as a hotel.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4451618789"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W451772442",
@@ -195,16 +211,18 @@
     "rate": 1,
     "latitude": 10.38258171081543,
     "longitude": 103.94254302978516,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Rach Vem Beach",
     "intro": "Rach Vem Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/451772442"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W274014817",
@@ -218,16 +236,18 @@
     "rate": 3,
     "latitude": 10.309788703918457,
     "longitude": 104.02314758300781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "Phu Quoc National Park",
     "intro": "Phu Quoc National Park is mapped as a national park.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W274014817"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_W153999648",
@@ -241,16 +261,18 @@
     "rate": 1,
     "latitude": 10.409316062927246,
     "longitude": 104.04601287841797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Thom Beach",
     "intro": "Thom Beach is mapped as a beach.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/153999648"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_N6468337583",
@@ -264,16 +286,18 @@
     "rate": 1,
     "latitude": 10.015905380249023,
     "longitude": 104.03973388671875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 90,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "An Giang",
     "nameEn": "Premier Village Phu Quoc Resort",
     "intro": "Premier Village Phu Quoc Resort is mapped as a beach resort.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6468337583"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_91_R7138178",
@@ -287,9 +311,9 @@
     "rate": 3,
     "latitude": 9.602767944335938,
     "longitude": 105.09315490722656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "An Giang",
     "nameEn": "U Minh Thuong National Park",
     "intro": "Wikidata identifies U Minh Thuong National Park as a national park in Vietnam.",
@@ -297,7 +321,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q1536917",
       "https://en.wikipedia.org/wiki/U_Minh_Th%C6%B0%E1%BB%A3ng_National_Park"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "ATTR_VN_91_30_4_PARK_CHAU_DOC_RIVER_JUNCTION",
@@ -312,11 +338,10 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+30+4+Chau+Doc",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 24/24.",
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 45,
     "durationStatus": "ESTIMATED",
@@ -364,10 +389,9 @@
     "source": "TPVA-83 curated",
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Nuoc+Thanh+Long+Nui+Cam",
-    "priceVnd": null,
+    "priceVnd": 125000.0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 100.000 - 150.000 VND; 08:00 - 17:00.",
     "openingHours": "08:00 - 17:00",

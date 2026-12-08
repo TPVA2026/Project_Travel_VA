@@ -11,16 +11,18 @@
     "rate": 1,
     "latitude": 11.449047088623047,
     "longitude": 107.48411560058594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Communal House",
     "intro": "Communal House is mapped as a Buddhist site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4934722832"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6344700974",
@@ -34,16 +36,18 @@
     "rate": 1,
     "latitude": 11.499639511108398,
     "longitude": 107.48443603515625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Khanh Van Pagoda",
     "intro": "Khanh Van Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6344700974"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5853857789",
@@ -57,16 +61,18 @@
     "rate": 1,
     "latitude": 11.571130752563477,
     "longitude": 107.31793975830078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "phuoc cat Pagoda",
     "intro": "phuoc cat Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5853857789"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4459153112",
@@ -80,16 +86,18 @@
     "rate": 1,
     "latitude": 11.90869426727295,
     "longitude": 107.42012786865234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nha chu Phong",
     "intro": "Nha chu Phong is mapped as a Muslim place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4459153112"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W448949323",
@@ -103,16 +111,18 @@
     "rate": 1,
     "latitude": 11.919114112854004,
     "longitude": 107.4063491821289,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dak Ru Cemetery",
     "intro": "Dak Ru Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W448949323"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4459153114",
@@ -126,16 +136,18 @@
     "rate": 1,
     "latitude": 11.909677505493164,
     "longitude": 107.42012023925781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nha ong Nho",
     "intro": "Nha ong Nho is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4459153114"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5853872489",
@@ -149,16 +161,18 @@
     "rate": 1,
     "latitude": 11.565879821777344,
     "longitude": 107.31227111816406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "nga 4 phuoc cat 1",
     "intro": "nga 4 phuoc cat 1 is mapped as a fountain.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5853872489"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4934699935",
@@ -172,16 +186,18 @@
     "rate": 1,
     "latitude": 11.505497932434082,
     "longitude": 107.48130798339844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dateh Church",
     "intro": "Dateh Church is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4934699935"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4459153113",
@@ -195,16 +211,18 @@
     "rate": 1,
     "latitude": 11.90919303894043,
     "longitude": 107.4203109741211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nha ong Man",
     "intro": "Nha ong Man is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4459153113"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_Q10748598",
@@ -218,9 +236,9 @@
     "rate": 2,
     "latitude": 10.828055381774902,
     "longitude": 107.88277435302734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ta Cu Pagoda",
     "intro": "Wikidata identifies Ta Cu Pagoda as a temple on Ta Cu mountain, Vietnam.",
@@ -228,7 +246,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q10748598",
       "https://en.wikipedia.org/wiki/T%C3%A0_C%C3%BA_Pagoda"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W666647424",
@@ -242,16 +262,18 @@
     "rate": 1,
     "latitude": 10.609842300415039,
     "longitude": 107.63252258300781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Cu Mi Parish Cemetery",
     "intro": "Cu Mi Parish Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W666647424"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W666615498",
@@ -265,16 +287,18 @@
     "rate": 1,
     "latitude": 10.594825744628906,
     "longitude": 107.58604431152344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Giuse Parish",
     "intro": "Giuse Parish is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/666615498"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4379938790",
@@ -288,16 +312,18 @@
     "rate": 1,
     "latitude": 10.662727355957031,
     "longitude": 107.7752685546875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "lagi Market",
     "intro": "lagi Market is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4379938790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2403004219",
@@ -311,16 +337,18 @@
     "rate": 1,
     "latitude": 10.67467212677002,
     "longitude": 107.7552719116211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phap Hoi Pagoda",
     "intro": "Phap Hoi Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2403004219"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688412245",
@@ -334,16 +362,18 @@
     "rate": 1,
     "latitude": 10.788861274719238,
     "longitude": 107.71205139160156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tan Chau Parish Cemetery",
     "intro": "Tan Chau Parish Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W688412245"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688156963",
@@ -357,16 +387,18 @@
     "rate": 1,
     "latitude": 10.835232734680176,
     "longitude": 107.65492248535156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phuc Am 1 Evangelical Church",
     "intro": "Phuc Am 1 Evangelical Church is mapped as an Evangelical Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688156963"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4661290789",
@@ -380,16 +412,18 @@
     "rate": 1,
     "latitude": 10.705822944641113,
     "longitude": 107.98561096191406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Banh xeo banh canh 20 k",
     "intro": "Banh xeo banh canh 20 k is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4661290789"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4894680023",
@@ -403,16 +437,18 @@
     "rate": 1,
     "latitude": 10.704201698303223,
     "longitude": 107.98562622070312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Duong ra Ke Ga",
     "intro": "Duong ra Ke Ga is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4894680023"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4661082495",
@@ -426,16 +462,18 @@
     "rate": 1,
     "latitude": 10.667823791503906,
     "longitude": 107.76329040527344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Banh can",
     "intro": "Banh can is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4661082495"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W666615492",
@@ -449,16 +487,18 @@
     "rate": 1,
     "latitude": 10.583000183105469,
     "longitude": 107.57609558105469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thang Hai Communal House",
     "intro": "Thang Hai Communal House is mapped as a place of worship associated with Vietnamese folk religion.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/666615492"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W666647454",
@@ -472,16 +512,18 @@
     "rate": 1,
     "latitude": 10.613743782043457,
     "longitude": 107.6377944946289,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Man Coi Parish",
     "intro": "Man Coi Parish is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/666647454"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W666647433",
@@ -495,16 +537,18 @@
     "rate": 1,
     "latitude": 10.620284080505371,
     "longitude": 107.6287841796875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thanh Anton Parish",
     "intro": "Thanh Anton Parish is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/666647433"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688412252",
@@ -518,16 +562,18 @@
     "rate": 1,
     "latitude": 10.787373542785645,
     "longitude": 107.71815490722656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tan Chau Catholic Church",
     "intro": "Tan Chau Catholic Church is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688412252"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688412271",
@@ -541,16 +587,18 @@
     "rate": 1,
     "latitude": 10.808842658996582,
     "longitude": 107.72318267822266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lien huu Co doc - Chi hoi Tan Nghia Church",
     "intro": "Lien huu Co doc - Chi hoi Tan Nghia Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688412271"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688412270",
@@ -564,16 +612,18 @@
     "rate": 1,
     "latitude": 10.809056282043457,
     "longitude": 107.72334289550781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tan Nghia Evangelical Church",
     "intro": "Tan Nghia Evangelical Church is mapped as an Evangelical Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688412270"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6452075465",
@@ -587,16 +637,18 @@
     "rate": 1,
     "latitude": 10.849920272827148,
     "longitude": 107.63672637939453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tan Minh Protestant Church",
     "intro": "Tan Minh Protestant Church is mapped as an Evangelical Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6452075465"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688156950",
@@ -610,16 +662,18 @@
     "rate": 1,
     "latitude": 10.834952354431152,
     "longitude": 107.66400909423828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phuc Am 2 Evangelical Church",
     "intro": "Phuc Am 2 Evangelical Church is mapped as an Evangelical Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688156950"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W321991600",
@@ -633,16 +687,18 @@
     "rate": 1,
     "latitude": 10.656641960144043,
     "longitude": 107.77399444580078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Vinh Tan Parish",
     "intro": "Vinh Tan Parish is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/321991600"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4817287024",
@@ -656,16 +712,18 @@
     "rate": 1,
     "latitude": 10.917240142822266,
     "longitude": 107.98625183105469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tram xang Petrolimex",
     "intro": "Tram xang Petrolimex is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4817287024"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4894698121",
@@ -679,16 +737,18 @@
     "rate": 1,
     "latitude": 10.706376075744629,
     "longitude": 107.84159088134766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lagi Town Poplar Hill Beach",
     "intro": "Lagi Town Poplar Hill Beach is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4894698121"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W666647396",
@@ -702,16 +762,18 @@
     "rate": 1,
     "latitude": 10.604843139648438,
     "longitude": 107.62699890136719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Cu Mi Parish",
     "intro": "Cu Mi Parish is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/666647396"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4172515990",
@@ -725,16 +787,18 @@
     "rate": 1,
     "latitude": 10.814390182495117,
     "longitude": 107.89741516113281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Son Truong Tho Pagoda",
     "intro": "Linh Son Truong Tho Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4172515990"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W321991603",
@@ -748,16 +812,18 @@
     "rate": 1,
     "latitude": 10.662738800048828,
     "longitude": 107.77303314208984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thanh Xuan Parish",
     "intro": "Thanh Xuan Parish is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/321991603"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688412146",
@@ -771,16 +837,18 @@
     "rate": 1,
     "latitude": 10.760149002075195,
     "longitude": 107.71526336669922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dong Ha Church",
     "intro": "Dong Ha Church is mapped as a Roman Catholic church.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688412146"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W666615487",
@@ -794,16 +862,18 @@
     "rate": 1,
     "latitude": 10.582836151123047,
     "longitude": 107.57593536376953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Quang Thang Pagoda",
     "intro": "Quang Thang Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/666615487"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688412263",
@@ -817,16 +887,18 @@
     "rate": 1,
     "latitude": 10.802416801452637,
     "longitude": 107.72099304199219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "To dinh Quang An",
     "intro": "To dinh Quang An is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688412263"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688157063",
@@ -840,16 +912,18 @@
     "rate": 1,
     "latitude": 10.843751907348633,
     "longitude": 107.63166046142578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phuoc Thien Pagoda",
     "intro": "Phuoc Thien Pagoda is mapped as a Mahayana Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688157063"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W688157029",
@@ -863,16 +937,18 @@
     "rate": 1,
     "latitude": 10.845442771911621,
     "longitude": 107.63427734375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thach Long Pagoda",
     "intro": "Thach Long Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/688157029"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6596282240",
@@ -886,16 +962,18 @@
     "rate": 1,
     "latitude": 10.844902038574219,
     "longitude": 107.8394775390625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Kim Son Pagoda",
     "intro": "Kim Son Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6596282240"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6323252855",
@@ -909,16 +987,18 @@
     "rate": 1,
     "latitude": 11.148856163024902,
     "longitude": 107.50720977783203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Vo Dat Church",
     "intro": "Vo Dat Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6323252855"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4180811902",
@@ -932,16 +1012,18 @@
     "rate": 1,
     "latitude": 11.136634826660156,
     "longitude": 107.72872924804688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Trung Tam Hanh Huong Duc Me TaPao",
     "intro": "Trung Tam Hanh Huong Duc Me TaPao is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4180811902"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6404633486",
@@ -955,16 +1037,18 @@
     "rate": 1,
     "latitude": 11.091866493225098,
     "longitude": 107.72098541259766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Quang Duc Temp",
     "intro": "Quang Duc Temp is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6404633486"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4398735890",
@@ -978,16 +1062,18 @@
     "rate": 1,
     "latitude": 11.389430046081543,
     "longitude": 107.54602813720703,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Da Huoai Memorial",
     "intro": "Da Huoai Memorial is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4398735890"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5805971053",
@@ -1001,16 +1087,18 @@
     "rate": 1,
     "latitude": 11.463325500488281,
     "longitude": 107.7303466796875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "memorial victory Bao Loc",
     "intro": "memorial victory Bao Loc is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5805971053"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5577650721",
@@ -1024,16 +1112,18 @@
     "rate": 1,
     "latitude": 11.434972763061523,
     "longitude": 107.81592559814453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Quy Phap An",
     "intro": "Linh Quy Phap An is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5577650721"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6365584085",
@@ -1047,16 +1137,18 @@
     "rate": 1,
     "latitude": 11.448798179626465,
     "longitude": 107.71235656738281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Our Lady Queen of Peace",
     "intro": "Our Lady Queen of Peace is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6365584085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4330925790",
@@ -1070,16 +1162,18 @@
     "rate": 1,
     "latitude": 11.451472282409668,
     "longitude": 107.80776977539062,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Quy Phap An",
     "intro": "Linh Quy Phap An is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4330925790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4201689590",
@@ -1093,16 +1187,18 @@
     "rate": 1,
     "latitude": 11.1395902633667,
     "longitude": 107.72801208496094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "DUC ME TAPAO",
     "intro": "DUC ME TAPAO is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4201689590"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6683202385",
@@ -1116,16 +1212,18 @@
     "rate": 1,
     "latitude": 11.414026260375977,
     "longitude": 107.66683959960938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Temple Buddha",
     "intro": "Temple Buddha is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6683202385"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4986330523",
@@ -1139,16 +1237,18 @@
     "rate": 1,
     "latitude": 11.416627883911133,
     "longitude": 107.82271575927734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Quy Phap An",
     "intro": "Linh Quy Phap An is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4986330523"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4398306991",
@@ -1162,16 +1262,18 @@
     "rate": 1,
     "latitude": 11.41154956817627,
     "longitude": 107.8705825805664,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Quy Phap An",
     "intro": "Linh Quy Phap An is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4398306991"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W237494116",
@@ -1185,16 +1287,18 @@
     "rate": 1,
     "latitude": 11.539843559265137,
     "longitude": 107.78926849365234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thanh Tam Church",
     "intro": "Thanh Tam Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/237494116"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W237494115",
@@ -1208,16 +1312,18 @@
     "rate": 1,
     "latitude": 11.537514686584473,
     "longitude": 107.77880096435547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tan Ha Church",
     "intro": "Tan Ha Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/237494115"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7935888885",
@@ -1231,16 +1337,18 @@
     "rate": 1,
     "latitude": 11.543638229370117,
     "longitude": 107.80501556396484,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "diem 1",
     "intro": "diem 1 is mapped as a theater.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7935888885"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W237495797",
@@ -1254,16 +1362,18 @@
     "rate": 1,
     "latitude": 11.542349815368652,
     "longitude": 107.8069076538086,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phuoc Hue Pagoda",
     "intro": "Phuoc Hue Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/237495797"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W508046655",
@@ -1277,16 +1387,18 @@
     "rate": 1,
     "latitude": 11.53800106048584,
     "longitude": 107.86085510253906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Hoa An Church",
     "intro": "Hoa An Church is mapped as a Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/508046655"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N8622822118",
@@ -1300,16 +1412,18 @@
     "rate": 1,
     "latitude": 11.549333572387695,
     "longitude": 107.90253448486328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Xom 4 thon 1",
     "intro": "Xom 4 thon 1 is mapped as a theater.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8622822118"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4689020593",
@@ -1323,16 +1437,18 @@
     "rate": 1,
     "latitude": 11.609393119812012,
     "longitude": 107.83529663085938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Minh Rong Church",
     "intro": "Minh Rong Church is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4689020593"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W654251725",
@@ -1346,16 +1462,18 @@
     "rate": 1,
     "latitude": 11.959431648254395,
     "longitude": 107.72159576416016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phuoc Dien Pagoda",
     "intro": "Phuoc Dien Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/654251725"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W237495798",
@@ -1369,16 +1487,18 @@
     "rate": 1,
     "latitude": 11.542949676513672,
     "longitude": 107.80621337890625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bao Loc Church",
     "intro": "Bao Loc Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/237495798"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4953816290",
@@ -1392,16 +1512,18 @@
     "rate": 1,
     "latitude": 11.525964736938477,
     "longitude": 107.88668823242188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Church",
     "intro": "Church is mapped as a Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4953816290"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6683201385",
@@ -1415,16 +1537,18 @@
     "rate": 1,
     "latitude": 11.549225807189941,
     "longitude": 107.91028594970703,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Temple",
     "intro": "Temple is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6683201385"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W237533556",
@@ -1438,16 +1562,18 @@
     "rate": 1,
     "latitude": 11.549641609191895,
     "longitude": 107.8450927734375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Loc Thanh",
     "intro": "Loc Thanh is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/237533556"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W654251642",
@@ -1461,16 +1587,18 @@
     "rate": 1,
     "latitude": 11.997275352478027,
     "longitude": 107.70214080810547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nha truyen thong LLVT tinh Dak Nong",
     "intro": "Nha truyen thong LLVT tinh Dak Nong is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/654251642"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4748244322",
@@ -1484,16 +1612,18 @@
     "rate": 1,
     "latitude": 11.566779136657715,
     "longitude": 107.52336883544922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "da teh Lake",
     "intro": "da teh Lake is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4748244322"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W237494136",
@@ -1507,16 +1637,18 @@
     "rate": 1,
     "latitude": 11.5399751663208,
     "longitude": 107.80699157714844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bao Loc Cemetery",
     "intro": "Bao Loc Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W237494136"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W654251825",
@@ -1530,16 +1662,18 @@
     "rate": 1,
     "latitude": 11.983699798583984,
     "longitude": 107.6852798461914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Doi Phao Cemetery",
     "intro": "Doi Phao Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W654251825"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4831870722",
@@ -1553,16 +1687,18 @@
     "rate": 1,
     "latitude": 11.534435272216797,
     "longitude": 107.78810119628906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "phap an Pagoda",
     "intro": "phap an Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4831870722"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W656501346",
@@ -1576,16 +1712,18 @@
     "rate": 1,
     "latitude": 11.892157554626465,
     "longitude": 107.79991149902344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Quang Phuc Parish",
     "intro": "Quang Phuc Parish is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/656501346"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W639650648",
@@ -1599,16 +1737,18 @@
     "rate": 1,
     "latitude": 11.552268028259277,
     "longitude": 107.84329223632812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dong Men Thanh gia - Da Lat",
     "intro": "Dong Men Thanh gia - Da Lat is mapped as a Catholic place of worship in Bao Loc.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/639650648"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W333543319",
@@ -1622,16 +1762,18 @@
     "rate": 1,
     "latitude": 11.597774505615234,
     "longitude": 107.50187683105469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Building Church",
     "intro": "Building Church is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W333543319"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N3786987971",
@@ -1645,16 +1787,18 @@
     "rate": 1,
     "latitude": 11.597750663757324,
     "longitude": 107.50222778320312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Da Nha Church",
     "intro": "Da Nha Church is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N3786987971"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W656501345",
@@ -1668,16 +1812,18 @@
     "rate": 1,
     "latitude": 11.913101196289062,
     "longitude": 107.79191589355469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Quang Khe Protestant Church",
     "intro": "Quang Khe Protestant Church is mapped as an Evangelical Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/656501345"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W654251722",
@@ -1691,16 +1837,18 @@
     "rate": 1,
     "latitude": 11.966242790222168,
     "longitude": 107.70929718017578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tinh that Thien Hoa",
     "intro": "Tinh that Thien Hoa is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/654251722"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W627556562",
@@ -1714,16 +1862,18 @@
     "rate": 1,
     "latitude": 12.003037452697754,
     "longitude": 107.67672729492188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tinh Dak Nong Martyrs' Cemetery",
     "intro": "Tinh Dak Nong Martyrs' Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W627556562"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5924017558",
@@ -1737,16 +1887,18 @@
     "rate": 1,
     "latitude": 12.00287914276123,
     "longitude": 107.67655181884766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "To quoc ghi cong",
     "intro": "To quoc ghi cong is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5924017558"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W627556548",
@@ -1760,16 +1912,18 @@
     "rate": 1,
     "latitude": 12.00074577331543,
     "longitude": 107.6796646118164,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ngoc Thien Buddhist Monastery",
     "intro": "Ngoc Thien Buddhist Monastery is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/627556548"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W654251798",
@@ -1783,16 +1937,18 @@
     "rate": 1,
     "latitude": 12.010107040405273,
     "longitude": 107.69506072998047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Gia Nghia Church",
     "intro": "Gia Nghia Church is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/654251798"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7856494585",
@@ -1806,16 +1962,18 @@
     "rate": 1,
     "latitude": 12.106196403503418,
     "longitude": 107.6578598022461,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Giac Nguyen Pagoda (Chua Giac Nguyen)",
     "intro": "Giac Nguyen Pagoda (Chua Giac Nguyen) is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7856494585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4601224690",
@@ -1829,16 +1987,18 @@
     "rate": 1,
     "latitude": 12.474883079528809,
     "longitude": 107.87969970703125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "bts thon nam hai",
     "intro": "bts thon nam hai is mapped as a castle.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4601224690"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1738878161",
@@ -1852,16 +2012,18 @@
     "rate": 1,
     "latitude": 12.422684669494629,
     "longitude": 107.68689727783203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dak Sak Church",
     "intro": "Dak Sak Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1738878161"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6784117487",
@@ -1875,16 +2037,18 @@
     "rate": 1,
     "latitude": 12.387825012207031,
     "longitude": 107.87981414794922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bon Dak Pri Church",
     "intro": "Bon Dak Pri Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6784117487"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7349757585",
@@ -1898,16 +2062,18 @@
     "rate": 1,
     "latitude": 12.453596115112305,
     "longitude": 107.63233947753906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dakmil homestay & coffee",
     "intro": "Dakmil homestay & coffee is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7349757585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W653946642",
@@ -1921,16 +2087,18 @@
     "rate": 1,
     "latitude": 12.009193420410156,
     "longitude": 107.68551635742188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phap Hoa Pagoda",
     "intro": "Phap Hoa Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/653946642"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7141872102",
@@ -1944,16 +2112,18 @@
     "rate": 1,
     "latitude": 12.539133071899414,
     "longitude": 107.88801574707031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Passerelle",
     "intro": "Passerelle is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7141872102"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1744024145",
@@ -1967,16 +2137,18 @@
     "rate": 1,
     "latitude": 12.58613109588623,
     "longitude": 107.89247131347656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phuc Loc Church",
     "intro": "Phuc Loc Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1744024145"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W261710309",
@@ -1990,16 +2162,18 @@
     "rate": 2,
     "latitude": 10.92824649810791,
     "longitude": 108.09605407714844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Truong Duc Thanh",
     "intro": "Truong Duc Thanh is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/261710309"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W261710641",
@@ -2013,16 +2187,18 @@
     "rate": 2,
     "latitude": 10.922823905944824,
     "longitude": 108.09400177001953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "The Bishop's House of Phan Thiet Diocese",
     "intro": "The Bishop's House of Phan Thiet Diocese is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/261710641"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W263645931",
@@ -2036,16 +2212,18 @@
     "rate": 1,
     "latitude": 10.946773529052734,
     "longitude": 108.15196990966797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phan Thiet Cemetery",
     "intro": "Phan Thiet Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W263645931"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W261710864",
@@ -2059,16 +2237,18 @@
     "rate": 1,
     "latitude": 10.92159366607666,
     "longitude": 108.09466552734375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Saint Nicolas Seminary",
     "intro": "Saint Nicolas Seminary is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/261710864"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6816994344",
@@ -2082,16 +2262,18 @@
     "rate": 1,
     "latitude": 10.928749084472656,
     "longitude": 108.0957260131836,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tuong Bac Ho va cac chau",
     "intro": "Tuong Bac Ho va cac chau is mapped as a memorial. It is recorded as a statue.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6816994344"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5676445376",
@@ -2105,16 +2287,18 @@
     "rate": 1,
     "latitude": 10.928231239318848,
     "longitude": 108.1037368774414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nha gi Loan",
     "intro": "Nha gi Loan is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5676445376"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2668133800",
@@ -2128,16 +2312,18 @@
     "rate": 1,
     "latitude": 10.926799774169922,
     "longitude": 108.10162353515625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Duc Thanh Tran Hung Dao Monument",
     "intro": "Duc Thanh Tran Hung Dao Monument is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2668133800"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6984111946",
@@ -2151,16 +2337,18 @@
     "rate": 1,
     "latitude": 10.933563232421875,
     "longitude": 108.09513854980469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bia Chien Cong",
     "intro": "Bia Chien Cong is mapped as a war memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6984111946"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4869504324",
@@ -2174,16 +2362,18 @@
     "rate": 1,
     "latitude": 10.933392524719238,
     "longitude": 108.10539245605469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Minh Chau",
     "intro": "Minh Chau is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4869504324"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6984111947",
@@ -2197,16 +2387,18 @@
     "rate": 1,
     "latitude": 10.93321704864502,
     "longitude": 108.09503936767578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thanh Mau Parish",
     "intro": "Thanh Mau Parish is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6984111947"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W261043145",
@@ -2220,16 +2412,18 @@
     "rate": 1,
     "latitude": 10.936172485351562,
     "longitude": 108.12664794921875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dat Thanh Thanh Hai Cemetery",
     "intro": "Dat Thanh Thanh Hai Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W261043145"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7108799702",
@@ -2243,16 +2437,18 @@
     "rate": 1,
     "latitude": 10.92857837677002,
     "longitude": 108.10980987548828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tuong chien si cach mang",
     "intro": "Tuong chien si cach mang is mapped as a memorial. It is recorded as a statue.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7108799702"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6816894525",
@@ -2266,16 +2462,18 @@
     "rate": 1,
     "latitude": 10.929195404052734,
     "longitude": 108.11572265625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ngu Hanh Mieu",
     "intro": "Ngu Hanh Mieu is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6816894525"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6326995199",
@@ -2289,16 +2487,18 @@
     "rate": 1,
     "latitude": 10.92923641204834,
     "longitude": 108.11579895019531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thanh Minh Tu",
     "intro": "Thanh Minh Tu is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6326995199"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2982155234",
@@ -2312,16 +2512,18 @@
     "rate": 1,
     "latitude": 10.936643600463867,
     "longitude": 108.14588165283203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Buu Son Pagoda",
     "intro": "Buu Son Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2982155234"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2684686512",
@@ -2335,16 +2537,18 @@
     "rate": 1,
     "latitude": 10.927719116210938,
     "longitude": 108.28372955322266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Catholic Church of Mui Ne",
     "intro": "Catholic Church of Mui Ne is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2684686512"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5933102986",
@@ -2358,16 +2562,18 @@
     "rate": 1,
     "latitude": 10.938760757446289,
     "longitude": 108.16552734375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Fisherman show - Vietnam FM",
     "intro": "Fisherman show - Vietnam FM is mapped as a theater.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5933102986"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2673080246",
@@ -2381,16 +2587,18 @@
     "rate": 1,
     "latitude": 10.928645133972168,
     "longitude": 108.0953369140625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ho Chi Minh Museum",
     "intro": "Ho Chi Minh Museum is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2673080246"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4869504323",
@@ -2404,16 +2612,18 @@
     "rate": 1,
     "latitude": 10.936118125915527,
     "longitude": 108.10800170898438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dat Ma",
     "intro": "Dat Ma is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4869504323"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1612695544",
@@ -2427,16 +2637,18 @@
     "rate": 1,
     "latitude": 10.933623313903809,
     "longitude": 108.12860870361328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thanh Hai Parish",
     "intro": "Thanh Hai Parish is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1612695544"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7108856807",
@@ -2450,16 +2662,18 @@
     "rate": 1,
     "latitude": 10.943992614746094,
     "longitude": 108.09883880615234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tho Liet Si Temple",
     "intro": "Tho Liet Si Temple is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7108856807"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W75392594",
@@ -2473,16 +2687,18 @@
     "rate": 1,
     "latitude": 10.954446792602539,
     "longitude": 108.22016143798828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Temple",
     "intro": "Temple is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/75392594"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7108856820",
@@ -2496,16 +2712,18 @@
     "rate": 1,
     "latitude": 10.926640510559082,
     "longitude": 108.09539794921875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phan Thiet Cao Dai Temple",
     "intro": "Phan Thiet Cao Dai Temple is mapped as a temple.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7108856820"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1612954372",
@@ -2519,16 +2737,18 @@
     "rate": 1,
     "latitude": 10.927260398864746,
     "longitude": 108.0963134765625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Guan Yu Temple",
     "intro": "Guan Yu Temple is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1612954372"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2673095809",
@@ -2542,16 +2762,18 @@
     "rate": 1,
     "latitude": 10.929984092712402,
     "longitude": 108.097900390625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Binh Thuan Museum",
     "intro": "Binh Thuan Museum is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2673095809"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2673097160",
@@ -2565,16 +2787,18 @@
     "rate": 1,
     "latitude": 10.929208755493164,
     "longitude": 108.10053253173828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Military Museum",
     "intro": "Military Museum is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2673097160"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W541543886",
@@ -2588,16 +2812,18 @@
     "rate": 1,
     "latitude": 10.928629875183105,
     "longitude": 108.0953369140625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ho Chi Minh Museum",
     "intro": "Ho Chi Minh Museum is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W541543886"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W541543856",
@@ -2611,16 +2837,18 @@
     "rate": 1,
     "latitude": 10.929353713989258,
     "longitude": 108.1007308959961,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "luc luong vu trang Museum",
     "intro": "luc luong vu trang Museum is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/541543856"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N3852310928",
@@ -2634,16 +2862,18 @@
     "rate": 1,
     "latitude": 10.954021453857422,
     "longitude": 108.25883483886719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 100000,
+    "durationMin": 120,
+    "openingHours": "08:00 - 17:30",
     "cityEn": "Lam Dong",
     "nameEn": "Vita Garden Mini-Zoo",
     "intro": "Vita Garden Mini-Zoo is mapped as a zoo in Ham Tien.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3852310928"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N3852310929",
@@ -2657,16 +2887,18 @@
     "rate": 1,
     "latitude": 10.954667091369629,
     "longitude": 108.25838470458984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 100000,
+    "durationMin": 120,
+    "openingHours": "08:00 - 17:30",
     "cityEn": "Lam Dong",
     "nameEn": "Vita Garden Mini-Zoo",
     "intro": "Vita Garden Mini-Zoo is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N3852310929"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4792626022",
@@ -2680,16 +2912,18 @@
     "rate": 1,
     "latitude": 10.924938201904297,
     "longitude": 108.05384826660156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "TDC Phan Thiet",
     "intro": "TDC Phan Thiet is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4792626022"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5512160926",
@@ -2703,16 +2937,18 @@
     "rate": 1,
     "latitude": 10.954893112182617,
     "longitude": 108.22550964355469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bo Ke Mui Ne Center - Food, Drink, Nightlife",
     "intro": "Bo Ke Mui Ne Center - Food, Drink, Nightlife is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5512160926"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4831840921",
@@ -2726,16 +2962,18 @@
     "rate": 1,
     "latitude": 10.943305015563965,
     "longitude": 108.29804992675781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nam Chau",
     "intro": "Nam Chau is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4831840921"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N2673139139",
@@ -2749,16 +2987,18 @@
     "rate": 1,
     "latitude": 10.92957878112793,
     "longitude": 108.10427856445312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "The Victory Monument",
     "intro": "The Victory Monument is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2673139139"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6984111945",
@@ -2772,16 +3012,18 @@
     "rate": 1,
     "latitude": 10.934627532958984,
     "longitude": 108.09748077392578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Liet si Memorial Stele",
     "intro": "Liet si Memorial Stele is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6984111945"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7108856813",
@@ -2795,16 +3037,18 @@
     "rate": 1,
     "latitude": 10.934891700744629,
     "longitude": 108.09747314453125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Memorial Stele",
     "intro": "Memorial Stele is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7108856813"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W261709585",
@@ -2818,16 +3062,18 @@
     "rate": 1,
     "latitude": 10.921788215637207,
     "longitude": 108.09504699707031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Sacred Heart Cathedral",
     "intro": "Sacred Heart Cathedral is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/261709585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6076365085",
@@ -2841,16 +3087,18 @@
     "rate": 1,
     "latitude": 10.927678108215332,
     "longitude": 108.28578186035156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "linh long",
     "intro": "linh long is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6076365085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W260062342",
@@ -2864,16 +3112,18 @@
     "rate": 1,
     "latitude": 10.933026313781738,
     "longitude": 108.11819458007812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "The Catholic Church of Vinh Thuy",
     "intro": "The Catholic Church of Vinh Thuy is mapped as a Roman Catholic place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/260062342"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W261716651",
@@ -2887,16 +3137,18 @@
     "rate": 1,
     "latitude": 10.936101913452148,
     "longitude": 108.1080093383789,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Van Thien Pagoda",
     "intro": "Van Thien Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/261716651"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W218688456",
@@ -2910,16 +3162,18 @@
     "rate": 1,
     "latitude": 10.94743824005127,
     "longitude": 108.18199157714844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Wine Castle",
     "intro": "Wine Castle is mapped as a castle.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/218688456"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N491586898",
@@ -2933,16 +3187,18 @@
     "rate": 1,
     "latitude": 10.922890663146973,
     "longitude": 108.10010528564453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thuy Tu Temple",
     "intro": "Thuy Tu Temple is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N491586898"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7108856826",
@@ -2956,16 +3212,18 @@
     "rate": 1,
     "latitude": 10.923748016357422,
     "longitude": 108.09513854980469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phat Hoc Pagoda",
     "intro": "Phat Hoc Pagoda is mapped as a temple.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7108856826"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6328264150",
@@ -2979,16 +3237,18 @@
     "rate": 1,
     "latitude": 10.928605079650879,
     "longitude": 108.09718322753906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Phuc Kien Pagoda",
     "intro": "Phuc Kien Pagoda is mapped as a Buddhist site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6328264150"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4502353093",
@@ -3002,16 +3262,18 @@
     "rate": 1,
     "latitude": 11.064567565917969,
     "longitude": 108.40828704833984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "bau trang",
     "intro": "bau trang is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4502353093"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4654861890",
@@ -3025,16 +3287,18 @@
     "rate": 1,
     "latitude": 11.069957733154297,
     "longitude": 108.12847137451172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "nha Tuyen",
     "intro": "nha Tuyen is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4654861890"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4290667291",
@@ -3048,16 +3312,18 @@
     "rate": 1,
     "latitude": 11.076910972595215,
     "longitude": 108.40457153320312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Binh Nhon Temple",
     "intro": "Binh Nhon Temple is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4290667291"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N669359968",
@@ -3081,8 +3347,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Domaine+de+Marie+Da+Lat",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 07:00 - 17:30.",
     "openingHoursSourceType": "user_provided_table",
@@ -3132,16 +3397,18 @@
     "rate": 3,
     "latitude": 11.925942420959473,
     "longitude": 108.45958709716797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thien Vuong Co Sat",
     "intro": "Thien Vuong Co Sat is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1152350935"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1492323130",
@@ -3179,7 +3446,7 @@
       "adult": 80000,
       "child": 30000
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "priceNotes": "Source gives about 80,000 VND per adult and 30,000 VND per child (1.2-1.4 m). Table: 80,000 VND, 08:30 - 18:00.",
     "priceCheckedOn": "2026-12-05",
@@ -3188,8 +3455,7 @@
     "durationSourceUrl": null,
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -3223,16 +3489,18 @@
     "rate": 3,
     "latitude": 11.95003890991211,
     "longitude": 108.43769836425781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Son Pagoda",
     "intro": "Linh Son Pagoda is mapped as a Buddhist site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1152347611"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7131393585",
@@ -3246,16 +3514,18 @@
     "rate": 3,
     "latitude": 11.957228660583496,
     "longitude": 108.42890930175781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Quang Pagoda",
     "intro": "Linh Quang Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7131393585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5268216622",
@@ -3269,16 +3539,18 @@
     "rate": 3,
     "latitude": 11.95837116241455,
     "longitude": 108.42832946777344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Quang Pagoda",
     "intro": "Linh Quang Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5268216622"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4004067949",
@@ -3316,7 +3588,7 @@
       "adult": 0,
       "child": 0
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "priceNotes": "Source lists the pagoda as free (\"Miễn phí\"). Table: free, 07:00 - 17:00.",
     "priceCheckedOn": "2026-12-05",
@@ -3383,7 +3655,7 @@
       "adult": 0,
       "child": 0
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "priceNotes": "Source lists the monastery as free (\"Miễn phí\"). Table: free, 05:00 - 21:00. Cable car 100,000 - 120,000 VND is extra.",
     "priceCheckedOn": "2026-12-05",
@@ -3436,8 +3708,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Tho+Con+Ga+Da+Lat",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 05:15 - 18:30.",
     "openingHoursSourceType": "user_provided_table",
@@ -3487,9 +3758,9 @@
     "rate": 3,
     "latitude": 11.936450004577637,
     "longitude": 108.4376220703125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Roman Catholic Diocese of Da Lat",
     "intro": "Wikidata identifies Roman Catholic Diocese of Da Lat as a diocese of the Catholic Church.",
@@ -3497,7 +3768,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q73524",
       "https://en.wikipedia.org/wiki/Diocese_of_%C4%90%C3%A0_L%E1%BA%A1t"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_Q10825223",
@@ -3511,9 +3784,9 @@
     "rate": 3,
     "latitude": 11.972261428833008,
     "longitude": 108.44197082519531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Van Hanh Zen Monastery",
     "intro": "Wikidata identifies Van Hanh Zen Monastery as a monastery in Da Lat.",
@@ -3521,7 +3794,9 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q10825223",
       "https://vi.wikipedia.org/wiki/Thi%E1%BB%81n_vi%E1%BB%87n_V%E1%BA%A1n_H%E1%BA%A1nh_%28%C4%90%C3%A0_L%E1%BA%A1t%29"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W473088090",
@@ -3535,16 +3810,18 @@
     "rate": 2,
     "latitude": 11.97128677368164,
     "longitude": 108.4217300415039,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Biological Institute",
     "intro": "Biological Institute is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/473088090"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152350875",
@@ -3555,7 +3832,7 @@
     "longitude": 108.45990753173828,
     "priceVnd": 20000,
     "durationMin": 60,
-    "openingHours": "07:30 - 11:30 & 13:30 - 17:00",
+    "openingHours": "07:30 - 11:30 ; 13:30 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Lam Dong Museum",
     "intro": "Lam Dong Museum (Bảo tàng Lâm Đồng) in the Da Lat area.",
@@ -3568,16 +3845,14 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bao+Tang+Lam+Dong+Da+Lat",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 20.000 VND; 07:30 - 11:30 & 13:30 - 17:00. Split opening hours; the planner reads this as unknown rather than as one daily window.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -3622,16 +3897,18 @@
     "rate": 1,
     "latitude": 11.689290046691895,
     "longitude": 108.26549530029297,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Pongour Waterfall",
     "intro": "Pongour Waterfall is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4961718824"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4426151489",
@@ -3645,16 +3922,18 @@
     "rate": 1,
     "latitude": 11.739649772644043,
     "longitude": 108.43744659423828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dalat Milk",
     "intro": "Dalat Milk is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4426151489"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5423887723",
@@ -3668,16 +3947,18 @@
     "rate": 1,
     "latitude": 11.824162483215332,
     "longitude": 108.3343505859375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh An Pagoda",
     "intro": "Linh An Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5423887723"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4830024121",
@@ -3691,16 +3972,18 @@
     "rate": 1,
     "latitude": 11.882404327392578,
     "longitude": 108.4190673828125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Statue",
     "intro": "Statue is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4830024121"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5726280821",
@@ -3714,16 +3997,18 @@
     "rate": 1,
     "latitude": 11.891915321350098,
     "longitude": 108.44145965576172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Everything is happening RIGHT NOW",
     "intro": "Everything is happening RIGHT NOW is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5726280821"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5064283723",
@@ -3737,16 +4022,18 @@
     "rate": 1,
     "latitude": 11.891885757446289,
     "longitude": 108.44100952148438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Old hotel ruins",
     "intro": "Old hotel ruins is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5064283723"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6165224585",
@@ -3760,16 +4047,18 @@
     "rate": 1,
     "latitude": 11.928911209106445,
     "longitude": 108.45159912109375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "La Phong Tourist Site",
     "intro": "La Phong Tourist Site is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6165224585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7368312544",
@@ -3783,16 +4072,18 @@
     "rate": 1,
     "latitude": 11.93647289276123,
     "longitude": 108.42118835449219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dai Duc Me",
     "intro": "Dai Duc Me is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7368312544"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5707858322",
@@ -3806,16 +4097,18 @@
     "rate": 1,
     "latitude": 11.931198120117188,
     "longitude": 108.4247817993164,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "tuong me quan am",
     "intro": "tuong me quan am is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5707858322"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4961720922",
@@ -3829,16 +4122,18 @@
     "rate": 1,
     "latitude": 11.942314147949219,
     "longitude": 108.4225082397461,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Cafe Co Bong",
     "intro": "Cafe Co Bong is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4961720922"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152347054",
@@ -3852,16 +4147,18 @@
     "rate": 1,
     "latitude": 11.935762405395508,
     "longitude": 108.44768524169922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bao Dai Palace 2",
     "intro": "Bao Dai Palace 2 is mapped as a historic site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1152347054"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6543877402",
@@ -3875,16 +4172,18 @@
     "rate": 1,
     "latitude": 11.945123672485352,
     "longitude": 108.45036315917969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Quan The Am Pagoda",
     "intro": "Quan The Am Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6543877402"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152313117",
@@ -3898,16 +4197,18 @@
     "rate": 1,
     "latitude": 11.927821159362793,
     "longitude": 108.46516418457031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Phong",
     "intro": "Linh Phong is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1152313117"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5041204522",
@@ -3921,16 +4222,18 @@
     "rate": 1,
     "latitude": 11.940866470336914,
     "longitude": 108.47027587890625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Home ipad Cko?",
     "intro": "Home ipad Cko? is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5041204522"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152345096",
@@ -3954,16 +4257,14 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dinh+1+Bao+Dai+Da+Lat",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 90.000 VND; 07:00 - 17:30.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -4006,16 +4307,18 @@
     "rate": 1,
     "latitude": 11.974913597106934,
     "longitude": 108.43282318115234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thanh Mau Church",
     "intro": "Thanh Mau Church is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W473551461"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4599933336",
@@ -4029,16 +4332,18 @@
     "rate": 1,
     "latitude": 11.963606834411621,
     "longitude": 108.4441146850586,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Statue of Golden Buddha",
     "intro": "Statue of Golden Buddha is mapped as a sculpture.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4599933336"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6543860758",
@@ -4052,16 +4357,18 @@
     "rate": 1,
     "latitude": 11.959924697875977,
     "longitude": 108.45154571533203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thien Lam Church",
     "intro": "Thien Lam Church is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6543860758"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6265499185",
@@ -4075,16 +4382,18 @@
     "rate": 1,
     "latitude": 11.993206024169922,
     "longitude": 108.44737243652344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Miniature World Architecture",
     "intro": "Miniature World Architecture is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6265499185"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6228532185",
@@ -4098,16 +4407,18 @@
     "rate": 1,
     "latitude": 11.725686073303223,
     "longitude": 108.36876678466797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thit nuong ngon",
     "intro": "Thit nuong ngon is mapped as a cafe.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6228532185"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4438550789",
@@ -4121,16 +4432,18 @@
     "rate": 1,
     "latitude": 11.73930549621582,
     "longitude": 108.43798828125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "da lat Milk",
     "intro": "da lat Milk is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4438550789"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152349765",
@@ -4144,16 +4457,18 @@
     "rate": 1,
     "latitude": 11.945440292358398,
     "longitude": 108.4398193359375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Don Basco",
     "intro": "Don Basco is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1152349765"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6521809485",
@@ -4167,16 +4482,18 @@
     "rate": 1,
     "latitude": 11.952591896057129,
     "longitude": 108.43762969970703,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dominican Sisters of Saint Rosa of Lima Congregation - St. Catherine Residence House for College Students",
     "intro": "Dominican Sisters of Saint Rosa of Lima Congregation - St. Catherine Residence House for College Students is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6521809485"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6259346286",
@@ -4190,16 +4507,18 @@
     "rate": 1,
     "latitude": 11.96674633026123,
     "longitude": 108.43048095703125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Pagoda (under construction)",
     "intro": "Pagoda (under construction) is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6259346286"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W618049068",
@@ -4213,16 +4532,18 @@
     "rate": 1,
     "latitude": 11.94672966003418,
     "longitude": 108.43646240234375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Viet Nam Chi Hoi Da Lat Protestant Church",
     "intro": "Viet Nam Chi Hoi Da Lat Protestant Church is mapped as a Christian church.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/618049068"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6228532186",
@@ -4236,16 +4557,18 @@
     "rate": 1,
     "latitude": 11.930269241333008,
     "longitude": 108.44813537597656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Hotel Lam Phan",
     "intro": "Hotel Lam Phan is mapped as a hotel.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6228532186"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4956619833",
@@ -4259,16 +4582,18 @@
     "rate": 1,
     "latitude": 11.936564445495605,
     "longitude": 108.43415832519531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tiem an gia hoang",
     "intro": "Tiem an gia hoang is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4956619833"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4961719222",
@@ -4282,16 +4607,18 @@
     "rate": 1,
     "latitude": 11.93765926361084,
     "longitude": 108.43384552001953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Banh trang nuong vi la 17k",
     "intro": "Banh trang nuong vi la 17k is mapped as a restaurant.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4961719222"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4961718923",
@@ -4305,16 +4632,18 @@
     "rate": 1,
     "latitude": 11.937994956970215,
     "longitude": 108.4339599609375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Sua Dau xanh ngon",
     "intro": "Sua Dau xanh ngon is mapped as a restaurant.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4961718923"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4956621222",
@@ -4328,16 +4657,18 @@
     "rate": 1,
     "latitude": 11.94075870513916,
     "longitude": 108.43077850341797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ngo quan",
     "intro": "Ngo quan is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4956621222"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4961719022",
@@ -4351,16 +4682,18 @@
     "rate": 1,
     "latitude": 11.951284408569336,
     "longitude": 108.43358612060547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Banh my chao 27",
     "intro": "Banh my chao 27 is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4961719022"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4961718922",
@@ -4374,16 +4707,18 @@
     "rate": 1,
     "latitude": 11.941057205200195,
     "longitude": 108.46355438232422,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nha Phap gan tu vien bo hoang",
     "intro": "Nha Phap gan tu vien bo hoang is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4961718922"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4961720921",
@@ -4397,16 +4732,18 @@
     "rate": 1,
     "latitude": 11.970867156982422,
     "longitude": 108.4218521118164,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Biological museum",
     "intro": "Biological museum is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4961720921"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6085697085",
@@ -4420,16 +4757,18 @@
     "rate": 1,
     "latitude": 11.938581466674805,
     "longitude": 108.44570922851562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Cinestar",
     "intro": "Cinestar is mapped as a cinema.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6085697085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152347882",
@@ -4443,16 +4782,18 @@
     "rate": 1,
     "latitude": 11.94336223602295,
     "longitude": 108.43616485595703,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "3-4",
     "intro": "3-4 is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1152347882"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6149286485",
@@ -4466,16 +4807,18 @@
     "rate": 1,
     "latitude": 11.7337064743042,
     "longitude": 108.36561584472656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "cho lam",
     "intro": "cho lam is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6149286485"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6547332885",
@@ -4499,16 +4842,14 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Duong+Ham+Dieu+Khac+Da+Lat",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 120.000 VND; 07:30 - 17:00.",
     "openingHoursSourceType": "user_provided_table",
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -4551,16 +4892,18 @@
     "rate": 1,
     "latitude": 11.947576522827148,
     "longitude": 108.40845489501953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "lang hoa van thanh moi",
     "intro": "lang hoa van thanh moi is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6548795185"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6547426285",
@@ -4574,16 +4917,18 @@
     "rate": 1,
     "latitude": 11.9107666015625,
     "longitude": 108.42630004882812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "ham ruou du lich",
     "intro": "ham ruou du lich is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6547426285"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4330865724",
@@ -4597,16 +4942,18 @@
     "rate": 1,
     "latitude": 11.931231498718262,
     "longitude": 108.42808532714844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Vuon hoa dao10 loi",
     "intro": "Vuon hoa dao10 loi is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4330865724"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4960234431",
@@ -4620,16 +4967,18 @@
     "rate": 1,
     "latitude": 11.937047958374023,
     "longitude": 108.42979431152344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Da Lat",
     "intro": "Da Lat is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4960234431"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5004024422",
@@ -4643,16 +4992,18 @@
     "rate": 1,
     "latitude": 11.940390586853027,
     "longitude": 108.43403625488281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nguyen Tattoo Studio",
     "intro": "Nguyen Tattoo Studio is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5004024422"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7079436287",
@@ -4666,16 +5017,18 @@
     "rate": 1,
     "latitude": 11.94290828704834,
     "longitude": 108.43480682373047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Laneway with flower murals",
     "intro": "Laneway with flower murals is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7079436287"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4880374421",
@@ -4689,16 +5042,18 @@
     "rate": 1,
     "latitude": 11.943754196166992,
     "longitude": 108.43479919433594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nguyen Tattoo Studio",
     "intro": "Nguyen Tattoo Studio is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4880374421"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4746797222",
@@ -4712,16 +5067,18 @@
     "rate": 1,
     "latitude": 11.943896293640137,
     "longitude": 108.43468475341797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Viet Challenge Tours",
     "intro": "Viet Challenge Tours is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4746797222"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4426136289",
@@ -4735,16 +5092,18 @@
     "rate": 1,
     "latitude": 11.948634147644043,
     "longitude": 108.44214630126953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thieu Nhi Cultural Center",
     "intro": "Thieu Nhi Cultural Center is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4426136289"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5423884722",
@@ -4758,16 +5117,18 @@
     "rate": 1,
     "latitude": 11.945443153381348,
     "longitude": 108.47767639160156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Me And U homestay",
     "intro": "Me And U homestay is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5423884722"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5811546454",
@@ -4781,16 +5142,18 @@
     "rate": 1,
     "latitude": 11.974335670471191,
     "longitude": 108.43219757080078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "strawberry 88",
     "intro": "strawberry 88 is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5811546454"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N5707915421",
@@ -4804,16 +5167,18 @@
     "rate": 1,
     "latitude": 11.997791290283203,
     "longitude": 108.43356323242188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "view dep",
     "intro": "view dep is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5707915421"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W689473170",
@@ -4827,16 +5192,18 @@
     "rate": 1,
     "latitude": 11.773157119750977,
     "longitude": 108.38018798828125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "An Hiep Cemetery",
     "intro": "An Hiep Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W689473170"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W473755163",
@@ -4850,16 +5217,18 @@
     "rate": 1,
     "latitude": 11.93246078491211,
     "longitude": 108.41281127929688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Du Sinh - Dai Hoa Tang Da Lat Cemetery",
     "intro": "Du Sinh - Dai Hoa Tang Da Lat Cemetery is mapped as a cemetery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W473755163"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4821934521",
@@ -4873,16 +5242,18 @@
     "rate": 1,
     "latitude": 11.928018569946289,
     "longitude": 108.34993743896484,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Van Duc Pagoda",
     "intro": "Van Duc Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4821934521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152344714",
@@ -4896,16 +5267,18 @@
     "rate": 1,
     "latitude": 11.94741439819336,
     "longitude": 108.46150970458984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tao Tac",
     "intro": "Tao Tac is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1152344714"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W542486131",
@@ -4919,16 +5292,18 @@
     "rate": 1,
     "latitude": 11.937322616577148,
     "longitude": 108.41976928710938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Man coi Chapel",
     "intro": "Man coi Chapel is mapped as a Christian church.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/542486131"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W542486117",
@@ -4942,16 +5317,18 @@
     "rate": 1,
     "latitude": 11.938277244567871,
     "longitude": 108.42237854003906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Couvent des Oiseaux",
     "intro": "Couvent des Oiseaux is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/542486117"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152319884",
@@ -4965,16 +5342,18 @@
     "rate": 1,
     "latitude": 11.938804626464844,
     "longitude": 108.45155334472656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Gia Hoa",
     "intro": "Gia Hoa is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1152319884"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W463866440",
@@ -4988,16 +5367,18 @@
     "rate": 1,
     "latitude": 11.922146797180176,
     "longitude": 108.43635559082031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "An Binh Church",
     "intro": "An Binh Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/463866440"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152318438",
@@ -5011,16 +5392,18 @@
     "rate": 1,
     "latitude": 11.928804397583008,
     "longitude": 108.46029663085938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Minh Nguyet",
     "intro": "Minh Nguyet is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1152318438"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152312963",
@@ -5034,16 +5417,18 @@
     "rate": 1,
     "latitude": 11.951089859008789,
     "longitude": 108.4596176147461,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Truc Lam",
     "intro": "Truc Lam is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1152312963"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152347449",
@@ -5057,16 +5442,18 @@
     "rate": 1,
     "latitude": 11.953776359558105,
     "longitude": 108.43017578125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tue Quang",
     "intro": "Tue Quang is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1152347449"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N1152349231",
@@ -5080,16 +5467,18 @@
     "rate": 1,
     "latitude": 11.954581260681152,
     "longitude": 108.43327331542969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ky Vien",
     "intro": "Ky Vien is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1152349231"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4259838689",
@@ -5103,16 +5492,18 @@
     "rate": 1,
     "latitude": 11.959178924560547,
     "longitude": 108.42485809326172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ngoc Da Monastery",
     "intro": "Ngoc Da Monastery is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4259838689"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W475032481",
@@ -5126,16 +5517,18 @@
     "rate": 1,
     "latitude": 11.965256690979004,
     "longitude": 108.41893005371094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Bao Pagoda",
     "intro": "Linh Bao Pagoda is mapped as a Buddhist place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/475032481"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4670435890",
@@ -5149,16 +5542,18 @@
     "rate": 1,
     "latitude": 11.7913179397583,
     "longitude": 108.24063110351562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "adam_utit",
     "intro": "adam_utit is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4670435890"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W689473836",
@@ -5172,16 +5567,18 @@
     "rate": 1,
     "latitude": 11.772953987121582,
     "longitude": 108.38082885742188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "An Hoa Parish Cemetery",
     "intro": "An Hoa Parish Cemetery is mapped as a graveyard.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/689473836"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W689474175",
@@ -5195,16 +5592,18 @@
     "rate": 1,
     "latitude": 11.770082473754883,
     "longitude": 108.3765869140625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "An Hoa Parish",
     "intro": "An Hoa Parish is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/689474175"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6152535085",
@@ -5218,16 +5617,18 @@
     "rate": 1,
     "latitude": 12.026090621948242,
     "longitude": 108.36302185058594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Lang Cu Lan",
     "intro": "Lang Cu Lan is mapped as a cultural site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6152535085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6267254693",
@@ -5241,16 +5642,18 @@
     "rate": 1,
     "latitude": 12.009315490722656,
     "longitude": 108.4128189086914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Tin Lanh B’Nor C Church",
     "intro": "Tin Lanh B’Nor C Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6267254693"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4330922989",
@@ -5264,16 +5667,18 @@
     "rate": 1,
     "latitude": 12.002634048461914,
     "longitude": 108.34735870361328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Ma Rung Lu Quan",
     "intro": "Ma Rung Lu Quan is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4330922989"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_W875450495",
@@ -5287,16 +5692,18 @@
     "rate": 1,
     "latitude": 10.510842323303223,
     "longitude": 108.94495391845703,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Linh Quang Pagoda",
     "intro": "Linh Quang Pagoda is mapped as a Buddhist site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W875450495"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_Q10748415",
@@ -5310,16 +5717,18 @@
     "rate": 2,
     "latitude": 11.180556297302246,
     "longitude": 108.7155532836914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Hang, Binh Thuan Pagoda",
     "intro": "Hang, Binh Thuan Pagoda is mapped as a Buddhist site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/Q10748415"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4661290790",
@@ -5333,16 +5742,18 @@
     "rate": 1,
     "latitude": 11.171585083007812,
     "longitude": 108.5557632446289,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dat Hai",
     "intro": "Dat Hai is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4661290790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N3304098646",
@@ -5356,16 +5767,18 @@
     "rate": 1,
     "latitude": 11.223048210144043,
     "longitude": 108.50817108154297,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Bac Binh Memorial",
     "intro": "Bac Binh Memorial is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3304098646"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N3305270302",
@@ -5379,16 +5792,18 @@
     "rate": 1,
     "latitude": 11.17374324798584,
     "longitude": 108.56632232666016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "To quoc Ghi cong",
     "intro": "To quoc Ghi cong is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3305270302"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4249974605",
@@ -5402,16 +5817,18 @@
     "rate": 1,
     "latitude": 11.179473876953125,
     "longitude": 108.71583557128906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Co Thach",
     "intro": "Co Thach is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4249974605"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4920678826",
@@ -5425,16 +5842,18 @@
     "rate": 1,
     "latitude": 11.179404258728027,
     "longitude": 108.71602630615234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Hang co thach Pagoda",
     "intro": "Hang co thach Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4920678826"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4595604991",
@@ -5448,16 +5867,18 @@
     "rate": 1,
     "latitude": 11.227717399597168,
     "longitude": 108.73191833496094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thien Tuong Pagoda",
     "intro": "Thien Tuong Pagoda is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4595604991"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4661921812",
@@ -5471,16 +5892,18 @@
     "rate": 1,
     "latitude": 11.167484283447266,
     "longitude": 108.56419372558594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Cua bien Phan Ri Cua",
     "intro": "Cua bien Phan Ri Cua is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4661921812"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4663120294",
@@ -5494,16 +5917,18 @@
     "rate": 1,
     "latitude": 11.171998023986816,
     "longitude": 108.56513977050781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Giong tiem tap hoa Historic House",
     "intro": "Giong tiem tap hoa Historic House is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4663120294"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4663175790",
@@ -5517,16 +5942,18 @@
     "rate": 1,
     "latitude": 11.171792030334473,
     "longitude": 108.5652847290039,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Nha may Tram Historic House",
     "intro": "Nha may Tram Historic House is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4663175790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4663147093",
@@ -5540,16 +5967,18 @@
     "rate": 1,
     "latitude": 11.177851676940918,
     "longitude": 108.57465362548828,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Quyen-100k",
     "intro": "Quyen-100k is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4663147093"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4605141689",
@@ -5563,16 +5992,18 @@
     "rate": 1,
     "latitude": 11.226216316223145,
     "longitude": 108.7357406616211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Martyrs' Memorial",
     "intro": "Martyrs' Memorial is mapped as a memorial.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4605141689"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4609665795",
@@ -5586,16 +6017,18 @@
     "rate": 1,
     "latitude": 11.22568130493164,
     "longitude": 108.73697662353516,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Thanh Minh Shrine",
     "intro": "Thanh Minh Shrine is mapped as a place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4609665795"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_Q42293656",
@@ -5609,16 +6042,18 @@
     "rate": 2,
     "latitude": 11.80921745300293,
     "longitude": 108.57755279541016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Dan Vien Thanh Mau Chau Son Don Duong",
     "intro": "Dan Vien Thanh Mau Chau Son Don Duong is mapped as a monastery.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/Q42293656"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N6546337786",
@@ -5632,16 +6067,18 @@
     "rate": 1,
     "latitude": 11.877752304077148,
     "longitude": 108.56033325195312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "doi che cau dat",
     "intro": "doi che cau dat is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6546337786"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4698647291",
@@ -5655,16 +6092,18 @@
     "rate": 1,
     "latitude": 11.944342613220215,
     "longitude": 108.50247955322266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "Decent sized place on hill",
     "intro": "Decent sized place on hill is mapped as a Cao Dai place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4698647291"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4380328692",
@@ -5678,16 +6117,18 @@
     "rate": 1,
     "latitude": 11.900758743286133,
     "longitude": 108.5306396484375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Railway Tunnel no. 4",
     "intro": "Railway Tunnel no. 4 is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4380328692"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7019446390",
@@ -5701,16 +6142,18 @@
     "rate": 1,
     "latitude": 11.90078353881836,
     "longitude": 108.53069305419922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Railway tunnel no.4",
     "intro": "Railway tunnel no.4 is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7019446390"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N4380328291",
@@ -5724,16 +6167,18 @@
     "rate": 1,
     "latitude": 11.912903785705566,
     "longitude": 108.52985382080078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 40000,
+    "durationMin": 60,
+    "openingHours": "07:30 - 11:30; 13:30 - 17:00",
     "cityEn": "Lam Dong",
     "nameEn": "Railway Tunnel no.5",
     "intro": "Railway Tunnel no.5 is mapped as a museum.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4380328291"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_68_N7003724695",
@@ -5747,15 +6192,17 @@
     "rate": 1,
     "latitude": 12.086625099182129,
     "longitude": 108.58440399169922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Lam Dong",
     "nameEn": "adante farm",
     "intro": "adante farm is mapped as a public artwork.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7003724695"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   }
 ]

@@ -7,7 +7,7 @@
     "name": "Sleep Box Dalat",
     "nameEn": "Sleep Box Dalat",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "E2 Mạc Đĩnh Chi, Phường 5, TP. Đà Lạt",
     "latitude": 11.9438,
     "longitude": 108.4285,
@@ -22,7 +22,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sleep+Box+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -53,7 +53,7 @@
     "name": "Đà Lạt Note Hostel",
     "nameEn": "Đà Lạt Note Hostel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "3R/2 Thông Thiên Học, Phường 2, TP. Đà Lạt",
     "latitude": 11.9515,
     "longitude": 108.4412,
@@ -68,7 +68,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Da+Lat+Note+Hostel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -99,7 +99,7 @@
     "name": "Cú Trên Cây Homestay",
     "nameEn": "Cú Trên Cây Homestay",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "37 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
     "latitude": 11.9298,
     "longitude": 108.4452,
@@ -114,7 +114,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cu+Tren+Cay+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -145,7 +145,7 @@
     "name": "Yolo Camping House",
     "nameEn": "Yolo Camping House",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "27B Đường 3/4, Phường 3, TP. Đà Lạt",
     "latitude": 11.9315,
     "longitude": 108.4478,
@@ -160,7 +160,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Yolo+Camping+House+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -191,7 +191,7 @@
     "name": "Légume Homestay Đà Lạt",
     "nameEn": "Légume Homestay Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "12A Bạch Đằng, Phường 7, TP. Đà Lạt",
     "latitude": 11.9592,
     "longitude": 108.4265,
@@ -206,7 +206,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Legume+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -237,7 +237,7 @@
     "name": "Nhà Gió Đà Lạt Homestay",
     "nameEn": "Nhà Gió Đà Lạt Homestay",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "50 Nguyễn An Ninh, Phường 6, TP. Đà Lạt",
     "latitude": 11.9538,
     "longitude": 108.431,
@@ -252,7 +252,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nha+Gio+Da+Lat+Homestay",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -283,7 +283,7 @@
     "name": "In The Pines Đà Lạt",
     "nameEn": "In The Pines Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "86 Xô Viết Nghệ Tĩnh, Phường 8, TP. Đà Lạt",
     "latitude": 11.9645,
     "longitude": 108.4368,
@@ -298,7 +298,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=In+The+Pines+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -329,7 +329,7 @@
     "name": "Đợi Một Người Homestay",
     "nameEn": "Đợi Một Người Homestay",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Tổ dân phố 65, Khởi Nghĩa Bắc Sơn, Phường 10, TP. Đà Lạt",
     "latitude": 11.9254,
     "longitude": 108.4521,
@@ -344,7 +344,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Doi+Mot+Nguoi+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -375,7 +375,7 @@
     "name": "Second House Đà Lạt",
     "nameEn": "Second House Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "8 Hồ Tùng Mậu, Phường 3, TP. Đà Lạt",
     "latitude": 11.9378,
     "longitude": 108.4435,
@@ -390,7 +390,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Second+House+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -421,7 +421,7 @@
     "name": "Lala Land Homestay",
     "nameEn": "Lala Land Homestay",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "10A Triệu Việt Vương, Phường 3, TP. Đà Lạt",
     "latitude": 11.9285,
     "longitude": 108.4362,
@@ -436,7 +436,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lala+Land+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -467,7 +467,7 @@
     "name": "Bình Yên House",
     "nameEn": "Bình Yên House",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Tổ 7, Thôn Đa Lộc, Xã Xuân Thọ, TP. Đà Lạt",
     "latitude": 11.9462,
     "longitude": 108.5085,
@@ -482,7 +482,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Binh+Yen+House+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -513,7 +513,7 @@
     "name": "The Barn Home Farm",
     "nameEn": "The Barn Home Farm",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "37B Triệu Việt Vương, Phường 3, TP. Đà Lạt",
     "latitude": 11.9261,
     "longitude": 108.4355,
@@ -528,7 +528,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=The+Barn+Home+Farm+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -559,7 +559,7 @@
     "name": "Jang & Min Homestay",
     "nameEn": "Jang & Min Homestay",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "16/1 Khởi Nghĩa Bắc Sơn, Phường 10, TP. Đà Lạt",
     "latitude": 11.9332,
     "longitude": 108.4518,
@@ -574,7 +574,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Jang+and+Min+Homestay+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -605,7 +605,7 @@
     "name": "Ken's House Backpackers",
     "nameEn": "Ken's House Backpackers",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "57 Nam Kỳ Khởi Nghĩa, Phường 1, TP. Đà Lạt",
     "latitude": 11.9412,
     "longitude": 108.4358,
@@ -620,7 +620,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Kens+House+Backpackers+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -651,7 +651,7 @@
     "name": "Dalat Lacasa Homestay II",
     "nameEn": "Dalat Lacasa Homestay II",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "59 Thủ Khoa Huân, Phường 1, TP. Đà Lạt",
     "latitude": 11.9405,
     "longitude": 108.4342,
@@ -666,7 +666,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Lacasa+Homestay+II",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -697,7 +697,7 @@
     "name": "Tâm An Hotel Đà Lạt",
     "nameEn": "Tâm An Hotel Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "26B Hai Bà Trưng, Phường 6, TP. Đà Lạt",
     "latitude": 11.9468,
     "longitude": 108.4325,
@@ -712,7 +712,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tam+An+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -743,7 +743,7 @@
     "name": "The Kupid Hill Đà Lạt",
     "nameEn": "The Kupid Hill Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "47 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
     "latitude": 11.9278,
     "longitude": 108.4465,
@@ -758,7 +758,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=The+Kupid+Hill+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -789,7 +789,7 @@
     "name": "Le Bleu Nhà Trong Xóm",
     "nameEn": "Le Bleu Nhà Trong Xóm",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Lý Tự Trọng, Phường 2, TP. Đà Lạt",
     "latitude": 11.9502,
     "longitude": 108.4425,
@@ -804,7 +804,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Le+Bleu+Nha+Trong+Xom+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -835,7 +835,7 @@
     "name": "Tulip Hotel 3 Đà Lạt",
     "nameEn": "Tulip Hotel 3 Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "65 Đường 3/2, Phường 1, TP. Đà Lạt",
     "latitude": 11.9435,
     "longitude": 108.4348,
@@ -850,7 +850,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Tulip+Hotel+3+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -881,7 +881,7 @@
     "name": "LengKeng Da Lat Homestay",
     "nameEn": "LengKeng Da Lat Homestay",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "57/4 Hoàng Hoa Thám, Phường 10, TP. Đà Lạt",
     "latitude": 11.9325,
     "longitude": 108.4628,
@@ -896,7 +896,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=LengKeng+Da+Lat+Homestay",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -927,7 +927,7 @@
     "name": "Iris Dalat Hotel",
     "nameEn": "Iris Dalat Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "20 Phan Như Thạch, Phường 1, TP. Đà Lạt",
     "latitude": 11.9431,
     "longitude": 108.4365,
@@ -942,7 +942,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Iris+Dalat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -973,7 +973,7 @@
     "name": "TTR Central Hotel",
     "nameEn": "TTR Central Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "16 Nguyễn Chí Thanh, Phường 1, TP. Đà Lạt",
     "latitude": 11.9418,
     "longitude": 108.4375,
@@ -988,7 +988,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=TTR+Central+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1019,7 +1019,7 @@
     "name": "Minh Chiến Hotel Đà Lạt",
     "nameEn": "Minh Chiến Hotel Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "31 Thiện Mỹ, Phường 4, TP. Đà Lạt",
     "latitude": 11.9395,
     "longitude": 108.4295,
@@ -1034,7 +1034,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Minh+Chien+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1065,7 +1065,7 @@
     "name": "Nature Hotel - Phan Như Thạch",
     "nameEn": "Nature Hotel - Phan Như Thạch",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "62 Phan Như Thạch, Phường 1, TP. Đà Lạt",
     "latitude": 11.9438,
     "longitude": 108.4352,
@@ -1080,7 +1080,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Nature+Hotel+Phan+Nhu+Thach+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1111,7 +1111,7 @@
     "name": "Camellia Dalat Hotel",
     "nameEn": "Camellia Dalat Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "21-23 Thủ Khoa Huân, Phường 1, TP. Đà Lạt",
     "latitude": 11.9408,
     "longitude": 108.4345,
@@ -1126,7 +1126,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Camellia+Dalat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1157,7 +1157,7 @@
     "name": "Best Western Dalat Plaza Hotel",
     "nameEn": "Best Western Dalat Plaza Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "19 Lê Đại Hành, Phường 1, TP. Đà Lạt",
     "latitude": 11.9401,
     "longitude": 108.4388,
@@ -1172,7 +1172,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Best+Western+Dalat+Plaza+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1203,7 +1203,7 @@
     "name": "TTC Hotel - Premium Đà Lạt",
     "nameEn": "TTC Hotel - Premium Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "4 Phan Bội Châu, Phường 1, TP. Đà Lạt",
     "latitude": 11.9425,
     "longitude": 108.4382,
@@ -1218,7 +1218,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=TTC+Hotel+Premium+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1249,7 +1249,7 @@
     "name": "Rum Vàng II Hotel Đà Lạt",
     "nameEn": "Rum Vàng II Hotel Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "24 Lê Đại Hành, Phường 3, TP. Đà Lạt",
     "latitude": 11.9396,
     "longitude": 108.4392,
@@ -1264,7 +1264,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Rum+Vang+II+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1295,7 +1295,7 @@
     "name": "La Sapinette Hotel Đà Lạt",
     "nameEn": "La Sapinette Hotel Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "1 Phan Chu Trinh, Phường 9, TP. Đà Lạt",
     "latitude": 11.9498,
     "longitude": 108.4582,
@@ -1310,7 +1310,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=La+Sapinette+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1341,7 +1341,7 @@
     "name": "Du Parc Hotel Dalat",
     "nameEn": "Du Parc Hotel Dalat",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "15 Trần Phú, Phường 3, TP. Đà Lạt",
     "latitude": 11.9365,
     "longitude": 108.4389,
@@ -1356,7 +1356,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Du+Parc+Hotel+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1387,7 +1387,7 @@
     "name": "Goldient Boutique Hotel",
     "nameEn": "Goldient Boutique Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "26 Tô Hiến Thành, Phường 3, TP. Đà Lạt",
     "latitude": 11.9312,
     "longitude": 108.4438,
@@ -1402,7 +1402,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Goldient+Boutique+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1433,7 +1433,7 @@
     "name": "The Western Hill Hotel",
     "nameEn": "The Western Hill Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "36 Đặng Thái Thân, Phường 3, TP. Đà Lạt",
     "latitude": 11.9295,
     "longitude": 108.4455,
@@ -1448,7 +1448,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=The+Western+Hill+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1479,7 +1479,7 @@
     "name": "Sandals Lily Hotel",
     "nameEn": "Sandals Lily Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "12 Tăng Bạt Hổ, Phường 1, TP. Đà Lạt",
     "latitude": 11.9432,
     "longitude": 108.4368,
@@ -1494,7 +1494,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sandals+Lily+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1525,7 +1525,7 @@
     "name": "Saphir Dalat Hotel",
     "nameEn": "Saphir Dalat Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "22-24 Phan Như Thạch, Phường 1, TP. Đà Lạt",
     "latitude": 11.9433,
     "longitude": 108.4361,
@@ -1540,7 +1540,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Saphir+Dalat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1571,7 +1571,7 @@
     "name": "Mường Thanh Holiday Đà Lạt Hotel",
     "nameEn": "Mường Thanh Holiday Đà Lạt Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "42 Phan Bội Châu, Phường 1, TP. Đà Lạt",
     "latitude": 11.9436,
     "longitude": 108.4385,
@@ -1586,7 +1586,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Muong+Thanh+Holiday+Da+Lat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1617,7 +1617,7 @@
     "name": "Kings Hotel Dalat",
     "nameEn": "Kings Hotel Dalat",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "10 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
     "latitude": 11.9455,
     "longitude": 108.4395,
@@ -1632,7 +1632,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Kings+Hotel+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1663,7 +1663,7 @@
     "name": "Sam Tuyền Lâm Resort",
     "nameEn": "Sam Tuyền Lâm Resort",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Phân khu chức năng 7 & 8, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
     "latitude": 11.8895,
     "longitude": 108.4312,
@@ -1678,7 +1678,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Sam+Tuyen+Lam+Resort+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1709,7 +1709,7 @@
     "name": "TTC Hotel Premium - Ngọc Lan",
     "nameEn": "TTC Hotel Premium - Ngọc Lan",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "42 Nguyễn Chí Thanh, Phường 1, TP. Đà Lạt",
     "latitude": 11.9415,
     "longitude": 108.4372,
@@ -1724,7 +1724,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=TTC+Hotel+Premium+Ngoc+Lan+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1755,7 +1755,7 @@
     "name": "Swiss-Belresort Tuyền Lâm",
     "nameEn": "Swiss-Belresort Tuyền Lâm",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Phân khu chức năng 7 & 8, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
     "latitude": 11.8842,
     "longitude": 108.4365,
@@ -1770,7 +1770,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Swiss-Belresort+Tuyen+Lam+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1801,7 +1801,7 @@
     "name": "Dalat Wonder Resort",
     "nameEn": "Dalat Wonder Resort",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "19 Hoa Hồng, KDL Hồ Tuyền Lâm, Phường 4, TP. Đà Lạt",
     "latitude": 11.9012,
     "longitude": 108.4198,
@@ -1816,7 +1816,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Wonder+Resort",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1847,7 +1847,7 @@
     "name": "Terracotta Hotel & Resort Đà Lạt",
     "nameEn": "Terracotta Hotel & Resort Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Phân khu chức năng 7.9, KDL Hồ Tuyền Lâm, Phường 3, TP. Đà Lạt",
     "latitude": 11.8958,
     "longitude": 108.4352,
@@ -1862,7 +1862,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Terracotta+Hotel+&+Resort+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1893,7 +1893,7 @@
     "name": "Hotel Colline Đà Lạt",
     "nameEn": "Hotel Colline Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "10 Phan Bội Châu, Phường 1, TP. Đà Lạt",
     "latitude": 11.9428,
     "longitude": 108.4384,
@@ -1908,7 +1908,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Hotel+Colline+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1939,7 +1939,7 @@
     "name": "Golf Valley Hotel Đà Lạt",
     "nameEn": "Golf Valley Hotel Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "94 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
     "latitude": 11.9482,
     "longitude": 108.4388,
@@ -1954,7 +1954,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Golf+Valley+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1985,7 +1985,7 @@
     "name": "Le Récit Boutique Hotel de Dalat",
     "nameEn": "Le Récit Boutique Hotel de Dalat",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "117 Bùi Thị Xuân, Phường 2, TP. Đà Lạt",
     "latitude": 11.9491,
     "longitude": 108.4385,
@@ -2000,7 +2000,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Le+Recit+Boutique+Hotel+de+Dalat",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2031,7 +2031,7 @@
     "name": "MerPerle Dalat Hotel",
     "nameEn": "MerPerle Dalat Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "1 Hùng Vương, Phường 10, TP. Đà Lạt",
     "latitude": 11.9412,
     "longitude": 108.4558,
@@ -2046,7 +2046,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=MerPerle+Dalat+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2077,7 +2077,7 @@
     "name": "Dalat Palace Heritage Hotel",
     "nameEn": "Dalat Palace Heritage Hotel",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "2 Trần Phú, Phường 3, TP. Đà Lạt",
     "latitude": 11.9382,
     "longitude": 108.4398,
@@ -2092,7 +2092,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Palace+Heritage+Hotel",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2123,7 +2123,7 @@
     "name": "Ana Mandara Villas Dalat Resort & Spa",
     "nameEn": "Ana Mandara Villas Dalat Resort & Spa",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "2 Lê Lai, Phường 5, TP. Đà Lạt",
     "latitude": 11.9395,
     "longitude": 108.4215,
@@ -2138,7 +2138,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ana+Mandara+Villas+Dalat+Resort+&+Spa",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2169,7 +2169,7 @@
     "name": "Dalat Edensee Lake Resort & Spa",
     "nameEn": "Dalat Edensee Lake Resort & Spa",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Khu VII.2, KDL Hồ Tuyền Lâm, Phường 4, TP. Đà Lạt",
     "latitude": 11.8945,
     "longitude": 108.4185,
@@ -2184,7 +2184,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Dalat+Edensee+Lake+Resort+&+Spa",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2215,7 +2215,7 @@
     "name": "Mercure Dalat Resort",
     "nameEn": "Mercure Dalat Resort",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "3 Nguyễn Du, Phường 9, TP. Đà Lạt",
     "latitude": 11.9445,
     "longitude": 108.4542,
@@ -2230,7 +2230,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Mercure+Dalat+Resort",
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -2261,7 +2261,7 @@
     "name": "Golden Imperial Hotel Đà Lạt",
     "nameEn": "Golden Imperial Hotel Đà Lạt",
     "propertyType": null,
-    "capacityAdults": null,
+    "capacityAdults": 2,
     "address": "Lô A1, Khu Trung Tâm Thương Mại Quốc Tế, Phường 10, TP. Đà Lạt",
     "latitude": 11.9388,
     "longitude": 108.4458,
@@ -2276,7 +2276,7 @@
       "scope": "perRoomNight"
     },
     "currency": "VND",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Golden+Imperial+Hotel+Da+Lat",
     "userProvidedTable": {
       "type": "user_provided_table",

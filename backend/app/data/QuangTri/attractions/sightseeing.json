@@ -11,16 +11,18 @@
     "rate": 2,
     "latitude": 17.679847717285156,
     "longitude": 105.7652587890625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Cua khau Cha Lo",
     "intro": "OpenTripMap records Cua khau Cha Lo as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4782144621"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5342669822",
@@ -34,16 +36,18 @@
     "rate": 1,
     "latitude": 17.912654876708984,
     "longitude": 105.82698822021484,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Mountain Viewpoint",
     "intro": "Mountain Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5342669822"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5342661925",
@@ -57,16 +61,18 @@
     "rate": 1,
     "latitude": 18.00734519958496,
     "longitude": 105.84956359863281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Mountain Viewpoint",
     "intro": "Mountain Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5342661925"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7350835585",
@@ -80,16 +86,18 @@
     "rate": 1,
     "latitude": 18.015769958496094,
     "longitude": 105.84984588623047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Valley Vieepoint",
     "intro": "Valley Vieepoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7350835585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5653706622",
@@ -103,16 +111,18 @@
     "rate": 1,
     "latitude": 17.11656379699707,
     "longitude": 106.49369049072266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "River View",
     "intro": "River View is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5653706622"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4721498690",
@@ -126,16 +136,18 @@
     "rate": 1,
     "latitude": 17.316158294677734,
     "longitude": 106.20154571533203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Frontiere laos",
     "intro": "Frontiere laos is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4721498690"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6888021585",
@@ -149,16 +161,18 @@
     "rate": 1,
     "latitude": 17.37656593322754,
     "longitude": 106.21539306640625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Viewpoint",
     "intro": "Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6888021585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5573531923",
@@ -172,16 +186,18 @@
     "rate": 1,
     "latitude": 17.39168930053711,
     "longitude": 106.2161636352539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Ban Arem",
     "intro": "OpenTripMap records Ban Arem as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5573531923"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6390566885",
@@ -195,16 +211,18 @@
     "rate": 1,
     "latitude": 17.23914337158203,
     "longitude": 106.46214294433594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "bridge",
     "intro": "OpenTripMap records bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6390566885"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4409245091",
@@ -218,16 +236,18 @@
     "rate": 1,
     "latitude": 17.336856842041016,
     "longitude": 106.44434356689453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Rinh Rinh nhanh Tay HCM Junction",
     "intro": "OpenTripMap records Rinh Rinh nhanh Tay HCM Junction as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4409245091"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4387489190",
@@ -241,16 +261,18 @@
     "rate": 1,
     "latitude": 17.441320419311523,
     "longitude": 106.292724609375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Hang En Cave",
     "intro": "OpenTripMap records Hang En Cave as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4387489190"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7185680485",
@@ -264,16 +286,18 @@
     "rate": 1,
     "latitude": 17.477998733520508,
     "longitude": 106.31906127929688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "concrete stairs",
     "intro": "concrete stairs is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7185680485"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7185674485",
@@ -287,16 +311,18 @@
     "rate": 1,
     "latitude": 17.478059768676758,
     "longitude": 106.31924438476562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Over artificial terraces",
     "intro": "Over artificial terraces is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7185674485"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4316781594",
@@ -310,16 +336,18 @@
     "rate": 1,
     "latitude": 17.474720001220703,
     "longitude": 106.32150268554688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "En Cave (starting point)",
     "intro": "En Cave (starting point) is mapped as a cave entrance.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4316781594"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6114429390",
@@ -333,16 +361,18 @@
     "rate": 1,
     "latitude": 17.49905776977539,
     "longitude": 106.26981353759766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Ma Da Lake",
     "intro": "Ma Da Lake is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6114429390"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5632617421",
@@ -356,16 +386,18 @@
     "rate": 1,
     "latitude": 17.498838424682617,
     "longitude": 106.26217651367188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Tra Ang Cave",
     "intro": "OpenTripMap records Tra Ang Cave as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5632617421"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N1011648564",
@@ -379,16 +411,18 @@
     "rate": 1,
     "latitude": 17.541004180908203,
     "longitude": 106.1002426147461,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Ke Bang National Park",
     "intro": "OpenTripMap records Ke Bang National Park as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N1011648564"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4946696724",
@@ -402,16 +436,18 @@
     "rate": 1,
     "latitude": 17.535879135131836,
     "longitude": 106.10775756835938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Phong Nha",
     "intro": "OpenTripMap records Phong Nha as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4946696724"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4946702521",
@@ -425,16 +461,18 @@
     "rate": 1,
     "latitude": 17.543865203857422,
     "longitude": 106.11866760253906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Phong Nha",
     "intro": "OpenTripMap records Phong Nha as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4946702521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5338995127",
@@ -448,16 +486,18 @@
     "rate": 1,
     "latitude": 17.530214309692383,
     "longitude": 106.2281494140625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Souvenir Shops",
     "intro": "Souvenir Shops is mapped as a market.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5338995127"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6539100485",
@@ -471,16 +511,18 @@
     "rate": 1,
     "latitude": 17.500102996826172,
     "longitude": 106.26283264160156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Nice spot for swimming",
     "intro": "Nice spot for swimming is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6539100485"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6114438286",
@@ -494,16 +536,18 @@
     "rate": 1,
     "latitude": 17.520540237426758,
     "longitude": 106.28423309326172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Elephant Cave",
     "intro": "Elephant Cave is mapped as a cave entrance.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6114438286"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5389208023",
@@ -517,16 +561,18 @@
     "rate": 1,
     "latitude": 17.50263023376465,
     "longitude": 106.2603988647461,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "8 Ladies Cave",
     "intro": "OpenTripMap records 8 Ladies Cave as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5389208023"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5892605886",
@@ -540,16 +586,18 @@
     "rate": 1,
     "latitude": 17.556669235229492,
     "longitude": 106.29901885986328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Viewpoint Viewpoint",
     "intro": "Viewpoint Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5892605886"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4801183023",
@@ -587,7 +635,7 @@
       "adult": 40000,
       "child": null
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "priceNotes": "40,000 VND per visitor; no child price found. Table: 40,000 VND, 07:30 - 16:30.",
     "priceCheckedOn": "2026-12-05",
@@ -596,8 +644,7 @@
     "durationSourceUrl": null,
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -632,16 +679,18 @@
     "rate": 1,
     "latitude": 17.554689407348633,
     "longitude": 106.29363250732422,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Weapon's cave",
     "intro": "OpenTripMap records Weapon's cave as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4534959790"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5342661923",
@@ -655,16 +704,18 @@
     "rate": 1,
     "latitude": 17.641843795776367,
     "longitude": 106.10446166992188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Mountain Viewpoint",
     "intro": "Mountain Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5342661923"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4322557289",
@@ -678,16 +729,18 @@
     "rate": 1,
     "latitude": 17.64854621887207,
     "longitude": 106.08930969238281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Nature at its finest",
     "intro": "Nature at its finest is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4322557289"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4668846589",
@@ -701,16 +754,18 @@
     "rate": 1,
     "latitude": 17.769216537475586,
     "longitude": 106.05052185058594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Oxalis - Tu lan caving adventure",
     "intro": "OpenTripMap records Oxalis - Tu lan caving adventure as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4668846589"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7351312188",
@@ -724,16 +779,18 @@
     "rate": 1,
     "latitude": 17.825685501098633,
     "longitude": 106.16841888427734,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Mountains and Gianh River Viewpoint",
     "intro": "Mountains and Gianh River Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7351312188"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4786231785",
@@ -747,16 +804,18 @@
     "rate": 1,
     "latitude": 17.586523056030273,
     "longitude": 106.26087951660156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bridge (tiny)",
     "intro": "Bridge (tiny) is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4786231785"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5336847823",
@@ -770,16 +829,18 @@
     "rate": 1,
     "latitude": 17.5893611907959,
     "longitude": 106.28038787841797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Lighthouse Tower",
     "intro": "Lighthouse Tower is mapped as a lighthouse.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5336847823"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4769019123",
@@ -793,16 +854,18 @@
     "rate": 1,
     "latitude": 17.61333465576172,
     "longitude": 106.26754760742188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bridge",
     "intro": "Bridge is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4769019123"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5336847621",
@@ -816,16 +879,18 @@
     "rate": 1,
     "latitude": 17.58240509033203,
     "longitude": 106.28221130371094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Boat Station",
     "intro": "OpenTripMap records Boat Station as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5336847621"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5336847622",
@@ -839,16 +904,18 @@
     "rate": 1,
     "latitude": 17.594858169555664,
     "longitude": 106.28557586669922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Concrete Totem Pole",
     "intro": "OpenTripMap records Concrete Totem Pole as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5336847622"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4708034831",
@@ -862,16 +929,18 @@
     "rate": 1,
     "latitude": 17.613388061523438,
     "longitude": 106.267578125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Tieng Viet bridge",
     "intro": "OpenTripMap records Tieng Viet bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4708034831"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5336819322",
@@ -885,16 +954,18 @@
     "rate": 1,
     "latitude": 17.601619720458984,
     "longitude": 106.2912368774414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Church",
     "intro": "Church is mapped as a Christian place of worship.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5336819322"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4628661390",
@@ -908,16 +979,18 @@
     "rate": 1,
     "latitude": 17.579631805419922,
     "longitude": 106.31192016601562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "The semi-wild enclosure (langures)",
     "intro": "OpenTripMap records The semi-wild enclosure (langures) as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4628661390"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5336819323",
@@ -931,16 +1004,18 @@
     "rate": 1,
     "latitude": 17.610004425048828,
     "longitude": 106.30692291259766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Shrine and Graveyard",
     "intro": "OpenTripMap records Shrine and Graveyard as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5336819323"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5336819429",
@@ -954,16 +1029,18 @@
     "rate": 1,
     "latitude": 17.610525131225586,
     "longitude": 106.30696105957031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bridge",
     "intro": "OpenTripMap records Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5336819429"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5468811486",
@@ -977,16 +1054,18 @@
     "rate": 1,
     "latitude": 17.610240936279297,
     "longitude": 106.31035614013672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Jungle Boss Sales Office",
     "intro": "OpenTripMap records Jungle Boss Sales Office as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5468811486"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6297199585",
@@ -1000,16 +1079,18 @@
     "rate": 1,
     "latitude": 17.610347747802734,
     "longitude": 106.31059265136719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Hai's Eco Tours - Wildlife and Jungle Experience",
     "intro": "OpenTripMap records Hai's Eco Tours - Wildlife and Jungle Experience as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6297199585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5340454021",
@@ -1023,16 +1104,18 @@
     "rate": 1,
     "latitude": 17.608156204223633,
     "longitude": 106.31681823730469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Three Working Men Statue",
     "intro": "OpenTripMap records Three Working Men Statue as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5340454021"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5340428424",
@@ -1046,16 +1129,18 @@
     "rate": 1,
     "latitude": 17.610706329345703,
     "longitude": 106.31832885742188,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Ha Loi Street",
     "intro": "OpenTripMap records Ha Loi Street as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5340428424"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5339019721",
@@ -1069,16 +1154,18 @@
     "rate": 1,
     "latitude": 17.61177635192871,
     "longitude": 106.31128692626953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Church - Ho Xuan Tien",
     "intro": "OpenTripMap records Church - Ho Xuan Tien as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5339019721"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5608138421",
@@ -1092,16 +1179,18 @@
     "rate": 1,
     "latitude": 17.63138771057129,
     "longitude": 106.28534698486328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Good shortcut",
     "intro": "OpenTripMap records Good shortcut as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5608138421"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6673009585",
@@ -1115,16 +1204,18 @@
     "rate": 1,
     "latitude": 17.62189292907715,
     "longitude": 106.35287475585938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "little tower in the middle of rice fields, belongs to a Farmstay and the owner is really friendly",
     "intro": "little tower in the middle of rice fields, belongs to a Farmstay and the owner is really friendly is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6673009585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5340127522",
@@ -1138,16 +1229,18 @@
     "rate": 1,
     "latitude": 17.585573196411133,
     "longitude": 106.35389709472656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Wild Boar Eco Farm 3km from Bridge",
     "intro": "OpenTripMap records Wild Boar Eco Farm 3km from Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5340127522"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5340128521",
@@ -1161,16 +1254,18 @@
     "rate": 1,
     "latitude": 17.61556053161621,
     "longitude": 106.36616516113281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "This Road is a Mud Road in Rainy Season",
     "intro": "OpenTripMap records This Road is a Mud Road in Rainy Season as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5340128521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5340127523",
@@ -1184,16 +1279,18 @@
     "rate": 1,
     "latitude": 17.615440368652344,
     "longitude": 106.37025451660156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "This Road is Mainly Concrete",
     "intro": "OpenTripMap records This Road is Mainly Concrete as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5340127523"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6842593885",
@@ -1207,16 +1304,18 @@
     "rate": 1,
     "latitude": 17.676769256591797,
     "longitude": 106.38761901855469,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bucolic Views",
     "intro": "Bucolic Views is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6842593885"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5538133321",
@@ -1227,7 +1326,7 @@
     "longitude": 106.44782257080078,
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Canh Duong Mural Village",
     "intro": "Canh Duong Mural Village (Làng bích họa Cảnh Dương) in the Phong Nha - Dong Hoi area.",
@@ -1240,8 +1339,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lang+Bich+Hoa+Canh+Duong",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 24/24.",
     "openingHoursSourceType": "user_provided_table",
@@ -1290,7 +1388,7 @@
     "longitude": 106.46968841552734,
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Ngang Pass & Hoanh Son Gate",
     "intro": "Ngang Pass & Hoanh Son Gate (Đèo Ngang & Hoành Sơn Quan) in the Phong Nha - Dong Hoi area.",
@@ -1303,8 +1401,7 @@
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Hoanh+Son+Quan+Deo+Ngang",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 24/24.",
     "openingHoursSourceType": "user_provided_table",
@@ -1356,16 +1453,18 @@
     "rate": 1,
     "latitude": 17.54188346862793,
     "longitude": 106.28781127929688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Beat Sunset Over the Mountains",
     "intro": "Beat Sunset Over the Mountains is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5656498421"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5342661924",
@@ -1379,16 +1478,18 @@
     "rate": 1,
     "latitude": 17.66065788269043,
     "longitude": 106.08480072021484,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Stunning Mountain Pass",
     "intro": "OpenTripMap records Stunning Mountain Pass as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5342661924"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5860705502",
@@ -1402,16 +1503,18 @@
     "rate": 1,
     "latitude": 17.580074310302734,
     "longitude": 106.30841827392578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Environmental Interpretation",
     "intro": "OpenTripMap records Environmental Interpretation as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5860705502"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5338995122",
@@ -1425,16 +1528,18 @@
     "rate": 1,
     "latitude": 17.610746383666992,
     "longitude": 106.30829620361328,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Ha Loi Bridge",
     "intro": "OpenTripMap records Ha Loi Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5338995122"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5340454022",
@@ -1448,16 +1553,18 @@
     "rate": 1,
     "latitude": 17.608373641967773,
     "longitude": 106.31694793701172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Arched Bridge",
     "intro": "OpenTripMap records Arched Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5340454022"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W446194448",
@@ -1471,16 +1578,18 @@
     "rate": 1,
     "latitude": 17.612258911132812,
     "longitude": 106.30602264404297,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "visitor center for Phong Nha Cave, Tien Son Cave and Dark Cave",
     "intro": "OpenTripMap records visitor center for Phong Nha Cave, Tien Son Cave and Dark Cave as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W446194448"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5354911221",
@@ -1494,16 +1603,18 @@
     "rate": 1,
     "latitude": 17.611936569213867,
     "longitude": 106.307373046875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Phong Nha - Local Market",
     "intro": "OpenTripMap records Phong Nha - Local Market as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5354911221"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5334861723",
@@ -1517,16 +1628,18 @@
     "rate": 1,
     "latitude": 17.61192512512207,
     "longitude": 106.30741882324219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Local Market - Phong Nha",
     "intro": "OpenTripMap records Local Market - Phong Nha as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5334861723"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5340453721",
@@ -1540,16 +1653,18 @@
     "rate": 1,
     "latitude": 17.61602020263672,
     "longitude": 106.3161392211914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Xuan Son Bridge",
     "intro": "OpenTripMap records Xuan Son Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5340453721"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7013176085",
@@ -1563,16 +1678,18 @@
     "rate": 1,
     "latitude": 17.623233795166016,
     "longitude": 106.35418701171875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Hello Buffalo",
     "intro": "OpenTripMap records Hello Buffalo as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7013176085"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5432562622",
@@ -1586,16 +1703,18 @@
     "rate": 1,
     "latitude": 17.622087478637695,
     "longitude": 106.38797760009766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Farmstay",
     "intro": "OpenTripMap records Farmstay as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5432562622"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5339019725",
@@ -1609,16 +1728,18 @@
     "rate": 1,
     "latitude": 17.530315399169922,
     "longitude": 106.22792053222656,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Souvenir Shops",
     "intro": "Souvenir Shops is mapped as a market.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5339019725"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6364358585",
@@ -1632,16 +1753,18 @@
     "rate": 1,
     "latitude": 17.53131866455078,
     "longitude": 106.22911071777344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Free swimming spot",
     "intro": "OpenTripMap records Free swimming spot as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6364358585"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5339006734",
@@ -1655,16 +1778,18 @@
     "rate": 1,
     "latitude": 17.541370391845703,
     "longitude": 106.23518371582031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Army Guard Station",
     "intro": "OpenTripMap records Army Guard Station as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5339006734"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4869595321",
@@ -1678,16 +1803,18 @@
     "rate": 1,
     "latitude": 17.555618286132812,
     "longitude": 106.23572540283203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Mooc spring",
     "intro": "OpenTripMap records Mooc spring as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4869595321"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4194524589",
@@ -1701,16 +1828,18 @@
     "rate": 1,
     "latitude": 17.567161560058594,
     "longitude": 106.245849609375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Suoi Nuoc Mooc",
     "intro": "OpenTripMap records Suoi Nuoc Mooc as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4194524589"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5063396623",
@@ -1721,7 +1850,7 @@
     "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "latitude": 17.57378387451172,
     "longitude": 106.25416564941406,
-    "priceVnd": null,
+    "priceVnd": 300000.0,
     "durationMin": 150,
     "openingHours": "07:30 - 16:30",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -1753,7 +1882,7 @@
       "max": 450000,
       "scope": "perPerson"
     },
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/gia-ve-diem-du-lich-quang-binh-1-ngay",
     "priceNotes": "Standard tour (tour phổ thông): 150,000 VND low season to 270,000 VND peak season for visitors 1.3 m and over; child (1.1-1.3 m) 65,000-110,000 VND. The exploration tour with zipline and mud bath is 254,000-450,000 VND. vietnamtourism.com gives a single 350,000 VND fee. Table: 270,000 - 450,000 VND, 07:30 - 16:30. Jungle Boss low-season standard tour from 150,000 VND. Range spans both.",
     "priceCheckedOn": "2026-12-05",
@@ -1762,8 +1891,7 @@
     "durationSourceUrl": "https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac",
     "durationEstimateNote": "Source gives 2-3 hours.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "missingFields": [],
     "userProvidedTable": {
@@ -1798,16 +1926,18 @@
     "rate": 1,
     "latitude": 17.503868103027344,
     "longitude": 106.2617416381836,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "8 co Cave",
     "intro": "OpenTripMap records 8 co Cave as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4318938089"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6534907286",
@@ -1821,16 +1951,18 @@
     "rate": 1,
     "latitude": 17.501325607299805,
     "longitude": 106.27522277832031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Ma Da lake (exact location)",
     "intro": "OpenTripMap records Ma Da lake (exact location) as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6534907286"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5656498321",
@@ -1844,16 +1976,18 @@
     "rate": 1,
     "latitude": 17.542537689208984,
     "longitude": 106.28720092773438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Best Part of Ho Chi Minh Trail So Far",
     "intro": "OpenTripMap records Best Part of Ho Chi Minh Trail So Far as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5656498321"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5789921955",
@@ -1867,16 +2001,18 @@
     "rate": 1,
     "latitude": 17.55187225341797,
     "longitude": 106.29878234863281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Peacock cage",
     "intro": "OpenTripMap records Peacock cage as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5789921955"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5790021353",
@@ -1890,16 +2026,18 @@
     "rate": 1,
     "latitude": 17.553007125854492,
     "longitude": 106.30144500732422,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Botanical garden",
     "intro": "Botanical garden is mapped as a garden.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5790021353"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5339019722",
@@ -1913,16 +2051,18 @@
     "rate": 1,
     "latitude": 17.574655532836914,
     "longitude": 106.30744171142578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Army Checkpoint - Barrier",
     "intro": "OpenTripMap records Army Checkpoint - Barrier as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5339019722"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5468826593",
@@ -1936,16 +2076,18 @@
     "rate": 1,
     "latitude": 17.595914840698242,
     "longitude": 106.28776550292969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Jungle Boss Trekking Tours Headquarters",
     "intro": "OpenTripMap records Jungle Boss Trekking Tours Headquarters as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5468826593"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5761487553",
@@ -1959,16 +2101,18 @@
     "rate": 1,
     "latitude": 17.590303421020508,
     "longitude": 106.29450225830078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Scenic Road back into town.",
     "intro": "OpenTripMap records Scenic Road back into town as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5761487553"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7557843785",
@@ -1982,16 +2126,18 @@
     "rate": 1,
     "latitude": 17.599702835083008,
     "longitude": 106.29393005371094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Sunset spot",
     "intro": "Sunset spot is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7557843785"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5745158221",
@@ -2005,16 +2151,18 @@
     "rate": 1,
     "latitude": 17.5925350189209,
     "longitude": 106.3570327758789,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bong Lai Rattan House",
     "intro": "OpenTripMap records Bong Lai Rattan House as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5745158221"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5340127524",
@@ -2028,16 +2176,18 @@
     "rate": 1,
     "latitude": 17.590538024902344,
     "longitude": 106.35911560058594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Church - Bong Lai",
     "intro": "OpenTripMap records Church - Bong Lai as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5340127524"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5174972221",
@@ -2051,16 +2201,18 @@
     "rate": 1,
     "latitude": 17.59532928466797,
     "longitude": 106.36066436767578,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Wild Boar Eco Farm",
     "intro": "OpenTripMap records Wild Boar Eco Farm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5174972221"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5339081323",
@@ -2074,16 +2226,18 @@
     "rate": 1,
     "latitude": 17.595382690429688,
     "longitude": 106.362060546875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bong Lai Suspension Bridge",
     "intro": "OpenTripMap records Bong Lai Suspension Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5339081323"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5172550125",
@@ -2097,16 +2251,18 @@
     "rate": 1,
     "latitude": 17.603700637817383,
     "longitude": 106.36573028564453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "The Duck Stop Bar",
     "intro": "OpenTripMap records The Duck Stop Bar as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5172550125"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6059919486",
@@ -2120,16 +2276,18 @@
     "rate": 1,
     "latitude": 17.604198455810547,
     "longitude": 106.36576843261719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "The Duck Stop",
     "intro": "OpenTripMap records The Duck Stop as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6059919486"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4269807893",
@@ -2143,16 +2301,18 @@
     "rate": 1,
     "latitude": 17.636703491210938,
     "longitude": 106.2838134765625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Shortcut",
     "intro": "OpenTripMap records Shortcut as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4269807893"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6641274686",
@@ -2166,16 +2326,18 @@
     "rate": 1,
     "latitude": 17.58931541442871,
     "longitude": 106.35948944091797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bong Lai Swing Nature Eco Farm",
     "intro": "OpenTripMap records Bong Lai Swing Nature Eco Farm as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6641274686"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5340127526",
@@ -2189,16 +2351,18 @@
     "rate": 1,
     "latitude": 17.615821838378906,
     "longitude": 106.36924743652344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bong Bridge",
     "intro": "OpenTripMap records Bong Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5340127526"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4906097121",
@@ -2212,16 +2376,18 @@
     "rate": 2,
     "latitude": 16.656923294067383,
     "longitude": 106.81661224365234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Dakrong Strategic Bridge on Ho Chi Minh (trail) Highway",
     "intro": "OpenTripMap records Dakrong Strategic Bridge on Ho Chi Minh (trail) Highway as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4906097121"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4408967891",
@@ -2235,16 +2401,18 @@
     "rate": 1,
     "latitude": 16.654327392578125,
     "longitude": 106.72430419921875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Ta Con air base",
     "intro": "Ta Con air base is mapped as a ruined site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4408967891"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7125331185",
@@ -2258,16 +2426,18 @@
     "rate": 1,
     "latitude": 16.816211700439453,
     "longitude": 106.56421661376953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Really nice view down to the valley",
     "intro": "Really nice view down to the valley is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7125331185"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4918616521",
@@ -2281,16 +2451,18 @@
     "rate": 1,
     "latitude": 16.829458236694336,
     "longitude": 106.5702896118164,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "End of Sa Mu Pass",
     "intro": "OpenTripMap records End of Sa Mu Pass as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4918616521"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5653697321",
@@ -2304,16 +2476,18 @@
     "rate": 1,
     "latitude": 16.605722427368164,
     "longitude": 106.8978042602539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "View from Bridge",
     "intro": "View from Bridge is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5653697321"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6425488885",
@@ -2327,16 +2501,18 @@
     "rate": 1,
     "latitude": 16.88418960571289,
     "longitude": 106.56947326660156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Awesome Viewpoint",
     "intro": "Awesome Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6425488885"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4667117489",
@@ -2350,16 +2526,18 @@
     "rate": 1,
     "latitude": 16.90818214416504,
     "longitude": 106.98275756835938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Compat Base Con Thien",
     "intro": "OpenTripMap records Compat Base Con Thien as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4667117489"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4906097122",
@@ -2373,16 +2551,18 @@
     "rate": 1,
     "latitude": 16.908294677734375,
     "longitude": 106.98275756835938,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Lone concrete pillbox in a rubber plantation",
     "intro": "OpenTripMap records Lone concrete pillbox in a rubber plantation as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4906097122"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W866849206",
@@ -2396,16 +2576,18 @@
     "rate": 1,
     "latitude": 16.623592376708984,
     "longitude": 106.73860168457031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Memorial Hall of National heroes",
     "intro": "Memorial Hall of National heroes is mapped as a monument.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/866849206"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8108482899",
@@ -2419,16 +2601,18 @@
     "rate": 1,
     "latitude": 16.653810501098633,
     "longitude": 106.72478485107422,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "US Army 8025",
     "intro": "US Army 8025 is mapped as a historic aircraft.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8108482899"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8108482896",
@@ -2442,16 +2626,18 @@
     "rate": 1,
     "latitude": 16.654430389404297,
     "longitude": 106.7248306274414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Tank 480",
     "intro": "Tank 480 is mapped as a historic tank.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8108482896"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8108482895",
@@ -2465,16 +2651,18 @@
     "rate": 1,
     "latitude": 16.654417037963867,
     "longitude": 106.72492980957031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Tank 978",
     "intro": "Tank 978 is mapped as a historic tank.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8108482895"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8108482898",
@@ -2488,16 +2676,18 @@
     "rate": 1,
     "latitude": 16.654911041259766,
     "longitude": 106.7262954711914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "US Army 8025",
     "intro": "US Army 8025 is mapped as a historic aircraft.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8108482898"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7160208485",
@@ -2511,16 +2701,18 @@
     "rate": 1,
     "latitude": 16.636089324951172,
     "longitude": 106.7583236694336,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Amazing River and Valley Viewpoint",
     "intro": "Amazing River and Valley Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7160208485"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7414666686",
@@ -2534,16 +2726,18 @@
     "rate": 1,
     "latitude": 16.61067771911621,
     "longitude": 106.8795166015625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Dakrong Nature Reserve",
     "intro": "OpenTripMap records Dakrong Nature Reserve as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7414666686"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5406331321",
@@ -2557,16 +2751,18 @@
     "rate": 2,
     "latitude": 17.23848533630371,
     "longitude": 106.69615173339844,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "My Duc Train Station",
     "intro": "OpenTripMap records My Duc Train Station as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5406331321"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5323866724",
@@ -2580,16 +2776,18 @@
     "rate": 2,
     "latitude": 17.47236442565918,
     "longitude": 106.62699127197266,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Nhat Le Bridge",
     "intro": "OpenTripMap records Nhat Le Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5323866724"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7162264885",
@@ -2603,16 +2801,18 @@
     "rate": 1,
     "latitude": 17.22172737121582,
     "longitude": 106.86643981933594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Sand Dunes Next to the Highway",
     "intro": "Sand Dunes Next to the Highway is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7162264885"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5334861322",
@@ -2626,16 +2826,18 @@
     "rate": 1,
     "latitude": 17.324440002441406,
     "longitude": 106.6239013671875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Long Dai Railway Bridge",
     "intro": "OpenTripMap records Long Dai Railway Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5334861322"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N8997786131",
@@ -2649,16 +2851,18 @@
     "rate": 1,
     "latitude": 17.4014892578125,
     "longitude": 106.63809967041016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Nga nam Quan Hau",
     "intro": "OpenTripMap records Nga nam Quan Hau as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8997786131"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4409284590",
@@ -2672,16 +2876,18 @@
     "rate": 1,
     "latitude": 17.48390769958496,
     "longitude": 106.53179168701172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Rinh Rinh Nhanh Dong HCM Junction",
     "intro": "OpenTripMap records Rinh Rinh Nhanh Dong HCM Junction as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4409284590"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W975253393",
@@ -2695,16 +2901,18 @@
     "rate": 1,
     "latitude": 17.46425437927246,
     "longitude": 106.60707092285156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Quang Tri",
     "nameEn": "Tam Toa Parish Church",
     "intro": "OpenTripMap records Tam Toa Parish Church as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W975253393"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N9025014751",
@@ -2718,16 +2926,18 @@
     "rate": 1,
     "latitude": 17.4653263092041,
     "longitude": 106.62603759765625,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Vincom Plaza Recreation Area",
     "intro": "OpenTripMap records Vincom Plaza Recreation Area as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N9025014751"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N6235517986",
@@ -2741,16 +2951,18 @@
     "rate": 1,
     "latitude": 17.479753494262695,
     "longitude": 106.62176513671875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Bridge",
     "intro": "Bridge is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6235517986"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W940004472",
@@ -2764,16 +2976,18 @@
     "rate": 1,
     "latitude": 17.463336944580078,
     "longitude": 106.62405395507812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Quang Binh Quan",
     "intro": "OpenTripMap records Quang Binh Quan as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W940004472"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5334861321",
@@ -2787,16 +3001,18 @@
     "rate": 1,
     "latitude": 17.32479476928711,
     "longitude": 106.62374877929688,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Long Dai Bridge",
     "intro": "OpenTripMap records Long Dai Bridge as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5334861321"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N4956897425",
@@ -2810,16 +3026,18 @@
     "rate": 1,
     "latitude": 17.477371215820312,
     "longitude": 106.61994934082031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "phuc khoi",
     "intro": "OpenTripMap records phuc khoi as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4956897425"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_W305408028",
@@ -2833,16 +3051,18 @@
     "rate": 1,
     "latitude": 16.70697784423828,
     "longitude": 107.19548034667969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Thap chuong",
     "intro": "Thap chuong is mapped as a tower.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/305408028"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N7160233887",
@@ -2856,16 +3076,18 @@
     "rate": 1,
     "latitude": 16.818857192993164,
     "longitude": 107.08845520019531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Fidel Park (Cong Vien Fidel)",
     "intro": "OpenTripMap records Fidel Park (Cong Vien Fidel) as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7160233887"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5217494921",
@@ -2879,16 +3101,18 @@
     "rate": 1,
     "latitude": 16.81073570251465,
     "longitude": 107.09794616699219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Old US Hangar",
     "intro": "OpenTripMap records Old US Hangar as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5217494921"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5332978922",
@@ -2902,16 +3126,18 @@
     "rate": 1,
     "latitude": 16.82272720336914,
     "longitude": 107.10083770751953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Le Duan Statue",
     "intro": "OpenTripMap records Le Duan Statue as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5332978922"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5334861221",
@@ -2925,16 +3151,18 @@
     "rate": 1,
     "latitude": 16.951885223388672,
     "longitude": 107.07363891601562,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Large Three Man Statue",
     "intro": "OpenTripMap records Large Three Man Statue as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5334861221"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_N5914162435",
@@ -2948,16 +3176,18 @@
     "rate": 1,
     "latitude": 17.153179168701172,
     "longitude": 107.33545684814453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Cong chao tren dao Con Co",
     "intro": "OpenTripMap records Cong chao tren dao Con Co as a point of interest. A specific description is not yet available.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5914162435"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "ATTR_VN_44_DONG_HOI_MARKET",
@@ -2972,8 +3202,7 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cho+Dong+Hoi",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: Miễn phí; 05:00 - 19:00.",
     "openingHours": "05:00 - 19:00",

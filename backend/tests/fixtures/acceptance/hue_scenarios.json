@@ -818,13 +818,13 @@
       },
       "expected": {
         "http": 200,
-        "status": "INFEASIBLE",
+        "status": "UNVERIFIED",
         "codes": [
           "BUDGET"
         ]
       },
       "owner": "M4",
-      "rule": "Estimated dataset prices count toward the total, so a trip whose estimate exceeds a 300,000 VND budget is INFEASIBLE (flagged as estimated)."
+      "rule": "Unverified price evidence cannot establish that the trip exceeds budget."
     },
     {
       "id": "S08_over_budget_per_person",

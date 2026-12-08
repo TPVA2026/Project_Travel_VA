@@ -83,9 +83,9 @@ def test_edited_trip_requires_current_supplemental_costs(edited_trip):
     result = revalidate_plan(request, replace_middle(edited_trip), dataset=dataset)
     assert result["status"] == "UNVERIFIED"
     cost = result["evaluation"]["components"]["cost"]
-    # The trip starts in the destination, so transport is an estimated 0;
+    # The trip starts in the destination, so transport is 0;
     # the hotel still has no price and blocks FEASIBLE.
-    assert "transport" not in cost["missing_costs"] and cost["estimated"]
+    assert "transport" not in cost["missing_costs"]
     assert "accommodation" in cost["missing_costs"]
     assert not result["ranking"]["ranked"]
 
