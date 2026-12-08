@@ -1,1 +1,112 @@
-[]
+[
+  {
+    "id": "HOTEL_LC_CENTRE",
+    "destinationId": "VN_15",
+    "name": "Sapa Centre Hotel",
+    "address": "10-12 Cau May, Sa Pa, Lao Cai",
+    "description": "Hotel on Cau May Street, convenient for walking around the town centre.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/sapa-centre.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/sapa-centre.html",
+    "roomType": "Superior Double or Twin Room",
+    "capacityAdults": 2,
+    "latitude": null,
+    "longitude": null,
+    "pricePerRoomNightVnd": 700000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/sapa-centre.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  },
+  {
+    "id": "HOTEL_LC_HORIZON",
+    "destinationId": "VN_15",
+    "name": "Sapa Horizon Hotel & Skybar",
+    "address": "Sa Pa Stone Church area, Sa Pa, Lao Cai",
+    "description": "Hotel near the Stone Church. The Superior room has a balcony.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/sapa-paradise-view.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/sapa-paradise-view.html",
+    "roomType": "Superior Room with Balcony",
+    "capacityAdults": 2,
+    "latitude": null,
+    "longitude": null,
+    "pricePerRoomNightVnd": 1450000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/sapa-paradise-view.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  },
+  {
+    "id": "HOTEL_LC_PISTACHIO",
+    "destinationId": "VN_15",
+    "name": "Pistachio Hotel Sapa",
+    "address": "29 Thac Bac, Sa Pa, Lao Cai",
+    "description": "Hotel on Thac Bac Street. The Superior City room comes with a double bed or two single beds.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/pistachio-sapa.en-gb.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/pistachio-sapa.en-gb.html",
+    "roomType": "Superior City Double or Twin Room",
+    "capacityAdults": 2,
+    "latitude": null,
+    "longitude": null,
+    "pricePerRoomNightVnd": 2000000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/pistachio-sapa.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  },
+  {
+    "id": "HOTEL_LC_SILK_PATH",
+    "destinationId": "VN_15",
+    "name": "Silk Path Grand Sapa Resort & Spa",
+    "address": "Doi Quan 6, Sa Pa, Lao Cai",
+    "description": "Resort on Doi Quan 6 hill. The chosen room type has a balcony overlooking the garden.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/silk-path-grand-resort-amp-spa-sapa.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/silk-path-grand-resort-amp-spa-sapa.html",
+    "roomType": "Balcony Classic Garden View",
+    "capacityAdults": 2,
+    "latitude": null,
+    "longitude": null,
+    "pricePerRoomNightVnd": 3300000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/silk-path-grand-resort-amp-spa-sapa.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  },
+  {
+    "id": "HOTEL_LC_COUPOLE",
+    "destinationId": "VN_15",
+    "name": "Hotel de la Coupole - MGallery",
+    "address": "1 Hoang Lien, Sa Pa, Lao Cai",
+    "description": "Hotel on Hoang Lien Street. The Classic King room has one king bed.",
+    "descriptionSourceUrl": "https://www.booking.com/hotel/vn/de-la-coupole-mgallery-by-sofitel.en-gb.html",
+    "sourceUrl": "https://www.booking.com/hotel/vn/de-la-coupole-mgallery-by-sofitel.en-gb.html",
+    "roomType": "Classic King Room",
+    "capacityAdults": 2,
+    "latitude": null,
+    "longitude": null,
+    "pricePerRoomNightVnd": 4800000,
+    "currency": "VND",
+    "priceStatus": "ESTIMATED",
+    "bookingComReference": {
+      "url": "https://www.booking.com/hotel/vn/de-la-coupole-mgallery-by-sofitel.en-gb.html",
+      "liveAvailabilityVerified": false,
+      "quote": null
+    },
+    "note": "Manual room-night allowance for two adults."
+  }
+]

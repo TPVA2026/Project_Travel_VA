@@ -1,9 +1,21 @@
 [
   {
     "id": "HOTEL_H_EMM_DELUXE",
+    "latitude": 16.460824,
+    "longitude": 107.591576,
+    "coordinateSource": "https://vn.trip.com/hotels/hue-hotel-detail-6633228/mm-hotel-hue/",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "name": "EMM Hotel Hue",
     "address": "15 Ly Thuong Kiet, Hue",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/ChkIspXR1bPO2elYGg0vZy8xMWNzMzlfMWc3EAE?gsas=1",
+      "checkedOn": "2026-12-07"
+    },
     "roomType": "Deluxe",
     "capacityAdults": 2,
     "pricePerRoomNightVnd": 1190476,
@@ -78,9 +90,21 @@
   },
   {
     "id": "HOTEL_H_EMM_FAMILY",
+    "latitude": 16.460824,
+    "longitude": 107.591576,
+    "coordinateSource": "https://vn.trip.com/hotels/hue-hotel-detail-6633228/mm-hotel-hue/",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "name": "EMM Hotel Hue",
     "address": "15 Ly Thuong Kiet, Hue",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/ChkIspXR1bPO2elYGg0vZy8xMWNzMzlfMWc3EAE?gsas=1",
+      "checkedOn": "2026-12-07"
+    },
     "roomType": "Family",
     "capacityAdults": 4,
     "pricePerRoomNightVnd": 1931217,
@@ -155,9 +179,25 @@
   },
   {
     "id": "HOTEL_H_ROSALEEN_SUPERIOR",
+    "latitude": 16.4694,
+    "longitude": 107.5956,
+    "coordinateSource": "https://mytriv.com/en/hotel/hue-rosaleen-boutique-hotel",
+    "coordinateCheckedOn": "2026-12-07",
+    "coordinateNote": "Selected MyTriv marker. Hotelprio lists a marker about 84 m away for the same hotel.",
     "destinationId": "H",
     "name": "Rosaleen Boutique Hotel",
-    "address": "34–36 Chu Van An, Hue",
+    "address": "34-36 Chu Van An, Hue",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.google.com.vn/travel/hotels/entity/ChoI3KuMgsT8qo3eARoNL2cvMTFjMXhtODR0ORAB",
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://www.expedia.com/Hue-Hotels-Rosaleen-Boutique-Hotel.h3550986.Hotel-Information"
+      ]
+    },
     "roomType": "Superior",
     "capacityAdults": 2,
     "publishedRoomPriceVnd": 1000000,
@@ -227,7 +267,7 @@
     "cityEn": "Hue",
     "nameEn": "Rosaleen Boutique Hotel",
     "descriptionEn": "A photographed room combines cream tones and wood with a double bed, large curtains and a vanity. Other views show a food counter and an outdoor pool with loungers and umbrellas.",
-    "addressEn": "34–36 Chu Van An, Hue",
+    "addressEn": "34-36 Chu Van An, Hue",
     "pricePerRoomNightVnd": 650000,
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
@@ -235,11 +275,27 @@
   },
   {
     "id": "ACCOM_H_01",
+    "latitude": 16.462599,
+    "longitude": 107.605655,
+    "coordinateSource": "https://vn.trip.com/hotels/hue-hotel-detail-129942207/magnolia-boutique-hue/",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Magnolia Boutique Hotel",
     "propertyType": "hotel",
     "address": "10 Tran Huu Duc, Hue",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.hotels.com/ho3779265920/",
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://www.agoda.com/en-us/magnolia-boutique-hue/hotel/hue-vn.html"
+      ],
+      "note": "Cùng giờ bắt đầu nhận và giờ trả phòng. Giờ nhận phòng muộn nhất khác nhau theo nguồn: 23:00 trên Agoda và 23:30 trên Hotels.com."
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "WiFi",
@@ -395,11 +451,27 @@
   },
   {
     "id": "ACCOM_H_02",
+    "latitude": 16.4703,
+    "longitude": 107.5963,
+    "coordinateSource": "https://www.mytriv.com/hotel/hue-bailey-hotel-hue",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Bailey Hotel Hue",
     "propertyType": "hotel",
     "address": "5/28 Vo Thi Sau, Phu Hoi, Hue",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.baileyhotelhue.com/",
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://www.google.com.vn/travel/hotels/entity/ChoIxsObjqrm6a2MARoNL2cvMTF5a3ZzX2xjZBAB"
+      ],
+      "note": "Dùng hạn trả phòng 12:00 do khách sạn công bố. Google Hotels ghi 11:30."
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "Air conditioning",
@@ -546,11 +618,28 @@
   },
   {
     "id": "ACCOM_H_03",
+    "latitude": 16.4763995,
+    "longitude": 107.5989108,
+    "coordinateSource": "https://www.ivivu.com/khach-san-hue/lumiere-boutique-vy-da-hue",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Lumiere Boutique Vy Da",
     "propertyType": "hotel",
     "address": "98 Pham Van Dong, Vy Da, Hue",
+    "openingHours": "Check-in from 15:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "15:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.tiket.com/en-us/hotel/vietnam/lumiere-boutique-vy-da-903001774949063769",
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://khachsan.chudu24.com/ks.18726.khach-san-lumiere-boutique-vy-da-hue.html",
+        "https://www.traveloka.com/vi-vn/hotel/vietnam/lumiere-boutique-vy-da--9000007890397"
+      ],
+      "note": "Dùng mốc 15:00 để lập lịch theo tiket.com và Chudu24. Traveloka ghi từ 14:00, tùy chính sách đặt phòng."
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "Air conditioning",
@@ -696,11 +785,26 @@
   },
   {
     "id": "ACCOM_H_04",
+    "latitude": 16.470469,
+    "longitude": 107.593848,
+    "coordinateSource": "https://www.hotelprio.com/en/hotel/vietnam-vn/10999-century-riverside-hue-hotel/",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Century Riverside Hotel Hue",
     "propertyType": "hotel",
     "address": "49 Le Loi, Phu Hoi, Hue",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.google.com.vn/travel/hotels/entity/ChkIiJHEhemm7fh3Gg0vZy8xMWI3eGs3X3F6EAE",
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://www.traveloka.com/en-en/hotel/vietnam/century-riverside-hotel-hue-1000000170888"
+      ]
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "Air conditioning",
@@ -847,11 +951,26 @@
   },
   {
     "id": "ACCOM_H_05",
+    "latitude": 16.46481,
+    "longitude": 107.6046,
+    "coordinateSource": "https://www.gites.fr/gites_deluxe-villa-5-phong-ng-6-giung-ln_hue_h7801493_en.htm",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Deluxe Villa Hue",
     "propertyType": "villa",
     "address": "20 Ly Tu Trong, Xuan Phu, Hue",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.traveloka.com/en-en/hotel/vietnam/deluxe-villa--9000003361780",
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://www.booking.com/hotel/vn/deluxe-villa-thanh-pho-hue.html"
+      ]
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "Air conditioning",
@@ -1025,11 +1144,26 @@
   },
   {
     "id": "ACCOM_H_06",
+    "latitude": 16.430267,
+    "longitude": 107.546234,
+    "coordinateSource": "https://sg.trip.com/hotels/hue-hotel-detail-15312272/sankofa-village-hill-resort-and-spa/",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Sankofa Village Hill Resort & Spa",
     "propertyType": "resort",
-    "address": "08 Ngoc Ho, Kim Long Ward, Hue",
+    "address": "08 Ngoc Ho, Kim Long Ward, Hue City",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.google.com.vn/travel/hotels/entity/ChkIsfv57t3uzcELGg0vZy8xMWJ3ZmwzM2h0EAE",
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://www.trip.com/hotels/huong-ho-hotel-detail-15312272/sankofa-village-hill-resort-and-spa/"
+      ]
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "Outdoor pool",
@@ -1209,11 +1343,23 @@
   },
   {
     "id": "ACCOM_H_07",
+    "latitude": 16.448326,
+    "longitude": 107.61761,
+    "coordinateSource": "https://vn.trip.com/hotels/thuy-duong-1-hotel-detail-98476340/la-vela-hue-hotel/",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "La Vela Hue Hotel",
     "propertyType": "hotel",
-    "address": "17, Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue",
+    "address": "17 Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue City",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.trip.com/hotels/thuy-duong-1-hotel-detail-98476340/la-vela-hue-hotel/",
+      "checkedOn": "2026-12-07"
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "Air conditioning",
@@ -1375,11 +1521,27 @@
   },
   {
     "id": "ACCOM_H_08",
+    "latitude": 16.46141,
+    "longitude": 107.59817,
+    "coordinateSource": "https://mapcarta.com/33026560",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Indochine Palace",
     "propertyType": "hotel",
-    "address": "105A Hung Vuong, Thuan Hoa Ward, Hue",
+    "address": "105A Hung Vuong, Thuan Hoa Ward, Hue City",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://indochinepalace.com/en/booking-policy",
+      "checkedOn": "2026-12-07",
+      "supportingSources": [
+        "https://www.hotels.com/ho340196/indochine-palace-hue-vietnam/"
+      ],
+      "note": "Chính sách khách sạn ghi nhận phòng sau 14:00. Theo Hotels.com, phòng có thể sẵn sàng từ 15:00 tùy công suất."
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "Swimming pool",
@@ -1534,11 +1696,23 @@
   },
   {
     "id": "ACCOM_H_09",
+    "latitude": 16.463231,
+    "longitude": 107.5941414,
+    "coordinateSource": "https://global-hotel-guide.com/en/hotels/melia-vinpearl-hue-hue/",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Melia Vinpearl Hue",
     "propertyType": "hotel",
     "address": "50A Hung Vuong, Phu Nhuan, Hue",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/ChkI0bbWs7O8nNgpGg0vZy8xMWZ4d2x3cGtoEAE",
+      "checkedOn": "2026-12-07"
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "Air conditioning",
@@ -1683,11 +1857,23 @@
   },
   {
     "id": "ACCOM_H_10",
+    "latitude": 16.45909,
+    "longitude": 107.58015,
+    "coordinateSource": "https://vn.geoview.info/la_residence%2C20240266283w",
+    "coordinateCheckedOn": "2026-12-07",
     "destinationId": "H",
     "city": "Hue",
     "name": "Azerai La Residence Hue",
     "propertyType": "hotel",
     "address": "05 Le Loi, Vinh Ninh, Hue",
+    "openingHours": "Check-in from 14:00; check-out by 12:00",
+    "openingHoursEvidence": {
+      "type": "checkInCheckOut",
+      "checkInFrom": "14:00",
+      "checkOutBy": "12:00",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/CgsIxdaGs6Gi6bvQARAB?ts=CAEaBAoCGgAqBAoAGgA",
+      "checkedOn": "2026-12-07"
+    },
     "checkInFrom": "14:00",
     "amenities": [
       "Air conditioning",
