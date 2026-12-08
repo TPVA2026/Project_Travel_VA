@@ -15,7 +15,7 @@ def get_trip_history(owner_id, destination_id, limit=3):
         if not saved:
             continue
 
-        itinerary = saved.get("itinerary", {})
+        itinerary = saved.get("itinerary") or {}
 
         if itinerary.get("destinationId") != destination_id:
             continue

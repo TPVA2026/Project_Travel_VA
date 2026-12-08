@@ -11,6 +11,7 @@ from app.services.ai.itinerary_generator import generate_candidate
 from app.services.ai.repair_service import generate_with_repair
 from app.services.ai.revision_service import revise_with_ai
 from app.services.input_service import request_problems, validate_travel_request
+from app.services.trip_store import save_plans, trip_owner
 
 from app.services.planning_service import (
     PlanningError,
@@ -21,6 +22,51 @@ from app.services.planning_service import (
 )
 
 router = APIRouter()
+
+
+def _trip_target(request: dict, user) -> tuple[str | None, JSONResponse | None]:
+    """TPVA-89: the trip to save generated plans into, or a 404 response.
+
+    Plans are saved only for a signed-in user whose request carries `tripId`.
+    An id owned by another account is answered with 404, like /api/trips.
+    """
+    trip_id = request.get("tripId") if isinstance(request, dict) else None
+    if not isinstance(user, AuthenticatedUser) or not trip_id:
+        return None, None
+    owner = trip_owner(trip_id)
+    if owner is not None and owner != user.id:
+        return None, JSONResponse(
+            {"error": "TRIP_NOT_FOUND", "message": "Trip not found"}, status_code=404
+        )
+    return trip_id, None
+
+
+def _save_trip_plans(user, trip_id, request, candidates, result=None) -> bool:
+    """Store server-evaluated plans; a storage failure never breaks generation."""
+    preferences = request.get("preferences") or {}
+    # `result` without the parts already stored beside it, to avoid saving them twice.
+    # The full pipeline result is {...result, request, candidates}.
+    rest = None if result is None else {
+        key: value for key, value in result.items() if key not in {"request", "candidates"}
+    }
+    try:
+        saved = save_plans(
+            user.id, trip_id,
+            {"request": request, "candidates": candidates, "result": rest,
+             "complete": result is not None},
+            name=request.get("tripName"), destination=preferences.get("destination"),
+        )
+    except Exception:
+        return False
+    return saved is not None
+
+
+def _with_trip(result: dict, trip_id: str | None, saved: bool) -> dict:
+    if trip_id is None:
+        return result
+    if saved:
+        return {**result, "savedTripId": trip_id}
+    return {**result, "tripSaveError": "TRIP_SAVE_FAILED"}
 
 
 @router.post("/generate")  # candidate generation (Thiện / M3)
@@ -153,9 +199,23 @@ class PipelineBody(BaseModel):
 
 
 @router.post("/pipeline")
-def pipeline(body: PipelineBody):
+def pipeline(
+    body: PipelineBody,
+    user: AuthenticatedUser | None = Depends(get_optional_user),
+):
     try:
-        return run_itinerary_pipeline(body.request, body.count)
+        try:
+            normalized = validate_travel_request(body.request).model_dump(mode="json", by_alias=True)
+        except ValidationError:
+            normalized = None  # run_itinerary_pipeline reports the 422.
+        trip_id, refused = _trip_target(normalized, user) if normalized else (None, None)
+        if refused is not None:
+            return refused
+        result = run_itinerary_pipeline(body.request, body.count)
+        if trip_id is None:
+            return result
+        saved = _save_trip_plans(user, trip_id, result["request"], result["candidates"], result)
+        return _with_trip(result, trip_id, saved)
     except AIError as exc:
         if exc.status == 429:
             http = 429
@@ -255,6 +315,10 @@ def pipeline_stream(
     except PlanningError as exc:
         return JSONResponse({'error': exc.code, 'message': exc.message}, status_code=exc.status_code)
 
+    trip_id, refused = _trip_target(request, user)
+    if refused is not None:
+        return refused
+
     from app.services.destination_resolution import (
         request_destination,
         resolve_destination_id,
@@ -343,7 +407,13 @@ def pipeline_stream(
                     candidate = {'planId': plan['planId'], 'plan': plan, 'status': status, 'evaluation': evaluation,
                                  'presentation': presentation(evaluation)}
                     candidates.append(candidate)
-                    yield emit('candidate', candidateIndex=len(candidates), requestedCount=body.count, candidate=candidate)
+                    trip_fields = {}
+                    if trip_id is not None:
+                        # Save each plan as it arrives, so Back or a reload mid-stream keeps it.
+                        saved = _save_trip_plans(user, trip_id, request, candidates)
+                        trip_fields = {'tripId': trip_id, 'tripSaved': saved}
+                    yield emit('candidate', candidateIndex=len(candidates), requestedCount=body.count,
+                               candidate=candidate, **trip_fields)
                     if len(candidates) < body.count and (pending or (not stop_generation and attempts < max_attempts)):
                         yield emit('progress', candidateIndex=len(candidates) + 1, requestedCount=body.count)
                 except AIError as exc:
@@ -442,7 +512,10 @@ def pipeline_stream(
                   'generator': 'ai', 'candidates': candidates, 'ranking': ranking,
                   'warnings': warnings, 'request': request,
                   'status': primary['status'], 'plan': primary['plan'], 'evaluation': primary['evaluation']}
-        yield emit('complete', result=attach_constraint_conflict(result))
+        result = attach_constraint_conflict(result)
+        if trip_id is not None:
+            result = _with_trip(result, trip_id, _save_trip_plans(user, trip_id, request, candidates, result))
+        yield emit('complete', result=result)
 
     return StreamingResponse(events(), media_type='application/x-ndjson',
                              headers={'Cache-Control': 'no-cache', 'X-Accel-Buffering': 'no'})
