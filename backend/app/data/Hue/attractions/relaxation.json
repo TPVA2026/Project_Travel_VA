@@ -301,7 +301,11 @@
       "max": 20000,
       "checkedOn": "2026-12-09",
       "status": "ESTIMATED"
-    }
+    },
+    "latitude": 16.4770521,
+    "longitude": 107.5948485,
+    "coordinateSource": "https://nangtrip.com/activities/ben-xua-vy-da",
+    "coordinateCheckedOn": "2026-12-07"
   },
   {
     "id": "OTM_H_R7122565",
@@ -317,7 +321,7 @@
     "longitude": 107.81302642822266,
     "priceVnd": 65000,
     "durationMin": null,
-    "openingHours": null,
+    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
     "cityEn": "Hue",
     "nameEn": "Bach Ma National Park",
     "intro": "Wikidata identifies Bach Ma National Park as a national park.",
@@ -350,7 +354,16 @@
       "checkedOn": "2026-12-09",
       "status": "ESTIMATED"
     },
-    "priceScopeNotes": "Planning range of 50,000–80,000 VND/adult around the 65,000 VND source-reported ticket; confirm current rates and eligibility on site."
+    "priceScopeNotes": "Planning range of 50,000–80,000 VND/adult around the 65,000 VND source-reported ticket; confirm current rates and eligibility on site.",
+    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
+      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
+      "checkedOn": "2026-12-09",
+      "method": "category_based_planning_estimate"
+    },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
   },
   {
     "id": "OTM_H_W695810698",
@@ -366,7 +379,7 @@
     "longitude": 107.58364868164062,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": null,
+    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
     "cityEn": "Hue",
     "nameEn": "Vien Co Mat - Tam Toa",
     "intro": "Vien Co Mat - Tam Toa is mapped as a museum.",
@@ -395,7 +408,16 @@
         "checkedOn": "2026-12-09",
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
-    ]
+    ],
+    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
+      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
+      "checkedOn": "2026-12-09",
+      "method": "category_based_planning_estimate"
+    },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
   },
   {
     "id": "OTM_H_W531031518",
@@ -411,7 +433,7 @@
     "longitude": 107.58248901367188,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": null,
+    "openingHours": "Approx. 7:00 AM–5:00 PM daily (estimated; unverified)",
     "cityEn": "Hue",
     "nameEn": "Imperial Academy",
     "intro": "Imperial Academy is mapped as a park.",
@@ -440,6 +462,15 @@
         "checkedOn": "2026-12-09",
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
-    ]
+    ],
+    "openingHoursEn": "Approx. 7:00 AM–5:00 PM daily (estimated; unverified)",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
+      "note": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
+      "checkedOn": "2026-12-09",
+      "method": "category_based_planning_estimate"
+    },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
   }
 ]
