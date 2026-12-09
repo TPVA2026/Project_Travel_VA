@@ -202,7 +202,7 @@
     "capacityAdults": 2,
     "publishedRoomPriceVnd": 1000000,
     "currency": "VND",
-    "priceStatus": "UNVERIFIED",
+    "priceStatus": "ESTIMATED",
     "sourceUrl": "https://rosaleenhotel.com/en/product/deluxe-family-suite-with-window/",
     "checkedOn": "2026-11-12",
     "demoDefault": false,
@@ -267,7 +267,47 @@
     "cityEn": "Hue",
     "nameEn": "Rosaleen Boutique Hotel",
     "descriptionEn": "A photographed room combines cream tones and wood with a double bed, large curtains and a vanity. Other views show a food counter and an outdoor pool with loungers and umbrellas.",
-    "addressEn": "34–36 Chu Van An, Hue"
+    "addressEn": "34–36 Chu Van An, Hue",
+    "pricePerRoomNightVnd": 719570,
+    "priceType": "search_quote",
+    "priceScope": "perRoomNight",
+    "sources": [
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd",
+          "capacityAdults"
+        ],
+        "url": "https://www.agoda.com/en-us/rosaleen-boutique-hotel/hotel/hue-vn.html",
+        "notes": "Google Hotels surfaced Agoda quote for 2 guests and one night incl. taxes/fees; stay dates and room name not shown.",
+        "publisher": "Agoda",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "taxesAndFeesIncluded": true,
+          "currency": "VND",
+          "guests": 2,
+          "pricePerRoomNightVnd": 719570,
+          "nights": 1
+        }
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/landmark/hue-night-walking-street-91568098606457/3?viewType=list",
+        "notes": "Traveloka lists from VND 800,000 per room/night; no dated room quote.",
+        "publisher": "Traveloka",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "from per room/night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 800000
+        }
+      }
+    ]
   },
   {
     "id": "ACCOM_H_01",
@@ -302,9 +342,9 @@
       "24-hour front desk"
     ],
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "estimated_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Traveloka Hue hotel listing displayed Magnolia Boutique Hotel at VND 669,834/night. Search result did not show stay dates, room type or tax inclusion. Indicative rate checked 2026-12-09; use for budgeting only. Final price depends on dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.9000007008288.Magnolia%20Boutique%20Hotel.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881573654803803361&priceDisplay=NIGHTNOTAX&iuid=ffa0a402-f36a-4224-b13f-615137c24021",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -354,6 +394,22 @@
           ]
         },
         "notes": "The policy lists 14:00 checkout, while the information table and FAQ say 12:00. No checkout time was selected for the dataset."
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/hue-10010311/29?viewType=list",
+        "notes": "Traveloka Hue hotel listing displayed Magnolia Boutique Hotel at VND 669,834/night. Search result did not show stay dates, room type or tax inclusion.",
+        "publisher": "Traveloka",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "estimated per room night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 669834
+        }
       }
     ],
     "missingFields": [
@@ -437,7 +493,9 @@
     "cityEn": "Hue",
     "nameEn": "Magnolia Boutique Hotel",
     "descriptionEn": "The photos show a double bed, wooden furniture and patterned floor tiles, with doors opening onto a balcony. A separate sitting area has a sofa, and the bathroom has a glass partition.",
-    "addressEn": "10 Tran Huu Duc, Hue"
+    "addressEn": "10 Tran Huu Duc, Hue",
+    "pricePerRoomNightVnd": 669834,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "ACCOM_H_02",
@@ -474,9 +532,9 @@
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "from_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Booking.com Hue listing displayed from VND 850,000/night; dates and room type not specified in indexed result. Indicative Booking.com search-result price checked 2026-12-09; final rate depends on travel dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.9000007989809.Bailey%20Hotel%20Hue.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881573654803803361&priceDisplay=NIGHTNOTAX&iuid=1cdd9aad-b399-4fa8-a607-3e76af6c58a3",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -523,6 +581,22 @@
             "WiFi"
           ],
           "checkOutBy": "12:00"
+        }
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.booking.com/hotel/vn/bailey-hue.vi.html",
+        "notes": "Booking.com Hue listing displayed from VND 850,000/night; dates and room type not specified in indexed result. No dated booking quote was confirmed.",
+        "publisher": "Booking.com",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "from per night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 850000
         }
       }
     ],
@@ -598,7 +672,9 @@
     "cityEn": "Hue",
     "nameEn": "Bailey Hotel Hue",
     "descriptionEn": "The photos show a long covered pool beside glass doors. The rooms use light colors with gold and red accents, and another view shows a small dining area by the windows.",
-    "addressEn": "5/28 Vo Thi Sau, Phu Hoi, Hue"
+    "addressEn": "5/28 Vo Thi Sau, Phu Hoi, Hue",
+    "pricePerRoomNightVnd": 850000,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "ACCOM_H_03",
@@ -635,9 +711,9 @@
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "estimated_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Traveloka Hue Train Station listing showed Lumiere Boutique Vy Da average price VND 633,412/night. Stay dates, room type and tax inclusion were not shown. Indicative rate checked 2026-12-09; use for budgeting only. Final price depends on dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.9000007890397.Lumiere%20Boutique%20V%E1%BB%B9%20D%E1%BA%A1.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881573949571099577&priceDisplay=NIGHTNOTAX&iuid=07b1ae98-e596-4763-a1f9-80ab72e6556d",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -683,6 +759,22 @@
             "WiFi"
           ],
           "checkOutBy": "12:00"
+        }
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/landmark/hue-train-station-91794450240221?viewType=list",
+        "notes": "Traveloka Hue Train Station listing showed Lumiere Boutique Vy Da average price VND 633,412/night. Stay dates, room type and tax inclusion were not shown.",
+        "publisher": "Traveloka",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "estimated per room night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 633412
         }
       }
     ],
@@ -759,7 +851,9 @@
     "nameEn": "Lumiere Boutique Vy Da",
     "descriptionEn": "The rooms pictured feature wooden floors and furniture with orange headboard accents or tall arches. The dining area has wooden tables, a bar and windows looking onto greenery.",
     "addressEn": "98 Pham Van Dong, Vy Da, Hue",
-    "sourceAlignmentNote": "The property name and type come from the label of the supplied URL. Page details and similarly named Codo properties have not been matched."
+    "sourceAlignmentNote": "The property name and type come from the label of the supplied URL. Page details and similarly named Codo properties have not been matched.",
+    "pricePerRoomNightVnd": 633412,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "ACCOM_H_04",
@@ -795,9 +889,9 @@
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "from_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Booking.com listing displayed from VND 1,900,000/night; dates and room type not specified in indexed result. Indicative Booking.com search-result price checked 2026-12-09; final rate depends on travel dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.1000000170888.Century%20Riverside%20Hotel%20Hue.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881573949571099577&priceDisplay=NIGHTNOTAX&iuid=97e069cf-c990-4ab4-be86-372b495752f4",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -844,6 +938,22 @@
             "WiFi"
           ],
           "checkOutBy": "12:00"
+        }
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.booking.com/hotel/vn/century-riverside-hue.vi.html",
+        "notes": "Booking.com listing displayed from VND 1,900,000/night; dates and room type not specified in indexed result. No dated booking quote was confirmed.",
+        "publisher": "Booking.com",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "from per night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 1900000
         }
       }
     ],
@@ -919,7 +1029,9 @@
     "cityEn": "Hue",
     "nameEn": "Century Riverside Hotel Hue",
     "descriptionEn": "The photographed room has two beds, wood floors and a large window facing the water. Another photo shows terrace dining with coconut palms and a river view.",
-    "addressEn": "49 Le Loi, Phu Hoi, Hue"
+    "addressEn": "49 Le Loi, Phu Hoi, Hue",
+    "pricePerRoomNightVnd": 1900000,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "ACCOM_H_05",
@@ -954,9 +1066,9 @@
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "from_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Booking.com listing displayed from VND 3,821,691/night for 1 night and 2 adults in indexed result; live availability and fees not verified. Indicative Booking.com search-result price checked 2026-12-09; final rate depends on travel dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.agoda.com/vi-vn/deluxe-villa-hue-h49389055/hotel/hue-vn.html?countryId=38&finalPriceView=1&isShowMobileAppPrice=false&cid=1922896&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2026-11-20&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=VND&isFreeOccSearch=false&tag=428762ec-5187-4bca-a1d2-edfbd6779536&flightSearchCriteria=%5Bobject+Object%5D&tspTypes=17%2C1%2C8&filterRoomAmenities=50&los=1&searchrequestid=c5fdbb81-e872-4272-bbc4-b68ae8740e4e&ds=irDXIqrWEoVbGTPg",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1024,6 +1136,22 @@
           "checkOutBy": "14:00"
         },
         "notes": "Search results give different times from Traveloka. The conflict is retained and the property should confirm the provisional Traveloka times."
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.booking.com/hotel/vn/deluxe-villa-thanh-pho-hue.vi.html",
+        "notes": "Booking.com listing displayed from VND 3,821,691/night for 1 night and 2 adults in indexed result; live availability and fees not verified. No dated booking quote was confirmed.",
+        "publisher": "Booking.com",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "from per night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 3821691
+        }
       }
     ],
     "missingFields": [
@@ -1106,7 +1234,9 @@
     "cityEn": "Hue",
     "nameEn": "Deluxe Villa Hue",
     "descriptionEn": "The kitchen and dining area combine light surfaces and dark cabinets. The terrace has greenery and outdoor furniture, while the bedroom features a double bed and large glass doors.",
-    "addressEn": "20 Ly Tu Trong, Xuan Phu, Hue"
+    "addressEn": "20 Ly Tu Trong, Xuan Phu, Hue",
+    "pricePerRoomNightVnd": 3821691,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "ACCOM_H_06",
@@ -1141,9 +1271,9 @@
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "estimated_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Agoda rate surfaced in Google Hotels at VND 917,536 for 2 guests, 1 night, including taxes and fees; dates and room type not visible in result. Indicative rate checked 2026-12-09; use for budgeting only. Final price depends on dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.agoda.com/vi-vn/sankofa-village-hill-resort-and-spa_2/hotel/hue-vn.html?countryId=38&finalPriceView=1&isShowMobileAppPrice=false&cid=1922896&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2026-11-20&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=VND&isFreeOccSearch=false&tag=428762ec-5187-4bca-a1d2-edfbd6779536&flightSearchCriteria=%5Bobject+Object%5D&tspTypes=1&filterRoomAmenities=50&los=1&searchrequestid=c5fdbb81-e872-4272-bbc4-b68ae8740e4e&ds=irDXIqrWEoVbGTPg",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1219,6 +1349,22 @@
           "checkOutBy": "14:00"
         },
         "notes": "Hours differ from Trip.com. Both sources are retained pending confirmation from the property."
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.agoda.com/sankofa-village-hill-resort-and-spa_2/hotel/hue-vn.html",
+        "notes": "Agoda rate surfaced in Google Hotels at VND 917,536 for 2 guests, 1 night, including taxes and fees; dates and room type not visible in result.",
+        "publisher": "Agoda",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "estimated per room night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 917536
+        }
       }
     ],
     "missingFields": [
@@ -1299,7 +1445,9 @@
     "nameEn": "Sankofa Village Hill Resort & Spa",
     "descriptionEn": "The outdoor pool is framed by palms and loungers. The room uses wood across its floor, walls and ceiling, and a green path follows the river.",
     "addressEn": "08 Ngoc Ho, Kim Long Ward, Hue",
-    "sourceAlignmentNote": "Supplementary information is from Traveloka's Deluxe Villa listing. Confirm that Agoda property h49389055 refers to the same property before booking."
+    "sourceAlignmentNote": "Supplementary information is from Traveloka's Deluxe Villa listing. Confirm that Agoda property h49389055 refers to the same property before booking.",
+    "pricePerRoomNightVnd": 917536,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "ACCOM_H_07",
@@ -1332,9 +1480,9 @@
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "from_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Booking.com listing displayed from VND 3,600,000/night; dates and room type not specified in indexed result. Indicative Booking.com search-result price checked 2026-12-09; final rate depends on travel dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.agoda.com/vi-vn/la-vela-hue-hotel/hotel/hue-vn.html?countryId=38&finalPriceView=1&isShowMobileAppPrice=false&cid=1922896&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2026-11-20&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=VND&isFreeOccSearch=false&tag=428762ec-5187-4bca-a1d2-edfbd6779536&flightSearchCriteria=%5Bobject+Object%5D&tspTypes=15%2C8%2C-1&los=1&searchrequestid=5a96edfc-6fd7-4523-9625-756a4b7e30fa&ds=irDXIqrWEoVbGTPg",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1396,6 +1544,22 @@
             "Elevator",
             "WiFi"
           ]
+        }
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.booking.com/hotel/vn/la-vela-hue.vi.html",
+        "notes": "Booking.com listing displayed from VND 3,600,000/night; dates and room type not specified in indexed result. No dated booking quote was confirmed.",
+        "publisher": "Booking.com",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "from per night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 3600000
         }
       }
     ],
@@ -1471,7 +1635,9 @@
     "cityEn": "Hue",
     "nameEn": "La Vela Hue Hotel",
     "descriptionEn": "The room photos show two beds, padded headboards and large city-facing windows. The restaurant photos show a buffet and dark dining decor with green accents.",
-    "addressEn": "17, Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue"
+    "addressEn": "17, Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue",
+    "pricePerRoomNightVnd": 3600000,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "ACCOM_H_08",
@@ -1505,9 +1671,9 @@
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "from_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Booking.com listing displayed from VND 6,300,000/night; dates and room type not specified in indexed result. Indicative Booking.com search-result price checked 2026-12-09; final rate depends on travel dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.agoda.com/vi-vn/indochine-palace-hotel/hotel/hue-vn.html?countryId=38&finalPriceView=1&isShowMobileAppPrice=false&cid=1922896&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2026-11-20&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=VND&isFreeOccSearch=false&tag=428762ec-5187-4bca-a1d2-edfbd6779536&flightSearchCriteria=%5Bobject+Object%5D&tspTypes=8%2C-1&los=1&searchrequestid=5a96edfc-6fd7-4523-9625-756a4b7e30fa&ds=irDXIqrWEoVbGTPg",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1566,6 +1732,22 @@
           "checkOutBy": "12:00"
         },
         "notes": "Rates depend on dates, taxes and fees. No specific room rate could be recorded."
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.booking.com/hotel/vn/indochine-palace.vi.html",
+        "notes": "Booking.com listing displayed from VND 6,300,000/night; dates and room type not specified in indexed result. No dated booking quote was confirmed.",
+        "publisher": "Booking.com",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "from per night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 6300000
+        }
       }
     ],
     "missingFields": [
@@ -1640,7 +1822,9 @@
     "cityEn": "Hue",
     "nameEn": "Indochine Palace",
     "descriptionEn": "The spacious room has a double bed, separate seating, wood furniture and cream-gold tones. The restaurant photos show wooden chairs, decorative lighting and a food display.",
-    "addressEn": "105A Hung Vuong, Thuan Hoa Ward, Hue"
+    "addressEn": "105A Hung Vuong, Thuan Hoa Ward, Hue",
+    "pricePerRoomNightVnd": 6300000,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "ACCOM_H_09",
@@ -1672,9 +1856,9 @@
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "from_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Booking.com Hue listing displayed from VND 1,845,546/night; dates and room type not specified in indexed result. Indicative Booking.com search-result price checked 2026-12-09; final rate depends on travel dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.3000020017508.Melia%20Vinpearl%20Hue.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881574351207157999&priceDisplay=NIGHTNOTAX&iuid=d07a94c4-0e43-47d9-8ab5-fa38735704ed",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1720,6 +1904,22 @@
             "WiFi"
           ],
           "checkOutBy": "12:00"
+        }
+      },
+      {
+        "accessedOn": "2026-12-09",
+        "fields": [
+          "pricePerRoomNightVnd"
+        ],
+        "url": "https://www.booking.com/hotel/vn/melia-vinpearl-hue.vi.html",
+        "notes": "Booking.com Hue listing displayed from VND 1,845,546/night; dates and room type not specified in indexed result. No dated booking quote was confirmed.",
+        "publisher": "Booking.com",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
+        "reportedValues": {
+          "priceBasis": "from per night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 1845546
         }
       }
     ],
@@ -1795,7 +1995,9 @@
     "cityEn": "Hue",
     "nameEn": "Melia Vinpearl Hue",
     "descriptionEn": "A covered pool with large windows and loungers overlooks the city at sunset. The rooms shown feature modern furniture, patterned carpet and bright accents.",
-    "addressEn": "50A Hung Vuong, Phu Nhuan, Hue"
+    "addressEn": "50A Hung Vuong, Phu Nhuan, Hue",
+    "pricePerRoomNightVnd": 1845546,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "ACCOM_H_10",
@@ -1828,9 +2030,9 @@
     ],
     "checkOutBy": "12:00",
     "currency": "VND",
-    "priceScope": "unspecified",
-    "priceVerificationStatus": "missing_quote",
-    "priceNotes": "No VND quote specifies the room or unit, dates, guests, taxes, fees and booking terms. Do not substitute zero or a rate for different dates.",
+    "priceScope": "estimated_per_room_night",
+    "priceVerificationStatus": "estimated",
+    "priceNotes": "Traveloka rate surfaced in Google Hotels at VND 2,877,594/night for 2 guests including taxes and fees; dates and room type not visible in result. Indicative rate checked 2026-12-09; use for budgeting only. Final price depends on dates, occupancy, room, taxes and availability.",
     "bookingUrl": "https://www.traveloka.com/vi-vn/hotel/detail?spec=11-11-2026.12-11-2026.1.1.HOTEL.1000000235126.Azerai%20La%20Residence%20Hue.2&loginPromo=1&funnel_source=iconTravelokaHomepage&prevSearchId=1881574351207157999&priceDisplay=NIGHTNOTAX&iuid=d7738d10-74ae-404d-a156-e0e8ce3fa571",
     "bookingContext": {
       "source": "url_parameters_only",
@@ -1850,33 +2052,19 @@
         "notes": "The original URL could not be read for property information or a dated quote. Search parameters do not establish availability or price."
       },
       {
-        "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/azerai-la-residence-hue-1000000235126",
-        "publisher": "Traveloka",
-        "accessedOn": "2026-11-11",
-        "accessStatus": "read",
+        "accessedOn": "2026-12-09",
         "fields": [
-          "name",
-          "propertyType",
-          "address",
-          "checkInFrom",
-          "amenities",
-          "checkOutBy"
+          "pricePerRoomNightVnd"
         ],
+        "url": "https://www.traveloka.com/vi-vn/hotel/vietnam/azerai-la-residence-hue-1000000235126",
+        "notes": "Traveloka rate surfaced in Google Hotels at VND 2,877,594/night for 2 guests including taxes and fees; dates and room type not visible in result.",
+        "publisher": "Traveloka",
+        "accessStatus": "search_result",
+        "verificationStatus": "estimated",
         "reportedValues": {
-          "name": "Azerai La Residence Hue",
-          "propertyType": "hotel",
-          "address": "05 Le Loi, Vinh Ninh, Hue",
-          "checkInFrom": "14:00",
-          "amenities": [
-            "Air conditioning",
-            "Swimming pool",
-            "Restaurant",
-            "24-hour front desk",
-            "Parking",
-            "Elevator",
-            "WiFi"
-          ],
-          "checkOutBy": "12:00"
+          "priceBasis": "estimated per room night",
+          "currency": "VND",
+          "pricePerRoomNightVnd": 2877594
         }
       }
     ],
@@ -1952,6 +2140,8 @@
     "cityEn": "Hue",
     "nameEn": "Azerai La Residence Hue",
     "descriptionEn": "A light-colored building curves around a leafy garden. The photos show dark wood furnishings and balcony doors, with the river visible behind the property after dark.",
-    "addressEn": "05 Le Loi, Vinh Ninh, Hue"
+    "addressEn": "05 Le Loi, Vinh Ninh, Hue",
+    "pricePerRoomNightVnd": 2877594,
+    "priceStatus": "ESTIMATED"
   }
 ]

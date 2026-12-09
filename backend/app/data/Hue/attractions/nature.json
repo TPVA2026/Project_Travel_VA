@@ -11,7 +11,7 @@
     "rate": 2,
     "latitude": 16.25,
     "longitude": 107.18333435058594,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -21,6 +21,28 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q8520389",
       "https://en.wikipedia.org/wiki/Dong_Ap_Bia"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -35,7 +57,7 @@
     "rate": 2,
     "latitude": 16.303800582885742,
     "longitude": 107.2479019165039,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -45,6 +67,28 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q15214637",
       "https://en.wikipedia.org/wiki/Dong_Re_Lao_Mountain"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -59,7 +103,7 @@
     "rate": 1,
     "latitude": 16.253084182739258,
     "longitude": 107.17488098144531,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -68,6 +112,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3524608431"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -82,7 +148,7 @@
     "rate": 1,
     "latitude": 16.07745361328125,
     "longitude": 107.48835754394531,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -91,6 +157,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5325380722"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -105,7 +193,7 @@
     "rate": 1,
     "latitude": 16.07819938659668,
     "longitude": 107.48833465576172,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -114,6 +202,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5416222821"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -128,7 +238,7 @@
     "rate": 1,
     "latitude": 16.30838394165039,
     "longitude": 107.21714782714844,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -137,6 +247,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5963437106"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -151,7 +283,7 @@
     "rate": 1,
     "latitude": 16.47157859802246,
     "longitude": 107.5759506225586,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -160,6 +292,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/R8537575"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -174,7 +328,7 @@
     "rate": 1,
     "latitude": 16.47174072265625,
     "longitude": 107.57823181152344,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -183,6 +337,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6535082747"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -197,7 +373,7 @@
     "rate": 1,
     "latitude": 16.44209098815918,
     "longitude": 107.59026336669922,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -206,6 +382,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5965986397"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -220,7 +418,7 @@
     "rate": 1,
     "latitude": 16.441572189331055,
     "longitude": 107.59468078613281,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -229,6 +427,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5965275019"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -243,7 +463,7 @@
     "rate": 1,
     "latitude": 16.441797256469727,
     "longitude": 107.59613037109375,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -252,6 +472,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5965275021"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -266,7 +508,7 @@
     "rate": 1,
     "latitude": 16.47226905822754,
     "longitude": 107.57909393310547,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -275,6 +517,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6535082688"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -289,7 +553,7 @@
     "rate": 1,
     "latitude": 16.472492218017578,
     "longitude": 107.57897186279297,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -298,6 +562,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6535217832"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -312,7 +598,7 @@
     "rate": 1,
     "latitude": 16.23614501953125,
     "longitude": 107.8953628540039,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -321,6 +607,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7457329687"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -335,7 +643,7 @@
     "rate": 1,
     "latitude": 16.24446678161621,
     "longitude": 107.89805603027344,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -344,6 +652,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7372992686"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -358,7 +688,7 @@
     "rate": 1,
     "latitude": 16.24212074279785,
     "longitude": 107.98932647705078,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -367,6 +697,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1981026588"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -381,7 +733,7 @@
     "rate": 1,
     "latitude": 16.52309226989746,
     "longitude": 107.61392974853516,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -390,6 +742,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7041239588"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   }
 ]
