@@ -219,10 +219,10 @@
     "preferredSourceUrl": "https://nangtrip.com/activities/ben-xua-vy-da",
     "unverifiedFields": [
       "openingHours",
-      "priceVnd",
-      "priceScope",
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin",
+      "priceVnd",
+      "priceScope",
       "ticketPricesVnd.adult",
       "ticketPricesVnd.child"
     ],
@@ -280,7 +280,28 @@
     "introEvidence": "published_text",
     "introSources": [
       "https://nangtrip.com/activities/ben-xua-vy-da"
-    ]
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceScopeNotes": "Planning estimate: assume no separate admission fee; use 0–20,000 VND/person for budget uncertainty. Food and drinks are separate.",
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://nangtrip.com/activities/ben-xua-vy-da",
+        "checkedOn": "2026-12-09",
+        "note": "The travel guide describes a public riverside landing and refreshment stalls but does not publish an admission price. VND 0 is a planning assumption, not a verified tariff."
+      }
+    ],
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "note": "Planning range; zero assumes no separate admission, upper end allows a small unconfirmed on-site charge. Food and drinks excluded.",
+      "scope": "perPerson",
+      "source": "https://nangtrip.com/activities/ben-xua-vy-da",
+      "min": 0,
+      "max": 20000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    }
   },
   {
     "id": "OTM_H_R7122565",
@@ -294,7 +315,7 @@
     "rate": 3,
     "latitude": 16.20476722717285,
     "longitude": 107.81302642822266,
-    "priceVnd": null,
+    "priceVnd": 65000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -304,7 +325,32 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q649680",
       "https://en.wikipedia.org/wiki/B%E1%BA%A1ch_M%C3%A3_National_Park"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "ticketPricesVnd": {
+      "adult": 65000,
+      "child": 25000
+    },
+    "priceReferences": [
+      {
+        "source": "https://sovaba.travel/en/blog/article-latest-bach-ma-national-park-ticket-prices-2026-detailed-update",
+        "status": "SOURCE_REPORTED",
+        "checkedOn": "2026-12-09",
+        "scope": "perPerson",
+        "note": "Travel operator reports entrance tickets of 65000 VND for adults and 25000 VND for children/pupils/students/seniors; verify eligibility and current board at entry."
+      }
+    ],
+    "priceRangeVnd": {
+      "note": "Planning range around the source-reported adult ticket of 65,000 VND; not an official confirmed range.",
+      "scope": "perPerson",
+      "source": "https://sovaba.travel/en/blog/article-latest-bach-ma-national-park-ticket-prices-2026-detailed-update",
+      "min": 50000,
+      "max": 80000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceScopeNotes": "Planning range of 50,000–80,000 VND/adult around the 65,000 VND source-reported ticket; confirm current rates and eligibility on site."
   },
   {
     "id": "OTM_H_W695810698",
@@ -318,7 +364,7 @@
     "rate": 1,
     "latitude": 16.471940994262695,
     "longitude": 107.58364868164062,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -327,6 +373,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W695810698"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   },
   {
@@ -341,7 +409,7 @@
     "rate": 1,
     "latitude": 16.470596313476562,
     "longitude": 107.58248901367188,
-    "priceVnd": null,
+    "priceVnd": 25000,
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hue",
@@ -350,6 +418,28 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/way/531031518"
+    ],
+    "priceStatus": "ESTIMATED",
+    "priceReviewCategory": "planning_estimate",
+    "priceScope": "perPerson",
+    "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+    "priceRangeVnd": {
+      "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
+      "scope": "perPerson",
+      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+      "min": 0,
+      "max": 50000,
+      "checkedOn": "2026-12-09",
+      "status": "ESTIMATED"
+    },
+    "priceReferences": [
+      {
+        "scope": "perPerson",
+        "status": "ESTIMATED",
+        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "checkedOn": "2026-12-09",
+        "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
+      }
     ]
   }
 ]

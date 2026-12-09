@@ -2,14 +2,14 @@
   {
     "id": "REST_H_01",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
         "guide": {
           "url": "https://blog.govietnam.app/quan-local-noi-tieng-o-hue/",
           "kind": "guide",
           "publishedOn": null,
-          "note": "Bài đăng tháng 11/2026."
+          "note": "Published in November 2026."
         },
         "sign": {
           "url": "https://didau.com/thom-ngon-chuan-vi-xua-cua-xu-hue-voi-cac-loai-banh-truyen-thong-cua-o-le",
@@ -19,53 +19,77 @@
       },
       "items": [
         {
-          "name": "Bánh bèo",
-          "unit": null,
+          "name": "Steamed rice cakes",
+          "unit": "portion",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "sign"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "guide",
+          "nameVi": "Bánh bèo",
+          "priceRangeVnd": {
+            "min": 25000,
+            "max": 45000
+          },
+          "priceNote": "Venue-wide reference for a rice cake portion. Individual prices are unconfirmed."
         },
         {
-          "name": "Bánh nậm",
-          "unit": null,
+          "name": "Steamed flat rice dumplings",
+          "unit": "portion",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "sign"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "guide",
+          "nameVi": "Bánh nậm",
+          "priceRangeVnd": {
+            "min": 25000,
+            "max": 45000
+          },
+          "priceNote": "Venue-wide reference for a rice cake portion. Individual prices are unconfirmed."
         },
         {
-          "name": "Bánh lọc",
-          "unit": null,
+          "name": "Tapioca dumplings",
+          "unit": "portion",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "sign"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "guide",
+          "nameVi": "Bánh lọc",
+          "priceRangeVnd": {
+            "min": 25000,
+            "max": 45000
+          },
+          "priceNote": "Venue-wide reference for a rice cake portion. Individual prices are unconfirmed."
         },
         {
-          "name": "Ram ít",
-          "unit": null,
+          "name": "Crispy sticky rice dumplings",
+          "unit": "portion",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "sign"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "guide",
+          "nameVi": "Ram ít",
+          "priceRangeVnd": {
+            "min": 25000,
+            "max": 45000
+          },
+          "priceNote": "Venue-wide reference for a rice cake portion. Individual prices are unconfirmed."
         }
       ],
       "priceReferences": [
         {
           "min": 25000,
           "max": 45000,
-          "unit": "phần",
+          "unit": "portion",
           "status": "ESTIMATED",
           "sourceId": "guide",
-          "note": "Khoảng giá chung cho một phần bánh. Chưa có giá riêng theo món."
+          "note": "Reference range per serving of rice cakes. Item prices are unconfirmed."
         }
       ]
     },
     "priceRangeVnd": {
       "min": 25000,
       "max": 45000,
-      "scope": "perServing",
+      "scope": "perPerson",
       "source": "https://blog.govietnam.app/quan-local-noi-tieng-o-hue/",
       "status": "ESTIMATED",
       "checkedOn": "2026-12-07",
-      "note": "Khoảng giá tham khảo cho một phần bánh. Giá từng món và chi phí mỗi người chưa xác nhận."
+      "note": "Planning range assumes one rice cake serving per person. Actual spend depends on the portions ordered."
     },
     "latitude": 16.4608181,
     "longitude": 107.5594911,
@@ -393,52 +417,62 @@
     "addressEn": "9/17, alley 104 Kim Long, Hue",
     "openingHoursEn": "11:00 - 20:00",
     "priceDisplayEn": "35,000 VND",
-    "avgPricePerPersonVnd": 40000,
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "assistant_estimate",
-    "priceBasis": "Assistant estimate, not a quote: One rice-cake set per person (published about 35,000 VND).",
-    "priceCheckedOn": "2026-12-08"
+    "avgPricePerPersonVnd": 35000,
+    "priceStatus": "ESTIMATED"
   },
   {
     "id": "REST_H_02",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
         "reviews": {
           "url": "https://sgotrip.com/en/post/local-food/bun-thit-nuong-banh-uot-hue-117",
           "kind": "guideCitingReviews",
           "publishedOn": "2026-11-04",
-          "note": "Giá do thực khách ghi nhận ở số 50 Kim Long."
+          "note": "Diner-reported prices at 50 Kim Long."
         },
         "otherAddress": {
           "url": "https://vnguide.vn/uploads/vnguide-content/space/huyen-anh/inline-03-dish-detail.jpg",
           "kind": "menuPhoto",
           "publishedOn": null,
-          "note": "Bảng giá ghi số 52 Kim Long. Chưa xác minh bảng giá này áp dụng cho số 50."
+          "note": "The price board lists 52 Kim Long. Its prices have not been confirmed for 50 Kim Long."
+        },
+        "noodleGuide": {
+          "url": "https://tripmap.vn/news-bun_thit_nuong_hue_thit_nuong_than_hoa_nuoc_mam_chua_ngot_va-2746e00f.html",
+          "kind": "guide",
+          "publishedOn": "2026-11-16"
         }
       },
       "items": [
         {
-          "name": "Bánh ướt thịt nướng",
-          "unit": "phần",
+          "name": "Steamed rice rolls with grilled pork",
+          "unit": "portion",
           "priceVnd": 30000,
           "priceStatus": "ESTIMATED",
-          "sourceId": "reviews"
+          "sourceId": "reviews",
+          "nameVi": "Bánh ướt thịt nướng"
         },
         {
-          "name": "Bún thịt nướng",
-          "unit": "tô",
+          "name": "Rice noodles with grilled pork",
+          "unit": "bowl",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "reviews"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "noodleGuide",
+          "nameVi": "Bún thịt nướng",
+          "priceRangeVnd": {
+            "min": 20000,
+            "max": 33000
+          },
+          "priceNote": "Guide-reported range for grilled pork noodles at 50 Kim Long."
         },
         {
-          "name": "Nem lụi",
-          "unit": "cây",
+          "name": "Grilled pork skewer",
+          "unit": "skewer",
           "priceVnd": 10000,
           "priceStatus": "ESTIMATED",
-          "sourceId": "reviews"
+          "sourceId": "reviews",
+          "nameVi": "Nem lụi"
         }
       ]
     },
@@ -705,13 +739,13 @@
       }
     ],
     "unverifiedFields": [
-      "priceScope",
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin",
       "distancesToRestaurants",
       "name",
       "address",
       "openingHours",
+      "priceScope",
       "unitPriceRangeVnd"
     ],
     "sourceAlignmentStatus": "branch_mismatch",
@@ -736,7 +770,7 @@
       "sourceUrl": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
       "basis": "One published serving per person; demo assumption, not a measured average."
     },
-    "avgPricePerPersonVnd": 50000.0,
+    "avgPricePerPersonVnd": 50000,
     "priceStatus": "ESTIMATED",
     "priceRangeVnd": {
       "min": 30000,
@@ -810,7 +844,7 @@
   {
     "id": "REST_H_03",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
         "report": {
@@ -826,30 +860,39 @@
       },
       "items": [
         {
-          "name": "Bún giấm nuốc",
-          "unit": "tô",
+          "name": "Jellyfish rice noodle soup",
+          "unit": "bowl",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "report"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "report",
+          "nameVi": "Bún giấm nuốc",
+          "priceRangeVnd": {
+            "min": 35000,
+            "max": 40000
+          },
+          "priceNote": "Sources reported different prices. This range spans those observations.",
+          "supportingSourceIds": [
+            "guide"
+          ]
         }
       ],
       "priceReferences": [
         {
           "min": 40000,
           "max": 40000,
-          "unit": "tô",
+          "unit": "bowl",
           "status": "ESTIMATED",
           "sourceId": "report"
         },
         {
           "min": 35000,
           "max": 35000,
-          "unit": "tô",
+          "unit": "bowl",
           "status": "ESTIMATED",
           "sourceId": "guide"
         }
       ],
-      "note": "Hai nguồn công bố giá khác nhau. Chưa xác nhận giá hiện tại và khả năng bán món theo mùa."
+      "note": "Sources report different prices. The current price and seasonal availability are unconfirmed."
     },
     "latitude": 16.4746008,
     "longitude": 107.5893176,
@@ -1140,15 +1183,15 @@
         }
       }
     ],
-    "priceScopeNotes": "Assumes one bowl per person. Articles list 35,000 or 40,000 VND per bowl at different times. The dish is seasonal.",
+    "priceScopeNotes": "Assumes one bowl per traveler. Sources report 35,000 or 40,000 VND per bowl at different times. Availability is seasonal.",
     "preferredSourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Bun-Giam-Nuoc-chan-cau-Gia-Hoi.html/pid/3957/cid/383",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
-    "sourceAlignmentNote": "Data follows the link in link.txt first; unverifiedFields lists the fields that link did not confirm. Other sources are kept for comparison.",
-    "priceDisplay": "35,000 - 40,000 VND per bowl",
+    "sourceAlignmentNote": "Dữ liệu ưu tiên link trong link.txt; unverifiedFields là các trường chưa được link này xác nhận. Nguồn khác vẫn được giữ nguyên để đối chiếu.",
+    "priceDisplay": "35,000 - 40,000 VND/bowl",
     "unitPriceRangeVnd": {
       "min": 35000,
       "max": 40000
@@ -1174,7 +1217,7 @@
         "https://tripmap.vn/news-bun_giam_nuoc_hue_chi_ban_mua_he_35_000_dong_quan_me_lanh-3a6c2d3f.html",
         "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html"
       ],
-      "note": "Giả định một tô mỗi người. Các bài viết ghi 35.000 hoặc 40.000 đồng/tô vào các thời điểm khác nhau. Món bán theo mùa."
+      "note": "Assumes one bowl per traveler. Sources report 35,000 or 40,000 VND per bowl at different times. Availability is seasonal."
     },
     "source": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Bun-Giam-Nuoc-chan-cau-Gia-Hoi.html/pid/3957/cid/383",
     "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
@@ -1223,12 +1266,12 @@
     "descriptionEn": "The noodle bowl is shown with vegetables and translucent toppings. The storefront sign names the dish, and low seating sits near the entrance.",
     "addressEn": "02 Chi Lang, Phu Cat Ward, Hue",
     "openingHoursEn": "15:00 - 18:00",
-    "priceDisplayEn": "30,000 VND"
+    "priceDisplayEn": "35,000 - 40,000 VND/bowl"
   },
   {
     "id": "REST_H_04",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
         "venue": {
@@ -1240,64 +1283,147 @@
           "url": "https://sgotrip.com/en/post/local-food/com-hen-hoa-dong-hue-105",
           "kind": "guideCitingReviews",
           "publishedOn": "2026-11-04"
+        },
+        "clamDishGuide": {
+          "url": "https://pasgo.vn/kham-pha/top-cac-quan-com-ngon-o-hue-chac-chan-phai-thu-1587",
+          "kind": "guide",
+          "publishedOn": null,
+          "note": "Lists the restaurant at 64/7 Ung Binh and gives a general range for bowls."
+        },
+        "stirFriedClamBenchmark": {
+          "url": "https://blog.govietnam.app/an-gi-o-hue/",
+          "kind": "localPriceBenchmark",
+          "publishedOn": null,
+          "note": "General Hue prices for stir-fried clams."
+        },
+        "riceCakeBenchmark": {
+          "url": "https://vtcnews.vn/nhung-quan-an-gia-re-bat-ngo-ngay-trung-tam-thanh-pho-hue-ar1041188.html",
+          "kind": "localPriceBenchmark",
+          "publishedOn": null,
+          "note": "Prices of rice cake plates at Ben Ngu Market in Hue."
+        },
+        "sweetSoupBenchmark": {
+          "url": "https://travel.com.vn/tin-tuc-du-lich/mon-dac-san-hue-v16138.aspx",
+          "kind": "localPriceBenchmark",
+          "publishedOn": null,
+          "note": "General prices for sweet soup at stalls on Ung Binh Street."
         }
       },
       "items": [
         {
-          "name": "Cơm hến",
-          "unit": "phần",
+          "name": "Clam rice",
+          "unit": "bowl",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "venue"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "clamDishGuide",
+          "nameVi": "Cơm hến",
+          "priceRangeVnd": {
+            "min": 15000,
+            "max": 25000
+          },
+          "priceNote": "Published range for clam bowls at this restaurant. The source gives no separate price for this variety."
         },
         {
-          "name": "Bún hến",
-          "unit": "phần",
+          "name": "Clam rice noodles",
+          "unit": "portion",
           "priceVnd": 15000,
           "priceStatus": "ESTIMATED",
-          "sourceId": "reviews"
+          "sourceId": "reviews",
+          "nameVi": "Bún hến"
         },
         {
-          "name": "Mì hến",
-          "unit": null,
+          "name": "Clam noodles",
+          "unit": "bowl",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "venue"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "clamDishGuide",
+          "nameVi": "Mì hến",
+          "priceRangeVnd": {
+            "min": 15000,
+            "max": 25000
+          },
+          "priceNote": "Published range for clam bowls at this restaurant. The source gives no separate price for this variety."
         },
         {
-          "name": "Cháo hến",
-          "unit": null,
+          "name": "Clam porridge",
+          "unit": "bowl",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "venue"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "clamDishGuide",
+          "nameVi": "Cháo hến",
+          "priceRangeVnd": {
+            "min": 15000,
+            "max": 25000
+          },
+          "priceNote": "Published range for clam bowls at this restaurant. The source gives no separate price for this variety."
         },
         {
-          "name": "Hến xào",
-          "unit": null,
+          "name": "Stir-fried clams",
+          "unit": "plate",
           "priceVnd": null,
           "priceStatus": "UNVERIFIED",
-          "sourceId": "venue"
+          "sourceId": "venue",
+          "nameVi": "Hến xào",
+          "priceRangeVnd": {
+            "min": 20000,
+            "max": 30000,
+            "sourceId": "stirFriedClamBenchmark",
+            "status": "ESTIMATED",
+            "note": "Planning allowance based on comparable Hue stalls. This restaurant has no confirmed item price.",
+            "source": "https://blog.govietnam.app/an-gi-o-hue/",
+            "checkedOn": "2026-12-09"
+          }
         },
         {
-          "name": "Bánh bèo",
-          "unit": null,
+          "name": "Steamed rice cakes",
+          "unit": "plate",
           "priceVnd": null,
           "priceStatus": "UNVERIFIED",
-          "sourceId": "venue"
+          "sourceId": "venue",
+          "nameVi": "Bánh bèo",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000,
+            "sourceId": "riceCakeBenchmark",
+            "status": "ESTIMATED",
+            "note": "Planning allowance based on a comparable Hue market stall. This restaurant has no confirmed item price.",
+            "source": "https://vtcnews.vn/nhung-quan-an-gia-re-bat-ngo-ngay-trung-tam-thanh-pho-hue-ar1041188.html",
+            "checkedOn": "2026-12-09"
+          }
         },
         {
-          "name": "Bánh lọc",
-          "unit": null,
+          "name": "Tapioca dumplings",
+          "unit": "plate",
           "priceVnd": null,
           "priceStatus": "UNVERIFIED",
-          "sourceId": "venue"
+          "sourceId": "venue",
+          "nameVi": "Bánh lọc",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000,
+            "sourceId": "riceCakeBenchmark",
+            "status": "ESTIMATED",
+            "note": "Planning allowance based on a comparable Hue market stall. This restaurant has no confirmed item price.",
+            "source": "https://vtcnews.vn/nhung-quan-an-gia-re-bat-ngo-ngay-trung-tam-thanh-pho-hue-ar1041188.html",
+            "checkedOn": "2026-12-09"
+          }
         },
         {
-          "name": "Chè bắp",
-          "unit": null,
+          "name": "Sweet corn soup",
+          "unit": "cup",
           "priceVnd": null,
           "priceStatus": "UNVERIFIED",
-          "sourceId": "venue"
+          "sourceId": "venue",
+          "nameVi": "Chè bắp",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000,
+            "sourceId": "sweetSoupBenchmark",
+            "status": "ESTIMATED",
+            "note": "Planning allowance based on nearby sweet soup stalls. This restaurant has no confirmed item price.",
+            "source": "https://travel.com.vn/tin-tuc-du-lich/mon-dac-san-hue-v16138.aspx",
+            "checkedOn": "2026-12-09"
+          }
         }
       ]
     },
@@ -1587,9 +1713,9 @@
     "priceScopeNotes": "MIA.vn provides reference prices for clam rice. Confirm the menu and portion sizes before estimating costs.",
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/dung-chan-tai-com-hen-hoa-dong-quan-ngon-khong-the-bo-qua-khi-den-hue-2377",
     "unverifiedFields": [
-      "priceScope",
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
+      "distanceFromCenter.durationMin",
+      "priceScope"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
@@ -1605,7 +1731,7 @@
       "sourceUrl": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
       "basis": "One bowl per person; article labels 64 Ung Binh, seed labels 64 kiet 7 Ung Binh. Demo name match, address should be reviewed."
     },
-    "avgPricePerPersonVnd": 17500.0,
+    "avgPricePerPersonVnd": 17500,
     "priceStatus": "ESTIMATED",
     "priceRangeVnd": {
       "min": 15000,
@@ -1668,7 +1794,7 @@
   {
     "id": "REST_H_05",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
         "guide": {
@@ -1679,57 +1805,89 @@
       },
       "items": [
         {
-          "name": "Bún bò tô thường",
-          "unit": "tô",
+          "name": "Regular Hue noodle soup",
+          "unit": "bowl",
           "priceVnd": null,
           "priceStatus": "ESTIMATED",
           "sourceId": "guide",
           "priceRangeVnd": {
             "min": 25000,
             "max": 35000
-          }
+          },
+          "nameVi": "Bún bò tô thường"
         },
         {
-          "name": "Bún bò thập cẩm",
-          "unit": "tô",
+          "name": "Special Hue noodle soup",
+          "unit": "bowl",
           "priceVnd": null,
           "priceStatus": "ESTIMATED",
           "sourceId": "guide",
           "priceRangeVnd": {
             "min": 40000,
             "max": 60000
+          },
+          "nameVi": "Bún bò thập cẩm"
+        },
+        {
+          "name": "Extra crab cake",
+          "unit": "portion",
+          "priceVnd": null,
+          "priceStatus": "UNVERIFIED",
+          "sourceId": "guide",
+          "nameVi": "Chả cua thêm",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 25000,
+            "sourceId": "guide",
+            "status": "ESTIMATED",
+            "note": "Planning allowance based on the price gap between regular and special bowls. Add-on prices are not published.",
+            "source": "https://vietnammm.com/bun-bo-me-keo-hue/",
+            "checkedOn": "2026-12-09"
           }
         },
         {
-          "name": "Chả cua thêm",
-          "unit": "phần",
+          "name": "Extra pork knuckle",
+          "unit": "portion",
           "priceVnd": null,
           "priceStatus": "UNVERIFIED",
-          "sourceId": "guide"
+          "sourceId": "guide",
+          "nameVi": "Giò heo thêm",
+          "priceRangeVnd": {
+            "min": 15000,
+            "max": 30000,
+            "sourceId": "guide",
+            "status": "ESTIMATED",
+            "note": "Planning allowance based on the price gap between regular and special bowls. Add-on prices are not published.",
+            "source": "https://vietnammm.com/bun-bo-me-keo-hue/",
+            "checkedOn": "2026-12-09"
+          }
         },
         {
-          "name": "Giò heo thêm",
-          "unit": "phần",
+          "name": "Hyacinth bean drink",
+          "unit": "cup",
           "priceVnd": null,
           "priceStatus": "UNVERIFIED",
-          "sourceId": "guide"
-        },
-        {
-          "name": "Nước đậu ván",
-          "unit": "ly",
-          "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "guide"
+          "sourceId": "guide",
+          "nameVi": "Nước đậu ván",
+          "priceRangeVnd": {
+            "min": 5000,
+            "max": 10000,
+            "sourceId": "guide",
+            "status": "ESTIMATED",
+            "note": "The guide gives a combined meal and drink estimate. The drink allowance uses the difference as a starting point.",
+            "source": "https://vietnammm.com/bun-bo-me-keo-hue/",
+            "checkedOn": "2026-12-09"
+          }
         }
       ],
       "priceReferences": [
         {
           "min": 25000,
           "max": 60000,
-          "unit": "tô",
+          "unit": "bowl",
           "status": "ESTIMATED",
           "sourceId": "guide",
-          "note": "Tùy phần ăn và món thêm."
+          "note": "The price depends on the bowl options and add-ons."
         }
       ]
     },
@@ -2016,16 +2174,16 @@
         }
       }
     ],
-    "priceScopeNotes": "Assumes one bowl per person. Covers the regular and mixed bowls at 20 Bach Dang. Extra dishes are charged separately.",
+    "priceScopeNotes": "Assumes one bowl per traveler at 20 Bach Dang, using the regular and special bowl options. Add-ons are priced separately.",
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
     "unverifiedFields": [
-      "priceScope",
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
+      "distanceFromCenter.durationMin",
+      "priceScope"
     ],
     "sourceAlignmentStatus": "partial",
-    "sourceAlignmentNote": "Data follows the link in link.txt first; unverifiedFields lists the fields that link did not confirm. Other sources are kept for comparison.",
-    "priceDisplay": "25,000 - 60,000 VND per bowl",
+    "sourceAlignmentNote": "Dữ liệu ưu tiên link trong link.txt; unverifiedFields là các trường chưa được link này xác nhận. Nguồn khác vẫn được giữ nguyên để đối chiếu.",
+    "priceDisplay": "25,000 - 60,000 VND/bowl",
     "unitPriceRangeVnd": {
       "min": 25000,
       "max": 60000
@@ -2057,7 +2215,7 @@
       "source": "https://vietnammm.com/bun-bo-me-keo-hue/",
       "status": "ESTIMATED",
       "checkedOn": "2026-12-07",
-      "note": "Giả định một tô mỗi người, gồm các lựa chọn tô thường và thập cẩm tại 20 Bạch Đằng. Món thêm tính riêng."
+      "note": "Assumes one bowl per traveler at 20 Bach Dang, using the regular and special bowl options. Add-ons are priced separately."
     },
     "description": "The noodle bowls in the photos have orange-red broth, meat and herbs, with vegetables and small bowls of seasoning or dipping sauce on the side.",
     "descriptionProvenance": {
@@ -2096,162 +2254,261 @@
     "descriptionEn": "The noodle bowls in the photos have orange-red broth, meat and herbs, with vegetables and small bowls of seasoning or dipping sauce on the side.",
     "addressEn": "20 Bach Dang, Hue",
     "openingHoursEn": "06:00 - 10:00",
-    "priceDisplayEn": "20,000 - 30,000 VND",
-    "avgPricePerPersonVnd": 50000,
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "assistant_estimate",
-    "priceBasis": "Assistant estimate, not a quote: One bowl of beef noodle soup per person.",
-    "priceCheckedOn": "2026-12-08"
+    "priceDisplayEn": "25,000 - 60,000 VND/bowl"
   },
   {
     "id": "REST_H_06",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
-        "photos": {
-          "url": "https://restaurantguru.com/Chan-tp-Hue/menu",
-          "kind": "dinerMenuPhotos",
+        "branchMenu": {
+          "url": "https://travelviet.net/vn/restaurant/thua-thien-hue/nha-hang-chan-com-nieu",
+          "kind": "menuListing",
           "publishedOn": null,
-          "note": "Ảnh thực khách đăng năm 2026 cho nhà hàng Cơm niêu Chạn. Trang nguồn tách riêng cơ sở 2."
+          "note": "Archived menu for 1 Nguyen Thai Hoc. The issue date and current prices are unconfirmed."
+        },
+        "menuCover": {
+          "url": "https://images.travelviet.net/vietnam/s3/s3_amazon/816b26ef-5d75-4e4c-825e-ae6134c64ae4-368368377-793073882824681-7182448895085122499-njpg20240913080434.jpg",
+          "kind": "menuPhoto",
+          "publishedOn": null,
+          "listingSourceId": "branchMenu"
+        },
+        "beefAndEggs": {
+          "url": "https://images.travelviet.net/vietnam/s3/s3_amazon/cf7376e1-602d-4320-aec6-8853d25304b0-435060908-960758359389565-4916400139917867220-njpg20240913080435.jpg",
+          "kind": "menuPhoto",
+          "publishedOn": null,
+          "listingSourceId": "branchMenu",
+          "branchEvidenceSourceId": "menuCover"
+        },
+        "fish": {
+          "url": "https://images.travelviet.net/vietnam/s3/s3_amazon/237cdb62-c108-4319-8df3-d13e4143ffcf-435081568-960757756056292-1543984395664075124-njpg20240913080435.jpg",
+          "kind": "menuPhoto",
+          "publishedOn": null,
+          "listingSourceId": "branchMenu",
+          "branchEvidenceSourceId": "menuCover"
+        },
+        "tastingSet": {
+          "url": "https://images.travelviet.net/vietnam/s3/s3_amazon/9ec96144-5e98-4365-b1db-608bc5cf3625-435151374-960760816055986-6690101577938899206-njpg20240913080436.jpg",
+          "kind": "menuPhoto",
+          "publishedOn": null,
+          "listingSourceId": "branchMenu",
+          "branchEvidenceSourceId": "menuCover"
+        },
+        "mainSet": {
+          "url": "https://images.travelviet.net/vietnam/s3/s3_amazon/545edcb5-9a34-422d-a752-5f7555316318-435207571-960759949389406-7854257945402561038-njpg20240913080437.jpg",
+          "kind": "menuPhoto",
+          "publishedOn": null,
+          "listingSourceId": "branchMenu",
+          "branchEvidenceSourceId": "menuCover"
+        },
+        "vegetables": {
+          "url": "https://images.travelviet.net/vietnam/s3/s3_amazon/704aceff-ffff-4239-b543-3cfb7b1acf84-435350558-959968682801866-3659092059109537427-njpg20240913080437.jpg",
+          "kind": "menuPhoto",
+          "publishedOn": null,
+          "listingSourceId": "branchMenu",
+          "branchEvidenceSourceId": "menuCover"
         }
       },
       "items": [
         {
-          "name": "Mâm cuốn Giao Thời",
-          "unit": "đĩa nhỏ",
-          "priceVnd": 120000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "name": "Tasting menu 02",
+          "unit": "set for 2-3 people",
+          "priceVnd": 455000,
+          "priceStatus": "VERIFIED",
+          "sourceId": "tastingSet",
+          "nameVi": "Thực đơn thử món 02",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Mâm cuốn Giao Thời",
-          "unit": "đĩa lớn",
-          "priceVnd": 220000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "name": "Set menu 02",
+          "unit": "set for 2-3 people",
+          "priceVnd": 600000,
+          "priceStatus": "VERIFIED",
+          "sourceId": "mainSet",
+          "nameVi": "Thực đơn theo set 02",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Cá lóc chiên mắm xoài",
-          "unit": "món",
+          "name": "Fried snakehead with mango and fish sauce",
+          "unit": "dish",
           "priceVnd": 130000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "fish",
+          "nameVi": "Cá lóc chiên mắm xoài",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Cá diêu hồng chiên mắm xoài",
-          "unit": "món",
+          "name": "Fried red tilapia with mango and fish sauce",
+          "unit": "dish",
           "priceVnd": 130000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "fish",
+          "nameVi": "Cá diêu hồng chiên mắm xoài",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Cá dìa chiên mắm xoài",
-          "unit": "món",
+          "name": "Fried rabbitfish with mango and fish sauce",
+          "unit": "whole fish",
           "priceVnd": 150000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "fish",
+          "nameVi": "Cá dìa chiên mắm xoài",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Cá dìa kho tiêu",
-          "unit": "món",
+          "name": "Pepper-braised rabbitfish",
+          "unit": "whole fish",
           "priceVnd": 150000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "fish",
+          "nameVi": "Cá dìa kho tiêu",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Cá dìa sốt cà chua",
-          "unit": "món",
+          "name": "Rabbitfish in tomato sauce",
+          "unit": "whole fish",
           "priceVnd": 150000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "fish",
+          "nameVi": "Cá dìa sốt cà chua",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Cá dìa rim mắm tỏi",
-          "unit": "món",
+          "name": "Rabbitfish with garlic and fish sauce",
+          "unit": "whole fish",
           "priceVnd": 150000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "fish",
+          "nameVi": "Cá dìa rim mắm tỏi",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Cá dìa hấp mồng tơi",
-          "unit": "món",
+          "name": "Steamed rabbitfish with Malabar spinach",
+          "unit": "whole fish",
           "priceVnd": 150000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "fish",
+          "nameVi": "Cá dìa hấp mồng tơi",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Cá nâu hấp mồng tơi",
-          "unit": "con",
+          "name": "Steamed spotted scat with Malabar spinach",
+          "unit": "whole fish",
           "priceVnd": 180000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "fish",
+          "nameVi": "Cá nâu hấp mồng tơi",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Cá nâu kho tiêu",
-          "unit": "con",
+          "name": "Pepper-braised spotted scat",
+          "unit": "whole fish",
           "priceVnd": 180000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "fish",
+          "nameVi": "Cá nâu kho tiêu",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bò xào lá lốt",
-          "unit": "món",
+          "name": "Beef with wild betel leaves",
+          "unit": "dish",
           "priceVnd": 130000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "beefAndEggs",
+          "nameVi": "Bò xào lá lốt",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bò xào sả ớt",
-          "unit": "món",
+          "name": "Beef with lemongrass and chili",
+          "unit": "dish",
           "priceVnd": 130000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "beefAndEggs",
+          "nameVi": "Bò xào sả ớt",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bò xào hành cần",
-          "unit": "món",
+          "name": "Beef with onion and celery",
+          "unit": "dish",
           "priceVnd": 130000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "beefAndEggs",
+          "nameVi": "Bò xào hành cần",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bò xào cải chua",
-          "unit": "món",
+          "name": "Beef with pickled mustard greens",
+          "unit": "dish",
+          "priceVnd": null,
+          "priceStatus": "ESTIMATED",
+          "sourceId": "beefAndEggs",
+          "nameVi": "Bò xào cải chua",
+          "priceRangeVnd": {
+            "min": 110000,
+            "max": 150000
+          },
+          "priceNote": "Two pages of the same branch menu list different prices for this dish.",
+          "supportingSourceIds": [
+            "vegetables"
+          ]
+        },
+        {
+          "name": "Vietnamese beef salad",
+          "unit": "dish",
           "priceVnd": 130000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "beefAndEggs",
+          "nameVi": "Bò bóp thấu",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bò bóp thấu",
-          "unit": "món",
-          "priceVnd": 150000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
-        },
-        {
-          "name": "Chả trứng",
-          "unit": "món",
+          "name": "Omelette",
+          "unit": "dish",
           "priceVnd": 60000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "beefAndEggs",
+          "nameVi": "Chả trứng",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Chả trứng thịt bằm",
-          "unit": "món",
+          "name": "Minced pork omelette",
+          "unit": "dish",
           "priceVnd": 85000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "beefAndEggs",
+          "nameVi": "Trứng đúc thịt bằm",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Trứng hấp mắm thính ăn kèm dưa vả",
-          "unit": "món",
+          "name": "Steamed eggs with fermented fish, cucumber and green figs",
+          "unit": "dish",
           "priceVnd": 95000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "photos"
+          "priceStatus": "VERIFIED",
+          "sourceId": "beefAndEggs",
+          "nameVi": "Trứng hấp mắm thính ăn kèm dưa vả",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         }
       ],
-      "note": "Các món đọc được từ ảnh. Giá theo món, đĩa hoặc con, có thể dùng chung."
+      "note": "The menu cover identifies 1 Nguyen Thai Hoc. Verified prices are transcribed from that published menu. It includes VAT. Confirm current prices with the restaurant."
     },
     "latitude": 16.468294,
     "longitude": 107.596967,
@@ -2541,9 +2798,9 @@
     "priceScopeNotes": "MIA.vn gives a reference range without a per-person, per-dish or group unit. The old per-person assumption was excluded.",
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/ghe-ngay-quan-com-chan-de-thuong-thuc-com-nieu-mang-huong-vi-ky-uc-2391",
     "unverifiedFields": [
-      "priceScope",
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
+      "distanceFromCenter.durationMin",
+      "priceScope"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
@@ -2560,7 +2817,7 @@
       "basis": "Published per-person meal with 4–5 dishes. A different Traveloka meal estimate is 100000–200000/person; menu and portion mix differ.",
       "alternativeSourceUrl": "https://www.traveloka.com/vi-vn/explore/culinary/gns-foodtour-hue/337248"
     },
-    "avgPricePerPersonVnd": 275000.0,
+    "avgPricePerPersonVnd": 275000,
     "priceStatus": "ESTIMATED",
     "priceRangeVnd": {
       "min": 250000,
@@ -2623,14 +2880,14 @@
   {
     "id": "REST_H_07",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
         "board": {
           "url": "https://api.sovaba.travel/uploads/menu_quan_banh_mi_truong_tien_o_tho_5600e030f2.jpg",
           "kind": "menuPhoto",
           "publishedOn": null,
-          "note": "Bảng giá tại 14 Trần Cao Vân, trong bài Sovaba cập nhật 30/09/2025. Ngày chụp chưa rõ."
+          "note": "Price board at 14 Tran Cao Van, shown by Sovaba in an article updated on 30 September 2025. Photo date unknown."
         },
         "review": {
           "url": "https://foodreview.vn/restaurant/banh-mi-truong-tien-o-tho-quan-erxbhmmnp8om",
@@ -2640,191 +2897,267 @@
       },
       "items": [
         {
-          "name": "Bánh mì thịt nướng",
-          "unit": "ổ",
+          "name": "Grilled pork banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì thịt nướng",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì thịt xíu",
-          "unit": "ổ",
+          "name": "Char siu banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì thịt xíu",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì patê chả lụa",
-          "unit": "ổ",
+          "name": "Pate and pork sausage banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì patê chả lụa",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì patê thịt nguội",
-          "unit": "ổ",
+          "name": "Pate and cold cuts banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì patê thịt nguội",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì patê chà bông",
-          "unit": "ổ",
+          "name": "Pate and pork floss banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì patê chà bông",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì trứng",
-          "unit": "ổ",
+          "name": "Egg banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì trứng",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì bánh lọc",
-          "unit": "ổ",
+          "name": "Tapioca dumpling banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì bánh lọc",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì xúc xích",
-          "unit": "ổ",
+          "name": "Sausage banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì xúc xích",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì sữa",
-          "unit": "ổ",
+          "name": "Sweet milk banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì sữa",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì phô mai sữa",
-          "unit": "ổ",
+          "name": "Cheese and milk banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì phô mai sữa",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì patê chả da",
-          "unit": "ổ",
+          "name": "Pate and pork skin sausage banh mi",
+          "unit": "sandwich",
           "priceVnd": 10000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì patê chả da",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì patê trứng",
-          "unit": "ổ",
+          "name": "Pate and egg banh mi",
+          "unit": "sandwich",
           "priceVnd": 12000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì patê trứng",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì patê thịt",
-          "unit": "ổ",
+          "name": "Pate and pork banh mi",
+          "unit": "sandwich",
           "priceVnd": 12000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì patê thịt",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì tré",
-          "unit": "ổ",
+          "name": "Fermented pork banh mi",
+          "unit": "sandwich",
           "priceVnd": 12000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì tré",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì xíu mại",
-          "unit": "ổ",
+          "name": "Pork meatball banh mi",
+          "unit": "sandwich",
           "priceVnd": 15000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì xíu mại",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì lạp xưởng",
-          "unit": "ổ",
+          "name": "Chinese sausage banh mi",
+          "unit": "sandwich",
           "priceVnd": 15000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì lạp xưởng",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì nem",
-          "unit": "ổ",
+          "name": "Pork roll banh mi",
+          "unit": "sandwich",
           "priceVnd": 15000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì nem",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì tré patê",
-          "unit": "ổ",
+          "name": "Fermented pork and pate banh mi",
+          "unit": "sandwich",
           "priceVnd": 15000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì tré patê",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì heo quay",
-          "unit": "ổ",
+          "name": "Roast pork banh mi",
+          "unit": "sandwich",
           "priceVnd": 15000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì heo quay",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì nem chả",
-          "unit": "ổ",
+          "name": "Pork roll and sausage banh mi",
+          "unit": "sandwich",
           "priceVnd": 15000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì nem chả",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì chả nướng ống tre",
-          "unit": "ổ",
+          "name": "Bamboo-grilled pork sausage banh mi",
+          "unit": "sandwich",
           "priceVnd": 15000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì chả nướng ống tre",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì thập cẩm",
-          "unit": "ổ",
+          "name": "Mixed filling banh mi",
+          "unit": "sandwich",
           "priceVnd": 15000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì thập cẩm",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì đặc biệt",
-          "unit": "ổ",
+          "name": "Special banh mi",
+          "unit": "sandwich",
           "priceVnd": 20000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì đặc biệt",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Bánh mì đặc biệt thêm lạp xưởng",
-          "unit": "ổ",
+          "name": "Special banh mi with Chinese sausage",
+          "unit": "sandwich",
           "priceVnd": 25000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Bánh mì đặc biệt thêm lạp xưởng",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         },
         {
-          "name": "Topping thêm",
-          "unit": "món thêm",
+          "name": "Extra topping",
+          "unit": "add-on",
           "priceVnd": 5000,
-          "priceStatus": "ESTIMATED",
-          "sourceId": "board"
+          "priceStatus": "VERIFIED",
+          "sourceId": "board",
+          "nameVi": "Topping thêm",
+          "priceVerifiedOn": "2026-12-08",
+          "priceVerificationScope": "menuSnapshot"
         }
       ],
       "priceReferences": [
         {
           "min": 12000,
           "max": 12000,
-          "unit": "ổ",
+          "unit": "sandwich",
           "status": "ESTIMATED",
           "sourceId": "review",
-          "note": "Đánh giá không ghi rõ loại nhân."
+          "note": "The reviewer did not identify the filling."
         }
-      ]
+      ],
+      "note": "Item prices were checked against the photographed price board at 14 Tran Cao Van. The photo was published in an article updated on 30 September 2025. Confirm current prices with the shop."
     },
     "latitude": 16.4655271,
     "longitude": 107.5918401,
@@ -3118,9 +3451,9 @@
     "priceScopeNotes": "MIA.vn gives a reference banh mi range. The price varies by filling.",
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/top-quan-banh-mi-hue-ngon-21438",
     "unverifiedFields": [
-      "priceScope",
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
+      "distanceFromCenter.durationMin",
+      "priceScope"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
@@ -3146,7 +3479,7 @@
       "source": "https://api.sovaba.travel/uploads/menu_quan_banh_mi_truong_tien_o_tho_5600e030f2.jpg",
       "status": "ESTIMATED",
       "checkedOn": "2026-12-07",
-      "note": "Giả định một ổ bánh mì mỗi người, theo bảng giá tại 14 Trần Cao Vân. Topping gọi thêm tính riêng."
+      "note": "Assumes one sandwich per traveler, using the price board at 14 Tran Cao Van. Extra toppings are priced separately."
     },
     "source": "https://mia.vn/cam-nang-du-lich/top-quan-banh-mi-hue-ngon-21438",
     "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
@@ -3200,14 +3533,14 @@
   {
     "id": "REST_H_08",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
         "review": {
           "url": "https://foodreview.vn/restaurant/chao-vit-thuan-quan-erktesg5jcsi",
           "kind": "dinerReview",
           "publishedOn": "2025-07-20",
-          "note": "Giá được thực khách ghi lại ở 94 Bùi Thị Xuân."
+          "note": "Prices reported by a diner at 94 Bui Thi Xuan."
         },
         "listing": {
           "url": "https://www.foody.vn/hue/chao-vit-thuan-bui-thi-xuan",
@@ -3217,39 +3550,67 @@
       },
       "items": [
         {
-          "name": "Nửa con vịt",
-          "unit": "nửa con",
+          "name": "Half duck",
+          "unit": "half duck",
           "priceVnd": 130000,
           "priceStatus": "ESTIMATED",
-          "sourceId": "review"
+          "sourceId": "review",
+          "nameVi": "Nửa con vịt"
         },
         {
-          "name": "Xôi dăm bông",
-          "unit": "đĩa",
+          "name": "Sticky rice with ham",
+          "unit": "plate",
           "priceVnd": 10000,
           "priceStatus": "ESTIMATED",
-          "sourceId": "review"
+          "sourceId": "review",
+          "nameVi": "Xôi dăm bông"
         },
         {
-          "name": "Cháo vịt",
-          "unit": "tô",
+          "name": "Duck porridge",
+          "unit": "bowl",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "listing"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "listing",
+          "nameVi": "Cháo vịt",
+          "priceRangeVnd": {
+            "min": 20000,
+            "max": 30000
+          },
+          "priceNote": "An older diner report lists these price points for porridge or sticky rice. Current bowl prices are unconfirmed."
         },
         {
-          "name": "Vịt luộc",
-          "unit": "phần",
+          "name": "Boiled duck",
+          "unit": "shared portion",
           "priceVnd": null,
           "priceStatus": "UNVERIFIED",
-          "sourceId": "listing"
+          "sourceId": "listing",
+          "nameVi": "Vịt luộc",
+          "priceRangeVnd": {
+            "min": 80000,
+            "max": 130000,
+            "sourceId": "review",
+            "status": "ESTIMATED",
+            "note": "Planning allowance spans a reported small plate and half-duck portion. The review gives no separate prices by cooking method.",
+            "source": "https://foodreview.vn/restaurant/chao-vit-thuan-quan-erktesg5jcsi",
+            "checkedOn": "2026-12-09"
+          }
         },
         {
-          "name": "Vịt quay",
-          "unit": "phần",
+          "name": "Roast duck",
+          "unit": "shared portion",
           "priceVnd": null,
           "priceStatus": "UNVERIFIED",
-          "sourceId": "listing"
+          "sourceId": "listing",
+          "nameVi": "Vịt quay",
+          "priceRangeVnd": {
+            "min": 80000,
+            "max": 130000,
+            "sourceId": "review",
+            "status": "ESTIMATED",
+            "note": "Planning allowance spans a reported small plate and half-duck portion. The review gives no separate prices by cooking method.",
+            "source": "https://foodreview.vn/restaurant/chao-vit-thuan-quan-erktesg5jcsi",
+            "checkedOn": "2026-12-09"
+          }
         }
       ]
     },
@@ -3558,10 +3919,10 @@
     "preferredSourceUrl": "https://thanhphohue.net/dia-diem-hue/chao-vit-thuan",
     "unverifiedFields": [
       "openingHours",
-      "priceScope",
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin",
-      "distancesToRestaurants"
+      "distancesToRestaurants",
+      "priceScope"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "The name, address and price range were checked against the new link. The source did not confirm hours or travel figures.",
@@ -3577,7 +3938,7 @@
       "sourceUrl": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
       "basis": "Published per-person dining range for 94 Bui Thi Xuan; midpoint is a demo budget estimate."
     },
-    "avgPricePerPersonVnd": 67500.0,
+    "avgPricePerPersonVnd": 67500,
     "priceStatus": "ESTIMATED",
     "priceRangeVnd": {
       "min": 35000,
@@ -3629,89 +3990,157 @@
   {
     "id": "REST_H_09",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
         "reviews": {
           "url": "https://foodreview.vn/restaurant/che-cam-quan-r8ehzyigqwca",
           "kind": "dinerReviews",
           "publishedOn": null,
-          "note": "Đánh giá từ 31/07/2026 đến 14/08/2026 ghi 20.000 đồng một ly."
+          "note": "Reviews from 31 July to 14 August 2026 report 20,000 VND per cup."
         },
         "guide": {
           "url": "https://tripmap.vn/news-che_hue_36_mon_che_tu_cung_dinh_den_hem_nho-287ac4f2.html",
           "kind": "guide",
           "publishedOn": "2026-11-15"
+        },
+        "venueRange": {
+          "url": "https://lofita.vn/vi/quan-che-cung-dinh-hue.html",
+          "kind": "guide",
+          "publishedOn": "2026-03-25"
         }
       },
       "items": [
         {
-          "name": "Chè trôi nước",
-          "unit": "ly",
+          "name": "Sticky rice dumpling dessert",
+          "unit": "cup",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "reviews"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "venueRange",
+          "nameVi": "Chè trôi nước",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000
+          },
+          "priceNote": "Venue-wide price per cup. The individual dessert price is unconfirmed.",
+          "supportingSourceIds": [
+            "reviews"
+          ]
         },
         {
-          "name": "Chè khoai tía",
-          "unit": "ly",
+          "name": "Purple yam sweet soup",
+          "unit": "cup",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "reviews"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "venueRange",
+          "nameVi": "Chè khoai tía",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000
+          },
+          "priceNote": "Venue-wide price per cup. The individual dessert price is unconfirmed.",
+          "supportingSourceIds": [
+            "reviews"
+          ]
         },
         {
-          "name": "Chè bột lọc heo quay",
-          "unit": "ly",
+          "name": "Tapioca dumpling dessert with roast pork",
+          "unit": "cup",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "reviews"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "venueRange",
+          "nameVi": "Chè bột lọc heo quay",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000
+          },
+          "priceNote": "Venue-wide price per cup. The individual dessert price is unconfirmed.",
+          "supportingSourceIds": [
+            "reviews"
+          ]
         },
         {
-          "name": "Chè thập cẩm",
-          "unit": "ly",
+          "name": "Mixed sweet soup",
+          "unit": "cup",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "reviews"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "venueRange",
+          "nameVi": "Chè thập cẩm",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000
+          },
+          "priceNote": "Venue-wide price per cup. The individual dessert price is unconfirmed.",
+          "supportingSourceIds": [
+            "reviews"
+          ]
         },
         {
-          "name": "Chè chuối",
-          "unit": "ly",
+          "name": "Banana sweet soup",
+          "unit": "cup",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "guide"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "venueRange",
+          "nameVi": "Chè chuối",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000
+          },
+          "priceNote": "Venue-wide price per cup. The individual dessert price is unconfirmed.",
+          "supportingSourceIds": [
+            "guide"
+          ]
         },
         {
-          "name": "Chè đậu ván",
-          "unit": "ly",
+          "name": "Hyacinth bean sweet soup",
+          "unit": "cup",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "guide"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "venueRange",
+          "nameVi": "Chè đậu ván",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000
+          },
+          "priceNote": "Venue-wide price per cup. The individual dessert price is unconfirmed.",
+          "supportingSourceIds": [
+            "guide"
+          ]
         },
         {
-          "name": "Chè kê",
-          "unit": "ly",
+          "name": "Millet sweet soup",
+          "unit": "cup",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "guide"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "venueRange",
+          "nameVi": "Chè kê",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000
+          },
+          "priceNote": "Venue-wide price per cup. The individual dessert price is unconfirmed.",
+          "supportingSourceIds": [
+            "guide"
+          ]
         }
       ],
       "priceReferences": [
         {
           "min": 20000,
           "max": 20000,
-          "unit": "ly",
+          "unit": "cup",
           "status": "ESTIMATED",
           "sourceId": "reviews"
         },
         {
           "min": 10000,
           "max": 15000,
-          "unit": "ly",
+          "unit": "cup",
           "status": "ESTIMATED",
           "sourceId": "guide"
         }
       ],
-      "note": "Các nguồn ghi giá ly khác nhau. Chưa xác nhận giá hiện tại cho từng loại chè."
+      "note": "Sources report different prices per cup. Current prices for individual desserts are unconfirmed."
     },
     "latitude": 16.474703,
     "longitude": 107.595438,
@@ -4034,7 +4463,7 @@
       "sourceUrl": "https://lofita.vn/vi/quan-che-cung-dinh-hue.html",
       "basis": "Published range for Che Cam at 10 Nguyen Sinh Cung; assumes one cup per person, a snack rather than a complete meal."
     },
-    "avgPricePerPersonVnd": 15000.0,
+    "avgPricePerPersonVnd": 15000,
     "priceStatus": "ESTIMATED",
     "priceRangeVnd": {
       "min": 10000,
@@ -4086,14 +4515,14 @@
   {
     "id": "REST_H_10",
     "menu": {
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-08",
       "currency": "VND",
       "sources": {
         "guide": {
           "url": "https://wagyuikka.vn/thuy-banh-canh-nam-pho/",
           "kind": "guide",
           "publishedOn": null,
-          "note": "Bài đăng năm 2026 ghi giá tại 16 Phạm Hồng Thái."
+          "note": "A 2026 article reports prices at 16 Pham Hong Thai."
         },
         "localGuide": {
           "url": "https://chamhue.com/favorites/banh-canh-nam-pho-thuy",
@@ -4104,40 +4533,70 @@
           "url": "https://foodreview.vn/restaurant/thuy-banh-canh-nam-pho-quan-rezpkieqqjsm",
           "kind": "dinerReview",
           "publishedOn": "2026-07-07"
+        },
+        "cakesGuide": {
+          "url": "https://visithue.vn/10-mon-an-ngon-phai-thu-it-nhat-mot-lan-khi-den-Hue.html/?pid=MTkzNjB8Y3NkbGRs0",
+          "kind": "tourismGuide",
+          "publishedOn": null
+        },
+        "cakesPress": {
+          "url": "https://huengaynay.vn/du-lich/am-thuc-hue/den-duong-pham-hong-thai-thuong-thuc-am-thuc-co-do-24003.html",
+          "kind": "press",
+          "publishedOn": null
         }
       },
       "items": [
         {
-          "name": "Bánh canh Nam Phổ",
-          "unit": "tô",
+          "name": "Nam Pho noodle soup",
+          "unit": "bowl",
           "priceVnd": null,
           "priceStatus": "ESTIMATED",
           "sourceId": "guide",
           "priceRangeVnd": {
             "min": 15000,
             "max": 20000
-          }
+          },
+          "nameVi": "Bánh canh Nam Phổ"
         },
         {
-          "name": "Bánh nậm",
-          "unit": "phần",
+          "name": "Steamed flat rice dumplings",
+          "unit": "portion",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "localGuide"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "cakesGuide",
+          "nameVi": "Bánh nậm",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000
+          },
+          "priceNote": "Reference range based on published prices for Hue rice cakes at 16 Pham Hong Thai. Individual current prices are unconfirmed.",
+          "supportingSourceIds": [
+            "cakesPress"
+          ]
         },
         {
-          "name": "Bánh lọc",
-          "unit": "phần",
+          "name": "Tapioca dumplings",
+          "unit": "portion",
           "priceVnd": null,
-          "priceStatus": "UNVERIFIED",
-          "sourceId": "localGuide"
+          "priceStatus": "ESTIMATED",
+          "sourceId": "cakesGuide",
+          "nameVi": "Bánh lọc",
+          "priceRangeVnd": {
+            "min": 10000,
+            "max": 20000
+          },
+          "priceNote": "Reference range based on published prices for Hue rice cakes at 16 Pham Hong Thai. Individual current prices are unconfirmed.",
+          "supportingSourceIds": [
+            "cakesPress"
+          ]
         },
         {
-          "name": "Bún bò",
-          "unit": "tô",
+          "name": "Hue beef noodle soup",
+          "unit": "bowl",
           "priceVnd": 35000,
           "priceStatus": "ESTIMATED",
-          "sourceId": "review"
+          "sourceId": "review",
+          "nameVi": "Bún bò"
         }
       ]
     },
@@ -4409,7 +4868,7 @@
         "notes": "The user supplied this link, but it could not be loaded or used to verify any field."
       }
     ],
-    "priceScopeNotes": "Assumes one bowl of Nam Pho banh canh per person at 16 Pham Hong Thai. Side cakes are charged separately.",
+    "priceScopeNotes": "Assumes one bowl of Nam Pho noodle soup per traveler at 16 Pham Hong Thai. Side dishes are priced separately.",
     "dataReviewNotes": [
       "The link in link.txt still could not be loaded. Existing values and sources are retained, pending further verification."
     ],
@@ -4417,14 +4876,14 @@
     "unverifiedFields": [
       "address",
       "openingHours",
-      "unitPriceRangeVnd",
-      "priceScope",
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
+      "distanceFromCenter.durationMin",
+      "unitPriceRangeVnd",
+      "priceScope"
     ],
     "sourceAlignmentStatus": "pending_access",
-    "sourceAlignmentNote": "The given link could not be read; values kept from the earlier source have not been checked against link.txt.",
-    "priceDisplay": "15,000 - 20,000 VND per bowl",
+    "sourceAlignmentNote": "Chưa đọc được link chỉ định; các giá trị giữ từ nguồn cũ chưa được đối chiếu với link.txt.",
+    "priceDisplay": "15,000 - 20,000 VND/bowl",
     "unitPriceRangeVnd": {
       "min": 15000,
       "max": 20000
@@ -4449,7 +4908,7 @@
       "supportingSources": [
         "https://wagyuikka.vn/thuy-banh-canh-nam-pho/"
       ],
-      "note": "Giả định một tô bánh canh Nam Phổ mỗi người ở 16 Phạm Hồng Thái. Bánh gọi kèm tính riêng."
+      "note": "Assumes one bowl of Nam Pho noodle soup per traveler at 16 Pham Hong Thai. Side dishes are priced separately."
     },
     "source": "https://nangtrip.com/activities/thuy-banh-canh-nam-pho",
     "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
@@ -4487,6 +4946,6 @@
     "descriptionEn": "The open storefront advertises Nam Pho thick noodle soup. Low tables are visible inside; the photos do not include a close-up of the dish.",
     "addressEn": "16 Pham Hong Thai, Hue",
     "openingHoursEn": "11:15 - 20:00",
-    "priceDisplayEn": "5,000 - 15,000 VND"
+    "priceDisplayEn": "15,000 - 20,000 VND/bowl"
   }
 ]
