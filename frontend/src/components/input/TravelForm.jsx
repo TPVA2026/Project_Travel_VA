@@ -1001,7 +1001,7 @@ export default function TravelForm({ onValidated } = {}) {
 
   return (
     <form ref={formRef} key={formKey} className="planner compact-form simple-request-form question-form" onSubmit={onSubmit} onInput={onInput} noValidate>
-      <div className="wizard-stage">
+      <div className={`wizard-stage${step === REVIEW ? " wizard-stage--review" : ""}`}>
         <div className="wizard-main">
           {step > 0 && (
             <div className="request-topbar">
@@ -1272,56 +1272,58 @@ export default function TravelForm({ onValidated } = {}) {
           </section>
         </div>
 
-        <aside className="wizard-summary-panel boarding-pass-panel" aria-label="Trip summary">
-          <header className="boarding-pass-ticket-header">
-            <div className="boarding-pass-ticket-label">
-              <span>TRIP PLANNER</span>
-              <span className="boarding-pass-status">DRAFT</span>
+        {step !== REVIEW && (
+          <aside className="wizard-summary-panel boarding-pass-panel" aria-label="Trip summary">
+            <header className="boarding-pass-ticket-header">
+              <div className="boarding-pass-ticket-label">
+                <span>TRIP PLANNER</span>
+                <span className="boarding-pass-status">DRAFT</span>
+              </div>
+              <h2 className="boarding-pass-title">Boarding pass</h2>
+            </header>
+            <ol id="request-thread-list" className="request-thread wizard-thread boarding-pass-summary">
+              {boardingAnswers.map(item => {
+                const isCurrent = item.step === step;
+                const isReached = reached.has(item.step);
+                return (
+                  <li key={item.step} className={`request-thread-pair boarding-pass-answer${isCurrent ? " is-current" : ""}${isReached ? " is-answered" : " is-upcoming"}`}>
+                    {isReached ? (
+                      <button
+                        type="button"
+                        className={`request-thread-item boarding-pass-answer-button${isCurrent ? " is-current" : ""}`}
+                        aria-current={isCurrent ? "step" : undefined}
+                        onClick={() => { if (!isCurrent) goToStep(item.step, { edit: true, returnTo: step }); }}
+                        aria-label={`Edit answer: ${item.question}`}
+                      >
+                        <span className="visually-hidden">{item.question}</span>
+                        <span className="boarding-pass-answer-head">
+                          <span className="boarding-pass-answer-label">{item.label}</span>
+                          <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
+                        </span>
+                        <span className="boarding-pass-answer-body">{item.content}</span>
+                      </button>
+                    ) : (
+                      <div
+                        className={`wizard-thread-bubble boarding-pass-answer-placeholder ${isCurrent ? "is-active" : "is-upcoming"}`}
+                        aria-current={isCurrent ? "step" : undefined}
+                      >
+                        <span className="boarding-pass-answer-head">
+                          <span className="boarding-pass-answer-label">{item.label}</span>
+                          <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
+                        </span>
+                        <span className="boarding-pass-answer-body">{item.content}</span>
+                      </div>
+                    )}
+                  </li>
+                );
+              })}
+            </ol>
+            <div className="boarding-pass-perforation" aria-hidden="true"><span /></div>
+            <div className="boarding-pass-stub">
+              <p className="wizard-summary-note">Review your answers before continuing.</p>
             </div>
-            <h2 className="boarding-pass-title">Boarding pass</h2>
-          </header>
-          <ol id="request-thread-list" className="request-thread wizard-thread boarding-pass-summary">
-            {boardingAnswers.map(item => {
-              const isCurrent = item.step === step;
-              const isReached = reached.has(item.step);
-              return (
-                <li key={item.step} className={`request-thread-pair boarding-pass-answer${isCurrent ? " is-current" : ""}${isReached ? " is-answered" : " is-upcoming"}`}>
-                  {isReached ? (
-                    <button
-                      type="button"
-                      className={`request-thread-item boarding-pass-answer-button${isCurrent ? " is-current" : ""}`}
-                      aria-current={isCurrent ? "step" : undefined}
-                      onClick={() => { if (!isCurrent) goToStep(item.step, { edit: true, returnTo: step }); }}
-                      aria-label={`Edit answer: ${item.question}`}
-                    >
-                      <span className="visually-hidden">{item.question}</span>
-                      <span className="boarding-pass-answer-head">
-                        <span className="boarding-pass-answer-label">{item.label}</span>
-                        <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
-                      </span>
-                      <span className="boarding-pass-answer-body">{item.content}</span>
-                    </button>
-                  ) : (
-                    <div
-                      className={`wizard-thread-bubble boarding-pass-answer-placeholder ${isCurrent ? "is-active" : "is-upcoming"}`}
-                      aria-current={isCurrent ? "step" : undefined}
-                    >
-                      <span className="boarding-pass-answer-head">
-                        <span className="boarding-pass-answer-label">{item.label}</span>
-                        <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
-                      </span>
-                      <span className="boarding-pass-answer-body">{item.content}</span>
-                    </div>
-                  )}
-                </li>
-              );
-            })}
-          </ol>
-          <div className="boarding-pass-perforation" aria-hidden="true"><span /></div>
-          <div className="boarding-pass-stub">
-            <p className="wizard-summary-note">Review your answers before continuing.</p>
-          </div>
-        </aside>
+          </aside>
+        )}
       </div>
 
       <div className="actions request-actions">
