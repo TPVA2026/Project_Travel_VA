@@ -12,7 +12,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html",
     "sourceStatus": "PROVIDED",
     "excludedCosts": [
@@ -32,7 +32,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-sai-gon-di-da-lat-lam-dong.29.457.vi",
     "sourceStatus": "PROVIDED",
     "excludedCosts": [
@@ -52,9 +52,31 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-ha-noi-di-da-lat.24.457.vi",
     "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  },
+  {
+    "id": "TEAM_LAMDONG_TRANSPORT_01",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_48",
+    "from": "Da Nang",
+    "to": "Da Lat",
+    "fromEn": "Da Nang",
+    "toEn": "Da Lat",
+    "kindOfTransport": "flight",
+    "price": 1100000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
     "excludedCosts": [
       "terminalTransfers"
     ]

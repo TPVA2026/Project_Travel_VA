@@ -104,6 +104,7 @@ RULES:
 - Use unique activityIds such as day1-act1, day1-act2, day2-act1.
 - Never invent unsupported placeIds.
 - Dining, accommodation and transportation do not count toward the minimum.
+- MEALS: when DATASET dining is not empty, schedule one lunch (type "dining") every day between 11:00 and 14:00 at a dining place that is open then, and prefer a dining place close to the stops before and after it.
 - Never repeat a place just to meet the minimum requirement.
 - Respect opening hours, activity durations, travel times and the user's budget.
 - Never invent places to satisfy the minimum requirement.

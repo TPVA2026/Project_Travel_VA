@@ -271,7 +271,7 @@ def budget_text(cost, request=None, plan=None, dataset=None):
     if status == "INFEASIBLE" and budget is not None and known is not None:
         over = known - budget
         message = (f"This plan is over budget by {format_vnd(over)} "
-                   f"({format_vnd(known)} of known costs against a "
+                   f"({format_vnd(known)} of {'known and estimated' if cost.get('estimated') else 'known'} costs against a "
                    f"{format_vnd(budget)} budget).")
         if plan is not None:
             return message, budget_fix_text(budget_fix_options(cost, request, plan, dataset))

@@ -54,8 +54,9 @@ def test_danang_fixture_matches_the_scoped_dataset():
     for key in ("attractions", "dining", "hotels"):
         assert dataset[key], f"Da Nang has no {key}"
         assert all(item["destinationId"] == "VN_48" for item in dataset[key])
-    # No reference fares to Da Nang have been collected yet.
-    assert dataset["transport"] == []
+    # Reference fares to Da Nang are labelled estimates, never verified quotes.
+    assert dataset["transport"]
+    assert all(row["priceStatus"] == "ESTIMATED" and row.get("priceBasis") for row in dataset["transport"])
 
     focused = {
         item["id"]: item

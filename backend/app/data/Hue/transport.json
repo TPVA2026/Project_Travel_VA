@@ -19,7 +19,10 @@
     ],
     "fromDestinationId": "VN_01",
     "fromEn": "Hanoi",
-    "toEn": "Hue"
+    "toEn": "Hue",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "from": "Ha Noi",
@@ -41,7 +44,10 @@
     ],
     "fromDestinationId": "VN_01",
     "fromEn": "Hanoi",
-    "toEn": "Hue"
+    "toEn": "Hue",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "from": "Ha Noi",
@@ -63,7 +69,10 @@
     ],
     "fromDestinationId": "VN_01",
     "fromEn": "Hanoi",
-    "toEn": "Hue"
+    "toEn": "Hue",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "from": "Ho Chi Minh City",
@@ -85,7 +94,10 @@
     ],
     "fromDestinationId": "HCM",
     "fromEn": "Ho Chi Minh City",
-    "toEn": "Hue"
+    "toEn": "Hue",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "from": "Ho Chi Minh City",
@@ -107,7 +119,10 @@
     ],
     "fromDestinationId": "HCM",
     "fromEn": "Ho Chi Minh City",
-    "toEn": "Hue"
+    "toEn": "Hue",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "from": "Ho Chi Minh City",
@@ -129,7 +144,10 @@
     ],
     "fromDestinationId": "HCM",
     "fromEn": "Ho Chi Minh City",
-    "toEn": "Hue"
+    "toEn": "Hue",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "from": "Da Nang",
@@ -151,7 +169,10 @@
     ],
     "fromDestinationId": "VN_48",
     "fromEn": "Da Nang",
-    "toEn": "Hue"
+    "toEn": "Hue",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "from": "Da Nang",
@@ -173,7 +194,10 @@
     ],
     "fromDestinationId": "VN_48",
     "fromEn": "Da Nang",
-    "toEn": "Hue"
+    "toEn": "Hue",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "from": "Nha Trang",
@@ -195,6 +219,9 @@
     ],
     "fromDestinationId": "NT",
     "fromEn": "Nha Trang",
-    "toEn": "Hue"
+    "toEn": "Hue",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

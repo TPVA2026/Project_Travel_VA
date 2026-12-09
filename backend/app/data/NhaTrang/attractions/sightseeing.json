@@ -239,7 +239,7 @@
     "rate": 1,
     "latitude": 12.189058303833008,
     "longitude": 108.91090393066406,
-    "priceVnd": null,
+    "priceVnd": 200000,
     "durationMin": null,
     "openingHours": null,
     "legacyDestinationId": "VN_56",
@@ -250,7 +250,12 @@
     "category": "nature",
     "sightseeingName": "Khu du lịch thác Yang Bay",
     "sightseeingSourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
-    "importedSource": "OpenTripMap"
+    "importedSource": "OpenTripMap",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical adult entry ticket to the Yang Bay eco-park.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "OTM_VN_56_N7962959585",
@@ -1024,7 +1029,7 @@
     "rate": 1,
     "latitude": 12.270153045654297,
     "longitude": 109.17745971679688,
-    "priceVnd": null,
+    "priceVnd": 350000,
     "durationMin": null,
     "openingHours": null,
     "legacyDestinationId": "VN_56",
@@ -1035,7 +1040,12 @@
     "category": "wellness",
     "sightseeingName": "Tắm bùn Tháp Bà",
     "sightseeingSourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
-    "importedSource": "OpenTripMap"
+    "importedSource": "OpenTripMap",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical adult mud-bath package at Thap Ba.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "OTM_VN_56_N4327056016",
@@ -1106,7 +1116,7 @@
     "rate": 1,
     "latitude": 12.389958381652832,
     "longitude": 109.13803100585938,
-    "priceVnd": null,
+    "priceVnd": 100000,
     "durationMin": null,
     "openingHours": null,
     "legacyDestinationId": "VN_56",
@@ -1117,7 +1127,12 @@
     "category": "nature",
     "sightseeingName": "Thác Ba Hồ",
     "sightseeingSourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
-    "importedSource": "OpenTripMap"
+    "importedSource": "OpenTripMap",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical adult entry ticket to the Ba Ho falls area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "OTM_VN_56_N4248697393",
@@ -1207,7 +1222,7 @@
     "rate": 1,
     "latitude": 12.21768569946289,
     "longitude": 109.24180603027344,
-    "priceVnd": null,
+    "priceVnd": 950000,
     "durationMin": null,
     "openingHours": null,
     "legacyDestinationId": "VN_56",
@@ -1218,7 +1233,12 @@
     "category": "theme_park",
     "sightseeingName": "VinWonders Nha Trang",
     "sightseeingSourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
-    "importedSource": "OpenTripMap"
+    "importedSource": "OpenTripMap",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical adult day ticket including the sea crossing.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "OTM_VN_56_N4366139189",
@@ -1232,7 +1252,7 @@
     "rate": 1,
     "latitude": 12.273287773132324,
     "longitude": 109.17583465576172,
-    "priceVnd": null,
+    "priceVnd": 350000,
     "durationMin": null,
     "openingHours": null,
     "legacyDestinationId": "VN_56",
@@ -1243,7 +1263,12 @@
     "category": "wellness",
     "sightseeingName": "Tắm bùn I-resort Nha Trang",
     "sightseeingSourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
-    "importedSource": "OpenTripMap"
+    "importedSource": "OpenTripMap",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical adult mud-bath package at I-Resort.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "OTM_VN_56_N4172003998",
@@ -1527,9 +1552,14 @@
     "longitude": null,
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 0,
     "nameEn": "Vinpearl Harbour Nha Trang",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Public harbour area; no entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "ATTR_NT_DAM_MARKET",
@@ -1547,8 +1577,13 @@
     "longitude": null,
     "openingHours": null,
     "durationMin": null,
-    "priceVnd": null,
+    "priceVnd": 0,
     "nameEn": "Đầm Market",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Public market; no entry ticket.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

@@ -1,0 +1,165 @@
+{
+  "note": "Photos from Wikimedia Commons (licence shown per file) and lead images of the travel articles named per file (sourceType web, rights stay with the publisher). Credit the source when reusing a photo.",
+  "images": [
+    {
+      "placeId": "HOTEL_VN_44_CENTRAL_BACKPACKERS_HOSTEL_PHONG_NHA",
+      "placeName": "Central Backpackers Hostel Phong Nha",
+      "files": [
+        {
+          "file": "HOTEL_VN_44_CENTRAL_BACKPACKERS_HOSTEL_PHONG_NHA_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.hostelworld.com/hostels/p/294453/central-backpackers-hostel-phong-nha/",
+          "publisher": "hostelworld.com",
+          "articleTitle": "Central Backpackers Hostel - Phong Nha, Phong Nha - 2026 Prices & Reviews",
+          "imageUrl": "https://a.hwstatic.com/image/upload/f_auto,q_auto,t_30/propertyimages/2/294453/v9v5pp9czvgd38rl559i.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_44_CHAY_LAP_FARMSTAY",
+      "placeName": "Chay Lap Farmstay",
+      "files": [
+        {
+          "file": "HOTEL_VN_44_CHAY_LAP_FARMSTAY_01.webp",
+          "sourceType": "web",
+          "sourceUrl": "https://chaylapfarmstay.com/",
+          "publisher": "chaylapfarmstay.com",
+          "articleTitle": "Home | Chay Lap Farmstay",
+          "imageUrl": "https://cdn.chaylapfarmstay.com/chaylap-banner.webp",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_44_GOLD_COAST_HOTEL_RESORT_SPA",
+      "placeName": "Gold Coast Hotel Resort & Spa",
+      "files": [
+        {
+          "file": "HOTEL_VN_44_GOLD_COAST_HOTEL_RESORT_SPA_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.vietnambooking.com/hotel/vietnam/gold-coast-hotel-resort-spa.html",
+          "publisher": "vietnambooking.com",
+          "articleTitle": "Gold Coast Hotel Resort & Spa Quảng Bình - Khu nghỉ dưỡng tốt nhất Quảng Bình",
+          "imageUrl": "https://cdn2.vietnambooking.com/wp-content/uploads/hotel_pro/hotel_355891/0abdcfbe2c10924eeb2c50098911236e.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_44_MELIA_VINPEARL_QUANG_BINH",
+      "placeName": "Melia Vinpearl Quang Binh",
+      "files": [
+        {
+          "file": "HOTEL_VN_44_MELIA_VINPEARL_QUANG_BINH_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://us.trip.com/hotels/dong-hoi-hotel-detail-23963648/melia-vinpearl-quang-binh",
+          "publisher": "trip.com",
+          "articleTitle": "Melia Vinpearl Quang Binh in Dong Hoi - Rates, Reviews, and Deals | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0205012000a695lg48973_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_44_MUONG_THANH_HOLIDAY_QUANG_BINH",
+      "placeName": "Muong Thanh Holiday Quang Binh",
+      "files": [
+        {
+          "file": "HOTEL_VN_44_MUONG_THANH_HOLIDAY_QUANG_BINH_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://holidayquangbinh.muongthanh.com/",
+          "publisher": "holidayquangbinh.muongthanh.com",
+          "articleTitle": "Khách sạn Mường Thanh Holiday Quảng Bình",
+          "imageUrl": "https://booking.muongthanh.com/images/hotels/hotels/original/outdoor-pool-2_1678786970.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_44_PHONG_NHA_FARMSTAY",
+      "placeName": "Phong Nha Farmstay",
+      "files": [
+        {
+          "file": "HOTEL_VN_44_PHONG_NHA_FARMSTAY_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.hostelworld.com/hostels/p/314204/phong-nha-farmstay/",
+          "publisher": "hostelworld.com",
+          "articleTitle": "Phong Nha Farmstay, Phong Nha - 2026 Prices & Reviews",
+          "imageUrl": "https://a.hwstatic.com/image/upload/f_auto,q_auto,t_30/propertyimages/3/314204/ianh9lmg1fpk546ugknp.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_44_SAI_GON_QUANG_BINH_HOTEL",
+      "placeName": "Sai Gon Quang Binh Hotel",
+      "files": [
+        {
+          "file": "HOTEL_VN_44_SAI_GON_QUANG_BINH_HOTEL_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.trip.com/hotels/dong-hoi-hotel-detail-713661/sai-gon-quang-binh-hotel/",
+          "publisher": "trip.com",
+          "articleTitle": "Sai Gon Quang Binh Hotel (Dong Hoi) - Prices, Reviews & Deals 2026 | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0225m12000kzt6b6oAD8F_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_44_VICTORY_ROAD_VILLAS_PHONG_NHA",
+      "placeName": "Victory Road Villas Phong Nha",
+      "files": [
+        {
+          "file": "HOTEL_VN_44_VICTORY_ROAD_VILLAS_PHONG_NHA_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://nz.trip.com/hotels/son-trach-hotel-detail-9935480/victory-road-villas",
+          "publisher": "trip.com",
+          "articleTitle": "Victory Road Villas, Phong Nha: Deals & Reviews 2026",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0226b12000kzh5sd0B250_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}

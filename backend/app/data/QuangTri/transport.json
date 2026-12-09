@@ -12,7 +12,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-ha-noi-di-quang-binh.24.46.vi",
     "sourceStatus": "PROVIDED",
     "excludedCosts": [
@@ -32,9 +32,97 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-ho-chi-minh-di-quang-binh.29.46.vi",
     "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  },
+  {
+    "id": "EST_QUANGTRI_TRANSPORT_01",
+    "destinationId": "VN_44",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Dong Ha",
+    "fromEn": "Hanoi",
+    "toEn": "Dong Ha",
+    "kindOfTransport": "train",
+    "price": 650000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  },
+  {
+    "id": "EST_QUANGTRI_TRANSPORT_02",
+    "destinationId": "VN_44",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Dong Ha",
+    "fromEn": "Hanoi",
+    "toEn": "Dong Ha",
+    "kindOfTransport": "bus",
+    "price": 400000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  },
+  {
+    "id": "EST_QUANGTRI_TRANSPORT_03",
+    "destinationId": "VN_44",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Dong Ha",
+    "fromEn": "Ho Chi Minh City",
+    "toEn": "Dong Ha",
+    "kindOfTransport": "train",
+    "price": 1000000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ]
+  },
+  {
+    "id": "EST_QUANGTRI_TRANSPORT_04",
+    "destinationId": "VN_44",
+    "fromDestinationId": "VN_48",
+    "from": "Da Nang",
+    "to": "Dong Ha",
+    "fromEn": "Da Nang",
+    "toEn": "Dong Ha",
+    "kindOfTransport": "bus",
+    "price": 150000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
     "excludedCosts": [
       "terminalTransfers"
     ]

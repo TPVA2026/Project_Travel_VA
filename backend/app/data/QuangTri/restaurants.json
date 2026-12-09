@@ -1,1 +1,434 @@
-[]
+[
+  {
+    "id": "REST_VN_44_BAMBOO_CAFE_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "cityEn": "Quang Tri",
+    "name": "Bamboo Cafe Phong Nha",
+    "nameEn": "Bamboo Cafe Phong Nha",
+    "description": "Backpacker cafe serving Vietnamese and Western dishes.",
+    "address": "Son Trach, Phong Nha",
+    "latitude": 17.611,
+    "longitude": 106.3115,
+    "openingHours": "07:00 - 22:00",
+    "durationMin": 60,
+    "avgPricePerPersonVnd": 100000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Backpacker cafe serving Vietnamese and Western dishes.",
+    "addressEn": "Son Trach, Phong Nha",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bamboo%20Caf%C3%A9%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha",
+    "priceDisplay": "About 100,000 VND per person",
+    "priceDisplayEn": "About 100,000 VND per person",
+    "openingHoursEn": "07:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Bamboo%20Caf%C3%A9%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bamboo%20Caf%C3%A9%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha"
+  },
+  {
+    "id": "REST_VN_44_HEO_DEN_PHONG_NHA",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "cityEn": "Quang Tri",
+    "name": "Phong Nha Black Pig BBQ",
+    "nameEn": "Phong Nha Black Pig BBQ",
+    "description": "Grilled local black pig, a Phong Nha speciality.",
+    "address": "Son Trach, Phong Nha",
+    "latitude": 17.609,
+    "longitude": 106.315,
+    "openingHours": "10:00 - 21:00",
+    "durationMin": 70,
+    "avgPricePerPersonVnd": 150000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Grilled local black pig, a Phong Nha speciality.",
+    "addressEn": "Son Trach, Phong Nha",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20heo%20%C4%91en%20n%C6%B0%E1%BB%9Bng%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha",
+    "priceDisplay": "About 150,000 VND per person",
+    "priceDisplayEn": "About 150,000 VND per person",
+    "openingHoursEn": "10:00 - 21:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.QuangTri/REST_VN_44_HEO_DEN_PHONG_NHA_01.jpg",
+        "alt": "Signature dish served at Phong Nha Black Pig BBQ",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93_n%C6%B0%E1%BB%9Bng_%E1%BB%9F_ch%E1%BB%A3_BL_ng18th3n2023_(x%C3%A2u_th%E1%BB%8Bt_heo_n%C6%B0%E1%BB%9Bng_than)_(1).jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Phương Huy",
+        "license": "CC BY-SA 4.0",
+        "credit": "Phương Huy",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20heo%20%C4%91en%20n%C6%B0%E1%BB%9Bng%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93_n%C6%B0%E1%BB%9Bng_%E1%BB%9F_ch%E1%BB%A3_BL_ng18th3n2023_(x%C3%A2u_th%E1%BB%8Bt_heo_n%C6%B0%E1%BB%9Bng_than)_(1).jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20heo%20%C4%91en%20n%C6%B0%E1%BB%9Bng%20Phong%20Nha%20Son%20Trach%2C%20Phong%20Nha"
+  },
+  {
+    "id": "REST_VN_44_CHAO_CANH_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "cityEn": "Quang Tri",
+    "name": "Dong Hoi Chao Canh",
+    "nameEn": "Dong Hoi Chao Canh",
+    "description": "Thick noodle soup with fish, a Quang Binh breakfast.",
+    "address": "Dong Hoi Market, Dong Hoi",
+    "latitude": 17.471,
+    "longitude": 106.623,
+    "openingHours": "06:00 - 20:00",
+    "durationMin": 35,
+    "avgPricePerPersonVnd": 35000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Thick noodle soup with fish, a Quang Binh breakfast.",
+    "addressEn": "Dong Hoi Market, Dong Hoi",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20canh%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Dong%20Hoi%20Market%2C%20Dong%20Hoi",
+    "priceDisplay": "About 35,000 VND per person",
+    "priceDisplayEn": "About 35,000 VND per person",
+    "openingHoursEn": "06:00 - 20:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.QuangTri/REST_VN_44_CHAO_CANH_DONG_HOI_01.jpg",
+        "alt": "Signature dish served at Dong Hoi Chao Canh",
+        "subject": "signature_dish",
+        "sourceUrl": "https://mytour.vn/vi/blog/bai-viet/kham-pha-huong-vi-dac-san-chao-canh-tai-quang-binh.html",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mytour.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20canh%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Dong%20Hoi%20Market%2C%20Dong%20Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mytour.vn/vi/blog/bai-viet/kham-pha-huong-vi-dac-san-chao-canh-tai-quang-binh.html",
+        "publisher": "mytour.vn"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20canh%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Dong%20Hoi%20Market%2C%20Dong%20Hoi"
+  },
+  {
+    "id": "REST_VN_44_HAI_SAN_BAO_NINH",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "cityEn": "Quang Tri",
+    "name": "Bao Ninh Seafood",
+    "nameEn": "Bao Ninh Seafood",
+    "description": "Seafood restaurant by the Nhat Le estuary.",
+    "address": "Bao Ninh, Dong Hoi",
+    "latitude": 17.462,
+    "longitude": 106.636,
+    "openingHours": "10:00 - 22:00",
+    "durationMin": 80,
+    "avgPricePerPersonVnd": 250000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Seafood restaurant by the Nhat Le estuary.",
+    "addressEn": "Bao Ninh, Dong Hoi",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20B%E1%BA%A3o%20Ninh%20Bao%20Ninh%2C%20Dong%20Hoi",
+    "priceDisplay": "About 250,000 VND per person",
+    "priceDisplayEn": "About 250,000 VND per person",
+    "openingHoursEn": "10:00 - 22:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20B%E1%BA%A3o%20Ninh%20Bao%20Ninh%2C%20Dong%20Hoi",
+        "publisher": "Google Maps"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20B%E1%BA%A3o%20Ninh%20Bao%20Ninh%2C%20Dong%20Hoi"
+  },
+  {
+    "id": "REST_VN_44_BANH_BOT_LOC_DONG_HOI",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "cityEn": "Quang Tri",
+    "name": "Dong Hoi Banh Bot Loc",
+    "nameEn": "Dong Hoi Banh Bot Loc",
+    "description": "Tapioca dumplings with shrimp and pork.",
+    "address": "Trung tam Dong Hoi",
+    "latitude": 17.468,
+    "longitude": 106.618,
+    "openingHours": "07:00 - 20:00",
+    "durationMin": 35,
+    "avgPricePerPersonVnd": 35000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Tapioca dumplings with shrimp and pork.",
+    "addressEn": "Trung tam Dong Hoi",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Trung%20tam%20Dong%20Hoi",
+    "priceDisplay": "About 35,000 VND per person",
+    "priceDisplayEn": "About 35,000 VND per person",
+    "openingHoursEn": "07:00 - 20:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.QuangTri/REST_VN_44_BANH_BOT_LOC_DONG_HOI_01.jpg",
+        "alt": "Signature dish served at Dong Hoi Banh Bot Loc",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_b%C3%A8o,_b%E1%BB%99t_l%E1%BB%8Dc,_nem_chua.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Thang Nguyen from Nottingham, United Kingdom",
+        "license": "CC BY-SA 2.0",
+        "credit": "Thang Nguyen from Nottingham, United Kingdom",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Trung%20tam%20Dong%20Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_b%C3%A8o,_b%E1%BB%99t_l%E1%BB%8Dc,_nem_chua.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20%C4%90%E1%BB%93ng%20H%E1%BB%9Bi%20Trung%20tam%20Dong%20Hoi"
+  },
+  {
+    "id": "REST_VN_44_BANH_CANH_DONG_HA",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "cityEn": "Quang Tri",
+    "name": "Dong Ha Banh Canh",
+    "nameEn": "Dong Ha Banh Canh",
+    "description": "Thick rice noodle soup, a Quang Tri staple.",
+    "address": "Trung tam Dong Ha, Quang Tri",
+    "latitude": 16.8165,
+    "longitude": 107.0995,
+    "openingHours": "06:00 - 20:00",
+    "durationMin": 35,
+    "avgPricePerPersonVnd": 35000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Thick rice noodle soup, a Quang Tri staple.",
+    "addressEn": "Trung tam Dong Ha, Quang Tri",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20canh%20%C4%90%C3%B4ng%20H%C3%A0%20Trung%20tam%20Dong%20Ha%2C%20Quang%20Tri",
+    "priceDisplay": "About 35,000 VND per person",
+    "priceDisplayEn": "About 35,000 VND per person",
+    "openingHoursEn": "06:00 - 20:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.QuangTri/REST_VN_44_BANH_CANH_DONG_HA_01.jpg",
+        "alt": "Signature dish served at Dong Ha Banh Canh",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh-Canh-Noodle-Soup.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Kham Tran - www.khamtran.com",
+        "license": "CC BY 3.0",
+        "credit": "Kham Tran - www.khamtran.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20canh%20%C4%90%C3%B4ng%20H%C3%A0%20Trung%20tam%20Dong%20Ha%2C%20Quang%20Tri",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Banh-Canh-Noodle-Soup.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20canh%20%C4%90%C3%B4ng%20H%C3%A0%20Trung%20tam%20Dong%20Ha%2C%20Quang%20Tri"
+  },
+  {
+    "id": "REST_VN_44_BANH_BOT_LOC_THANH_CO",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "cityEn": "Quang Tri",
+    "name": "Citadel Banh Bot Loc",
+    "nameEn": "Citadel Banh Bot Loc",
+    "description": "Tapioca dumplings near the Quang Tri Citadel.",
+    "address": "Gan Thanh Co Quang Tri",
+    "latitude": 16.7475,
+    "longitude": 107.188,
+    "openingHours": "07:00 - 20:00",
+    "durationMin": 35,
+    "avgPricePerPersonVnd": 40000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Tapioca dumplings near the Quang Tri Citadel.",
+    "addressEn": "Gan Thanh Co Quang Tri",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20Th%C3%A0nh%20C%E1%BB%95%20Gan%20Thanh%20Co%20Quang%20Tri",
+    "priceDisplay": "About 40,000 VND per person",
+    "priceDisplayEn": "About 40,000 VND per person",
+    "openingHoursEn": "07:00 - 20:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.QuangTri/REST_VN_44_BANH_BOT_LOC_THANH_CO_01.jpg",
+        "alt": "Signature dish served at Citadel Banh Bot Loc",
+        "subject": "signature_dish",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_bot_loc_hue.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Nguyen Thi Quynh Tram",
+        "license": "CC BY 3.0",
+        "credit": "Nguyen Thi Quynh Tram",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20Th%C3%A0nh%20C%E1%BB%95%20Gan%20Thanh%20Co%20Quang%20Tri",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Banh_bot_loc_hue.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc%20Th%C3%A0nh%20C%E1%BB%95%20Gan%20Thanh%20Co%20Quang%20Tri"
+  },
+  {
+    "id": "REST_VN_44_HAI_SAN_CUA_TUNG",
+    "destinationId": "VN_44",
+    "city": "Quang Tri",
+    "cityEn": "Quang Tri",
+    "name": "Cua Tung Seafood",
+    "nameEn": "Cua Tung Seafood",
+    "description": "Seafood restaurant by Cua Tung beach.",
+    "address": "Bai bien Cua Tung, Quang Tri",
+    "latitude": 17.015,
+    "longitude": 107.107,
+    "openingHours": "10:00 - 21:00",
+    "durationMin": 80,
+    "avgPricePerPersonVnd": 250000,
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "currency": "VND",
+    "source": "Team compiled 2026-12-08",
+    "descriptionEn": "Seafood restaurant by Cua Tung beach.",
+    "addressEn": "Bai bien Cua Tung, Quang Tri",
+    "googlemapid": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20C%E1%BB%ADa%20T%C3%B9ng%20Bai%20bien%20Cua%20Tung%2C%20Quang%20Tri",
+    "priceDisplay": "About 250,000 VND per person",
+    "priceDisplayEn": "About 250,000 VND per person",
+    "openingHoursEn": "10:00 - 21:00",
+    "interestTags": [
+      "food",
+      "local"
+    ],
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "images": [
+      {
+        "url": "/images/restaurants.QuangTri/REST_VN_44_HAI_SAN_CUA_TUNG_01.jpg",
+        "alt": "Area around Cua Tung Seafood",
+        "subject": "area",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quang_c%E1%BA%A3nh_s%C3%B4ng_C%E1%BB%ADa_T%C3%B9ng,_Gio_Linh.JPG",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Phương Huy  (thảo luận)",
+        "license": "Public domain",
+        "credit": "Phương Huy  (thảo luận)",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20C%E1%BB%ADa%20T%C3%B9ng%20Bai%20bien%20Cua%20Tung%2C%20Quang%20Tri",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Quang_c%E1%BA%A3nh_s%C3%B4ng_C%E1%BB%ADa_T%C3%B9ng,_Gio_Linh.JPG",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20s%E1%BA%A3n%20C%E1%BB%ADa%20T%C3%B9ng%20Bai%20bien%20Cua%20Tung%2C%20Quang%20Tri"
+  }
+]

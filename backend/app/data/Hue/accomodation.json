@@ -186,7 +186,7 @@
     "coordinateNote": "Selected MyTriv marker. Hotelprio lists a marker about 84 m away for the same hotel.",
     "destinationId": "H",
     "name": "Rosaleen Boutique Hotel",
-    "address": "34–36 Chu Van An, Hue",
+    "address": "34-36 Chu Van An, Hue",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -319,7 +319,7 @@
     "city": "Hue",
     "name": "Magnolia Boutique Hotel",
     "propertyType": "hotel",
-    "address": "10 Trần Hữu Dực, Huế",
+    "address": "10 Tran Huu Duc, Hue",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -507,7 +507,7 @@
     "city": "Hue",
     "name": "Bailey Hotel Hue",
     "propertyType": "hotel",
-    "address": "5/28 Võ Thị Sáu, Phú Hội, Huế",
+    "address": "5/28 Vo Thi Sau, Phu Hoi, Hue",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -686,7 +686,7 @@
     "city": "Hue",
     "name": "Lumiere Boutique Vy Da",
     "propertyType": "hotel",
-    "address": "98 Phạm Văn Đồng, Vỹ Dạ, Huế",
+    "address": "98 Pham Van Dong, Vy Da, Hue",
     "openingHours": "Check-in from 15:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -865,7 +865,7 @@
     "city": "Hue",
     "name": "Century Riverside Hotel Hue",
     "propertyType": "hotel",
-    "address": "49 Lê Lợi, Phú Hội, Huế",
+    "address": "49 Le Loi, Phu Hoi, Hue",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -1043,7 +1043,7 @@
     "city": "Hue",
     "name": "Deluxe Villa Hue",
     "propertyType": "villa",
-    "address": "20 Lý Tự Trọng, Xuân Phú, Huế",
+    "address": "20 Ly Tu Trong, Xuan Phu, Hue",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -1248,7 +1248,7 @@
     "city": "Hue",
     "name": "Sankofa Village Hill Resort & Spa",
     "propertyType": "resort",
-    "address": "08 Ngọc Hồ, phường Kim Long, thành phố Huế",
+    "address": "08 Ngoc Ho, Kim Long Ward, Hue City",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -1459,7 +1459,7 @@
     "city": "Hue",
     "name": "La Vela Hue Hotel",
     "propertyType": "hotel",
-    "address": "17, đường số 22, Đông Nam Thủy An, phường Thanh Thủy, thành phố Huế",
+    "address": "17 Street No. 22, Dong Nam Thuy An, Thanh Thuy Ward, Hue City",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -1649,7 +1649,7 @@
     "city": "Hue",
     "name": "Indochine Palace",
     "propertyType": "hotel",
-    "address": "105A Hùng Vương, phường Thuận Hóa, thành phố Huế",
+    "address": "105A Hung Vuong, Thuan Hoa Ward, Hue City",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -1836,7 +1836,7 @@
     "city": "Hue",
     "name": "Melia Vinpearl Hue",
     "propertyType": "hotel",
-    "address": "50A Hùng Vương, Phú Nhuận, Huế",
+    "address": "50A Hung Vuong, Phu Nhuan, Hue",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",
@@ -2009,7 +2009,7 @@
     "city": "Hue",
     "name": "Azerai La Residence Hue",
     "propertyType": "hotel",
-    "address": "05 Lê Lợi, Vĩnh Ninh, Huế",
+    "address": "05 Le Loi, Vinh Ninh, Hue",
     "openingHours": "Check-in from 14:00; check-out by 12:00",
     "openingHoursEvidence": {
       "type": "checkInCheckOut",

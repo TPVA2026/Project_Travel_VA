@@ -81,8 +81,9 @@ def test_every_ranked_plan_is_feasible_on_its_own(evidence_dataset):
 def test_real_dataset_blocks_feasible(real_dataset, monkeypatch):
     """Without the test evidence nothing is FEASIBLE, and the reason is only cost data.
 
-    Schedule and travel already pass on the real data; what M2 must supply is
-    verified dining prices and trusted transport/accommodation quotes.
+    Schedule and travel already pass on the real data. Estimated meal prices and
+    transport (the trip starts in Hue) now count; these plans choose no hotel
+    for a 3-day trip, so the accommodation cost is still missing.
     """
     monkeypatch.setattr(planning_service, "_load_planning_dataset", lambda request: real_dataset)
     result = planning_service.rank_candidate_plans(deepcopy(FIXTURE["request"]), deepcopy(FIXTURE["plans"]))
@@ -93,7 +94,5 @@ def test_real_dataset_blocks_feasible(real_dataset, monkeypatch):
         assert evaluation["status"] == "UNVERIFIED"
         assert {check["code"] for check in evaluation["reasons"]} == {"BUDGET"}
         missing = evaluation["components"]["cost"]["missing_costs"]
-        assert "transport" in missing and "accommodation" in missing
-        dining_ids = {a["activityId"] for day in plan["days"] for a in day["activities"]
-                      if a["type"] == "dining"}
-        assert dining_ids <= set(missing)
+        assert missing == ["accommodation"]
+        assert evaluation["components"]["cost"]["estimated"] is True

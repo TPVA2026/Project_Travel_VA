@@ -56,12 +56,19 @@ def result_from_checks(checks):
     else:
         status = "FEASIBLE"
     estimated = any(check.get("estimated") for check in checks)
+    notes = []
+    if any(check.get("estimated") and check["code"] != "BUDGET" for check in checks):
+        notes.append({"code": "ESTIMATED_TRAVEL", "message": ESTIMATED_TRAVEL_NOTE})
+    if any(check.get("estimated") and check["code"] == "BUDGET" for check in checks):
+        # Cost total uses estimated dataset prices (see cost_estimates).
+        from app.algorithms.cost_estimates import ESTIMATED_COST_NOTE
+        notes.append({"code": "ESTIMATED_COSTS", "message": ESTIMATED_COST_NOTE})
     return {
         "status": status,
         "checks": checks,
         "reasons": [check for check in checks if check["status"] != "FEASIBLE"],
         "estimated": estimated,
-        "notes": [{"code": "ESTIMATED_TRAVEL", "message": ESTIMATED_TRAVEL_NOTE}] if estimated else [],
+        "notes": notes,
     }
 
 

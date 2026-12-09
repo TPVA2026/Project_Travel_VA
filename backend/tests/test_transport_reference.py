@@ -46,10 +46,12 @@ def test_reference_transport_is_not_a_verified_budget_total(m4_case):
     request["preferences"] = {"destination": "H", "transportation": ["flight"]}
     plan["destinationId"] = "H"
     result = evaluate_candidate_costs(request, plan, load_dataset("H"))
-    assert result["breakdown"]["transport"] is None
+    # The reference fare counts as an estimate (both ways), never as a verified total.
+    fare = next(i for i in result["estimatedItems"] if i["category"] == "transport")
+    assert fare["referenceId"] == "TRANSPORT_H_03"
+    assert result["breakdown"]["transport"] == 949781 * request["travelers"]["count"] * 2
     assert result["total_cost"] is None
-    item = next(i for i in result["projection"]["items"] if i["category"] == "transport")
-    assert item["amountVnd"] == 949781 * request["travelers"]["count"]
+    assert fare["perPersonOneWayVnd"] == 949781
 
 
 @pytest.mark.parametrize("field,value", [("price", -1), ("price", "400000"),

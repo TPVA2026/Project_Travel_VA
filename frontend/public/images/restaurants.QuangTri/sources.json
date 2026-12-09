@@ -1,0 +1,110 @@
+{
+  "note": "Photos from Wikimedia Commons (licence shown per file) and lead images of the travel articles named per file (sourceType web, rights stay with the publisher). Credit the source when reusing a photo.",
+  "images": [
+    {
+      "placeId": "REST_VN_44_HEO_DEN_PHONG_NHA",
+      "placeName": "Quán heo đen nướng Phong Nha",
+      "files": [
+        {
+          "file": "REST_VN_44_HEO_DEN_PHONG_NHA_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93_n%C6%B0%E1%BB%9Bng_%E1%BB%9F_ch%E1%BB%A3_BL_ng18th3n2023_(x%C3%A2u_th%E1%BB%8Bt_heo_n%C6%B0%E1%BB%9Bng_than)_(1).jpg",
+          "commonsFile": "File:Đồ nướng ở chợ BL ng18th3n2023 (xâu thịt heo nướng than) (1).jpg",
+          "authorName": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:thịt heo nướng"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_44_BANH_BOT_LOC_DONG_HOI",
+      "placeName": "Bánh bột lọc Đồng Hới",
+      "files": [
+        {
+          "file": "REST_VN_44_BANH_BOT_LOC_DONG_HOI_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_b%C3%A8o,_b%E1%BB%99t_l%E1%BB%8Dc,_nem_chua.jpg",
+          "commonsFile": "File:Bánh bèo, bột lọc, nem chua.jpg",
+          "authorName": "Thang Nguyen from Nottingham, United Kingdom",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:bánh bột lọc"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_44_BANH_CANH_DONG_HA",
+      "placeName": "Bánh canh Đông Hà",
+      "files": [
+        {
+          "file": "REST_VN_44_BANH_CANH_DONG_HA_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh-Canh-Noodle-Soup.jpg",
+          "commonsFile": "File:Banh-Canh-Noodle-Soup.jpg",
+          "authorName": "Kham Tran - www.khamtran.com",
+          "license": "CC BY 3.0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:bánh canh"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_44_BANH_BOT_LOC_THANH_CO",
+      "placeName": "Bánh bột lọc Thành Cổ",
+      "files": [
+        {
+          "file": "REST_VN_44_BANH_BOT_LOC_THANH_CO_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_bot_loc_hue.jpg",
+          "commonsFile": "File:Banh bot loc hue.jpg",
+          "authorName": "Nguyen Thi Quynh Tram",
+          "license": "CC BY 3.0",
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "commons_search:bánh bột lọc Huế"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_44_HAI_SAN_CUA_TUNG",
+      "placeName": "Hải sản Cửa Tùng",
+      "files": [
+        {
+          "file": "REST_VN_44_HAI_SAN_CUA_TUNG_01.jpg",
+          "sourceType": "wikimedia_commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quang_c%E1%BA%A3nh_s%C3%B4ng_C%E1%BB%ADa_T%C3%B9ng,_Gio_Linh.JPG",
+          "commonsFile": "File:Quang cảnh sông Cửa Tùng, Gio Linh.JPG",
+          "authorName": "Phương Huy  (thảo luận)",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "subject": "area",
+          "foundBy": "commons_search:Cửa Tùng"
+        }
+      ]
+    },
+    {
+      "placeId": "REST_VN_44_CHAO_CANH_DONG_HOI",
+      "placeName": "Dong Hoi Chao Canh",
+      "files": [
+        {
+          "file": "REST_VN_44_CHAO_CANH_DONG_HOI_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mytour.vn/vi/blog/bai-viet/kham-pha-huong-vi-dac-san-chao-canh-tai-quang-binh.html",
+          "publisher": "mytour.vn",
+          "articleTitle": "Khám phá ẩm thực đặc sản cháo canh ở Quảng Bình",
+          "imageUrl": "https://gcs.tripi.vn/public-tripi/tripi-feed/img/473572XMJ/ghe-cac-quan-chao-canh-o-quang-binh-thuong-thuc-dac-san-nuc-tieng-quen-ma-la1693923192.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "signature_dish",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}

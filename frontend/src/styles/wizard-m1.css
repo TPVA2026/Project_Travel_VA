@@ -584,6 +584,14 @@
   line-height: 17.4px;
 }
 
+.wizard-stage.wizard-stage--review {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.wizard-stage.wizard-stage--review .request-question {
+  max-width: 520px;
+}
+
 @media (max-width: 640px) {
   .budget-tier-pills {
     grid-template-columns: minmax(0, 1fr);

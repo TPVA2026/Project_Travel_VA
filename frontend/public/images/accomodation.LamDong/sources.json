@@ -1,0 +1,145 @@
+{
+  "note": "Photos from Wikimedia Commons (licence shown per file) and lead images of the travel articles named per file (sourceType web, rights stay with the publisher). Credit the source when reusing a photo.",
+  "images": [
+    {
+      "placeId": "HOTEL_VN_68_ANA_MANDARA_VILLAS_DALAT_RESORT_SPA",
+      "placeName": "Ana Mandara Villas Dalat Resort & Spa",
+      "files": [
+        {
+          "file": "HOTEL_VN_68_ANA_MANDARA_VILLAS_DALAT_RESORT_SPA_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.anamandara-resort.com/",
+          "publisher": "anamandara-resort.com",
+          "articleTitle": "Ana Mandara Villas Dalat Resort & Spa - Discover the Heritage",
+          "imageUrl": "https://www.anamandara-resort.com/wp-content/uploads/sites/233/2025/10/DJI_20250909072522_0541_D_HDR-2-e1779697246125.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_68_DALAT_PALACE_HERITAGE_HOTEL",
+      "placeName": "Dalat Palace Heritage Hotel",
+      "files": [
+        {
+          "file": "HOTEL_VN_68_DALAT_PALACE_HERITAGE_HOTEL_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://ph.trip.com/hotels/dalat-hotel-detail-993587/dalat-palace-heritage-hotel",
+          "publisher": "trip.com",
+          "articleTitle": "Dalat Palace Heritage Hotel in Dalat - Prices, Deals & Guest Reviews | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/02271120009urrpyrF0A3_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_68_DU_PARC_HOTEL_DALAT",
+      "placeName": "Du Parc Hotel Dalat",
+      "files": [
+        {
+          "file": "HOTEL_VN_68_DU_PARC_HOTEL_DALAT_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://ph.trip.com/hotels/dalat-hotel-detail-993584/du-parc-hotel-dalat",
+          "publisher": "trip.com",
+          "articleTitle": "Du Parc Hotel Dalat in Dalat - Prices, Deals & Guest Reviews | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0225j120008fbcfwcFA48_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_68_IRIS_DALAT_HOTEL",
+      "placeName": "Iris Dalat Hotel",
+      "files": [
+        {
+          "file": "HOTEL_VN_68_IRIS_DALAT_HOTEL_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://us.trip.com/hotels/dalat-hotel-detail-6133811/iris-dalat-hotel/",
+          "publisher": "trip.com",
+          "articleTitle": "Iris Dalat Hotel in Dalat - Rates, Reviews, and Deals | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0226z12000ny2o99461C2_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_68_KEN_S_HOUSE_BACKPACKERS",
+      "placeName": "Ken's House Backpackers",
+      "files": [
+        {
+          "file": "HOTEL_VN_68_KEN_S_HOUSE_BACKPACKERS_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://us.trip.com/hotels/dalat-hotel-detail-3506209/ken-s-house-backpackers-downtown/",
+          "publisher": "trip.com",
+          "articleTitle": "Ken's Backpackers Hotel in Dalat - Rates, Reviews, and Deals | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/0580s12000sq3tpzq87D0_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_68_SAPHIR_DALAT_HOTEL",
+      "placeName": "Saphir Dalat Hotel",
+      "files": [
+        {
+          "file": "HOTEL_VN_68_SAPHIR_DALAT_HOTEL_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/mot-saphir-dalat-hotel-noi-bat-kien-truc-phap-co-xua-6103",
+          "publisher": "mia.vn",
+          "articleTitle": "Một Saphir Dalat Hotel nổi bật kiến trúc Pháp cổ xưa",
+          "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/mot-saphir-dalat-hotel-noi-bat-kien-truc-phap-co-xua-1653778793.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "placeId": "HOTEL_VN_68_SWISS_BELRESORT_TUYEN_LAM",
+      "placeName": "Swiss-Belresort Tuyen Lam",
+      "files": [
+        {
+          "file": "HOTEL_VN_68_SWISS_BELRESORT_TUYEN_LAM_01.jpg",
+          "sourceType": "web",
+          "sourceUrl": "https://www.trip.com/hotels/dalat-hotel-detail-4122962/swiss-belresort-tuyen-lam/",
+          "publisher": "trip.com",
+          "articleTitle": "Swiss-Belresort Tuyen Lam in Dalat - Rates, Reviews, and Deals | Trip.com",
+          "imageUrl": "https://ak-d.tripcdn.com/images/1mc2p12000owugao930C8_R_960_660_R5_D.jpg",
+          "authorName": null,
+          "license": null,
+          "licenseUrl": null,
+          "subject": "place",
+          "foundBy": "article og:image",
+          "accessedOn": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}

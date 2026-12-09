@@ -101,7 +101,7 @@
     "address": "9/17, alley 104 Kim Long, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20b%C3%A1nh%20O%20L%C3%A9%209%2F17%20ki%E1%BB%87t%20104%20Kim%20Long%20Hu%E1%BA%BF",
     "openingHours": "11:00 - 20:00",
-    "priceScope": "perServing",
+    "priceScope": "perPerson",
     "priceScopeNotes": "Traveloka gives a reference price of about VND 35,000 per rice cake set.",
     "distanceFromCenter": {
       "distanceKm": 3.5,
@@ -1901,7 +1901,7 @@
     "address": "20 Bach Dang, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bún+bò+mệ+Kéo+Hue",
     "openingHours": "06:00 - 10:00",
-    "priceScope": "perServing",
+    "priceScope": "perPerson",
     "distanceFromCenter": {
       "distanceKm": 1.5,
       "durationMin": 5,
@@ -2514,7 +2514,7 @@
     "longitude": 107.596967,
     "coordinateSource": "https://wanderlog.com/place/details/2317194/c%C6%A1m-ni%C3%AAu-ch%E1%BA%A1n",
     "coordinateCheckedOn": "2026-12-07",
-    "coordinateNote": "Branch at 1 Nguyễn Thái Học.",
+    "coordinateNote": "Branch at 1 Nguyen Thai Hoc.",
     "destinationId": "H",
     "city": "Hue",
     "name": "Chan Clay Pot Rice",
@@ -3911,7 +3911,7 @@
         "notes": "The page lists the name, address and price range. It does not give hours or the pricing unit."
       }
     ],
-    "priceScopeNotes": "Thanh Pho Hue NET lists VND 35,000–100,000 without a per-person, per-dish or group unit. A per-person price cannot be inferred.",
+    "priceScopeNotes": "Thanh Pho Hue NET lists VND 35,000-100,000 without a per-person, per-dish or group unit. A per-person price cannot be inferred.",
     "dataReviewNotes": [
       "The previous 11:00–20:00 hours are retained. The selected Thanh Pho Hue NET article does not publish hours.",
       "The range published on 29 September 2024 is for reference. The current price is unconfirmed."

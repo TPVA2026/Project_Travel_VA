@@ -113,7 +113,8 @@ def test_real_m4_missing_supplements_is_unverified_without_mutation(case):
     assert result["status"] == "UNVERIFIED"
     assert result["components"]["schedule"]["status"] == "FEASIBLE"
     assert result["components"]["travel"]["status"] == "FEASIBLE"
-    assert result["components"]["cost"]["missing_costs"] == ["transport", "accommodation"]
+    # Transport is 0 (the trip starts in the destination); the hotel has no price.
+    assert result["components"]["cost"]["missing_costs"] == ["accommodation"]
     assert (body, dataset) == before
     loader.assert_called_once()
     assert loader.call_args.kwargs["request"]["preferences"]["destination"] == body["request"]["preferences"]["destination"]

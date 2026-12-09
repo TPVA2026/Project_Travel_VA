@@ -361,7 +361,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
       "Trip pace": "Balanced",
       "Extra description": "We love seafood.\nOne of us is an older adult.",
     });
-    assert.equal(doc.querySelectorAll(".wizard-summary-panel .request-thread-item").length, 4, "All four answered items stay editable in the summary panel on review");
+    assert.equal(doc.querySelector(".wizard-summary-panel"), null, "Summary panel is hidden on review step");
     assert.equal(doc.querySelector(".request-draft-note, #request-review-draft-note"), null, "Draft-only note is removed");
     assert.equal(form.querySelector("details"), null, "Advanced options drawer is removed");
     for (const name of ["characteristics", "maxDistanceKm", "maxTravelTimeMinutes", "appliesTo", "transportation", "diningPreferred"]) assert.equal(field(name), null, name);

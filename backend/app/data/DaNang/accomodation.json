@@ -209,9 +209,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 413347,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -229,7 +229,10 @@
       "priceVnd": 413347,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 413347
+    "travelokaListingPriceVnd": 413347,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_2F86A98A8AB068",
@@ -242,9 +245,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 327014,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -262,7 +265,10 @@
       "priceVnd": 327014,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 327014
+    "travelokaListingPriceVnd": 327014,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_71C8E26C4494FE",
@@ -275,9 +281,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 316084,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -295,7 +301,10 @@
       "priceVnd": 316084,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 316084
+    "travelokaListingPriceVnd": 316084,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_12E3FCF35AE8BA",
@@ -308,9 +317,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 1146792,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -328,7 +337,10 @@
       "priceVnd": 1146792,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 1146792
+    "travelokaListingPriceVnd": 1146792,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_4BF1686336BCFD",
@@ -341,9 +353,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 320666,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -361,7 +373,10 @@
       "priceVnd": 320666,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 320666
+    "travelokaListingPriceVnd": 320666,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_090409981DBF01",
@@ -374,9 +389,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 430347,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -394,7 +409,10 @@
       "priceVnd": 430347,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 430347
+    "travelokaListingPriceVnd": 430347,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_66B91C40B25EC0",
@@ -407,9 +425,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 327922,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -427,7 +445,10 @@
       "priceVnd": 327922,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 327922
+    "travelokaListingPriceVnd": 327922,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_2B61F55E5CE0D4",
@@ -440,9 +461,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 309377,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -460,7 +481,10 @@
       "priceVnd": 309377,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 309377
+    "travelokaListingPriceVnd": 309377,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_3640A62EFAFFD3",
@@ -473,9 +497,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 657859,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -493,7 +517,10 @@
       "priceVnd": 657859,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 657859
+    "travelokaListingPriceVnd": 657859,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_23079D0C9863B5",
@@ -506,9 +533,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 691131,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -526,7 +553,10 @@
       "priceVnd": 691131,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 691131
+    "travelokaListingPriceVnd": 691131,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_9BFE77D1534CF5",
@@ -539,9 +569,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 385919,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -559,7 +589,10 @@
       "priceVnd": 385919,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 385919
+    "travelokaListingPriceVnd": 385919,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_9B05803F74FB9E",
@@ -572,9 +605,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 716691,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -592,7 +625,10 @@
       "priceVnd": 716691,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 716691
+    "travelokaListingPriceVnd": 716691,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_1BB6DFE57E0C60",
@@ -605,9 +641,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 207033,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -625,7 +661,10 @@
       "priceVnd": 207033,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 207033
+    "travelokaListingPriceVnd": 207033,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_6836764C0B1727",
@@ -638,9 +677,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 686156,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -658,7 +697,10 @@
       "priceVnd": 686156,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 686156
+    "travelokaListingPriceVnd": 686156,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_E83E73D4166CFD",
@@ -671,9 +713,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 717927,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -691,7 +733,10 @@
       "priceVnd": 717927,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 717927
+    "travelokaListingPriceVnd": 717927,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_766E95AA33E992",
@@ -704,9 +749,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 784315,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -724,7 +769,10 @@
       "priceVnd": 784315,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 784315
+    "travelokaListingPriceVnd": 784315,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_014039BFC408F1",
@@ -737,9 +785,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 590133,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -757,7 +805,10 @@
       "priceVnd": 590133,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 590133
+    "travelokaListingPriceVnd": 590133,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_C2F940683B4C51",
@@ -770,9 +821,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 1376174,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -790,7 +841,10 @@
       "priceVnd": 1376174,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 1376174
+    "travelokaListingPriceVnd": 1376174,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_534C5957DDB9E5",
@@ -803,9 +857,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 1177598,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -823,7 +877,10 @@
       "priceVnd": 1177598,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 1177598
+    "travelokaListingPriceVnd": 1177598,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_DANANG_TRAVELOKA_76B40738ACC660",
@@ -836,9 +893,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 1637783,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/region/da-nang-10010083",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -856,6 +913,9 @@
       "priceVnd": 1637783,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 1637783
+    "travelokaListingPriceVnd": 1637783,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

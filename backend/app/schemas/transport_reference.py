@@ -1,4 +1,4 @@
-"""Fixed MVP reference fares; these records are not verified booking quotes."""
+"""Fixed MVP fares per person, one way: KNOWN dataset fares or ESTIMATED reference fares."""
 
 from typing import Annotated, Literal
 
@@ -24,7 +24,11 @@ class TransportReference(BaseModel):
     tripType: Literal["oneWay"]
     passengerType: Literal["adult"]
     serviceFeesIncluded: Literal[True]
-    priceStatus: Literal["ESTIMATED"]
+    priceStatus: Literal["ESTIMATED", "KNOWN"]
     sourceUrl: StrictStr | None
     sourceStatus: Literal["PENDING", "PROVIDED"]
     excludedCosts: list[Literal["terminalTransfers"]]
+    # Labelled estimates without a source URL say how the fare was estimated.
+    priceSourceType: Literal["assistant_estimate"] | None = None
+    priceBasis: Text | None = None
+    priceCheckedOn: Text | None = None

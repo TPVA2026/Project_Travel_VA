@@ -175,9 +175,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 443842,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -195,7 +195,10 @@
       "priceVnd": 443842,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 443842
+    "travelokaListingPriceVnd": 443842,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_DA7420A4634E7C",
@@ -208,9 +211,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 767007,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -228,7 +231,10 @@
       "priceVnd": 767007,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 767007
+    "travelokaListingPriceVnd": 767007,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_01123B0D6C917B",
@@ -241,9 +247,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 484476,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -261,7 +267,10 @@
       "priceVnd": 484476,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 484476
+    "travelokaListingPriceVnd": 484476,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_5CBBE9012CF9F4",
@@ -274,9 +283,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 469104,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -294,7 +303,10 @@
       "priceVnd": 469104,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 469104
+    "travelokaListingPriceVnd": 469104,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_FDBCFC5B84C76D",
@@ -307,9 +319,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 804875,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -327,7 +339,10 @@
       "priceVnd": 804875,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 804875
+    "travelokaListingPriceVnd": 804875,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_5304EA72AB4914",
@@ -340,9 +355,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "NO_DATA",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 500000,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -354,7 +369,10 @@
       "sourceLine": 360,
       "accessedOn": "2026-12-03",
       "snapshotType": "INDEXED_PUBLIC_LISTING"
-    }
+    },
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_E888E05E357526",
@@ -367,9 +385,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 796602,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -384,7 +402,10 @@
       "priceVnd": 796602,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 796602
+    "travelokaListingPriceVnd": 796602,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_9B512A40149980",
@@ -397,9 +418,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 821763,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -417,7 +438,10 @@
       "priceVnd": 821763,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 821763
+    "travelokaListingPriceVnd": 821763,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_48CDE63DA57FE6",
@@ -430,9 +454,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 706540,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -450,7 +474,10 @@
       "priceVnd": 706540,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 706540
+    "travelokaListingPriceVnd": 706540,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_CEB15ED7E5F3F5",
@@ -463,9 +490,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 326621,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -483,7 +510,10 @@
       "priceVnd": 326621,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 326621
+    "travelokaListingPriceVnd": 326621,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_FB4BE9C606C137",
@@ -496,9 +526,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 619120,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -516,7 +546,10 @@
       "priceVnd": 619120,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 619120
+    "travelokaListingPriceVnd": 619120,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_35EDE854FB9AA6",
@@ -529,9 +562,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 356569,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -549,7 +582,10 @@
       "priceVnd": 356569,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 356569
+    "travelokaListingPriceVnd": 356569,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_18E6A43D57D39D",
@@ -562,9 +598,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 544370,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -579,7 +615,10 @@
       "priceVnd": 544370,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 544370
+    "travelokaListingPriceVnd": 544370,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_431B7DD5E8E56F",
@@ -592,9 +631,9 @@
     "propertyType": "resort",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 725827,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -612,7 +651,10 @@
       "priceVnd": 725827,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 725827
+    "travelokaListingPriceVnd": 725827,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_0789B551FE1796",
@@ -625,9 +667,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 549856,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -645,7 +687,10 @@
       "priceVnd": 549856,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 549856
+    "travelokaListingPriceVnd": 549856,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_FE09FAF119DDC0",
@@ -658,9 +703,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 588059,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -675,7 +720,10 @@
       "priceVnd": 588059,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 588059
+    "travelokaListingPriceVnd": 588059,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_8793C298549DCC",
@@ -688,9 +736,9 @@
     "propertyType": "homestay",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 780264,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -708,7 +756,10 @@
       "priceVnd": 780264,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 780264
+    "travelokaListingPriceVnd": 780264,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_51951BF21FAFDC",
@@ -721,9 +772,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 669755,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -741,7 +792,10 @@
       "priceVnd": 669755,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 669755
+    "travelokaListingPriceVnd": 669755,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_FA8C34D4667CCB",
@@ -754,9 +808,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 2217881,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -774,7 +828,10 @@
       "priceVnd": 2217881,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 2217881
+    "travelokaListingPriceVnd": 2217881,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_568556DFE3077A",
@@ -787,9 +844,9 @@
     "propertyType": "resort",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "REFERENCE_ONLY",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 544370,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -807,7 +864,10 @@
       "priceVnd": 544370,
       "priceBasis": "ADVERTISED_LISTING_AVERAGE"
     },
-    "travelokaListingPriceVnd": 544370
+    "travelokaListingPriceVnd": 544370,
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Traveloka advertised average listing price used as the nightly rate; stay dates, room type and taxes were not checked.",
+    "priceCheckedOn": "2026-12-08"
   },
   {
     "id": "TPVA83_NINHBINH_TRAVELOKA_4C56CEE5B9B9C6",
@@ -820,9 +880,9 @@
     "propertyType": "hotel",
     "currency": "VND",
     "roomType": null,
-    "capacityAdults": null,
-    "pricePerRoomNightVnd": null,
-    "priceStatus": "NO_DATA",
+    "capacityAdults": 2,
+    "pricePerRoomNightVnd": 400000,
+    "priceStatus": "ESTIMATED",
     "source": "Traveloka",
     "sourceUrl": "https://www.traveloka.com/vi-vn/hotel/vietnam/city/ninh-binh-30010653",
     "priceNotes": "Traveloka's displayed average listing price in VND. Stay dates, occupancy, room rate and taxes or fees were not verified.",
@@ -834,6 +894,9 @@
       "sourceLine": 763,
       "accessedOn": "2026-12-03",
       "snapshotType": "INDEXED_PUBLIC_LISTING"
-    }
+    },
+    "priceSourceType": "assistant_estimate",
+    "priceBasis": "Assistant estimate, not a quote: Typical nightly rate for a standard double room (2 adults) at a property of this type and area.",
+    "priceCheckedOn": "2026-12-08"
   }
 ]

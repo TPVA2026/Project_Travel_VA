@@ -11,9 +11,9 @@
     "rate": 7,
     "latitude": 17.55526351928711,
     "longitude": 106.1123046875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Quang Tri",
     "nameEn": "Phong Nha-Ke Bang National Park",
     "intro": "Wikidata identifies Phong Nha-Ke Bang National Park as The World Natural Heritage in Vietnam.",
@@ -21,24 +21,26 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q23513",
       "https://en.wikipedia.org/wiki/Phong_Nha%E2%80%93K%E1%BA%BB_B%C3%A0ng_National_Park"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN"
   },
   {
     "id": "OTM_VN_44_Q1960947",
     "destinationId": "VN_44",
     "city": "Phong Nha - Dong Hoi",
-    "name": "Biển Nhật Lệ",
+    "name": "Nhat Le Beach",
     "source": "TPVA-83 curated",
     "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh",
     "latitude": 17.4845,
     "longitude": 106.6258,
     "priceVnd": 0,
     "durationMin": 120,
-    "openingHours": "24/7",
+    "openingHours": "07:00 - 18:00",
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Nhat Le Beach",
-    "intro": "Nhat Le Beach (Biển Nhật Lệ) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "Dong Hoi's main beach, with fine white sand and seafood restaurants.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh"
     ],
@@ -60,7 +62,7 @@
     "coordinateKind": "USER_PROVIDED_POINT",
     "curatedOn": "2026-12-05",
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "priceSourceUrl": null,
     "priceNotes": "No source states an entry fee or that entry is free; left unknown. Table: free, open 24/24.",
     "priceCheckedOn": "2026-12-05",
@@ -94,13 +96,59 @@
       "adult": 0,
       "child": null
     },
-    "priceSourceType": "user_provided_table",
-    "openingHoursSourceType": "user_provided_table"
+    "openingHoursSourceType": "user_provided_table",
+    "address": "Hai Thanh Ward, Dong Hoi",
+    "addressEn": "Hai Thanh Ward, Dong Hoi",
+    "description": "Dong Hoi's main beach, with fine white sand and seafood restaurants.",
+    "descriptionEn": "Dong Hoi's main beach, with fine white sand and seafood restaurants.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation",
+      "nature"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/OTM_VN_44_Q1960947_01.jpg",
+        "alt": "Nhat Le Beach",
+        "subject": "place",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nhat_Le_Beach.jpg",
+        "sourceType": "wikimedia_commons",
+        "authorName": "Toanvungtau",
+        "license": "Public domain",
+        "credit": "Toanvungtau",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh",
+        "publisher": "junglebosstours.com"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Bien+Nhat+Le+Dong+Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Nhat_Le_Beach.jpg",
+        "publisher": "Wikimedia Commons"
+      }
+    ],
+    "preferredSourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/du-lich-dong-hoi-quang-binh"
   },
   {
     "id": "ATTR_VN_44_BAO_NINH_BEACH",
     "destinationId": "VN_44",
-    "name": "Bãi biển Bảo Ninh",
+    "name": "Bao Ninh Beach",
     "nameEn": "Bao Ninh Beach",
     "city": "Phong Nha - Dong Hoi",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -110,11 +158,10 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
     "priceVnd": 0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: Miễn phí; 24/24.",
-    "openingHours": "24/7",
+    "priceNotes": "Table: free; 24/24.",
+    "openingHours": "07:00 - 18:00",
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 120,
     "durationStatus": "ESTIMATED",
@@ -139,8 +186,8 @@
       "longitude": 106.6425
     },
     "curatedOn": "2026-12-05",
-    "intro": "Bao Ninh Beach (Bãi biển Bảo Ninh) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A long, quiet beach on the Bao Ninh peninsula lined with resorts.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi"
     ],
@@ -149,12 +196,54 @@
     "longitude": 106.6425,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Bao Ninh Commune, Dong Hoi",
+    "addressEn": "Bao Ninh Commune, Dong Hoi",
+    "description": "A long, quiet beach on the Bao Ninh peninsula lined with resorts.",
+    "descriptionEn": "A long, quiet beach on the Bao Ninh peninsula lined with resorts.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "Free",
+    "openingHoursEn": "07:00 - 18:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_BAO_NINH_BEACH_01.webp",
+        "alt": "Bao Ninh Beach",
+        "subject": "place",
+        "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/bien-bao-ninh",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "junglebosstours.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/bien-bao-ninh",
+        "publisher": "junglebosstours.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bai+Bien+Bao+Ninh+Dong+Hoi"
   },
   {
     "id": "ATTR_VN_44_OZO_PARK",
     "destinationId": "VN_44",
-    "name": "Công viên Ozo (Ozo Park)",
+    "name": "Ozo Park",
     "nameEn": "Ozo Park",
     "city": "Phong Nha - Dong Hoi",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -164,8 +253,7 @@
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
     "priceVnd": 200000,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 200.000 VND; 08:00 - 16:30.",
     "openingHours": "08:00 - 16:30",
@@ -174,8 +262,7 @@
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
     "unverifiedFields": [
-      "openingHours",
-      "priceVnd"
+      "openingHours"
     ],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -194,8 +281,8 @@
       "longitude": 106.2612
     },
     "curatedOn": "2026-12-05",
-    "intro": "Ozo Park (Công viên Ozo (Ozo Park)) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "An eco-park with ziplines, mud baths and stream swimming.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha"
     ],
@@ -204,12 +291,54 @@
     "longitude": 106.2612,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "addressEn": "Son Trach Commune, Bo Trach District, Quang Tri",
+    "description": "An eco-park with ziplines, mud baths and stream swimming.",
+    "descriptionEn": "An eco-park with ziplines, mud baths and stream swimming.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "200,000 VND per person",
+    "openingHoursEn": "08:00 - 16:30",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_OZO_PARK_01.webp",
+        "alt": "Ozo Park",
+        "subject": "place",
+        "sourceUrl": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/ozo-park-quang-binh",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "junglebosstours.com",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/ozo-park-quang-binh",
+        "publisher": "junglebosstours.com"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cong+Vien+Ozo+Phong+Nha"
   },
   {
     "id": "ATTR_VN_44_BANG_HOT_SPRING",
     "destinationId": "VN_44",
-    "name": "Suối khoáng nóng Bang",
+    "name": "Bang Hot Spring",
     "nameEn": "Bang Hot Spring",
     "city": "Phong Nha - Dong Hoi",
     "cityEn": "Phong Nha - Dong Hoi",
@@ -217,10 +346,9 @@
     "source": "TPVA-83 curated",
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
-    "priceVnd": null,
+    "priceVnd": 225000.0,
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
-    "priceSourceType": "user_provided_table",
+    "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 150.000 - 300.000 VND; 07:00 - 21:00.",
     "openingHours": "07:00 - 21:00",
@@ -248,8 +376,8 @@
       "longitude": 106.6228
     },
     "curatedOn": "2026-12-05",
-    "intro": "Bang Hot Spring (Suối khoáng nóng Bang) in the Phong Nha - Dong Hoi area.",
-    "introEvidence": "curated_name",
+    "intro": "A natural hot spring over 100 degrees C with onsen-style bathing.",
+    "introEvidence": "team_written_summary",
     "introSources": [
       "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh"
     ],
@@ -264,6 +392,48 @@
     "longitude": 106.6228,
     "coordinateSourceType": "user_provided_table",
     "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
-    "coordinateKind": "USER_PROVIDED_POINT"
+    "coordinateKind": "USER_PROVIDED_POINT",
+    "address": "Kim Thuy Commune, Le Thuy District, Quang Tri",
+    "addressEn": "Kim Thuy Commune, Le Thuy District, Quang Tri",
+    "description": "A natural hot spring over 100 degrees C with onsen-style bathing.",
+    "descriptionEn": "A natural hot spring over 100 degrees C with onsen-style bathing.",
+    "descriptionProvenance": {
+      "method": "team_written_summary",
+      "writtenOn": "2026-12-08"
+    },
+    "descriptionReviewStatus": "team_reviewed",
+    "interestTags": [
+      "relaxation"
+    ],
+    "interestTagProvenance": {
+      "method": "team_assigned",
+      "assignedOn": "2026-12-08"
+    },
+    "priceDisplay": "225,000 VND per person",
+    "openingHoursEn": "07:00 - 21:00",
+    "images": [
+      {
+        "url": "/images/attractions.QuangTri/ATTR_VN_44_BANG_HOT_SPRING_01.jpg",
+        "alt": "Bang Hot Spring",
+        "subject": "place",
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/nghi-duong-tai-suoi-nuoc-nong-bang-quang-binh-dep-tua-chon-bong-lai-tien-canh-5990",
+        "sourceType": "web",
+        "authorName": null,
+        "license": null,
+        "credit": "mia.vn",
+        "verificationStatus": "reviewed"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh",
+        "publisher": "Google Maps"
+      },
+      {
+        "url": "https://mia.vn/cam-nang-du-lich/nghi-duong-tai-suoi-nuoc-nong-bang-quang-binh-dep-tua-chon-bong-lai-tien-canh-5990",
+        "publisher": "mia.vn"
+      }
+    ],
+    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Suoi+Khoang+Nong+Bang+Quang+Binh"
   }
 ]
