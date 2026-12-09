@@ -42,9 +42,15 @@ def test_demo_estimates_cannot_become_known_costs(m4_case):
     activity = plan["days"][0]["activities"][1]
     activity.update(placeId="REST_H_02", estimatedCostVnd=50000, costStatus="KNOWN")
     result = evaluate_candidate_costs(request, plan, dataset)
-    assert result["breakdown"]["dining"] is None
+    # The estimate counts toward the total, but only as an estimate: it is never
+    # reported as a known (verified) cost.
+    assert result["breakdown"]["dining"] == 100000
+    assert result["estimated"] is True
+    meal = next(e for e in result["costEvidence"] if e["activityId"] == activity["activityId"])
+    assert meal["knownGroupAmountVnd"] is None and meal["estimatedGroupAmountVnd"] == 100000
     assert result["total_cost"] is None
-    assert result["projection"]["items"][-1]["amountVnd"] == 100000
+    # The demo projection no longer repeats a meal the estimate already covers.
+    assert all(i.get("activityId") != activity["activityId"] for i in result["projection"]["items"])
 
 
 def test_other_destinations_do_not_receive_hue_hotel():

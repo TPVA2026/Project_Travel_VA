@@ -6,6 +6,8 @@ evaluate_candidate_costs: chuyển TravelRequest/CandidatePlan sang các nhóm �
 
 from math import isfinite
 
+from app.algorithms.cost_estimates import (estimated_accommodation, estimated_place_cost,
+                                           estimated_transport)
 from app.algorithms.cost_range import item_range, trip_range
 from app.services.price_evidence import price_evidence_status
 
@@ -197,23 +199,35 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
             if isinstance(place, dict) and isinstance(place.get("id"), str):
                 places[(kind, place["id"])] = place
 
+    # Verified prices come first. When none exists, an estimate from the
+    # dataset fills the gap and is listed in estimatedItems (see cost_estimates).
+    estimated_items = []
     estimates, evidence, range_inputs = [], [], []
     for day in candidate["days"]:
         for activity in day["activities"]:
             category = "dining" if activity["type"] == "dining" else "activities"
             place = places.get((activity["type"], activity["placeId"]), {})
+            verified = _verified_activity_cost(activity, place, travelers)
+            estimate = estimated_place_cost(place, travelers) if verified is None else None
+            if estimate is not None:
+                estimated_items.append({"category": category, "name": place.get("nameEn") or place.get("name") or activity["placeId"],
+                                        "referenceId": activity["placeId"], "activityId": activity["activityId"],
+                                        "amountVnd": estimate[0], "basis": estimate[1],
+                                        "source": place.get("sourceUrl") or place.get("source")})
             costs[category].append({
                 "name": activity["activityId"],
-                "amount": _verified_activity_cost(activity, place, travelers),
+                "amount": verified if estimate is None else estimate[0],
             })
             evidence.append({"activityId": activity["activityId"],
                              "category": category, "currency": "VND",
                              "scope": place.get("priceScope", "perPerson" if "avgPricePerPersonVnd" in place else None),
                              "source": place.get("source"),
-                             "knownGroupAmountVnd": costs[category][-1]["amount"]})
+                             "knownGroupAmountVnd": verified,
+                             **({"estimatedGroupAmountVnd": estimate[0]} if estimate is not None else {})})
             range_input = {"name": activity["activityId"], "category": category,
-                           "verified": costs[category][-1]["amount"],
-                           "dataset_price": _dataset_group_price(place, travelers)}
+                           "verified": verified,
+                           "dataset_price": _dataset_group_price(place, travelers),
+                           "estimate": estimate[0] if estimate is not None else None}
             range_inputs.append(range_input)
             price_range = place.get("priceRangeVnd")
             if isinstance(price_range, dict):
@@ -233,31 +247,56 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
     for category in ("dining", "activities"):
         if not costs[category]:
             costs[category] = None
+    request_json = travel_request.model_dump(mode="json", by_alias=True)
+    # Hotel and transport come from the dataset when no verified quote was supplied.
+    verified_fixed = {category: costs[category] for category in ("transport", "accommodation")}
+    priced_items = []
+    for category, lookup in (("transport", estimated_transport), ("accommodation", estimated_accommodation)):
+        if costs[category] is None:
+            item = lookup(request_json, candidate, dataset)
+            if item is not None:
+                costs[category] = item["amountVnd"]
+                if item.pop("estimated"):
+                    estimated_items.append(item)
+                else:
+                    priced_items.append(item)
+                    verified_fixed[category] = item["amountVnd"]
     result = validate_cost_budget({"budget": budget}, {"costs": costs})
+    result["estimated"] = bool(estimated_items)
+    result["estimatedItems"] = estimated_items
+    result["pricedItems"] = priced_items
+    if estimated_items and result["status"] == "FEASIBLE":
+        result["reasons"] = ["Total includes estimated prices from the dataset; check them before booking."]
     result["estimatedRanges"] = estimates
     result["costEvidence"] = evidence
     from app.services.hue_cost_projection import project_hue_costs
-    projection = project_hue_costs(travel_request.model_dump(mode="json", by_alias=True), candidate, dataset, result)
+    projection = project_hue_costs(request_json, candidate, dataset, result)
     if projection is not None:
         result["projection"] = projection
-    result["costRange"] = _cost_range(result, range_inputs, projection)
+    result["costRange"] = _cost_range(verified_fixed, estimated_items, range_inputs, projection)
     return result
 
 
-def _cost_range(result, range_inputs, projection):
+def _cost_range(verified_fixed, estimated_items, range_inputs, projection):
     """M4-7: {min, max} for the trip; free (0) and unknown (null) stay apart."""
     projected = {}
     for item in (projection or {}).get("items") or []:
         key = item.get("activityId") or item.get("category")
         projected[key] = item.get("amountVnd")
+    fixed_estimates = {item["category"]: item["amountVnd"] for item in estimated_items
+                       if "activityId" not in item}
     items = []
     for category in ("transport", "accommodation"):
+        verified = _amount(verified_fixed.get(category)) if not isinstance(verified_fixed.get(category), list) else None
+        estimate = fixed_estimates.get(category, projected.get(category))
         items.append({"name": category, "category": category, **item_range(
-            verified=result["breakdown"].get(category), estimate=projected.get(category))})
+            verified=verified, estimate=estimate)})
     for entry in range_inputs:
+        estimate = entry.get("estimate")
         items.append({"name": entry["name"], "category": entry["category"], **item_range(
             verified=entry["verified"], dataset_price=entry["dataset_price"],
-            price_range=entry.get("price_range"), estimate=projected.get(entry["name"]))})
+            price_range=entry.get("price_range"),
+            estimate=estimate if estimate is not None else projected.get(entry["name"]))})
     return trip_range(items)
 
 

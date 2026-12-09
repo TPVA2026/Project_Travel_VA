@@ -30,3 +30,18 @@ take its version of the three folders and run the scripts again.
   fields per record) from the dataset.
 - `cat83.json`: category of each record curated by `fill_tpva83.py`. With the
   category files, a curated record is moved to the file of its category.
+
+## Attraction photos
+
+`fetch_commons_images.py` adds photos for the curated attractions. It uses only
+Wikimedia Commons files with a free licence (public domain, CC0, CC BY, CC BY-SA).
+
+1. `python backend/scripts/tpva83/fetch_commons_images.py find candidates.json`
+   lists candidate files per place: the Wikidata image (P18) of the place, then
+   geotagged Commons photos within 2 km whose title shares a word with the name.
+2. Review the list and keep only files that show the place (at most 2 per place).
+   Nearby photos often show a street or another site, so check each one.
+3. `python backend/scripts/tpva83/fetch_commons_images.py apply candidates.json`
+   downloads 960 px copies to `frontend/public/images/attractions.<Province>/`,
+   writes the author, licence and file page of each photo to `sources.json`
+   there, and adds the paths to `frontend/src/services/placeImages.json`.

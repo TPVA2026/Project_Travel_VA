@@ -94,6 +94,7 @@ def evaluate_feasibility(request: dict, plan: dict, dataset: dict | None = None,
     user_message, fix = budget_text(cost, request, plan, dataset)
     add_check(checks, cost["status"], "BUDGET", "costs",
               "; ".join(cost["reasons"]) or "Chi phí đã biết nằm trong ngân sách.",
+              estimated=bool(cost.get("estimated")) and cost["status"] != "UNVERIFIED",
               user_message=user_message, fix_suggestion=fix,
               fix_options=budget_fix_options(cost, request, plan, dataset) or None)
     checks.extend(schedule["checks"])

@@ -273,6 +273,12 @@ export function buildCalmCheckNotes(entry, candidate) {
       detail: 'Some ticket, dining, or transport prices are unverified and left out of known costs.',
       tone: 'neutral',
     })
+  } else if (cost.estimated) {
+    notes.push({
+      title: 'Estimated prices',
+      detail: 'The total uses estimated ticket, meal, hotel or transport prices from the dataset, not booking quotes. Check them before you book.',
+      tone: 'neutral',
+    })
   }
 
   const routing = getRoutingEvidence(candidate)
@@ -349,7 +355,7 @@ function buildDifferenceBullets(entry, others) {
   const costText =
     cost.knownTotal != null && (cost.complete || cost.knownTotal > 0)
       ? cost.complete
-        ? `Total ${Number(cost.knownTotal).toLocaleString('en-US')} VND`
+        ? `${cost.estimated ? 'Est. total' : 'Total'} ${Number(cost.knownTotal).toLocaleString('en-US')} VND`
         : `Known ${Number(cost.knownTotal).toLocaleString('en-US')} VND (partial)`
       : 'Costs unverified'
   const legsText =

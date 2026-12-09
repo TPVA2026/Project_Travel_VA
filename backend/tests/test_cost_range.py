@@ -68,8 +68,10 @@ def test_free_place_is_free_but_missing_price_is_unknown(m4_case):
     # ...but the range shows the place as free and the meal as unknown.
     assert items["a1"] == {"name": "a1", "category": "activities", "min": 0, "max": 0, "priceStatus": "FREE"}
     assert items["a2"]["priceStatus"] == "UNKNOWN" and items["a2"]["min"] is None
-    assert result["costRange"]["free"] == ["a1"]
-    assert result["costRange"]["unknown"] == ["transport", "accommodation", "a2"]
+    assert result["costRange"]["free"] == ["transport", "a1"]
+    # Departure is the destination itself, so transport is free.
+    assert items["transport"]["priceStatus"] == "FREE"
+    assert result["costRange"]["unknown"] == ["accommodation", "a2"]
     assert result["costRange"]["max"] is None
 
 

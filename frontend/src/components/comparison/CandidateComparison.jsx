@@ -333,9 +333,11 @@ function CandidateCard({
                 <div className="card-fact">
                   {cost.complete ? (
                     <>
-                      <span className="card-fact-label">Total cost</span>
+                      <span className="card-fact-label">{cost.estimated ? 'Estimated total' : 'Total cost'}</span>
                       <strong className="card-fact-value">{money(cost.knownTotal)}</strong>
-                      <span className="card-fact-sub">Verified total</span>
+                      <span className="card-fact-sub">
+                        {cost.estimated ? 'Includes estimated prices' : 'Verified total'}
+                      </span>
                     </>
                   ) : (
                     <>
@@ -347,7 +349,9 @@ function CandidateCard({
                       </strong>
                       <span className="card-fact-sub">
                         {cost.knownTotal != null && cost.knownTotal > 0
-                          ? 'Excludes unverified items'
+                          ? cost.estimated
+                            ? 'Includes estimates; some prices unknown'
+                            : 'Excludes unverified items'
                           : 'See breakdown in details'}
                       </span>
                     </>
@@ -541,7 +545,7 @@ function CandidateCard({
                     </strong>
                     <small className="plan-diff-sub">
                       {cost.complete
-                        ? 'verified total'
+                        ? cost.estimated ? 'estimated total' : 'verified total'
                         : hasKnownCost
                           ? 'partial total'
                           : 'unverified'}

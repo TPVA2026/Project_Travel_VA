@@ -45,6 +45,13 @@ kèm số cụ thể khi có, và `fixSuggestion` khi có cách sửa cụ thể
   at 06:30." / "Move the visit to start at 07:00 or later."
 - `TRANSFER_GAP`: "About 25 minutes are needed to travel from A to B, but there
   are only 10 minutes between them." / "Start B 15 minutes later."
+  M4 có hàm dời giờ `retime_for_travel(request, plan, dataset)` trong
+  `app/algorithms/retime.py`: hoạt động thiếu thời gian di chuyển được lùi giờ
+  (làm tròn lên 5 phút, giữ thời lượng), các hoạt động sau chỉ lùi khi cần. Một
+  ngày chỉ nhận giờ mới khi số check INFEASIBLE giảm, nên dời giờ không bao giờ làm
+  lịch tệ hơn (ví dụ trễ giờ đóng cửa hay qua nửa đêm thì giữ giờ AI). Ngày được
+  dời có thêm một dòng trong `assumptions`. Hàm không sửa plan đầu vào; M3 gọi nó
+  ngay sau khi AI sinh plan. `/evaluate` không dời giờ plan người dùng gửi.
 - `VISIT_DURATION`, `TRAVEL_LIMIT`, `OPENING_HOURS`, `UNSUPPORTED_LEG`: nêu số đo
   hoặc dữ liệu đang thiếu.
 
@@ -86,6 +93,35 @@ văn bản, đoán mức vé trẻ em hoặc tự nhân số đêm cho một gi�
 Transport/accommodation lấy từ `supplemental_costs` đã xác nhận cho cả chuyến.
 Chi tiết hợp đồng ở `backend/app/algorithms/README.md`.
 
+### Giá trong dataset — cách A
+
+Mọi khoản tiền đều lấy từ giá ghi trong dataset; code không tự đoán giá
+(`backend/app/algorithms/cost_estimates.py`):
+
+- Vé/bữa ăn: giá thường (`priceStatus` trống hoặc `KNOWN`) phải khớp giá AI chép
+  vào plan. Giá `ESTIMATED` có nguồn (`sourceUrl`, `source`, `priceSourceType`
+  hoặc `priceBasis`) cũng được tính, kèm cờ ước tính. Chỉ có `priceRangeVnd` mà
+  không có `priceVnd` thì vẫn là thiếu giá.
+- Khách sạn (`hotelId` của plan): giá/phòng/đêm × số phòng
+  (`ceil(số người / capacityAdults)`, mặc định 2 người/phòng) × `durationDays - 1` đêm.
+- Di chuyển: vé một chiều rẻ nhất từ nơi xuất phát tới điểm đến trong
+  `transport.json` (theo phương tiện người dùng chọn nếu có) × số người × 2 chiều.
+  Xuất phát ngay tại điểm đến -> 0.
+- Plan không có bữa ăn nào thì chi phí ăn uống vẫn thiếu (`UNVERIFIED`). Prompt
+  yêu cầu AI xếp một bữa trưa mỗi ngày khi dataset có nhà hàng.
+- Giá không có nguồn và không phải giá thường thì không được dùng; khoản thiếu
+  không bao giờ tính là 0.
+
+Kết quả có `pricedItems` (khách sạn/di chuyển theo giá thường), `estimatedItems`
+và `estimated: true` khi có khoản ước tính. Khi đó check `BUDGET` có
+`estimated: true`, `notes` có `ESTIMATED_COSTS` và UI ghi "Estimated total".
+
+Dữ liệu Lâm Đồng, An Giang, Quảng Trị được nhóm bổ sung thẳng vào các file trong
+`backend/app/data/`: mọi điểm tham quan có giá vé, giờ mở cửa và thời lượng, mỗi tỉnh
+8 quán ăn, vé xe/máy bay còn thiếu; giá khách sạn, vé và điểm tham quan được ghi là
+giá thường (`KNOWN`). Ở các tỉnh khác, giá còn trống được điền thẳng vào file dữ liệu
+và gắn nhãn `ESTIMATED`.
+
 ### Khoảng chi phí — M4-7
 
 Một con số tổng gộp hai trường hợp khác nhau: `0` là **miễn phí**, `null` là
@@ -105,8 +141,8 @@ tách hai trường hợp này:
 - `min` cộng mọi cận dưới đã biết (khoản chưa biết tính tối thiểu 0). `max` là
   `null` ngay khi có một khoản không có cận trên: UI ghi "From X VND", không tự
   đặt trần.
-- Kết luận ngân sách (`status`, `total_cost`, `missing_costs`) không đổi và vẫn
-  chỉ dùng giá đã xác minh; khoảng chi phí chỉ để hiển thị và so sánh.
+- Kết luận ngân sách (`status`, `total_cost`, `missing_costs`) dùng giá trong
+  dataset (xem "Giá trong dataset"); khoảng chi phí chỉ để hiển thị và so sánh.
 - UI: khoảng là con số chính trên thẻ kế hoạch; tổng đã xác minh hoặc tổng đã
   biết là dòng phụ.
 
