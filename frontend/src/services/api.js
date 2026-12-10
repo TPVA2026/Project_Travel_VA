@@ -457,7 +457,7 @@ export function collectActivitySources(plan) {
     if (source) sources.set(key, source)
   }
   const cost = plan?.evaluation?.components?.cost
-  for (const item of Array.isArray(cost?.projection?.items) ? cost.projection.items : []) {
+  for (const item of getCostItems(cost)) {
     add(item?.activityId, item?.sourceUrl, item?.source)
   }
   for (const evidence of Array.isArray(cost?.costEvidence) ? cost.costEvidence : []) {
@@ -471,9 +471,33 @@ export function collectActivitySources(plan) {
   return sources
 }
 
+export function getCostItems(cost) {
+  const projectionItems = Array.isArray(cost?.projection?.items)
+    ? cost.projection.items
+    : []
+  const estimatedItems = Array.isArray(cost?.estimatedItems) ? cost.estimatedItems : []
+  const itemKey = (item) => JSON.stringify([
+    item?.category ?? '',
+    item?.activityId ?? '',
+    item?.hotelId ?? item?.referenceId ?? '',
+    item?.name ?? '',
+    item?.amountVnd ?? '',
+  ])
+  const seen = new Set(projectionItems.map(itemKey))
+
+  return [
+    ...projectionItems,
+    ...estimatedItems.filter((item) => {
+      const key = itemKey(item)
+      if (seen.has(key)) return false
+      seen.add(key)
+      return true
+    }),
+  ]
+}
+
 export function getPlanServiceItems(plan) {
-  const items = plan?.evaluation?.components?.cost?.projection?.items
-  const list = Array.isArray(items) ? items : []
+  const list = getCostItems(plan?.evaluation?.components?.cost)
   return {
     stay: list.find((item) => item?.category === "accommodation") || null,
     transport: list.find((item) => item?.category === "transport") || null,

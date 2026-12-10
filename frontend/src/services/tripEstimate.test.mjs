@@ -45,6 +45,47 @@ test('projected subtotal is the estimate and known partial costs are not added t
   assert.equal(estimate.budget, null)
 })
 
+test('estimated hotel and transport items are included when absent from projection items', () => {
+  const plan = {
+    days: [],
+    evaluation: {
+      components: {
+        cost: {
+          known_total: 3380952,
+          missing_costs: [],
+          breakdown: { accommodation: 2380952, transport: 1000000 },
+          projection: {
+            subtotalVnd: 3380952,
+            totalVnd: 3380952,
+            uncovered: [],
+            items: [],
+          },
+          estimatedItems: [
+            {
+              category: 'accommodation',
+              hotelId: 'hotel-1',
+              name: 'Selected Hotel',
+              amountVnd: 2380952,
+            },
+            {
+              category: 'transport',
+              referenceId: 'transport-1',
+              name: 'Coach',
+              amountVnd: 1000000,
+            },
+          ],
+        },
+      },
+    },
+  }
+
+  const estimate = getPlanEstimate(plan)
+  assert.equal(estimate.stay, 2380952)
+  assert.equal(estimate.transport, 1000000)
+  assert.equal(estimate.estimatedTotal, 3380952)
+  assert.equal(estimate.complete, true)
+})
+
 test('missing costs stay null or excluded instead of becoming zero', () => {
   const plan = {
     evaluation: {

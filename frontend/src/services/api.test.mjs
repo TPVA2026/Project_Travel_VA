@@ -26,6 +26,7 @@ import {
   formatCostRange,
   formatReason,
   generateItinerary,
+  getCostItems,
   getCandidateCost,
   getCandidateRanking,
   getCandidateWarnings,
@@ -136,6 +137,56 @@ test('activity sources and trip services are read from backend fields safely', (
   assert.equal(legs.length, 2)
   assert.equal(legs[0].dayNumber, 1)
   assert.equal(legs[1].dayNumber, 2)
+})
+
+test('trip services fall back to estimatedItems when projection omits selected hotel and transport', () => {
+  const services = getPlanServiceItems({
+    evaluation: {
+      components: {
+        cost: {
+          projection: { items: [] },
+          estimatedItems: [
+            {
+              category: 'accommodation',
+              hotelId: 'hotel-1',
+              name: 'Selected Hotel — Double',
+              amountVnd: 2380952,
+            },
+            {
+              category: 'transport',
+              referenceId: 'transport-1',
+              name: 'Hồ Chí Minh → Lâm Đồng (bus)',
+              amountVnd: 1000000,
+            },
+          ],
+        },
+      },
+    },
+  })
+
+  assert.equal(services.stay.name, 'Selected Hotel — Double')
+  assert.equal(services.stay.amountVnd, 2380952)
+  assert.equal(services.transport.name, 'Hồ Chí Minh → Lâm Đồng (bus)')
+  assert.equal(services.transport.amountVnd, 1000000)
+})
+
+test('cost items do not double-count an estimate also present in the projection', () => {
+  const hotel = {
+    category: 'accommodation',
+    hotelId: 'hotel-1',
+    name: 'Selected Hotel',
+    amountVnd: 2380952,
+  }
+  const cost = {
+    projection: { items: [hotel] },
+    estimatedItems: [hotel, {
+      category: 'transport',
+      referenceId: 'transport-1',
+      amountVnd: 1000000,
+    }],
+  }
+
+  assert.deepEqual(getCostItems(cost), [hotel, cost.estimatedItems[1]])
 })
 
 function jsonResponse(body, status = 200) {

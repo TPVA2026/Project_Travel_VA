@@ -1,8 +1,9 @@
 import { fmtMoney } from '../../services/mockData.js'
+import { getCostItems } from '../../services/api.js'
 
-export default function CostProjection({ projection, compact = false }) {
+export default function CostProjection({ projection, estimatedItems = [], compact = false }) {
   if (!projection) return null
-  const estimatedItems = (projection.items || []).filter(
+  const displayItems = getCostItems({ projection, estimatedItems }).filter(
     (item) => item.category !== 'accommodation' && item.category !== 'transport'
   )
   return (
@@ -12,7 +13,7 @@ export default function CostProjection({ projection, compact = false }) {
         Includes known costs and estimates; this is not a verified price. Source links sit next
         to each place in the schedule.
       </p>
-      {!compact && estimatedItems.length > 0 && estimatedItems.map((item, index) => (
+      {!compact && displayItems.length > 0 && displayItems.map((item, index) => (
         <div className="cost-row" key={`${item.category}-${item.activityId || index}`}>
           <span>{item.name} · estimated</span>
           <span>{fmtMoney(item.amountVnd)}</span>
