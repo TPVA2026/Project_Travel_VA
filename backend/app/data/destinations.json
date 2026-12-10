@@ -75,56 +75,6 @@
     "name": "Hanoi"
   },
   {
-    "id": "VN_04",
-    "city": "Cao Bang",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "CaoBang",
-    "name": "Cao Bang",
-    "cityEn": "Cao Bang",
-    "nameEn": "Cao Bang"
-  },
-  {
-    "id": "VN_08",
-    "city": "Tuyen Quang",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "TuyenQuang",
-    "name": "Tuyen Quang",
-    "cityEn": "Tuyen Quang",
-    "nameEn": "Tuyen Quang"
-  },
-  {
-    "id": "VN_11",
-    "city": "Dien Bien",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "DienBien",
-    "name": "Dien Bien",
-    "cityEn": "Dien Bien",
-    "nameEn": "Dien Bien"
-  },
-  {
-    "id": "VN_12",
-    "city": "Lai Chau",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "LaiChau",
-    "name": "Lai Chau",
-    "cityEn": "Lai Chau",
-    "nameEn": "Lai Chau"
-  },
-  {
-    "id": "VN_14",
-    "city": "Son La",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "SonLa",
-    "name": "Son La",
-    "cityEn": "Son La",
-    "nameEn": "Son La"
-  },
-  {
     "id": "VN_15",
     "city": "Lao Cai",
     "source": "Vietnamese Provinces Database",
@@ -136,26 +86,6 @@
       "Lào Cai"
     ],
     "name": "Lao Cai"
-  },
-  {
-    "id": "VN_19",
-    "city": "Thai Nguyen",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "ThaiNguyen",
-    "name": "Thai Nguyen",
-    "cityEn": "Thai Nguyen",
-    "nameEn": "Thai Nguyen"
-  },
-  {
-    "id": "VN_20",
-    "city": "Lang Son",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "LangSon",
-    "name": "Lang Son",
-    "cityEn": "Lang Son",
-    "nameEn": "Lang Son"
   },
   {
     "id": "VN_22",
@@ -171,46 +101,6 @@
     "name": "Quang Ninh"
   },
   {
-    "id": "VN_24",
-    "city": "Bac Ninh",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "BacNinh",
-    "name": "Bac Ninh",
-    "cityEn": "Bac Ninh",
-    "nameEn": "Bac Ninh"
-  },
-  {
-    "id": "VN_25",
-    "city": "Phu Tho",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "PhuTho",
-    "name": "Phu Tho",
-    "cityEn": "Phu Tho",
-    "nameEn": "Phu Tho"
-  },
-  {
-    "id": "VN_31",
-    "city": "Hai Phong",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "HaiPhong",
-    "name": "Hai Phong",
-    "cityEn": "Hai Phong",
-    "nameEn": "Hai Phong"
-  },
-  {
-    "id": "VN_33",
-    "city": "Hung Yen",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "HungYen",
-    "name": "Hung Yen",
-    "cityEn": "Hung Yen",
-    "nameEn": "Hung Yen"
-  },
-  {
     "id": "VN_37",
     "city": "Ninh Binh",
     "source": "Vietnamese Provinces Database",
@@ -222,36 +112,6 @@
       "Ninh Bình"
     ],
     "name": "Ninh Binh"
-  },
-  {
-    "id": "VN_38",
-    "city": "Thanh Hoa",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "ThanhHoa",
-    "name": "Thanh Hoa",
-    "cityEn": "Thanh Hoa",
-    "nameEn": "Thanh Hoa"
-  },
-  {
-    "id": "VN_40",
-    "city": "Nghe An",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "NgheAn",
-    "name": "Nghe An",
-    "cityEn": "Nghe An",
-    "nameEn": "Nghe An"
-  },
-  {
-    "id": "VN_42",
-    "city": "Ha Tinh",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "HaTinh",
-    "name": "Ha Tinh",
-    "cityEn": "Ha Tinh",
-    "nameEn": "Ha Tinh"
   },
   {
     "id": "VN_44",
@@ -280,36 +140,6 @@
     "name": "Da Nang"
   },
   {
-    "id": "VN_51",
-    "city": "Quang Ngai",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "QuangNgai",
-    "name": "Quang Ngai",
-    "cityEn": "Quang Ngai",
-    "nameEn": "Quang Ngai"
-  },
-  {
-    "id": "VN_52",
-    "city": "Gia Lai",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "GiaLai",
-    "name": "Gia Lai",
-    "cityEn": "Gia Lai",
-    "nameEn": "Gia Lai"
-  },
-  {
-    "id": "VN_66",
-    "city": "Dak Lak",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "DakLak",
-    "name": "Dak Lak",
-    "cityEn": "Dak Lak",
-    "nameEn": "Dak Lak"
-  },
-  {
     "id": "VN_68",
     "city": "Lam Dong",
     "source": "Vietnamese Provinces Database",
@@ -323,46 +153,6 @@
     "name": "Lam Dong"
   },
   {
-    "id": "VN_75",
-    "city": "Dong Nai",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "DongNai",
-    "name": "Dong Nai",
-    "cityEn": "Dong Nai",
-    "nameEn": "Dong Nai"
-  },
-  {
-    "id": "VN_80",
-    "city": "Tay Ninh",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "TayNinh",
-    "name": "Tay Ninh",
-    "cityEn": "Tay Ninh",
-    "nameEn": "Tay Ninh"
-  },
-  {
-    "id": "VN_82",
-    "city": "Dong Thap",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "DongThap",
-    "name": "Dong Thap",
-    "cityEn": "Dong Thap",
-    "nameEn": "Dong Thap"
-  },
-  {
-    "id": "VN_86",
-    "city": "Vinh Long",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "VinhLong",
-    "name": "Vinh Long",
-    "cityEn": "Vinh Long",
-    "nameEn": "Vinh Long"
-  },
-  {
     "id": "VN_91",
     "city": "An Giang",
     "source": "Vietnamese Provinces Database",
@@ -372,25 +162,5 @@
     "cityEn": "An Giang",
     "aliases": [],
     "name": "An Giang"
-  },
-  {
-    "id": "VN_92",
-    "city": "Can Tho",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "CanTho",
-    "name": "Can Tho",
-    "cityEn": "Can Tho",
-    "nameEn": "Can Tho"
-  },
-  {
-    "id": "VN_96",
-    "city": "Ca Mau",
-    "source": "Vietnamese Provinces Database",
-    "administrativeLevel": "province",
-    "dataFolder": "CaMau",
-    "name": "Ca Mau",
-    "cityEn": "Ca Mau",
-    "nameEn": "Ca Mau"
   }
 ]

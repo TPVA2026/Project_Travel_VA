@@ -5,7 +5,7 @@ JSON arrays `[]`.
 
 | File | Contents |
 | --- | --- |
-| destinations.json | 34 province-level destinations |
+| destinations.json | 11 destinations: the ten pilot destinations plus Nha Trang |
 | `<dataFolder>/restaurants.json` | Dining venues for that destination |
 | `<dataFolder>/attractions/{sightseeing,culture,nature,relaxation}.json` | Places grouped by primary category |
 | `<dataFolder>/accomodation.json` | Lodging room/rate options for that destination |
