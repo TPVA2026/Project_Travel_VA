@@ -1,0 +1,16 @@
+frontend/src/components/itinerary/ItineraryMap.jsx
+  h_a910a13e260132 148,151-164
+frontend/vite.config.js
+  h_a910a13e260132 11-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d39a14498985d0d1d9613f2fc5cfa359b8b2979b",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
