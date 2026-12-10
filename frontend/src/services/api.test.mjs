@@ -198,6 +198,18 @@ test('cost items do not double-count an estimate also present in the projection'
   assert.deepEqual(getCostItems(cost), [hotel, cost.pricedItems[1]])
 })
 
+test('accommodation total uses rooms and nights instead of the nightly amount field', () => {
+  const stay = {
+    category: 'accommodation',
+    unitPriceVnd: 500000,
+    rooms: 2,
+    nights: 3,
+    amountVnd: 500000,
+  }
+
+  assert.equal(getCostItems({ pricedItems: [stay] })[0].amountVnd, 3000000)
+})
+
 function jsonResponse(body, status = 200) {
   return new Response(JSON.stringify(body), {
     status,

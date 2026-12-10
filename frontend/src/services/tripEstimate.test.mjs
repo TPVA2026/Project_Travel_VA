@@ -86,6 +86,35 @@ test('estimated hotel and transport items are included when absent from projecti
   assert.equal(estimate.complete, true)
 })
 
+test('stay estimate multiplies nightly price by rooms and nights', () => {
+  const estimate = getPlanEstimate({
+    evaluation: {
+      components: {
+        cost: {
+          known_total: 3000000,
+          missing_costs: [],
+          projection: {
+            subtotalVnd: 3000000,
+            totalVnd: 3000000,
+            uncovered: [],
+            items: [],
+          },
+          pricedItems: [{
+            category: 'accommodation',
+            unitPriceVnd: 500000,
+            rooms: 2,
+            nights: 3,
+            amountVnd: 500000,
+          }],
+        },
+      },
+    },
+  })
+
+  assert.equal(estimate.stay, 3000000)
+  assert.equal(estimate.estimatedTotal, 3000000)
+})
+
 test('missing costs stay null or excluded instead of becoming zero', () => {
   const plan = {
     evaluation: {
