@@ -6,9 +6,9 @@ from app.services.ai.context_builder import build_context
 
 def test_four_collections_have_unique_ids_and_valid_relationships():
     dataset = load_dataset()
-    assert len(dataset["destinations"]) == 34
+    assert len(dataset["destinations"]) == 11
     destinations = {d["id"] for d in dataset["destinations"]}
-    assert len(destinations) == 34
+    assert len(destinations) == 11
     seen = set()
     for key in ("attractions", "dining", "hotels"):
         for place in dataset[key]:
@@ -23,7 +23,7 @@ def test_destination_folders_are_complete_and_correctly_partitioned():
     assert folders["H"] == "Hue"
     assert folders["NT"] == "NhaTrang"
     assert folders["VN_48"] == "DaNang"
-    assert len(set(folders.values())) == 34
+    assert len(set(folders.values())) == 11
     for destination in destinations:
         folder = DATA_DIR / destination["dataFolder"]
         assert {f.name for f in folder.iterdir()} == {"attractions", "restaurants.json", "accomodation.json", "transport.json"}
@@ -63,8 +63,11 @@ def test_loader_rejects_misplaced_records_and_unsafe_folder_names(tmp_path, monk
 def test_every_imported_place_id_is_preserved():
     archive = DATA_DIR / "archive/legacy-20261112"
     original = json.loads((archive / "opentripmap_vietnam.json").read_text(encoding="utf-8"))
-    current = {p["id"] for p in load_dataset()["attractions"]}
-    assert {p["id"] for p in original["attractions"]} <= current
+    dataset = load_dataset()
+    current = {p["id"] for p in dataset["attractions"]}
+    # Only destinations still in destinations.json keep their places; NT was VN_56.
+    kept = {d["id"] for d in dataset["destinations"]} | {"VN_56"}
+    assert {p["id"] for p in original["attractions"] if p["destinationId"] in kept} <= current
     assert not (DATA_DIR / "opentripmap_vietnam.json").exists()
     assert not (DATA_DIR / "hue_mvp_enrichment.json").exists()
 
@@ -105,9 +108,8 @@ def test_hue_generation_context_uses_curated_places_only():
     ("Huế", "H", "Hue"), ("  HUE  ", "H", "Hue"),
     ("Nha Trang", "NT", "NhaTrang"), ("Khánh Hòa", "NT", "NhaTrang"),
     ("Đà Nẵng", "VN_48", "DaNang"), ("Da Nang", "VN_48", "DaNang"),
-    ("Dien Bien", "VN_11", "DienBien"), ("Dak Lak", "VN_66", "DakLak"),
-    ("Lam Dong", "VN_68", "LamDong"), ("Dong Nai", "VN_75", "DongNai"),
-    ("Dong Thap", "VN_82", "DongThap"),
+    ("Lao Cai", "VN_15", "LaoCai"), ("Quang Tri", "VN_44", "QuangTri"),
+    ("Lam Dong", "VN_68", "LamDong"), ("An Giang", "VN_91", "AnGiang"),
 ])
 def test_destination_input_selects_places_from_the_correct_folder(selection, destination_id, folder):
     context = build_context({"preferences": {"destination": selection}}, load_dataset())

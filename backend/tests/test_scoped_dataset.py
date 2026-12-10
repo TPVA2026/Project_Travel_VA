@@ -71,7 +71,7 @@ def test_shared_routing_overlay_is_filtered_to_loaded_places(monkeypatch):
 def test_destination_list_and_validation_open_manifest_only(monkeypatch):
     opened = watch_hue_files(monkeypatch)
     client = TestClient(app)
-    assert client.get("/api/v1/destinations").json()["total"] == 34
+    assert client.get("/api/v1/destinations").json()["total"] == 11
     assert opened == ["destinations.json"]
 
 
