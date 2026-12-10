@@ -139,24 +139,31 @@ test('activity sources and trip services are read from backend fields safely', (
   assert.equal(legs[1].dayNumber, 2)
 })
 
-test('trip services fall back to estimatedItems when projection omits selected hotel and transport', () => {
+test('trip services read selected hotel and transport from pricedItems when projection omits them', () => {
   const services = getPlanServiceItems({
     evaluation: {
       components: {
         cost: {
           projection: { items: [] },
-          estimatedItems: [
+          pricedItems: [
             {
               category: 'accommodation',
-              hotelId: 'hotel-1',
-              name: 'Selected Hotel — Double',
-              amountVnd: 2380952,
+              referenceId: 'HOTEL_VN_68_SLEEP_BOX_DALAT',
+              name: 'Sleep Box Dalat',
+              amountVnd: 200000,
+              unitPriceVnd: 200000,
+              rooms: 1,
+              nights: 1,
+              source: 'User-provided table',
             },
             {
               category: 'transport',
-              referenceId: 'transport-1',
-              name: 'Hồ Chí Minh → Lâm Đồng (bus)',
-              amountVnd: 1000000,
+              referenceId: 'TPVA83_LAMDONG_TRANSPORT_01',
+              name: 'Ho Chi Minh City → Da Lat (bus, round trip)',
+              amountVnd: 996000,
+              perPersonOneWayVnd: 249000,
+              travelers: 2,
+              source: 'https://example.com/fare',
             },
           ],
         },
@@ -164,10 +171,12 @@ test('trip services fall back to estimatedItems when projection omits selected h
     },
   })
 
-  assert.equal(services.stay.name, 'Selected Hotel — Double')
-  assert.equal(services.stay.amountVnd, 2380952)
-  assert.equal(services.transport.name, 'Hồ Chí Minh → Lâm Đồng (bus)')
-  assert.equal(services.transport.amountVnd, 1000000)
+  assert.equal(services.stay.name, 'Sleep Box Dalat')
+  assert.equal(services.stay.amountVnd, 200000)
+  assert.equal(services.stay.unitPriceVnd, 200000)
+  assert.equal(services.transport.name, 'Ho Chi Minh City → Da Lat (bus, round trip)')
+  assert.equal(services.transport.amountVnd, 996000)
+  assert.equal(services.transport.perPersonOneWayVnd, 249000)
 })
 
 test('cost items do not double-count an estimate also present in the projection', () => {
@@ -179,14 +188,26 @@ test('cost items do not double-count an estimate also present in the projection'
   }
   const cost = {
     projection: { items: [hotel] },
-    estimatedItems: [hotel, {
+    pricedItems: [hotel, {
       category: 'transport',
       referenceId: 'transport-1',
       amountVnd: 1000000,
     }],
   }
 
-  assert.deepEqual(getCostItems(cost), [hotel, cost.estimatedItems[1]])
+  assert.deepEqual(getCostItems(cost), [hotel, cost.pricedItems[1]])
+})
+
+test('accommodation total uses rooms and nights instead of the nightly amount field', () => {
+  const stay = {
+    category: 'accommodation',
+    unitPriceVnd: 500000,
+    rooms: 2,
+    nights: 3,
+    amountVnd: 500000,
+  }
+
+  assert.equal(getCostItems({ pricedItems: [stay] })[0].amountVnd, 3000000)
 })
 
 function jsonResponse(body, status = 200) {

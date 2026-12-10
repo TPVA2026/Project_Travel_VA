@@ -458,7 +458,7 @@ export function collectActivitySources(plan) {
   }
   const cost = plan?.evaluation?.components?.cost
   for (const item of getCostItems(cost)) {
-    add(item?.activityId, item?.sourceUrl, item?.source)
+    add(item?.activityId, item?.sourceUrl || item?.source, item?.source)
   }
   for (const evidence of Array.isArray(cost?.costEvidence) ? cost.costEvidence : []) {
     add(evidence?.activityId, evidence?.source, evidence?.sourceLabel)
@@ -472,10 +472,32 @@ export function collectActivitySources(plan) {
 }
 
 export function getCostItems(cost) {
-  const projectionItems = Array.isArray(cost?.projection?.items)
+  const normalizeItem = (item) => {
+    if (
+      item?.category !== 'accommodation' ||
+      item.unitPriceVnd == null ||
+      item.rooms == null ||
+      item.nights == null
+    ) return item
+
+    const unitPrice = Number(item.unitPriceVnd)
+    const rooms = Number(item.rooms)
+    const nights = Number(item.nights)
+    if (
+      !Number.isFinite(unitPrice) || unitPrice < 0 ||
+      !Number.isFinite(rooms) || rooms < 0 ||
+      !Number.isFinite(nights) || nights < 0
+    ) return item
+
+    return { ...item, amountVnd: unitPrice * rooms * nights }
+  }
+  const projectionItems = (Array.isArray(cost?.projection?.items)
     ? cost.projection.items
-    : []
-  const estimatedItems = Array.isArray(cost?.estimatedItems) ? cost.estimatedItems : []
+    : []).map(normalizeItem)
+  const estimatedItems = (Array.isArray(cost?.estimatedItems) ? cost.estimatedItems : [])
+    .map(normalizeItem)
+  const pricedItems = (Array.isArray(cost?.pricedItems) ? cost.pricedItems : [])
+    .map(normalizeItem)
   const itemKey = (item) => JSON.stringify([
     item?.category ?? '',
     item?.activityId ?? '',
@@ -487,7 +509,7 @@ export function getCostItems(cost) {
 
   return [
     ...projectionItems,
-    ...estimatedItems.filter((item) => {
+    ...[...estimatedItems, ...pricedItems].filter((item) => {
       const key = itemKey(item)
       if (seen.has(key)) return false
       seen.add(key)
