@@ -1,0 +1,22 @@
+frontend/src/components/itinerary/EstimatedTripTotal.jsx
+  h_a910a13e260132 3,42-46,94-95,98,103
+frontend/src/pages/MyTripsPage.jsx
+  h_a910a13e260132 110-121,123-125,127-134
+frontend/src/pages/SelectedPlanPage.jsx
+  h_a910a13e260132 23,287,291-294,658
+frontend/src/services/tripEstimate.js
+  h_a910a13e260132 19-30
+frontend/src/services/tripEstimate.test.mjs
+  h_a910a13e260132 8,137-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6de3a71666115a227c7ede3d8f40bf8f811cce2b",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
