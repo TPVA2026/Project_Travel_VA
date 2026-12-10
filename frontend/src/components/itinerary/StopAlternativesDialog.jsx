@@ -146,64 +146,66 @@ export default function StopAlternativesDialog({
           </div>
         )}
 
-        {loading ? (
-          <p className="stop-dialog-empty" role="status">Loading places…</p>
-        ) : alternatives.length === 0 && !error ? (
-          <p className="stop-dialog-empty">
-            <Icon name="info" size={16} />
-            No valid alternatives are open at this time. Your itinerary stays the same.
-          </p>
-        ) : filteredAlternatives.length === 0 && !error ? (
-          <p className="stop-dialog-empty">
-            <Icon name="info" size={16} />
-            No places match &ldquo;{searchQuery.trim()}&rdquo;. Clear the search to see all {alternatives.length} options.
-          </p>
-        ) : alternatives.length > 0 && (
-          <fieldset className="stop-options">
-            <legend className="stop-options-legend">
-              Valid alternatives for this time slot ({filteredAlternatives.length})
-            </legend>
-            {filteredAlternatives.map((place) => {
-              const isSelected = String(place.id) === String(selectedId)
-              const curated = isCuratedPlace(place)
-              return (
-                <label
-                  key={place.id}
-                  className={`stop-option${isSelected ? ' is-selected' : ''}`}
-                >
-                  <input
-                    type="radio"
-                    name="stop-alternative"
-                    value={place.id}
-                    checked={isSelected}
-                    onChange={() => setSelectedId(place.id)}
-                    disabled={updating}
-                  />
-                  <span className="stop-option-body">
-                    <span className="stop-option-name-row">
-                      <span className="stop-option-name">{place.name}</span>
-                      {curated && <span className="stop-option-curated">Curated</span>}
-                    </span>
-                    {place.address && (
-                      <span className="stop-option-address">{place.address}</span>
-                    )}
-                    <span className="stop-option-meta">
-                      {place.openingHours && (
-                        <span className="stop-option-meta-item">
-                          <Icon name="clock" size={13} />
-                          {place.openingHours}
-                        </span>
+        <div className="stop-dialog-list">
+          {loading ? (
+            <p className="stop-dialog-empty" role="status">Loading places…</p>
+          ) : alternatives.length === 0 && !error ? (
+            <p className="stop-dialog-empty">
+              <Icon name="info" size={16} />
+              No valid alternatives are open at this time. Your itinerary stays the same.
+            </p>
+          ) : filteredAlternatives.length === 0 && !error ? (
+            <p className="stop-dialog-empty">
+              <Icon name="info" size={16} />
+              No places match &ldquo;{searchQuery.trim()}&rdquo;. Clear the search to see all {alternatives.length} options.
+            </p>
+          ) : alternatives.length > 0 && (
+            <fieldset className="stop-options">
+              <legend className="stop-options-legend">
+                Valid alternatives for this time slot ({filteredAlternatives.length})
+              </legend>
+              {filteredAlternatives.map((place) => {
+                const isSelected = String(place.id) === String(selectedId)
+                const curated = isCuratedPlace(place)
+                return (
+                  <label
+                    key={place.id}
+                    className={`stop-option${isSelected ? ' is-selected' : ''}`}
+                  >
+                    <input
+                      type="radio"
+                      name="stop-alternative"
+                      value={place.id}
+                      checked={isSelected}
+                      onChange={() => setSelectedId(place.id)}
+                      disabled={updating}
+                    />
+                    <span className="stop-option-body">
+                      <span className="stop-option-name-row">
+                        <span className="stop-option-name">{place.name}</span>
+                        {curated && <span className="stop-option-curated">Curated</span>}
+                      </span>
+                      {place.address && (
+                        <span className="stop-option-address">{place.address}</span>
                       )}
-                      <span className={`cost-status ${costStatusClass(place)}`}>
-                        {priceLabel(place)}
+                      <span className="stop-option-meta">
+                        {place.openingHours && (
+                          <span className="stop-option-meta-item">
+                            <Icon name="clock" size={13} />
+                            {place.openingHours}
+                          </span>
+                        )}
+                        <span className={`cost-status ${costStatusClass(place)}`}>
+                          {priceLabel(place)}
+                        </span>
                       </span>
                     </span>
-                  </span>
-                </label>
-              )
-            })}
-          </fieldset>
-        )}
+                  </label>
+                )
+              })}
+            </fieldset>
+          )}
+        </div>
 
         {error && (
           <p className="stop-dialog-error" role="alert">
