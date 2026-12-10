@@ -58,6 +58,16 @@
             "estimatedCostVnd": null,
             "costStatus": "NO_DATA",
             "reason": "Additional test attraction"
+          },
+          {
+            "activityId": "D1-dinner",
+            "placeId": "DN-DIN-002",
+            "type": "dining",
+            "startTime": "19:00",
+            "endTime": "20:15",
+            "estimatedCostVnd": null,
+            "costStatus": "NO_DATA",
+            "reason": "Additional test dinner"
           }
         ],
         "travelLegs": [
@@ -82,6 +92,12 @@
           {
             "fromPlaceId": "DN-ATT-004",
             "toPlaceId": "DN-ATT-005",
+            "durationMin": null,
+            "distanceKm": null
+          },
+          {
+            "fromPlaceId": "DN-ATT-005",
+            "toPlaceId": "DN-DIN-002",
             "durationMin": null,
             "distanceKm": null
           }
@@ -140,6 +156,16 @@
             "estimatedCostVnd": null,
             "costStatus": "NO_DATA",
             "reason": "Additional test attraction"
+          },
+          {
+            "activityId": "D2-dinner",
+            "placeId": "DN-DIN-001",
+            "type": "dining",
+            "startTime": "19:00",
+            "endTime": "20:15",
+            "estimatedCostVnd": null,
+            "costStatus": "NO_DATA",
+            "reason": "Additional test dinner"
           }
         ],
         "travelLegs": [
@@ -164,6 +190,12 @@
           {
             "fromPlaceId": "DN-ATT-007",
             "toPlaceId": "DN-ATT-008",
+            "durationMin": null,
+            "distanceKm": null
+          },
+          {
+            "fromPlaceId": "DN-ATT-008",
+            "toPlaceId": "DN-DIN-001",
             "durationMin": null,
             "distanceKm": null
           }

@@ -6,6 +6,7 @@ error messages never include the key or raw upstream bodies.
 import copy
 import json
 import math
+import logging
 import os
 import time
 from collections.abc import Callable
@@ -13,6 +14,8 @@ from collections.abc import Callable
 import httpx
 
 from app.services.ai.prompt_templates import SYSTEM_PROMPT
+
+logger = logging.getLogger("uvicorn.error")
 
 DEFAULT_MODEL = "gpt-6-luna"
 BASE_URL = "https://freemodel.in/v1"
@@ -107,19 +110,33 @@ def request_text(
     timeout_s, max_retries = _settings(timeout_s, max_retries)
     base_url = (os.getenv("FREEMODEL_BASE_URL") or BASE_URL).rstrip("/")
     provider_name = "FreeModel"
+    from app.services.ai.prompt_templates import COMPACT_SYSTEM_PROMPT
+
+    compact_output = schema.get("title") == "CompactPlan"
+
+    active_system_prompt = (
+        COMPACT_SYSTEM_PROMPT
+        if compact_output
+        else SYSTEM_PROMPT
+    )
+
     parameters = copy.deepcopy(schema)
     for key in ("$schema", "title", "description"):
         parameters.pop(key, None)
     payload = {
         "model": model,
         "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT + "\nSubmit exactly one plan using submit_itinerary with the required fields. Do not return prose."},
+            {"role": "system", "content": active_system_prompt + "\nSubmit exactly one plan using submit_itinerary with the required fields. Do not return prose."},
             {"role": "user", "content": prompt},
         ],
         "temperature": 0.3,
         "tools": [{"type": "function", "function": {
             "name": FUNCTION_NAME,
-            "description": "Submit one CandidatePlan grounded only in the supplied dataset.",
+            "description": (
+                "Submit one CompactPlan grounded only in the supplied dataset."
+                if compact_output
+                else "Submit one CandidatePlan grounded only in the supplied dataset."
+            ),
             "parameters": parameters,
         }}],
         "tool_choice": {"type": "function", "function": {"name": FUNCTION_NAME}},
@@ -128,6 +145,13 @@ def request_text(
     client = httpx.Client(timeout=timeout_s) if owned else client
     try:
         for attempt in range(max_retries + 1):
+            started = time.perf_counter()
+
+            logger.info(
+                "[AI] START model=%s attempt=%s prompt_chars=%s timeout=%ss",
+                model, attempt + 1, len(prompt), timeout_s
+            )
+
             try:
                 response = client.post(
                     base_url + "/chat/completions", json=payload,
@@ -135,6 +159,11 @@ def request_text(
                     timeout=timeout_s, follow_redirects=False,
                 )
             except httpx.TimeoutException as exc:
+                logger.warning(
+                    "[AI] TIMEOUT elapsed=%.2fs phase=%s",
+                    time.perf_counter() - started,
+                    type(exc).__name__,
+                )
                 # An upstream POST may still be running/billed. Never repeat it.
                 raise AIError("TIMEOUT", f"{provider_name} request timed out; it was not retried", details={
                     "phase": type(exc).__name__, "timeout_seconds": timeout_s,
@@ -146,7 +175,19 @@ def request_text(
                     body = response.json()
                 except ValueError:
                     raise AIError("MALFORMED", f"{provider_name} returned an invalid JSON response", details={"reason": "invalid_response_json"}) from None
-                return _parse_arguments(body)
+                result = _parse_arguments(body)
+                usage = body.get("usage") or {}
+
+                logger.info(
+                    "[AI] SUCCESS elapsed=%.2fs input_tokens=%s "
+                    "output_tokens=%s total_tokens=%s",
+                    time.perf_counter() - started,
+                    usage.get("prompt_tokens"),
+                    usage.get("completion_tokens"),
+                    usage.get("total_tokens"),
+                )
+
+                return result
             failure = AIError("API_ERROR", f"{provider_name} returned HTTP {response.status_code}", response.status_code)
             # Never echo raw response bodies/headers; they may contain credentials.
             if response.status_code not in RETRY_STATUS or attempt >= max_retries:
