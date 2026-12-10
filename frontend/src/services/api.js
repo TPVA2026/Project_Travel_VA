@@ -458,7 +458,7 @@ export function collectActivitySources(plan) {
   }
   const cost = plan?.evaluation?.components?.cost
   for (const item of getCostItems(cost)) {
-    add(item?.activityId, item?.sourceUrl, item?.source)
+    add(item?.activityId, item?.sourceUrl || item?.source, item?.source)
   }
   for (const evidence of Array.isArray(cost?.costEvidence) ? cost.costEvidence : []) {
     add(evidence?.activityId, evidence?.source, evidence?.sourceLabel)
@@ -476,6 +476,7 @@ export function getCostItems(cost) {
     ? cost.projection.items
     : []
   const estimatedItems = Array.isArray(cost?.estimatedItems) ? cost.estimatedItems : []
+  const pricedItems = Array.isArray(cost?.pricedItems) ? cost.pricedItems : []
   const itemKey = (item) => JSON.stringify([
     item?.category ?? '',
     item?.activityId ?? '',
@@ -487,7 +488,7 @@ export function getCostItems(cost) {
 
   return [
     ...projectionItems,
-    ...estimatedItems.filter((item) => {
+    ...[...estimatedItems, ...pricedItems].filter((item) => {
       const key = itemKey(item)
       if (seen.has(key)) return false
       seen.add(key)
