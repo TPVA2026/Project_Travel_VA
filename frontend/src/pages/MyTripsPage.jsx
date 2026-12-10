@@ -255,20 +255,27 @@ export default function MyTripsPage() {
     [localTrips, cloudTrips]
   )
 
-  const removeTrip = async (tripId) => {
-    setDeletingId(tripId)
+  // Merged trips have no `id` field: `key` identifies the card, `savedTripId` the cloud copy.
+  const removeTrip = async (trip) => {
+    const { key, savedTripId } = trip
+    setDeletingId(key)
     setDeleteError(null)
     try {
-      await deleteSavedTrip(tripId)
-      setTrips((current) => current.filter((trip) => trip.id !== tripId))
+      if (savedTripId && user) {
+        try {
+          await deleteSavedTrip(savedTripId)
+        } catch (err) {
+          if (err?.status !== 404) throw err // already gone on the server: carry on
+        }
+        setCloudTrips((current) => current.filter((item) => String(item.id) !== String(savedTripId)))
+      }
+      if (trip.isLocal) {
+        deleteLocalTrip(trip.localId)
+        refreshLocalTrips()
+      }
       setConfirmingId(null)
     } catch (err) {
-      if (err?.status === 404) {
-        setTrips((current) => current.filter((trip) => trip.id !== tripId))
-        setConfirmingId(null)
-      } else {
-        setDeleteError({ id: tripId, message: err?.message || 'Could not delete this trip.' })
-      }
+      setDeleteError({ id: key, message: err?.message || 'Could not delete this trip.' })
     } finally {
       setDeletingId(null)
     }
@@ -489,27 +496,27 @@ export default function MyTripsPage() {
                     <span>Updated {formatSavedAt(trip.updatedAt)}</span>
                     {trip.isSynced && <span className="my-trip-sync-tag">Synced</span>}
                   </p>
-                  {confirmingId === trip.id ? (
+                  {confirmingId === trip.key ? (
                     <div className="my-trip-confirm" role="group" aria-label={`Delete ${trip.title}?`}>
                       <p>Delete this trip? This cannot be undone.</p>
-                      {deleteError?.id === trip.id && <p className="my-trip-confirm-error" role="alert">{deleteError.message}</p>}
+                      {deleteError?.id === trip.key && <p className="my-trip-confirm-error" role="alert">{deleteError.message}</p>}
                       <div className="my-trip-confirm-actions">
                         <button
                           type="button"
                           className="my-trip-confirm-cancel"
                           onClick={() => { setConfirmingId(null); setDeleteError(null) }}
-                          disabled={deletingId === trip.id}
+                          disabled={deletingId === trip.key}
                         >
                           Cancel
                         </button>
                         <button
                           type="button"
                           className="my-trip-confirm-delete"
-                          onClick={() => removeTrip(trip.id)}
-                          disabled={deletingId === trip.id}
+                          onClick={() => removeTrip(trip)}
+                          disabled={deletingId === trip.key}
                         >
                           <Icon name="trash" size={15} />
-                          {deletingId === trip.id ? 'Deleting…' : 'Delete'}
+                          {deletingId === trip.key ? 'Deleting…' : 'Delete'}
                         </button>
                       </div>
                     </div>
@@ -525,7 +532,7 @@ export default function MyTripsPage() {
                           <Icon name="arrowRight" size={15} />
                         </button>
                       ) : !trip.isLocal ? (
-                        <Link className="my-trip-open" to={`/selected?trip=${encodeURIComponent(trip.id)}`}>
+                        <Link className="my-trip-open" to={`/selected?trip=${encodeURIComponent(trip.savedTripId)}`}>
                           Open trip
                           <Icon name="arrowRight" size={16} />
                         </Link>
@@ -546,7 +553,7 @@ export default function MyTripsPage() {
                         <button
                           type="button"
                           className="my-trip-action-btn my-trip-action-btn--danger"
-                          onClick={() => handleDeleteLocal(trip)}
+                          onClick={() => (trip.savedTripId && user ? (setConfirmingId(trip.key), setDeleteError(null)) : handleDeleteLocal(trip))}
                           aria-label={`Delete ${trip.title}`}
                         >
                           <Icon name="trash" size={14} />
@@ -556,7 +563,7 @@ export default function MyTripsPage() {
                         <button
                           type="button"
                           className="my-trip-delete"
-                          onClick={() => { setConfirmingId(trip.id); setDeleteError(null) }}
+                          onClick={() => { setConfirmingId(trip.key); setDeleteError(null) }}
                           aria-label={`Delete ${trip.title}`}
                           title="Delete trip"
                         >
