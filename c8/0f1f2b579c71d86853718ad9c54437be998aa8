@@ -1,0 +1,18 @@
+frontend/src/components/input/TravelForm.interaction.test.mjs
+  h_a910a13e260132 364
+frontend/src/components/input/TravelForm.jsx
+  h_a910a13e260132 1004,1275-1323,1325-1326
+frontend/src/styles/wizard-m1.css
+  h_a910a13e260132 587-594
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c80f1f2b579c71d86853718ad9c54437be998aa8",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
