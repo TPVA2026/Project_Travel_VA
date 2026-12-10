@@ -1,6 +1,7 @@
 """Verify file access, rather than merely filtering a fully loaded dataset."""
 
 import json
+from compact_test_helpers import to_compact
 from pathlib import Path
 from unittest.mock import Mock
 
@@ -115,7 +116,58 @@ def test_generate_evaluate_rank_pipeline_and_place_names_never_read_other_folder
                     "distanceKm": None,
                 })
 
-    monkeypatch.setattr(itinerary_generator, "request_text", Mock(return_value=json.dumps(body["plan"])))
+
+    # Add two distinct dining places per day.
+    meals = [
+        ("REST_H_01", 35000, "REST_H_02", 50000),
+        ("REST_H_08", 67500, "REST_H_04", 17500),
+        ("REST_H_04", 17500, "REST_H_01", 35000),
+    ]
+
+    for day, meal in zip(body["plan"]["days"], meals):
+        lunch_id, lunch_price, dinner_id, dinner_price = meal
+        number = day["dayNumber"]
+
+        first = day["activities"][0]["placeId"]
+        last = day["activities"][-1]["placeId"]
+
+        day["activities"].insert(0, {
+            "activityId": f"d{number}-lunch",
+            "placeId": lunch_id,
+            "type": "dining",
+            "startTime": "11:00",
+            "endTime": "12:00",
+            "estimatedCostVnd": lunch_price,
+            "costStatus": "UNVERIFIED",
+            "reason": "Acceptance fixture lunch",
+        })
+
+        day["activities"].append({
+            "activityId": f"d{number}-dinner",
+            "placeId": dinner_id,
+            "type": "dining",
+            "startTime": "18:00",
+            "endTime": "19:00",
+            "estimatedCostVnd": dinner_price,
+            "costStatus": "UNVERIFIED",
+            "reason": "Acceptance fixture dinner",
+        })
+
+        day["travelLegs"].insert(0, {
+            "fromPlaceId": lunch_id,
+            "toPlaceId": first,
+            "durationMin": None,
+            "distanceKm": None,
+        })
+
+        day["travelLegs"].append({
+            "fromPlaceId": last,
+            "toPlaceId": dinner_id,
+            "durationMin": None,
+            "distanceKm": None,
+        })
+
+    monkeypatch.setattr(itinerary_generator, "request_text", Mock(return_value=json.dumps(to_compact(body["plan"]))))
     opened = watch_hue_files(monkeypatch)
     client = TestClient(app)
     assert client.post("/api/v1/requests/validate", json=body["request"]).status_code == 200

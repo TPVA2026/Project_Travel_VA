@@ -1,6 +1,7 @@
 """Client flow through generate, evaluate and rank; no external AI."""
 from copy import deepcopy
 import json
+from compact_test_helpers import to_compact
 from unittest.mock import Mock
 
 import pytest
@@ -71,6 +72,42 @@ def pipeline(m4_case, monkeypatch):
             "distanceKm": 1,
         })
 
+
+    previous = day["activities"][-1]["placeId"]
+
+    dataset["dining"].append({
+        "id": "r2",
+        "destinationId": "HUE",
+        "avgPricePerPersonVnd": 0,
+        "openingHours": "08:00 - 22:00",
+        "durationMin": 60,
+    })
+
+    day["activities"].append({
+        "activityId": "extra-dinner",
+        "placeId": "r2",
+        "type": "dining",
+        "startTime": "18:00",
+        "endTime": "19:00",
+        "estimatedCostVnd": 0,
+        "costStatus": "KNOWN",
+        "reason": "Test dinner",
+    })
+
+    dataset["travel_matrix"].append({
+        "from": previous,
+        "to": "r2",
+        "durationMin": 10,
+        "distanceKm": 1,
+    })
+
+    day["travelLegs"].append({
+        "fromPlaceId": previous,
+        "toPlaceId": "r2",
+        "durationMin": 10,
+        "distanceKm": 1,
+    })
+
     request["departureLocation"] = " Hue "
     request["budget"]["currency"] = " vnd "
     request["preferences"] = {"destination": "HUE"}
@@ -78,7 +115,29 @@ def pipeline(m4_case, monkeypatch):
         place["destinationId"] = "HUE"
     monkeypatch.setattr(generator, "load_dataset", lambda **kwargs: dataset)
     monkeypatch.setattr(planning, "load_dataset", lambda **kwargs: dataset)
-    text = Mock(side_effect=lambda *args, **kwargs: json.dumps(plan))
+    def fake_llm(*args, **kwargs):
+        if args[1].get("title") != "CompactPlan":
+            return json.dumps(plan)
+
+        compact = to_compact(plan)
+
+        # Preserve deliberately invalid AI fields.
+        if "verified" in plan:
+            compact["verified"] = plan["verified"]
+
+        for full_day, compact_day in zip(
+            plan["days"], compact["days"]
+        ):
+            for full_activity, compact_activity in zip(
+                full_day["activities"],
+                compact_day["activities"],
+            ):
+                if full_activity["estimatedCostVnd"] == 101:
+                    compact_activity["estimatedCostVnd"] = 101
+
+        return json.dumps(compact)
+
+    text = Mock(side_effect=fake_llm)
     monkeypatch.setattr(generator, "request_text", text)
     prompt = Mock(wraps=generator.build_prompt)
     monkeypatch.setattr(generator, "build_prompt", prompt)
@@ -96,10 +155,43 @@ def test_generate_evaluate_rank_pipeline(pipeline, case):
         dataset["travel_matrix"] = []
         for leg in plan["days"][0]["travelLegs"]:
             leg.update(durationMin=None, distanceKm=None)
+    if case == "valid":
+        for place in dataset["dining"]:
+            if place["id"] == "r1":
+                place["unverifiedFields"] = ["avgPricePerPersonVnd"]
+
+    if case == "valid":
+        for day in plan["days"]:
+            for activity in day["activities"]:
+                if activity["placeId"] == "r1":
+                    activity["costStatus"] = "UNVERIFIED"
+
     before = deepcopy((request, plan, dataset))
     generated = client.post("/itineraries/generate", json=request)
     assert generated.status_code == 200
-    assert generated.json() == {"status": "UNVERIFIED", "plan": plan}
+    assert generated.json()["status"] == "UNVERIFIED"
+
+    hydrated = generated.json()["plan"]
+
+    assert generator.validate_schema(hydrated) == []
+    assert to_compact(hydrated) == to_compact(plan)
+
+    for actual_day, expected_day in zip(
+        hydrated["days"], plan["days"]
+    ):
+        assert actual_day["date"] == expected_day["date"]
+        assert actual_day["travelLegs"] == expected_day["travelLegs"]
+
+        for actual, expected in zip(
+            actual_day["activities"],
+            expected_day["activities"],
+        ):
+            for field in (
+                "type",
+                "estimatedCostVnd",
+                "costStatus",
+            ):
+                assert actual[field] == expected[field]
     text.assert_called_once()
     normalized = prompt.call_args.args[0]
     assert normalized["departureLocation"] == "Hue"
