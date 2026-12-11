@@ -225,6 +225,61 @@ def _rank_places(places: list, request: dict) -> list:
 
     return sorted(places, key=score)
 
+
+def _rank_imported_by_accessibility(
+    places, dining, dataset
+):
+    """Prefer imported places with practical dining access.
+
+    Routing estimates are selection hints, not verified evidence.
+    Preserve the existing preference ranking within each tier.
+    """
+    if not dining:
+        return places
+
+    from app.services.ai.indexed_routes import IndexedRoutes
+
+    indexed = IndexedRoutes(dataset)
+
+    def accessibility(place):
+        durations = []
+
+        for restaurant in dining:
+            outward = indexed.estimate(
+                place.id, restaurant.id
+            )
+
+            inward = indexed.estimate(
+                restaurant.id, place.id
+            )
+
+            if outward is None or inward is None:
+                continue
+
+            a = outward.get("durationMin")
+            b = inward.get("durationMin")
+
+            if a is None or b is None:
+                continue
+
+            durations.append(max(a, b))
+
+        if not durations:
+            return (3, float("inf"))
+
+        nearest = min(durations)
+
+        if nearest <= 30:
+            return (0, 0)
+
+        if nearest <= 60:
+            return (1, nearest)
+
+        return (2, nearest)
+
+    return sorted(places, key=accessibility)
+
+
 def _planning_place(place) -> dict:
     data = place.model_dump(by_alias=True)
     data["openingHours"] = normalize_opening_hours(data)
@@ -236,7 +291,14 @@ def _planning_place(place) -> dict:
     return data
 
 
-def build_context(request: dict, dataset: dict, *, limit_places: bool = True) -> dict:
+def build_context(
+    request: dict,
+    dataset: dict,
+    *,
+    limit_places: bool = True,
+    theme_hint: str | None = None,
+    previous_plans: list[dict] | None = None,
+) -> dict:
     wanted = request_destination(request) if isinstance(request, dict) else None
 
     destinations = _unique(_parse(_Destination, dataset.get("destinations"), "destination"), set(), "destination")
@@ -272,8 +334,53 @@ def build_context(request: dict, dataset: dict, *, limit_places: bool = True) ->
         curated = _rank_places(curated, request)
         imported = _rank_places(imported, request)
 
+        if theme_hint and imported:
+            from app.services.ai.prompt_templates import (
+                theme_place_preferences,
+            )
+
+            ranked = theme_place_preferences(
+                {
+                    "attractions": [
+                        p.model_dump(by_alias=True)
+                        for p in imported
+                    ],
+                    "dining": [],
+                },
+                theme_hint,
+                previous_plans=previous_plans,
+                attraction_limit=len(imported),
+                include_unmatched=True,
+            )
+
+            positions = {
+                pid: i
+                for i, pid in enumerate(
+                    ranked["preferredAttractionIds"]
+                )
+            }
+
+            imported = sorted(
+                imported,
+                key=lambda p: positions.get(
+                    p.id, len(positions)
+                ),
+            )
+
+        imported = _rank_imported_by_accessibility(
+            imported, dining, dataset
+        )
+
         # Curated places come first. Imported POIs are added only when there are
         # too few curated places to fill MIN_DAILY_PLACES on every day.
+        from app.services.ai.poi_deduplication import (
+            deduplicate_imported,
+        )
+
+        imported = deduplicate_imported(
+            curated, imported
+        )
+
         attractions = curated + imported[:_imported_limit(request, len(curated))]
 
     dining = _rank_places(dining, request)
@@ -312,6 +419,61 @@ def build_context(request: dict, dataset: dict, *, limit_places: bool = True) ->
         "dining": [_planning_place(p) for p in dining],
         "travelMatrix": [leg.model_dump(by_alias=True) for leg in legs],
         **({"hotels": [h.model_dump() for h in hotels]} if hotels else {}),
+    }
+
+
+def planning_travel_times(context: dict, dataset: dict) -> dict:
+    """Supply compact M4-compatible travel estimates for scheduling only."""
+
+    attractions = sorted({
+        p["id"] for p in context.get("attractions", [])
+    })
+
+    dining = sorted({
+        p["id"] for p in context.get("dining", [])
+    })
+
+    from app.services.ai.indexed_routes import IndexedRoutes
+
+    indexed = IndexedRoutes(dataset)
+
+    ids = sorted(supported_place_ids(context))
+    rows = []
+
+    for origin in ids:
+        for targets, limit in [(attractions, 5), (dining, 3)]:
+            nearby = []
+
+            for target in targets:
+                if origin == target:
+                    continue
+
+                estimate = indexed.estimate(origin, target)
+
+                if estimate is None:
+                    continue
+
+                duration = estimate.get("durationMin")
+
+                if duration is None:
+                    continue
+
+                nearby.append([
+                    origin,
+                    target,
+                    duration,
+                    estimate.get("estimated", True),
+                ])
+
+            nearby.sort(key=lambda row: (
+                row[2], row[3], row[1]
+            ))
+
+            rows.extend(nearby[:limit])
+
+    return {
+        "columns": ["from", "to", "durationMin", "estimated"],
+        "rows": rows,
     }
 
 

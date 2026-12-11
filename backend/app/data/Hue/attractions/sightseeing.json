@@ -3886,7 +3886,7 @@
     "rate": 1,
     "latitude": 16.460529327392578,
     "longitude": 107.58316040039062,
-    "priceVnd": 10000,
+    "priceVnd": 0,
     "durationMin": null,
     "openingHours": "Open access; no fixed daily hours confirmed (estimated; unverified)",
     "cityEn": "Hue",
@@ -3896,26 +3896,18 @@
     "introSources": [
       "https://opentripmap.com/en/card/N4709651590"
     ],
-    "priceStatus": "ESTIMATED",
-    "priceReviewCategory": "planning_estimate",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "confirmed_free_access",
     "priceScope": "perPerson",
-    "priceScopeNotes": "Planning estimate for an ordinary map point (0–20,000 VND/person); assumes no separate ticket unless a parent-attraction ticket applies.",
-    "priceRangeVnd": {
-      "note": "Planning estimate for an ordinary map point (0–20,000 VND/person); assumes no separate ticket unless a parent-attraction ticket applies.",
-      "scope": "perPerson",
-      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
-      "min": 0,
-      "max": 20000,
-      "checkedOn": "2026-12-09",
-      "status": "ESTIMATED"
-    },
+    "priceScopeNotes": "Admission is free; campus access depends on school opening and guard permission. Optional purchases, parking and other spend are excluded.",
+    "priceRangeVnd": null,
     "priceReferences": [
       {
         "scope": "perPerson",
-        "status": "ESTIMATED",
-        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "status": "VERIFIED",
+        "source": "https://tripmap.vn/en/news-truong_quoc_hoc_hue_tuong_do_hoa_diep_anh_dao_va_hon_mot_the-a684bb81.html",
         "checkedOn": "2026-12-09",
-        "note": "Planning estimate for an ordinary map point (0–20,000 VND/person); assumes no separate ticket unless a parent-attraction ticket applies."
+        "note": "Visitor guide reports free entry; campus access depends on school opening and guard permission."
       }
     ],
     "openingHoursEn": "Open access; no fixed daily hours confirmed (estimated; unverified)",

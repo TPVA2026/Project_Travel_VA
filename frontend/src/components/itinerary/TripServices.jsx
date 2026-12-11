@@ -114,7 +114,7 @@ function StayCard({ item }) {
           <ServiceTitle
             id="trip-stay-heading"
             title={item ? title : 'No stay data'}
-            sourceUrl={item?.sourceUrl}
+            sourceUrl={item?.sourceUrl || item?.source}
             sourceLabel={item?.source}
           />
           {item && (room || item.status) && (
@@ -157,6 +157,7 @@ function TransportCard({ item }) {
   const kind = transportKind(item)
   const title = serviceTitle(item?.name)
   const excluded = excludedLabels(item)
+  const perPersonFare = item?.perPersonVnd ?? item?.perPersonOneWayVnd
   const fareNote = item?.serviceFeesIncluded === true
     ? 'Service fees are included in this reference fare.'
     : item?.serviceFeesIncluded === false
@@ -174,7 +175,7 @@ function TransportCard({ item }) {
           <ServiceTitle
             id="trip-transport-heading"
             title={item ? title : 'No transport data'}
-            sourceUrl={item?.sourceUrl}
+            sourceUrl={item?.sourceUrl || item?.source}
             sourceLabel={item?.source}
           />
           <div className="service-subline">
@@ -189,11 +190,17 @@ function TransportCard({ item }) {
           <div className="service-stats">
             <Stat label="Travelers" value={countLabel(item.travelers, 'person', 'people')} />
             <Stat label="Direction" value={tripTypeLabel(item.tripType)} />
-            <Stat label="Per person" value={money(item.perPersonVnd)} />
+            <Stat
+              label={item.perPersonVnd == null && item.perPersonOneWayVnd != null
+                ? 'One-way/person'
+                : 'Per person'}
+              value={money(perPersonFare)}
+            />
             <Stat label="Estimated transport subtotal" value={money(item.amountVnd)} />
           </div>
           <p className="service-note">
             {fareNote}
+            {item.basis ? ` ${item.basis}` : ''}
             {excluded.length > 0 ? ` Not included: ${excluded.join(', ')}.` : ''}
             {' '}Availability is not confirmed for your travel dates.
           </p>

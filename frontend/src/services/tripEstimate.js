@@ -1,4 +1,4 @@
-import { collectTravelLegs, getPlanServiceItems } from './api.js'
+import { collectTravelLegs, getCostItems, getPlanServiceItems } from './api.js'
 import { knownTotal } from './mockData.js'
 
 const CATEGORY_LABELS = {
@@ -87,7 +87,7 @@ export function formatMissingCostList(items, resolveName) {
 export function getPlanEstimate(plan) {
   const cost = plan?.evaluation?.components?.cost || null
   const projection = cost?.projection || null
-  const projectionItems = Array.isArray(projection?.items) ? projection.items : []
+  const projectionItems = getCostItems(cost)
   const breakdown = cost?.breakdown || plan?.costs || {}
   const fallback = plan ? knownTotal(plan) : { total: null, missing: [] }
   const known = cost?.known_total ?? (plan?.costs ? fallback.total : null)

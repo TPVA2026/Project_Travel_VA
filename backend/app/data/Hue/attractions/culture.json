@@ -1607,9 +1607,7 @@
     },
     "addressNote": "Administrative names follow the source article. Current boundaries remain unverified.",
     "preferredSourceUrl": "https://hue.aeonmall-vietnam.com/cam-nang-aeon-mall-hue/lang-non-tay-ho.html",
-    "unverifiedFields": [
-      "priceScope"
-    ],
+    "unverifiedFields": [],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
     "source": "https://hue.aeonmall-vietnam.com/cam-nang-aeon-mall-hue/lang-non-tay-ho.html",
@@ -1693,7 +1691,7 @@
       "https://hue.aeonmall-vietnam.com/cam-nang-aeon-mall-hue/lang-non-tay-ho.html"
     ],
     "priceStatus": "VERIFIED",
-    "priceScopeNotes": "Admission only; optional workshop, purchases, parking and other spend are excluded.",
+    "priceScopeNotes": "No admission charge for visiting the village; optional purchases and workshop costs are excluded.",
     "priceReferences": [
       {
         "scope": "perPerson",
@@ -1932,11 +1930,7 @@
     "preferredSourceUrl": "https://vinpearl.com/vi/ghe-tham-truong-quoc-hoc-hue-diem-check-in-noi-tieng-co-do",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin",
-      "priceVnd",
-      "priceScope",
-      "ticketPricesVnd.adult",
-      "ticketPricesVnd.child"
+      "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
@@ -2010,7 +2004,7 @@
       "https://vinpearl.com/vi/ghe-tham-truong-quoc-hoc-hue-diem-check-in-noi-tieng-co-do"
     ],
     "priceStatus": "VERIFIED",
-    "priceScopeNotes": "Admission only; optional workshop, purchases, parking and other spend are excluded.",
+    "priceScopeNotes": "Admission is free; campus access depends on school opening and guard permission. Optional purchases, parking and other spend are excluded.",
     "priceReferences": [
       {
         "scope": "perPerson",
@@ -2862,11 +2856,7 @@
     "unverifiedFields": [
       "openingHours",
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin",
-      "priceVnd",
-      "priceScope",
-      "ticketPricesVnd.adult",
-      "ticketPricesVnd.child"
+      "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
@@ -2924,7 +2914,7 @@
       "https://vinpearl.com/vi/cau-trang-tien-hue-chung-nhan-lich-su-dep-mai-theo-thoi-gian"
     ],
     "priceStatus": "VERIFIED",
-    "priceScopeNotes": "Admission only; optional workshop, purchases, parking and other spend are excluded.",
+    "priceScopeNotes": "Public bridge/location; no admission charge. Transport and parking costs are excluded.",
     "priceReferences": [
       {
         "scope": "perPerson",
@@ -10333,7 +10323,7 @@
     "rate": 1,
     "latitude": 16.46094512939453,
     "longitude": 107.58253479003906,
-    "priceVnd": 25000,
+    "priceVnd": 0,
     "durationMin": null,
     "openingHours": "Approx. 7:00 AM–5:00 PM daily (estimated; unverified)",
     "cityEn": "Hue",
@@ -10343,26 +10333,18 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5299153429"
     ],
-    "priceStatus": "ESTIMATED",
-    "priceReviewCategory": "planning_estimate",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "confirmed_free_access",
     "priceScope": "perPerson",
-    "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
-    "priceRangeVnd": {
-      "note": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
-      "scope": "perPerson",
-      "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
-      "min": 0,
-      "max": 50000,
-      "checkedOn": "2026-12-09",
-      "status": "ESTIMATED"
-    },
+    "priceScopeNotes": "This mapped memorial is within the Quoc Hoc campus; admission is free, subject to school opening and guard permission. Optional purchases and parking are excluded.",
+    "priceRangeVnd": null,
     "priceReferences": [
       {
         "scope": "perPerson",
-        "status": "ESTIMATED",
-        "source": "https://phongphu.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/Gia-ve-tham-quan/tb/Gia-ve-tham-quan-Quan-the-di-tich-Co-do-Hue-160018?page=1",
+        "status": "VERIFIED",
+        "source": "https://tripmap.vn/en/news-truong_quoc_hoc_hue_tuong_do_hoa_diep_anh_dao_va_hon_mot_the-a684bb81.html",
         "checkedOn": "2026-12-09",
-        "note": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed."
+        "note": "Visitor guide reports free entry; campus access depends on school opening and guard permission."
       }
     ],
     "openingHoursEn": "Approx. 7:00 AM–5:00 PM daily (estimated; unverified)",

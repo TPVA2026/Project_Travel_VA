@@ -26,6 +26,7 @@ import {
   formatCostRange,
   formatReason,
   generateItinerary,
+  getCostItems,
   getCandidateCost,
   getCandidateRanking,
   getCandidateWarnings,
@@ -136,6 +137,77 @@ test('activity sources and trip services are read from backend fields safely', (
   assert.equal(legs.length, 2)
   assert.equal(legs[0].dayNumber, 1)
   assert.equal(legs[1].dayNumber, 2)
+})
+
+test('trip services read selected hotel and transport from pricedItems when projection omits them', () => {
+  const services = getPlanServiceItems({
+    evaluation: {
+      components: {
+        cost: {
+          projection: { items: [] },
+          pricedItems: [
+            {
+              category: 'accommodation',
+              referenceId: 'HOTEL_VN_68_SLEEP_BOX_DALAT',
+              name: 'Sleep Box Dalat',
+              amountVnd: 200000,
+              unitPriceVnd: 200000,
+              rooms: 1,
+              nights: 1,
+              source: 'User-provided table',
+            },
+            {
+              category: 'transport',
+              referenceId: 'TPVA83_LAMDONG_TRANSPORT_01',
+              name: 'Ho Chi Minh City → Da Lat (bus, round trip)',
+              amountVnd: 996000,
+              perPersonOneWayVnd: 249000,
+              travelers: 2,
+              source: 'https://example.com/fare',
+            },
+          ],
+        },
+      },
+    },
+  })
+
+  assert.equal(services.stay.name, 'Sleep Box Dalat')
+  assert.equal(services.stay.amountVnd, 200000)
+  assert.equal(services.stay.unitPriceVnd, 200000)
+  assert.equal(services.transport.name, 'Ho Chi Minh City → Da Lat (bus, round trip)')
+  assert.equal(services.transport.amountVnd, 996000)
+  assert.equal(services.transport.perPersonOneWayVnd, 249000)
+})
+
+test('cost items do not double-count an estimate also present in the projection', () => {
+  const hotel = {
+    category: 'accommodation',
+    hotelId: 'hotel-1',
+    name: 'Selected Hotel',
+    amountVnd: 2380952,
+  }
+  const cost = {
+    projection: { items: [hotel] },
+    pricedItems: [hotel, {
+      category: 'transport',
+      referenceId: 'transport-1',
+      amountVnd: 1000000,
+    }],
+  }
+
+  assert.deepEqual(getCostItems(cost), [hotel, cost.pricedItems[1]])
+})
+
+test('accommodation total uses rooms and nights instead of the nightly amount field', () => {
+  const stay = {
+    category: 'accommodation',
+    unitPriceVnd: 500000,
+    rooms: 2,
+    nights: 3,
+    amountVnd: 500000,
+  }
+
+  assert.equal(getCostItems({ pricedItems: [stay] })[0].amountVnd, 3000000)
 })
 
 function jsonResponse(body, status = 200) {
@@ -1077,8 +1149,9 @@ test('formatReason prefers the backend userMessage over the developer message', 
 })
 
 test('formatCostRange keeps an open max and tells free from unknown', () => {
-  assert.equal(formatCostRange({ min: 260000, max: null }), 'From 260,000 VND')
-  assert.equal(formatCostRange({ min: 260000, max: 340000 }), '260,000 – 340,000 VND')
+  assert.equal(formatCostRange({ min: 260000, max: null }), 'From 300,000 VND')
+  assert.equal(formatCostRange({ min: 260000, max: 340000 }), '300,000 VND')
+  assert.equal(formatCostRange({ min: 260000, max: 460000 }), '300,000 – 500,000 VND')
   assert.equal(formatCostRange({ min: 0, max: 0 }), '0 VND')
   assert.equal(formatCostRange({ min: null, max: null }), null)
   assert.equal(formatCostRange(null), null)

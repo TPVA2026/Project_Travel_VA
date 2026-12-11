@@ -235,7 +235,21 @@ export const MOCK_PLANS = [
 ]
 
 // Currency and formatting helper (null = unverified, NEVER converted to 0)
-export const fmtMoney = (v) => (v == null ? 'Unverified' : `${Number(v).toLocaleString('en-US')} VND`)
+export function roundVnd100k(v) {
+  if (v == null || v === '') return null
+  const n = Number(v)
+  if (!Number.isFinite(n)) return null
+  const sign = n < 0 ? -1 : 1
+  const abs = Math.abs(n)
+  const base = Math.floor(abs / 100000) * 100000
+  const rem = abs - base
+  return sign * (rem >= 50000 ? base + 100000 : base)
+}
+
+export const fmtMoney = (v) => {
+  const rounded = roundVnd100k(v)
+  return rounded == null ? 'Unverified' : `${rounded.toLocaleString('en-US')} VND`
+}
 
 export function knownTotal(plan) {
   if (!plan?.costs) return { total: 0, missing: [] }

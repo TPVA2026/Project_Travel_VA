@@ -10,6 +10,9 @@ Trip -> draft/generate/save B -> reopen A. Plus: not signed in, two accounts,
 LLM failure after the first plan, and Back on a draft.
 """
 import json
+from types import SimpleNamespace
+from compact_test_helpers import to_compact
+from app.services.ai import compact_plan
 from copy import deepcopy
 from itertools import count
 
@@ -38,7 +41,7 @@ SLOTS = (("08:00", "08:45"), ("09:00", "09:45"), ("10:00", "10:45"), ("11:00", "
 
 def place_ids(index):
     """Plan `index` visits its own four attractions, then its own restaurant."""
-    return [f"s{index}-{n}" for n in range(1, 5)] + [f"r{index}"]
+    return [f"s{index}-{n}" for n in range(1, 5)] + [f"r{index}", f"r{index}-2"]
 
 
 def plan_for(index):
@@ -53,6 +56,16 @@ def plan_for(index):
     activities.append({"activityId": "a5", "placeId": ids[4], "type": "dining",
                        "startTime": "12:00", "endTime": "13:00", "estimatedCostVnd": 50,
                        "costStatus": "KNOWN", "reason": "Lunch"})
+    activities.append({
+        "activityId": "a6",
+        "placeId": ids[5],
+        "type": "dining",
+        "startTime": "18:00",
+        "endTime": "19:00",
+        "estimatedCostVnd": 50,
+        "costStatus": "KNOWN",
+        "reason": "Dinner",
+    })
     legs = [{"fromPlaceId": a, "toPlaceId": b, "durationMin": 10, "distanceKm": 2}
             for a, b in zip(ids, ids[1:])]
     return {
@@ -97,10 +110,26 @@ def world(tmp_path, monkeypatch):
                                    for pid in ids[:4]]
         dataset["dining"].append({"id": ids[4], "destinationId": "HUE", "avgPricePerPersonVnd": 50,
                                   "openingHours": "08:00 - 22:00"})
+        dataset["dining"].append({
+            "id": ids[5],
+            "destinationId": "HUE",
+            "avgPricePerPersonVnd": 50,
+            "openingHours": "08:00 - 22:00",
+        })
         dataset["travel_matrix"] += [{"from": a, "to": b, "durationMin": 10, "distanceKm": 2}
                                      for a, b in zip(ids, ids[1:])]
     monkeypatch.setattr(planning, "load_dataset", lambda **kwargs: dataset)
     monkeypatch.setattr(generator, "load_dataset", lambda **kwargs: dataset)
+
+    original_hydrate = compact_plan.hydrate_plan
+
+    def hydrate(raw, context, start_date):
+        result = original_hydrate(raw, context, start_date)
+        index = int(raw["title"].split()[-1])
+        result["planId"] = f"plan-{index}"
+        return result
+
+    monkeypatch.setattr(generator, "hydrate_plan", hydrate)
 
     llm = {"calls": count(1), "fail_from": None, "error": None}
 
@@ -108,7 +137,10 @@ def world(tmp_path, monkeypatch):
         index = next(llm["calls"])
         if llm["fail_from"] is not None and index >= llm["fail_from"]:
             raise llm["error"]
-        return json.dumps(plan_for(index))
+        candidate = plan_for(index)
+        if args[1].get("title") == "CompactPlan":
+            return json.dumps(to_compact(candidate))
+        return json.dumps(candidate)
 
     monkeypatch.setattr(generator, "request_text", fake_llm)
 
@@ -131,7 +163,11 @@ def quote_first_plan(dataset, request):
     """Trusted transport/lodging quote for plan-1, so one plan can be FEASIBLE."""
     dataset["supplementalCostQuotes"] = [{
         "request": validate_travel_request(request).model_dump(mode="json", by_alias=True),
-        "plan": CandidatePlan.model_validate(plan_for(1)).model_dump(mode="json"),
+        "plan": generator.hydrate_plan(
+            to_compact(plan_for(1)),
+            generator.prepare_generation_context(request, dataset),
+            request["travelPeriod"]["startDate"],
+        ),
         "costs": {"transport": {**VERIFIED, "amount": 100}, "accommodation": {**VERIFIED, "amount": 0}},
     }]
 
@@ -147,6 +183,12 @@ def test_full_flow_two_trips_and_reopen(world):
     token = "token-a"
     request_a = travel_request("trip-aaaa0001", "Huế · 12/2026")
     quote_first_plan(dataset, request_a)
+
+    # Plan 2 intentionally lacks verified dining cost.
+    for place in dataset["dining"]:
+        if place["id"] == "r2":
+            place["unverifiedFields"] = ["avgPricePerPersonVnd"]
+
 
     # 1. Signed in, the form is saved as a draft under the form's tripId.
     draft = client.put("/api/trips/trip-aaaa0001/draft", headers=headers(token),

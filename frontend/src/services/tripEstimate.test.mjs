@@ -45,6 +45,76 @@ test('projected subtotal is the estimate and known partial costs are not added t
   assert.equal(estimate.budget, null)
 })
 
+test('estimated hotel and transport items are included when absent from projection items', () => {
+  const plan = {
+    days: [],
+    evaluation: {
+      components: {
+        cost: {
+          known_total: 3380952,
+          missing_costs: [],
+          breakdown: { accommodation: 2380952, transport: 1000000 },
+          projection: {
+            subtotalVnd: 3380952,
+            totalVnd: 3380952,
+            uncovered: [],
+            items: [],
+          },
+          estimatedItems: [
+            {
+              category: 'accommodation',
+              hotelId: 'hotel-1',
+              name: 'Selected Hotel',
+              amountVnd: 2380952,
+            },
+            {
+              category: 'transport',
+              referenceId: 'transport-1',
+              name: 'Coach',
+              amountVnd: 1000000,
+            },
+          ],
+        },
+      },
+    },
+  }
+
+  const estimate = getPlanEstimate(plan)
+  assert.equal(estimate.stay, 2380952)
+  assert.equal(estimate.transport, 1000000)
+  assert.equal(estimate.estimatedTotal, 3380952)
+  assert.equal(estimate.complete, true)
+})
+
+test('stay estimate multiplies nightly price by rooms and nights', () => {
+  const estimate = getPlanEstimate({
+    evaluation: {
+      components: {
+        cost: {
+          known_total: 3000000,
+          missing_costs: [],
+          projection: {
+            subtotalVnd: 3000000,
+            totalVnd: 3000000,
+            uncovered: [],
+            items: [],
+          },
+          pricedItems: [{
+            category: 'accommodation',
+            unitPriceVnd: 500000,
+            rooms: 2,
+            nights: 3,
+            amountVnd: 500000,
+          }],
+        },
+      },
+    },
+  })
+
+  assert.equal(estimate.stay, 3000000)
+  assert.equal(estimate.estimatedTotal, 3000000)
+})
+
 test('missing costs stay null or excluded instead of becoming zero', () => {
   const plan = {
     evaluation: {
@@ -132,4 +202,21 @@ test('checklist items follow the available stay, transport, and activity data', 
     ['room-transport-prices', 'opening-hours', 'travel-times']
   )
   assert.equal(transportItems[0].title, 'Confirm transport prices')
+})
+
+import { fmtMoney, roundVnd100k } from './mockData.js'
+
+test('roundVnd100k rounds >= 50,000 up to 100,000 and < 50,000 down to 00,000', () => {
+  assert.equal(roundVnd100k(4180952), 4200000)
+  assert.equal(roundVnd100k(2380952), 2400000)
+  assert.equal(roundVnd100k(1190476), 1200000)
+  assert.equal(roundVnd100k(2350000), 2400000)
+  assert.equal(roundVnd100k(2349999), 2300000)
+  assert.equal(roundVnd100k(50000), 100000)
+  assert.equal(roundVnd100k(49999), 0)
+  assert.equal(roundVnd100k(0), 0)
+  assert.equal(roundVnd100k(null), null)
+  assert.equal(fmtMoney(4180952), '4,200,000 VND')
+  assert.equal(fmtMoney(2340000), '2,300,000 VND')
+  assert.equal(fmtMoney(null), 'Unverified')
 })

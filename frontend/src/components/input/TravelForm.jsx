@@ -58,7 +58,6 @@ const FIELD_STEP = {
 const QUICK_EXAMPLES = [
   {
     id: "danang-2d",
-    label: "Đà Nẵng · 2 days · 5M VND",
     departureLocation: "Hồ Chí Minh",
     destination: "Đà Nẵng",
     offsetDays: 7,
@@ -71,7 +70,6 @@ const QUICK_EXAMPLES = [
   },
   {
     id: "hue-3d",
-    label: "Huế · 3 days · 6M VND",
     departureLocation: "Hồ Chí Minh",
     destination: "Huế",
     offsetDays: 10,
@@ -83,6 +81,32 @@ const QUICK_EXAMPLES = [
     tripPace: "relaxed",
   },
 ];
+
+function formatExampleBudget(amount) {
+  const value = Number(amount);
+  if (Number.isInteger(value) && value >= 1_000_000 && value % 1_000_000 === 0) {
+    return `${value / 1_000_000}M VND`;
+  }
+  return `${formatBudgetInput(String(amount))} VND`;
+}
+
+function exampleSummary(example) {
+  const interestLabels = INTERESTS
+    .filter(([type]) => (example.interests ?? []).includes(type))
+    .map(([, label]) => label)
+    .join(", ");
+  const scopeLabel = example.budgetScope === "perPerson" ? "per person" : "group";
+  const dayLabel = Number(example.durationDays) === 1 ? "day" : "days";
+  const travelerLabel = Number(example.travelerCount) === 1 ? "traveler" : "travelers";
+  return [
+    `${example.departureLocation} → ${example.destination}`,
+    `${example.durationDays} ${dayLabel}`,
+    `${example.travelerCount} ${travelerLabel}`,
+    `${formatExampleBudget(example.budgetAmount)} (${scopeLabel})`,
+    interestLabels,
+    `${paceLabel(example.tripPace || DEFAULT_TRIP_PACE)} pace`,
+  ].filter(Boolean).join(" · ");
+}
 // Shown on review when the destination is skipped; destinations are suggested downstream.
 export const NO_DESTINATION = "Not chosen. We'll suggest destinations based on your trip.";
 export const DESTINATION_HINT = "Skip it and we'll suggest destinations based on your trip.";
@@ -1030,7 +1054,7 @@ export default function TravelForm({ onValidated } = {}) {
                     data-testid={`quick-example-${example.id}`}
                     onClick={() => applyExample(example)}
                   >
-                    {example.label}
+                    {exampleSummary(example)}
                   </button>
                 ))}
               </div>

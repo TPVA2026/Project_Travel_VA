@@ -64,7 +64,10 @@ export default function CostSummary({ plan, costEvaluation, resolveName }) {
         </strong>
       </div>
 
-      <CostProjection projection={evaluation?.projection} />
+      <CostProjection
+        projection={evaluation?.projection}
+        estimatedItems={evaluation?.estimatedItems}
+      />
       {budget != null && (
         <div className="cost-breakdown">
           <div className="cost-row">

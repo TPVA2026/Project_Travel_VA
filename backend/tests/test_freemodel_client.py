@@ -1,5 +1,6 @@
 """FreeModel protocol and existing M3/API gates; all HTTP requests are mocked."""
 import copy
+from compact_test_helpers import to_compact
 import json
 from pathlib import Path
 
@@ -55,7 +56,7 @@ def transport(handler):
 
 def test_function_request_and_return_contract(sample):
     request, plan, dataset = sample
-    schema_before = copy.deepcopy(generator.CANDIDATE_PLAN_SCHEMA)
+    schema_before = copy.deepcopy(generator.COMPACT_PLAN_SCHEMA)
     calls = []
     def handler(http_request):
         calls.append(http_request)
@@ -71,11 +72,13 @@ def test_function_request_and_return_contract(sample):
         expected = {k: v for k, v in schema_before.items() if k not in {"$schema", "title", "description"}}
         assert parameters == expected
         assert SECRET not in http_request.content.decode()
-        return httpx.Response(200, json=response(json.dumps(plan)))
+        return httpx.Response(200, json=response(json.dumps(to_compact(plan))))
     with transport(handler) as client:
         result = generator.generate_candidate(request, dataset, api_key=SECRET, client=client)
-    assert result == plan
-    assert generator.CANDIDATE_PLAN_SCHEMA == schema_before
+    assert to_compact(result) == to_compact(plan)
+    assert result["planId"]
+    assert generator.validate_schema(result) == []
+    assert generator.COMPACT_PLAN_SCHEMA == schema_before
     assert len(calls) == 1
     # Unknowns are not filled with fabricated zeros.
     assert any(a["estimatedCostVnd"] is None for day in result["days"] for a in day["activities"])
@@ -218,6 +221,7 @@ def test_invalid_http_response_json():
 def test_public_generation_route_keeps_schema_and_grounding(monkeypatch, sample, failure):
     request, plan, dataset = sample
     monkeypatch.setattr(generator, "load_dataset", lambda **kwargs: dataset)
+    plan = to_compact(plan)
     if failure == "schema":
         del plan["days"][0]["activities"][0]["startTime"]
     elif failure == "grounding":
@@ -245,11 +249,14 @@ def test_public_generation_route_keeps_schema_and_grounding(monkeypatch, sample,
 def test_public_generation_success_preserves_unverified_contract(monkeypatch, sample):
     request, plan, dataset = sample
     monkeypatch.setattr(generator, "load_dataset", lambda **kwargs: dataset)
-    with transport(lambda _: httpx.Response(200, json=response(json.dumps(plan)))) as client:
+    with transport(lambda _: httpx.Response(200, json=response(json.dumps(to_compact(plan))))) as client:
         monkeypatch.setattr(generator, "request_text", lambda *args, **kwargs: request_text(*args, api_key=SECRET, client=client, **kwargs))
         result = TestClient(app).post("/itineraries/generate", json=request)
     assert result.status_code == 200
-    assert result.json() == {"status": "UNVERIFIED", "plan": plan}
+    assert result.json()["status"] == "UNVERIFIED"
+    generated = result.json()["plan"]
+    assert to_compact(generated) == to_compact(plan)
+    assert generator.validate_schema(generated) == []
 
 
 @pytest.mark.parametrize("timeout,retries", [(0, 1), (float("nan"), 1), (30, -1), (30, True), (30, 1.5)])

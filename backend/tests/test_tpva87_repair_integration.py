@@ -1,0 +1,142 @@
+import copy
+import json
+from unittest.mock import Mock
+
+import pytest
+
+from app.services.ai import itinerary_generator as generator
+from app.services.ai.freemodel_client import AIError
+from test_ai import dataset, request, plan
+
+
+@pytest.fixture
+def setup_generation(monkeypatch):
+    req = copy.deepcopy(request)
+    data = copy.deepcopy(dataset)
+    valid_plan = copy.deepcopy(plan)
+
+    ai = Mock(return_value=json.dumps(valid_plan))
+    monkeypatch.setattr(generator, "request_text", ai)
+
+    return req, data, valid_plan, ai
+
+
+def test_valid_plan_calls_ai_once(setup_generation):
+    req, data, valid_plan, ai = setup_generation
+
+    result = generator.generate_candidate(
+        req, data, repair_invalid=True
+    )
+
+    assert generator.validate_schema(result) == []
+    assert ai.call_count == 1
+
+
+def test_local_repair_avoids_second_ai_call(
+    setup_generation, monkeypatch
+):
+    req, data, valid_plan, ai = setup_generation
+
+    invalid_plan = copy.deepcopy(valid_plan)
+    invalid_plan["days"][0]["activities"][0]["startTime"] = "00:00"
+
+    ai.return_value = json.dumps(invalid_plan)
+
+    original_check = generator.check_transfer_gaps
+
+    def check_transfer(candidate, dataset):
+        activity = candidate["days"][0]["activities"][0]
+
+        if activity["startTime"] == "00:00":
+            return ["TRANSFER_GAP: insufficient travel time"]
+
+        return original_check(candidate, dataset)
+
+    monkeypatch.setattr(
+        generator, "check_transfer_gaps", check_transfer
+    )
+
+    local = Mock(return_value=copy.deepcopy(valid_plan))
+    monkeypatch.setattr(generator, "repair_schedule", local)
+
+    result = generator.generate_candidate(
+        req, data, repair_invalid=True
+    )
+
+    assert generator.validate_schema(result) == []
+    assert local.call_count == 1
+    assert ai.call_count == 1
+
+
+def test_local_failure_falls_back_to_ai(
+    setup_generation, monkeypatch
+):
+    req, data, valid_plan, ai = setup_generation
+
+    invalid_plan = copy.deepcopy(valid_plan)
+    invalid_plan["days"][0]["activities"][0]["placeId"] = "UNKNOWN"
+
+    ai.side_effect = [
+        json.dumps(invalid_plan),
+        json.dumps(valid_plan),
+    ]
+
+    local = Mock(return_value=None)
+    monkeypatch.setattr(generator, "repair_schedule", local)
+
+    result = generator.generate_candidate(
+        req, data, repair_invalid=True
+    )
+
+    assert generator.validate_schema(result) == []
+    assert local.call_count == 1
+    assert ai.call_count == 2
+
+
+def test_invalid_local_and_ai_repairs_are_rejected(
+    setup_generation, monkeypatch
+):
+    req, data, valid_plan, ai = setup_generation
+
+    invalid_plan = copy.deepcopy(valid_plan)
+    invalid_plan["days"][0]["activities"][0]["placeId"] = "UNKNOWN"
+
+    ai.side_effect = [
+        json.dumps(invalid_plan),
+        json.dumps(invalid_plan),
+    ]
+
+    local = Mock(return_value=copy.deepcopy(invalid_plan))
+    monkeypatch.setattr(generator, "repair_schedule", local)
+
+    with pytest.raises(AIError) as exc:
+        generator.generate_candidate(
+            req, data, repair_invalid=True
+        )
+
+    assert exc.value.code == "INVALID_PLAN"
+    assert local.call_count == 1
+    assert ai.call_count == 2
+
+
+def test_repair_disabled_does_not_call_repair(
+    setup_generation, monkeypatch
+):
+    req, data, valid_plan, ai = setup_generation
+
+    invalid_plan = copy.deepcopy(valid_plan)
+    invalid_plan["days"][0]["activities"][0]["placeId"] = "UNKNOWN"
+
+    ai.return_value = json.dumps(invalid_plan)
+
+    local = Mock(return_value=None)
+    monkeypatch.setattr(generator, "repair_schedule", local)
+
+    with pytest.raises(AIError) as exc:
+        generator.generate_candidate(
+            req, data, repair_invalid=False
+        )
+
+    assert exc.value.code == "INVALID_PLAN"
+    assert local.call_count == 0
+    assert ai.call_count == 1

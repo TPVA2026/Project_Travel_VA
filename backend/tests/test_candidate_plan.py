@@ -72,6 +72,30 @@ for i in range(2, 5):
     )
 
 
+
+PRICED["dining"].append({
+    "id": "DN-DIN-002",
+    "destinationId": "DN",
+    "name": "Test dinner restaurant",
+    "durationMin": 60,
+    "avgPricePerPersonVnd": 50000,
+    "openHours": None,
+    "source": "M2-VERIFIED",
+})
+
+GOOD["days"][0]["activities"].append(
+    act(
+        "A6",
+        "DN-DIN-002",
+        "dining",
+        "18:00",
+        "19:00",
+        50000,
+        "KNOWN",
+    )
+)
+
+
 # ---- Pydantic is the gate ----
 @pytest.mark.parametrize("p", [sample, live])
 def test_pydantic_accepts_contract_plans_and_roundtrips_unchanged(p):

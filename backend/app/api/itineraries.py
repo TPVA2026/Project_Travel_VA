@@ -354,7 +354,7 @@ def pipeline_stream(
         seen_ids = set()
         attempts = 0
         max_attempts = body.count * 3
-        concurrency = min(3, body.count)
+        concurrency = min(2, body.count)
         transient_failures = 0
         stop_generation = False
         last_generation_error = None
@@ -409,6 +409,11 @@ def pipeline_stream(
                         rejection_reasons.append("DUPLICATE_THEME")
 
                     if rejection_reasons:
+                        import logging
+                        logging.getLogger("uvicorn.error").info(
+                            "[AI] CANDIDATE_REJECTED reasons=%s",
+                            rejection_reasons,
+                        )
                         refill()
                         continue
 

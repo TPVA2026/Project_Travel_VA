@@ -12,9 +12,6 @@ import Icon from './Icon.jsx'
 import { useAuth } from '../../auth/AuthContext.jsx'
 
 const NAV_LINKS = [
-  { to: '/', label: 'Plan a trip', icon: 'sparkle' },
-  { to: '/results', label: 'Compare plans', icon: 'route' },
-  { to: '/selected', label: 'Itinerary & map', icon: 'check' },
   { to: '/my-trips', label: 'My Trips', icon: 'bookmark', showBadge: true },
 ]
 

@@ -311,7 +311,7 @@ def test_compact_travel_matrix_fallback():
     assert _compact_travel_matrix(legs) == legs
 
 
-def test_theme_preferences_match_heritage():
+def test_theme_preferences_match_heritage_variant_1():
     from app.services.ai.prompt_templates import (
         theme_place_preferences,
     )
@@ -331,7 +331,7 @@ def test_theme_preferences_match_heritage():
     assert result["preferredAttractionIds"][:2] == ["B", "C"]
 
 
-def test_theme_preferences_match_nature():
+def test_theme_preferences_match_nature_variant_1():
     from app.services.ai.prompt_templates import (
         theme_place_preferences,
     )
@@ -353,7 +353,7 @@ def test_theme_preferences_match_nature():
     ) == {"B", "C"}
 
 
-def test_theme_preferences_prioritize_less_used():
+def test_theme_preferences_prioritize_less_used_variant_1():
     from app.services.ai.prompt_templates import (
         theme_place_preferences,
     )
@@ -378,7 +378,7 @@ def test_theme_preferences_prioritize_less_used():
     assert result["preferredAttractionIds"] == ["B", "A"]
 
 
-def test_theme_preferences_preserve_dataset():
+def test_theme_preferences_preserve_dataset_variant_1():
     from copy import deepcopy
     from app.services.ai.prompt_templates import (
         theme_place_preferences,
@@ -401,7 +401,7 @@ def test_theme_preferences_preserve_dataset():
     assert dataset == original
 
 
-def test_theme_preferences_empty_dataset():
+def test_theme_preferences_empty_dataset_variant_1():
     from app.services.ai.prompt_templates import (
         theme_place_preferences,
     )
@@ -414,7 +414,7 @@ def test_theme_preferences_empty_dataset():
     }
 
 
-def test_theme_preferences_in_prompt():
+def test_theme_preferences_in_prompt_variant_1():
     from app.services.ai.prompt_templates import build_prompt
 
     dataset = {

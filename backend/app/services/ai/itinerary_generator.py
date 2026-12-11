@@ -4,19 +4,29 @@ The LLM only PROPOSES a plan. Output stays UNVERIFIED: only M4's deterministic
 checks (/itineraries/evaluate) may mark it FEASIBLE.
 """
 import json
+import copy
+import logging
 import re
 from pathlib import Path
 
 from pydantic import ValidationError
 
 from app.algorithms.validation_common import route_estimate
+from app.algorithms.feasibility import check_transfer, time_to_minutes
 from app.schemas.candidate_plan import CandidatePlan
+from app.services.ai.compact_plan import (
+    COMPACT_PLAN_SCHEMA,
+    hydrate_plan,
+    compact_repair_input,
+)
 from app.services.ai.context_builder import (
     MIN_DAILY_PLACES, build_context, supported_place_ids, valid_destination_ids,
 )
 from app.services.ai.freemodel_client import AIError, request_text
 from app.services.ai.opening_hours import check_activity_hours
+from app.services.ai.local_repair import repair_schedule
 from app.services.ai.prompt_templates import build_prompt
+from app.services.ai.context_builder import planning_travel_times
 from app.services.data_service import load_dataset
 from app.services.price_evidence import price_evidence_status
 
@@ -121,6 +131,40 @@ def check_grounding(plan: dict, dataset: dict, *, check_hours: bool = True) -> l
     return errs
 
 
+def check_transfer_gaps(plan: dict, dataset: dict) -> list[str]:
+    errors = []
+
+    for day in plan["days"]:
+        activities = day["activities"]
+
+        for previous, following in zip(activities, activities[1:]):
+            origin = previous["placeId"]
+            target = following["placeId"]
+
+            estimate = route_estimate(dataset, origin, target)
+            duration = estimate["durationMin"] if estimate else None
+
+            status = check_transfer(
+                previous["endTime"],
+                following["startTime"],
+                duration,
+            )
+
+            if status == "INFEASIBLE":
+                end = time_to_minutes(previous["endTime"])
+                start = time_to_minutes(following["startTime"])
+                gap = start - end if start is not None and end is not None else None
+
+                errors.append(
+                    f"TRANSFER_GAP: Day {day['dayNumber']}, "
+                    f"{origin} -> {target}: "
+                    f"required {duration} minutes, available {gap} minutes. "
+                    "Choose closer places or rebuild the daily route."
+                )
+
+    return errors
+
+
 def _check_travel_legs(day: dict, places: dict, matrix: dict) -> list[str]:
     """Legs may only join supported places; durations/distances must equal the dataset values
     (null when the dataset has none) - the LLM must not invent travel times.
@@ -139,6 +183,29 @@ def _check_travel_legs(day: dict, places: dict, matrix: dict) -> list[str]:
             if leg[key] != expected:
                 errs.append(f"day {day['dayNumber']}: travel leg {f}->{t} {key} must be {expected} per dataset, got {leg[key]}")
     return errs
+
+
+MIN_DAILY_DINING = 2
+
+
+def check_daily_dining(plan: dict) -> list[str]:
+    errors = []
+
+    for day in plan["days"]:
+        dining_places = {
+            activity["placeId"]
+            for activity in day["activities"]
+            if activity["type"] == "dining"
+        }
+
+        if len(dining_places) < MIN_DAILY_DINING:
+            errors.append(
+                f"Day {day['dayNumber']} requires at least "
+                f"{MIN_DAILY_DINING} distinct dining places, "
+                f"but received {len(dining_places)}."
+            )
+
+    return errors
 
 
 def check_daily_places(plan: dict) -> list[str]:
@@ -202,6 +269,40 @@ def candidate_theme_hint(attempt: int) -> str:
     ]
 
 
+def prepare_generation_context(
+    request,
+    dataset,
+    *,
+    theme_hint=None,
+    previous_plans=None,
+):
+    """Prepare shared or candidate-specific planning data."""
+
+    if theme_hint:
+        context = build_context(
+            request,
+            dataset,
+            theme_hint=theme_hint,
+            previous_plans=previous_plans,
+        )
+    else:
+        context = build_context(request, dataset)
+
+    context["planningTravelTimes"] = planning_travel_times(
+        context, dataset
+    )
+
+    from app.services.ai.geographic_context import build_geographic_groups
+
+    context["geographicGroups"] = build_geographic_groups(context)
+
+    from app.services.ai.meal_context import build_meal_options
+
+    context["mealOptions"] = build_meal_options(context)
+
+    return context
+
+
 def generate_candidate(
         request: dict,
         dataset: dict | None = None,
@@ -211,7 +312,8 @@ def generate_candidate(
         repair_invalid: bool = False,
         trip_history: list[dict] | None = None,
         theme_hint: str | None = None,
-        **client_kwargs,
+        prepared_context: dict | None = None,
+    **client_kwargs,
     ) -> dict:
     """Return a schema-valid, dataset-grounded candidate plan (still UNVERIFIED).
 
@@ -219,7 +321,26 @@ def generate_candidate(
     (api_key, model, timeout_s, max_retries, client, sleep) - `client` is used by tests.
     """
     dataset = load_dataset(request=request) if dataset is None else dataset
-    context = build_context(request, dataset)
+    if theme_hint:
+        context = prepare_generation_context(
+            request,
+            dataset,
+            theme_hint=theme_hint,
+            previous_plans=previous_plans,
+        )
+
+        logging.getLogger("uvicorn.error").info(
+            "[AI] CANDIDATE_CONTEXT theme=%s attractions=%s dining=%s",
+            theme_hint,
+            len(context.get("attractions", [])),
+            len(context.get("dining", [])),
+        )
+    else:
+        context = (
+            prepare_generation_context(request, dataset)
+            if prepared_context is None
+            else copy.deepcopy(prepared_context)
+        )
     if not valid_destination_ids(context):
         raise AIError(
             "NO_DATA", "The selected destination is not supported by the current dataset.", 422
@@ -249,6 +370,17 @@ def generate_candidate(
         trip_history = filtered_history
 
 
+    start_date = (
+        request.get("travelPeriod") or {}
+    ).get("startDate")
+
+    use_compact = bool(start_date)
+
+    logging.getLogger("uvicorn.error").info(
+        "[AI] OUTPUT_FORMAT=%s",
+        "COMPACT" if use_compact else "FULL",
+    )
+
     text = request_text(
         build_prompt(
             request,
@@ -256,8 +388,13 @@ def generate_candidate(
             previous_plans=previous_plans,
             **({"theme_hint": theme_hint} if theme_hint else {}),
             **({"trip_history": trip_history} if trip_history else {}),
+            compact_dataset=use_compact,
         ),
-        CANDIDATE_PLAN_SCHEMA,
+        (
+            COMPACT_PLAN_SCHEMA
+            if use_compact
+            else CANDIDATE_PLAN_SCHEMA
+        ),
         **client_kwargs,
     )
 
@@ -267,21 +404,90 @@ def generate_candidate(
         raise AIError("MALFORMED", "Model output is not valid JSON") from None
 
     try:
-        plan = CandidatePlan.model_validate(raw).model_dump()
+        if use_compact:
+            plan = hydrate_plan(raw, context, start_date)
+
+            if len(plan["days"]) != request["durationDays"]:
+                raise ValueError(
+                    "Generated day count does not match durationDays"
+                )
+
+            raw = plan
+        else:
+            plan = CandidatePlan.model_validate(raw).model_dump()
     except ValidationError as exc:
         plan = None
         errors = _format_errors(exc)
+    except ValueError as exc:
+        plan = None
+        errors = [str(exc)]
     else:
         errors = check_grounding(
             plan, context, check_hours=check_hours
         )
         errors.extend(check_daily_places(plan))
+        errors.extend(check_daily_dining(plan))
+        errors.extend(check_transfer_gaps(plan, dataset))
         if theme_hint:
             errors.extend(check_candidate_metadata(plan))
 
-    if errors:
+    if errors and repair_invalid and plan is not None:
+        logger = logging.getLogger("uvicorn.error")
 
+        for error in errors:
+            logging.getLogger("uvicorn.error").info(
+                "[AI] VALIDATION_ERROR %s", error
+            )
+        logger.info(
+            "[AI] LOCAL_REPAIR_START errors=%s",
+            len(errors),
+        )
+
+        locally_repaired = repair_schedule(
+            plan, context, dataset
+        )
+
+        if locally_repaired is not None:
+            local_errors = validate_schema(locally_repaired)
+
+            if not local_errors:
+                local_errors.extend(
+                    check_grounding(
+                        locally_repaired,
+                        context,
+                        check_hours=check_hours,
+                    )
+                )
+
+                local_errors.extend(
+                    check_daily_places(locally_repaired)
+                )
+
+                local_errors.extend(
+                    check_daily_dining(locally_repaired)
+                )
+
+                local_errors.extend(
+                    check_transfer_gaps(locally_repaired, dataset)
+                )
+
+                if theme_hint:
+                    local_errors.extend(
+                        check_candidate_metadata(locally_repaired)
+                    )
+
+            if not local_errors:
+                logger.info("[AI] LOCAL_REPAIR_SUCCESS")
+                return locally_repaired
+
+        logger.info("[AI] LOCAL_REPAIR_FALLBACK")
+
+    if errors:
         if repair_invalid and isinstance(raw, dict):
+            logging.getLogger("uvicorn.error").info(
+                "[AI] LLM_REPAIR_START errors=%s",
+                len(errors),
+            )
             feedback = [
                 {
                     "status": "INFEASIBLE",
@@ -297,6 +503,12 @@ def generate_candidate(
                     previous_plan=raw,
                     feedback=feedback,
                     dataset=dataset,
+                    prepared_context=context,
+                    **({
+                        "compact_repair": True,
+                        "previous_plans": previous_plans,
+                        "theme_hint": theme_hint,
+                    } if use_compact else {}),
                     **client_kwargs,
                 )
             except AIError as exc:
@@ -306,8 +518,39 @@ def generate_candidate(
                 repaired, context, check_hours=check_hours
             )
             remaining.extend(check_daily_places(repaired))
+            remaining.extend(check_daily_dining(repaired))
+            remaining.extend(check_transfer_gaps(repaired, dataset))
             if theme_hint:
                 remaining.extend(check_candidate_metadata(repaired))
+
+            if use_compact:
+                from datetime import date, timedelta
+
+                expected_dates = [
+                    (
+                        date.fromisoformat(start_date)
+                        + timedelta(days=i)
+                    ).isoformat()
+                    for i in range(request["durationDays"])
+                ]
+
+                actual_dates = [
+                    day["date"]
+                    for day in repaired["days"]
+                ]
+
+                if actual_dates != expected_dates:
+                    remaining.append(
+                        "Repaired plan dates do not match request"
+                    )
+
+                if [
+                    day["dayNumber"]
+                    for day in repaired["days"]
+                ] != list(range(1, request["durationDays"] + 1)):
+                    remaining.append(
+                        "Repaired plan day numbers do not match request"
+                    )
 
             if remaining:
                 raise AIError(
@@ -435,6 +678,11 @@ def generate_repaired_candidate(
     previous_plan: dict,
     feedback: list[dict],
     dataset: dict | None = None,
+    prepared_context: dict | None = None,
+    *,
+    compact_repair: bool = False,
+    previous_plans: list[dict] | None = None,
+    theme_hint: str | None = None,
     **client_kwargs,
 ) -> dict:
     """Generate one corrected candidate from M4 feedback, still UNVERIFIED."""
@@ -442,19 +690,51 @@ def generate_repaired_candidate(
         raise ValueError("feedback must not be empty")
 
     dataset = load_dataset(request=request) if dataset is None else dataset
-    context = build_context(request, dataset)
+    context = (
+        prepare_generation_context(request, dataset)
+        if prepared_context is None
+        else copy.deepcopy(prepared_context)
+    )
 
     if not valid_destination_ids(context) or not supported_place_ids(context):
         raise AIError("NO_DATA", "No supported planning data for repair", 422)
+
+    start_date = (
+        request.get("travelPeriod") or {}
+    ).get("startDate")
+
+    use_compact = compact_repair and bool(start_date)
+
+    repair_input = previous_plan
+
+    if use_compact:
+        try:
+            repair_input = compact_repair_input(previous_plan)
+        except (TypeError, AttributeError):
+            repair_input = previous_plan
+
+    logging.getLogger("uvicorn.error").info(
+        "[AI] REPAIR_OUTPUT_FORMAT=%s",
+        "COMPACT" if use_compact else "FULL",
+    )
 
     text = request_text(
         build_prompt(
             request,
             context,
-            repair_plan=previous_plan,
+            repair_plan=repair_input,
             repair_feedback=feedback,
+            **({
+                "compact_repair": True,
+                "previous_plans": previous_plans,
+                "theme_hint": theme_hint,
+            } if use_compact else {}),
         ),
-        CANDIDATE_PLAN_SCHEMA,
+        (
+            COMPACT_PLAN_SCHEMA
+            if use_compact
+            else CANDIDATE_PLAN_SCHEMA
+        ),
         **client_kwargs,
     )
 
@@ -464,13 +744,29 @@ def generate_repaired_candidate(
         raise AIError("MALFORMED", "Repair output is not valid JSON") from None
 
     try:
-        plan = CandidatePlan.model_validate(raw).model_dump()
+        if use_compact:
+            plan = hydrate_plan(raw, context, start_date)
+
+            if len(plan["days"]) != request["durationDays"]:
+                raise ValueError(
+                    "Repaired day count does not match durationDays"
+                )
+        else:
+            plan = CandidatePlan.model_validate(raw).model_dump()
     except ValidationError as exc:
         raise AIError(
             "INVALID_PLAN",
             "Repaired plan failed schema checks",
             422,
             _format_errors(exc),
+        ) from None
+
+    except ValueError as exc:
+        raise AIError(
+            "INVALID_PLAN",
+            "Repaired plan failed hydration",
+            422,
+            [str(exc)],
         ) from None
 
     errors = check_grounding(plan, context, check_hours=False)
@@ -494,7 +790,7 @@ def generate_revised_candidate(
 ) -> dict:
     """Revise an existing itinerary using AI; result remains UNVERIFIED."""
     dataset = load_dataset(request=request) if dataset is None else dataset
-    context = build_context(request, dataset)
+    context = prepare_generation_context(request, dataset)
 
     if not valid_destination_ids(context) or not supported_place_ids(context):
         raise AIError(

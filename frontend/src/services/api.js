@@ -2,9 +2,9 @@ import { getTokenUser as getPipelineUser } from './authSession.js';
 // TODO(M6): API client for the backend. The browser must never hold third-party API credentials.
 export const API_BASE = import.meta.env?.VITE_API_BASE ?? "/api";
 
-import { MOCK_PLANS } from "./mockData.js";
+import { MOCK_PLANS, roundVnd100k } from "./mockData.js";
 
-export { knownTotal, fmtMoney } from "./mockData.js";
+export { knownTotal, fmtMoney, roundVnd100k } from "./mockData.js";
 
 export {
   getSelectedPlanId,
@@ -457,8 +457,8 @@ export function collectActivitySources(plan) {
     if (source) sources.set(key, source)
   }
   const cost = plan?.evaluation?.components?.cost
-  for (const item of Array.isArray(cost?.projection?.items) ? cost.projection.items : []) {
-    add(item?.activityId, item?.sourceUrl, item?.source)
+  for (const item of getCostItems(cost)) {
+    add(item?.activityId, item?.sourceUrl || item?.source, item?.source)
   }
   for (const evidence of Array.isArray(cost?.costEvidence) ? cost.costEvidence : []) {
     add(evidence?.activityId, evidence?.source, evidence?.sourceLabel)
@@ -471,9 +471,55 @@ export function collectActivitySources(plan) {
   return sources
 }
 
+export function getCostItems(cost) {
+  const normalizeItem = (item) => {
+    if (
+      item?.category !== 'accommodation' ||
+      item.unitPriceVnd == null ||
+      item.rooms == null ||
+      item.nights == null
+    ) return item
+
+    const unitPrice = Number(item.unitPriceVnd)
+    const rooms = Number(item.rooms)
+    const nights = Number(item.nights)
+    if (
+      !Number.isFinite(unitPrice) || unitPrice < 0 ||
+      !Number.isFinite(rooms) || rooms < 0 ||
+      !Number.isFinite(nights) || nights < 0
+    ) return item
+
+    return { ...item, amountVnd: unitPrice * rooms * nights }
+  }
+  const projectionItems = (Array.isArray(cost?.projection?.items)
+    ? cost.projection.items
+    : []).map(normalizeItem)
+  const estimatedItems = (Array.isArray(cost?.estimatedItems) ? cost.estimatedItems : [])
+    .map(normalizeItem)
+  const pricedItems = (Array.isArray(cost?.pricedItems) ? cost.pricedItems : [])
+    .map(normalizeItem)
+  const itemKey = (item) => JSON.stringify([
+    item?.category ?? '',
+    item?.activityId ?? '',
+    item?.hotelId ?? item?.referenceId ?? '',
+    item?.name ?? '',
+    item?.amountVnd ?? '',
+  ])
+  const seen = new Set(projectionItems.map(itemKey))
+
+  return [
+    ...projectionItems,
+    ...[...estimatedItems, ...pricedItems].filter((item) => {
+      const key = itemKey(item)
+      if (seen.has(key)) return false
+      seen.add(key)
+      return true
+    }),
+  ]
+}
+
 export function getPlanServiceItems(plan) {
-  const items = plan?.evaluation?.components?.cost?.projection?.items
-  const list = Array.isArray(items) ? items : []
+  const list = getCostItems(plan?.evaluation?.components?.cost)
   return {
     stay: list.find((item) => item?.category === "accommodation") || null,
     transport: list.find((item) => item?.category === "transport") || null,
@@ -838,10 +884,12 @@ export function formatCostRange(range) {
   const min = typeof range?.min === 'number' && Number.isFinite(range.min) ? range.min : null
   if (min == null) return null
   const max = typeof range.max === 'number' && Number.isFinite(range.max) ? range.max : null
-  const amount = (value) => Math.round(value).toLocaleString('en-US')
-  if (max == null) return `From ${amount(min)} VND`
-  if (max === min) return `${amount(min)} VND`
-  return `${amount(min)} – ${amount(max)} VND`
+  const roundedMin = roundVnd100k(min)
+  const roundedMax = max == null ? null : roundVnd100k(max)
+  const amount = (value) => value.toLocaleString('en-US')
+  if (roundedMax == null) return `From ${amount(roundedMin)} VND`
+  if (roundedMax === roundedMin) return `${amount(roundedMin)} VND`
+  return `${amount(roundedMin)} – ${amount(roundedMax)} VND`
 }
 
 /**

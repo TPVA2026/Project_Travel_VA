@@ -145,10 +145,23 @@ export default function ItineraryMap({
         zoomControl: true,
         scrollWheelZoom: false,
       })
-      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      const primaryTiles = L.tileLayer('/osm-tiles/{z}/{x}/{y}.png', {
         attribution: '© OpenStreetMap contributors',
         maxZoom: 19,
-      }).addTo(map)
+      })
+      let fellBack = false
+      primaryTiles.on('tileerror', () => {
+        if (fellBack || !mapRef.current) return
+        fellBack = true
+        L.tileLayer(
+          'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+          {
+            attribution: 'Tiles © Esri',
+            maxZoom: 19,
+          }
+        ).addTo(mapRef.current)
+      })
+      primaryTiles.addTo(map)
       const layerGroup = L.layerGroup().addTo(map)
       mapRef.current = map
       routeLayerRef.current = layerGroup
