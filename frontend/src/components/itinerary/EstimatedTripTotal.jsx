@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { fmtMoney } from '../../services/mockData.js'
+import { fmtMoney, roundVnd100k } from '../../services/mockData.js'
 import { formatMissingCostList } from '../../services/tripEstimate.js'
 import Icon from '../common/Icon.jsx'
 
@@ -65,7 +65,7 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
         <h2 id="trip-estimate-title">Estimated trip total</h2>
         {total != null ? (
           <p className="trip-estimate-amount">
-            {Number(total).toLocaleString('en-US')}
+            {roundVnd100k(total).toLocaleString('en-US')}
             <small>VND</small>
           </p>
         ) : (

@@ -1149,8 +1149,9 @@ test('formatReason prefers the backend userMessage over the developer message', 
 })
 
 test('formatCostRange keeps an open max and tells free from unknown', () => {
-  assert.equal(formatCostRange({ min: 260000, max: null }), 'From 260,000 VND')
-  assert.equal(formatCostRange({ min: 260000, max: 340000 }), '260,000 – 340,000 VND')
+  assert.equal(formatCostRange({ min: 260000, max: null }), 'From 300,000 VND')
+  assert.equal(formatCostRange({ min: 260000, max: 340000 }), '300,000 VND')
+  assert.equal(formatCostRange({ min: 260000, max: 460000 }), '300,000 – 500,000 VND')
   assert.equal(formatCostRange({ min: 0, max: 0 }), '0 VND')
   assert.equal(formatCostRange({ min: null, max: null }), null)
   assert.equal(formatCostRange(null), null)

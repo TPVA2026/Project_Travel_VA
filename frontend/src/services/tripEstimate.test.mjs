@@ -203,3 +203,20 @@ test('checklist items follow the available stay, transport, and activity data', 
   )
   assert.equal(transportItems[0].title, 'Confirm transport prices')
 })
+
+import { fmtMoney, roundVnd100k } from './mockData.js'
+
+test('roundVnd100k rounds >= 50,000 up to 100,000 and < 50,000 down to 00,000', () => {
+  assert.equal(roundVnd100k(4180952), 4200000)
+  assert.equal(roundVnd100k(2380952), 2400000)
+  assert.equal(roundVnd100k(1190476), 1200000)
+  assert.equal(roundVnd100k(2350000), 2400000)
+  assert.equal(roundVnd100k(2349999), 2300000)
+  assert.equal(roundVnd100k(50000), 100000)
+  assert.equal(roundVnd100k(49999), 0)
+  assert.equal(roundVnd100k(0), 0)
+  assert.equal(roundVnd100k(null), null)
+  assert.equal(fmtMoney(4180952), '4,200,000 VND')
+  assert.equal(fmtMoney(2340000), '2,300,000 VND')
+  assert.equal(fmtMoney(null), 'Unverified')
+})
