@@ -13451,14 +13451,15 @@ body {
   display: inline-flex;
   align-items: center;
   min-height: 40px;
-  padding: 6px 12px;
+  padding: 8px 14px;
   border: 1px solid var(--rv-line-strong);
-  border-radius: 999px;
+  border-radius: 14px;
   background: var(--rv-sand);
   color: var(--rv-ink);
   font: inherit;
   font-size: 0.78rem;
   font-weight: 600;
+  line-height: 1.45;
   text-align: left;
   cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
@@ -13549,7 +13550,7 @@ body {
   .request-example-pill {
     min-height: 44px;
     width: 100%;
-    justify-content: center;
+    justify-content: flex-start;
   }
 
   .request-pace-grid {
