@@ -690,6 +690,15 @@ costs the check counted as known are used.
 `estimated: true` when any of its legs is an estimate. A new `ESTIMATED_LEG`
 check (status `FEASIBLE`) is added for each estimated leg.
 
+**Minimum estimate** (`components.cost`, TPVA-95): the trip total is a lower bound.
+
+- `minimumEstimate: true`.
+- `minimumEstimateReasons: [{code, message}]`, where `code` is one of `CHEAPEST_FARE`,
+  `ROOM_PRICE_FROM` or `LOCAL_TRANSPORT_NOT_INCLUDED`.
+- `uncountedCosts: [{category: "localTransport", name, amountVnd: null, reason}]`.
+
+Uncounted costs are not in `missing_costs` and do not change `status`.
+
 **Cost range** (`components.cost.costRange`, M4-7):
 
 ```json
@@ -728,7 +737,9 @@ candidate is never listed next to passing plans: M3 repairs it with the
 **Ranking** (`/itineraries/rank`, `ranking` in the pipeline):
 
 - `travelMinutes` (number or null) and `travelEstimated` (boolean) on each
-  `ranked` and `unscored` item (M4-6). T is scored from estimated minutes.
+  `ranked` and `unscored` item (M4-6). They are information only: since TPVA-93
+  the score is `S = 0.6 * P_personalized + 0.4 * C` and `components` has no `T`.
+  Missing travel minutes no longer put a plan in `unscored`.
 - `excluded[].reasons[]` with code `TRIP_TIME_LIMIT` has `estimated: true` when
   based on estimated minutes.
 - `diversity` (M4-4), Jaccard similarity of each pair's placeIds:

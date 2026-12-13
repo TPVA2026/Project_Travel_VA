@@ -352,9 +352,9 @@
   },
   "expected": {
     "rankedOrder": [
-      "A",
       "B",
-      "C"
+      "C",
+      "A"
     ]
   }
 }

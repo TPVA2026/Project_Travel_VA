@@ -18,6 +18,35 @@ ESTIMATED_COST_NOTE = (
     "not booking quotes. Check them before you book."
 )
 
+# TPVA-95: the dataset has no taxi / ride-hailing prices, so getting around inside
+# the destination is listed as not counted (never as 0) and the total is a minimum.
+LOCAL_TRANSPORT_NOT_COUNTED = {
+    "category": "localTransport",
+    "name": "Local transport in the destination",
+    "amountVnd": None,
+    "reason": "No taxi or ride-hailing prices in the dataset; this cost is not in the total.",
+}
+
+MINIMUM_ESTIMATE_REASONS = {
+    "CHEAPEST_FARE": "Transport uses the cheapest matching fare in the dataset.",
+    "ROOM_PRICE_FROM": "The hotel uses its lowest listed (\"from\") room price.",
+    "LOCAL_TRANSPORT_NOT_INCLUDED": "Local transport in the destination is not included.",
+}
+
+
+def minimum_estimate(dataset_items):
+    """(reason codes, uncounted items) explaining why the trip total is a lower bound.
+
+    dataset_items: hotel/transport items that estimated_transport /
+    estimated_accommodation returned (a supplied quote is not one of them).
+    """
+    categories = {item["category"] for item in dataset_items if item.get("amountVnd")}
+    reasons = [code for code, category in (("CHEAPEST_FARE", "transport"),
+                                           ("ROOM_PRICE_FROM", "accommodation"))
+               if category in categories]
+    reasons.append("LOCAL_TRANSPORT_NOT_INCLUDED")
+    return reasons, [dict(LOCAL_TRANSPORT_NOT_COUNTED)]
+
 
 def _amount(value):
     if isinstance(value, bool) or not isinstance(value, (int, float)):

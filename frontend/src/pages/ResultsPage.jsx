@@ -1085,6 +1085,7 @@ export default function ResultsPage() {
           ) : aiCandidates.length > 0 ? (
             <CandidateComparison
               candidates={shownCandidates}
+              request={pendingRequest}
               ranking={pipeline.ranking}
               selectedPlanId={selectedPlanId}
               placesById={placesById}

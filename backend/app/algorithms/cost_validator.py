@@ -6,8 +6,9 @@ evaluate_candidate_costs: chuyển TravelRequest/CandidatePlan sang các nhóm �
 
 from math import isfinite
 
-from app.algorithms.cost_estimates import (estimated_accommodation, estimated_place_cost,
-                                           estimated_transport)
+from app.algorithms.cost_estimates import (MINIMUM_ESTIMATE_REASONS, estimated_accommodation,
+                                           estimated_place_cost, estimated_transport,
+                                           minimum_estimate)
 from app.algorithms.cost_range import item_range, trip_range
 from app.services.price_evidence import price_evidence_status
 
@@ -250,11 +251,12 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
     request_json = travel_request.model_dump(mode="json", by_alias=True)
     # Hotel and transport come from the dataset when no verified quote was supplied.
     verified_fixed = {category: costs[category] for category in ("transport", "accommodation")}
-    priced_items = []
+    priced_items, dataset_fixed_items = [], []
     for category, lookup in (("transport", estimated_transport), ("accommodation", estimated_accommodation)):
         if costs[category] is None:
             item = lookup(request_json, candidate, dataset)
             if item is not None:
+                dataset_fixed_items.append(item)
                 costs[category] = item["amountVnd"]
                 if item.pop("estimated"):
                     estimated_items.append(item)
@@ -267,6 +269,12 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
     result["pricedItems"] = priced_items
     if estimated_items and result["status"] == "FEASIBLE":
         result["reasons"] = ["Total includes estimated prices from the dataset; check them before booking."]
+    # TPVA-95: say why the total is a lower bound; these items do not change status.
+    reasons, uncounted = minimum_estimate(dataset_fixed_items)
+    result["minimumEstimate"] = True
+    result["minimumEstimateReasons"] = [{"code": code, "message": MINIMUM_ESTIMATE_REASONS[code]}
+                                        for code in reasons]
+    result["uncountedCosts"] = uncounted
     result["estimatedRanges"] = estimates
     result["costEvidence"] = evidence
     from app.services.hue_cost_projection import project_hue_costs
