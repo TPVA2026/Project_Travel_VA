@@ -1091,7 +1091,7 @@ export default function TravelForm({ onValidated } = {}) {
                 ))}
               </div>
             </div>
-          </>, "Tell us where you're starting from and where you'd like to go.")}
+          </>) }
 
           {question(DATES, "calendar", STEP_TITLES[DATES], <>
             <div className="request-date-grid">
@@ -1120,7 +1120,7 @@ export default function TravelForm({ onValidated } = {}) {
                 <p className="request-question-hint request-span" aria-live="polite">{formatReturnLabel(endDateFromLength(values.startDate, values.durationDays))}</p>
               )}
             </div>
-          </>, tripLimitHint())}
+          </>)}
 
           {question(PARTY, "travelers", STEP_TITLES[PARTY], <>
             <div className="field">
@@ -1272,11 +1272,11 @@ export default function TravelForm({ onValidated } = {}) {
                 <label htmlFor="tripDescription" className="request-section-label">Notes &amp; extra details</label>
                 <span className="request-section-hint">Optional</span>
               </div>
-              <textarea id="tripDescription" name="additionalRequirements" className="request-describe" rows={4} maxLength={ADDITIONAL_REQUIREMENTS_MAX} value={descriptionDraft} onChange={event => updateDescriptionDraft(event.target.value)} placeholder={DESCRIPTION_PLACEHOLDER} {...described("additionalRequirements", `request-step-${STYLE}-hint request-describe-count`, "request-describe")} />
+              <textarea id="tripDescription" name="additionalRequirements" className="request-describe" rows={4} maxLength={ADDITIONAL_REQUIREMENTS_MAX} value={descriptionDraft} onChange={event => updateDescriptionDraft(event.target.value)} placeholder={DESCRIPTION_PLACEHOLDER} {...described("additionalRequirements", "request-describe-count", "request-describe")} />
               <p className="request-char-count" id="request-describe-count">{descriptionDraft.length}/{ADDITIONAL_REQUIREMENTS_MAX}</p>
               <StepError name="additionalRequirements" error={errors.additionalRequirements} />
             </div>
-          </>, "Choose any interests, pace, or notes.", true)}
+          </>, null, true)}
 
           <section id={`request-step-${REVIEW}`} data-step={REVIEW} className="request-step request-question" hidden={step !== REVIEW} aria-labelledby={`request-step-${REVIEW}-title`}>
             <StepArt name="review" />

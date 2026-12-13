@@ -90,7 +90,7 @@ test("M1 date limits: start date, 1–3 day cards, computed return date, start c
     await fill("departureLocation", "Hue");
     await click("Next");
     assert.deepEqual(visible(), [1]);
-    assert.equal(doc.getElementById("request-step-1-hint").textContent, tripLimitHint());
+    assert.equal(doc.getElementById("request-step-1-hint"), null);
     assert.equal(doc.querySelector('[name="periodMode"]'), null);
     assert.equal(doc.body.textContent.includes("By month"), false);
     assert.equal(field("month"), null);
