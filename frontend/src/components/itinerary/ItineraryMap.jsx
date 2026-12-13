@@ -147,7 +147,7 @@ export default function ItineraryMap({
     try {
       map = L.map(el, {
         zoomControl: true,
-        scrollWheelZoom: false,
+        scrollWheelZoom: true,
       })
       const primaryTiles = L.tileLayer('/osm-tiles/{z}/{x}/{y}.png', {
         attribution: '© OpenStreetMap contributors',
