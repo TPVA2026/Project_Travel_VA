@@ -1,7 +1,7 @@
 [
   {
     "id": "HOTEL_NB_LEGEND",
-    "description": "Khách sạn ở khu Tam Cốc có hạng Deluxe Double cho hai khách.",
+    "description": "Hotel in the Tam Coc area offering Deluxe Double rooms for two guests.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/tam-coc-legend.html",
     "destinationId": "VN_37",
     "name": "Tam Coc Legend Hotel",
@@ -22,11 +22,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/tam-coc-legend.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn ở khu Tam Cốc có hạng Deluxe Double cho hai khách.",
+    "descriptionEn": "Hotel in the Tam Coc area offering Deluxe Double rooms for two guests."
   },
   {
     "id": "HOTEL_NB_POMELO",
-    "description": "Chỗ ở tại thôn Tuân Cáo. Hạng Deluxe Double trong danh sách nhìn ra hồ bơi.",
+    "description": "Garden stay in Tuan Cao Hamlet featuring a Deluxe Double room overlooking the outdoor swimming pool.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/tam-coc-pomelo-garden-ninh-binh.html",
     "destinationId": "VN_37",
     "name": "Tam Coc Pomelo Garden By ANMS GROUP",
@@ -47,11 +49,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/tam-coc-pomelo-garden-ninh-binh.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Chỗ ở tại thôn Tuân Cáo. Hạng Deluxe Double trong danh sách nhìn ra hồ bơi.",
+    "descriptionEn": "Garden stay in Tuan Cao Hamlet featuring a Deluxe Double room overlooking the outdoor swimming pool."
   },
   {
     "id": "HOTEL_NB_HOLIDAY",
-    "description": "Khách sạn và spa ở làng Văn Lâm, thuận tiện cho lịch đi thuyền Tam Cốc.",
+    "description": "Hotel and spa situated in Van Lam Village, convenient for early morning Tam Coc boat departures.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/tamcoc-holiday.html",
     "destinationId": "VN_37",
     "name": "Tam Coc Holiday Hotel & Spa",
@@ -72,11 +76,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/tamcoc-holiday.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn và spa ở làng Văn Lâm, thuận tiện cho lịch đi thuyền Tam Cốc.",
+    "descriptionEn": "Hotel and spa situated in Van Lam Village, convenient for early morning Tam Coc boat departures."
   },
   {
     "id": "HOTEL_NB_EMERALDA_VAN_LONG",
-    "description": "Khu nghỉ dưỡng cạnh đầm Vân Long có các phòng kiểu biệt thự. Hạng Superior có lựa chọn giường đôi hoặc hai giường đơn.",
+    "description": "Villa-style eco-resort bordering the Van Long Wetland with Superior double or twin room options.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/emeralda-ninh-binh-resort-and-spa.en-gb.html",
     "destinationId": "VN_37",
     "name": "Emeralda Resort Ninh Binh",
@@ -96,11 +102,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/emeralda-ninh-binh-resort-and-spa.en-gb.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khu nghỉ dưỡng cạnh đầm Vân Long có các phòng kiểu biệt thự. Hạng Superior có lựa chọn giường đôi hoặc hai giường đơn.",
+    "descriptionEn": "Villa-style eco-resort bordering the Van Long Wetland with Superior double or twin room options."
   },
   {
     "id": "HOTEL_NB_EMERALDA_TAM_COC",
-    "description": "Khu nghỉ dưỡng ở làng Văn Lâm, gần danh thắng Tam Cốc – Bích Động. Hạng Superior Double có một giường king.",
+    "description": "Village-style resort in Van Lam near Tam Coc–Bich Dong, offering Superior Double rooms with a king bed.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/emeralda-resort-tam-coc.html",
     "phone": "02293626688",
     "destinationId": "VN_37",
@@ -121,7 +129,9 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/emeralda-resort-tam-coc.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khu nghỉ dưỡng ở làng Văn Lâm, gần danh thắng Tam Cốc – Bích Động. Hạng Superior Double có một giường king.",
+    "descriptionEn": "Village-style resort in Van Lam near Tam Coc–Bich Dong, offering Superior Double rooms with a king bed."
   },
   {
     "id": "TPVA83_NINHBINH_HOTEL_01",

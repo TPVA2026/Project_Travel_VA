@@ -63,6 +63,30 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
       ? activityItems.reduce((acc, item) => acc + Number(item.amountVnd), 0)
       : null
 
+  const categoryValues = [
+    estimate?.stay,
+    estimate?.transport,
+    estimate?.dining,
+    activitiesAmount,
+  ].filter((val) => val != null && Number.isFinite(Number(val)))
+  const unroundedCategorySum = categoryValues.reduce((acc, val) => acc + Number(val), 0)
+  const roundedCategorySum = categoryValues.reduce(
+    (acc, val) => acc + roundVnd100k(Number(val)),
+    0
+  )
+  const displayedTotal =
+    total == null
+      ? null
+      : categoryValues.length > 0 && Math.abs(unroundedCategorySum - Number(total)) <= 1
+        ? roundedCategorySum
+        : roundVnd100k(total)
+  const displayedKnown =
+    known != null &&
+    categoryValues.length > 0 &&
+    Math.abs(unroundedCategorySum - Number(known)) <= 1
+      ? roundedCategorySum
+      : known
+
   return (
     <section className="trip-estimate selected-wide" aria-labelledby="trip-estimate-title">
       <div className="trip-estimate-total">
@@ -74,9 +98,9 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
           </span>
         </p>
         <h2 id="trip-estimate-title">Estimated trip total</h2>
-        {total != null ? (
+        {displayedTotal != null ? (
           <p className="trip-estimate-amount">
-            {roundVnd100k(total).toLocaleString('en-US')}
+            {displayedTotal.toLocaleString('en-US')}
             <small>VND</small>
           </p>
         ) : (
@@ -90,9 +114,9 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
             {estimate.uncounted?.length > 0 ? ` · not included: ${estimate.uncounted.join(', ')}` : ''}
           </p>
         )}
-        {total == null && known != null && (
+        {total == null && displayedKnown != null && (
           <p className="trip-estimate-meta">
-            Known so far: {fmtMoney(known)} — excluded items are not counted as zero.
+            Known so far: {fmtMoney(displayedKnown)} — excluded items are not counted as zero.
           </p>
         )}
         {meta.length > 0 && <p className="trip-estimate-meta">For {meta.join(' · ')}</p>}
@@ -121,7 +145,7 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
           )}
           <Row
             label={estimate?.knownLabel || 'Known costs · partial'}
-            value={estimate?.knownTotal}
+            value={displayedKnown}
             source="known"
             emptyLabel="Not available"
             emphasis
@@ -133,7 +157,7 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
         </div>
 
         <p className="estimate-rounding-note">
-          Category subtotals and total are rounded to the nearest 100,000 VND from unrounded estimates.
+          Amounts are rounded to the nearest 100,000 VND (≥ 50,000 rounds up; &lt; 50,000 rounds down).
         </p>
 
         <p className="estimate-legend">

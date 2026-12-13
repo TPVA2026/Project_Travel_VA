@@ -1,6 +1,8 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth/AuthContext.jsx'
+import { getLocalTrips, getSavedLocalTrips } from '../services/planSelection.js'
+import Icon from '../components/common/Icon.jsx'
 import busImage from './images/image 6.png'
 
 const TRIP_EXAMPLES = [
@@ -46,10 +48,82 @@ function resolveGuestReturnPath(fromState) {
 export default function SignInPage() {
   const { user, isGoogleConfigured, authError, clearAuthError, renderGoogleButton } = useAuth()
   const googleBtnRef = useRef(null)
+  const fileInputRef = useRef(null)
+  const [backupStatus, setBackupStatus] = useState(null)
+  const [legalModal, setLegalModal] = useState(null)
   const navigate = useNavigate()
   const location = useLocation()
   const redirectTo = location.state?.from || '/my-trips'
   const guestReturnTo = resolveGuestReturnPath(location.state?.from)
+
+  useEffect(() => {
+    if (!legalModal) return undefined
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') setLegalModal(null)
+    }
+    document.addEventListener('keydown', onKeyDown)
+    return () => document.removeEventListener('keydown', onKeyDown)
+  }, [legalModal])
+
+  const handleExportBackup = () => {
+    const saved = getSavedLocalTrips()
+    if (!saved.length) {
+      setBackupStatus({ kind: 'info', text: 'No saved trips in this browser to export yet.' })
+      return
+    }
+    const payload = JSON.stringify(
+      { exportedAt: new Date().toISOString(), app: 'Travel Planning Assistant', trips: saved },
+      null,
+      2
+    )
+    const blob = new Blob([payload], { type: 'application/json' })
+    const url = URL.createObjectURL(blob)
+    const link = document.createElement('a')
+    link.href = url
+    link.download = 'travel-assistant-trips-backup.json'
+    document.body.appendChild(link)
+    link.click()
+    link.remove()
+    URL.revokeObjectURL(url)
+    setBackupStatus({
+      kind: 'success',
+      text: `Exported ${saved.length} saved ${saved.length === 1 ? 'trip' : 'trips'} to JSON.`,
+    })
+  }
+
+  const handleImportBackup = async (event) => {
+    const file = event.target.files?.[0]
+    event.target.value = ''
+    if (!file) return
+    try {
+      const parsed = JSON.parse(await file.text())
+      const incoming = Array.isArray(parsed) ? parsed : parsed?.trips
+      if (!Array.isArray(incoming)) throw new Error('Invalid format')
+      const valid = incoming.filter(
+        (item) => item && typeof item === 'object' && item.id && (item.selectedPlan || item.savedTripId || item.destination)
+      )
+      if (!valid.length) {
+        setBackupStatus({ kind: 'error', text: 'No valid saved trips found in that backup file.' })
+        return
+      }
+      const existing = getLocalTrips()
+      const merged = new Map(existing.map((trip) => [String(trip.id), trip]))
+      for (const item of valid) {
+        merged.set(String(item.id), item)
+      }
+      window.localStorage.setItem('tpva_local_trips', JSON.stringify([...merged.values()]))
+      window.dispatchEvent(new Event('tpva-local-trips-changed'))
+      setBackupStatus({
+        kind: 'success',
+        text: `Imported ${valid.length} ${valid.length === 1 ? 'trip' : 'trips'} into My Trips.`,
+      })
+    } catch {
+      setBackupStatus({
+        kind: 'error',
+        text: 'Could not read that file. Choose a JSON backup exported from Travel Assistant.',
+      })
+    }
+  }
 
   useEffect(() => {
     if (user) navigate(redirectTo, { replace: true })
@@ -124,35 +198,75 @@ export default function SignInPage() {
             <p className="signin-error" role="alert">{authError}</p>
           )}
 
-          {!isGoogleConfigured && (
-            <p className="signin-info-note" role="status">
-              Google Sign-In is unavailable in this preview. Saving trips, comparing options, and
-              viewing your itinerary in this browser still work without signing in.
-            </p>
-          )}
-
-          <div className="signin-action">
-            <div className="signin-google-frame">
-              <div className={`signin-google-btn${isGoogleConfigured ? '' : ' signin-google-btn--disabled'}`}>
-                <span className="signin-google-pill" aria-hidden="true">
-                  <span className="signin-google-chip">
-                    <img src="/assets/google-icon.svg" alt="" width="18" height="18" />
+          {isGoogleConfigured ? (
+            <div className="signin-action">
+              <div className="signin-google-frame">
+                <div className="signin-google-btn">
+                  <span className="signin-google-pill" aria-hidden="true">
+                    <span className="signin-google-chip">
+                      <img src="/assets/google-icon.svg" alt="" width="18" height="18" />
+                    </span>
+                    <span>Continue with Google</span>
                   </span>
-                  <span>Continue with Google</span>
-                </span>
-                {isGoogleConfigured ? (
                   <div ref={googleBtnRef} className="signin-google-hitbox" aria-label="Continue with Google" />
-                ) : (
-                  <button type="button" className="signin-google-hitbox" disabled aria-label="Continue with Google (Unavailable)" />
-                )}
+                </div>
+              </div>
+              <p className="signin-note">
+                Optional cross-device sync via Google. We never see your password.
+              </p>
+            </div>
+          ) : (
+            <div className="signin-backup-card">
+              <div className="signin-backup-copy">
+                <h2>Browser backup &amp; transfer</h2>
+                <p>
+                  Google Sign-In is not enabled in this preview. Your chosen itineraries already save
+                  in this browser — export or import a JSON file anytime to move trips between devices.
+                </p>
+              </div>
+              <div className="signin-backup-actions">
+                <button type="button" className="btn btn-primary signin-backup-btn" onClick={handleExportBackup}>
+                  <Icon name="copy" size={16} />
+                  Export backup (.json)
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-outline signin-backup-btn"
+                  onClick={() => fileInputRef.current?.click()}
+                >
+                  <Icon name="refresh" size={16} />
+                  Import backup (.json)
+                </button>
               </div>
             </div>
-            <p className="signin-note">
-              {isGoogleConfigured
-                ? 'Optional cross-device sync via Google. We never see your password.'
-                : 'Cross-device sync requires Google Sign-In when enabled; browser saving still works.'}
+          )}
+
+          {isGoogleConfigured && (
+            <div className="signin-backup-inline">
+              <button type="button" className="btn btn-outline btn-sm" onClick={handleExportBackup}>
+                Export JSON backup
+              </button>
+              <button type="button" className="btn btn-outline btn-sm" onClick={() => fileInputRef.current?.click()}>
+                Import JSON backup
+              </button>
+            </div>
+          )}
+
+          <input
+            ref={fileInputRef}
+            type="file"
+            accept="application/json,.json"
+            hidden
+            style={{ display: 'none' }}
+            aria-label="Import saved trips JSON backup"
+            onChange={handleImportBackup}
+          />
+
+          {backupStatus && (
+            <p className={`signin-backup-status is-${backupStatus.kind}`} role="status">
+              {backupStatus.text}
             </p>
-          </div>
+          )}
 
           <div className="signin-divider" role="separator"><span>or</span></div>
 
@@ -171,10 +285,62 @@ export default function SignInPage() {
           </div>
 
           <p className="signin-legal">
-            By continuing, you agree to the project&apos;s terms and privacy notice.
+            By continuing, you agree to the project&apos;s{' '}
+            <button type="button" className="signin-legal-btn" onClick={() => setLegalModal('terms')}>
+              terms
+            </button>{' '}
+            and{' '}
+            <button type="button" className="signin-legal-btn" onClick={() => setLegalModal('privacy')}>
+              privacy notice
+            </button>
+            .
           </p>
         </div>
       </div>
+
+      {legalModal && (
+        <div
+          className="new-trip-backdrop no-print"
+          role="presentation"
+          onClick={(event) => {
+            if (event.target === event.currentTarget) setLegalModal(null)
+          }}
+        >
+          <div
+            className="new-trip-dialog signin-legal-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="signin-legal-modal-title"
+          >
+            <p className="new-trip-eyebrow">Project policy</p>
+            <h2 id="signin-legal-modal-title">
+              {legalModal === 'terms' ? 'Terms of Use' : 'Privacy Notice'}
+            </h2>
+            {legalModal === 'terms' ? (
+              <p className="new-trip-copy">
+                Travel Planning Assistant generates sample travel itineraries and reference cost
+                estimates for planning and coursework demonstration. Always confirm room rates,
+                transport fares, and opening hours directly with providers before booking.
+              </p>
+            ) : (
+              <p className="new-trip-copy">
+                Without signing in, your drafts and saved itineraries stay strictly inside your
+                current browser&apos;s storage. If you choose optional Google Sign-In when configured,
+                only your basic profile identifier and saved trip JSON are synced for backup.
+              </p>
+            )}
+            <div className="new-trip-actions">
+              <button
+                type="button"
+                className="new-trip-btn new-trip-btn--primary"
+                onClick={() => setLegalModal(null)}
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   )
 }

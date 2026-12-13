@@ -3949,13 +3949,15 @@
     "planningOpeningHoursStatus": "ESTIMATED",
     "nameVi": "Chùa Linh Ứng Bãi Bụt",
     "category": "culture",
-    "description": "Chùa trên bán đảo Sơn Trà có sân rộng và tượng Quan Thế Âm hướng ra biển. Từ sân có thể nhìn xuống bờ biển và thành phố.",
+    "description": "Hillside pagoda on the Son Tra Peninsula featuring an expansive courtyard and a towering Guan Yin statue overlooking the bay and city.",
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "priceSourceUrl": "https://danangfantasticity.com/tin-tuc/gia-ve-cac-diem-tham-quan-tai-da-nang-2023.html",
-    "priceNote": "Nguồn ghi miễn phí tham quan."
+    "priceNote": "Nguồn ghi miễn phí tham quan.",
+    "descriptionVi": "Chùa trên bán đảo Sơn Trà có sân rộng và tượng Quan Thế Âm hướng ra biển. Từ sân có thể nhìn xuống bờ biển và thành phố.",
+    "descriptionEn": "Hillside pagoda on the Son Tra Peninsula featuring an expansive courtyard and a towering Guan Yin statue overlooking the bay and city."
   },
   {
     "id": "OTM_VN_48_W302872188",
@@ -3981,7 +3983,7 @@
       "https://en.wikipedia.org/wiki/Museum_of_Cham_Sculpture"
     ],
     "category": "culture",
-    "description": "Các phòng trưng bày giới thiệu tượng đá, phù điêu và nghệ thuật Chăm Pa.",
+    "description": "Exhibition galleries showcasing ancient Cham stone sculptures, reliefs, and sandstone artifacts.",
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "openingHoursSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
@@ -4008,7 +4010,9 @@
           "openingHours": "07:30-17:00"
         }
       }
-    ]
+    ],
+    "descriptionVi": "Các phòng trưng bày giới thiệu tượng đá, phù điêu và nghệ thuật Chăm Pa.",
+    "descriptionEn": "Exhibition galleries showcasing ancient Cham stone sculptures, reliefs, and sandstone artifacts."
   },
   {
     "id": "OTM_VN_48_Q74723",
@@ -5538,9 +5542,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Nhà thờ trên đường Trần Phú có tháp cao và tượng gà trên đỉnh.",
+    "description": "Pink-facade Catholic cathedral on Tran Phu Street known for its tall spire topped with a rooster weathervane.",
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Nhà thờ trên đường Trần Phú có tháp cao và tượng gà trên đỉnh.",
+    "descriptionEn": "Pink-facade Catholic cathedral on Tran Phu Street known for its tall spire topped with a rooster weathervane."
   },
   {
     "id": "OTM_VN_48_N3076962095",
@@ -5994,13 +6000,15 @@
       "https://www.openstreetmap.org/node/4294056396"
     ],
     "category": "culture",
-    "description": "Bảo tàng giới thiệu mỹ thuật hiện đại, mỹ thuật dân gian và đồ thủ công.",
+    "description": "Fine arts museum presenting modern paintings, folk art, and regional handicrafts.",
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "openingHoursSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
-    "priceSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html"
+    "priceSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
+    "descriptionVi": "Bảo tàng giới thiệu mỹ thuật hiện đại, mỹ thuật dân gian và đồ thủ công.",
+    "descriptionEn": "Fine arts museum presenting modern paintings, folk art, and regional handicrafts."
   },
   {
     "id": "OTM_VN_48_N4692968491",
@@ -6904,7 +6912,7 @@
     "destinationId": "VN_48",
     "name": "Da Nang Children’s Cultural Center",
     "category": "culture",
-    "description": "Công trình trên đường 2 Tháng 9 có các mảng màu và hình khối lấy cảm hứng từ trò xếp hình Tangram.",
+    "description": "Cultural complex on 2 Thang 9 Street featuring colorful geometric blocks inspired by Tangram puzzles.",
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "source": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
@@ -6917,6 +6925,8 @@
     "durationMin": 45,
     "openingHours": null,
     "nameEn": "Da Nang Children’s Cultural Center",
-    "cityEn": "Da Nang"
+    "cityEn": "Da Nang",
+    "descriptionVi": "Công trình trên đường 2 Tháng 9 có các mảng màu và hình khối lấy cảm hứng từ trò xếp hình Tangram.",
+    "descriptionEn": "Cultural complex on 2 Thang 9 Street featuring colorful geometric blocks inspired by Tangram puzzles."
   }
 ]

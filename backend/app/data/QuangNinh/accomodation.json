@@ -4,7 +4,7 @@
     "destinationId": "VN_22",
     "name": "D'Lecia Ha Long Hotel",
     "address": "38 Tân Mai, Đông Hùng Thắng, Quảng Ninh",
-    "description": "Khách sạn trên đường Tân Mai. Hạng Deluxe King là phòng có giường đôi lớn.",
+    "description": "Hotel on Tan Mai Street offering Deluxe King rooms with a large double bed.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/d-39-lecia-ha-long.vi.html",
     "sourceUrl": "https://www.booking.com/hotel/vn/d-39-lecia-ha-long.vi.html",
     "roomType": "Deluxe King Room",
@@ -22,14 +22,16 @@
       "liveAvailabilityVerified": false,
       "quote": null
     },
-    "note": "Manual room-night allowance for two adults."
+    "note": "Manual room-night allowance for two adults.",
+    "descriptionVi": "Khách sạn trên đường Tân Mai. Hạng Deluxe King là phòng có giường đôi lớn.",
+    "descriptionEn": "Hotel on Tan Mai Street offering Deluxe King rooms with a large double bed."
   },
   {
     "id": "HOTEL_QN_NOVOTEL",
     "destinationId": "VN_22",
     "name": "Novotel Ha Long Bay Hotel",
     "address": "160 đường Hạ Long, Bãi Cháy, Quảng Ninh",
-    "description": "Khách sạn ở Bãi Cháy. Hạng Superior được chọn có một giường king và hướng vịnh.",
+    "description": "Bayfront hotel in Bai Chay featuring Superior king rooms overlooking Ha Long Bay.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/novotel-ha-long-bay.en-gb.html",
     "sourceUrl": "https://www.booking.com/hotel/vn/novotel-ha-long-bay.en-gb.html",
     "roomType": "Superior Bay View with 1 King Size Bed",
@@ -46,14 +48,16 @@
       "liveAvailabilityVerified": false,
       "quote": null
     },
-    "note": "Manual room-night allowance for two adults."
+    "note": "Manual room-night allowance for two adults.",
+    "descriptionVi": "Khách sạn ở Bãi Cháy. Hạng Superior được chọn có một giường king và hướng vịnh.",
+    "descriptionEn": "Bayfront hotel in Bai Chay featuring Superior king rooms overlooking Ha Long Bay."
   },
   {
     "id": "HOTEL_QN_WYNDHAM",
     "destinationId": "VN_22",
     "name": "Wyndham Legend Halong",
     "address": "12 đường Hạ Long, Bãi Cháy, Quảng Ninh",
-    "description": "Khách sạn trên đường Hạ Long, có hồ bơi ngoài trời. Hạng Superior King là phòng không hút thuốc.",
+    "description": "Hotel on Ha Long Street with an outdoor pool; the Superior King category is non-smoking.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/wyndham-legend-halong-bai-chay5.en-gb.html",
     "sourceUrl": "https://www.booking.com/hotel/vn/wyndham-legend-halong-bai-chay5.en-gb.html",
     "roomType": "Superior King Room - Non-Smoking",
@@ -71,14 +75,16 @@
       "liveAvailabilityVerified": false,
       "quote": null
     },
-    "note": "Manual room-night allowance for two adults."
+    "note": "Manual room-night allowance for two adults.",
+    "descriptionVi": "Khách sạn trên đường Hạ Long, có hồ bơi ngoài trời. Hạng Superior King là phòng không hút thuốc.",
+    "descriptionEn": "Hotel on Ha Long Street with an outdoor pool; the Superior King category is non-smoking."
   },
   {
     "id": "HOTEL_QN_MUONG_THANH",
     "destinationId": "VN_22",
     "name": "Mường Thanh Luxury Quảng Ninh Hotel",
     "address": "Khu Bãi Cháy, Hạ Long, Quảng Ninh",
-    "description": "Khách sạn gần bãi tắm Bãi Cháy. Phòng Deluxe trong danh sách hướng phố.",
+    "description": "High-rise hotel near Bai Chay Beach offering city-view Deluxe rooms.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/muong-thanh-quang-ninh-ha-long.vi.html",
     "sourceUrl": "https://www.booking.com/hotel/vn/muong-thanh-quang-ninh-ha-long.vi.html",
     "roomType": "Deluxe Double Room with City View",
@@ -95,14 +101,16 @@
       "liveAvailabilityVerified": false,
       "quote": null
     },
-    "note": "Manual room-night allowance for two adults."
+    "note": "Manual room-night allowance for two adults.",
+    "descriptionVi": "Khách sạn gần bãi tắm Bãi Cháy. Phòng Deluxe trong danh sách hướng phố.",
+    "descriptionEn": "High-rise hotel near Bai Chay Beach offering city-view Deluxe rooms."
   },
   {
     "id": "HOTEL_QN_VINPEARL",
     "destinationId": "VN_22",
     "name": "Vinpearl Resort & Spa Ha Long",
     "address": "Đảo Rều, Bãi Cháy, Quảng Ninh",
-    "description": "Khu nghỉ dưỡng trên đảo Rều, có lựa chọn phòng giường king nhìn ra biển.",
+    "description": "Private-island resort on Reu Island featuring king-bed rooms with open bay views.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/vinpearl-ha-long-bay-resort.en-gb.html",
     "sourceUrl": "https://www.booking.com/hotel/vn/vinpearl-ha-long-bay-resort.en-gb.html",
     "roomType": "Deluxe Ocean View King Bed",
@@ -119,6 +127,8 @@
       "liveAvailabilityVerified": false,
       "quote": null
     },
-    "note": "Manual room-night allowance for two adults."
+    "note": "Manual room-night allowance for two adults.",
+    "descriptionVi": "Khu nghỉ dưỡng trên đảo Rều, có lựa chọn phòng giường king nhìn ra biển.",
+    "descriptionEn": "Private-island resort on Reu Island featuring king-bed rooms with open bay views."
   }
 ]

@@ -30,6 +30,12 @@ function cleanStopName(value) {
   return raw.split(';')[0].trim() || raw
 }
 
+function resolveCatalogPlaceImage(pid, placesById) {
+  if (!pid) return null
+  const place = placesById?.get?.(String(pid)) || placesById?.[pid] || null
+  return place?.images?.[0]?.url || getPlaceImageUrl(pid)
+}
+
 function statusClass(status) {
   return `badge badge-${normalizeCandidateStatus(status)}`
 }
@@ -236,7 +242,7 @@ function CandidateCard({
     plan.destinationId
   const image =
     coverImage ||
-    getPlaceImageUrl(entry.leadPlaceId) ||
+    resolveCatalogPlaceImage(entry.leadPlaceId, placesById) ||
     plan.image ||
     getDestinationImage(plan.destinationId, destination, plan.title)
   const isInfeasible = status === 'INFEASIBLE'
@@ -255,6 +261,11 @@ function CandidateCard({
           intro: '',
           url: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, Vietnam`)}`,
         }))
+  const leadSpotLabel = cleanStopName(
+    (placesById?.get?.(String(entry.leadPlaceId)) || placesById?.[entry.leadPlaceId])?.name ||
+      highlightItems?.[0]?.name ||
+      ''
+  )
   const calmNotes = buildCalmCheckNotes(entry, candidate)
   const diffMeta = differenceTypeMeta(entry)
   const hasKnownCost = cost.complete || (cost.knownTotal != null && cost.knownTotal > 0)
@@ -330,6 +341,12 @@ function CandidateCard({
                   </span>
                 )}
               </div>
+              {leadSpotLabel && (
+                <span className="card-lead-spot-pill" title={`Featured highlight: ${leadSpotLabel}`}>
+                  <Icon name="mapPin" size={12} />
+                  <span>{leadSpotLabel}</span>
+                </span>
+              )}
               {selected && (
                 <div className="card-selected-ribbon">
                   <Icon name="check" size={14} />
@@ -1077,14 +1094,14 @@ export default function CandidateComparison({
 
       let chosen = null
       for (const pid of candidatePlaceIds) {
-        const url = getPlaceImageUrl(pid)
+        const url = resolveCatalogPlaceImage(pid, placesById)
         if (url && !usedUrls.has(url)) {
           chosen = url
           break
         }
       }
       if (!chosen && entry.leadPlaceId) {
-        chosen = getPlaceImageUrl(entry.leadPlaceId)
+        chosen = resolveCatalogPlaceImage(entry.leadPlaceId, placesById)
       }
       if (!chosen) {
         chosen = plan.image || getDestinationImage(plan.destinationId, destination, plan.title)

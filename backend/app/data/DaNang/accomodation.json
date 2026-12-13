@@ -1,7 +1,7 @@
 [
   {
     "id": "HOTEL_DN_WINK_QUEEN",
-    "description": "Khách sạn trên đường Trần Phú, gần chợ Hàn và bờ sông. Hạng Queen có một giường đôi lớn.",
+    "description": "Central hotel on Tran Phu Street, near Han Market and the riverfront. The Queen room features one large double bed.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/wink-danang-centre.html",
     "destinationId": "VN_48",
     "name": "Wink Danang Centre",
@@ -23,11 +23,13 @@
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/wink-danang-centre.html",
     "addressSourceUrl": "https://www.hyatt.com/unscripted-by-hyatt/en-US/vn101-wink-danang-centre",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên đường Trần Phú, gần chợ Hàn và bờ sông. Hạng Queen có một giường đôi lớn.",
+    "descriptionEn": "Central hotel on Tran Phu Street, near Han Market and the riverfront. The Queen room features one large double bed."
   },
   {
     "id": "HOTEL_DN_SANOUVA_PREMIUM_DELUXE_DOUBLE",
-    "description": "Khách sạn ở trung tâm thành phố. Hạng Premium Deluxe Double có giường lớn và hướng phố.",
+    "description": "City-center hotel with a Premium Deluxe Double room offering a large bed and city views.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/sanouva-da-nang.html",
     "destinationId": "VN_48",
     "name": "Sanouva Da Nang Hotel",
@@ -48,11 +50,13 @@
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/sanouva-da-nang.html",
     "addressSourceUrl": "https://www.sanouvadanang.com/en/contact.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn ở trung tâm thành phố. Hạng Premium Deluxe Double có giường lớn và hướng phố.",
+    "descriptionEn": "City-center hotel with a Premium Deluxe Double room offering a large bed and city views."
   },
   {
     "id": "HOTEL_DN_SALA_SUPERIOR_CITY_DOUBLE",
-    "description": "Khách sạn trên đường Lâm Hoành, gần bãi Mỹ Khê. Hạng Superior Double nhìn ra thành phố.",
+    "description": "Hotel on Lam Hoanh Street, close to My Khe Beach. The Superior Double room overlooks the city.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/sala-danang-beach.en-gb.html",
     "destinationId": "VN_48",
     "name": "Sala Danang Beach Hotel",
@@ -72,11 +76,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/sala-danang-beach.en-gb.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên đường Lâm Hoành, gần bãi Mỹ Khê. Hạng Superior Double nhìn ra thành phố.",
+    "descriptionEn": "Hotel on Lam Hoanh Street, close to My Khe Beach. The Superior Double room overlooks the city."
   },
   {
     "id": "HOTEL_DN_FOUR_POINTS_SUPERIOR_OCEAN_KING",
-    "description": "Khách sạn trên đường Võ Nguyên Giáp. Phòng Superior King có ban công hướng biển.",
+    "description": "Hotel along Vo Nguyen Giap Street. The Superior King room includes a balcony with ocean views.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/four-points-by-sheraton-danang.vi.html",
     "destinationId": "VN_48",
     "name": "Four Points by Sheraton Danang",
@@ -96,11 +102,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/four-points-by-sheraton-danang.vi.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên đường Võ Nguyên Giáp. Phòng Superior King có ban công hướng biển.",
+    "descriptionEn": "Hotel along Vo Nguyen Giap Street. The Superior King room includes a balcony with ocean views."
   },
   {
     "id": "HOTEL_DN_RAON_SUPERIOR_DOUBLE",
-    "description": "Chỗ ở trên đường An Thượng 32. Hạng Superior Double có một giường đôi.",
+    "description": "Stay located on An Thuong 32 Street. The Superior Double room comes with one double bed.",
     "descriptionSourceUrl": "https://www.klook.com/en-SG/hotels/detail/544183-raon-apartment-and-hotel/",
     "name": "Raon Apartment and Hotel",
     "address": "7 An Thượng 32, Đà Nẵng",
@@ -116,11 +124,13 @@
     "coordinateSource": "User-provided Plus Code",
     "currency": "VND",
     "priceStatus": "ESTIMATED",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Chỗ ở trên đường An Thượng 32. Hạng Superior Double có một giường đôi.",
+    "descriptionEn": "Stay located on An Thuong 32 Street. The Superior Double room comes with one double bed."
   },
   {
     "id": "HOTEL_DN_HYATT_REGENCY_KING",
-    "description": "Khu nghỉ dưỡng dọc bãi Non Nước, gần Ngũ Hành Sơn. Hạng King Room phù hợp cho hai khách.",
+    "description": "Beachfront resort along Non Nuoc Beach, near Marble Mountains. The King Room accommodates two guests.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/hyatt-regency-danang-resort-and-spa.html",
     "name": "Hyatt Regency Danang Resort and Spa",
     "address": "5 Trường Sa, Đà Nẵng",
@@ -141,7 +151,9 @@
     "coordinateKind": "PROPERTY_POINT",
     "currency": "VND",
     "priceStatus": "ESTIMATED",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khu nghỉ dưỡng dọc bãi Non Nước, gần Ngũ Hành Sơn. Hạng King Room phù hợp cho hai khách.",
+    "descriptionEn": "Beachfront resort along Non Nuoc Beach, near Marble Mountains. The King Room accommodates two guests."
   },
   {
     "id": "TPVA83_DANANG_HOTEL_01",

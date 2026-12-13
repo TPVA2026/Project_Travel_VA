@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { isCuratedPlace } from '../../services/itineraryEdit.js'
+import { fmtMoney, roundVnd100k } from '../../services/mockData.js'
 import Icon from '../common/Icon.jsx'
 
 function cleanDisplayName(name) {
@@ -8,33 +9,31 @@ function cleanDisplayName(name) {
   return raw.split(';')[0].trim() || raw
 }
 
-function formatExactVnd(value) {
-  return `${Math.round(Number(value)).toLocaleString('en-US')} VND`
-}
-
 function priceLabel(place) {
   if (place?.priceVnd != null && Number.isFinite(Number(place.priceVnd))) {
     const val = Number(place.priceVnd)
     if (val === 0) {
       return place.costStatus === 'KNOWN' ? 'Free' : 'Price unverified'
     }
-    if (val > 0) return formatExactVnd(val)
+    if (val > 0) return fmtMoney(val)
   }
   const ev = place?.diningEstimateEvidence
   const min = ev?.min != null && Number(ev.min) > 0 ? Number(ev.min) : null
   const max = ev?.max != null && Number(ev.max) > 0 ? Number(ev.max) : null
   if (min != null && max != null) {
-    return min === max
-      ? formatExactVnd(min)
-      : `${Math.round(min).toLocaleString('en-US')}–${Math.round(max).toLocaleString('en-US')} VND`
+    const rMin = roundVnd100k(min)
+    const rMax = roundVnd100k(max)
+    return rMin === rMax
+      ? `${rMin.toLocaleString('en-US')} VND`
+      : `${rMin.toLocaleString('en-US')}–${rMax.toLocaleString('en-US')} VND`
   }
-  if (max != null) return `Up to ${Math.round(max).toLocaleString('en-US')} VND`
+  if (max != null) return `Up to ${roundVnd100k(max).toLocaleString('en-US')} VND`
   const fallbackPositive = [
     place?.avgPricePerPersonVnd,
     place?.unitPriceVnd,
     place?.ticketPricesVnd?.adult,
   ].find((n) => n != null && Number.isFinite(Number(n)) && Number(n) > 0)
-  if (fallbackPositive != null) return formatExactVnd(fallbackPositive)
+  if (fallbackPositive != null) return fmtMoney(fallbackPositive)
   if (place?.priceDisplay && !/^0(\s*vnd)?$/i.test(String(place.priceDisplay).trim())) {
     return place.priceDisplay
   }

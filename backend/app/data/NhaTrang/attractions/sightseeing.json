@@ -245,7 +245,7 @@
     "legacyDestinationId": "VN_56",
     "nameEn": "Yang Bay Waterfalls",
     "cityEn": "Khanh Hoa",
-    "description": "Điểm dừng giữa núi rừng với thác đổ qua ghềnh đá và những đoạn suối dưới tán cây. Khu du lịch cũng giới thiệu văn hóa Raglai qua các chương trình theo lịch.",
+    "description": "Forested valley park with cascading stone waterfalls, cool streams, and scheduled Raglai cultural performances.",
     "type": "sightseeing",
     "category": "nature",
     "sightseeingName": "Khu du lịch thác Yang Bay",
@@ -255,7 +255,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical adult entry ticket to the Yang Bay eco-park.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Điểm dừng giữa núi rừng với thác đổ qua ghềnh đá và những đoạn suối dưới tán cây. Khu du lịch cũng giới thiệu văn hóa Raglai qua các chương trình theo lịch.",
+    "descriptionEn": "Forested valley park with cascading stone waterfalls, cool streams, and scheduled Raglai cultural performances."
   },
   {
     "id": "OTM_VN_56_N7962959585",
@@ -1035,7 +1037,7 @@
     "legacyDestinationId": "VN_56",
     "nameEn": "Tháp Bà Mud Bath Center",
     "cityEn": "Khanh Hoa",
-    "description": "Khu tắm bùn khoáng có các bồn ngâm và khu tắm khoáng. Đây là điểm dừng thư giãn sau khi tham quan thành phố.",
+    "description": "Long-running thermal mud-bath and mineral soaking complex suited for unwinding after city exploration.",
     "type": "sightseeing",
     "category": "wellness",
     "sightseeingName": "Tắm bùn Tháp Bà",
@@ -1045,7 +1047,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical adult mud-bath package at Thap Ba.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Khu tắm bùn khoáng có các bồn ngâm và khu tắm khoáng. Đây là điểm dừng thư giãn sau khi tham quan thành phố.",
+    "descriptionEn": "Long-running thermal mud-bath and mineral soaking complex suited for unwinding after city exploration."
   },
   {
     "id": "OTM_VN_56_N4327056016",
@@ -1122,7 +1126,7 @@
     "legacyDestinationId": "VN_56",
     "nameEn": "Ba Hồ Waterfalls",
     "cityEn": "Khanh Hoa",
-    "description": "Suối chảy qua các ghềnh đá, tạo thành ba tầng hồ giữa rừng. Lối men theo suối mở ra nhiều góc ngắm thác và chụp ảnh.",
+    "description": "Three-tiered forest waterfall connected by rocky trails and emerald plunge pools.",
     "type": "sightseeing",
     "category": "nature",
     "sightseeingName": "Thác Ba Hồ",
@@ -1132,7 +1136,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical adult entry ticket to the Ba Ho falls area.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Suối chảy qua các ghềnh đá, tạo thành ba tầng hồ giữa rừng. Lối men theo suối mở ra nhiều góc ngắm thác và chụp ảnh.",
+    "descriptionEn": "Three-tiered forest waterfall connected by rocky trails and emerald plunge pools."
   },
   {
     "id": "OTM_VN_56_N4248697393",
@@ -1228,7 +1234,7 @@
     "legacyDestinationId": "VN_56",
     "nameEn": "VinWonders Nha Trang",
     "cityEn": "Khanh Hoa",
-    "description": "Công viên chủ đề trên đảo Hòn Tre có trò chơi, công viên nước, các khu vườn và chương trình biểu diễn. Đồi Vạn Hoa là một điểm dừng để ngắm cây và hoa.",
+    "description": "Large island theme park on Hon Tre featuring rides, a water park, live shows, and the hilltop Blooming Hill botanical gardens.",
     "type": "sightseeing",
     "category": "theme_park",
     "sightseeingName": "VinWonders Nha Trang",
@@ -1238,7 +1244,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical adult day ticket including the sea crossing.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Công viên chủ đề trên đảo Hòn Tre có trò chơi, công viên nước, các khu vườn và chương trình biểu diễn. Đồi Vạn Hoa là một điểm dừng để ngắm cây và hoa.",
+    "descriptionEn": "Large island theme park on Hon Tre featuring rides, a water park, live shows, and the hilltop Blooming Hill botanical gardens."
   },
   {
     "id": "OTM_VN_56_N4366139189",
@@ -1258,7 +1266,7 @@
     "legacyDestinationId": "VN_56",
     "nameEn": "I-Resort Nha Trang Mud Baths",
     "cityEn": "Khanh Hoa",
-    "description": "Khu nghỉ dưỡng khoáng có bồn ngâm bùn và hồ khoáng ngoài trời giữa các lối đi và vườn cây.",
+    "description": "Garden-set mineral spring resort offering outdoor mud soaking tubs and hot spring pools.",
     "type": "sightseeing",
     "category": "wellness",
     "sightseeingName": "Tắm bùn I-resort Nha Trang",
@@ -1268,7 +1276,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical adult mud-bath package at I-Resort.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Khu nghỉ dưỡng khoáng có bồn ngâm bùn và hồ khoáng ngoài trời giữa các lối đi và vườn cây.",
+    "descriptionEn": "Garden-set mineral spring resort offering outdoor mud soaking tubs and hot spring pools."
   },
   {
     "id": "OTM_VN_56_N4172003998",
@@ -1541,7 +1551,7 @@
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Vinpearl Harbour Nha Trang",
-    "description": "Khu phố ven biển trên đảo Hòn Tre có lối đi dạo, cửa hàng và quán ăn. Từ bờ có thể ngắm vịnh và tuyến cáp treo.",
+    "description": "Waterfront harbor promenade on Hon Tre Island lined with shops, cafes, bay overlooks, and the cable car terminal.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -1559,14 +1569,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Public harbour area; no entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Khu phố ven biển trên đảo Hòn Tre có lối đi dạo, cửa hàng và quán ăn. Từ bờ có thể ngắm vịnh và tuyến cáp treo.",
+    "descriptionEn": "Waterfront harbor promenade on Hon Tre Island lined with shops, cafes, bay overlooks, and the cable car terminal."
   },
   {
     "id": "ATTR_NT_DAM_MARKET",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Đầm Market",
-    "description": "Chợ có các gian hàng hải sản khô, đặc sản và đồ lưu niệm. Du khách cũng có thể ngắm kiến trúc tròn đặc trưng của khu chợ.",
+    "description": "Landmark circular city market selling dried seafood, local delicacies, and regional souvenirs.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -1584,6 +1596,8 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Public market; no entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Chợ có các gian hàng hải sản khô, đặc sản và đồ lưu niệm. Du khách cũng có thể ngắm kiến trúc tròn đặc trưng của khu chợ.",
+    "descriptionEn": "Landmark circular city market selling dried seafood, local delicacies, and regional souvenirs."
   }
 ]

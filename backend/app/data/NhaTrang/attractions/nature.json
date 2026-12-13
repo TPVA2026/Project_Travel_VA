@@ -365,7 +365,7 @@
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Hòn Tằm Island",
-    "description": "Hòn đảo trong vịnh Nha Trang có bãi cát và tầm nhìn ra các đảo lân cận. Chuyến đi thường kết hợp ngắm vịnh từ tàu và nghỉ bên bờ biển.",
+    "description": "Bay island offering sandy beaches and views of neighboring islands, commonly visited on boat day trips.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -383,14 +383,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical island day package including the boat.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Hòn đảo trong vịnh Nha Trang có bãi cát và tầm nhìn ra các đảo lân cận. Chuyến đi thường kết hợp ngắm vịnh từ tàu và nghỉ bên bờ biển.",
+    "descriptionEn": "Bay island offering sandy beaches and views of neighboring islands, commonly visited on boat day trips."
   },
   {
     "id": "ATTR_NT_HANG_HEO",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Hang Heo Coastal Viewpoint",
-    "description": "Những khối đá lớn sát mép biển tạo nên đường bờ gồ ghề. Có thể ngắm sóng vỗ vào các khe đá và nhìn dọc bờ biển Lương Sơn.",
+    "description": "Rugged coastal rock outcrop along the Luong Son shore where waves break against dramatic granite crevices.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -410,14 +412,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Open coastal viewpoint; no entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Những khối đá lớn sát mép biển tạo nên đường bờ gồ ghề. Có thể ngắm sóng vỗ vào các khe đá và nhìn dọc bờ biển Lương Sơn.",
+    "descriptionEn": "Rugged coastal rock outcrop along the Luong Son shore where waves break against dramatic granite crevices."
   },
   {
     "id": "ATTR_NT_ROBINSON",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Robinson Island",
-    "description": "Đảo Robinson có bãi cát và mặt biển bao quanh. Các chuyến đi đảo có thể kết hợp nghỉ trên bãi, ngắm vịnh và hoạt động dưới nước tùy gói.",
+    "description": "Small sandy bay island visited on island-hopping boat tours for swimming, lounging, and water activities.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -437,14 +441,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical island entry with boat transfer.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Đảo Robinson có bãi cát và mặt biển bao quanh. Các chuyến đi đảo có thể kết hợp nghỉ trên bãi, ngắm vịnh và hoạt động dưới nước tùy gói.",
+    "descriptionEn": "Small sandy bay island visited on island-hopping boat tours for swimming, lounging, and water activities."
   },
   {
     "id": "ATTR_NT_DAO_YEN",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Yến Island",
-    "description": "Đảo có vách đá, hang tự nhiên và nơi chim yến làm tổ. Bãi tắm đôi và các lối đi ven đá là những góc ngắm cảnh nổi bật.",
+    "description": "Offshore swiftlet-nesting island known for rocky cliffs, natural caves, coastal paths, and its signature twin sandbar.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -463,14 +469,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical boat sightseeing ticket around the island.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Đảo có vách đá, hang tự nhiên và nơi chim yến làm tổ. Bãi tắm đôi và các lối đi ven đá là những góc ngắm cảnh nổi bật.",
+    "descriptionEn": "Offshore swiftlet-nesting island known for rocky cliffs, natural caves, coastal paths, and its signature twin sandbar."
   },
   {
     "id": "ATTR_NT_DIEP_SON",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Điệp Sơn Island",
-    "description": "Khi thủy triều xuống, một dải cát nối các đảo nhỏ hiện ra giữa mặt nước. Đây là góc dễ nhận ra nhất của cụm đảo trong vịnh Vân Phong.",
+    "description": "Cluster of small islands in Van Phong Bay joined by a narrow tidal sandbar walkway visible at low tide.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -489,14 +497,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical day tour price including the boat.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Khi thủy triều xuống, một dải cát nối các đảo nhỏ hiện ra giữa mặt nước. Đây là góc dễ nhận ra nhất của cụm đảo trong vịnh Vân Phong.",
+    "descriptionEn": "Cluster of small islands in Van Phong Bay joined by a narrow tidal sandbar walkway visible at low tide."
   },
   {
     "id": "ATTR_NT_VINH_SAN_HO",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Coral Bay",
-    "description": "Điểm dừng để tìm hiểu rạn san hô và sinh vật biển. Một số gói tham quan có hoạt động quan sát dưới nước hoặc ngắm từ tàu đáy kính.",
+    "description": "Protected coral reef area visited on boat trips to observe coral beds and marine life via snorkeling or glass-bottom boats.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -516,14 +526,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical adult entry ticket including the boat.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Điểm dừng để tìm hiểu rạn san hô và sinh vật biển. Một số gói tham quan có hoạt động quan sát dưới nước hoặc ngắm từ tàu đáy kính.",
+    "descriptionEn": "Protected coral reef area visited on boat trips to observe coral beds and marine life via snorkeling or glass-bottom boats."
   },
   {
     "id": "ATTR_NT_NHA_PHU",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Nha Phu Bay",
-    "description": "Cảnh quan của vịnh gồm các đảo nhỏ và vùng ven bờ. Một số tuyến tham quan ghé đảo Hoa Lan hoặc đảo Khỉ, tùy lịch tàu.",
+    "description": "Calm coastal bay dotted with small islands, with boat routes often pairing Orchid Island and Monkey Island.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -542,14 +554,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical shared island-hopping tour price.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Cảnh quan của vịnh gồm các đảo nhỏ và vùng ven bờ. Một số tuyến tham quan ghé đảo Hoa Lan hoặc đảo Khỉ, tùy lịch tàu.",
+    "descriptionEn": "Calm coastal bay dotted with small islands, with boat routes often pairing Orchid Island and Monkey Island."
   },
   {
     "id": "ATTR_NT_HON_MUN",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Hòn Mun Island",
-    "description": "Hòn Mun nổi bật với các mỏm đá sẫm màu và vùng biển quanh đảo có rạn san hô. Các chuyến tham quan thường tập trung vào cảnh biển và hệ sinh thái dưới nước.",
+    "description": "Marine protected island famous for dark rocky headlands and clear waters rich in coral reefs.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -568,14 +582,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical snorkelling tour price including the marine park fee.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Hòn Mun nổi bật với các mỏm đá sẫm màu và vùng biển quanh đảo có rạn san hô. Các chuyến tham quan thường tập trung vào cảnh biển và hệ sinh thái dưới nước.",
+    "descriptionEn": "Marine protected island famous for dark rocky headlands and clear waters rich in coral reefs."
   },
   {
     "id": "ATTR_NT_HON_MOT",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Hòn Một Island",
-    "description": "Hòn đảo nhỏ xuất hiện trong nhiều tuyến tham quan vịnh Nha Trang. Từ tàu có thể ngắm bờ đảo, mặt nước quanh đảo và các đảo lân cận.",
+    "description": "Small scenic island featured along Nha Trang Bay boat circuits with clear coastal views.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -594,6 +610,8 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical shared island-hopping tour price.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Hòn đảo nhỏ xuất hiện trong nhiều tuyến tham quan vịnh Nha Trang. Từ tàu có thể ngắm bờ đảo, mặt nước quanh đảo và các đảo lân cận.",
+    "descriptionEn": "Small scenic island featured along Nha Trang Bay boat circuits with clear coastal views."
   }
 ]

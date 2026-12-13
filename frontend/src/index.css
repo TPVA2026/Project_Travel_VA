@@ -2003,7 +2003,7 @@ textarea {
 
 .my-trips-stat dt {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2133,7 +2133,7 @@ textarea {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.68);
   color: var(--trip-accent);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2409,7 +2409,7 @@ textarea {
 
 .my-trips-paper-eyebrow {
   color: var(--rv-terra);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.1em;
 }
@@ -2610,7 +2610,7 @@ textarea {
 }
 
 .signin-chip {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   padding: 3px 9px;
   border-radius: 999px;
@@ -2901,7 +2901,7 @@ textarea {
 .compact-timing { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #e8eef6; padding-top: 12px; }
 .compact-form .compact-timing select { width: auto; padding: 6px 10px; background: #f8faff; }
 .compact-form .compact-budget { display: flex; flex-wrap: wrap; gap: 7px 12px; margin-top: 7px; }
-.compact-budget label { display: flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 400; }
+.compact-budget label { display: flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 400; }
 .compact-form input[type=radio], .compact-form input[type=checkbox] { width: 14px; height: 14px; accent-color: #0b0b6b; padding: 0; }
 .compact-options { border: 1px solid #c9d9ec; border-radius: 10px; background: #fff; }
 .compact-options summary { padding: 12px 18px; font-size: 13px; }
@@ -3079,7 +3079,7 @@ textarea {
 
 .demo-controls-label {
   color: var(--rv-muted);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -3110,7 +3110,7 @@ textarea {
   align-items: center;
   gap: 6px;
   color: var(--rv-ink);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -3336,7 +3336,7 @@ textarea {
   border-radius: 999px;
   background: var(--rv-green);
   color: #ffffff;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -3352,7 +3352,7 @@ textarea {
   width: fit-content;
   padding: 4px 9px;
   border-radius: 999px;
-  font-size: 0.67rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.05em;
   line-height: 1.2;
@@ -3382,7 +3382,7 @@ textarea {
   border-radius: 999px;
   background: var(--rv-terra);
   color: #ffffff;
-  font-size: 0.67rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -3397,7 +3397,7 @@ textarea {
 
 .card-index-label {
   color: var(--rv-muted);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -3534,7 +3534,7 @@ textarea {
 
 .cost-label {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -3655,7 +3655,7 @@ textarea {
   border-radius: 999px;
   background: var(--rv-terra-soft);
   color: var(--rv-terra-dark);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.03em;
   line-height: 1.5;
@@ -3693,7 +3693,7 @@ textarea {
 .compare-matrix thead th {
   background: var(--rv-sand);
   color: var(--rv-ink);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -3747,7 +3747,7 @@ textarea {
   display: block;
   margin-top: 2px;
   color: var(--rv-muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0;
   line-height: 1.35;
@@ -3766,7 +3766,7 @@ textarea {
   display: block;
   margin-top: 2px;
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.35;
 }
 
@@ -3855,7 +3855,7 @@ textarea {
 
 .card-route-day-label {
   color: var(--rv-muted);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -3882,7 +3882,7 @@ textarea {
   flex: none;
   min-width: 40px;
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-variant-numeric: tabular-nums;
 }
 
@@ -3898,7 +3898,7 @@ textarea {
   border-radius: 999px;
   background: var(--rv-terra-soft);
   color: var(--rv-terra-dark);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.03em;
   line-height: 1.5;
@@ -4001,7 +4001,7 @@ textarea {
   display: block;
   margin-bottom: 7px;
   color: var(--rv-terra-dark);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -4034,7 +4034,7 @@ textarea {
   flex: none;
   min-width: 40px;
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-variant-numeric: tabular-nums;
 }
 
@@ -4496,7 +4496,7 @@ textarea {
 .verification-group-label {
   margin: 0;
   color: var(--rv-muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -4593,7 +4593,7 @@ textarea {
 .service-kicker {
   margin: 0 0 2px;
   color: var(--rv-muted);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -4627,7 +4627,7 @@ textarea {
   border-radius: 999px;
   background: var(--rv-amber-soft);
   color: var(--rv-amber);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -4651,7 +4651,7 @@ textarea {
 
 .service-stat span {
   color: var(--rv-muted);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -4702,7 +4702,7 @@ textarea {
 
 .service-legs-count {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -4747,7 +4747,7 @@ textarea {
 
 .service-leg-meta {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
 }
 
 .service-leg-status {
@@ -4757,7 +4757,7 @@ textarea {
   flex: none;
   padding: 2px 7px;
   border-radius: 999px;
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -4822,7 +4822,7 @@ textarea {
 }
 
 .plan-alert-group-label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -4947,7 +4947,7 @@ textarea {
   max-width: 46ch;
   margin: 2px 0 0;
   color: var(--rv-ink-soft);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   line-height: 1.45;
   overflow-wrap: anywhere;
 }
@@ -5146,7 +5146,7 @@ textarea {
 
 .selected-quick-facts span {
   color: var(--rv-muted);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -5374,7 +5374,7 @@ textarea {
   gap: 4px;
   padding: 3px 8px;
   border-radius: 999px;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -5426,7 +5426,7 @@ textarea {
   border-radius: 999px;
   background: var(--rv-sand);
   color: var(--rv-ink-soft);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -5492,7 +5492,7 @@ textarea {
   display: block;
   padding: 7px 4px 2px;
   color: var(--rv-ink);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   line-height: 1.35;
 }
@@ -5524,7 +5524,7 @@ textarea {
   gap: 4px;
   padding: 2px 8px;
   border-radius: 999px;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -5618,7 +5618,7 @@ textarea {
 }
 
 .activity-cost .muted {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -5667,7 +5667,7 @@ textarea {
 
 .cost-total-label {
   color: #bcd0e2;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -5681,7 +5681,7 @@ textarea {
 
 .cost-total-value small {
   color: #bcd0e2;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -6066,7 +6066,7 @@ textarea {
 .brand-copy > span {
   margin-top: 2px;
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.01em;
 }
@@ -6402,7 +6402,7 @@ textarea {
 .footer-eyebrow {
   margin: 0 0 8px;
   color: #e8b98f;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.01em;
   text-transform: none;
@@ -6729,7 +6729,7 @@ textarea {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.72);
   color: var(--rv-ink-soft);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.1em;
   line-height: 1;
@@ -6859,7 +6859,7 @@ textarea {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.6);
   color: var(--rv-ink-soft);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -6876,7 +6876,7 @@ textarea {
 .welcome-steps-label {
   margin: 0 0 12px;
   color: var(--rv-terra);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -6907,7 +6907,7 @@ textarea {
   border-radius: 50%;
   background: rgba(23, 47, 73, 0.08);
   color: var(--rv-ink);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
 }
@@ -6921,7 +6921,7 @@ textarea {
 
 .welcome-flow small {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.4;
 }
 
@@ -7008,7 +7008,7 @@ textarea {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.94);
   color: var(--rv-green);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   box-shadow: 0 2px 8px rgba(23, 47, 73, 0.12);
 }
@@ -7053,7 +7053,7 @@ textarea {
 .welcome-plan-kicker {
   margin: 0;
   color: var(--rv-terra);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -7093,7 +7093,7 @@ textarea {
 
 .welcome-plan-stats dt {
   color: var(--rv-muted);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -7140,7 +7140,7 @@ textarea {
   border-radius: 999px;
   background: var(--rv-sand);
   color: var(--rv-ink-soft);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 800;
   white-space: nowrap;
 }
@@ -7157,7 +7157,7 @@ textarea {
 
 .welcome-plan-time {
   color: var(--rv-muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
@@ -7166,7 +7166,7 @@ textarea {
 .welcome-plan-more {
   margin: 6px 0 0;
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -7225,7 +7225,7 @@ textarea {
 .welcome-note p {
   margin: 0;
   color: var(--rv-ink-soft);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   line-height: 1.45;
 }
 
@@ -7322,7 +7322,7 @@ textarea {
   border-radius: 99px;
   background: rgba(255, 255, 255, 0.94);
   color: var(--rv-green);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
@@ -7337,7 +7337,7 @@ textarea {
 .preview-kicker {
   margin: 0 0 4px;
   color: var(--rv-terra);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.01em;
   text-transform: none;
@@ -7380,7 +7380,7 @@ textarea {
 
 .preview-stats dt {
   color: var(--rv-muted);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -7879,7 +7879,7 @@ textarea {
   }
 
   .welcome-plan-stats dt {
-    font-size: 0.56rem;
+    font-size: 0.75rem;
   }
 
   .welcome-plan-stats dd {
@@ -7999,7 +7999,7 @@ textarea {
 .question-form .request-topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 40px; scroll-margin-top: calc(var(--trip-header-offset, 72px) + 20px); }
 .question-form .field-label-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .question-form .field-label-row label { font-size: 0.8rem; font-weight: 700; color: #16263b; }
-.question-form .field-optional { color: var(--rv-muted); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.question-form .field-optional { color: var(--rv-muted); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
 .question-form .request-back { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 10px 0 4px; border: 0; border-radius: 999px; background: transparent; color: var(--rv-ink-soft); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
 .question-form .request-back span { font-size: 22px; line-height: 1; }
 .question-form .request-back:hover { background: var(--rv-sand); color: var(--rv-ink); }
@@ -8038,7 +8038,7 @@ textarea {
 .question-form .request-choice-check input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .question-form .request-choice-check:has(input:checked) { border-color: var(--rv-terra); background: var(--rv-terra-soft); color: var(--rv-terra-dark); box-shadow: inset 0 0 0 1px var(--rv-terra); }
 .question-form .request-choice-check:has(input:focus-visible) { outline: 3px solid rgba(164, 91, 40, 0.45); outline-offset: 2px; }
-.question-form label .request-optional { margin-left: 8px; font-size: 11px; }
+.question-form label .request-optional { margin-left: 8px; font-size: 12px; }
 .question-form .request-question { display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%; max-width: 560px; margin: 8px auto 0; text-align: center; }
 .question-form .request-art { width: 64px; height: 64px; margin: 8px 0 4px; fill: none; stroke: var(--rv-terra); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .plan-page .question-form h2.request-question-title { display: block; margin: 0; color: var(--rv-ink); font-size: clamp(1.6rem, 3.2vw, 2.15rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
@@ -8601,7 +8601,7 @@ body.intro-flying .plan-panel {
   border-radius: 999px;
   background: var(--rv-sand);
   color: var(--rv-ink);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
@@ -8635,7 +8635,7 @@ body.intro-flying .plan-panel {
   border-radius: 999px;
   background: var(--rv-sand);
   color: var(--rv-muted);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.03em;
   text-transform: uppercase;
@@ -8718,7 +8718,7 @@ body.intro-flying .plan-panel {
   background: rgba(23, 47, 73, 0.08);
   color: var(--rv-muted);
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -9089,7 +9089,7 @@ body {
 .route-day-count,
 .schedule-day-button > span {
   color: inherit;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   opacity: 0.78;
 }
@@ -9210,7 +9210,7 @@ body {
   background: #ffffff;
   color: var(--rv-muted);
   font: inherit;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.01em;
   cursor: pointer;
@@ -9276,7 +9276,7 @@ body {
   display: block;
   margin-top: 4px;
   color: var(--rv-terra-dark);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.03em;
   text-transform: uppercase;
@@ -9313,7 +9313,7 @@ body {
   background: transparent;
   color: var(--rv-terra-dark);
   font: inherit;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -9550,7 +9550,7 @@ body {
   gap: 7px;
   margin: 0 0 10px;
   color: #f6d9a8;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -9687,14 +9687,14 @@ body {
 .estimate-legend .cost-status {
   text-transform: none;
   letter-spacing: 0.01em;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
 }
 
 .estimate-status {
   margin-left: 8px;
   padding: 2px 8px;
   border-radius: 999px;
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -9717,7 +9717,7 @@ body {
   gap: 6px 8px;
   margin: 14px 0 0;
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.5;
 }
 
@@ -9773,7 +9773,7 @@ body {
 
 .checklist-prompt-meta > span {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -9856,7 +9856,7 @@ body {
   align-self: flex-start;
   min-height: 32px;
   margin-top: 1px;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
 }
 
 .selected-right {
@@ -9962,7 +9962,7 @@ body {
   border-radius: 999px;
   background: rgba(23, 47, 73, 0.08);
   color: inherit;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   opacity: 1;
 }
@@ -10093,7 +10093,7 @@ body {
   border-radius: 999px;
   background: var(--rv-amber-soft);
   color: var(--rv-amber);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -10110,7 +10110,7 @@ body {
 .estimate-card-meta {
   margin: 0;
   color: var(--rv-muted);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
 }
 
 .estimate-source {
@@ -10120,7 +10120,7 @@ body {
   width: fit-content;
   min-height: 32px;
   color: var(--rv-terra-dark);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -10273,7 +10273,7 @@ body {
 .estimate-verification-group h5 {
   margin: 0 0 6px;
   color: var(--rv-muted);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -10331,7 +10331,7 @@ body {
 
 .route-overview-sub {
   color: var(--rv-muted);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
 }
 
 .route-overview-status {
@@ -10340,7 +10340,7 @@ body {
   border-radius: 999px;
   background: var(--rv-green-soft);
   color: var(--rv-green);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   white-space: nowrap;
 }
@@ -10399,7 +10399,7 @@ body {
 
 .route-day-head span {
   color: var(--rv-muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -10436,7 +10436,7 @@ body {
   border-radius: 50%;
   background: #ffffff;
   color: var(--rv-terra-dark);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
@@ -10489,7 +10489,7 @@ body {
 .checklist-head .page-eyebrow {
   margin: 0;
   color: rgba(255, 255, 255, 0.82);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -10593,7 +10593,7 @@ body {
 .checklist-state {
   flex: none;
   color: #e0e7ef;
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 800;
   white-space: nowrap;
 }
@@ -10748,7 +10748,7 @@ body {
   }
 
   .selected-page-container .schedule-day-controls .schedule-day-button {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     padding: 4px 3px;
   }
 
@@ -11112,7 +11112,7 @@ body {
 }
 
 .progress-steps small {
-  font-size: 10.5px;
+  font-size: 12px;
   line-height: 14px;
 }
 
@@ -11418,11 +11418,11 @@ body {
   .vertical-progress-steps a > span {
     width: 22px;
     height: 22px;
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .vertical-progress-steps a strong {
-    font-size: 10.5px;
+    font-size: 12px;
   }
 }
 
@@ -11484,11 +11484,11 @@ body {
   .progress-step > span {
     width: 22px;
     height: 22px;
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .progress-step strong {
-    font-size: 10.5px;
+    font-size: 12px;
   }
 }
 
@@ -11603,7 +11603,7 @@ body {
 }
 
 .action-chip-text small {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   opacity: 0.78;
 }
@@ -11831,7 +11831,7 @@ body {
 
 .stop-current-label {
   color: var(--rv-muted);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -11891,7 +11891,7 @@ body {
   padding: 0;
   margin-bottom: 6px;
   color: var(--rv-muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -12133,7 +12133,7 @@ body {
 }
 
 .plan-flip-all-text small {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   line-height: 1.2;
   color: var(--rv-muted);
@@ -12314,7 +12314,7 @@ body {
 
 .plan-back-kicker {
   color: var(--rv-terra-dark);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -12327,7 +12327,7 @@ body {
   padding: 3px 9px;
   border: 1px solid transparent;
   border-radius: 999px;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.01em;
   line-height: 1.3;
@@ -12387,7 +12387,7 @@ body {
   align-items: center;
   gap: 6px;
   color: var(--rv-ink-soft);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.02em;
   line-height: 1.3;
@@ -12414,7 +12414,7 @@ body {
   border-radius: 999px;
   background: var(--rv-paper);
   color: var(--rv-terra-dark);
-  font-size: 0.73rem;
+  font-size: 0.75rem;
   font-weight: 700;
   line-height: 1.3;
   overflow-wrap: anywhere;
@@ -12451,7 +12451,7 @@ body {
   align-items: center;
   gap: 5px;
   color: var(--rv-ink-soft);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.01em;
   line-height: 1.3;
@@ -12480,7 +12480,7 @@ body {
 .plan-diff-sub {
   display: block;
   color: var(--rv-muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   line-height: 1.35;
 }
@@ -12506,7 +12506,7 @@ body {
 
 .plan-back-route-label {
   color: var(--rv-terra-dark);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -12514,7 +12514,7 @@ body {
 
 .plan-back-route-count {
   color: var(--rv-muted);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.01em;
   white-space: nowrap;
@@ -12535,7 +12535,7 @@ body {
   display: block;
   margin-bottom: 5px;
   color: var(--rv-muted);
-  font-size: 0.61rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -12568,7 +12568,7 @@ body {
 
 .plan-back-stop-time {
   color: var(--rv-muted);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
@@ -12576,7 +12576,7 @@ body {
 .plan-back-stop-name {
   min-width: 0;
   color: var(--rv-ink-soft);
-  font-size: 0.73rem;
+  font-size: 0.75rem;
   font-weight: 600;
   line-height: 1.25;
   overflow: hidden;
@@ -12589,7 +12589,7 @@ body {
   border-radius: 999px;
   background: var(--rv-terra-soft);
   color: var(--rv-terra-dark);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.02em;
   white-space: nowrap;
@@ -12652,7 +12652,7 @@ body {
 
 .plan-flip-trigger-text small {
   color: var(--rv-muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   line-height: 1.2;
 }
@@ -12951,7 +12951,7 @@ body {
   display: block;
   margin-top: 2px;
   color: #7c8591;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.35;
 }
 
@@ -12975,7 +12975,7 @@ body {
 .plan-prep-body .preview-kicker {
   margin: 0 0 4px;
   color: #8c5a3c;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -13260,7 +13260,7 @@ body {
 .wizard-summary-note {
   margin: 8px 2px 0;
   color: #7c756b;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.45;
 }
 
@@ -13525,7 +13525,7 @@ body {
 
 .request-pace-card small {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 500;
   line-height: 1.35;
 }
@@ -13587,7 +13587,7 @@ body {
   border-radius: 999px;
   background: rgba(164, 91, 40, 0.14);
   color: #8a4314;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -13606,7 +13606,7 @@ body {
 
 .card-cost-excludes {
   color: #7c4a1d;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   line-height: 1.35;
 }
 
@@ -13623,7 +13623,7 @@ body {
   gap: 4px;
   padding: 3px 8px;
   border-radius: 999px;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   line-height: 1.2;
 }
@@ -13774,7 +13774,7 @@ body {
   border-radius: 999px;
   background: var(--rv-sand);
   color: var(--rv-ink-soft);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -13812,7 +13812,7 @@ body {
   border-radius: 999px;
   background: #fef6ea;
   color: #8a4314;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -13976,7 +13976,7 @@ body {
 
 .activity-kind {
   color: #25607f;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -14059,7 +14059,7 @@ body {
   border-radius: 999px;
   background: var(--rv-sand);
   color: var(--rv-muted);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -14134,7 +14134,7 @@ body {
   border-radius: 999px;
   background: var(--rv-sand);
   color: var(--rv-ink);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-decoration: none;
 }
@@ -14210,7 +14210,7 @@ body {
 
 .pqv-eyebrow {
   margin: 0;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -14363,7 +14363,7 @@ body {
 
 .pqv-stop-count {
   margin: 0;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -14405,7 +14405,7 @@ body {
 }
 .pqv-chip--time svg { color: #5D6B79; }
 
-.pqv-chip--category { font-size: 10.6px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+.pqv-chip--category { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
 .pqv-chip--sightseeing { background: #E6F0F7; border-color: #CFE2EE; color: #25607F; }
 .pqv-chip--dining { background: #FBF1DD; border-color: #F0D7A8; color: #A86A00; }
 
@@ -14434,7 +14434,7 @@ body {
 
 .pqv-note-label {
   margin: 0;
-  font-size: 10.6px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;

@@ -1,7 +1,7 @@
 [
   {
     "id": "HOTEL_HCM_COCHIN_ZEN",
-    "description": "Khách sạn trên đường Thủ Khoa Huân. Hạng Deluxe Double có một giường queen và không có cửa sổ.",
+    "description": "Central hotel on Thu Khoa Huan Street. The Deluxe Double room features one queen bed and no window.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/cochin-zen-hotel.en-gb.html",
     "destinationId": "HCM",
     "name": "Cochin Zen Hotel",
@@ -21,11 +21,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/cochin-zen-hotel.en-gb.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên đường Thủ Khoa Huân. Hạng Deluxe Double có một giường queen và không có cửa sổ.",
+    "descriptionEn": "Central hotel on Thu Khoa Huan Street. The Deluxe Double room features one queen bed and no window."
   },
   {
     "id": "HOTEL_HCM_HAMMOCK",
-    "description": "Khách sạn trên đường Lê Thị Riêng, gần công viên 23 Tháng 9. Hạng Double Nest có một giường đôi và võng trong phòng.",
+    "description": "Boutique hotel on Le Thi Rieng Street near September 23 Park. The Double Nest room includes a double bed and an indoor hammock.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/khach-san-kim-sai-gon.html",
     "destinationId": "HCM",
     "name": "The Hammock Hotel Ben Thanh",
@@ -46,11 +48,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/khach-san-kim-sai-gon.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên đường Lê Thị Riêng, gần công viên 23 Tháng 9. Hạng Double Nest có một giường đôi và võng trong phòng.",
+    "descriptionEn": "Boutique hotel on Le Thi Rieng Street near September 23 Park. The Double Nest room includes a double bed and an indoor hammock."
   },
   {
     "id": "HOTEL_HCM_SILVERLAND",
-    "description": "Khách sạn trên đường Lê Lai, gần Chợ Bến Thành. Hạng Sense City Double được giới thiệu kèm trà chiều.",
+    "description": "Hotel on Le Lai Street steps from Ben Thanh Market. The Sense City Double room package highlights complimentary afternoon tea.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/silverland-benthanh.html",
     "destinationId": "HCM",
     "name": "Silverland Bến Thành",
@@ -71,11 +75,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/silverland-benthanh.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên đường Lê Lai, gần Chợ Bến Thành. Hạng Sense City Double được giới thiệu kèm trà chiều.",
+    "descriptionEn": "Hotel on Le Lai Street steps from Ben Thanh Market. The Sense City Double room package highlights complimentary afternoon tea."
   },
   {
     "id": "HOTEL_HCM_MAJESTIC",
-    "description": "Khách sạn ở đầu đường Đồng Khởi, gần bờ sông Sài Gòn. Hạng Century Deluxe Double có một giường đôi lớn.",
+    "description": "Heritage riverside hotel at the foot of Dong Khoi Street near the Saigon River. The Century Deluxe Double offers one large double bed.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/majestic-saigon.vi.html",
     "destinationId": "HCM",
     "name": "Hotel Majestic Saigon",
@@ -95,11 +101,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/majestic-saigon.vi.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn ở đầu đường Đồng Khởi, gần bờ sông Sài Gòn. Hạng Century Deluxe Double có một giường đôi lớn.",
+    "descriptionEn": "Heritage riverside hotel at the foot of Dong Khoi Street near the Saigon River. The Century Deluxe Double offers one large double bed."
   },
   {
     "id": "HOTEL_HCM_PARK_HYATT",
-    "description": "Khách sạn tại Công trường Lam Sơn, cạnh Nhà hát Thành phố. Hạng King City View có một giường king và nhìn ra phố.",
+    "description": "Luxury hotel on Lam Son Square next to the Opera House. The King City View room features a king bed overlooking the city.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/park-hyatt-saigon.en-gb.html",
     "destinationId": "HCM",
     "name": "Park Hyatt Saigon",
@@ -119,7 +127,9 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/park-hyatt-saigon.en-gb.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn tại Công trường Lam Sơn, cạnh Nhà hát Thành phố. Hạng King City View có một giường king và nhìn ra phố.",
+    "descriptionEn": "Luxury hotel on Lam Son Square next to the Opera House. The King City View room features a king bed overlooking the city."
   },
   {
     "id": "TPVA83_HOCHIMINH_HOTEL_01",

@@ -384,3 +384,46 @@ test('TPVA-121: CandidateComparison renders Change buttons in Routes by day and 
     await rm(loaded.outDir, { recursive: true, force: true })
   }
 })
+
+test('EstimatedTripTotal aligns total to sum of 100k-rounded categories when categories account for total', async () => {
+  const dom = setupDom('http://localhost/selected')
+  const [{ createRoot }, { MemoryRouter }, loaded] = await Promise.all([
+    import('react-dom/client'),
+    import('react-router-dom'),
+    loadBundledModule('../components/itinerary/EstimatedTripTotal.jsx'),
+  ])
+
+  const root = createRoot(dom.window.document.getElementById('root'))
+  try {
+    await act(async () => {
+      root.render(
+        React.createElement(
+          MemoryRouter,
+          null,
+          React.createElement(loaded.mod.default, {
+            dayCount: 2,
+            estimate: {
+              estimatedTotal: 5500000,
+              knownTotal: 5500000,
+              complete: true,
+              stay: 560000,
+              staySource: 'estimate',
+              transport: 3760000,
+              transportSource: 'estimate',
+              dining: 1180000,
+              diningSource: 'estimate',
+              diningLabel: 'Dining estimates',
+              missingCombined: [],
+            },
+          })
+        )
+      )
+    })
+
+    const amountText = dom.window.document.querySelector('.trip-estimate-amount')?.textContent || ''
+    assert.ok(amountText.includes('5,600,000'), `Expected 5,600,000 from 600k+3800k+1200k, got ${amountText}`)
+  } finally {
+    await act(async () => root.unmount())
+    await rm(loaded.outDir, { recursive: true, force: true })
+  }
+})
