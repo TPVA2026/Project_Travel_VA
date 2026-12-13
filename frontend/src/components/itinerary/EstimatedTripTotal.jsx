@@ -73,6 +73,12 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
             Partial estimate
           </p>
         )}
+        {estimate?.minimumEstimate && (
+          <p className="trip-estimate-meta trip-estimate-minimum">
+            Minimum estimate (cheapest fare, “from” room price)
+            {estimate.uncounted?.length > 0 ? ` · not included: ${estimate.uncounted.join(', ')}` : ''}
+          </p>
+        )}
         {total == null && known != null && (
           <p className="trip-estimate-meta">
             Known so far: {fmtMoney(known)} — excluded items are not counted as zero.

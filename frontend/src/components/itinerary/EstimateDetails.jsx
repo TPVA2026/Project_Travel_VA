@@ -119,6 +119,20 @@ export default function EstimateDetails({ plan, estimate, resolveName }) {
             </p>
           )}
 
+          {estimate?.minimumEstimate && (
+            <div className="estimate-note">
+              <Icon name="info" size={15} />
+              <span>
+                This total is a minimum estimate; real costs are likely higher.
+                {estimate.minimumEstimateReasons?.length > 0 && (
+                  <ul>
+                    {estimate.minimumEstimateReasons.map((reason) => <li key={reason}>{reason}</li>)}
+                  </ul>
+                )}
+              </span>
+            </div>
+          )}
+
           {estimate?.budget == null && (
             <p className="estimate-note">
               <Icon name="info" size={15} />

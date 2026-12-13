@@ -690,6 +690,15 @@ costs the check counted as known are used.
 `estimated: true` when any of its legs is an estimate. A new `ESTIMATED_LEG`
 check (status `FEASIBLE`) is added for each estimated leg.
 
+**Minimum estimate** (`components.cost`, TPVA-95): the trip total is a lower bound.
+
+- `minimumEstimate: true`.
+- `minimumEstimateReasons: [{code, message}]`, where `code` is one of `CHEAPEST_FARE`,
+  `ROOM_PRICE_FROM` or `LOCAL_TRANSPORT_NOT_INCLUDED`.
+- `uncountedCosts: [{category: "localTransport", name, amountVnd: null, reason}]`.
+
+Uncounted costs are not in `missing_costs` and do not change `status`.
+
 **Cost range** (`components.cost.costRange`, M4-7):
 
 ```json

@@ -113,6 +113,34 @@ def test_plan_without_meals_still_misses_the_dining_cost():
     assert result["status"] == "UNVERIFIED" and result["missing_costs"] == ["dining"]
 
 
+def test_total_is_marked_as_a_minimum_estimate():
+    """TPVA-95: cheapest fare + "from" room price + no local transport = lower bound."""
+    request, plan, dataset, *_ = lam_dong_case(10000000)
+    result = evaluate_candidate_costs(request, plan, dataset)
+    assert result["minimumEstimate"] is True
+    assert [r["code"] for r in result["minimumEstimateReasons"]] == [
+        "CHEAPEST_FARE", "ROOM_PRICE_FROM", "LOCAL_TRANSPORT_NOT_INCLUDED"]
+    assert all(r["message"] for r in result["minimumEstimateReasons"])
+
+
+def test_local_transport_is_listed_as_not_counted_not_as_zero():
+    request, plan, dataset, *_ = lam_dong_case(10000000)
+    result = evaluate_candidate_costs(request, plan, dataset)
+    assert result["uncountedCosts"] == [{
+        "category": "localTransport", "name": "Local transport in the destination",
+        "amountVnd": None,
+        "reason": "No taxi or ride-hailing prices in the dataset; this cost is not in the total."}]
+    # Informational only: it does not make a fully priced plan UNVERIFIED.
+    assert result["status"] == "FEASIBLE" and "localTransport" not in result["missing_costs"]
+
+
+def test_supplied_quotes_are_not_called_cheapest_fare_or_from_price():
+    request, plan, dataset, *_ = lam_dong_case(10000000)
+    result = evaluate_candidate_costs(request, plan, dataset,
+                                      {"transport": 1000000, "accommodation": 800000})
+    assert [r["code"] for r in result["minimumEstimateReasons"]] == ["LOCAL_TRANSPORT_NOT_INCLUDED"]
+
+
 def test_costs_over_budget_make_the_plan_infeasible():
     request, plan, dataset, *_ = lam_dong_case(300000)
     result = evaluate_feasibility(request, plan, dataset)

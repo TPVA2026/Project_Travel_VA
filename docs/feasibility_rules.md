@@ -116,6 +116,24 @@ Kết quả có `pricedItems` (khách sạn/di chuyển theo giá thường), `e
 và `estimated: true` khi có khoản ước tính. Khi đó check `BUDGET` có
 `estimated: true`, `notes` có `ESTIMATED_COSTS` và UI ghi "Estimated total".
 
+**Ước tính tối thiểu (TPVA-95).** Tổng chi phí là cận dưới, vì ba lý do:
+
+- vé di chuyển là vé rẻ nhất khớp điều kiện;
+- giá phòng là giá "từ" (thấp nhất);
+- dataset chưa có giá taxi/xe công nghệ, nên chưa tính di chuyển nội thành.
+
+Kết quả chi phí thêm ba trường:
+
+- `minimumEstimate: true`.
+- `minimumEstimateReasons`: danh sách `{code, message}`, với code thuộc `CHEAPEST_FARE`,
+  `ROOM_PRICE_FROM` hoặc `LOCAL_TRANSPORT_NOT_INCLUDED`. Hai code đầu chỉ xuất hiện khi
+  giá lấy từ dataset, không xuất hiện khi giá đến từ báo giá truyền vào.
+- `uncountedCosts`: `[{category: "localTransport", amountVnd: null, ...}]`.
+
+Khoản chưa tính **không** nằm trong `missing_costs` và không đổi `status`. Nó chỉ để UI
+ghi "Minimum estimate" và liệt kê khoản chưa tính; khoản này không bao giờ được tính là 0.
+Khi M2 có dữ liệu giá di chuyển nội thành, có thể thay mục này bằng một khoản ước tính.
+
 Dữ liệu Lâm Đồng, An Giang, Quảng Trị được nhóm bổ sung thẳng vào các file trong
 `backend/app/data/`: mọi điểm tham quan có giá vé, giờ mở cửa và thời lượng, mỗi tỉnh
 8 quán ăn, vé xe/máy bay còn thiếu; giá khách sạn, vé và điểm tham quan được ghi là
