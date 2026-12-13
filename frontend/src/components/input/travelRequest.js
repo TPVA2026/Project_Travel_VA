@@ -43,9 +43,27 @@ export function extractPaceFromRequirements(text) {
 }
 
 export const ADDITIONAL_REQUIREMENTS_MAX = 500;
+export const MUST_VISIT_MAX_ITEMS = 10;
+export const MUST_VISIT_ITEM_MAX = 120;
 export const DEFAULT_DURATION_DAYS = "2";
 export const DEFAULT_TRAVELER_COUNT = "2";
 export const TRIP_NAME_MAX = 120;
+
+export function parseMustVisitInput(raw) {
+  const items = String(raw ?? "")
+    .split(/[,\n]/)
+    .map((item) => item.trim())
+    .filter(Boolean);
+  const seen = new Set();
+  const unique = [];
+  for (const item of items) {
+    const key = item.toLocaleLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    unique.push(item);
+  }
+  return unique;
+}
 
 export function generateTripId() {
   const uuid = globalThis.crypto?.randomUUID?.();
@@ -88,7 +106,7 @@ export function formatPerPersonHint(budgetAmount, travelerCount) {
   const amount = Number(digitsOnly(budgetAmount)) || 0;
   const count = Number(travelerCount) || 0;
   if (amount <= 0 || count <= 0) return "";
-  if (count === 1) return "Solo traveler · per-person budget";
+  if (count <= 1) return "";
   return `~${Intl.NumberFormat("en-US").format(Math.round(amount / count))} VND / traveler`;
 }
 
@@ -318,6 +336,8 @@ const LOC_FIELD = {
   transportation: "transportation",
   priority: "interests",
   type: "interests",
+  mustVisitLocations: "mustVisitLocations",
+  must_visit_locations: "mustVisitLocations",
   additionalRequirements: "additionalRequirements",
   additional_requirements: "additionalRequirements",
 };
@@ -465,6 +485,12 @@ export function valueErrors(data) {
   if (extra.length > ADDITIONAL_REQUIREMENTS_MAX) {
     errors.additionalRequirements = `Extra description must be ${ADDITIONAL_REQUIREMENTS_MAX} characters or fewer.`;
   }
+  const mustVisit = parseMustVisitInput(data.get("mustVisitLocations"));
+  if (mustVisit.length > MUST_VISIT_MAX_ITEMS) {
+    errors.mustVisitLocations = `Enter at most ${MUST_VISIT_MAX_ITEMS} must-visit places.`;
+  } else if (mustVisit.some((item) => item.length > MUST_VISIT_ITEM_MAX)) {
+    errors.mustVisitLocations = `Each must-visit place must be ${MUST_VISIT_ITEM_MAX} characters or fewer.`;
+  }
   const tripName = String(data.get("tripName") ?? "").trim();
   if (tripName.length > TRIP_NAME_MAX) {
     errors.tripName = `Trip name must be ${TRIP_NAME_MAX} characters or fewer.`;
@@ -528,6 +554,8 @@ export function buildPayload(data, now = new Date()) {
     return [priority === "" || priority == null ? { type } : { type, priority: Number(priority) }];
   });
   if (interests.length) preferences.interests = interests;
+  const mustVisitLocations = parseMustVisitInput(data.get("mustVisitLocations"));
+  if (mustVisitLocations.length) preferences.mustVisitLocations = mustVisitLocations;
   const preferred = listed(data, "diningPreferred");
   const avoid = listed(data, "diningAvoid");
   if (preferred.length || avoid.length) preferences.dining = { preferred, avoid };

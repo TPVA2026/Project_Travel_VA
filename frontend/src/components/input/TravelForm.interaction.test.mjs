@@ -165,7 +165,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(doc.querySelector(".request-date-prefill-note"), null);
     assert.equal(button("Tomorrow"), undefined);
     assert.equal(button("Next weekend"), undefined);
-    assert.equal(doc.getElementById("request-step-1-hint").textContent, tripLimitHint());
+    assert.equal(doc.getElementById("request-step-1-hint"), null);
     assert.equal(active(), "startDate");
     let pickerCalls = 0;
     field("startDate").showPicker = () => { pickerCalls += 1; };
@@ -299,6 +299,21 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.ok(doc.getElementById("styleCultural"));
     assert.ok(doc.body.textContent.includes("Select all that apply · Optional"));
     assert.ok(doc.body.textContent.includes("Choose one"));
+    const paceLabelEl = doc.getElementById("tripPace-label");
+    const interestsGroupEl = doc.querySelector("#request-step-3 .request-choices-style--chips");
+    assert.ok(paceLabelEl && interestsGroupEl);
+    assert.ok((paceLabelEl.compareDocumentPosition(interestsGroupEl) & dom.window.Node.DOCUMENT_POSITION_FOLLOWING) !== 0, "Trip pace renders before Interests in Step 3");
+    const hintBtn = doc.querySelector('[data-testid="notes-hint-trigger"]');
+    const hintTooltip = doc.getElementById("notes-hint-tooltip");
+    assert.ok(hintBtn && hintTooltip);
+    assert.equal(hintBtn.getAttribute("aria-expanded"), "false");
+    assert.equal(hintTooltip.classList.contains("is-open"), false);
+    await actOn(() => hintBtn.click());
+    assert.equal(hintBtn.getAttribute("aria-expanded"), "true");
+    assert.equal(hintTooltip.classList.contains("is-open"), true);
+    await actOn(() => hintBtn.click());
+    assert.equal(hintBtn.getAttribute("aria-expanded"), "false");
+    assert.equal(hintTooltip.classList.contains("is-open"), false);
     assert.equal(doc.querySelector(".preference-tag-groups"), null, "Quick preferences tags removed from Step 3");
     assert.equal(doc.querySelector(".wizard-skip-btn"), null, "Skip optional button removed from Step 3");
     // Boarding pass shows all 4 answers with answered steps editable and current step active.
@@ -315,15 +330,15 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assertStep(0, "Clicking an answered summary item opens that question for editing");
     await click("Next");
     assertStep(3, "Thread edit from step 3 returns to step 3");
-    assert.equal(doc.getElementById("request-step-3-hint").textContent, "Choose any interests, pace, or notes.");
+    assert.equal(doc.getElementById("request-step-3-hint"), null);
     const draft = field("tripDescription");
     assert.equal(draft.tagName, "TEXTAREA");
-    assert.equal(draft.getAttribute("rows"), "4");
+    assert.equal(draft.getAttribute("rows"), "3");
     assert.equal(draft.name, "additionalRequirements");
     assert.equal(draft.maxLength, ADDITIONAL_REQUIREMENTS_MAX);
     assert.equal(draft.value, "");
     assert.equal(doc.getElementById("request-describe-count").textContent, `0/${ADDITIONAL_REQUIREMENTS_MAX}`);
-    for (const hint of ["seafood", "spicy", "taxis", "culture", "older adult", "50 km", "per day"]) assert.ok(draft.placeholder.includes(hint), hint);
+    assert.match(draft.placeholder, /Avoid spicy food.*taxis & short walks/i);
     assert.equal(doc.querySelector(".request-draft-note"), null, "No draft-only note");
     await click("Next");
     assertStep(4, "Next advances cleanly from optional Step 3 to Review (Step 4)");
@@ -555,7 +570,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     const clean = doc.querySelector("form");
     assertStep(0);
     assert.equal(active(), "departureLocation");
-    for (const name of ["departureLocation", "destination", "tripDescription"]) assert.equal(field(name).value, "", name);
+    for (const name of ["departureLocation", "destination", "mustVisitLocations", "tripDescription"]) assert.equal(field(name).value, "", name);
     assert.equal(field("startDate").value, today);
     assert.equal(field("durationDays").value, "2");
     assert.equal(field("endDate").value, addDaysIso(today, 1));
@@ -641,6 +656,75 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
   }
 });
 
+test("M1 Step 3 mustVisitLocations: boarding pass, review row, Edit focus, and payload", async () => {
+  const runtimeErrors = [];
+  const virtualConsole = new VirtualConsole();
+  virtualConsole.on("jsdomError", error => runtimeErrors.push(error.message));
+  const dom = new JSDOM('<div id="root"></div>', { url: "http://localhost/", virtualConsole });
+  const doc = dom.window.document;
+  const replacements = {
+    window: dom.window, document: doc, navigator: dom.window.navigator,
+    HTMLElement: dom.window.HTMLElement, FormData: dom.window.FormData,
+    sessionStorage: dom.window.sessionStorage, localStorage: dom.window.localStorage,
+    requestAnimationFrame: callback => setTimeout(callback, 0),
+    IS_REACT_ACT_ENVIRONMENT: true,
+    fetch: async (url) => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) {
+        return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      }
+      return { ok: true, json: async () => ({ valid: true }) };
+    },
+  };
+  const originals = new Map(Object.keys(replacements).map(key => [key, Object.getOwnPropertyDescriptor(globalThis, key)]));
+  for (const [key, value] of Object.entries(replacements)) Object.defineProperty(globalThis, key, { configurable: true, writable: true, value });
+  const temp = await mkdtemp(fileURLToPath(new URL("../../../node_modules/.request-form-test-", import.meta.url)));
+  const output = join(temp, "TravelFormMustVisit.mjs");
+  await build({
+    stdin: { contents: 'export { default } from "./TravelForm.jsx";\n', resolveDir: fileURLToPath(new URL(".", import.meta.url)), loader: "js" },
+    outfile: output, bundle: true, format: "esm", platform: "node", jsx: "automatic", packages: "external",
+    loader: { ".png": "dataurl", ".jpg": "dataurl", ".svg": "dataurl" }, define: { "import.meta.env.VITE_API_BASE": "undefined" },
+  });
+  let root;
+  const tick = () => new Promise(resolve => setTimeout(resolve, 10));
+  const actOn = async callback => { await act(async () => { callback(); await tick(); }); };
+  const field = name => doc.getElementById(name) ?? doc.querySelector(`[name="${name}"]`);
+  const fill = async (name, value) => actOn(() => { const control = field(name); assert.ok(control, name); Object.getOwnPropertyDescriptor(Object.getPrototypeOf(control), "value").set.call(control, value); control.dispatchEvent(new dom.window.Event("input", { bubbles: true })); });
+  const button = label => [...doc.querySelectorAll("button")].find(node => node.getAttribute("aria-label") === label || node.textContent.replace("‹", "").trim() === label);
+  const click = async label => actOn(() => { assert.ok(button(label), label); button(label).click(); });
+  try {
+    const { default: TravelForm } = await import(pathToFileURL(output).href);
+    const { createRoot } = await import("react-dom/client");
+    const { MemoryRouter } = await import("react-router-dom");
+    root = createRoot(doc.querySelector("#root"));
+    await actOn(() => root.render(React.createElement(MemoryRouter, null, React.createElement(TravelForm))));
+
+    await fill("departureLocation", "Hồ Chí Minh");
+    await fill("destination", "Đà Lạt");
+    await click("Next");
+    await click("Next");
+    await click("Next");
+
+    await fill("mustVisitLocations", "Hồ Xuân Hương, Chợ Đà Lạt");
+    assert.match(doc.querySelector(".boarding-pass-answer.is-current")?.textContent || "", /Must-visit: Hồ Xuân Hương, Chợ Đà Lạt/);
+
+    await click("Next");
+    const rows = Object.fromEntries([...doc.querySelectorAll(".request-review > div")].map(row => [row.querySelector("dt").textContent, row.querySelector("dd").textContent]));
+    assert.equal(rows["Must-visit places"], "Hồ Xuân Hương, Chợ Đà Lạt");
+
+    const payload = buildPayload(new FormData(doc.querySelector("form")));
+    assert.deepEqual(payload.preferences.mustVisitLocations, ["Hồ Xuân Hương", "Chợ Đà Lạt"]);
+
+    await click("Edit must-visit");
+    assert.equal(doc.activeElement?.id, "mustVisitLocations", "Edit must-visit focuses #mustVisitLocations");
+    assert.deepEqual(runtimeErrors, []);
+  } finally {
+    if (root) await act(async () => root.unmount());
+    await rm(temp, { recursive: true, force: true });
+    dom.window.close();
+    for (const [key, descriptor] of originals) { if (descriptor) Object.defineProperty(globalThis, key, descriptor); else delete globalThis[key]; }
+  }
+});
+
 test("Start planning goes straight to the first form question; old describe routes redirect", async () => {
   const runtimeErrors = [];
   const virtualConsole = new VirtualConsole();
@@ -696,6 +780,75 @@ test("Start planning goes straight to the first form question; old describe rout
       assert.equal(doc.querySelector("#request-step-0 h2")?.textContent, "Where are you traveling?");
     }
     assert.deepEqual(runtimeErrors, [], "Uncaught DOM runtime errors must fail this test");
+  } finally {
+    if (root) await act(async () => root.unmount());
+    await rm(temp, { recursive: true, force: true });
+    dom.window.close();
+    for (const [key, descriptor] of originals) { if (descriptor) Object.defineProperty(globalThis, key, descriptor); else delete globalThis[key]; }
+  }
+});
+
+test("M1 Step 3 mustVisitLocations: boarding pass, review row, Edit focus, and payload", async () => {
+  const runtimeErrors = [];
+  const virtualConsole = new VirtualConsole();
+  virtualConsole.on("jsdomError", error => runtimeErrors.push(error.message));
+  const dom = new JSDOM('<div id="root"></div>', { url: "http://localhost/", virtualConsole });
+  const doc = dom.window.document;
+  const replacements = {
+    window: dom.window, document: doc, navigator: dom.window.navigator,
+    HTMLElement: dom.window.HTMLElement, FormData: dom.window.FormData,
+    sessionStorage: dom.window.sessionStorage, localStorage: dom.window.localStorage,
+    requestAnimationFrame: callback => setTimeout(callback, 0),
+    IS_REACT_ACT_ENVIRONMENT: true,
+    fetch: async (url) => {
+      if (String(url).startsWith("/api/v1/requests/budget-suggestion")) {
+        return { ok: true, json: async () => computeFallbackBudgetSuggestion() };
+      }
+      return { ok: true, json: async () => ({ valid: true }) };
+    },
+  };
+  const originals = new Map(Object.keys(replacements).map(key => [key, Object.getOwnPropertyDescriptor(globalThis, key)]));
+  for (const [key, value] of Object.entries(replacements)) Object.defineProperty(globalThis, key, { configurable: true, writable: true, value });
+  const temp = await mkdtemp(fileURLToPath(new URL("../../../node_modules/.request-form-test-", import.meta.url)));
+  const output = join(temp, "TravelFormMustVisit.mjs");
+  await build({
+    stdin: { contents: 'export { default } from "./TravelForm.jsx";\n', resolveDir: fileURLToPath(new URL(".", import.meta.url)), loader: "js" },
+    outfile: output, bundle: true, format: "esm", platform: "node", jsx: "automatic", packages: "external",
+    loader: { ".png": "dataurl", ".jpg": "dataurl", ".svg": "dataurl" }, define: { "import.meta.env.VITE_API_BASE": "undefined" },
+  });
+  let root;
+  const tick = () => new Promise(resolve => setTimeout(resolve, 10));
+  const actOn = async callback => { await act(async () => { callback(); await tick(); }); };
+  const field = name => doc.getElementById(name) ?? doc.querySelector(`[name="${name}"]`);
+  const fill = async (name, value) => actOn(() => { const control = field(name); assert.ok(control, name); Object.getOwnPropertyDescriptor(Object.getPrototypeOf(control), "value").set.call(control, value); control.dispatchEvent(new dom.window.Event("input", { bubbles: true })); });
+  const button = label => [...doc.querySelectorAll("button")].find(node => node.getAttribute("aria-label") === label || node.textContent.replace("‹", "").trim() === label);
+  const click = async label => actOn(() => { assert.ok(button(label), label); button(label).click(); });
+  try {
+    const { default: TravelForm } = await import(pathToFileURL(output).href);
+    const { createRoot } = await import("react-dom/client");
+    const { MemoryRouter } = await import("react-router-dom");
+    root = createRoot(doc.querySelector("#root"));
+    await actOn(() => root.render(React.createElement(MemoryRouter, null, React.createElement(TravelForm))));
+
+    await fill("departureLocation", "Hồ Chí Minh");
+    await fill("destination", "Đà Lạt");
+    await click("Next");
+    await click("Next");
+    await click("Next");
+
+    await fill("mustVisitLocations", "Hồ Xuân Hương, Chợ Đà Lạt");
+    assert.match(doc.querySelector(".boarding-pass-answer.is-current")?.textContent || "", /Must-visit: Hồ Xuân Hương, Chợ Đà Lạt/);
+
+    await click("Next");
+    const rows = Object.fromEntries([...doc.querySelectorAll(".request-review > div")].map(row => [row.querySelector("dt").textContent, row.querySelector("dd").textContent]));
+    assert.equal(rows["Must-visit places"], "Hồ Xuân Hương, Chợ Đà Lạt");
+
+    const payload = buildPayload(new FormData(doc.querySelector("form")));
+    assert.deepEqual(payload.preferences.mustVisitLocations, ["Hồ Xuân Hương", "Chợ Đà Lạt"]);
+
+    await click("Edit must-visit");
+    assert.equal(doc.activeElement?.id, "mustVisitLocations", "Edit must-visit focuses #mustVisitLocations");
+    assert.deepEqual(runtimeErrors, []);
   } finally {
     if (root) await act(async () => root.unmount());
     await rm(temp, { recursive: true, force: true });

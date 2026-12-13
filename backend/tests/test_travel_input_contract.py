@@ -142,3 +142,33 @@ def test_json_schema_accepts_omitted_and_populated_trip_metadata():
 
     long_name = {**base, "tripName": "x" * 121}
     assert len(list(validator.iter_errors(long_name))) > 0
+
+
+def test_json_schema_parity_and_backwards_compatibility_for_must_visit_locations():
+    schema_path = Path(__file__).resolve().parents[1] / "app" / "schemas" / "travelRequest.schema.json"
+    schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    validator = jsonschema.Draft202012Validator(schema)
+
+    base_month = json.loads((FIXTURES / "sampleRequestMonth.json").read_text(encoding="utf-8"))
+    no_prefs = {k: v for k, v in base_month.items() if k != "preferences"}
+    assert list(validator.iter_errors(no_prefs)) == []
+
+    base_with_prefs = json.loads((FIXTURES / "sampleRequest.json").read_text(encoding="utf-8"))
+    assert "mustVisitLocations" not in base_with_prefs["preferences"]
+    assert list(validator.iter_errors(base_with_prefs)) == []
+
+    populated = json.loads(json.dumps(base_with_prefs))
+    populated["preferences"]["mustVisitLocations"] = ["Hồ Xuân Hương", "Chợ Đà Lạt"]
+    assert list(validator.iter_errors(populated)) == []
+
+    too_many = json.loads(json.dumps(base_with_prefs))
+    too_many["preferences"]["mustVisitLocations"] = [f"Place {i}" for i in range(11)]
+    assert len(list(validator.iter_errors(too_many))) > 0
+
+    too_long = json.loads(json.dumps(base_with_prefs))
+    too_long["preferences"]["mustVisitLocations"] = ["x" * 121]
+    assert len(list(validator.iter_errors(too_long))) > 0
+
+    empty_item = json.loads(json.dumps(base_with_prefs))
+    empty_item["preferences"]["mustVisitLocations"] = [""]
+    assert len(list(validator.iter_errors(empty_item))) > 0

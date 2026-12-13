@@ -42,7 +42,7 @@ export function isProgressStepLocked(stepNumber, currentStep, unlocks) {
   return false
 }
 
-export function TripProgress({ currentStep, variant = 'bar', sticky = false }) {
+export function TripProgress({ currentStep, variant = 'bar', sticky = true }) {
   const slotRef = useRef(null)
   const [floating, setFloating] = useState(false)
   const [box, setBox] = useState({ left: 0, width: 0, height: 0 })
@@ -115,7 +115,8 @@ export function TripProgress({ currentStep, variant = 'bar', sticky = false }) {
       }
       const bar = slot.firstElementChild
       const offset = bar ? parseFloat(window.getComputedStyle(bar).top) || 0 : 0
-      setFloating(slot.getBoundingClientRect().top <= offset)
+      const rect = slot.getBoundingClientRect()
+      setFloating(rect.width > 0 && rect.top <= offset)
     }
     const onScroll = () => {
       if (!frame) frame = requestAnimationFrame(update)

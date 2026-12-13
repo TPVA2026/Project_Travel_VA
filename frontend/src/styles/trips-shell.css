@@ -418,8 +418,63 @@
   .new-trip-backdrop,
   .new-trip-dialog,
   .new-trip-btn,
-  .my-trip-action-btn {
+  .my-trip-action-btn,
+  .btn-save-trip {
     animation: none;
     transition: none;
   }
+}
+
+/* TPVA-112: Prominent sticky 3-step TripProgress, Welcome flow & Save CTA */
+.trip-progress {
+  border-color: var(--rv-line-strong);
+  box-shadow: 0 8px 24px rgba(23, 47, 73, 0.08);
+}
+
+.trip-progress.is-floating {
+  border-color: rgba(164, 91, 40, 0.35);
+  box-shadow: 0 12px 30px rgba(23, 47, 73, 0.14);
+}
+
+.progress-steps li.current .progress-step {
+  background: rgba(164, 91, 40, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(164, 91, 40, 0.28);
+}
+
+.progress-steps li.current .progress-step strong {
+  color: var(--rv-ink);
+  font-weight: 800;
+}
+
+.welcome-flow li {
+  padding: 10px 12px;
+  border: 1px solid var(--rv-line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.btn-save-trip {
+  min-height: 50px;
+  padding: 12px 20px;
+  border-color: var(--rv-terra);
+  border-radius: 12px;
+  background: var(--rv-terra);
+  color: #ffffff;
+  font-size: 0.96rem;
+  font-weight: 800;
+  box-shadow: 0 10px 24px rgba(164, 91, 40, 0.24);
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
+}
+
+.btn-save-trip:hover:not(:disabled) {
+  border-color: var(--rv-terra-dark);
+  background: var(--rv-terra-dark);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(164, 91, 40, 0.3);
+}
+
+.btn-save-trip:focus-visible {
+  outline: 3px solid var(--rv-terra);
+  outline-offset: 2px;
 }

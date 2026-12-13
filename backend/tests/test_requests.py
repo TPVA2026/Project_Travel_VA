@@ -168,3 +168,50 @@ def test_trip_id_and_trip_name_validation(valid_request):
     valid_request["tripId"] = "valid-id"
     valid_request["tripName"] = "x" * 121
     assert client.post(URL, json=valid_request).status_code == 422
+
+
+# TEST 12: mustVisitLocations normalization, validation, and backwards compatibility
+def test_must_visit_locations_endpoint_validation(valid_request):
+    # Omitting preferences keeps preferences=None (backwards compatible)
+    omitted = client.post(URL, json=valid_request)
+    assert omitted.status_code == 200
+    assert omitted.json()["data"]["preferences"] is None
+
+    # Omitting mustVisitLocations inside preferences defaults to []
+    valid_request["preferences"] = {"destination": "Lâm Đồng"}
+    no_must_visit = client.post(URL, json=valid_request)
+    assert no_must_visit.status_code == 200
+    assert no_must_visit.json()["data"]["preferences"]["mustVisitLocations"] == []
+
+    # List normalization: trim, drop empty, case-insensitive dedup
+    valid_request["preferences"] = {
+        "destination": "Lâm Đồng",
+        "mustVisitLocations": ["  Hồ Xuân Hương ", "Chợ Đà Lạt", "hồ xuân hương", ""],
+    }
+    res_list = client.post(URL, json=valid_request)
+    assert res_list.status_code == 200
+    assert res_list.json()["data"]["preferences"]["mustVisitLocations"] == [
+        "Hồ Xuân Hương",
+        "Chợ Đà Lạt",
+    ]
+
+    # Comma/newline string normalization
+    valid_request["preferences"]["mustVisitLocations"] = "Hồ Xuân Hương, Ga Đà Lạt"
+    res_str = client.post(URL, json=valid_request)
+    assert res_str.status_code == 200
+    assert res_str.json()["data"]["preferences"]["mustVisitLocations"] == [
+        "Hồ Xuân Hương",
+        "Ga Đà Lạt",
+    ]
+
+    # Rejects non-string item in list
+    valid_request["preferences"]["mustVisitLocations"] = ["Hồ Xuân Hương", 123]
+    assert client.post(URL, json=valid_request).status_code == 422
+
+    # Rejects > 10 items
+    valid_request["preferences"]["mustVisitLocations"] = [f"Place {i}" for i in range(11)]
+    assert client.post(URL, json=valid_request).status_code == 422
+
+    # Rejects item > 120 chars
+    valid_request["preferences"]["mustVisitLocations"] = ["x" * 121]
+    assert client.post(URL, json=valid_request).status_code == 422

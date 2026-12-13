@@ -40,6 +40,7 @@ import {
   getDestinationLabel,
 } from '../services/destinationImages.js'
 import { useAuth } from '../auth/AuthContext.jsx'
+import { SAMPLE_HUE_ITINERARY } from '../data/sampleHueItinerary.js'
 
 const STATUS_LABEL = {
   FEASIBLE: 'Feasible',
@@ -67,9 +68,10 @@ export default function SelectedPlanPage() {
   const [params] = useSearchParams()
   const queryId = params.get('id')
   const savedTripId = params.get('trip')
+  const sampleId = params.get('sample')
   const storedId = getSelectedPlanId()
   const [activePlanId, setActivePlanId] = useState(
-    () => savedTripId || queryId || storedId || null
+    () => savedTripId || queryId || (sampleId === 'hue' ? SAMPLE_HUE_ITINERARY.id : null) || storedId || null
   )
 
   const [plan, setPlan] = useState(null)
@@ -113,9 +115,9 @@ export default function SelectedPlanPage() {
     : null
 
   useEffect(() => {
-    const requestedId = savedTripId || queryId
+    const requestedId = savedTripId || queryId || (sampleId === 'hue' ? SAMPLE_HUE_ITINERARY.id : null)
     if (requestedId && requestedId !== activePlanId) setActivePlanId(requestedId)
-  }, [savedTripId, queryId, activePlanId])
+  }, [savedTripId, queryId, sampleId, activePlanId])
 
   useEffect(() => {
     let cancelled = false
@@ -167,7 +169,9 @@ export default function SelectedPlanPage() {
     setError(null)
     try {
       let response
-      if (savedTripId) {
+      if (sampleId === 'hue' || activePlanId === SAMPLE_HUE_ITINERARY.id) {
+        response = { data: SAMPLE_HUE_ITINERARY }
+      } else if (savedTripId) {
         const localTrip = planSelection.getLocalTrips?.().find(
           (trip) => String(trip.id) === String(savedTripId)
         )
@@ -479,7 +483,7 @@ export default function SelectedPlanPage() {
     }
     return (
       <div className="selected-page-container">
-        <TripProgress currentStep={3} sticky={false} />
+        <TripProgress currentStep={3} />
         <div className="empty-chosen-view">
           <span className="empty-chosen-icon" aria-hidden="true">
             <Icon name="compass" size={34} />
@@ -554,7 +558,7 @@ export default function SelectedPlanPage() {
         </Link>
       </nav>
 
-      <TripProgress currentStep={3} sticky={false} />
+      <TripProgress currentStep={3} />
 
       {loading && (
         <Loading message="Loading daily activity timeline, attractions, and dining..." />
@@ -663,7 +667,7 @@ export default function SelectedPlanPage() {
             <div className="selected-hero-actions selected-summary-actions no-print">
               <button
                 type="button"
-                className={`btn ${isChosen ? 'btn-outline btn-remove' : 'btn-primary btn-choose'}`}
+                className={`btn ${isChosen ? 'btn-outline btn-remove' : 'btn-primary btn-choose btn-save-trip'}`}
                 disabled={!isChosen && plan.status === 'INFEASIBLE'}
                 onClick={isChosen ? handleRemove : handleToggleChoose}
               >

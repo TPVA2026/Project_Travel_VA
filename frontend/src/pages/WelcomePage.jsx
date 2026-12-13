@@ -72,9 +72,9 @@ export default function WelcomePage() {
             <span className="welcome-highlight">dates, budget, and pace.</span>
           </h1>
           <p className="welcome-lead">
-            Tell us the rough shape of your trip. We turn it into a day-by-day plan with known
-            costs, travel times, and the trade-offs written down — so you can compare and keep the
-            one that works.
+            Plan a 1–3 day trip across 11 Vietnam destinations. Share your dates, budget, and
+            must-visit places, compare up to 3 verified itineraries with real costs and travel
+            times, then review and save the one that fits.
           </p>
           <div className="welcome-actions">
             <Link to="/" className="btn btn-primary" onClick={handleStartPlanning}>
@@ -112,25 +112,25 @@ export default function WelcomePage() {
             <ol className="welcome-flow" aria-label="How it works">
               <li>
                 <span className="welcome-flow-index">01</span>
-                <strong>Tell us the trip</strong>
-                <small>Dates, budget, pace</small>
+                <strong>Trip details</strong>
+                <small>Dates, budget &amp; must-visit places</small>
               </li>
               <li>
                 <span className="welcome-flow-index">02</span>
-                <strong>Compare plans</strong>
-                <small>Costs and trade-offs</small>
+                <strong>Build itinerary</strong>
+                <small>Compare up to 3 verified plans</small>
               </li>
               <li>
                 <span className="welcome-flow-index">03</span>
-                <strong>Keep your trip</strong>
-                <small>Revise, print, or copy</small>
+                <strong>Review &amp; save</strong>
+                <small>Map, edit stops &amp; save trip</small>
               </li>
             </ol>
           </div>
         </div>
 
         <div className="welcome-stage">
-          <Link to="/" className="welcome-plan-card" onClick={handleStartPlanning}>
+          <Link to="/selected?sample=hue" className="welcome-plan-card" aria-label="Open example Huế 2-day itinerary">
             <div className="welcome-plan-media">
               <img src={previewImage} alt="Huế landscape" decoding="async" />
               <span className="welcome-plan-badge">
@@ -174,10 +174,6 @@ export default function WelcomePage() {
                 </li>
               </ol>
               <p className="welcome-plan-more">The final route is generated from your request.</p>
-              <span className="welcome-plan-link">
-                Start planning
-                <Icon name="arrowRight" size={15} />
-              </span>
             </div>
           </Link>
 

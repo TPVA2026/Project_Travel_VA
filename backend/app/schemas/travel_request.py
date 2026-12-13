@@ -83,6 +83,9 @@ class Preferences(ApiModel):
     )
     interests: list[Interest] = Field(default_factory=list)
     dining: DiningPreferences | None = None
+    must_visit_locations: list[Annotated[str, Field(min_length=1, max_length=120)]] = Field(
+        default_factory=list, max_length=10, alias="mustVisitLocations"
+    )
 
 
 class TravelRequest(ApiModel):

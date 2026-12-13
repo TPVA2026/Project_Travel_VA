@@ -43,6 +43,7 @@ A field in **Limits** is optional to send. Once sent, it is a mandatory constrai
 | `preferences.interests[].priority` | Integer 1–4. 1 is the most important. |
 | `preferences.dining.preferred` | Foods or cuisines the user wants. |
 | `preferences.dining.avoid` | Foods the user does not want. |
+| `preferences.mustVisitLocations` | Optional list of up to 10 place names (`1..120` chars each), trimmed and case-insensitively deduplicated; supports M3 `TPVA-106` grounding alongside `additionalRequirements`. |
 
 ## Optional additional requirements
 

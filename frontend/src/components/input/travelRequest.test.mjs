@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion, TRIP_PACES, DEFAULT_TRIP_PACE, PREFERENCE_TAG_GROUPS, hasPreferenceSentence, togglePreferenceSentence, formatTripTitleFromValues, extractPaceFromRequirements, buildPayload, clientErrors, valueErrors, progressOf, normalizeBudgetInput, formatBudgetInput, inclusiveDays, isSoloTravelerCount, serverFieldErrors, localTodayIso, localYearMonth, addDaysIso, addYearsIso, addMonthsYm, startDateBounds, tripLimitHint, isValidTripDays, endDateFromLength, formatReturnLabel, resolveTripPeriod } from "./travelRequest.js";
+import { ADDITIONAL_REQUIREMENTS_MAX, MUST_VISIT_MAX_ITEMS, MUST_VISIT_ITEM_MAX, parseMustVisitInput, MAX_TRIP_DAYS, MAX_TRAVELERS, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion, TRIP_PACES, DEFAULT_TRIP_PACE, PREFERENCE_TAG_GROUPS, hasPreferenceSentence, togglePreferenceSentence, formatTripTitleFromValues, extractPaceFromRequirements, buildPayload, clientErrors, valueErrors, progressOf, normalizeBudgetInput, formatBudgetInput, inclusiveDays, isSoloTravelerCount, serverFieldErrors, localTodayIso, localYearMonth, addDaysIso, addYearsIso, addMonthsYm, startDateBounds, tripLimitHint, isValidTripDays, endDateFromLength, formatReturnLabel, resolveTripPeriod } from "./travelRequest.js";
 
 function form(entries) {
   const data = new FormData();
@@ -438,7 +438,7 @@ assert.equal(isSoloTravelerCount("1.5"), false);
   assert.equal(formatPerPersonHint("", 2), "");
   assert.equal(formatPerPersonHint("0", 2), "");
   assert.equal(formatPerPersonHint("5000000", 0), "");
-  assert.equal(formatPerPersonHint("5,000,000", 1), "Solo traveler · per-person budget");
+  assert.equal(formatPerPersonHint("5,000,000", 1), "");
   assert.equal(formatPerPersonHint("5,000,000", 2), "~2,500,000 VND / traveler");
 
   const baseFallback = computeFallbackBudgetSuggestion({ destination: "", departure: "", durationDays: 2, travelers: 2 });
@@ -465,4 +465,44 @@ assert.equal(isSoloTravelerCount("1.5"), false);
   const withoutIdentity = buildPayload(form(valid));
   assert.equal(Object.hasOwn(withoutIdentity, "tripId"), false);
   assert.equal(Object.hasOwn(withoutIdentity, "tripName"), false);
+}
+
+// TPVA-113: parseMustVisitInput, validation limits, and buildPayload preferences.mustVisitLocations.
+{
+  assert.equal(MUST_VISIT_MAX_ITEMS, 10);
+  assert.equal(MUST_VISIT_ITEM_MAX, 120);
+  assert.deepEqual(parseMustVisitInput(""), []);
+  assert.deepEqual(parseMustVisitInput(" , \n , "), []);
+  assert.deepEqual(
+    parseMustVisitInput(" Hồ Xuân Hương, Chợ Đà Lạt , hồ xuân hương \n Thung Lũng Tình Yêu , "),
+    ["Hồ Xuân Hương", "Chợ Đà Lạt", "Thung Lũng Tình Yêu"],
+  );
+
+  const emptyMustVisit = buildPayload(form({ ...valid, interest: [], sightseeingPriority: "", mustVisitLocations: " , \n " }));
+  assert.equal(emptyMustVisit.preferences, undefined);
+
+  const withMustVisitOnly = buildPayload(form({
+    ...valid,
+    interest: [],
+    sightseeingPriority: "",
+    mustVisitLocations: "Hồ Xuân Hương, Chợ Đà Lạt, hồ xuân hương",
+  }));
+  assert.deepEqual(withMustVisitOnly.preferences, {
+    mustVisitLocations: ["Hồ Xuân Hương", "Chợ Đà Lạt"],
+  });
+
+  const tenItems = Array.from({ length: MUST_VISIT_MAX_ITEMS }, (_, i) => `Place ${i + 1}`).join(", ");
+  assert.equal(valueErrors(form({ ...valid, mustVisitLocations: tenItems })).mustVisitLocations, undefined);
+
+  const elevenItems = Array.from({ length: MUST_VISIT_MAX_ITEMS + 1 }, (_, i) => `Place ${i + 1}`).join(", ");
+  assert.equal(
+    valueErrors(form({ ...valid, mustVisitLocations: elevenItems })).mustVisitLocations,
+    `Enter at most ${MUST_VISIT_MAX_ITEMS} must-visit places.`,
+  );
+
+  const overLengthItem = "x".repeat(MUST_VISIT_ITEM_MAX + 1);
+  assert.equal(
+    valueErrors(form({ ...valid, mustVisitLocations: overLengthItem })).mustVisitLocations,
+    `Each must-visit place must be ${MUST_VISIT_ITEM_MAX} characters or fewer.`,
+  );
 }

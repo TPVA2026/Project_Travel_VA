@@ -1,3 +1,5 @@
+import re
+
 from pydantic import ValidationError
 
 from app.schemas.revision import RevisionRequest
@@ -27,6 +29,32 @@ def _clean_list(items):
         if isinstance(item, str):
             if item.strip():
                 cleaned.append(item.strip())
+        else:
+            cleaned.append(item)
+    return cleaned
+
+
+def _clean_must_visit_locations(raw):
+    """Normalize mustVisitLocations: None->[], split comma/newline strings, trim, and
+    deduplicate case-insensitively while preserving first-seen casing and order."""
+    if raw is None:
+        return []
+    if isinstance(raw, str):
+        raw = [part for part in re.split(r"[,\n]+", raw)]
+    if not isinstance(raw, list):
+        return raw
+    cleaned = []
+    seen = set()
+    for item in raw:
+        if isinstance(item, str):
+            trimmed = item.strip()
+            if not trimmed:
+                continue
+            key = trimmed.casefold()
+            if key in seen:
+                continue
+            seen.add(key)
+            cleaned.append(trimmed)
         else:
             cleaned.append(item)
     return cleaned
@@ -80,6 +108,9 @@ def normalize_travel_request(payload: dict) -> dict:
                 preferences.pop("destination")
         if "transportation" in preferences:
             preferences["transportation"] = _clean_list(preferences["transportation"])
+        for key in ("mustVisitLocations", "must_visit_locations"):
+            if key in preferences:
+                preferences[key] = _clean_must_visit_locations(preferences[key])
         dining = preferences.get("dining")
         if isinstance(dining, dict):
             dining = dict(dining)

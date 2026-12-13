@@ -24,7 +24,7 @@ async function loadTripProgress() {
   return { temp, mod: await import(pathToFileURL(output).href) }
 }
 
-async function withRenderedProgress({ currentStep, variant = 'bar', request = null, planId = null }, fn) {
+async function withRenderedProgress({ currentStep, variant = 'bar', sticky, request = null, planId = null }, fn) {
   const virtualConsole = new VirtualConsole()
   const runtimeErrors = []
   virtualConsole.on('jsdomError', (err) => runtimeErrors.push(err.message))
@@ -66,12 +66,12 @@ async function withRenderedProgress({ currentStep, variant = 'bar', request = nu
         React.createElement(
           MemoryRouter,
           null,
-          React.createElement(mod.TripProgress, { currentStep, variant })
+          React.createElement(mod.TripProgress, { currentStep, variant, ...(sticky === undefined ? {} : { sticky }) })
         )
       )
       await new Promise((resolve) => setTimeout(resolve, 10))
     })
-    await fn(dom.window.document, mod)
+    await fn(dom.window.document, mod, dom.window)
     assert.deepEqual(runtimeErrors, [])
   } finally {
     if (root) await act(async () => root.unmount())
@@ -165,6 +165,38 @@ test('Horizontal bar at step 1 marks Trip details current and locks steps 2 and 
       assert.equal(items[1].querySelector('a'), null)
       assert.equal(items[2].querySelector('a'), null)
       assert.equal(items[2].querySelector('strong')?.textContent, 'Review & save')
+    }
+  )
+})
+
+test('TripProgress defaults sticky to true and avoids false floating in zero-width JSDOM', async () => {
+  await withRenderedProgress(
+    { currentStep: 3, variant: 'bar', request: { departureLocation: 'Hue' }, planId: 'plan-1' },
+    async (doc, _mod, win) => {
+      const bar = doc.querySelector('.trip-progress')
+      const slot = doc.querySelector('.trip-progress-slot')
+      assert.ok(bar && slot)
+      assert.equal(bar.classList.contains('trip-progress--static'), false)
+      assert.equal(bar.classList.contains('is-floating'), false, 'zero-width JSDOM rect does not trigger floating')
+
+      slot.getBoundingClientRect = () => ({ top: -12, left: 20, width: 640, height: 76 })
+      await act(async () => {
+        win.dispatchEvent(new win.Event('scroll'))
+        await new Promise((resolve) => setTimeout(resolve, 20))
+      })
+      assert.equal(bar.classList.contains('is-floating'), true, 'non-zero width scrolled past top floats cleanly')
+    }
+  )
+})
+
+test('TripProgress honors explicit sticky=false', async () => {
+  await withRenderedProgress(
+    { currentStep: 3, variant: 'bar', sticky: false, request: { departureLocation: 'Hue' }, planId: 'plan-1' },
+    (doc) => {
+      const bar = doc.querySelector('.trip-progress')
+      assert.ok(bar)
+      assert.equal(bar.classList.contains('trip-progress--static'), true)
+      assert.equal(bar.classList.contains('is-floating'), false)
     }
   )
 })

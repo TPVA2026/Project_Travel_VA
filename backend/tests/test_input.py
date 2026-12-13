@@ -186,6 +186,62 @@ def test_trip_id_and_trip_name_are_optional_trimmed_and_validated():
     assert validate_travel_request(raw).trip_name == "x" * 120
 
 
+def test_must_visit_locations_normalization_and_validation():
+    raw = _load("sampleRequestMonth.json")
+    without_prefs = {k: v for k, v in raw.items() if k != "preferences"}
+    omitted_prefs = validate_travel_request(without_prefs)
+    assert omitted_prefs.preferences is None
+    assert omitted_prefs.model_dump(mode="json", by_alias=True)["preferences"] is None
+
+    # Existing preferences without mustVisitLocations defaults to []
+    defaulted = validate_travel_request(raw)
+    assert defaulted.preferences is not None
+    assert defaulted.preferences.must_visit_locations == []
+
+    # List normalization: trim, skip blank, case-insensitive dedup preserving first-seen casing & order
+    raw["preferences"] = {
+        "destination": "Lâm Đồng",
+        "mustVisitLocations": ["  Hồ Xuân Hương ", "Chợ Đà Lạt", "hồ xuân hương", ""],
+    }
+    parsed = validate_travel_request(raw)
+    assert parsed.preferences.must_visit_locations == ["Hồ Xuân Hương", "Chợ Đà Lạt"]
+    dumped = parsed.model_dump(mode="json", by_alias=True)
+    assert dumped["preferences"]["mustVisitLocations"] == ["Hồ Xuân Hương", "Chợ Đà Lạt"]
+    assert "must_visit_locations" not in dumped["preferences"]
+
+    # Comma / newline string normalization
+    raw["preferences"]["mustVisitLocations"] = "Hồ Xuân Hương, Ga Đà Lạt\nhồ xuân hương,  "
+    assert validate_travel_request(raw).preferences.must_visit_locations == [
+        "Hồ Xuân Hương",
+        "Ga Đà Lạt",
+    ]
+
+    # None normalizes to []
+    raw["preferences"]["mustVisitLocations"] = None
+    assert validate_travel_request(raw).preferences.must_visit_locations == []
+
+    # Non-string list items are kept so Pydantic raises ValidationError
+    raw["preferences"]["mustVisitLocations"] = ["Hồ Xuân Hương", 123]
+    with pytest.raises(ValidationError):
+        validate_travel_request(raw)
+
+    # Rejects > 10 items; allows exactly 10 items
+    raw["preferences"]["mustVisitLocations"] = [f"Place {i}" for i in range(10)]
+    assert len(validate_travel_request(raw).preferences.must_visit_locations) == 10
+
+    raw["preferences"]["mustVisitLocations"] = [f"Place {i}" for i in range(11)]
+    with pytest.raises(ValidationError):
+        validate_travel_request(raw)
+
+    # Rejects item > 120 chars; allows exactly 120 chars
+    raw["preferences"]["mustVisitLocations"] = ["x" * 120]
+    assert validate_travel_request(raw).preferences.must_visit_locations == ["x" * 120]
+
+    raw["preferences"]["mustVisitLocations"] = ["x" * 121]
+    with pytest.raises(ValidationError):
+        validate_travel_request(raw)
+
+
 @pytest.mark.parametrize(
     "case",
     _load("invalidRequests.json"),

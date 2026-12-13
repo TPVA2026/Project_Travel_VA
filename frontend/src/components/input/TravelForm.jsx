@@ -4,7 +4,7 @@ import Icon from "../common/Icon.jsx";
 import { BusIllustration } from "../common/Illustrations.jsx";
 import ProvinceInput from "./ProvinceInput.jsx";
 import { fetchBudgetSuggestion, saveTripForResults, validateTravelRequest } from "../../services/api";
-import { buildPayload, clientErrors, serverFieldErrors, valueErrors, progressOf, formatBudgetInput, normalizeBudgetInput, inclusiveDays, isSoloTravelerCount, ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, tripLimitHint, startDateBounds, isValidTripDays, endDateFromLength, formatReturnLabel, formatBangkokDate, isIsoDate, MIN_BUDGET_VND, INTERESTS, TRIP_PACES, DEFAULT_TRIP_PACE, paceLabel, extractPaceFromRequirements, localTodayIso, localYearMonth, addDaysIso, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion } from "./travelRequest";
+import { buildPayload, clientErrors, serverFieldErrors, valueErrors, progressOf, formatBudgetInput, normalizeBudgetInput, inclusiveDays, isSoloTravelerCount, ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, tripLimitHint, startDateBounds, isValidTripDays, endDateFromLength, formatReturnLabel, formatBangkokDate, isIsoDate, MIN_BUDGET_VND, INTERESTS, TRIP_PACES, DEFAULT_TRIP_PACE, paceLabel, extractPaceFromRequirements, parseMustVisitInput, localTodayIso, localYearMonth, addDaysIso, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion } from "./travelRequest";
 
 // The slider's standard range is 1,000,000..80,000,000 VND. It is not a limit on valid budget
 // input: a larger exact amount typed by hand widens the range so the slider can show it.
@@ -26,7 +26,7 @@ const STEP_PRIMARY_ID = {
   [PLACES]: "departureLocation",
   [DATES]: "startDate",
   [PARTY]: "travelerCount",
-  [STYLE]: "styleCultural",
+  [STYLE]: "tripPace-balanced",
   [REVIEW]: "tripName",
 };
 const TRAVELER_OPTIONS = [
@@ -35,14 +35,7 @@ const TRAVELER_OPTIONS = [
   { value: "3", label: "travelers" },
   { value: "4+", label: "group" },
 ];
-const DESCRIPTION_PLACEHOLDER = [
-  "For example:",
-  "We love seafood but would rather avoid spicy food.",
-  "We prefer taxis and short walks over motorbikes.",
-  "We enjoy culture, nature and slow mornings.",
-  "One of us is an older adult, so an easy pace helps.",
-  "Ideally no more than 50 km or about an hour of travel per day.",
-].join("\n");
+const DESCRIPTION_PLACEHOLDER = "e.g. Avoid spicy food, prefer taxis & short walks...";
 // Which question owns each field, for step validation and error routing.
 const FIELD_STEP = {
   departureLocation: PLACES,
@@ -52,6 +45,7 @@ const FIELD_STEP = {
   budgetAmount: PARTY, budgetScope: PARTY,
   interests: STYLE,
   tripPace: STYLE,
+  mustVisitLocations: STYLE,
   additionalRequirements: STYLE,
   tripName: REVIEW,
 };
@@ -139,6 +133,7 @@ function buildFreshValues(now = new Date()) {
     budgetScope: "group",
     interests: [],
     tripPace: DEFAULT_TRIP_PACE,
+    mustVisitLocations: "",
     additionalRequirements: "",
   };
 }
@@ -363,6 +358,9 @@ function hydrateFromSaved(saved) {
         ? saved.preferences.interests.map(item => item?.type).filter(Boolean)
         : [],
       tripPace: pace,
+      mustVisitLocations: Array.isArray(saved.preferences?.mustVisitLocations)
+        ? saved.preferences.mustVisitLocations.join(", ")
+        : "",
       additionalRequirements: cleanedText,
     },
     budgetSliderValue: snapped,
@@ -406,6 +404,7 @@ function readWizardDraft() {
         budgetScope: String(parsed.values.budgetScope ?? "group"),
         interests: Array.isArray(parsed.values.interests) ? parsed.values.interests.map(String) : [],
         tripPace: String(parsed.values.tripPace ?? DEFAULT_TRIP_PACE),
+        mustVisitLocations: String(parsed.values.mustVisitLocations ?? ""),
         additionalRequirements: String(parsed.values.additionalRequirements ?? parsed.descriptionDraft ?? ""),
       },
       budgetSliderValue: Number.isFinite(Number(parsed.budgetSliderValue)) ? Number(parsed.budgetSliderValue) : MIN_BUDGET_VND,
@@ -450,6 +449,7 @@ export default function TravelForm({ onValidated } = {}) {
   const [bad, setBad] = useState({});
   const [submitted, setSubmitted] = useState(false);
   const [sending, setSending] = useState(false);
+  const [notesHintOpen, setNotesHintOpen] = useState(false);
   const [descriptionDraft, setDescriptionDraft] = useState(() => initialData?.descriptionDraft ?? "");
   const [reached, setReached] = useState(() => (
     initialData?.fromDraft
@@ -623,7 +623,7 @@ export default function TravelForm({ onValidated } = {}) {
     prevBudgetRef.current = nextBudgetText;
     setValues(prev => ({
       ...prev,
-      ...Object.fromEntries(["tripId", "departureLocation", "destination", "startDate", "endDate", "durationDays", "travelerCount", "budgetAmount", "budgetScope", "tripPace", "additionalRequirements"].map(name => [name, String(data.get(name) ?? "")])),
+      ...Object.fromEntries(["tripId", "departureLocation", "destination", "startDate", "endDate", "durationDays", "travelerCount", "budgetAmount", "budgetScope", "tripPace", "mustVisitLocations", "additionalRequirements"].map(name => [name, String(data.get(name) ?? "")])),
       tripName: tripNameTouchedRef.current ? String(data.get("tripName") ?? "") : "",
       interests: data.getAll("interest"),
     }));
@@ -827,6 +827,7 @@ export default function TravelForm({ onValidated } = {}) {
       budgetScope: example.budgetScope,
       interests: example.interests,
       tripPace: example.tripPace || DEFAULT_TRIP_PACE,
+      mustVisitLocations: "",
       additionalRequirements: "",
     };
     setInitialData({
@@ -961,6 +962,8 @@ export default function TravelForm({ onValidated } = {}) {
   const styleText = styleNames.length ? styleNames.join(", ") : "Nothing selected";
   const currentPace = values.tripPace || DEFAULT_TRIP_PACE;
   const currentPaceLabel = paceLabel(currentPace);
+  const mustVisitList = parseMustVisitInput(values.mustVisitLocations);
+  const mustVisitSummary = mustVisitList.length ? mustVisitList.join(", ") : "";
   const hasDraft = descriptionDraft.trim() !== "";
   const review = [
     ["Leaving from", values.departureLocation?.trim(), PLACES, "departure", "#departureLocation"],
@@ -1009,6 +1012,9 @@ export default function TravelForm({ onValidated } = {}) {
       content: <>
         <span className="boarding-pass-value-main">{styleNames.length ? styleText : "Not added yet"}</span>
         <span className="boarding-pass-value-sub">{currentPaceLabel}</span>
+        {mustVisitSummary && (
+          <span className="boarding-pass-value-sub">Must-visit: {mustVisitSummary}</span>
+        )}
       </>,
     },
   ];
@@ -1059,7 +1065,7 @@ export default function TravelForm({ onValidated } = {}) {
                 ))}
               </div>
             </div>
-          </>, "Tell us where you're starting from and where you'd like to go.")}
+          </>)}
 
           {question(DATES, "calendar", STEP_TITLES[DATES], <>
             <div className="request-date-grid">
@@ -1088,7 +1094,7 @@ export default function TravelForm({ onValidated } = {}) {
                 <p className="request-question-hint request-span" aria-live="polite">{formatReturnLabel(endDateFromLength(values.startDate, values.durationDays))}</p>
               )}
             </div>
-          </>, tripLimitHint())}
+          </>)}
 
           {question(PARTY, "travelers", STEP_TITLES[PARTY], <>
             <div className="field">
@@ -1168,25 +1174,6 @@ export default function TravelForm({ onValidated } = {}) {
           </>)}
 
           {question(STYLE, "style", STEP_TITLES[STYLE], <>
-            <div className="request-style-section">
-              <div className="request-section-head">
-                <span className="request-section-label">Interests</span>
-                <span className="request-section-hint">Select all that apply · Optional</span>
-              </div>
-              <div className="request-choices request-choices-style" role="group" aria-labelledby={`request-step-${STYLE}-title`}>
-                {INTERESTS.map(([type, label], index) => (
-                  <label key={type} className="request-choice-check">
-                    <input id={type === "culture" ? "styleCultural" : `style-${type}`} type="checkbox" name="interest" value={type} defaultChecked={Boolean(formSeed.interests?.includes(type))} data-step-focus={index === 0 ? true : undefined} />
-                    <span className="choice-indicator choice-indicator--check" aria-hidden="true">
-                      <svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
-                        <path d="M2.2 6.2 4.8 8.8 9.8 3.4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                      </svg>
-                    </span>
-                    <span>{label}</span>
-                  </label>
-                ))}
-              </div>
-            </div>
             <div className="request-pace-section">
               <div className="request-section-head">
                 <span id="tripPace-label" className="request-pace-label">Trip pace</span>
@@ -1216,10 +1203,12 @@ export default function TravelForm({ onValidated } = {}) {
                   return (
                     <button
                       key={option.value}
+                      id={`tripPace-${option.value}`}
                       type="button"
                       role="radio"
                       className="request-pace-card"
                       data-testid={`trip-pace-${option.value}`}
+                      data-step-focus={checked ? true : undefined}
                       aria-checked={checked}
                       tabIndex={checked ? 0 : -1}
                       onClick={() => setControl("tripPace", option.value)}
@@ -1237,14 +1226,67 @@ export default function TravelForm({ onValidated } = {}) {
             </div>
             <div className="request-style-section">
               <div className="request-section-head">
-                <label htmlFor="tripDescription" className="request-section-label">Notes &amp; extra details</label>
+                <span className="request-section-label">Interests</span>
+                <span className="request-section-hint">Select all that apply · Optional</span>
+              </div>
+              <div className="request-choices request-choices-style request-choices-style--chips" role="group" aria-labelledby={`request-step-${STYLE}-title`}>
+                {INTERESTS.map(([type, label]) => (
+                  <label key={type} className="request-choice-check">
+                    <input id={type === "culture" ? "styleCultural" : `style-${type}`} type="checkbox" name="interest" value={type} defaultChecked={Boolean(formSeed.interests?.includes(type))} />
+                    <span className="choice-indicator choice-indicator--check" aria-hidden="true">
+                      <svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+                        <path d="M2.2 6.2 4.8 8.8 9.8 3.4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </span>
+                    <span>{label}</span>
+                  </label>
+                ))}
+              </div>
+            </div>
+            <Field label="Must-visit places" name="mustVisitLocations" error={errors.mustVisitLocations} bad={bad} optional>
+              <input
+                id="mustVisitLocations"
+                name="mustVisitLocations"
+                type="text"
+                value={values.mustVisitLocations ?? ""}
+                onChange={event => {
+                  hasInteractedRef.current = true;
+                  const nextVal = event.currentTarget.value;
+                  setValues(prev => ({ ...prev, mustVisitLocations: nextVal }));
+                }}
+                placeholder="e.g. Hồ Xuân Hương, Chợ Đà Lạt (comma-separated)"
+                {...described("mustVisitLocations", null, "request-tile-input request-must-visit-input")}
+              />
+            </Field>
+            <div className="request-style-section">
+              <div className="request-section-head">
+                <div className="request-section-label-group">
+                  <label htmlFor="tripDescription" className="request-section-label">Notes &amp; extra details</label>
+                  <span className="notes-hint-wrap">
+                    <button
+                      type="button"
+                      className="notes-hint-trigger"
+                      aria-label="Notes examples"
+                      aria-expanded={notesHintOpen}
+                      aria-describedby="notes-hint-tooltip"
+                      data-testid="notes-hint-trigger"
+                      onClick={() => setNotesHintOpen(prev => !prev)}
+                      onBlur={() => setNotesHintOpen(false)}
+                    >
+                      !
+                    </button>
+                    <span id="notes-hint-tooltip" role="tooltip" className={`notes-hint-tooltip${notesHintOpen ? " is-open" : ""}`}>
+                      Examples: &ldquo;no free food / street food&rdquo;, &ldquo;muốn đi Hồ Xuân Hương&rdquo;, &ldquo;prefer short walks&rdquo;
+                    </span>
+                  </span>
+                </div>
                 <span className="request-section-hint">Optional</span>
               </div>
-              <textarea id="tripDescription" name="additionalRequirements" className="request-describe" rows={4} maxLength={ADDITIONAL_REQUIREMENTS_MAX} value={descriptionDraft} onChange={event => updateDescriptionDraft(event.target.value)} placeholder={DESCRIPTION_PLACEHOLDER} {...described("additionalRequirements", `request-step-${STYLE}-hint request-describe-count`, "request-describe")} />
+              <textarea id="tripDescription" name="additionalRequirements" className="request-describe" rows={3} maxLength={ADDITIONAL_REQUIREMENTS_MAX} value={descriptionDraft} onChange={event => updateDescriptionDraft(event.target.value)} placeholder={DESCRIPTION_PLACEHOLDER} {...described("additionalRequirements", "request-describe-count", "request-describe")} />
               <p className="request-char-count" id="request-describe-count">{descriptionDraft.length}/{ADDITIONAL_REQUIREMENTS_MAX}</p>
               <StepError name="additionalRequirements" error={errors.additionalRequirements} />
             </div>
-          </>, "Choose any interests, pace, or notes.", true)}
+          </>, null, true)}
 
           <section id={`request-step-${REVIEW}`} data-step={REVIEW} className="request-step request-question" hidden={step !== REVIEW} aria-labelledby={`request-step-${REVIEW}-title`}>
             <StepArt name="review" />
@@ -1286,6 +1328,13 @@ export default function TravelForm({ onValidated } = {}) {
                     <button type="button" className="request-edit" aria-label={`Edit ${key}`} onClick={() => goToStep(target, { edit: true, returnTo: REVIEW, focusSelector })}>Edit</button>
                   </div>
                 ))}
+                {mustVisitList.length > 0 && (
+                  <div key="mustVisit">
+                    <dt>Must-visit places</dt>
+                    <dd>{mustVisitSummary}</dd>
+                    <button type="button" className="request-edit" aria-label="Edit must-visit" onClick={() => goToStep(STYLE, { edit: true, returnTo: REVIEW, focusSelector: "#mustVisitLocations" })}>Edit</button>
+                  </div>
+                )}
                 <div className="request-review-draft">
                   <dt>Extra description</dt>
                   <dd>{hasDraft ? descriptionDraft.trim() : "Nothing added"}</dd>

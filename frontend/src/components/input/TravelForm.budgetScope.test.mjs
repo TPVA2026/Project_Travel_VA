@@ -93,7 +93,7 @@ test("M1 budget scope: groups default to a total budget; solo stays per person",
     assert.equal(segmented(), null);
     assert.equal(field("budgetScope").value, "perPerson");
     await fill("budgetAmount", "3000000");
-    assert.equal(doc.querySelector(".budget-per-person-hint")?.textContent, "Solo traveler · per-person budget");
+    assert.equal(doc.querySelector(".budget-per-person-hint"), null);
     await click("Next");
     await click("Back");
     await click("4+ group");
