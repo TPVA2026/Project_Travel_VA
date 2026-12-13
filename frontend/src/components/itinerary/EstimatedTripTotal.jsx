@@ -52,6 +52,41 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
   }
   if (dayCount > 0) meta.push(`${dayCount} ${dayCount === 1 ? 'day' : 'days'}`)
 
+  const activityItems = Array.isArray(estimate?.projection?.items)
+    ? estimate.projection.items.filter(
+        (item) => item?.category === 'activities' || item?.category === 'activity'
+      )
+    : []
+  const activitiesAmount =
+    activityItems.length > 0 &&
+    activityItems.every((item) => item?.amountVnd != null && Number.isFinite(Number(item.amountVnd)))
+      ? activityItems.reduce((acc, item) => acc + Number(item.amountVnd), 0)
+      : null
+
+  const categoryValues = [
+    estimate?.stay,
+    estimate?.transport,
+    estimate?.dining,
+    activitiesAmount,
+  ].filter((val) => val != null && Number.isFinite(Number(val)))
+  const unroundedCategorySum = categoryValues.reduce((acc, val) => acc + Number(val), 0)
+  const roundedCategorySum = categoryValues.reduce(
+    (acc, val) => acc + roundVnd100k(Number(val)),
+    0
+  )
+  const displayedTotal =
+    total == null
+      ? null
+      : categoryValues.length > 0 && Math.abs(unroundedCategorySum - Number(total)) <= 1
+        ? roundedCategorySum
+        : roundVnd100k(total)
+  const displayedKnown =
+    known != null &&
+    categoryValues.length > 0 &&
+    Math.abs(unroundedCategorySum - Number(known)) <= 1
+      ? roundedCategorySum
+      : known
+
   return (
     <section className="trip-estimate selected-wide" aria-labelledby="trip-estimate-title">
       <div className="trip-estimate-total">
@@ -63,9 +98,9 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
           </span>
         </p>
         <h2 id="trip-estimate-title">Estimated trip total</h2>
-        {total != null ? (
+        {displayedTotal != null ? (
           <p className="trip-estimate-amount">
-            {roundVnd100k(total).toLocaleString('en-US')}
+            {displayedTotal.toLocaleString('en-US')}
             <small>VND</small>
           </p>
         ) : (
@@ -79,9 +114,9 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
             {estimate.uncounted?.length > 0 ? ` · not included: ${estimate.uncounted.join(', ')}` : ''}
           </p>
         )}
-        {total == null && known != null && (
+        {total == null && displayedKnown != null && (
           <p className="trip-estimate-meta">
-            Known so far: {fmtMoney(known)} — excluded items are not counted as zero.
+            Known so far: {fmtMoney(displayedKnown)} — excluded items are not counted as zero.
           </p>
         )}
         {meta.length > 0 && <p className="trip-estimate-meta">For {meta.join(' · ')}</p>}
@@ -101,9 +136,16 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
             value={estimate?.dining}
             source={estimate?.diningSource}
           />
+          {activitiesAmount != null && (
+            <Row
+              label="Activities & tickets"
+              value={activitiesAmount}
+              source="estimate"
+            />
+          )}
           <Row
             label={estimate?.knownLabel || 'Known costs · partial'}
-            value={estimate?.knownTotal}
+            value={displayedKnown}
             source="known"
             emptyLabel="Not available"
             emphasis
@@ -113,6 +155,10 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
             value={estimate?.budget != null ? estimate.budget : 'Not set'}
           />
         </div>
+
+        <p className="estimate-rounding-note">
+          Amounts are rounded to the nearest 100,000 VND (≥ 50,000 rounds up; &lt; 50,000 rounds down).
+        </p>
 
         <p className="estimate-legend">
           <span className="cost-status cost-status--known">Known</span>

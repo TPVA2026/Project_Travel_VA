@@ -66,7 +66,7 @@
   background: var(--rv-paper);
   border: 1px solid var(--rv-line);
   color: var(--rv-terra-dark);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
@@ -136,15 +136,45 @@
 }
 
 .candidate-img-wrap--crop-0 img {
-  object-position: 18% center;
+  object-position: 16% 35%;
+  transform: scale(1.24);
+  transform-origin: 12% 38%;
 }
 
 .candidate-img-wrap--crop-1 img {
-  object-position: center 35%;
+  object-position: 50% 28%;
+  transform: scale(1.24);
+  transform-origin: 50% 22%;
 }
 
 .candidate-img-wrap--crop-2 img {
-  object-position: 82% center;
+  object-position: 84% 62%;
+  transform: scale(1.24);
+  transform-origin: 88% 68%;
+}
+
+.card-lead-spot-pill {
+  position: absolute;
+  left: 12px;
+  bottom: 10px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: calc(100% - 24px);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(14, 33, 52, 0.78);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  backdrop-filter: blur(4px);
+}
+
+.card-lead-spot-pill span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .candidate-img-wrap--crop-0::after,
@@ -176,7 +206,7 @@
 .plan-card .badge-UNVERIFIED,
 .plan-card .badge-suggested {
   padding: 4px 10px;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.01em;
   text-transform: none;
@@ -186,7 +216,7 @@
 .card-option-kicker {
   display: inline-block;
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -212,6 +242,11 @@
 
 .card-best-for {
   margin: 6px 0 0;
+  min-height: calc(2 * 1.45em);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
   color: var(--rv-muted);
   font-size: 0.82rem;
   font-weight: 500;
@@ -237,7 +272,7 @@
 
 .card-fact-label {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   line-height: 1.25;
 }
@@ -270,7 +305,7 @@
 
 .card-section-label {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   line-height: 1.25;
 }
@@ -308,6 +343,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
+  min-height: 36px;
   padding: 6px 0;
   color: var(--rv-ink);
   font-size: 0.82rem;
@@ -476,7 +512,7 @@
   gap: 6px;
   margin: 0 0 4px;
   color: var(--rv-red);
-  font-size: 0.71rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;

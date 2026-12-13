@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import {
   deriveTripTitle,
-  getLocalTrips,
+  getSavedLocalTrips,
   getSelectedPlan,
   hasActiveDraftOrTrip,
   resetCurrentTrip,
@@ -12,8 +12,24 @@ import Icon from './Icon.jsx'
 import { useAuth } from '../../auth/AuthContext.jsx'
 
 const NAV_LINKS = [
+  { to: '/', label: 'Plan', icon: 'compass', end: true },
+  { to: '/results', label: 'Compare', icon: 'route', requires: 'canCompare', hint: 'Enter trip details first' },
+  { to: '/selected', label: 'Itinerary', icon: 'mapPin', requires: 'canItinerary', hint: 'Choose a plan first' },
   { to: '/my-trips', label: 'My Trips', icon: 'bookmark', showBadge: true },
 ]
+
+function readNavUnlocks() {
+  try {
+    const hasReq = Boolean(
+      window.sessionStorage?.getItem('tpva-travel-request') ||
+      window.sessionStorage?.getItem('tpva-ai-plan')
+    )
+    const hasSel = hasReq && Boolean(getSelectedPlan())
+    return { canCompare: hasReq, canItinerary: hasSel }
+  } catch {
+    return { canCompare: false, canItinerary: false }
+  }
+}
 
 function readActiveTripSummary() {
   try {
@@ -39,7 +55,10 @@ export default function Navbar() {
   const [open, setOpen] = useState(false)
   const [confirmNewOpen, setConfirmNewOpen] = useState(false)
   const [activeTripSummary, setActiveTripSummary] = useState('')
-  const [localTripCount, setLocalTripCount] = useState(() => getLocalTrips().length)
+  const [hasChosenToSave, setHasChosenToSave] = useState(false)
+  const countSavedLocal = () => getSavedLocalTrips().length
+  const [localTripCount, setLocalTripCount] = useState(countSavedLocal)
+  const [navUnlocks, setNavUnlocks] = useState(readNavUnlocks)
   const headerRef = useRef(null)
   const toggleRef = useRef(null)
   const firstLinkRef = useRef(null)
@@ -47,7 +66,8 @@ export default function Navbar() {
   const isWelcome = location.pathname === '/welcome'
 
   const refreshLocalCount = useCallback(() => {
-    setLocalTripCount(getLocalTrips().length)
+    setLocalTripCount(countSavedLocal())
+    setNavUnlocks(readNavUnlocks())
   }, [])
 
   useEffect(() => {
@@ -59,10 +79,12 @@ export default function Navbar() {
     const onTripsChange = () => refreshLocalCount()
     window.addEventListener('tpva-local-trips-changed', onTripsChange)
     window.addEventListener('tpva-trip-saved', onTripsChange)
+    window.addEventListener('tpva-plan-selected', onTripsChange)
     window.addEventListener('storage', onTripsChange)
     return () => {
       window.removeEventListener('tpva-local-trips-changed', onTripsChange)
       window.removeEventListener('tpva-trip-saved', onTripsChange)
+      window.removeEventListener('tpva-plan-selected', onTripsChange)
       window.removeEventListener('storage', onTripsChange)
     }
   }, [refreshLocalCount])
@@ -135,6 +157,7 @@ export default function Navbar() {
     setOpen(false)
     if (hasActiveDraftOrTrip()) {
       setActiveTripSummary(readActiveTripSummary())
+      setHasChosenToSave(Boolean(getSelectedPlan()))
       setConfirmNewOpen(true)
       return
     }
@@ -142,7 +165,11 @@ export default function Navbar() {
   }
 
   const handleSaveAndStartNew = () => {
-    saveCurrentTripSnapshot()
+    try {
+      if (getSelectedPlan()) {
+        saveCurrentTripSnapshot()
+      }
+    } catch {}
     completeResetAndNavigate()
   }
 
@@ -171,17 +198,33 @@ export default function Navbar() {
           </NavLink>
 
           <nav className="header-nav" aria-label="Primary">
-            {NAV_LINKS.map((link) => (
-              <NavLink key={link.to} to={link.to} className={navClass}>
-                <Icon name={link.icon} size={16} />
-                <span>{link.label}</span>
-                {link.showBadge && localTripCount > 0 && (
-                  <span className="nav-trip-count" aria-label={`${localTripCount} saved`}>
-                    {localTripCount}
+            {NAV_LINKS.map((link) => {
+              const disabled = Boolean(link.requires && !navUnlocks[link.requires])
+              if (disabled) {
+                return (
+                  <span
+                    key={link.to}
+                    className="header-nav-link is-disabled"
+                    aria-disabled="true"
+                    title={link.hint}
+                  >
+                    <Icon name={link.icon} size={16} />
+                    <span>{link.label}</span>
                   </span>
-                )}
-              </NavLink>
-            ))}
+                )
+              }
+              return (
+                <NavLink key={link.to} to={link.to} end={Boolean(link.end)} className={navClass}>
+                  <Icon name={link.icon} size={16} />
+                  <span>{link.label}</span>
+                  {link.showBadge && localTripCount > 0 && (
+                    <span className="nav-trip-count" aria-label={`${localTripCount} saved`}>
+                      {localTripCount}
+                    </span>
+                  )}
+                </NavLink>
+              )
+            })}
           </nav>
 
           <div className="header-actions">
@@ -190,7 +233,11 @@ export default function Navbar() {
                 Sign out
               </button>
             ) : (
-              <NavLink to="/signin" className="header-account-button header-account-button--signin">
+              <NavLink
+                to="/signin"
+                state={location.pathname !== '/signin' ? { from: `${location.pathname}${location.search}` } : location.state}
+                className="header-account-button header-account-button--signin"
+              >
                 Sign in
               </NavLink>
             )}
@@ -227,26 +274,45 @@ export default function Navbar() {
 
         <div id="mobile-menu" className={`mobile-menu${open ? ' is-open' : ''}`}>
           <nav className="mobile-nav" aria-label="Mobile">
-            {NAV_LINKS.map((link, index) => (
-              <NavLink
-                key={link.to}
-                to={link.to}
-                ref={index === 0 ? firstLinkRef : undefined}
-                className={({ isActive }) => `mobile-nav-link${isActive ? ' is-active' : ''}`}
-                onClick={() => setOpen(false)}
-              >
-                <Icon name={link.icon} size={18} />
-                <span className="mobile-nav-copy">
-                  <strong>{link.label}</strong>
-                </span>
-                {link.showBadge && localTripCount > 0 && (
-                  <span className="nav-trip-count nav-trip-count--mobile" aria-label={`${localTripCount} saved`}>
-                    {localTripCount}
+            {NAV_LINKS.map((link, index) => {
+              const disabled = Boolean(link.requires && !navUnlocks[link.requires])
+              if (disabled) {
+                return (
+                  <span
+                    key={link.to}
+                    className="mobile-nav-link is-disabled"
+                    aria-disabled="true"
+                    title={link.hint}
+                  >
+                    <Icon name={link.icon} size={18} />
+                    <span className="mobile-nav-copy">
+                      <strong>{link.label}</strong>
+                    </span>
                   </span>
-                )}
-                <Icon name="arrowRight" size={16} />
-              </NavLink>
-            ))}
+                )
+              }
+              return (
+                <NavLink
+                  key={link.to}
+                  to={link.to}
+                  end={Boolean(link.end)}
+                  ref={index === 0 ? firstLinkRef : undefined}
+                  className={({ isActive }) => `mobile-nav-link${isActive ? ' is-active' : ''}`}
+                  onClick={() => setOpen(false)}
+                >
+                  <Icon name={link.icon} size={18} />
+                  <span className="mobile-nav-copy">
+                    <strong>{link.label}</strong>
+                  </span>
+                  {link.showBadge && localTripCount > 0 && (
+                    <span className="nav-trip-count nav-trip-count--mobile" aria-label={`${localTripCount} saved`}>
+                      {localTripCount}
+                    </span>
+                  )}
+                  <Icon name="arrowRight" size={16} />
+                </NavLink>
+              )
+            })}
           </nav>
 
           <div className="mobile-account">
@@ -264,6 +330,7 @@ export default function Navbar() {
             ) : (
               <NavLink
                 to="/signin"
+                state={location.pathname !== '/signin' ? { from: `${location.pathname}${location.search}` } : location.state}
                 className="mobile-auth-btn mobile-auth-btn--primary"
                 onClick={() => setOpen(false)}
               >
@@ -309,27 +376,40 @@ export default function Navbar() {
             </div>
 
             <p id="new-trip-dialog-desc" className="new-trip-dialog-copy">
-              You currently have <strong>{activeTripSummary}</strong> open. Save it to My Trips in
-              this browser before starting fresh, or discard it.
+              {hasChosenToSave ? (
+                <>
+                  You currently have <strong>{activeTripSummary}</strong> open. Save it to My Trips in
+                  this browser before starting fresh, or discard it.
+                </>
+              ) : (
+                <>
+                  You currently have an unsaved draft (<strong>{activeTripSummary}</strong>). Choose an
+                  itinerary first if you want to save it to My Trips, or discard this draft to start
+                  fresh.
+                </>
+              )}
             </p>
 
             <div className="new-trip-dialog-actions">
+              {hasChosenToSave && (
+                <button
+                  ref={saveModalBtnRef}
+                  type="button"
+                  className="new-trip-btn new-trip-btn--save"
+                  onClick={handleSaveAndStartNew}
+                >
+                  <Icon name="bookmark" size={16} />
+                  Save trip to My Trips &amp; start new
+                </button>
+              )}
               <button
-                ref={saveModalBtnRef}
-                type="button"
-                className="new-trip-btn new-trip-btn--save"
-                onClick={handleSaveAndStartNew}
-              >
-                <Icon name="bookmark" size={16} />
-                Save trip to My Trips &amp; start new
-              </button>
-              <button
+                ref={hasChosenToSave ? undefined : saveModalBtnRef}
                 type="button"
                 className="new-trip-btn new-trip-btn--discard"
                 onClick={handleDiscardAndStartNew}
               >
                 <Icon name="trash" size={16} />
-                Discard &amp; start new
+                {hasChosenToSave ? 'Discard & start new' : 'Discard draft & start new'}
               </button>
               <button
                 type="button"

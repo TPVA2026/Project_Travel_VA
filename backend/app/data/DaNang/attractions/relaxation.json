@@ -27,9 +27,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "relaxation",
-    "description": "Công viên trên núi có Cầu Vàng, khu làng Pháp và vườn hoa.",
+    "description": "Mountain hilltop complex featuring the Golden Bridge, French Village streets, and landscaped flower gardens.",
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Công viên trên núi có Cầu Vàng, khu làng Pháp và vườn hoa.",
+    "descriptionEn": "Mountain hilltop complex featuring the Golden Bridge, French Village streets, and landscaped flower gardens."
   },
   {
     "id": "OTM_VN_48_W630377259",
@@ -59,9 +61,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "relaxation",
-    "description": "Bãi biển ở Sơn Trà, phù hợp để dạo ven nước và ngắm vịnh.",
+    "description": "Sheltered cove beach on the Son Tra Peninsula suited for shoreline walks and bay views.",
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Bãi biển ở Sơn Trà, phù hợp để dạo ven nước và ngắm vịnh.",
+    "descriptionEn": "Sheltered cove beach on the Son Tra Peninsula suited for shoreline walks and bay views."
   },
   {
     "id": "OTM_VN_48_W279353637",
@@ -99,7 +103,7 @@
     "destinationId": "VN_48",
     "name": "Mỹ Khê Beach",
     "category": "relaxation",
-    "description": "Dải cát ven thành phố là nơi đi dạo, ngắm bình minh và quan sát sinh hoạt ven biển.",
+    "description": "Wide urban sandy beach ideal for coastal strolls, sunrise views, and observing local seaside life.",
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "source": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
@@ -112,6 +116,8 @@
     "durationMin": 60,
     "openingHours": null,
     "nameEn": "Mỹ Khê Beach",
-    "cityEn": "Da Nang"
+    "cityEn": "Da Nang",
+    "descriptionVi": "Dải cát ven thành phố là nơi đi dạo, ngắm bình minh và quan sát sinh hoạt ven biển.",
+    "descriptionEn": "Wide urban sandy beach ideal for coastal strolls, sunrise views, and observing local seaside life."
   }
 ]

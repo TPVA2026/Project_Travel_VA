@@ -77,11 +77,13 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Khu di tích giới thiệu đời sống và lịch sử kháng chiến qua các khu trưng bày và đoạn địa đạo.",
+    "description": "Preserved historic tunnel network and woodland exhibits illustrating wartime life and underground engineering.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "durationStatus": "ESTIMATED",
     "openingHoursSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
-    "priceNote": "Bài Traveloka nêu mức vé khác nhau theo nhóm khách, cần xác nhận biểu phí áp dụng tại Bến Dược."
+    "priceNote": "Bài Traveloka nêu mức vé khác nhau theo nhóm khách, cần xác nhận biểu phí áp dụng tại Bến Dược.",
+    "descriptionVi": "Khu di tích giới thiệu đời sống và lịch sử kháng chiến qua các khu trưng bày và đoạn địa đạo.",
+    "descriptionEn": "Preserved historic tunnel network and woodland exhibits illustrating wartime life and underground engineering."
   },
   {
     "id": "OTM_HCM_W627398358",
@@ -4324,14 +4326,16 @@
     "nameVi": "Bảo tàng Mỹ thuật TP.HCM",
     "category": "culture",
     "address": "97A Phó Đức Chính, TP. Hồ Chí Minh",
-    "description": "Các phòng trưng bày giới thiệu tác phẩm mỹ thuật. Tòa nhà cũng có cầu thang, cửa kính và chi tiết trang trí đáng xem.",
+    "description": "Fine arts museum housed in a colonial mansion featuring galleries, ornate staircases, stained glass, and decorative floor tiles.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "openingHoursSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "durationStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
     "priceSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
-    "priceNote": "Mức tham khảo cho vé thông thường."
+    "priceNote": "Mức tham khảo cho vé thông thường.",
+    "descriptionVi": "Các phòng trưng bày giới thiệu tác phẩm mỹ thuật. Tòa nhà cũng có cầu thang, cửa kính và chi tiết trang trí đáng xem.",
+    "descriptionEn": "Fine arts museum housed in a colonial mansion featuring galleries, ornate staircases, stained glass, and decorative floor tiles."
   },
   {
     "id": "OTM_HCM_W366664392",
@@ -4415,9 +4419,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Mặt đứng màu hồng và các vòm nhọn là điểm nhấn của nhà thờ trên đường Hai Bà Trưng.",
+    "description": "Vibrant pink Catholic church on Hai Ba Trung Street renowned for its Gothic arches and tall bell tower.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Mặt đứng màu hồng và các vòm nhọn là điểm nhấn của nhà thờ trên đường Hai Bà Trưng.",
+    "descriptionEn": "Vibrant pink Catholic church on Hai Ba Trung Street renowned for its Gothic arches and tall bell tower."
   },
   {
     "id": "OTM_HCM_W801950766",
@@ -4448,9 +4454,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Nhà thờ gạch đỏ cạnh Bưu điện Trung tâm là một điểm ngắm kiến trúc từ quảng trường.",
+    "description": "Red-brick cathedral on Paris Commune Square beside the Central Post Office, admired for its twin spires and square setting.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Nhà thờ gạch đỏ cạnh Bưu điện Trung tâm là một điểm ngắm kiến trúc từ quảng trường.",
+    "descriptionEn": "Red-brick cathedral on Paris Commune Square beside the Central Post Office, admired for its twin spires and square setting."
   },
   {
     "id": "OTM_HCM_W39619627",
@@ -5096,7 +5104,7 @@
     "nameVi": "Bảo tàng Lịch sử TP.HCM",
     "category": "culture",
     "address": "2 Nguyễn Bỉnh Khiêm, TP. Hồ Chí Minh",
-    "description": "Các phòng trưng bày hiện vật kể về nhiều giai đoạn lịch sử Việt Nam. Tòa nhà có hành lang rộng và bố cục đối xứng.",
+    "description": "History museum displaying artifacts spanning ancient and modern Vietnamese eras inside a symmetrical veranda-lined building.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "openingHoursSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "durationStatus": "ESTIMATED",
@@ -5104,7 +5112,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "priceNote": "Mức tham khảo cho vé thông thường.",
-    "openingHoursNote": "08:00–11:30 và 13:00–17:00 theo Traveloka. Cần đối chiếu ngày hoạt động."
+    "openingHoursNote": "08:00–11:30 và 13:00–17:00 theo Traveloka. Cần đối chiếu ngày hoạt động.",
+    "descriptionVi": "Các phòng trưng bày hiện vật kể về nhiều giai đoạn lịch sử Việt Nam. Tòa nhà có hành lang rộng và bố cục đối xứng.",
+    "descriptionEn": "History museum displaying artifacts spanning ancient and modern Vietnamese eras inside a symmetrical veranda-lined building."
   },
   {
     "id": "OTM_HCM_Q65069176",
@@ -42208,7 +42218,7 @@
     "destinationId": "HCM",
     "name": "Gia Long Palace – Ho Chi Minh City Museum",
     "category": "culture",
-    "description": "Tòa nhà trên đường Lý Tự Trọng trưng bày hiện vật về lịch sử và đời sống Sài Gòn.",
+    "description": "Neoclassical landmark on Ly Tu Trong Street presenting exhibitions on Saigon's urban history and daily life.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "durationStatus": "ESTIMATED",
     "openingHoursSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
@@ -42226,6 +42236,8 @@
     "durationMin": 75,
     "openingHours": "08:00 - 17:00",
     "nameEn": "Gia Long Palace – Ho Chi Minh City Museum",
-    "cityEn": "Ho Chi Minh City"
+    "cityEn": "Ho Chi Minh City",
+    "descriptionVi": "Tòa nhà trên đường Lý Tự Trọng trưng bày hiện vật về lịch sử và đời sống Sài Gòn.",
+    "descriptionEn": "Neoclassical landmark on Ly Tu Trong Street presenting exhibitions on Saigon's urban history and daily life."
   }
 ]

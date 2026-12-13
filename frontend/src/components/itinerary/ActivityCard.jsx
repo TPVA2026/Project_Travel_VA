@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import { safeSourceUrl } from '../../services/api.js'
 import { getPlaceImageUrl } from '../../services/placeImages.js'
 import { resolvePlaceCoords } from '../../data/curatedPlaceCoords.js'
+import { roundVnd100k } from '../../services/mockData.js'
 import Icon from '../common/Icon.jsx'
 
 const TYPE_LABEL = {
@@ -112,7 +113,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (numeric != null && Number.isFinite(numeric) && numeric > 0) {
     return {
-      value: Math.round(numeric).toLocaleString('en-US'),
+      value: roundVnd100k(numeric).toLocaleString('en-US'),
       unit: 'VND',
       statusLabel: COST_STATUS_LABEL[costStatus] || COST_STATUS_LABEL.KNOWN,
       statusKey: costStatusClass(costStatus),
@@ -129,10 +130,12 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
   const ticketAdult = positiveNum(place?.ticketPricesVnd?.adult)
 
   if (min != null && max != null) {
+    const rMin = roundVnd100k(min)
+    const rMax = roundVnd100k(max)
     const label =
-      min === max
-        ? min.toLocaleString('en-US')
-        : `${min.toLocaleString('en-US')}–${max.toLocaleString('en-US')}`
+      rMin === rMax
+        ? rMin.toLocaleString('en-US')
+        : `${rMin.toLocaleString('en-US')}–${rMax.toLocaleString('en-US')}`
     return {
       value: label,
       unit: 'VND',
@@ -142,10 +145,10 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
   }
 
   if (upper != null && unitPrice != null && upper !== unitPrice) {
-    const lo = Math.min(unitPrice, upper)
-    const hi = Math.max(unitPrice, upper)
+    const lo = roundVnd100k(Math.min(unitPrice, upper))
+    const hi = roundVnd100k(Math.max(unitPrice, upper))
     return {
-      value: `${lo.toLocaleString('en-US')}–${hi.toLocaleString('en-US')}`,
+      value: lo === hi ? lo.toLocaleString('en-US') : `${lo.toLocaleString('en-US')}–${hi.toLocaleString('en-US')}`,
       unit: 'VND',
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
@@ -154,7 +157,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (upper != null) {
     return {
-      value: `Up to ${upper.toLocaleString('en-US')}`,
+      value: `Up to ${roundVnd100k(upper).toLocaleString('en-US')}`,
       unit: 'VND',
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
@@ -163,7 +166,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (estAmount != null) {
     return {
-      value: `~${Math.round(estAmount).toLocaleString('en-US')}`,
+      value: `~${roundVnd100k(estAmount).toLocaleString('en-US')}`,
       unit: 'VND',
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
@@ -172,7 +175,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (unitPrice != null) {
     return {
-      value: unitPrice.toLocaleString('en-US'),
+      value: roundVnd100k(unitPrice).toLocaleString('en-US'),
       unit: 'VND',
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
@@ -181,7 +184,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (avgPrice != null) {
     return {
-      value: avgPrice.toLocaleString('en-US'),
+      value: roundVnd100k(avgPrice).toLocaleString('en-US'),
       unit: 'VND',
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
@@ -190,7 +193,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (ticketAdult != null) {
     return {
-      value: ticketAdult.toLocaleString('en-US'),
+      value: roundVnd100k(ticketAdult).toLocaleString('en-US'),
       unit: 'VND',
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
@@ -275,7 +278,8 @@ export default function ActivityCard({
   const startTime = activity.start || activity.startTime || '--:--'
   const endTime = activity.end || activity.endTime || '--:--'
   const durationLabel = formatDuration(startTime, endTime)
-  const name = place?.name || activity.name || 'Unnamed place'
+  const rawName = place?.name || activity.name || 'Unnamed place'
+  const name = String(rawName).split(';')[0].trim() || rawName
   const sourceUrl = safeSourceUrl(source?.url)
   const sourceLabel = source?.label || 'source'
   const openingHours = place?.openingHours || null
@@ -284,10 +288,16 @@ export default function ActivityCard({
   const mapsUrl = buildGoogleMapsUrl(name, place, activity, destinationLabel, destinationId)
   const price = resolveActivityPrice(activity, place, diningEstimate)
 
-  const rawIntro = place?.intro || place?.descriptionEn || place?.description || activity.reason || ''
+  const cleanTag = (text) =>
+    rawName.includes(';') ? String(text).replaceAll(rawName, name) : text
+  const rawIntro = cleanTag(
+    place?.intro || place?.descriptionEn || place?.description || activity.reason || ''
+  )
   const isRoboticOsmIntro = /\bis mapped as a\b/i.test(rawIntro)
   const shortIntro = isRoboticOsmIntro ? '' : rawIntro
-  const fullDesc = place?.descriptionEn || place?.description || (isRoboticOsmIntro ? rawIntro : '')
+  const fullDesc = cleanTag(
+    place?.descriptionEn || place?.description || (isRoboticOsmIntro ? rawIntro : '')
+  )
   const hasExtraDetails = Boolean(
     place?.address ||
       (fullDesc && fullDesc !== shortIntro) ||

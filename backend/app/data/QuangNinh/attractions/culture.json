@@ -668,13 +668,15 @@
       "https://www.openstreetmap.org/node/5395107122"
     ],
     "category": "culture",
-    "description": "Tòa nhà mặt kính đen có các khu trưng bày về thiên nhiên, lịch sử và nghề khai thác than.",
+    "description": "Striking black-glass provincial museum showcasing Ha Long Bay nature, local heritage, and coal-mining history.",
     "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
     "durationStatus": "ESTIMATED",
     "estimatedPriceVnd": 40000,
     "estimatedPriceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit."
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit.",
+    "descriptionVi": "Tòa nhà mặt kính đen có các khu trưng bày về thiên nhiên, lịch sử và nghề khai thác than.",
+    "descriptionEn": "Striking black-glass provincial museum showcasing Ha Long Bay nature, local heritage, and coal-mining history."
   },
   {
     "id": "OTM_VN_22_N6332183385",

@@ -17,6 +17,7 @@ export {
 
 import { getSelectedPlan, getSelectedPlanId, setSelectedPlan, clearSelectedPlan } from "./planSelection.js";
 import { getAuthToken } from "./authSession.js";
+import { toCanonicalCandidatePlan } from "./itineraryEdit.js";
 
 const SAMPLE_PLAN_IDS = new Set(
   MOCK_PLANS.flatMap((plan) => [plan.id, plan.planId])
@@ -767,6 +768,65 @@ export async function evaluateItinerary(request, plan) {
 
 export async function rankItineraries(request, plans) {
   return requestJson("/itineraries/rank", { request, plans })
+}
+
+export async function evaluateCandidatePlan(request, plan) {
+  if (!request || !plan) {
+    throw new Error("The original request and itinerary plan are required for validation.")
+  }
+  const canonical = toCanonicalCandidatePlan(plan)
+  return evaluateItinerary(request, canonical)
+}
+
+export async function rankCandidatePlans(request, plans) {
+  if (!request || !Array.isArray(plans) || plans.length === 0) {
+    return null
+  }
+  const canonicalPlans = plans.map(toCanonicalCandidatePlan).filter(Boolean)
+  if (canonicalPlans.length === 0) return null
+  return rankItineraries(request, canonicalPlans)
+}
+
+export function persistEditedCandidateInSession(planId, updatedPlan, evaluation, ranking = null) {
+  try {
+    if (typeof window === "undefined" || !window.sessionStorage || planId == null) return false
+    const raw = window.sessionStorage.getItem(PIPELINE_CACHE_KEY)
+    if (!raw) return false
+    const saved = JSON.parse(raw)
+    if (!saved || typeof saved !== "object") return false
+
+    const targetId = String(planId)
+    const nextStatus = evaluation?.status || updatedPlan?.status || null
+
+    if (saved.pipeline && Array.isArray(saved.pipeline.candidates)) {
+      saved.pipeline = {
+        ...saved.pipeline,
+        candidates: saved.pipeline.candidates.map((cand) => {
+          const cid = String(cand?.planId || cand?.plan?.planId || cand?.plan?.id || "")
+          if (cid !== targetId) return cand
+          return {
+            ...cand,
+            plan: updatedPlan,
+            evaluation: evaluation ?? cand.evaluation ?? null,
+            ...(nextStatus ? { status: normalizeCandidateStatus(nextStatus) } : {}),
+          }
+        }),
+        ...(ranking ? { ranking } : {}),
+      }
+    }
+
+    if (saved.plan && String(saved.plan.planId || saved.plan.id || "") === targetId) {
+      saved.plan = updatedPlan
+      if (evaluation) saved.evaluation = evaluation
+      if (nextStatus) saved.status = normalizeCandidateStatus(nextStatus)
+      if (ranking) saved.ranking = ranking
+    }
+
+    window.sessionStorage.setItem(PIPELINE_CACHE_KEY, JSON.stringify(saved))
+    return true
+  } catch {
+    return false
+  }
 }
 
 export const PIPELINE_MAX_CANDIDATES = 3

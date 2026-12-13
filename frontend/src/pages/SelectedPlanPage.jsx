@@ -5,8 +5,13 @@ import {
   fetchSavedTrip,
   getSelectedPlanId,
   selectPlan,
+  updateSavedTrip,
   setSelectedPlan,
   clearSelectedPlan,
+  evaluateCandidatePlan,
+  persistEditedCandidateInSession,
+  groupEvaluationReasons,
+  normalizeCandidateStatus,
   fmtMoney,
   collectPlaceIds,
   collectActivitySources,
@@ -16,12 +21,13 @@ import {
   createNameResolver,
 } from '../services/api.js'
 import * as planSelection from '../services/planSelection.js'
+import { updatePipelineSessionCandidate } from '../services/pipelineSession.js'
 import {
   formatMissingCostList,
   getPlanEstimate,
   getTripChecklistItems,
 } from '../services/tripEstimate.js'
-import { applyStopChange, getValidAlternatives } from '../services/itineraryEdit.js'
+import { applyStopChange, buildStopKey, getValidAlternatives } from '../services/itineraryEdit.js'
 import ItineraryTimeline from '../components/itinerary/ItineraryTimeline.jsx'
 import ItineraryMap from '../components/itinerary/ItineraryMap.jsx'
 import PlacesQuickView from '../components/itinerary/PlacesQuickView.jsx'
@@ -51,6 +57,15 @@ const STATUS_EXPLANATION = {
   FEASIBLE: 'All checked schedule, route, and budget constraints pass.',
   INFEASIBLE: 'Breaks one or more trip constraints.',
   UNVERIFIED: 'Needs review — some prices or travel times are unverified.',
+}
+
+function readSessionRequest() {
+  try {
+    const raw = window.sessionStorage?.getItem('tpva-travel-request')
+    return raw ? JSON.parse(raw) : null
+  } catch {
+    return null
+  }
 }
 
 function orderScheduleDays(days) {
@@ -97,13 +112,34 @@ export default function SelectedPlanPage() {
   const [editStatus, setEditStatus] = useState('idle')
   const [editError, setEditError] = useState('')
   const [editToast, setEditToast] = useState(null)
+  const [revalidationNotice, setRevalidationNotice] = useState(null)
   const editTimerRef = useRef(null)
+  const hoverLockRef = useRef({ locked: false, x: null, y: null })
 
   useEffect(() => {
     mountedRef.current = true
     return () => {
       mountedRef.current = false
     }
+  }, [])
+
+  useEffect(() => {
+    const onPointerMove = (event) => {
+      const lock = hoverLockRef.current
+      if (!lock.locked) return
+      if (lock.x == null || lock.y == null) {
+        lock.x = event.clientX
+        lock.y = event.clientY
+        return
+      }
+      const dx = event.clientX - lock.x
+      const dy = event.clientY - lock.y
+      if (dx * dx + dy * dy >= 36) {
+        hoverLockRef.current = { locked: false, x: null, y: null }
+      }
+    }
+    window.addEventListener('pointermove', onPointerMove, { passive: true })
+    return () => window.removeEventListener('pointermove', onPointerMove)
   }, [])
 
   const estimate = useMemo(() => getPlanEstimate(plan), [plan])
@@ -118,14 +154,26 @@ export default function SelectedPlanPage() {
   }, [savedTripId, queryId, activePlanId])
 
   useEffect(() => {
-    let cancelled = false
     setPlacesById(new Map())
+    setRevalidationNotice(null)
+  }, [activePlanId])
+
+  useEffect(() => {
+    let cancelled = false
     setPlaceCatalogError(null)
     const ids = collectPlaceIds(plan)
     if (!ids.length) return undefined
     fetchPlaceCatalog({ ids, destination: plan.destinationId })
       .then((places) => {
-        if (!cancelled) setPlacesById(indexPlaces(places))
+        if (cancelled) return
+        const indexed = indexPlaces(places)
+        setPlacesById((previous) => {
+          const next = new Map(previous)
+          for (const [id, place] of indexed.entries()) {
+            next.set(id, place)
+          }
+          return next
+        })
       })
       .catch(() => {
         if (!cancelled) setPlaceCatalogError('Could not load place names. Reload the page to try again.')
@@ -333,13 +381,64 @@ export default function SelectedPlanPage() {
     })
   }
 
-  const handleEditStop = async (dayNumber, activity) => {
+  const persistUpdatedPlan = useCallback(
+    async (updatedPlan) => {
+      const targetId = updatedPlan?.planId || updatedPlan?.id || activePlanId
+      persistEditedCandidateInSession(targetId, updatedPlan, updatedPlan?.evaluation, updatedPlan?.ranking)
+      updatePipelineSessionCandidate(targetId, updatedPlan, updatedPlan?.evaluation, updatedPlan?.ranking)
+
+      if (!isChosen) return updatedPlan
+
+      if (user) {
+        try {
+          if (updatedPlan.savedTripId) {
+            const trip = await updateSavedTrip(updatedPlan.savedTripId, updatedPlan)
+            const synced = { ...updatedPlan, savedTripId: trip?.id || updatedPlan.savedTripId }
+            setSelectedPlan(synced)
+            planSelection.saveCurrentTripSnapshot?.({
+              selectedPlan: synced,
+              savedTripId: synced.savedTripId,
+            })
+            return synced
+          }
+          const sel = await selectPlan(updatedPlan)
+          const synced = { ...updatedPlan, savedTripId: sel.trip.id }
+          setSelectedPlan(synced)
+          planSelection.saveCurrentTripSnapshot?.({
+            selectedPlan: synced,
+            savedTripId: sel.trip.id,
+          })
+          return synced
+        } catch (err) {
+          setSelectedPlan(updatedPlan)
+          planSelection.saveCurrentTripSnapshot?.({
+            selectedPlan: updatedPlan,
+            savedTripId: updatedPlan.savedTripId,
+          })
+          if (mountedRef.current) {
+            setActionMessage(err?.message || 'The edit was applied locally but could not sync to cloud.')
+          }
+          return updatedPlan
+        }
+      }
+
+      setSelectedPlan(updatedPlan)
+      planSelection.saveCurrentTripSnapshot?.({ selectedPlan: updatedPlan })
+      return updatedPlan
+    },
+    [activePlanId, isChosen, user]
+  )
+
+  const handleEditStop = async (dayNumber, activity, stopIndex = null) => {
     if (!plan || !activity) return
     const currentName = resolveName?.(activity.placeId) || activity.name || 'Unknown place'
+    const stopKey = stopIndex != null ? buildStopKey(dayNumber, stopIndex) : null
     setEditError('')
     setEditStatus('idle')
     const target = {
       dayNumber,
+      stopIndex,
+      stopKey,
       activityId: activity.activityId,
       activity,
       currentName,
@@ -349,7 +448,13 @@ export default function SelectedPlanPage() {
     setEditTarget(target)
     try {
       const catalog = await fetchDestinationPlaceCatalog(plan.destinationId)
-      const alternatives = getValidAlternatives(plan, dayNumber, activity.activityId, catalog)
+      const alternatives = getValidAlternatives(
+        plan,
+        dayNumber,
+        activity.activityId,
+        catalog,
+        { stopIndex }
+      )
       setEditTarget((current) =>
         current === target ? { ...target, alternatives, loading: false } : current
       )
@@ -369,50 +474,119 @@ export default function SelectedPlanPage() {
     setEditStatus('idle')
   }
 
-  const handleConfirmStopChange = (alternative) => {
+  const handleConfirmStopChange = async (alternative) => {
     if (!plan || !editTarget || !alternative) return
-    const { dayNumber, activityId } = editTarget
+    const { dayNumber, activityId, stopIndex, stopKey } = editTarget
+    const previousPlan = plan
+    const result = applyStopChange(plan, dayNumber, activityId, alternative, { stopIndex })
+    if (!result.ok) {
+      setEditStatus('error')
+      setEditError(result.error)
+      setEditToast({ kind: 'error', message: result.error })
+      return
+    }
+
     setEditStatus('updating')
     setEditError('')
     setEditToast({ kind: 'updating' })
-    if (editTimerRef.current) window.clearTimeout(editTimerRef.current)
-    editTimerRef.current = window.setTimeout(() => {
-      const result = applyStopChange(plan, dayNumber, activityId, alternative)
-      if (!result.ok) {
-        setEditStatus('error')
-        setEditError(result.error)
-        setEditToast({ kind: 'error', message: result.error })
-        return
+    setPlacesById((previous) => {
+      const next = new Map(previous)
+      next.set(String(alternative.id), alternative)
+      return next
+    })
+
+    const targetStopKey = stopKey || buildStopKey(dayNumber, result.stopIndex || stopIndex || 1)
+    hoverLockRef.current = { locked: true, x: null, y: null }
+    setHoveredStopKey(null)
+    setPinnedStopKey(targetStopKey)
+
+    const effectiveRequest = plan.request || readSessionRequest()
+    let evaluation = plan.evaluation || null
+    let nextStatus = plan.status || 'UNVERIFIED'
+    let failReason = plan.failReason || ''
+    let evalError = ''
+
+    if (effectiveRequest) {
+      try {
+        evaluation = await evaluateCandidatePlan(effectiveRequest, result.plan)
+        nextStatus = normalizeCandidateStatus(evaluation?.status)
+        const infeasibleReason = (Array.isArray(evaluation?.reasons) ? evaluation.reasons : []).find(
+          (reason) => reason?.status === 'INFEASIBLE'
+        )
+        failReason = infeasibleReason?.userMessage || infeasibleReason?.message || ''
+      } catch (err) {
+        evalError = err?.message || 'Could not re-check constraints with the server.'
       }
-      const updatedPlan = { ...result.plan, savedTripId: plan.savedTripId }
-      setPlan(updatedPlan)
-      setPlacesById((previous) => {
-        const next = new Map(previous)
-        next.set(String(alternative.id), alternative)
-        return next
+    }
+
+    if (!mountedRef.current) return
+
+    const updatedPlan = {
+      ...result.plan,
+      status: nextStatus,
+      evaluation,
+      failReason,
+      missing: (Array.isArray(evaluation?.reasons) ? evaluation.reasons : [])
+        .map((reason) => reason?.userMessage || reason?.message || reason?.code)
+        .filter(Boolean),
+      savedTripId: plan.savedTripId,
+    }
+
+    const persistedPlan = await persistUpdatedPlan(updatedPlan)
+    if (!mountedRef.current) return
+
+    setPlan(persistedPlan)
+    hoverLockRef.current = { locked: true, x: null, y: null }
+    setHoveredStopKey(null)
+    setPinnedStopKey(targetStopKey)
+
+    const groups = groupEvaluationReasons(
+      evaluation,
+      persistedPlan.ranking,
+      persistedPlan.planId || persistedPlan.id
+    )
+    const hasConflict =
+      nextStatus === 'INFEASIBLE' ||
+      groups.some(
+        (group) =>
+          group.key === 'openingHours' ||
+          group.key === 'travelTime' ||
+          group.key === 'budget' ||
+          group.key === 'schedule'
+      ) ||
+      Boolean(evalError)
+
+    if (hasConflict) {
+      setRevalidationNotice({
+        status: nextStatus,
+        changedTo: alternative.name,
+        groups,
+        error: evalError,
+        previousPlan,
+        stopKey: targetStopKey,
       })
-      if (isChosen) {
-        if (user) {
-          selectPlan(updatedPlan)
-            .then((sel) => {
-              planSelection.saveCurrentTripSnapshot?.({
-                selectedPlan: { ...updatedPlan, savedTripId: sel.trip.id },
-                savedTripId: sel.trip.id,
-              })
-            })
-            .catch((err) => {
-              setActionMessage(err?.message || 'The edit was applied but could not be saved.')
-            })
-        } else {
-          setSelectedPlan(updatedPlan)
-          planSelection.saveCurrentTripSnapshot?.({ selectedPlan: updatedPlan })
-        }
-      }
-      setEditTarget(null)
-      setEditStatus('idle')
-      setEditError('')
-      setEditToast({ kind: 'updated', name: alternative.name })
-    }, 450)
+    } else {
+      setRevalidationNotice(null)
+    }
+
+    setEditTarget(null)
+    setEditStatus('idle')
+    setEditError('')
+    setEditToast({ kind: 'updated', name: alternative.name })
+  }
+
+  const handleUndoStopChange = async () => {
+    if (!revalidationNotice?.previousPlan) return
+    const restored = await persistUpdatedPlan(revalidationNotice.previousPlan)
+    if (!mountedRef.current) return
+    setPlan(restored)
+    if (revalidationNotice.stopKey) {
+      hoverLockRef.current = { locked: true, x: null, y: null }
+      setHoveredStopKey(null)
+      setPinnedStopKey(revalidationNotice.stopKey)
+    }
+    setRevalidationNotice(null)
+    setEditToast({ kind: 'updated', name: 'your previous stop' })
   }
 
   const scheduleDays = useMemo(() => orderScheduleDays(plan?.days), [plan?.days])
@@ -436,6 +610,11 @@ export default function SelectedPlanPage() {
   }, [estimate?.diningItems])
 
   const activeStopKey = hoveredStopKey || pinnedStopKey
+
+  const handleHoverStop = useCallback((stopKey) => {
+    if (hoverLockRef.current.locked) return
+    setHoveredStopKey(stopKey)
+  }, [])
 
   const handleSelectDay = (dayValue) => {
     setActiveScheduleDay(dayValue)
@@ -533,10 +712,26 @@ export default function SelectedPlanPage() {
   const dayCount = plan?.days?.length || 0
   const activityCount =
     plan?.days?.reduce((count, day) => count + (day.activities?.length || 0), 0) || 0
+  const checklistDone = checklistItems.filter((item) => Boolean(checkedChecklist[item.key])).length
+  const handleOpenChecklist = () => {
+    const node = checklistRef.current
+    if (!node) return
+    node.open = true
+    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
+    node.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' })
+  }
   const segmentCount = scheduleDays.length + 1
   const segmentIndex =
     selectedScheduleDay === 'all' ? 0 : scheduleDayNumbers.indexOf(selectedScheduleDay) + 1
-  const resolveName = plan ? createNameResolver(plan, placesById) : null
+  const rawResolveName = plan ? createNameResolver(plan, placesById) : null
+  const resolveName = rawResolveName
+    ? (id) => {
+        const resolved = rawResolveName(id)
+        return typeof resolved === 'string' && resolved.includes(';')
+          ? resolved.split(';')[0].trim() || resolved
+          : resolved
+      }
+    : null
   const activitySources = plan ? collectActivitySources(plan) : new Map()
 
   const visibleScheduleDays =
@@ -802,29 +997,97 @@ export default function SelectedPlanPage() {
               <span className="selected-day-sync-note">Updates schedule &amp; map route</span>
             </div>
 
-            <div className="selected-mobile-jumps">
-              <button
-                type="button"
-                className="btn btn-outline btn-sm"
-                onClick={() =>
-                  scheduleColRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-                }
-              >
-                <Icon name="calendar" size={14} />
-                Schedule
-              </button>
-              <button
-                type="button"
-                className="btn btn-outline btn-sm"
-                onClick={() =>
-                  mapColRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-                }
-              >
-                <Icon name="mapPin" size={14} />
-                Map
-              </button>
+            <div className="selected-day-bar-right">
+              {checklistItems.length > 0 && (
+                <button
+                  type="button"
+                  className="btn btn-outline btn-sm selected-checklist-jump"
+                  data-testid="selected-checklist-jump"
+                  onClick={handleOpenChecklist}
+                >
+                  <Icon name="check" size={14} />
+                  <span>Checklist ({checklistDone}/{checklistItems.length})</span>
+                </button>
+              )}
+
+              <div className="selected-mobile-jumps">
+                <button
+                  type="button"
+                  className="btn btn-outline btn-sm"
+                  onClick={() =>
+                    scheduleColRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+                  }
+                >
+                  <Icon name="calendar" size={14} />
+                  Schedule
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-outline btn-sm"
+                  onClick={() =>
+                    mapColRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+                  }
+                >
+                  <Icon name="mapPin" size={14} />
+                  Map
+                </button>
+              </div>
             </div>
           </div>
+
+          {revalidationNotice && (
+            <div
+              className={`revalidation-alert selected-wide no-print ${
+                revalidationNotice.status === 'INFEASIBLE' ? 'is-infeasible' : 'is-warning'
+              }`}
+              role="alert"
+            >
+              <div className="revalidation-alert-body">
+                <div className="revalidation-alert-head">
+                  <Icon name="alert" size={18} />
+                  <strong>
+                    {revalidationNotice.status === 'INFEASIBLE'
+                      ? `Constraint conflict after changing to ${revalidationNotice.changedTo}`
+                      : `Review warnings after changing to ${revalidationNotice.changedTo}`}
+                  </strong>
+                  <span className={`badge badge-${revalidationNotice.status}`}>
+                    {STATUS_LABEL[revalidationNotice.status] || revalidationNotice.status}
+                  </span>
+                </div>
+                {revalidationNotice.error ? (
+                  <p className="revalidation-alert-msg">{revalidationNotice.error}</p>
+                ) : (
+                  <ul className="revalidation-alert-list">
+                    {revalidationNotice.groups.flatMap((group) =>
+                      group.reasons.slice(0, 2).map((reason, idx) => (
+                        <li key={`${group.key}-${idx}`}>
+                          <strong>{group.label}:</strong>{' '}
+                          {reason.userMessage || reason.message || reason.code}
+                          {reason.fixSuggestion ? ` (${reason.fixSuggestion})` : ''}
+                        </li>
+                      ))
+                    )}
+                  </ul>
+                )}
+              </div>
+              <div className="revalidation-alert-actions">
+                <button
+                  type="button"
+                  className="btn btn-outline btn-sm"
+                  onClick={handleUndoStopChange}
+                >
+                  Undo change
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-outline btn-sm"
+                  onClick={() => setRevalidationNotice(null)}
+                >
+                  Dismiss
+                </button>
+              </div>
+            </div>
+          )}
 
           <section
             className="selected-workspace selected-wide"
@@ -854,13 +1117,13 @@ export default function SelectedPlanPage() {
                 destinationId={plan.destinationId}
                 diningEstimateByKey={diningEstimateByKey}
                 activeStopKey={activeStopKey}
-                onHoverStop={setHoveredStopKey}
+                onHoverStop={handleHoverStop}
                 onFocusMapStop={handleFocusMapStop}
                 onEditStop={handleEditStop}
               />
             </div>
 
-            <aside className="selected-map-col no-print" ref={mapColRef} aria-label="Trip route map">
+            <aside className="selected-map-col" ref={mapColRef} aria-label="Trip route map and checklist">
               <ItineraryMap
                 days={scheduleDays}
                 placesById={placesById}
@@ -875,6 +1138,14 @@ export default function SelectedPlanPage() {
                   setPinnedStopKey(null)
                 }}
               />
+              {checklistItems.length > 0 && (
+                <TripChecklist
+                  items={checklistItems}
+                  checked={checkedChecklist}
+                  onToggle={handleToggleChecklist}
+                  sectionRef={checklistRef}
+                />
+              )}
             </aside>
           </section>
 
@@ -887,15 +1158,6 @@ export default function SelectedPlanPage() {
 
           <EstimateDetails plan={plan} estimate={estimate} resolveName={resolveName} />
           <TripServices plan={plan} />
-
-          {checklistItems.length > 0 && (
-            <TripChecklist
-              items={checklistItems}
-              checked={checkedChecklist}
-              onToggle={handleToggleChecklist}
-              sectionRef={checklistRef}
-            />
-          )}
 
           {editToast && (
             <div className="edit-toast" role="status" aria-live="polite">

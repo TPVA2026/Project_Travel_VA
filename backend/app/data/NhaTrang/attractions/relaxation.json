@@ -80,7 +80,7 @@
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Twin Beach",
-    "description": "Dải cát ở giữa tạo thành hai phía bãi tắm. Từ trên cao có thể thấy rõ đường cát và mặt nước ở cả hai bên.",
+    "description": "Curving natural sandbar dividing calm bay waters on both sides of the beach.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -98,14 +98,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical beach entry fee.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Dải cát ở giữa tạo thành hai phía bãi tắm. Từ trên cao có thể thấy rõ đường cát và mặt nước ở cả hai bên.",
+    "descriptionEn": "Curving natural sandbar dividing calm bay waters on both sides of the beach."
   },
   {
     "id": "ATTR_NT_DOC_LET",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Dốc Lết Beach",
-    "description": "Dải cát trắng dài là điểm đi dạo và ngắm biển. Khu vực lân cận có làng chài Ninh Thủy để ghé thăm trong cùng chuyến đi.",
+    "description": "Long stretch of powdery white sand set near the traditional fishing village of Ninh Thuy.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -123,14 +125,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical beach entry fee.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Dải cát trắng dài là điểm đi dạo và ngắm biển. Khu vực lân cận có làng chài Ninh Thủy để ghé thăm trong cùng chuyến đi.",
+    "descriptionEn": "Long stretch of powdery white sand set near the traditional fishing village of Ninh Thuy."
   },
   {
     "id": "ATTR_NT_BAI_DAI",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Bãi Dài Beach",
-    "description": "Bãi biển trải dài với tầm nhìn rộng ra phía khơi. Đây là điểm dừng để đi dạo ven nước, nghỉ trên bãi cát và ngắm biển.",
+    "description": "Expansive open-coast beach ideal for shoreline walks, relaxing on clean sand, and wide ocean views.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -149,14 +153,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Public beach; no entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Bãi biển trải dài với tầm nhìn rộng ra phía khơi. Đây là điểm dừng để đi dạo ven nước, nghỉ trên bãi cát và ngắm biển.",
+    "descriptionEn": "Expansive open-coast beach ideal for shoreline walks, relaxing on clean sand, and wide ocean views."
   },
   {
     "id": "ATTR_NT_BAI_TRANH",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Tranh Beach",
-    "description": "Bãi Tranh trên Hòn Miễu có một đoạn bờ cát và một đoạn bờ sỏi. Du khách có thể nghỉ ven biển và ngắm các đảo đối diện.",
+    "description": "Island cove on Hon Mieu combining one sandy beach half and one smooth pebble shore.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -174,14 +180,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical beach entry fee.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Bãi Tranh trên Hòn Miễu có một đoạn bờ cát và một đoạn bờ sỏi. Du khách có thể nghỉ ven biển và ngắm các đảo đối diện.",
+    "descriptionEn": "Island cove on Hon Mieu combining one sandy beach half and one smooth pebble shore."
   },
   {
     "id": "ATTR_NT_HON_TAM_MUD",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Hòn Tằm Mud Baths",
-    "description": "Khu tắm bùn trên đảo Hòn Tằm kết hợp ngâm bùn khoáng và nghỉ ngơi ngoài trời. Từ khu dịch vụ có thể ngắm cảnh đảo và vịnh.",
+    "description": "Open-air island mineral mud-bath and pool complex overlooking Nha Trang Bay.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -201,14 +209,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical mud-bath package.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Khu tắm bùn trên đảo Hòn Tằm kết hợp ngâm bùn khoáng và nghỉ ngơi ngoài trời. Từ khu dịch vụ có thể ngắm cảnh đảo và vịnh.",
+    "descriptionEn": "Open-air island mineral mud-bath and pool complex overlooking Nha Trang Bay."
   },
   {
     "id": "ATTR_NT_KONG_FOREST",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Kong Forest",
-    "description": "Công viên nằm giữa rừng ở khu vực Hòn Bà. Có đường dạo và suối, cùng các hoạt động theo gói như đu dây qua tán cây và đi cầu treo.",
+    "description": "Mountain woodland adventure park near Hon Ba featuring forest trails, streams, ziplines, and suspension bridges.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -228,14 +238,16 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical adult entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Công viên nằm giữa rừng ở khu vực Hòn Bà. Có đường dạo và suối, cùng các hoạt động theo gói như đu dây qua tán cây và đi cầu treo.",
+    "descriptionEn": "Mountain woodland adventure park near Hon Ba featuring forest trails, streams, ziplines, and suspension bridges."
   },
   {
     "id": "ATTR_NT_GALINA_MUD",
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Galina Hotel & Spa Mud Baths",
-    "description": "Khu spa có dịch vụ ngâm bùn khoáng tại khách sạn Galina ở trung tâm Nha Trang. Phù hợp để nghỉ ngơi giữa các điểm tham quan trong thành phố.",
+    "description": "Downtown spa center at Galina Hotel offering indoor mineral mud baths between city sightseeing stops.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -256,6 +268,8 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical mud-bath package.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Khu spa có dịch vụ ngâm bùn khoáng tại khách sạn Galina ở trung tâm Nha Trang. Phù hợp để nghỉ ngơi giữa các điểm tham quan trong thành phố.",
+    "descriptionEn": "Downtown spa center at Galina Hotel offering indoor mineral mud baths between city sightseeing stops."
   }
 ]

@@ -24,6 +24,18 @@ function money(value) {
   return value == null ? 'Unverified' : fmtMoney(value)
 }
 
+function cleanStopName(value) {
+  const raw = String(value || '').trim()
+  if (!raw) return ''
+  return raw.split(';')[0].trim() || raw
+}
+
+function resolveCatalogPlaceImage(pid, placesById) {
+  if (!pid) return null
+  const place = placesById?.get?.(String(pid)) || placesById?.[pid] || null
+  return place?.images?.[0]?.url || getPlaceImageUrl(pid)
+}
+
 function statusClass(status) {
   return `badge badge-${normalizeCandidateStatus(status)}`
 }
@@ -142,7 +154,9 @@ function CompactStatusBar({ sameDestinationPlans, notice }) {
   )
 }
 
-function BackRoutePanel({ routes, uniqueNames }) {
+const EDITABLE_STOP_TYPES = new Set(['sightseeing', 'attraction', 'dining', 'meal'])
+
+function BackRoutePanel({ routes, uniqueNames, onEditStop }) {
   const days = Array.isArray(routes) ? routes : []
   return (
     <div className="plan-back-route" data-plan-no-flip>
@@ -160,13 +174,31 @@ function BackRoutePanel({ routes, uniqueNames }) {
             <div className="plan-back-day" key={day.dayNumber}>
               <span className="plan-back-day-label">Day {day.dayNumber}</span>
               <ol>
-                {day.stops.slice(0, 3).map((stop) => (
-                  <li key={stop.activityId} className={stop.unique ? 'is-unique' : ''}>
-                    <span className="plan-back-stop-time">{stop.startTime}</span>
-                    <span className="plan-back-stop-name">{stop.name}</span>
-                    {stop.unique && <small>Only here</small>}
-                  </li>
-                ))}
+                {day.stops.slice(0, 3).map((stop, stopIdx) => {
+                  const canEditStop =
+                    Boolean(onEditStop) && EDITABLE_STOP_TYPES.has(String(stop.type || '').toLowerCase())
+                  return (
+                    <li key={`${stop.activityId}-${stop.stopIndex || stopIdx}`} className={stop.unique ? 'is-unique' : ''}>
+                      <span className="plan-back-stop-time">{stop.startTime}</span>
+                      <span className="plan-back-stop-name">{cleanStopName(stop.name)}</span>
+                      {stop.unique && <small>Only here</small>}
+                      {canEditStop && (
+                        <button
+                          type="button"
+                          className="route-stop-change-btn route-stop-change-btn--compact"
+                          onClick={(event) => {
+                            event.stopPropagation()
+                            onEditStop(day.dayNumber, stop, stop.stopIndex || stopIdx + 1)
+                          }}
+                          aria-label={`Change ${stop.name} on Day ${day.dayNumber}`}
+                        >
+                          <Icon name="swap" size={11} />
+                          <span>Change</span>
+                        </button>
+                      )}
+                    </li>
+                  )
+                })}
               </ol>
             </div>
           ))}
@@ -196,6 +228,7 @@ function CandidateCard({
   canFlip,
   onHover,
   onToggleFlip,
+  onEditStop,
 }) {
   const status = normalizeCandidateStatus(candidate.status)
   const plan = candidate.plan || {}
@@ -209,7 +242,7 @@ function CandidateCard({
     plan.destinationId
   const image =
     coverImage ||
-    getPlaceImageUrl(entry.leadPlaceId) ||
+    resolveCatalogPlaceImage(entry.leadPlaceId, placesById) ||
     plan.image ||
     getDestinationImage(plan.destinationId, destination, plan.title)
   const isInfeasible = status === 'INFEASIBLE'
@@ -228,6 +261,11 @@ function CandidateCard({
           intro: '',
           url: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, Vietnam`)}`,
         }))
+  const leadSpotLabel = cleanStopName(
+    (placesById?.get?.(String(entry.leadPlaceId)) || placesById?.[entry.leadPlaceId])?.name ||
+      highlightItems?.[0]?.name ||
+      ''
+  )
   const calmNotes = buildCalmCheckNotes(entry, candidate)
   const diffMeta = differenceTypeMeta(entry)
   const hasKnownCost = cost.complete || (cost.knownTotal != null && cost.knownTotal > 0)
@@ -303,6 +341,12 @@ function CandidateCard({
                   </span>
                 )}
               </div>
+              {leadSpotLabel && (
+                <span className="card-lead-spot-pill" title={`Featured highlight: ${leadSpotLabel}`}>
+                  <Icon name="mapPin" size={12} />
+                  <span>{leadSpotLabel}</span>
+                </span>
+              )}
               {selected && (
                 <div className="card-selected-ribbon">
                   <Icon name="check" size={14} />
@@ -375,7 +419,7 @@ function CandidateCard({
                           tabIndex={frontTabIndex}
                           title={item.intro ? `${item.name} — ${item.intro}` : `Open guide for ${item.name}`}
                         >
-                          {item.name}
+                          {cleanStopName(item.name)}
                         </a>
                       </Fragment>
                     ))}
@@ -553,7 +597,15 @@ function CandidateCard({
                   </div>
                 </div>
 
-                <BackRoutePanel routes={entry.routes} uniqueNames={uniqueNames} />
+                <BackRoutePanel
+                  routes={entry.routes}
+                  uniqueNames={uniqueNames}
+                  onEditStop={
+                    onEditStop
+                      ? (dayNum, stop, stopIndex) => onEditStop(candidate, dayNum, stop, stopIndex)
+                      : undefined
+                  }
+                />
 
                 <button
                   type="button"
@@ -836,7 +888,7 @@ function ComparisonMatrix({
   )
 }
 
-function DayByDayComparison({ entries, activeIndex, onHover, placesById }) {
+function DayByDayComparison({ entries, activeIndex, onHover, placesById, onEditCandidateStop }) {
   const dayNumbers = [
     ...new Set(entries.flatMap((entry) => entry.dayStats.map((day) => day.dayNumber))),
   ].sort((a, b) => a - b)
@@ -853,7 +905,7 @@ function DayByDayComparison({ entries, activeIndex, onHover, placesById }) {
   )
 
   return (
-    <details className="route-compare">
+    <details className="route-compare" open>
       <summary className="route-compare-summary">
         <span className="route-compare-summary-main">
           <Icon name="route" size={16} />
@@ -918,16 +970,20 @@ function DayByDayComparison({ entries, activeIndex, onHover, placesById }) {
                     </span>
                     {route && route.stops.length > 0 ? (
                       <ol className="route-stop-list">
-                        {route.stops.map((stop) => {
+                        {route.stops.map((stop, stopIdx) => {
                           const place =
                             (stop.placeId &&
                               (placesById?.get?.(String(stop.placeId)) || placesById?.[stop.placeId])) ||
                             null
                           const stopSourceUrl = safeSourceUrl(place?.sourceUrl)
+                          const canEditStop =
+                            Boolean(onEditCandidateStop) &&
+                            EDITABLE_STOP_TYPES.has(String(stop.type || '').toLowerCase())
+                          const resolvedStopIndex = stop.stopIndex || stopIdx + 1
                           return (
                             <li
                               className={stop.unique ? 'route-stop route-stop--unique' : 'route-stop'}
-                              key={`${entry.id}-${entry.index}-${stop.activityId}`}
+                              key={`${entry.id}-${entry.index}-${stop.activityId}-${resolvedStopIndex}`}
                             >
                               <span className="route-stop-time">{stop.startTime}</span>
                               {stopSourceUrl ? (
@@ -938,13 +994,32 @@ function DayByDayComparison({ entries, activeIndex, onHover, placesById }) {
                                   rel="noreferrer noopener"
                                   title={place?.descriptionEn || place?.description || place?.intro || stop.name}
                                 >
-                                  {stop.name}
+                                  {cleanStopName(stop.name)}
                                 </a>
                               ) : (
-                                <span className="route-stop-name">{stop.name}</span>
+                                <span className="route-stop-name">{cleanStopName(stop.name)}</span>
                               )}
                               {stop.unique && (
                                 <span className="route-stop-unique">Unique</span>
+                              )}
+                              {canEditStop && (
+                                <button
+                                  type="button"
+                                  className="route-stop-change-btn"
+                                  data-testid={`compare-change-stop-${entry.id}-${selectedDay}-${resolvedStopIndex}`}
+                                  onClick={() =>
+                                    onEditCandidateStop(
+                                      entry.candidate,
+                                      selectedDay,
+                                      stop,
+                                      resolvedStopIndex
+                                    )
+                                  }
+                                  aria-label={`Change ${stop.name} in Option ${entry.index + 1}, Day ${selectedDay}`}
+                                >
+                                  <Icon name="swap" size={12} />
+                                  <span>Change</span>
+                                </button>
                               )}
                             </li>
                           )
@@ -989,6 +1064,7 @@ export default function CandidateComparison({
   selectedPlanId,
   placesById,
   onSelectPlan,
+  onEditCandidateStop,
   notice,
   pendingSkeletonCount = 0,
   request = null,
@@ -1018,14 +1094,14 @@ export default function CandidateComparison({
 
       let chosen = null
       for (const pid of candidatePlaceIds) {
-        const url = getPlaceImageUrl(pid)
+        const url = resolveCatalogPlaceImage(pid, placesById)
         if (url && !usedUrls.has(url)) {
           chosen = url
           break
         }
       }
       if (!chosen && entry.leadPlaceId) {
-        chosen = getPlaceImageUrl(entry.leadPlaceId)
+        chosen = resolveCatalogPlaceImage(entry.leadPlaceId, placesById)
       }
       if (!chosen) {
         chosen = plan.image || getDestinationImage(plan.destinationId, destination, plan.title)
@@ -1179,6 +1255,7 @@ export default function CandidateComparison({
               canFlip={canFlip}
               onHover={setHoveredIndex}
               onToggleFlip={() => toggleCardFlip(entry.index)}
+              onEditStop={onEditCandidateStop}
             />
           )
         })}
@@ -1189,21 +1266,22 @@ export default function CandidateComparison({
       </div>
 
       {entries.length > 1 && (
-        <>
-          <ComparisonMatrix
-            entries={entries}
-            activeIndex={activeIndex}
-            focusedIndex={safeFocusedIndex}
-            onHover={setHoveredIndex}
-            onToggleFocus={toggleFocus}
-          />
-          <DayByDayComparison
-            entries={entries}
-            activeIndex={activeIndex}
-            onHover={setHoveredIndex}
-            placesById={placesById}
-          />
-        </>
+        <ComparisonMatrix
+          entries={entries}
+          activeIndex={activeIndex}
+          focusedIndex={safeFocusedIndex}
+          onHover={setHoveredIndex}
+          onToggleFocus={toggleFocus}
+        />
+      )}
+      {(entries.length > 1 || Boolean(onEditCandidateStop)) && (
+        <DayByDayComparison
+          entries={entries}
+          activeIndex={activeIndex}
+          onHover={setHoveredIndex}
+          placesById={placesById}
+          onEditCandidateStop={onEditCandidateStop}
+        />
       )}
     </section>
   )

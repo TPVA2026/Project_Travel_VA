@@ -3,6 +3,7 @@ import L from 'leaflet'
 import { resolvePlaceCoords } from '../../data/curatedPlaceCoords.js'
 import { getPlaceImageUrl } from '../../services/placeImages.js'
 import { buildGoogleMapsUrl, resolveActivityPrice } from './ActivityCard.jsx'
+import { buildStopKey } from '../../services/itineraryEdit.js'
 import Icon from '../common/Icon.jsx'
 
 export const DAY_COLORS = ['#a45b28', '#1d6f72', '#4f46e5', '#b45309']
@@ -54,6 +55,7 @@ export default function ItineraryMap({
   const routeLayerRef = useRef(null)
   const markersByKeyRef = useRef(new Map())
   const rafRef = useRef(null)
+  const viewportScopeRef = useRef('')
   const [mapReady, setMapReady] = useState(false)
 
   const visibleDays = useMemo(() => {
@@ -69,13 +71,15 @@ export default function ItineraryMap({
       const activities = Array.isArray(day.activities) ? day.activities : []
       activities.forEach((act, idx) => {
         const stopIndex = idx + 1
-        const key = String(act.activityId || `${dayNumber}-${idx}`)
+        const key = buildStopKey(dayNumber, stopIndex)
         const place =
           placesById?.get?.(String(act.placeId)) || placesById?.[act.placeId] || null
         const coords = resolvePlaceCoords(act.placeId, place, act, destinationId)
         if (!coords) return
-        const name = place?.name || act.name || 'Unnamed stop'
-        const diningEstimate = diningEstimateByKey?.get?.(key) || null
+        const rawName = place?.name || act.name || 'Unnamed stop'
+        const name = String(rawName).split(';')[0].trim() || rawName
+        const rawActivityKey = act.activityId ? String(act.activityId) : key
+        const diningEstimate = diningEstimateByKey?.get?.(rawActivityKey) || null
         items.push({
           key,
           dayNumber,
@@ -233,11 +237,17 @@ export default function ItineraryMap({
         markersByKeyRef.current.set(stop.key, { marker, stop })
       }
 
-      if (stops.length === 1) {
-        map.setView([stops[0].lat, stops[0].lng], 14, { animate: true })
-      } else {
-        const bounds = L.latLngBounds(stops.map((s) => [s.lat, s.lng]))
-        map.fitBounds(bounds, { padding: [42, 42], maxZoom: 15, animate: true })
+      const viewportScope = `${destinationId || ''}:${selectedScheduleDay}:${stops.length}`
+      const scopeChanged = viewportScopeRef.current !== viewportScope
+      viewportScopeRef.current = viewportScope
+
+      if (scopeChanged || !activeStop) {
+        if (stops.length === 1) {
+          map.setView([stops[0].lat, stops[0].lng], 14, { animate: true })
+        } else {
+          const bounds = L.latLngBounds(stops.map((s) => [s.lat, s.lng]))
+          map.fitBounds(bounds, { padding: [42, 42], maxZoom: 15, animate: true })
+        }
       }
       if (typeof window !== 'undefined' && typeof window.requestAnimationFrame === 'function') {
         rafRef.current = window.requestAnimationFrame(() => {

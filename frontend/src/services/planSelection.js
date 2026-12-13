@@ -183,6 +183,15 @@ export function getLocalTrips() {
 }
 
 /**
+ * Read only browser-saved trips that have a chosen/saved itinerary (TPVA-120).
+ * Excludes unchosen comparison drafts so My Trips stays focused on saved plans.
+ * @returns {Array<object>}
+ */
+export function getSavedLocalTrips() {
+  return getLocalTrips().filter((item) => Boolean(item.selectedPlan || item.savedTripId))
+}
+
+/**
  * Upsert the current active trip/draft snapshot into browser localStorage.
  * @param {object} [options]
  * @returns {object|null}

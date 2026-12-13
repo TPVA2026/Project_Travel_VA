@@ -16,7 +16,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Pearl Farm",
-    "intro": "OpenTripMap records Pearl Farm as a point of interest. A specific description is not yet available.",
+    "intro": "Pearl Farm is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W683639731"
@@ -39,7 +39,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Dolphinarium (closed?)",
-    "intro": "OpenTripMap records Dolphinarium (closed?) as a point of interest. A specific description is not yet available.",
+    "intro": "Dolphinarium (closed?) is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W743192131"
@@ -62,15 +62,17 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Tuan Chau Island",
-    "intro": "OpenTripMap records Tuan Chau Island as a point of interest. A specific description is not yet available.",
+    "intro": "Tuan Chau Island is a mapped unclassified object in Quang Ninh (typical visit ~90 min).",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5329165421"
     ],
     "category": "relaxation",
-    "description": "Đảo có khu dạo chơi ven biển và cảng phục vụ các tuyến tham quan vịnh.",
+    "description": "Resort island and main cruise harbor serving Ha Long Bay boat excursions.",
     "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Đảo có khu dạo chơi ven biển và cảng phục vụ các tuyến tham quan vịnh.",
+    "descriptionEn": "Resort island and main cruise harbor serving Ha Long Bay boat excursions."
   },
   {
     "id": "OTM_VN_22_Q16481408",
@@ -113,7 +115,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Yen Duc Village puppet show",
-    "intro": "OpenTripMap records Yen Duc Village puppet show as a point of interest. A specific description is not yet available.",
+    "intro": "Yen Duc Village puppet show is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5502539221"
@@ -182,7 +184,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Stunning Mountain Road",
-    "intro": "OpenTripMap records Stunning Mountain Road as a point of interest. A specific description is not yet available.",
+    "intro": "Stunning Mountain Road is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5369786822"
@@ -234,13 +236,15 @@
       "https://opentripmap.com/en/card/W914593350"
     ],
     "category": "sightseeing",
-    "description": "Cầu dây văng nối Bãi Cháy và khu Hòn Gai. Có thể ngắm cầu từ hai bờ.",
+    "description": "Cable-stayed harbor bridge linking Bai Chay and Hon Gai across Cua Luc Bay.",
     "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
     "durationStatus": "ESTIMATED",
     "estimatedPriceVnd": 0,
     "estimatedPriceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit."
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit.",
+    "descriptionVi": "Cầu dây văng nối Bãi Cháy và khu Hòn Gai. Có thể ngắm cầu từ hai bờ.",
+    "descriptionEn": "Cable-stayed harbor bridge linking Bai Chay and Hon Gai across Cua Luc Bay."
   },
   {
     "id": "OTM_VN_22_N995292463",
@@ -259,7 +263,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Floating Village",
-    "intro": "OpenTripMap records Floating Village as a point of interest. A specific description is not yet available.",
+    "intro": "Floating Village is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N995292463"
@@ -282,7 +286,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Cave Entrance to laguna (free)",
-    "intro": "OpenTripMap records Cave Entrance to laguna (free) as a point of interest. A specific description is not yet available.",
+    "intro": "Cave Entrance to laguna (free) is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6006695609"
@@ -305,7 +309,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Skull Island (King Kong Movie)",
-    "intro": "OpenTripMap records Skull Island (King Kong Movie) as a point of interest. A specific description is not yet available.",
+    "intro": "Skull Island (King Kong Movie) is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5636738321"
@@ -328,7 +332,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Cua Van",
-    "intro": "OpenTripMap records Cua Van as a point of interest. A specific description is not yet available.",
+    "intro": "Cua Van is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4730877540"
@@ -351,7 +355,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Vung Viet floating village",
-    "intro": "OpenTripMap records Vung Viet floating village as a point of interest. A specific description is not yet available.",
+    "intro": "Vung Viet floating village is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5502493621"
@@ -397,19 +401,21 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Sun World theme park",
-    "intro": "OpenTripMap records Sun World theme park as a point of interest. A specific description is not yet available.",
+    "intro": "Sun World theme park is a mapped unclassified object in Quang Ninh (typical visit ~240 min).",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5433015125"
     ],
     "category": "relaxation",
-    "description": "Khu giải trí Bãi Cháy có các phân khu trò chơi. Chọn gói vé theo phần định tham quan.",
+    "description": "Large Bai Chay amusement and cable-car complex with separate ticketed theme zones.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/ca/vi/plan-book/travel/travel-guide/quang-ninh-co-gi-choi",
     "durationStatus": "ESTIMATED",
     "estimatedPriceVnd": 450000,
     "estimatedPriceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit."
+    "estimatedPriceBasis": "Manual sample itinerary allowance for the selected visit.",
+    "descriptionVi": "Khu giải trí Bãi Cháy có các phân khu trò chơi. Chọn gói vé theo phần định tham quan.",
+    "descriptionEn": "Large Bai Chay amusement and cable-car complex with separate ticketed theme zones."
   },
   {
     "id": "OTM_VN_22_N7044140886",
@@ -520,7 +526,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Thap Dong Ho",
-    "intro": "OpenTripMap records Thap Dong Ho as a point of interest. A specific description is not yet available.",
+    "intro": "Thap Dong Ho is a mapped architecture in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W674228542"
@@ -543,7 +549,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Route from Ha Long Bay to Mong Cai",
-    "intro": "OpenTripMap records Route from Ha Long Bay to Mong Cai as a point of interest. A specific description is not yet available.",
+    "intro": "Route from Ha Long Bay to Mong Cai is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5858401285"
@@ -589,7 +595,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Oyster Farm",
-    "intro": "OpenTripMap records Oyster Farm as a point of interest. A specific description is not yet available.",
+    "intro": "Oyster Farm is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N3223452251"
@@ -612,7 +618,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "kayaking",
-    "intro": "OpenTripMap records kayaking as a point of interest. A specific description is not yet available.",
+    "intro": "kayaking is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5246605622"
@@ -635,7 +641,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Bai lua trai",
-    "intro": "OpenTripMap records Bai lua trai as a point of interest. A specific description is not yet available.",
+    "intro": "Bai lua trai is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4940164422"
@@ -658,7 +664,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Golden HT",
-    "intro": "OpenTripMap records Golden HT as a point of interest. A specific description is not yet available.",
+    "intro": "Golden HT is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4940136730"
@@ -681,7 +687,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Golden HT",
-    "intro": "OpenTripMap records Golden HT as a point of interest. A specific description is not yet available.",
+    "intro": "Golden HT is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4940136729"
@@ -727,7 +733,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "song Mooc Waterfall",
-    "intro": "OpenTripMap records song Mooc Waterfall as a point of interest. A specific description is not yet available.",
+    "intro": "song Mooc Waterfall is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4936727363"
@@ -773,7 +779,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Xa Tac Temple",
-    "intro": "OpenTripMap records Xa Tac Temple as a point of interest. A specific description is not yet available.",
+    "intro": "Xa Tac Temple is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W610783746"
@@ -796,7 +802,7 @@
     "openingHours": null,
     "cityEn": "Quang Ninh",
     "nameEn": "Bieu tuong du lich nga ba Tra Co",
-    "intro": "OpenTripMap records Bieu tuong du lich nga ba Tra Co as a point of interest. A specific description is not yet available.",
+    "intro": "Bieu tuong du lich nga ba Tra Co is a mapped unclassified object in Quang Ninh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5784054226"
@@ -831,7 +837,7 @@
     "city": "Hạ Long",
     "name": "Hạ Long Night Market",
     "category": "sightseeing",
-    "description": "Các gian hàng buổi tối bán đồ lưu niệm, đặc sản và món ăn vặt.",
+    "description": "Evening market stalls offering coastal souvenirs, handicrafts, and local street snacks.",
     "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
     "durationStatus": "ESTIMATED",
     "estimatedPriceVnd": 0,
@@ -852,6 +858,8 @@
     "priceScope": "perPerson",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Public market; no entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Các gian hàng buổi tối bán đồ lưu niệm, đặc sản và món ăn vặt.",
+    "descriptionEn": "Evening market stalls offering coastal souvenirs, handicrafts, and local street snacks."
   }
 ]

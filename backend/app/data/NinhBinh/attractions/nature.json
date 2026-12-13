@@ -27,9 +27,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "nature",
-    "description": "Cảnh quan có dòng nước giữa đồng lúa, núi đá vôi và các hang dọc tuyến thuyền.",
+    "description": "Scenic boat route gliding between limestone karsts, riverbanks, rice paddies, and three natural water caves.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Cảnh quan có dòng nước giữa đồng lúa, núi đá vôi và các hang dọc tuyến thuyền.",
+    "descriptionEn": "Scenic boat route gliding between limestone karsts, riverbanks, rice paddies, and three natural water caves."
   },
   {
     "id": "OTM_VN_37_N2455467654",
@@ -134,12 +136,14 @@
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "category": "sightseeing",
-    "description": "Bậc đá dẫn lên đỉnh núi, nơi có thể nhìn xuống ruộng lúa và dòng nước ở khu vực Tam Cốc.",
+    "description": "Steep dragon-crested stone stairway rising to a panoramic viewpoint above Tam Coc's valley and river.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "priceSourceUrl": "https://www.klook.com/vi/blog/hang-mua-ninh-binh/"
+    "priceSourceUrl": "https://www.klook.com/vi/blog/hang-mua-ninh-binh/",
+    "descriptionVi": "Bậc đá dẫn lên đỉnh núi, nơi có thể nhìn xuống ruộng lúa và dòng nước ở khu vực Tam Cốc.",
+    "descriptionEn": "Steep dragon-crested stone stairway rising to a panoramic viewpoint above Tam Coc's valley and river."
   },
   {
     "id": "OTM_VN_37_N2198389436",
@@ -535,7 +539,7 @@
     "destinationId": "VN_37",
     "name": "Đồng Chương Lake",
     "category": "nature",
-    "description": "Hồ được bao quanh bởi rừng thông và có không gian đi dạo, nghỉ ngoài trời.",
+    "description": "Quiet freshwater lake encircled by pine forests with peaceful lakeside walking spaces.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
@@ -548,7 +552,9 @@
     "durationMin": 90,
     "openingHours": null,
     "nameEn": "Đồng Chương Lake",
-    "cityEn": "Ninh Binh"
+    "cityEn": "Ninh Binh",
+    "descriptionVi": "Hồ được bao quanh bởi rừng thông và có không gian đi dạo, nghỉ ngoài trời.",
+    "descriptionEn": "Quiet freshwater lake encircled by pine forests with peaceful lakeside walking spaces."
   },
   {
     "planningOpeningHours": "07:30 - 17:00",
@@ -560,7 +566,7 @@
     "destinationId": "VN_37",
     "name": "Thung Nham Bird Park",
     "category": "nature",
-    "description": "Khu du lịch sinh thái có vườn chim, vùng nước và hang động. Có thể ngắm cảnh từ đường dạo hoặc theo tuyến thuyền.",
+    "description": "Ecological wetland park combining limestone caves, waterways, and evening bird-watching habitats.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
@@ -573,7 +579,9 @@
     "durationMin": 120,
     "openingHours": null,
     "nameEn": "Thung Nham Bird Park",
-    "cityEn": "Ninh Binh"
+    "cityEn": "Ninh Binh",
+    "descriptionVi": "Khu du lịch sinh thái có vườn chim, vùng nước và hang động. Có thể ngắm cảnh từ đường dạo hoặc theo tuyến thuyền.",
+    "descriptionEn": "Ecological wetland park combining limestone caves, waterways, and evening bird-watching habitats."
   },
   {
     "planningOpeningHours": "07:30 - 16:30",
@@ -585,7 +593,7 @@
     "destinationId": "VN_37",
     "name": "Thung Nắng",
     "category": "nature",
-    "description": "Tuyến thuyền qua lau sậy, đồng lúa và các khoảng nước giữa núi đá vôi.",
+    "description": "Serene sampan boat route winding past reed beds, flooded paddies, and limestone peaks.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
@@ -598,7 +606,9 @@
     "durationMin": 90,
     "openingHours": null,
     "nameEn": "Thung Nắng",
-    "cityEn": "Ninh Binh"
+    "cityEn": "Ninh Binh",
+    "descriptionVi": "Tuyến thuyền qua lau sậy, đồng lúa và các khoảng nước giữa núi đá vôi.",
+    "descriptionEn": "Serene sampan boat route winding past reed beds, flooded paddies, and limestone peaks."
   },
   {
     "planningOpeningHours": "07:00 - 17:00",
@@ -610,7 +620,7 @@
     "destinationId": "VN_37",
     "name": "Cồn Nổi",
     "category": "nature",
-    "description": "Khu ven biển Kim Sơn có cảnh quan bãi bồi, đầm nước và rừng ngập mặn.",
+    "description": "Coastal Kim Son reserve characterized by mudflats, lagoons, and mangrove wetlands.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
@@ -623,6 +633,8 @@
     "durationMin": 60,
     "openingHours": null,
     "nameEn": "Cồn Nổi",
-    "cityEn": "Ninh Binh"
+    "cityEn": "Ninh Binh",
+    "descriptionVi": "Khu ven biển Kim Sơn có cảnh quan bãi bồi, đầm nước và rừng ngập mặn.",
+    "descriptionEn": "Coastal Kim Son reserve characterized by mudflats, lagoons, and mangrove wetlands."
   }
 ]

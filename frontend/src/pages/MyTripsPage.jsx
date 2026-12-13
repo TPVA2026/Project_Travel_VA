@@ -251,7 +251,10 @@ export default function MyTripsPage() {
   }, [loadCloudTrips])
 
   const trips = useMemo(
-    () => mergeLocalAndCloudTrips(localTrips, cloudTrips),
+    () =>
+      mergeLocalAndCloudTrips(localTrips, cloudTrips).filter(
+        (trip) => trip.hasChosenPlan || !trip.isLocal
+      ),
     [localTrips, cloudTrips]
   )
 
@@ -304,18 +307,6 @@ export default function MyTripsPage() {
     }
   }
 
-  const handleCompareOptions = (trip) => {
-    if (!trip.isLocal) return
-    openLocalTrip(trip.localId)
-    navigate('/results')
-  }
-
-  const handleDeleteLocal = (trip) => {
-    if (!trip.isLocal) return
-    deleteLocalTrip(trip.localId)
-    refreshLocalTrips()
-  }
-
   const destinationCount = new Set(trips.map((trip) => trip.destination).filter(Boolean)).size
   const latestTrip = trips[0]
 
@@ -325,11 +316,11 @@ export default function MyTripsPage() {
         <div className="my-trips-hero-copy">
           <p className="page-eyebrow">My Trips</p>
           <h1>
-            {user ? `Welcome back, ${displayName(user.name)}` : 'Your saved trips & drafts'}
+            {user ? `Welcome back, ${displayName(user.name)}` : 'Your saved trips'}
           </h1>
           <p className="my-trips-lead">
-            Open a chosen itinerary and map, jump back into comparing options, or start a new trip
-            whenever plans change.
+            Open an itinerary you chose to view the day-by-day schedule and map, or delete trips
+            you no longer need.
           </p>
         </div>
         <div className="my-trips-hero-actions">
@@ -394,8 +385,8 @@ export default function MyTripsPage() {
           <div>
             <h2>No saved trips yet</h2>
             <p>
-              Plan a trip, compare generated options, or choose an itinerary — everything saves
-              right here in your browser.
+              Plan a trip, compare options, and click Save to My Trips on the itinerary you choose —
+              saved itineraries appear right here.
             </p>
           </div>
           <Link to="/" className="btn btn-primary">
@@ -465,29 +456,12 @@ export default function MyTripsPage() {
                         </dd>
                       </div>
                     )}
-                    {candidateCount > 0 && (
-                      <div className="my-trip-meta-item">
-                        <dt>Options</dt>
-                        <dd>
-                          <Icon name="route" size={13} />
-                          <span>
-                            {candidateCount} {candidateCount === 1 ? 'plan' : 'plans'}
-                          </span>
-                        </dd>
-                      </div>
-                    )}
                   </dl>
 
-                  <div
-                    className={`my-trip-status${trip.hasChosenPlan ? ' is-chosen' : ' is-draft'}`}
-                  >
-                    <Icon name={trip.hasChosenPlan ? 'check' : 'compass'} size={14} />
+                  <div className="my-trip-status is-chosen">
+                    <Icon name="check" size={14} />
                     <span>
-                      {trip.hasChosenPlan
-                        ? `Chosen itinerary: ${chosenTitle || 'Selected plan'}`
-                        : candidateCount > 0
-                          ? `Trip draft · ${candidateCount} ${candidateCount === 1 ? 'plan' : 'plans'} to compare`
-                          : 'Trip draft · Details saved'}
+                      {`Chosen itinerary: ${chosenTitle || 'Selected plan'}`}
                     </span>
                   </div>
 
@@ -522,54 +496,27 @@ export default function MyTripsPage() {
                     </div>
                   ) : (
                     <div className="my-trip-actions">
-                      {trip.hasChosenPlan ? (
-                        <button
-                          type="button"
-                          className="my-trip-action-btn my-trip-action-btn--primary"
-                          onClick={() => handleOpenItinerary(trip)}
-                        >
-                          <span>Open itinerary &amp; map</span>
-                          <Icon name="arrowRight" size={15} />
-                        </button>
-                      ) : !trip.isLocal ? (
-                        <Link className="my-trip-open" to={`/selected?trip=${encodeURIComponent(trip.savedTripId)}`}>
-                          Open trip
-                          <Icon name="arrowRight" size={16} />
-                        </Link>
-                      ) : null}
+                      <button
+                        type="button"
+                        className="my-trip-action-btn my-trip-action-btn--primary"
+                        onClick={() => handleOpenItinerary(trip)}
+                      >
+                        <span>Open itinerary</span>
+                        <Icon name="arrowRight" size={15} />
+                      </button>
 
-                      {candidateCount > 0 && trip.isLocal && (
-                        <button
-                          type="button"
-                          className={`my-trip-action-btn${trip.hasChosenPlan ? '' : ' my-trip-action-btn--primary'}`}
-                          onClick={() => handleCompareOptions(trip)}
-                        >
-                          <Icon name="route" size={15} />
-                          <span>Compare options</span>
-                        </button>
-                      )}
-
-                      {trip.isLocal ? (
-                        <button
-                          type="button"
-                          className="my-trip-action-btn my-trip-action-btn--danger"
-                          onClick={() => (trip.savedTripId && user ? (setConfirmingId(trip.key), setDeleteError(null)) : handleDeleteLocal(trip))}
-                          aria-label={`Delete ${trip.title}`}
-                        >
-                          <Icon name="trash" size={14} />
-                          <span>Delete</span>
-                        </button>
-                      ) : (
-                        <button
-                          type="button"
-                          className="my-trip-delete"
-                          onClick={() => { setConfirmingId(trip.key); setDeleteError(null) }}
-                          aria-label={`Delete ${trip.title}`}
-                          title="Delete trip"
-                        >
-                          <Icon name="trash" size={16} />
-                        </button>
-                      )}
+                      <button
+                        type="button"
+                        className="my-trip-action-btn my-trip-action-btn--danger"
+                        onClick={() => {
+                          setConfirmingId(trip.key)
+                          setDeleteError(null)
+                        }}
+                        aria-label={`Delete ${trip.title}`}
+                      >
+                        <Icon name="trash" size={14} />
+                        <span>Delete</span>
+                      </button>
                     </div>
                   )}
                 </div>

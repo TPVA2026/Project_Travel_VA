@@ -147,3 +147,52 @@ export function subscribePipelineSession(session, listener) {
 
   return () => session.listeners.delete(listener)
 }
+
+export function updatePipelineSessionCandidate(planId, updatedPlan, evaluation, ranking = null) {
+  if (!activeSession?.pipeline || planId == null) return null
+  const targetId = String(planId)
+  const candidates = Array.isArray(activeSession.pipeline.candidates)
+    ? activeSession.pipeline.candidates.map((cand) => {
+        const cid = String(cand?.planId || cand?.plan?.planId || cand?.plan?.id || '')
+        if (cid !== targetId) return cand
+        const nextStatus = evaluation?.status || cand.status
+        return {
+          ...cand,
+          plan: updatedPlan,
+          evaluation: evaluation ?? cand.evaluation ?? null,
+          status: nextStatus,
+        }
+      })
+    : []
+
+  const nextPipeline = {
+    ...activeSession.pipeline,
+    candidates,
+    ...(ranking ? { ranking } : {}),
+  }
+  activeSession.pipeline = nextPipeline
+
+  try {
+    if (
+      typeof window !== 'undefined' &&
+      window.sessionStorage &&
+      window.sessionStorage.getItem(REQUEST_KEY) === activeSession.requestKey
+    ) {
+      window.sessionStorage.setItem(
+        PLAN_KEY,
+        JSON.stringify({
+          requestKey: activeSession.requestKey,
+          identity: activeSession.key,
+          pipeline: nextPipeline,
+        })
+      )
+    }
+  } catch {
+    // Ignore storage write errors
+  }
+
+  for (const listener of activeSession.listeners) {
+    listener(activeSession)
+  }
+  return nextPipeline
+}

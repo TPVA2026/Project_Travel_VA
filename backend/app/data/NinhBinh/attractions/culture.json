@@ -24,13 +24,15 @@
     "planningOpeningHours": "07:30 - 16:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "category": "nature",
-    "description": "Thuyền đưa khách qua các thung nước, núi đá vôi và hang xuyên núi. Các điểm lên bờ thay đổi theo tuyến.",
+    "description": "UNESCO karst river landscape explored by rowboat through limestone valleys, water caves, and riverside temples.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
     "priceSourceUrl": "https://hoilienhiepphunutinh.ninhbinh.gov.vn/trai-nghiem-du-lich/bang-gia-ve-mot-so-khu-diem-du-lich-trong-tinh-ninh-binh-thoi-diem-thang-72025-1890.html",
-    "priceNote": "Mức tham khảo tháng 7/2025 cho khách cao trên 1,3 m, gồm đò và tham quan."
+    "priceNote": "Mức tham khảo tháng 7/2025 cho khách cao trên 1,3 m, gồm đò và tham quan.",
+    "descriptionVi": "Thuyền đưa khách qua các thung nước, núi đá vôi và hang xuyên núi. Các điểm lên bờ thay đổi theo tuyến.",
+    "descriptionEn": "UNESCO karst river landscape explored by rowboat through limestone valleys, water caves, and riverside temples."
   },
   {
     "id": "OTM_VN_37_N1540779110",
@@ -191,9 +193,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Quần thể chùa có hành lang tượng, sân rộng và các điện thờ.",
+    "description": "Expansive Buddhist temple complex featuring long Arhat corridors, wide courtyards, and grand prayer halls.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Quần thể chùa có hành lang tượng, sân rộng và các điện thờ.",
+    "descriptionEn": "Expansive Buddhist temple complex featuring long Arhat corridors, wide courtyards, and grand prayer halls."
   },
   {
     "id": "OTM_VN_37_N4347622398",
@@ -899,9 +903,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Điểm dừng gần đền Vua Đinh để tìm hiểu về Lê Đại Hành và nhà Tiền Lê.",
+    "description": "Historic temple adjacent to King Dinh Temple dedicated to Emperor Le Dai Hanh and the Early Le dynasty.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Điểm dừng gần đền Vua Đinh để tìm hiểu về Lê Đại Hành và nhà Tiền Lê.",
+    "descriptionEn": "Historic temple adjacent to King Dinh Temple dedicated to Emperor Le Dai Hanh and the Early Le dynasty."
   },
   {
     "id": "OTM_VN_37_W449263547",
@@ -1393,9 +1399,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Đền ở cố đô Hoa Lư có sân, cổng và các chi tiết chạm khắc gắn với triều Đinh.",
+    "description": "Ancient capital temple in Hoa Lu with stone courtyards, ceremonial gates, and traditional carvings honoring King Dinh.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Đền ở cố đô Hoa Lư có sân, cổng và các chi tiết chạm khắc gắn với triều Đinh.",
+    "descriptionEn": "Ancient capital temple in Hoa Lu with stone courtyards, ceremonial gates, and traditional carvings honoring King Dinh."
   },
   {
     "id": "OTM_VN_37_N7178586085",
@@ -1676,9 +1684,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Quần thể nhà thờ có công trình bằng đá, hồ và sân, với chi tiết kiến trúc Việt.",
+    "description": "Stone-and-timber cathedral complex blending Gothic layout with traditional Vietnamese temple roof architecture.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Quần thể nhà thờ có công trình bằng đá, hồ và sân, với chi tiết kiến trúc Việt.",
+    "descriptionEn": "Stone-and-timber cathedral complex blending Gothic layout with traditional Vietnamese temple roof architecture."
   },
   {
     "id": "OTM_VN_37_Q73529",

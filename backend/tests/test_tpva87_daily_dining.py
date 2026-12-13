@@ -67,3 +67,11 @@ def test_same_restaurants_on_different_days():
         [dining("A"), dining("B")],
     )
     assert check_daily_dining(plan) == []
+
+
+def test_three_meals_with_duplicate_on_same_day_rejected():
+    plan = make_plan([dining("A"), dining("B"), dining("B")])
+    errors = check_daily_dining(plan)
+    assert len(errors) == 1
+    assert "Day 1" in errors[0]
+    assert "B" in errors[0]

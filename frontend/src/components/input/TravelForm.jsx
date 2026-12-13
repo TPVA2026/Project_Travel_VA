@@ -586,6 +586,13 @@ export default function TravelForm({ onValidated } = {}) {
     });
     applySuggestion(fallback);
 
+    if (!values.destination.trim() && !values.departureLocation.trim()) {
+      return () => {
+        cancelled = true;
+        controller?.abort();
+      };
+    }
+
     fetchBudgetSuggestion({
       destination: values.destination,
       departure: values.departureLocation,
@@ -643,6 +650,19 @@ export default function TravelForm({ onValidated } = {}) {
     const endInput = form.elements.namedItem("endDate");
     if (!endInput) return;
     endInput.value = endDateFromLength(start, length);
+  }
+
+  function swapRoute() {
+    const form = formRef.current;
+    if (!form) return;
+    hasInteractedRef.current = true;
+    const depEl = form.elements.namedItem("departureLocation");
+    const destEl = form.elements.namedItem("destination");
+    const prevDep = depEl ? depEl.value : values.departureLocation;
+    const prevDest = destEl ? destEl.value : values.destination;
+    if (depEl) depEl.value = prevDest;
+    if (destEl) destEl.value = prevDep;
+    refresh(form);
   }
 
   function setControl(name, value) {
@@ -1038,6 +1058,18 @@ export default function TravelForm({ onValidated } = {}) {
               <Field label="Departing from" name="departureLocation" error={errors.departureLocation} bad={bad}>
                 <ProvinceInput id="departureLocation" name="departureLocation" maxLength={200} defaultValue={formSeed.departureLocation ?? ""} placeholder="e.g. Hồ Chí Minh" required data-step-focus popularHeading="Popular cities" clearLabel="Clear departing from" onPick={value => setControl("departureLocation", value)} {...described("departureLocation", null, "request-tile-input")} />
               </Field>
+              <div className="request-route-swap-row">
+                <button
+                  type="button"
+                  className="request-route-swap"
+                  onClick={swapRoute}
+                  aria-label="Swap departing from and destination"
+                  title="Swap departing from and destination"
+                >
+                  <Icon name="swap" size={14} />
+                  <span>Swap route</span>
+                </button>
+              </div>
               <Field label="Destination" name="destination" error={errors.destination} bad={bad} optional>
                 <ProvinceInput id="destination" name="destination" defaultValue={formSeed.destination ?? ""} placeholder="e.g. Huế" maxLength={200} clearLabel="Clear destination" onPick={value => setControl("destination", value)} {...described("destination", "destination-hint", "request-tile-input")} />
                 <p className="visually-hidden" id="destination-hint">{DESTINATION_HINT}</p>
@@ -1322,7 +1354,9 @@ export default function TravelForm({ onValidated } = {}) {
                         <span className="visually-hidden">{item.question}</span>
                         <span className="boarding-pass-answer-head">
                           <span className="boarding-pass-answer-label">{item.label}</span>
-                          <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
+                          <span className={`boarding-pass-edit${isCurrent ? " is-current-tag" : ""}`} aria-hidden="true">
+                            {isCurrent ? "Current" : "Edit ›"}
+                          </span>
                         </span>
                         <span className="boarding-pass-answer-body">{item.content}</span>
                       </button>
@@ -1333,7 +1367,9 @@ export default function TravelForm({ onValidated } = {}) {
                       >
                         <span className="boarding-pass-answer-head">
                           <span className="boarding-pass-answer-label">{item.label}</span>
-                          <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
+                          {isCurrent && (
+                            <span className="boarding-pass-edit is-current-tag" aria-hidden="true">Current</span>
+                          )}
                         </span>
                         <span className="boarding-pass-answer-body">{item.content}</span>
                       </div>
