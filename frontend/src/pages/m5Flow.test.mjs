@@ -34,6 +34,11 @@ function setupDom(url = 'http://localhost/') {
   const dom = new JSDOM('<div id="root"></div>', { url, virtualConsole })
   globalThis.window = dom.window
   globalThis.document = dom.window.document
+  Object.defineProperty(globalThis, 'navigator', {
+    value: dom.window.navigator,
+    configurable: true,
+    writable: true,
+  })
   globalThis.localStorage = dom.window.localStorage
   globalThis.sessionStorage = dom.window.sessionStorage
   globalThis.HTMLElement = dom.window.HTMLElement
