@@ -124,6 +124,39 @@ Dataset hiện tại chưa có đầy đủ metadata này, nên kế hoạch có
 chưa có điểm khi người dùng yêu cầu culture/nature/relaxation. Không bổ sung nhãn giả
 vào dữ liệu thật để làm cho kết quả có điểm.
 
+## Nhãn Option theo pace người dùng chọn — TPVA-94
+
+**Câu hỏi khi vấn đáp:** người dùng đã chọn Balanced, sao Option 1 lại là "Relaxed" và
+Option 2 là "Full Experience"?
+
+**Nguyên nhân (trước TPVA-94):** `assignPlanPersonas` (frontend
+`services/planComparison.js`) xếp các plan theo số điểm dừng rồi gán nhãn theo thứ tự.
+Plan ít điểm nhất luôn là "Relaxed Explorer", plan nhiều nhất luôn là "Full Experience",
+kể cả khi mọi plan đều đúng pace Balanced. Ngoài ra, `planPaceLabel` dùng ngưỡng 3.5 / 4.5
+điểm tham quan mỗi ngày, lệch với form (Relaxed 4, Balanced 4–5, Packed 5–6).
+
+**Cách làm hiện tại:**
+
+1. Pace đã chọn lấy từ request: dòng `Trip pace: ...` trong `additionalRequirements`
+   (không có dòng này nghĩa là Balanced), hoặc `preferences.pace` nếu có.
+2. Nhãn pace của mỗi plan tính từ số điểm tham quan thật mỗi ngày. Plan nằm trong khoảng
+   của pace đã chọn thì mang đúng pace đó. Nằm ngoài khoảng thì: dưới 4 là Relaxed, trên 5
+   là Packed, còn lại là Balanced.
+3. Tiêu đề thẻ ứng với nhãn pace của plan: Relaxed Explorer, Balanced Highlights hoặc
+   Full Experience. Dòng "best for" ghi "Matches your Balanced pace" kèm số liệu thật, ví dụ
+   "4 sights a day, ~8h out a day". Plan lệch pace thì ghi rõ "Lighter/Busier than the
+   Balanced pace you chose".
+4. Nhiều plan cùng pace được đặt tên theo điểm khác nhau thật, theo thứ tự ưu tiên:
+   - chi phí: plan rẻ nhất khi mọi plan đều có tổng chi phí đầy đủ ("Lowest cost");
+   - điểm tham quan chỉ plan đó có ("With <tên điểm>");
+   - độ dài ngày ("Shorter days" / "Longer days").
+
+   Nếu không có khác biệt nào thì dùng "Option N".
+
+Khi không có request (ví dụ dữ liệu cũ), hàm giữ nguyên cách gán nhãn tương đối trước đây.
+Khu vực và chủ đề chưa được dùng để phân biệt, vì plan chưa có dữ liệu khu vực, còn nhãn chủ
+đề (`interestTags`) mới có ở một vài tỉnh.
+
 ## Cách dùng trong pipeline
 
 Từ thư mục `backend`:

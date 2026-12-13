@@ -1,4 +1,40 @@
 import { displayPlaceName, getCandidateCost, getRoutingEvidence, safeSourceUrl } from './api.js'
+import { extractPaceFromRequirements, normalizeTripPace } from '../components/input/travelRequest.js'
+
+// TPVA-94: sightseeing stops per day for each pace, as the trip form describes
+// them (Relaxed 4, Balanced 4-5, Packed 5-6). The ranges touch, so a plan that
+// sits on a boundary keeps the pace the traveller chose.
+const PACE_RANGES = {
+  relaxed: { min: 0, max: 4 },
+  balanced: { min: 4, max: 5 },
+  packed: { min: 5, max: Infinity },
+}
+
+const PACE_LABELS = { relaxed: 'Relaxed pace', balanced: 'Balanced pace', packed: 'Packed pace' }
+
+const PACE_PERSONAS = {
+  'Relaxed pace': {
+    title: 'Relaxed Explorer',
+    bestFor: 'Best for a relaxed trip · Lighter daily schedule',
+  },
+  'Balanced pace': {
+    title: 'Balanced Highlights',
+    bestFor: 'Best overall balance · Mixes key sights and easy pacing',
+  },
+  'Packed pace': {
+    title: 'Full Experience',
+    bestFor: 'Best for seeing more · Covers more ground',
+  },
+}
+
+/** Pace the traveller picked ('relaxed' | 'balanced' | 'packed'), or null with no request. */
+export function selectedPaceFromRequest(request) {
+  if (!request || typeof request !== 'object') return null
+  const explicit = request.preferences?.pace
+  if (explicit) return normalizeTripPace(explicit)
+  // The form writes "Trip pace: ..." only for Relaxed/Packed; no note means Balanced.
+  return extractPaceFromRequirements(request.additionalRequirements).pace
+}
 
 export function candidateKey(candidate) {
   return String(candidate?.planId || candidate?.plan?.planId || '')
@@ -46,16 +82,35 @@ export function planRoutes(plan, placesById) {
     .map(([dayNumber, stops]) => ({ dayNumber, stops }))
 }
 
-export function planPaceLabel(plan) {
-  const days = orderedDays(plan)
-  const dayCount = days.length
+/** Average sightseeing stops per day (all stops when none is typed), or null without days. */
+export function planSightsPerDay(plan) {
+  const dayCount = orderedDays(plan).length
   if (dayCount === 0) return null
   const stops = planStops(plan)
   const typedSightseeing = stops.filter(
     (stop) => stop.type === 'sightseeing' || stop.type === 'attraction'
   )
   const counted = typedSightseeing.length > 0 ? typedSightseeing : stops
-  const avg = counted.length / dayCount
+  return counted.length / dayCount
+}
+
+/**
+ * Pace label from the plan's real stops per day.
+ *
+ * With selectedPace (TPVA-94) a plan inside that pace's range is labelled with
+ * the traveller's choice; otherwise the form's ranges decide (under 4 Relaxed,
+ * over 5 Packed, else Balanced). Without it the older thresholds are kept.
+ */
+export function planPaceLabel(plan, selectedPace = null) {
+  const avg = planSightsPerDay(plan)
+  if (avg == null) return null
+  const range = selectedPace ? PACE_RANGES[selectedPace] : null
+  if (range) {
+    if (avg >= range.min && avg <= range.max) return PACE_LABELS[selectedPace]
+    if (avg < PACE_RANGES.balanced.min) return PACE_LABELS.relaxed
+    if (avg > PACE_RANGES.balanced.max) return PACE_LABELS.packed
+    return PACE_LABELS.balanced
+  }
   if (avg <= 3.5) return 'Relaxed pace'
   if (avg <= 4.5) return 'Balanced pace'
   return 'Packed pace'
@@ -186,8 +241,110 @@ function personaSortScore(entry) {
   return (entry.totalStops * 1000) + planTotalActiveMinutes(entry.plan) + entry.index
 }
 
-export function assignPlanPersonas(entries) {
+function oneDecimal(value) {
+  return String(Math.round(value * 10) / 10)
+}
+
+function planFacts(entry) {
+  const days = orderedDays(entry.plan).length || 1
+  const sights = planSightsPerDay(entry.plan)
+  const hours = planTotalActiveMinutes(entry.plan) / 60 / days
+  const parts = []
+  if (sights != null) parts.push(`${oneDecimal(sights)} ${sights === 1 ? 'sight' : 'sights'} a day`)
+  if (hours > 0) parts.push(`~${oneDecimal(hours)}h out a day`)
+  return { hours, text: parts.join(', ') }
+}
+
+function knownCompleteCost(entry) {
+  const cost = getCandidateCost(entry.candidate)
+  return cost.complete && Number.isFinite(Number(cost.knownTotal)) ? Number(cost.knownTotal) : null
+}
+
+/** Real differences inside a group of plans with the same pace label. */
+function groupQualifiers(group) {
+  const costs = group.map(knownCompleteCost)
+  const allPriced = costs.every((cost) => cost != null)
+  const cheapest = allPriced ? Math.min(...costs) : null
+  const cheapestCount = costs.filter((cost) => cost === cheapest).length
+  const hours = group.map((entry) => planFacts(entry).hours)
+  const fewest = Math.min(...hours)
+  const most = Math.max(...hours)
+
+  return group.map((entry, i) => {
+    const options = []
+    if (allPriced && costs[i] === cheapest && cheapestCount === 1) {
+      options.push({ key: 'cost', short: 'Lowest cost',
+        detail: `Lowest known cost of these plans (${cheapest.toLocaleString('en-US')} VND)` })
+    }
+    if (entry.uniqueNames?.length > 0) {
+      options.push({ key: `unique-${entry.index}`, short: `With ${entry.uniqueNames[0]}`,
+        detail: `Only option with ${listWithLimit(entry.uniqueNames, 2)}` })
+    }
+    if (most > fewest && hours[i] === fewest) {
+      options.push({ key: 'shorter', short: 'Shorter days', detail: 'Shortest days of these plans' })
+    }
+    if (most > fewest && hours[i] === most) {
+      options.push({ key: 'longer', short: 'Longer days', detail: 'Longest days of these plans' })
+    }
+    return options
+  })
+}
+
+function assignSelectedPacePersonas(entries, selectedPace) {
+  const chosenLabel = PACE_LABELS[selectedPace]
+  const chosenName = chosenLabel.replace(' pace', '')
+  const groups = new Map()
+
+  for (const entry of entries) {
+    const label = PACE_PERSONAS[entry.paceLabel] ? entry.paceLabel : chosenLabel
+    const persona = PACE_PERSONAS[label]
+    const facts = planFacts(entry).text
+    entry.paceMatchesSelection = label === chosenLabel
+    entry.personaTitle = persona.title
+    if (entry.paceMatchesSelection) {
+      entry.bestForLine = `Matches your ${chosenName} pace${facts ? ` · ${facts}` : ''}`
+    } else {
+      const sights = planSightsPerDay(entry.plan)
+      const lighter = sights != null && sights < PACE_RANGES[selectedPace].min
+      entry.bestForLine = `${lighter ? 'Lighter' : 'Busier'} than the ${chosenName} pace you chose${facts ? ` · ${facts}` : ''}`
+    }
+    if (!groups.has(label)) groups.set(label, [])
+    groups.get(label).push(entry)
+  }
+
+  if (entries.length === 1) {
+    entries[0].personaTitle = entries[0].plan?.title || entries[0].personaTitle
+    return entries
+  }
+
+  // Plans with the same pace get their name from what really sets them apart.
+  for (const group of groups.values()) {
+    if (group.length < 2) continue
+    const used = new Set()
+    const qualifiers = groupQualifiers(group)
+    group.forEach((entry, i) => {
+      const pick = qualifiers[i].find((option) => !used.has(option.key))
+      if (pick) used.add(pick.key)
+      const short = pick ? pick.short : `Option ${entry.index + 1}`
+      entry.personaTitle = `${entry.personaTitle} · ${short}`
+      if (pick) entry.bestForLine = `${entry.bestForLine.split(' · ')[0]} · ${pick.detail}`
+    })
+  }
+  return entries
+}
+
+/**
+ * Card title ("persona") and best-for line for each compared plan.
+ *
+ * selectedPace (TPVA-94): titles follow each plan's real pace next to the pace
+ * the traveller chose, and plans of the same pace are told apart by cost,
+ * unique stops or day length. Without it the older relative labels are used.
+ */
+export function assignPlanPersonas(entries, selectedPace = null) {
   if (!Array.isArray(entries) || entries.length === 0) return entries
+  if (selectedPace && PACE_LABELS[selectedPace]) {
+    return assignSelectedPacePersonas(entries, selectedPace)
+  }
 
   if (entries.length === 1) {
     const entry = entries[0]
@@ -424,7 +581,8 @@ function differenceCopy(entry, others) {
   }
 }
 
-export function compareCandidatePlans(candidates, placesById) {
+export function compareCandidatePlans(candidates, placesById, request = null) {
+  const selectedPace = selectedPaceFromRequest(request)
   const entries = (Array.isArray(candidates) ? candidates : []).map((candidate, index) => {
     const plan = candidate?.plan || {}
     const stops = planStops(plan)
@@ -452,7 +610,8 @@ export function compareCandidatePlans(candidates, placesById) {
       routes: planRoutes(plan, placesById),
       dayStats,
       mix: planMix(plan),
-      paceLabel: planPaceLabel(plan),
+      paceLabel: planPaceLabel(plan, selectedPace),
+      paceMatchesSelection: null,
       placeIds,
       sightseeingPlaceIds,
       leadPlaceId: '',
@@ -504,7 +663,7 @@ export function compareCandidatePlans(candidates, placesById) {
     entry.highlights = entry.highlightItems.map((item) => item.name)
   }
 
-  assignPlanPersonas(entries)
+  assignPlanPersonas(entries, selectedPace)
 
   return entries
 }

@@ -991,10 +991,11 @@ export default function CandidateComparison({
   onSelectPlan,
   notice,
   pendingSkeletonCount = 0,
+  request = null,
 }) {
   const entries = useMemo(
-    () => compareCandidatePlans(candidates, placesById),
-    [candidates, placesById]
+    () => compareCandidatePlans(candidates, placesById, request),
+    [candidates, placesById, request]
   )
   const cardVisuals = useMemo(() => {
     const usedUrls = new Set()
