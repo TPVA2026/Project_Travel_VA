@@ -8,6 +8,7 @@ import {
 } from '../components/intro/introAssets.js'
 import { getDestinationImage } from '../services/destinationImages.js'
 import { getLocalTrips, hasActiveDraftOrTrip } from '../services/planSelection.js'
+import { openSampleWelcomeItinerary } from '../data/sampleWelcomePlan.js'
 
 const previewImage = getDestinationImage('H')
 
@@ -59,6 +60,11 @@ export default function WelcomePage() {
     try {
       sessionStorage.setItem(INTRO_STORAGE_KEY, '1')
     } catch {}
+  }
+
+  const handleReviewSampleItinerary = () => {
+    handleStartPlanning()
+    openSampleWelcomeItinerary()
   }
 
   return (
@@ -132,7 +138,7 @@ export default function WelcomePage() {
         </div>
 
         <div className="welcome-stage">
-          <Link to="/" className="welcome-plan-card" onClick={handleStartPlanning}>
+          <Link to="/selected" className="welcome-plan-card" onClick={handleReviewSampleItinerary}>
             <div className="welcome-plan-media">
               <img src={previewImage} alt="Huế landscape" decoding="async" />
               <span className="welcome-plan-badge">
@@ -140,46 +146,42 @@ export default function WelcomePage() {
                 Backend checked
               </span>
               <span className="welcome-plan-location">
-                <span>Example destination</span>
-                <strong>Huế</strong>
+                <span>Sample itinerary</span>
+                <strong>Huế · 2 days</strong>
               </span>
             </div>
             <div className="welcome-plan-body">
               <div className="welcome-plan-head">
-                <p className="welcome-plan-kicker">Day-by-day itinerary</p>
-                <h2>Built from your real trip details</h2>
+                <p className="welcome-plan-kicker">Pre-generated itinerary</p>
+                <h2>Hue Imperial Culture &amp; Riverfront</h2>
               </div>
               <dl className="welcome-plan-stats">
                 <div>
-                  <dt>Known cost</dt>
-                  <dd>Verified places</dd>
+                  <dt>Estimated total</dt>
+                  <dd>3,200,000 VND</dd>
                 </div>
                 <div>
-                  <dt>Days</dt>
-                  <dd>Your dates</dd>
+                  <dt>Trip size</dt>
+                  <dd>2 days · 2 travelers</dd>
                 </div>
                 <div>
                   <dt>Status</dt>
-                  <dd className="is-good">Checked</dd>
+                  <dd className="is-good">Feasible</dd>
                 </div>
               </dl>
               <ol className="welcome-plan-days">
                 <li>
                   <span className="welcome-plan-day">Day 1</span>
-                  <span className="welcome-plan-activity">Arrival and neighbourhood walk</span>
-                  <span className="welcome-plan-time">Your pace</span>
+                  <span className="welcome-plan-activity">Tomb of Khai Dinh · O Le Hue Rice Cakes</span>
+                  <span className="welcome-plan-time">08:30–17:00</span>
                 </li>
                 <li>
                   <span className="welcome-plan-day">Day 2</span>
-                  <span className="welcome-plan-activity">Sights, food, and local transport</span>
-                  <span className="welcome-plan-time">Your budget</span>
+                  <span className="welcome-plan-activity">An Dinh Palace · Ben Xua Vy Da</span>
+                  <span className="welcome-plan-time">08:30–16:00</span>
                 </li>
               </ol>
-              <p className="welcome-plan-more">The final route is generated from your request.</p>
-              <span className="welcome-plan-link">
-                Start planning
-                <Icon name="arrowRight" size={15} />
-              </span>
+              <p className="welcome-plan-more">Click to review the full day-by-day itinerary and route map.</p>
             </div>
           </Link>
 
