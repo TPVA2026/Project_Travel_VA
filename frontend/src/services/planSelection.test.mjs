@@ -5,6 +5,7 @@ import {
   CURRENT_TRIP_ID_KEY,
   deriveTripTitle,
   getLocalTrips,
+  getSavedLocalTrips,
   saveCurrentTripSnapshot,
   openLocalTrip,
   deleteLocalTrip,
@@ -252,4 +253,24 @@ test('saveCurrentTripSnapshot prefers request.tripId and updates the same trip i
   })
   assert.equal(second.id, 'trip-abcd1234')
   assert.equal(getLocalTrips().length, 1)
+})
+
+test('getSavedLocalTrips excludes unchosen comparison drafts (TPVA-120)', () => {
+  resetMocks()
+  saveCurrentTripSnapshot({
+    id: 'draft-only',
+    request: { preferences: { destination: 'Huế' }, durationDays: 2 },
+    pipeline: { candidates: [{ planId: 'c1' }] },
+    selectedPlan: null,
+  })
+  saveCurrentTripSnapshot({
+    id: 'saved-trip',
+    request: { preferences: { destination: 'Đà Nẵng' }, durationDays: 2 },
+    pipeline: { candidates: [{ planId: 'c2' }] },
+    selectedPlan: { id: 'c2', planId: 'c2', destination: 'Đà Nẵng' },
+  })
+  assert.equal(getLocalTrips().length, 2)
+  const saved = getSavedLocalTrips()
+  assert.equal(saved.length, 1)
+  assert.equal(saved[0].id, 'saved-trip')
 })

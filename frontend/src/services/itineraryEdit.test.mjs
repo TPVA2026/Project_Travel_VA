@@ -2,10 +2,12 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import {
   applyStopChange,
+  buildStopKey,
   getValidAlternatives,
   isCuratedPlace,
   isNoisyPlace,
   isPlaceOpenAt,
+  toCanonicalCandidatePlan,
 } from './itineraryEdit.js'
 
 function makePlan() {
@@ -141,6 +143,81 @@ test('changing one stop updates only that activity and leaves other days untouch
 
   // The source plan is not mutated.
   assert.deepEqual(plan, snapshot)
+})
+
+test('TPVA-122: editing stop #3 preserves position #3, stopKey, coords, and syncs travelLegs', () => {
+  const fourStopPlan = {
+    planId: 'plan-four-stops',
+    title: 'Four Stops Day',
+    destinationId: 'H',
+    missingData: [],
+    assumptions: [],
+    days: [
+      {
+        dayNumber: 1,
+        date: '2026-12-19',
+        activities: [
+          { activityId: 'S1', placeId: 'P1', type: 'sightseeing', startTime: '08:00', endTime: '09:30', estimatedCostVnd: 0, costStatus: 'KNOWN', reason: 'Stop 1' },
+          { activityId: 'S2', placeId: 'P2', type: 'dining', startTime: '10:00', endTime: '11:00', estimatedCostVnd: 50000, costStatus: 'KNOWN', reason: 'Stop 2' },
+          { activityId: 'DUP', placeId: 'P3', type: 'sightseeing', startTime: '11:30', endTime: '13:00', estimatedCostVnd: 100000, costStatus: 'KNOWN', reason: 'Stop 3' },
+          { activityId: 'S4', placeId: 'P4', type: 'sightseeing', startTime: '14:00', endTime: '15:30', estimatedCostVnd: 0, costStatus: 'KNOWN', reason: 'Stop 4' },
+        ],
+        travelLegs: [
+          { fromPlaceId: 'P1', toPlaceId: 'P2', durationMin: 10, distanceKm: 1.5 },
+          { fromPlaceId: 'P2', toPlaceId: 'P3', durationMin: 12, distanceKm: 2.0 },
+          { fromPlaceId: 'P3', toPlaceId: 'P4', durationMin: 15, distanceKm: 2.5 },
+        ],
+      },
+      {
+        dayNumber: 2,
+        date: '2026-12-20',
+        activities: [
+          { activityId: 'DUP', placeId: 'P9', type: 'sightseeing', startTime: '09:00', endTime: '11:00', estimatedCostVnd: 0, costStatus: 'KNOWN', reason: 'Day 2 same activityId' },
+        ],
+        travelLegs: [],
+      },
+    ],
+  }
+
+  const alt = {
+    id: 'ATTR_H_99',
+    name: 'Thien Mu Pagoda',
+    type: 'sightseeing',
+    destinationId: 'H',
+    priceVnd: 0,
+    costStatus: 'KNOWN',
+    latitude: 16.4534,
+    longitude: 107.5454,
+  }
+
+  const beforeKey = buildStopKey(1, 3)
+  const result = applyStopChange(fourStopPlan, 1, 'DUP', alt, { stopIndex: 3 })
+  assert.equal(result.ok, true)
+  assert.equal(result.stopIndex, 3)
+  assert.equal(buildStopKey(1, result.stopIndex), beforeKey)
+  assert.equal(result.plan.days[0].activities[2].placeId, 'ATTR_H_99')
+  assert.equal(result.plan.days[0].activities[2].lat, 16.4534)
+  assert.equal(result.plan.days[0].activities[2].lng, 107.5454)
+  assert.deepEqual(
+    result.plan.days[0].activities.map((a) => a.placeId),
+    ['P1', 'P2', 'ATTR_H_99', 'P4']
+  )
+  assert.deepEqual(
+    result.plan.days[0].travelLegs.map((l) => [l.fromPlaceId, l.toPlaceId]),
+    [
+      ['P1', 'P2'],
+      ['P2', 'ATTR_H_99'],
+      ['ATTR_H_99', 'P4'],
+    ]
+  )
+  assert.equal(result.plan.days[0].travelLegs[0].durationMin, 10)
+  assert.equal(result.plan.days[0].travelLegs[1].durationMin, null)
+
+  const canonical = toCanonicalCandidatePlan({ ...result.plan, status: 'FEASIBLE', savedTripId: 't-1', evaluation: {} })
+  assert.equal('status' in canonical, false)
+  assert.equal('savedTripId' in canonical, false)
+  assert.equal('lat' in canonical.days[0].activities[2], false)
+  assert.equal(canonical.days[0].activities[2].placeId, 'ATTR_H_99')
 })
 
 test('invalid changes are rejected and the itinerary is left unchanged', () => {

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import {
   deriveTripTitle,
-  getLocalTrips,
+  getSavedLocalTrips,
   getSelectedPlan,
   hasActiveDraftOrTrip,
   resetCurrentTrip,
@@ -39,7 +39,9 @@ export default function Navbar() {
   const [open, setOpen] = useState(false)
   const [confirmNewOpen, setConfirmNewOpen] = useState(false)
   const [activeTripSummary, setActiveTripSummary] = useState('')
-  const [localTripCount, setLocalTripCount] = useState(() => getLocalTrips().length)
+  const [hasChosenToSave, setHasChosenToSave] = useState(false)
+  const countSavedLocal = () => getSavedLocalTrips().length
+  const [localTripCount, setLocalTripCount] = useState(countSavedLocal)
   const headerRef = useRef(null)
   const toggleRef = useRef(null)
   const firstLinkRef = useRef(null)
@@ -47,7 +49,7 @@ export default function Navbar() {
   const isWelcome = location.pathname === '/welcome'
 
   const refreshLocalCount = useCallback(() => {
-    setLocalTripCount(getLocalTrips().length)
+    setLocalTripCount(countSavedLocal())
   }, [])
 
   useEffect(() => {
@@ -135,6 +137,7 @@ export default function Navbar() {
     setOpen(false)
     if (hasActiveDraftOrTrip()) {
       setActiveTripSummary(readActiveTripSummary())
+      setHasChosenToSave(Boolean(getSelectedPlan()))
       setConfirmNewOpen(true)
       return
     }
@@ -142,7 +145,11 @@ export default function Navbar() {
   }
 
   const handleSaveAndStartNew = () => {
-    saveCurrentTripSnapshot()
+    try {
+      if (getSelectedPlan()) {
+        saveCurrentTripSnapshot()
+      }
+    } catch {}
     completeResetAndNavigate()
   }
 
@@ -309,27 +316,40 @@ export default function Navbar() {
             </div>
 
             <p id="new-trip-dialog-desc" className="new-trip-dialog-copy">
-              You currently have <strong>{activeTripSummary}</strong> open. Save it to My Trips in
-              this browser before starting fresh, or discard it.
+              {hasChosenToSave ? (
+                <>
+                  You currently have <strong>{activeTripSummary}</strong> open. Save it to My Trips in
+                  this browser before starting fresh, or discard it.
+                </>
+              ) : (
+                <>
+                  You currently have an unsaved draft (<strong>{activeTripSummary}</strong>). Choose an
+                  itinerary first if you want to save it to My Trips, or discard this draft to start
+                  fresh.
+                </>
+              )}
             </p>
 
             <div className="new-trip-dialog-actions">
+              {hasChosenToSave && (
+                <button
+                  ref={saveModalBtnRef}
+                  type="button"
+                  className="new-trip-btn new-trip-btn--save"
+                  onClick={handleSaveAndStartNew}
+                >
+                  <Icon name="bookmark" size={16} />
+                  Save trip to My Trips &amp; start new
+                </button>
+              )}
               <button
-                ref={saveModalBtnRef}
-                type="button"
-                className="new-trip-btn new-trip-btn--save"
-                onClick={handleSaveAndStartNew}
-              >
-                <Icon name="bookmark" size={16} />
-                Save trip to My Trips &amp; start new
-              </button>
-              <button
+                ref={hasChosenToSave ? undefined : saveModalBtnRef}
                 type="button"
                 className="new-trip-btn new-trip-btn--discard"
                 onClick={handleDiscardAndStartNew}
               >
                 <Icon name="trash" size={16} />
-                Discard &amp; start new
+                {hasChosenToSave ? 'Discard & start new' : 'Discard draft & start new'}
               </button>
               <button
                 type="button"

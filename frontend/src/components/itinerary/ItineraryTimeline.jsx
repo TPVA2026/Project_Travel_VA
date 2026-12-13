@@ -1,5 +1,6 @@
 import ActivityCard from './ActivityCard.jsx'
 import Icon from '../common/Icon.jsx'
+import { buildStopKey } from '../../services/itineraryEdit.js'
 
 function formatDate(value) {
   if (!value) return null
@@ -110,7 +111,8 @@ export default function ItineraryTimeline({
                     const prevAct = idx > 0 ? activities[idx - 1] : null
                     const prevEndTime = prevAct?.end || prevAct?.endTime || null
                     const stopIndex = idx + 1
-                    const stopKey = String(act.activityId || `${dayNumber}-${idx}`)
+                    const stopKey = buildStopKey(dayNumber, stopIndex)
+                    const diningEstimateKey = String(act.activityId || stopKey)
 
                     return (
                       <ActivityCard
@@ -127,12 +129,12 @@ export default function ItineraryTimeline({
                         stopIndex={stopIndex}
                         stopKey={stopKey}
                         isHighlighted={Boolean(activeStopKey && stopKey === activeStopKey)}
-                        diningEstimate={diningEstimateByKey?.get?.(stopKey) || null}
+                        diningEstimate={diningEstimateByKey?.get?.(diningEstimateKey) || null}
                         onHoverStop={onHoverStop}
                         onFocusMapStop={onFocusMapStop}
                         onEditStop={
                           onEditStop
-                            ? (activity) => onEditStop(dayNumber, activity)
+                            ? (activity) => onEditStop(dayNumber, activity, stopIndex)
                             : undefined
                         }
                       />

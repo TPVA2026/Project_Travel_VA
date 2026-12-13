@@ -19,15 +19,20 @@ function orderedDays(plan) {
 export function planStops(plan) {
   return orderedDays(plan).flatMap((day, dayIndex) => {
     const dayNumber = Number(day?.dayNumber ?? day?.day) || dayIndex + 1
-    return orderedActivities(day).map((activity, index) => ({
-      dayNumber,
-      activityId: activity?.activityId || activity?.id || `${dayNumber}-${index}`,
-      placeId: activity?.placeId == null ? '' : String(activity.placeId),
-      name: activity?.name ? String(activity.name) : '',
-      type: activity?.type || 'activity',
-      startTime: activity?.startTime || activity?.start || '',
-      endTime: activity?.endTime || activity?.end || '',
-    }))
+    const rawActivities = Array.isArray(day?.activities) ? day.activities : []
+    return orderedActivities(day).map((activity, index) => {
+      const rawIdx = rawActivities.indexOf(activity)
+      return {
+        dayNumber,
+        stopIndex: (rawIdx >= 0 ? rawIdx : index) + 1,
+        activityId: activity?.activityId || activity?.id || `${dayNumber}-${index}`,
+        placeId: activity?.placeId == null ? '' : String(activity.placeId),
+        name: activity?.name ? String(activity.name) : '',
+        type: activity?.type || 'activity',
+        startTime: activity?.startTime || activity?.start || '',
+        endTime: activity?.endTime || activity?.end || '',
+      }
+    })
   })
 }
 

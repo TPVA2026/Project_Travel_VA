@@ -60,16 +60,37 @@ export function isPlaceOpenAt(place, startTime) {
   return start >= open && start <= close
 }
 
-export function findDay(plan, dayNumber) {
-  const days = Array.isArray(plan?.days) ? plan.days : []
-  return (
-    days.find((day, index) => (Number(day?.dayNumber ?? day?.day) || index + 1) === Number(dayNumber)) ||
-    null
-  )
+export function buildStopKey(dayNumber, stopIndex) {
+  const safeDay = Number(dayNumber) || 1
+  const safeStop = Number(stopIndex) || 1
+  return `d${safeDay}-s${safeStop}`
 }
 
-export function findActivity(day, activityId) {
+function dayOrderNumber(day, index) {
+  return Number(day?.dayNumber ?? day?.day) || index + 1
+}
+
+export function findDay(plan, dayNumber) {
+  const days = Array.isArray(plan?.days) ? plan.days : []
+  const target = Number(dayNumber)
+  const direct = days.find((day, index) => dayOrderNumber(day, index) === target)
+  if (direct) return direct
+  const ordered = days
+    .map((day, index) => ({ day, order: dayOrderNumber(day, index) }))
+    .sort((a, b) => a.order - b.order)
+  return ordered[target - 1]?.day || null
+}
+
+export function findActivity(day, activityId, stopIndex = null) {
   const activities = Array.isArray(day?.activities) ? day.activities : []
+  if (stopIndex != null) {
+    const idx = Number(stopIndex) - 1
+    const byPosition = idx >= 0 && idx < activities.length ? activities[idx] : null
+    if (byPosition && (activityId == null || String(byPosition.activityId) === String(activityId))) {
+      return byPosition
+    }
+  }
+  if (activityId == null) return null
   return (
     activities.find((activity) => String(activity?.activityId) === String(activityId)) || null
   )
@@ -91,9 +112,9 @@ function sameDestination(plan, place) {
   return String(place.destinationId) === String(destination)
 }
 
-export function getValidAlternatives(plan, dayNumber, activityId, catalog = []) {
+export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], options = {}) {
   const day = findDay(plan, dayNumber)
-  const activity = day ? findActivity(day, activityId) : null
+  const activity = day ? findActivity(day, activityId, options?.stopIndex ?? null) : null
   if (!activity) return []
   const category = activityCategory(activity)
   if (category === 'other') return []
@@ -116,7 +137,42 @@ export function getValidAlternatives(plan, dayNumber, activityId, catalog = []) 
     })
 }
 
-export function applyStopChange(plan, dayNumber, activityId, alternative) {
+function finiteNumberOrUndefined(value) {
+  if (value == null || value === '') return undefined
+  const num = Number(value)
+  return Number.isFinite(num) ? num : undefined
+}
+
+function syncTravelLegsForEditedDay(existingLegs, nextActivities, targetIdx) {
+  if (nextActivities.length <= 1) return []
+  const prevLegs = Array.isArray(existingLegs) ? existingLegs : []
+  const nextLegs = []
+  for (let i = 0; i < nextActivities.length - 1; i += 1) {
+    const fromPlaceId = String(nextActivities[i]?.placeId || '')
+    const toPlaceId = String(nextActivities[i + 1]?.placeId || '')
+    const touchesEdited = i === targetIdx - 1 || i === targetIdx
+    const existing = prevLegs[i]
+    const existingMatches =
+      existing &&
+      typeof existing === 'object' &&
+      (!existing.fromPlaceId || String(existing.fromPlaceId) === fromPlaceId) &&
+      (!existing.toPlaceId || String(existing.toPlaceId) === toPlaceId)
+
+    if (!touchesEdited && existingMatches) {
+      nextLegs.push(existing)
+    } else {
+      nextLegs.push({
+        fromPlaceId,
+        toPlaceId,
+        durationMin: null,
+        distanceKm: null,
+      })
+    }
+  }
+  return nextLegs
+}
+
+export function applyStopChange(plan, dayNumber, activityId, alternative, options = {}) {
   if (!plan || !Array.isArray(plan.days)) {
     return { ok: false, error: 'This itinerary cannot be edited.' }
   }
@@ -124,7 +180,7 @@ export function applyStopChange(plan, dayNumber, activityId, alternative) {
   if (!day) {
     return { ok: false, error: `Day ${dayNumber} was not found in the itinerary.` }
   }
-  const activity = findActivity(day, activityId)
+  const activity = findActivity(day, activityId, options?.stopIndex ?? null)
   if (!activity) {
     return { ok: false, error: 'That stop was not found in the itinerary.' }
   }
@@ -145,6 +201,8 @@ export function applyStopChange(plan, dayNumber, activityId, alternative) {
   }
 
   const price = alternative.priceVnd
+  const altLat = finiteNumberOrUndefined(alternative.latitude ?? alternative.lat)
+  const altLng = finiteNumberOrUndefined(alternative.longitude ?? alternative.lng)
   const updatedActivity = {
     ...activity,
     placeId: alternative.id,
@@ -155,16 +213,133 @@ export function applyStopChange(plan, dayNumber, activityId, alternative) {
     costStatus: price != null ? alternative.costStatus || 'KNOWN' : 'NO_DATA',
     reason: `Changed by you to ${alternative.name || 'another place'}.`,
   }
+  if (altLat !== undefined && altLng !== undefined) {
+    updatedActivity.lat = altLat
+    updatedActivity.lng = altLng
+  } else {
+    delete updatedActivity.lat
+    delete updatedActivity.lng
+    delete updatedActivity.latitude
+    delete updatedActivity.longitude
+  }
 
+  let editedStopIndex = Number(options?.stopIndex) || null
   const nextDays = plan.days.map((entry) => {
     if (entry !== day) return entry
+    const currentActivities = Array.isArray(entry.activities) ? entry.activities : []
+    const targetIdx = currentActivities.indexOf(activity)
+    if (targetIdx >= 0) editedStopIndex = targetIdx + 1
+    const nextActivities = currentActivities.map((item) =>
+      item === activity ? updatedActivity : item
+    )
+    const nextLegs = syncTravelLegsForEditedDay(entry.travelLegs, nextActivities, targetIdx)
     return {
       ...entry,
-      activities: (Array.isArray(entry.activities) ? entry.activities : []).map((item) =>
-        item === activity ? updatedActivity : item
-      ),
+      activities: nextActivities,
+      travelLegs: nextLegs,
     }
   })
 
-  return { ok: true, plan: { ...plan, days: nextDays }, activity: updatedActivity }
+  return {
+    ok: true,
+    plan: { ...plan, days: nextDays },
+    activity: updatedActivity,
+    stopIndex: editedStopIndex,
+  }
+}
+
+/**
+ * Strip UI-only properties so the payload satisfies backend/app/schemas/candidate_plan.schema.json
+ * (which enforces additionalProperties: false at plan, day, activity, and travelLeg levels).
+ */
+export function toCanonicalCandidatePlan(plan) {
+  if (!plan || typeof plan !== 'object') return null
+  const rawDays = Array.isArray(plan.days) ? plan.days : []
+  const orderedDays = rawDays
+    .map((day, index) => ({ day, order: dayOrderNumber(day, index) }))
+    .sort((a, b) => a.order - b.order)
+
+  const days = orderedDays.map(({ day }, dayIdx) => {
+    const dayNumber = dayOrderNumber(day, dayIdx)
+    const rawActivities = Array.isArray(day?.activities) ? day.activities : []
+    const activities = rawActivities.map((act, actIdx) => {
+      const rawCost = act?.estimatedCostVnd ?? act?.cost
+      const numericCost = rawCost == null || rawCost === '' ? null : Number(rawCost)
+      const estimatedCostVnd =
+        numericCost != null && Number.isFinite(numericCost) && numericCost >= 0
+          ? numericCost
+          : null
+      const costStatus = ['KNOWN', 'UNVERIFIED', 'NO_DATA'].includes(act?.costStatus)
+        ? act.costStatus
+        : estimatedCostVnd != null
+          ? 'KNOWN'
+          : 'NO_DATA'
+      const rawType = String(act?.type || '').toLowerCase()
+      const type = rawType === 'dining' || rawType === 'meal' ? 'dining' : 'sightseeing'
+      return {
+        activityId: String(act?.activityId || `d${dayNumber}-a${actIdx + 1}`),
+        placeId: String(act?.placeId || ''),
+        type,
+        startTime: String(act?.startTime || act?.start || '09:00'),
+        endTime: String(act?.endTime || act?.end || '10:30'),
+        estimatedCostVnd,
+        costStatus,
+        reason: String(act?.reason || 'Selected stop'),
+      }
+    })
+
+    const rawLegs = Array.isArray(day?.travelLegs) ? day.travelLegs : []
+    const travelLegs = []
+    for (let i = 0; i < activities.length - 1; i += 1) {
+      const fromPlaceId = activities[i].placeId
+      const toPlaceId = activities[i + 1].placeId
+      const existing =
+        rawLegs.find(
+          (leg) =>
+            leg &&
+            String(leg.fromPlaceId || '') === fromPlaceId &&
+            String(leg.toPlaceId || '') === toPlaceId
+        ) || null
+      const durationMin =
+        existing?.durationMin != null && Number.isFinite(Number(existing.durationMin))
+          ? Math.max(0, Number(existing.durationMin))
+          : null
+      const distanceKm =
+        existing?.distanceKm != null && Number.isFinite(Number(existing.distanceKm))
+          ? Math.max(0, Number(existing.distanceKm))
+          : null
+      travelLegs.push({
+        fromPlaceId,
+        toPlaceId,
+        durationMin,
+        distanceKm,
+      })
+    }
+
+    return {
+      dayNumber,
+      date: String(day?.date || '2026-01-01'),
+      activities,
+      travelLegs,
+    }
+  })
+
+  const canonical = {
+    planId: String(plan.planId || plan.id || 'plan-1'),
+    title: String(plan.title || 'Itinerary'),
+    destinationId: String(plan.destinationId || ''),
+    days,
+    missingData: Array.isArray(plan.missingData) ? plan.missingData.map(String) : [],
+    assumptions: Array.isArray(plan.assumptions) ? plan.assumptions.map(String) : [],
+  }
+
+  for (const optionalKey of ['hotelId', 'theme', 'differenceSummary']) {
+    if (Object.hasOwn(plan, optionalKey)) {
+      const val = plan[optionalKey]
+      canonical[optionalKey] =
+        typeof val === 'string' && val.trim().length > 0 ? val.trim() : null
+    }
+  }
+
+  return canonical
 }

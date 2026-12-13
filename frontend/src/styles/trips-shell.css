@@ -423,3 +423,85 @@
     transition: none;
   }
 }
+
+/* TPVA-121: Compare Stop Change Button & Revalidation Conflict Alert */
+.route-stop-change-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  padding: 2px 8px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--rv-ink);
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.route-stop-change-btn:hover {
+  border-color: var(--rv-terra);
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+}
+
+.route-stop-change-btn--compact {
+  padding: 1px 6px;
+  font-size: 0.68rem;
+}
+
+.revalidation-alert {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 12px 0 18px;
+  padding: 14px 18px;
+  border: 1px solid rgba(180, 120, 24, 0.35);
+  border-radius: 14px;
+  background: #fff9eb;
+  color: var(--rv-ink);
+}
+
+.revalidation-alert.is-infeasible {
+  border-color: rgba(180, 35, 24, 0.35);
+  background: #fff3f2;
+}
+
+.revalidation-alert-body {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.revalidation-alert-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.revalidation-alert-msg {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.revalidation-alert-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.86rem;
+  display: grid;
+  gap: 4px;
+}
+
+.revalidation-alert-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}

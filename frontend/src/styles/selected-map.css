@@ -257,12 +257,30 @@
   font-weight: 600;
 }
 
+.selected-day-bar-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.selected-checklist-jump {
+  border-color: rgba(164, 91, 40, 0.35);
+  color: var(--rv-terra-dark);
+  background: var(--rv-terra-soft);
+  font-weight: 700;
+}
+
+.selected-checklist-jump:hover {
+  background: rgba(164, 91, 40, 0.16);
+  border-color: var(--rv-terra);
+}
+
 .selected-mobile-jumps {
   display: none;
   gap: 8px;
 }
 
-/* 2-Column Schedule (55%) + Sticky OpenStreetMap (45%) */
+/* 2-Column Schedule (55%) + Sticky OpenStreetMap & Checklist (45%) */
 .selected-workspace {
   display: grid;
   grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
@@ -282,17 +300,25 @@
 .selected-map-col {
   position: sticky;
   top: 88px;
-  height: calc(100vh - 112px);
-  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
   min-width: 0;
+  max-height: calc(100vh - 104px);
+}
+
+.selected-map-col .trip-checklist {
+  margin-top: 0;
+  overflow: auto;
 }
 
 /* Leaflet Map Shell */
 .itinerary-map-shell {
   display: flex;
   flex-direction: column;
+  flex: none;
   width: 100%;
-  height: 100%;
+  height: clamp(360px, 54vh, 510px);
   border: 1px solid var(--rv-line);
   border-radius: var(--rv-radius-lg);
   background: #ffffff;
@@ -731,8 +757,12 @@
 
   .selected-map-col {
     position: static;
-    height: 430px;
-    min-height: 360px;
+    height: auto;
+    max-height: none;
+  }
+
+  .itinerary-map-shell {
+    height: 400px;
   }
 }
 
@@ -799,7 +829,7 @@
 }
 
 @media print {
-  .selected-map-col,
+  .itinerary-map-shell,
   .selected-day-bar,
   .activity-map-focus-btn,
   .activity-details-toggle {

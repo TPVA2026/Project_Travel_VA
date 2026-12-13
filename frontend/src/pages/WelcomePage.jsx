@@ -19,7 +19,9 @@ function readWelcomeCtaState() {
   } catch {
     hasAiPlan = false
   }
-  const localTripsCount = getLocalTrips().length
+  const localTripsCount = getLocalTrips().filter((trip) =>
+    Boolean(trip.selectedPlan || trip.savedTripId)
+  ).length
   return { hasActive, hasAiPlan, localTripsCount }
 }
 

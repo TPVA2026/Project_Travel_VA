@@ -142,7 +142,9 @@ function CompactStatusBar({ sameDestinationPlans, notice }) {
   )
 }
 
-function BackRoutePanel({ routes, uniqueNames }) {
+const EDITABLE_STOP_TYPES = new Set(['sightseeing', 'attraction', 'dining', 'meal'])
+
+function BackRoutePanel({ routes, uniqueNames, onEditStop }) {
   const days = Array.isArray(routes) ? routes : []
   return (
     <div className="plan-back-route" data-plan-no-flip>
@@ -160,13 +162,31 @@ function BackRoutePanel({ routes, uniqueNames }) {
             <div className="plan-back-day" key={day.dayNumber}>
               <span className="plan-back-day-label">Day {day.dayNumber}</span>
               <ol>
-                {day.stops.slice(0, 3).map((stop) => (
-                  <li key={stop.activityId} className={stop.unique ? 'is-unique' : ''}>
-                    <span className="plan-back-stop-time">{stop.startTime}</span>
-                    <span className="plan-back-stop-name">{stop.name}</span>
-                    {stop.unique && <small>Only here</small>}
-                  </li>
-                ))}
+                {day.stops.slice(0, 3).map((stop, stopIdx) => {
+                  const canEditStop =
+                    Boolean(onEditStop) && EDITABLE_STOP_TYPES.has(String(stop.type || '').toLowerCase())
+                  return (
+                    <li key={`${stop.activityId}-${stop.stopIndex || stopIdx}`} className={stop.unique ? 'is-unique' : ''}>
+                      <span className="plan-back-stop-time">{stop.startTime}</span>
+                      <span className="plan-back-stop-name">{stop.name}</span>
+                      {stop.unique && <small>Only here</small>}
+                      {canEditStop && (
+                        <button
+                          type="button"
+                          className="route-stop-change-btn route-stop-change-btn--compact"
+                          onClick={(event) => {
+                            event.stopPropagation()
+                            onEditStop(day.dayNumber, stop, stop.stopIndex || stopIdx + 1)
+                          }}
+                          aria-label={`Change ${stop.name} on Day ${day.dayNumber}`}
+                        >
+                          <Icon name="swap" size={11} />
+                          <span>Change</span>
+                        </button>
+                      )}
+                    </li>
+                  )
+                })}
               </ol>
             </div>
           ))}
@@ -196,6 +216,7 @@ function CandidateCard({
   canFlip,
   onHover,
   onToggleFlip,
+  onEditStop,
 }) {
   const status = normalizeCandidateStatus(candidate.status)
   const plan = candidate.plan || {}
@@ -553,7 +574,15 @@ function CandidateCard({
                   </div>
                 </div>
 
-                <BackRoutePanel routes={entry.routes} uniqueNames={uniqueNames} />
+                <BackRoutePanel
+                  routes={entry.routes}
+                  uniqueNames={uniqueNames}
+                  onEditStop={
+                    onEditStop
+                      ? (dayNum, stop, stopIndex) => onEditStop(candidate, dayNum, stop, stopIndex)
+                      : undefined
+                  }
+                />
 
                 <button
                   type="button"
@@ -836,7 +865,7 @@ function ComparisonMatrix({
   )
 }
 
-function DayByDayComparison({ entries, activeIndex, onHover, placesById }) {
+function DayByDayComparison({ entries, activeIndex, onHover, placesById, onEditCandidateStop }) {
   const dayNumbers = [
     ...new Set(entries.flatMap((entry) => entry.dayStats.map((day) => day.dayNumber))),
   ].sort((a, b) => a - b)
@@ -853,7 +882,7 @@ function DayByDayComparison({ entries, activeIndex, onHover, placesById }) {
   )
 
   return (
-    <details className="route-compare">
+    <details className="route-compare" open>
       <summary className="route-compare-summary">
         <span className="route-compare-summary-main">
           <Icon name="route" size={16} />
@@ -918,16 +947,20 @@ function DayByDayComparison({ entries, activeIndex, onHover, placesById }) {
                     </span>
                     {route && route.stops.length > 0 ? (
                       <ol className="route-stop-list">
-                        {route.stops.map((stop) => {
+                        {route.stops.map((stop, stopIdx) => {
                           const place =
                             (stop.placeId &&
                               (placesById?.get?.(String(stop.placeId)) || placesById?.[stop.placeId])) ||
                             null
                           const stopSourceUrl = safeSourceUrl(place?.sourceUrl)
+                          const canEditStop =
+                            Boolean(onEditCandidateStop) &&
+                            EDITABLE_STOP_TYPES.has(String(stop.type || '').toLowerCase())
+                          const resolvedStopIndex = stop.stopIndex || stopIdx + 1
                           return (
                             <li
                               className={stop.unique ? 'route-stop route-stop--unique' : 'route-stop'}
-                              key={`${entry.id}-${entry.index}-${stop.activityId}`}
+                              key={`${entry.id}-${entry.index}-${stop.activityId}-${resolvedStopIndex}`}
                             >
                               <span className="route-stop-time">{stop.startTime}</span>
                               {stopSourceUrl ? (
@@ -945,6 +978,25 @@ function DayByDayComparison({ entries, activeIndex, onHover, placesById }) {
                               )}
                               {stop.unique && (
                                 <span className="route-stop-unique">Unique</span>
+                              )}
+                              {canEditStop && (
+                                <button
+                                  type="button"
+                                  className="route-stop-change-btn"
+                                  data-testid={`compare-change-stop-${entry.id}-${selectedDay}-${resolvedStopIndex}`}
+                                  onClick={() =>
+                                    onEditCandidateStop(
+                                      entry.candidate,
+                                      selectedDay,
+                                      stop,
+                                      resolvedStopIndex
+                                    )
+                                  }
+                                  aria-label={`Change ${stop.name} in Option ${entry.index + 1}, Day ${selectedDay}`}
+                                >
+                                  <Icon name="swap" size={12} />
+                                  <span>Change</span>
+                                </button>
                               )}
                             </li>
                           )
@@ -989,6 +1041,7 @@ export default function CandidateComparison({
   selectedPlanId,
   placesById,
   onSelectPlan,
+  onEditCandidateStop,
   notice,
   pendingSkeletonCount = 0,
 }) {
@@ -1178,6 +1231,7 @@ export default function CandidateComparison({
               canFlip={canFlip}
               onHover={setHoveredIndex}
               onToggleFlip={() => toggleCardFlip(entry.index)}
+              onEditStop={onEditCandidateStop}
             />
           )
         })}
@@ -1188,21 +1242,22 @@ export default function CandidateComparison({
       </div>
 
       {entries.length > 1 && (
-        <>
-          <ComparisonMatrix
-            entries={entries}
-            activeIndex={activeIndex}
-            focusedIndex={safeFocusedIndex}
-            onHover={setHoveredIndex}
-            onToggleFocus={toggleFocus}
-          />
-          <DayByDayComparison
-            entries={entries}
-            activeIndex={activeIndex}
-            onHover={setHoveredIndex}
-            placesById={placesById}
-          />
-        </>
+        <ComparisonMatrix
+          entries={entries}
+          activeIndex={activeIndex}
+          focusedIndex={safeFocusedIndex}
+          onHover={setHoveredIndex}
+          onToggleFocus={toggleFocus}
+        />
+      )}
+      {(entries.length > 1 || Boolean(onEditCandidateStop)) && (
+        <DayByDayComparison
+          entries={entries}
+          activeIndex={activeIndex}
+          onHover={setHoveredIndex}
+          placesById={placesById}
+          onEditCandidateStop={onEditCandidateStop}
+        />
       )}
     </section>
   )

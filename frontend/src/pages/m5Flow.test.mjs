@@ -1,0 +1,386 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { JSDOM, VirtualConsole } from 'jsdom'
+import { build } from 'esbuild'
+import { mkdtemp, rm } from 'node:fs/promises'
+import { join } from 'node:path'
+import { fileURLToPath, pathToFileURL } from 'node:url'
+import React, { act } from 'react'
+
+async function loadBundledModule(entryPath) {
+  const outDir = await mkdtemp(join(fileURLToPath(new URL('.', import.meta.url)), '.m5-bundle-'))
+  const outfile = join(outDir, 'bundle.mjs')
+  try {
+    await build({
+      entryPoints: [fileURLToPath(new URL(entryPath, import.meta.url))],
+      bundle: true,
+      format: 'esm',
+      platform: 'browser',
+      jsx: 'automatic',
+      define: { 'import.meta.env': '{}' },
+      outfile,
+      external: ['react', 'react-dom', 'react-router-dom', 'react/jsx-runtime', 'leaflet'],
+      logLevel: 'silent',
+    })
+    return { mod: await import(pathToFileURL(outfile).href), outDir }
+  } catch (err) {
+    await rm(outDir, { recursive: true, force: true })
+    throw err
+  }
+}
+
+function setupDom(url = 'http://localhost/') {
+  const virtualConsole = new VirtualConsole()
+  const dom = new JSDOM('<div id="root"></div>', { url, virtualConsole })
+  globalThis.window = dom.window
+  globalThis.document = dom.window.document
+  globalThis.localStorage = dom.window.localStorage
+  globalThis.sessionStorage = dom.window.sessionStorage
+  globalThis.HTMLElement = dom.window.HTMLElement
+  globalThis.Node = dom.window.Node
+  globalThis.Event = dom.window.Event
+  globalThis.CustomEvent = dom.window.CustomEvent
+  globalThis.IS_REACT_ACT_ENVIRONMENT = true
+  dom.window.scrollIntoView = () => {}
+  if (dom.window.HTMLElement) {
+    dom.window.HTMLElement.prototype.scrollIntoView = () => {}
+  }
+  return dom
+}
+
+test('TPVA-120: MyTripsPage excludes drafts and shows only Open itinerary + Delete', async () => {
+  const dom = setupDom('http://localhost/my-trips')
+  dom.window.localStorage.setItem(
+    'tpva_local_trips',
+    JSON.stringify([
+      {
+        id: 'draft-1',
+        title: 'Unsaved Hue Draft',
+        destination: 'Huế',
+        pipeline: { candidates: [{ planId: 'c1', plan: { planId: 'c1', destinationId: 'H', days: [] } }] },
+        selectedPlan: null,
+        updatedAt: '2026-12-13T10:00:00Z',
+      },
+      {
+        id: 'saved-1',
+        title: 'Hue Heritage Trip',
+        destination: 'Huế',
+        selectedPlan: {
+          id: 'c2',
+          planId: 'c2',
+          title: 'Heritage Hue',
+          destinationId: 'H',
+          days: [{ dayNumber: 1, activities: [] }],
+        },
+        updatedAt: '2026-12-13T11:00:00Z',
+      },
+    ])
+  )
+
+  const [{ createRoot }, { MemoryRouter }, authLoaded, loaded] = await Promise.all([
+    import('react-dom/client'),
+    import('react-router-dom'),
+    loadBundledModule('../auth/AuthContext.jsx'),
+    loadBundledModule('./MyTripsPage.jsx'),
+  ])
+
+  const root = createRoot(dom.window.document.getElementById('root'))
+  try {
+    await act(async () => {
+      root.render(
+        React.createElement(
+          authLoaded.mod.AuthProvider,
+          null,
+          React.createElement(
+            MemoryRouter,
+            { initialEntries: ['/my-trips'] },
+            React.createElement(loaded.mod.default)
+          )
+        )
+      )
+    })
+
+    const text = dom.window.document.body.textContent
+    assert.ok(text.includes('Hue Heritage Trip'))
+    assert.equal(text.includes('Unsaved Hue Draft'), false)
+    assert.equal(text.includes('Compare options'), false)
+    assert.equal(text.includes('Trip draft'), false)
+
+    const actionButtons = [...dom.window.document.querySelectorAll('.my-trip-action-btn')].map((b) =>
+      b.textContent.trim()
+    )
+    assert.deepEqual(actionButtons, ['Open itinerary', 'Delete'])
+  } finally {
+    await act(async () => root.unmount())
+    await rm(authLoaded.outDir, { recursive: true, force: true })
+    await rm(loaded.outDir, { recursive: true, force: true })
+  }
+})
+
+test('TPVA-121..123: SelectedPlanPage puts Checklist beside map, fixes stop #3 jump, revalidates & persists', async () => {
+  const dom = setupDom('http://localhost/selected?id=plan-1')
+  const plan = {
+    planId: 'plan-1',
+    id: 'plan-1',
+    title: 'Hue 1-Day Explorer',
+    destinationId: 'H',
+    status: 'FEASIBLE',
+    missingData: [],
+    assumptions: [],
+    request: {
+      departureLocation: 'Hồ Chí Minh',
+      travelPeriod: { startDate: '2026-12-20', endDate: '2026-12-20' },
+      durationDays: 1,
+      travelers: { count: 2 },
+      budget: { amount: 5000000, currency: 'VND', scope: 'group' },
+      preferences: { destination: 'Huế' },
+    },
+    evaluation: {
+      status: 'FEASIBLE',
+      reasons: [],
+      components: { cost: { status: 'FEASIBLE', known_total: 400000, missing_costs: [], total_cost: 400000 } },
+    },
+    days: [
+      {
+        dayNumber: 1,
+        date: '2026-12-20',
+        activities: [
+          { activityId: 'a1', placeId: 'ATTR_H_03', name: 'Hue Imperial City', type: 'sightseeing', startTime: '08:00', endTime: '09:30', estimatedCostVnd: 200000, costStatus: 'KNOWN', reason: 'Morning' },
+          { activityId: 'a2', placeId: 'REST_H_01', name: 'O Le Cakes', type: 'dining', startTime: '10:00', endTime: '11:00', estimatedCostVnd: 50000, costStatus: 'KNOWN', reason: 'Snack' },
+          { activityId: 'a3', placeId: 'ATTR_H_02', name: 'An Dinh Palace', type: 'sightseeing', startTime: '11:30', endTime: '13:00', estimatedCostVnd: 150000, costStatus: 'KNOWN', reason: 'Stop 3' },
+          { activityId: 'a4', placeId: 'ATTR_H_01', name: 'Tomb of Khai Dinh', type: 'sightseeing', startTime: '14:00', endTime: '15:30', estimatedCostVnd: 150000, costStatus: 'KNOWN', reason: 'Stop 4' },
+        ],
+        travelLegs: [
+          { fromPlaceId: 'ATTR_H_03', toPlaceId: 'REST_H_01', durationMin: 10, distanceKm: 2 },
+          { fromPlaceId: 'REST_H_01', toPlaceId: 'ATTR_H_02', durationMin: 12, distanceKm: 3 },
+          { fromPlaceId: 'ATTR_H_02', toPlaceId: 'ATTR_H_01', durationMin: 15, distanceKm: 4 },
+        ],
+      },
+    ],
+  }
+
+  dom.window.sessionStorage.setItem('tpva-travel-request', JSON.stringify(plan.request))
+  dom.window.sessionStorage.setItem('tpva-generation-id', 'gen-test')
+  dom.window.sessionStorage.setItem(
+    'tpva-ai-plan',
+    JSON.stringify({
+      requestKey: JSON.stringify(plan.request),
+      identity: JSON.stringify([plan.request, 'gen-test', null]),
+      pipeline: {
+        pipelineStatus: 'COMPLETE',
+        candidates: [{ planId: 'plan-1', status: 'FEASIBLE', plan, evaluation: plan.evaluation }],
+        ranking: { ranked: [{ planId: 'plan-1', score: 0.9 }], unscored: [], excluded: [] },
+      },
+    })
+  )
+
+  const evaluateCalls = []
+  globalThis.fetch = async (url, init = {}) => {
+    const str = String(url)
+    if (str.startsWith('/api/v1/places')) {
+      return {
+        ok: true,
+        json: async () => ({
+          places: [
+            { id: 'ATTR_H_03', name: 'Hue Imperial City', type: 'sightseeing', destinationId: 'H', priceVnd: 200000, costStatus: 'KNOWN' },
+            { id: 'REST_H_01', name: 'O Le Cakes', type: 'dining', destinationId: 'H', priceVnd: 50000, costStatus: 'KNOWN' },
+            { id: 'ATTR_H_02', name: 'An Dinh Palace', type: 'sightseeing', destinationId: 'H', priceVnd: 150000, costStatus: 'KNOWN' },
+            { id: 'ATTR_H_01', name: 'Tomb of Khai Dinh', type: 'sightseeing', destinationId: 'H', priceVnd: 150000, costStatus: 'KNOWN' },
+            { id: 'ATTR_H_09', name: 'Thien Mu Pagoda', type: 'sightseeing', destinationId: 'H', priceVnd: 0, costStatus: 'KNOWN', openingHours: '07:00 - 18:00', latitude: 16.4534, longitude: 107.5454 },
+          ],
+        }),
+      }
+    }
+    if (str === '/itineraries/evaluate') {
+      evaluateCalls.push(JSON.parse(init.body))
+      return {
+        ok: true,
+        json: async () => ({
+          planId: 'plan-1',
+          status: 'INFEASIBLE',
+          reasons: [
+            {
+              status: 'INFEASIBLE',
+              code: 'TRANSFER_GAP',
+              path: 'days.0.activities.3',
+              userMessage: 'Not enough travel time to Tomb of Khai Dinh.',
+              fixSuggestion: 'Pick a closer stop.',
+            },
+          ],
+          components: {
+            cost: { status: 'FEASIBLE', known_total: 250000, missing_costs: [], total_cost: 250000 },
+            travel: { status: 'INFEASIBLE', reasons: [{ status: 'INFEASIBLE', code: 'TRANSFER_GAP', userMessage: 'Not enough travel time to Tomb of Khai Dinh.' }] },
+          },
+        }),
+      }
+    }
+    return { ok: true, json: async () => ({}) }
+  }
+
+  const [{ createRoot }, { MemoryRouter }, authLoaded, pageLoaded] = await Promise.all([
+    import('react-dom/client'),
+    import('react-router-dom'),
+    loadBundledModule('../auth/AuthContext.jsx'),
+    loadBundledModule('./SelectedPlanPage.jsx'),
+  ])
+
+  const root = createRoot(dom.window.document.getElementById('root'))
+  try {
+    await act(async () => {
+      root.render(
+        React.createElement(
+          authLoaded.mod.AuthProvider,
+          null,
+          React.createElement(
+            MemoryRouter,
+            { initialEntries: ['/selected?id=plan-1'] },
+            React.createElement(pageLoaded.mod.default)
+          )
+        )
+      )
+    })
+
+    // TPVA-123: Checklist is inside .selected-map-col alongside the map + jump pill exists
+    assert.ok(dom.window.document.querySelector('.selected-map-col #trip-checklist'))
+    const jumpBtn = dom.window.document.querySelector('[data-testid="selected-checklist-jump"]')
+    assert.ok(jumpBtn)
+
+    // TPVA-122 + TPVA-121: Click Change on stop #3 (An Dinh Palace)
+    const editBtn = dom.window.document.querySelector('[aria-label*="Change An Dinh Palace"]')
+    assert.ok(editBtn)
+    await act(async () => {
+      editBtn.click()
+    })
+
+    const radio = dom.window.document.querySelector('input[name="stop-alternative"][value="ATTR_H_09"]')
+    assert.ok(radio)
+    await act(async () => {
+      radio.click()
+    })
+
+    const applyBtn = [...dom.window.document.querySelectorAll('.stop-dialog-actions button')].find((b) =>
+      b.textContent.includes('Apply change')
+    )
+    assert.ok(applyBtn)
+    await act(async () => {
+      applyBtn.click()
+    })
+
+    assert.equal(evaluateCalls.length, 1)
+    assert.equal(evaluateCalls[0].plan.days[0].activities[2].placeId, 'ATTR_H_09')
+
+    // Stop #3 stays at position 3 (not shifted to #4) and stays highlighted (pinned)
+    const cards = [...dom.window.document.querySelectorAll('.activity-card')]
+    assert.equal(cards.length, 4)
+    assert.equal(cards[2].getAttribute('data-stop-key'), 'd1-s3')
+    assert.equal(cards[2].getAttribute('data-place-id'), 'ATTR_H_09')
+    assert.ok(cards[2].classList.contains('is-highlighted'))
+    assert.equal(cards[3].classList.contains('is-highlighted'), false)
+
+    // Conflict alert banner with Undo change button rendered
+    const alertBox = dom.window.document.querySelector('.revalidation-alert')
+    assert.ok(alertBox)
+    assert.ok(alertBox.textContent.includes('Not enough travel time'))
+
+    // Session cache updated for unchosen plan reload persistence
+    const cached = JSON.parse(dom.window.sessionStorage.getItem('tpva-ai-plan'))
+    assert.equal(cached.pipeline.candidates[0].plan.days[0].activities[2].placeId, 'ATTR_H_09')
+    assert.equal(cached.pipeline.candidates[0].status, 'INFEASIBLE')
+  } finally {
+    await act(async () => root.unmount())
+    await rm(authLoaded.outDir, { recursive: true, force: true })
+    await rm(pageLoaded.outDir, { recursive: true, force: true })
+  }
+})
+
+test('TPVA-121: CandidateComparison renders Change buttons in Routes by day and fires callback', async () => {
+  const dom = setupDom('http://localhost/results')
+  const placesById = new Map([
+    ['P1', { id: 'P1', name: 'Imperial City', type: 'sightseeing' }],
+    ['P2', { id: 'P2', name: 'Bun Bo Hue', type: 'dining' }],
+    ['P3', { id: 'P3', name: 'Thien Mu Pagoda', type: 'sightseeing' }],
+  ])
+  const candidates = [
+    {
+      planId: 'c-1',
+      status: 'FEASIBLE',
+      plan: {
+        planId: 'c-1',
+        title: 'Hue Heritage',
+        destinationId: 'H',
+        days: [
+          {
+            dayNumber: 1,
+            date: '2026-12-20',
+            activities: [
+              { activityId: 'a1', placeId: 'P1', type: 'sightseeing', startTime: '08:00', endTime: '09:30' },
+              { activityId: 'a2', placeId: 'P2', type: 'dining', startTime: '11:30', endTime: '12:30' },
+            ],
+            travelLegs: [],
+          },
+        ],
+      },
+      evaluation: { status: 'FEASIBLE', components: { cost: { known_total: 200000, total_cost: 200000 } } },
+    },
+    {
+      planId: 'c-2',
+      status: 'FEASIBLE',
+      plan: {
+        planId: 'c-2',
+        title: 'Hue River',
+        destinationId: 'H',
+        days: [
+          {
+            dayNumber: 1,
+            date: '2026-12-20',
+            activities: [
+              { activityId: 'b1', placeId: 'P3', type: 'sightseeing', startTime: '08:30', endTime: '10:00' },
+              { activityId: 'b2', placeId: 'P2', type: 'dining', startTime: '12:00', endTime: '13:00' },
+            ],
+            travelLegs: [],
+          },
+        ],
+      },
+      evaluation: { status: 'FEASIBLE', components: { cost: { known_total: 100000, total_cost: 100000 } } },
+    },
+  ]
+
+  const edits = []
+  const [{ createRoot }, { MemoryRouter }, loaded] = await Promise.all([
+    import('react-dom/client'),
+    import('react-router-dom'),
+    loadBundledModule('../components/comparison/CandidateComparison.jsx'),
+  ])
+
+  const root = createRoot(dom.window.document.getElementById('root'))
+  try {
+    await act(async () => {
+      root.render(
+        React.createElement(
+          MemoryRouter,
+          { initialEntries: ['/results'] },
+          React.createElement(loaded.mod.default, {
+            candidates,
+            ranking: { ranked: [{ planId: 'c-1' }, { planId: 'c-2' }], unscored: [], excluded: [] },
+            selectedPlanId: null,
+            placesById,
+            onSelectPlan: () => {},
+            onEditCandidateStop: (cand, dayNum, stop, stopIndex) => {
+              edits.push({ planId: cand.planId, dayNum, placeId: stop.placeId, stopIndex })
+            },
+          })
+        )
+      )
+    })
+
+    const changeBtn = dom.window.document.querySelector('[data-testid="compare-change-stop-c-1-1-1"]')
+    assert.ok(changeBtn)
+    await act(async () => {
+      changeBtn.click()
+    })
+    assert.deepEqual(edits, [{ planId: 'c-1', dayNum: 1, placeId: 'P1', stopIndex: 1 }])
+  } finally {
+    await act(async () => root.unmount())
+    await rm(loaded.outDir, { recursive: true, force: true })
+  }
+})
