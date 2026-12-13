@@ -925,8 +925,9 @@ export default function ResultsPage() {
           <p className="page-eyebrow">Step 2 of 3 · Results</p>
           <h1 className="results-title">Choose the itinerary that fits your trip</h1>
           <p className="results-subtitle muted">
-            Explore recommended destinations and itineraries. Compare the details and choose the
-            plan that fits your trip.
+            {pendingRequest?.preferences?.destination
+              ? `Compare tailored itinerary options for ${pendingRequest.preferences.destination} and choose the plan that fits your trip.`
+              : 'Explore recommended destinations and itineraries. Compare the details and choose the plan that fits your trip.'}
           </p>
         </div>
       </header>

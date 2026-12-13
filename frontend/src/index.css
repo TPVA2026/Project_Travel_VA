@@ -10,10 +10,10 @@
   --accent-blue-light: #dbeafe;
   --accent-sky: #eff6ff;
   --text-main: #0f172a;
-  --text-muted: #64748b;
+  --text-muted: #4e5d6c;
   --status-feasible: #16a34a;
   --status-infeasible: #dc2626;
-  --status-unverified: #d97706;
+  --status-unverified: #9a5200;
   --border-blue: #3b82f6;
   --border-light: #e2e8f0;
 }
@@ -2100,7 +2100,7 @@ textarea {
   height: auto;
   border: 0;
   border-radius: 0;
-  background: linear-gradient(180deg, rgba(14, 33, 52, 0.2) 0%, rgba(14, 33, 52, 0.04) 42%, rgba(14, 33, 52, 0.54) 100%);
+  background: linear-gradient(180deg, rgba(14, 33, 52, 0.24) 0%, rgba(14, 33, 52, 0.14) 40%, rgba(14, 33, 52, 0.68) 100%);
   opacity: 1;
   z-index: 1;
 }
@@ -2111,15 +2111,15 @@ textarea {
 .my-trip-cover.has-photo .my-trip-cover-label {
   z-index: 2;
   border-color: rgba(255, 255, 255, 0.55);
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.94);
   color: var(--rv-ink);
 }
 
 .my-trip-cover.has-photo .my-trip-cover-mark {
   z-index: 2;
   color: #ffffff;
-  opacity: 0.96;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  opacity: 0.98;
+  text-shadow: 0 2px 14px rgba(14, 33, 52, 0.68);
 }
 
 .my-trip-cover-label {
@@ -2635,8 +2635,8 @@ textarea {
 }
 
 .signin-brand-visual {
-  margin-top: auto;
-  width: min(280px, 100%);
+  margin: auto auto 8px;
+  width: min(260px, 100%);
   height: auto;
   display: block;
   object-fit: contain;
@@ -2896,7 +2896,7 @@ textarea {
 .compact-form .compact-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .compact-form label { font-size: 13px; }
 .compact-form input, .compact-form select { font-family: inherit; font-size: 13px; padding: 9px 10px; border: 1px solid #b7c9e1; }
-.compact-form input::placeholder { color: #718096; font-size: 12px; }
+.compact-form input::placeholder { color: #596573; font-size: 12px; opacity: 1; }
 .compact-form h2 { font-size: 15px; }
 .compact-timing { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #e8eef6; padding-top: 12px; }
 .compact-form .compact-timing select { width: auto; padding: 6px 10px; background: #f8faff; }
@@ -2961,18 +2961,18 @@ textarea {
   --rv-ink: #172f49;
   --rv-ink-deep: #0e2134;
   --rv-ink-soft: #33495e;
-  --rv-muted: #5d6b79;
+  --rv-muted: #4e5d6c;
   --rv-line: #e7e3da;
   --rv-line-strong: #d7d1c5;
   --rv-paper: #ffffff;
   --rv-sand: #f8f5ef;
   --rv-sand-deep: #efe9df;
-  --rv-terra: #a45b28;
+  --rv-terra: #965020;
   --rv-terra-dark: #87471c;
   --rv-terra-soft: #f7e9dc;
   --rv-green: #1f7a4d;
   --rv-green-soft: #e7f4ec;
-  --rv-amber: #a86a00;
+  --rv-amber: #7c4d00;
   --rv-amber-soft: #fbf1dd;
   --rv-red: #b42318;
   --rv-red-soft: #fdecea;
@@ -6751,12 +6751,13 @@ textarea {
   font-size: clamp(2.5rem, 5vw, 4.4rem);
   font-weight: 800;
   letter-spacing: -0.05em;
-  line-height: 1.02;
+  line-height: 1.09;
   text-wrap: balance;
 }
 
 .welcome-highlight {
-  background: linear-gradient(180deg, transparent 62%, rgba(164, 91, 40, 0.22) 62%);
+  background: linear-gradient(180deg, transparent 70%, rgba(150, 80, 32, 0.2) 70%);
+  padding-bottom: 0.04em;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -6990,8 +6991,8 @@ textarea {
 .welcome-plan-media::after {
   content: '';
   position: absolute;
-  inset: 45% 0 0;
-  background: linear-gradient(180deg, transparent, rgba(14, 33, 52, 0.62));
+  inset: 30% 0 0;
+  background: linear-gradient(180deg, rgba(14, 33, 52, 0) 0%, rgba(14, 33, 52, 0.78) 100%);
   pointer-events: none;
 }
 
@@ -7021,14 +7022,15 @@ textarea {
   flex-direction: column;
   gap: 2px;
   color: #ffffff;
+  text-shadow: 0 1px 8px rgba(14, 33, 52, 0.55);
 }
 
 .welcome-plan-location span {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
-  opacity: 0.82;
+  opacity: 0.96;
 }
 
 .welcome-plan-location strong {
@@ -7194,16 +7196,16 @@ textarea {
 
 .welcome-note {
   position: absolute;
-  top: 24px;
-  right: -16px;
+  top: 16px;
+  right: 14px;
   z-index: 3;
   display: flex;
   gap: 10px;
-  max-width: 250px;
-  padding: 13px 15px;
+  max-width: 244px;
+  padding: 12px 14px;
   border: 1px solid var(--rv-line);
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.96);
+  background: rgba(255, 255, 255, 0.97);
   box-shadow: 0 14px 34px rgba(23, 47, 73, 0.14);
   backdrop-filter: blur(8px);
 }
@@ -8090,7 +8092,7 @@ textarea {
 .question-form .request-edit { min-height: 40px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: var(--rv-terra-dark); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .question-form .request-edit:hover { background: var(--rv-terra-soft); }
 .plan-page .planner.question-form textarea.request-describe { width: 100%; min-height: 180px; padding: 16px 18px; border: 1px solid var(--rv-line-strong); border-radius: 14px; background: #fff; box-shadow: 0 6px 18px rgba(23, 47, 73, 0.06); color: var(--rv-ink); font-size: 16px; line-height: 1.55; resize: vertical; }
-.plan-page .planner.question-form textarea.request-describe::placeholder { color: #9aa3ad; opacity: 1; }
+.plan-page .planner.question-form textarea.request-describe::placeholder { color: #596573; opacity: 1; }
 .question-form .request-char-count { margin: 0; color: var(--rv-muted); font-size: 13px; text-align: right; }
 .question-form .request-review .request-review-draft dd { font-weight: 500; white-space: pre-line; }
 .simple-request-form textarea { box-sizing: border-box; width: 100%; min-height: 76px; resize: vertical; font: inherit; font-size: 14px; padding: 10px 12px; border: 1px solid var(--rv-line-strong); border-radius: var(--rv-radius-sm); }
@@ -13115,7 +13117,7 @@ body {
 }
 
 .plan-page .planner.question-form input.request-tile-input:not([type="radio"])::placeholder {
-  color: #9ca3af;
+  color: #596573;
   opacity: 1;
 }
 

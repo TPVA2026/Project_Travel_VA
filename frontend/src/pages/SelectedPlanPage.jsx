@@ -723,7 +723,15 @@ export default function SelectedPlanPage() {
   const segmentCount = scheduleDays.length + 1
   const segmentIndex =
     selectedScheduleDay === 'all' ? 0 : scheduleDayNumbers.indexOf(selectedScheduleDay) + 1
-  const resolveName = plan ? createNameResolver(plan, placesById) : null
+  const rawResolveName = plan ? createNameResolver(plan, placesById) : null
+  const resolveName = rawResolveName
+    ? (id) => {
+        const resolved = rawResolveName(id)
+        return typeof resolved === 'string' && resolved.includes(';')
+          ? resolved.split(';')[0].trim() || resolved
+          : resolved
+      }
+    : null
   const activitySources = plan ? collectActivitySources(plan) : new Map()
 
   const visibleScheduleDays =

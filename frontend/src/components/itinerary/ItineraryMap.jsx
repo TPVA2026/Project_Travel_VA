@@ -76,7 +76,8 @@ export default function ItineraryMap({
           placesById?.get?.(String(act.placeId)) || placesById?.[act.placeId] || null
         const coords = resolvePlaceCoords(act.placeId, place, act, destinationId)
         if (!coords) return
-        const name = place?.name || act.name || 'Unnamed stop'
+        const rawName = place?.name || act.name || 'Unnamed stop'
+        const name = String(rawName).split(';')[0].trim() || rawName
         const rawActivityKey = act.activityId ? String(act.activityId) : key
         const diningEstimate = diningEstimateByKey?.get?.(rawActivityKey) || null
         items.push({

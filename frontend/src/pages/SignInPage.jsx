@@ -157,7 +157,13 @@ export default function SignInPage() {
           <div className="signin-divider" role="separator"><span>or</span></div>
 
           <div className="signin-action">
-            <Link to={guestReturnTo} className="signin-guest-btn">← Back to your trip</Link>
+            <Link to={guestReturnTo} className="signin-guest-btn">
+              {guestReturnTo.startsWith('/my-trips')
+                ? '← Back to My Trips'
+                : guestReturnTo.startsWith('/welcome')
+                  ? '← Back to overview'
+                  : '← Back to your trip'}
+            </Link>
             <p className="signin-note">
               Your drafts, comparisons, and chosen itineraries stay saved in this browser without an
               account.

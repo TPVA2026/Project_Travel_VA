@@ -345,8 +345,8 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  min-height: 38px;
-  padding: 6px 12px;
+  min-height: 40px;
+  padding: 8px 14px;
   border: 1px solid var(--rv-line-strong);
   border-radius: 10px;
   background: var(--rv-paper);
@@ -430,13 +430,14 @@
   align-items: center;
   gap: 4px;
   margin-left: auto;
-  padding: 2px 8px;
+  min-height: 30px;
+  padding: 3px 10px;
   border: 1px solid var(--rv-line-strong);
   border-radius: 999px;
   background: #ffffff;
   color: var(--rv-ink);
   font: inherit;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   cursor: pointer;
   flex-shrink: 0;
@@ -450,8 +451,9 @@
 }
 
 .route-stop-change-btn--compact {
-  padding: 1px 6px;
-  font-size: 0.68rem;
+  min-height: 28px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
 }
 
 .revalidation-alert {

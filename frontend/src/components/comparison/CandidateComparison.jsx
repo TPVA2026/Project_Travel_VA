@@ -24,6 +24,12 @@ function money(value) {
   return value == null ? 'Unverified' : fmtMoney(value)
 }
 
+function cleanStopName(value) {
+  const raw = String(value || '').trim()
+  if (!raw) return ''
+  return raw.split(';')[0].trim() || raw
+}
+
 function statusClass(status) {
   return `badge badge-${normalizeCandidateStatus(status)}`
 }
@@ -168,7 +174,7 @@ function BackRoutePanel({ routes, uniqueNames, onEditStop }) {
                   return (
                     <li key={`${stop.activityId}-${stop.stopIndex || stopIdx}`} className={stop.unique ? 'is-unique' : ''}>
                       <span className="plan-back-stop-time">{stop.startTime}</span>
-                      <span className="plan-back-stop-name">{stop.name}</span>
+                      <span className="plan-back-stop-name">{cleanStopName(stop.name)}</span>
                       {stop.unique && <small>Only here</small>}
                       {canEditStop && (
                         <button
@@ -396,7 +402,7 @@ function CandidateCard({
                           tabIndex={frontTabIndex}
                           title={item.intro ? `${item.name} — ${item.intro}` : `Open guide for ${item.name}`}
                         >
-                          {item.name}
+                          {cleanStopName(item.name)}
                         </a>
                       </Fragment>
                     ))}
@@ -971,10 +977,10 @@ function DayByDayComparison({ entries, activeIndex, onHover, placesById, onEditC
                                   rel="noreferrer noopener"
                                   title={place?.descriptionEn || place?.description || place?.intro || stop.name}
                                 >
-                                  {stop.name}
+                                  {cleanStopName(stop.name)}
                                 </a>
                               ) : (
-                                <span className="route-stop-name">{stop.name}</span>
+                                <span className="route-stop-name">{cleanStopName(stop.name)}</span>
                               )}
                               {stop.unique && (
                                 <span className="route-stop-unique">Unique</span>

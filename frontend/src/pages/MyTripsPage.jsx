@@ -307,12 +307,6 @@ export default function MyTripsPage() {
     }
   }
 
-  const handleDeleteLocal = (trip) => {
-    if (!trip.isLocal) return
-    deleteLocalTrip(trip.localId)
-    refreshLocalTrips()
-  }
-
   const destinationCount = new Set(trips.map((trip) => trip.destination).filter(Boolean)).size
   const latestTrip = trips[0]
 
@@ -514,11 +508,10 @@ export default function MyTripsPage() {
                       <button
                         type="button"
                         className="my-trip-action-btn my-trip-action-btn--danger"
-                        onClick={() =>
-                          !trip.isLocal || (trip.savedTripId && user)
-                            ? (setConfirmingId(trip.key), setDeleteError(null))
-                            : handleDeleteLocal(trip)
-                        }
+                        onClick={() => {
+                          setConfirmingId(trip.key)
+                          setDeleteError(null)
+                        }}
                         aria-label={`Delete ${trip.title}`}
                       >
                         <Icon name="trash" size={14} />

@@ -197,7 +197,11 @@ export default function Navbar() {
                 Sign out
               </button>
             ) : (
-              <NavLink to="/signin" className="header-account-button header-account-button--signin">
+              <NavLink
+                to="/signin"
+                state={location.pathname !== '/signin' ? { from: `${location.pathname}${location.search}` } : location.state}
+                className="header-account-button header-account-button--signin"
+              >
                 Sign in
               </NavLink>
             )}
@@ -271,6 +275,7 @@ export default function Navbar() {
             ) : (
               <NavLink
                 to="/signin"
+                state={location.pathname !== '/signin' ? { from: `${location.pathname}${location.search}` } : location.state}
                 className="mobile-auth-btn mobile-auth-btn--primary"
                 onClick={() => setOpen(false)}
               >

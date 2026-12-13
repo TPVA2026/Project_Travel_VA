@@ -275,7 +275,8 @@ export default function ActivityCard({
   const startTime = activity.start || activity.startTime || '--:--'
   const endTime = activity.end || activity.endTime || '--:--'
   const durationLabel = formatDuration(startTime, endTime)
-  const name = place?.name || activity.name || 'Unnamed place'
+  const rawName = place?.name || activity.name || 'Unnamed place'
+  const name = String(rawName).split(';')[0].trim() || rawName
   const sourceUrl = safeSourceUrl(source?.url)
   const sourceLabel = source?.label || 'source'
   const openingHours = place?.openingHours || null
@@ -284,10 +285,16 @@ export default function ActivityCard({
   const mapsUrl = buildGoogleMapsUrl(name, place, activity, destinationLabel, destinationId)
   const price = resolveActivityPrice(activity, place, diningEstimate)
 
-  const rawIntro = place?.intro || place?.descriptionEn || place?.description || activity.reason || ''
+  const cleanTag = (text) =>
+    rawName.includes(';') ? String(text).replaceAll(rawName, name) : text
+  const rawIntro = cleanTag(
+    place?.intro || place?.descriptionEn || place?.description || activity.reason || ''
+  )
   const isRoboticOsmIntro = /\bis mapped as a\b/i.test(rawIntro)
   const shortIntro = isRoboticOsmIntro ? '' : rawIntro
-  const fullDesc = place?.descriptionEn || place?.description || (isRoboticOsmIntro ? rawIntro : '')
+  const fullDesc = cleanTag(
+    place?.descriptionEn || place?.description || (isRoboticOsmIntro ? rawIntro : '')
+  )
   const hasExtraDetails = Boolean(
     place?.address ||
       (fullDesc && fullDesc !== shortIntro) ||

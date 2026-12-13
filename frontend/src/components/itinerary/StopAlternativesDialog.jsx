@@ -1,7 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { fmtMoney } from '../../services/mockData.js'
 import { isCuratedPlace } from '../../services/itineraryEdit.js'
 import Icon from '../common/Icon.jsx'
+
+function cleanDisplayName(name) {
+  const raw = String(name || '').trim()
+  if (!raw) return ''
+  return raw.split(';')[0].trim() || raw
+}
+
+function formatExactVnd(value) {
+  return `${Math.round(Number(value)).toLocaleString('en-US')} VND`
+}
 
 function priceLabel(place) {
   if (place?.priceVnd != null && Number.isFinite(Number(place.priceVnd))) {
@@ -9,18 +18,27 @@ function priceLabel(place) {
     if (val === 0) {
       return place.costStatus === 'KNOWN' ? 'Free' : 'Price unverified'
     }
-    return fmtMoney(val)
+    if (val > 0) return formatExactVnd(val)
   }
   const ev = place?.diningEstimateEvidence
-  if (ev?.min != null && ev?.max != null) {
-    return ev.min === ev.max
-      ? fmtMoney(ev.min)
-      : `${Number(ev.min).toLocaleString('en-US')}–${Number(ev.max).toLocaleString('en-US')} VND`
+  const min = ev?.min != null && Number(ev.min) > 0 ? Number(ev.min) : null
+  const max = ev?.max != null && Number(ev.max) > 0 ? Number(ev.max) : null
+  if (min != null && max != null) {
+    return min === max
+      ? formatExactVnd(min)
+      : `${Math.round(min).toLocaleString('en-US')}–${Math.round(max).toLocaleString('en-US')} VND`
   }
+  if (max != null) return `Up to ${Math.round(max).toLocaleString('en-US')} VND`
+  const fallbackPositive = [
+    place?.avgPricePerPersonVnd,
+    place?.unitPriceVnd,
+    place?.ticketPricesVnd?.adult,
+  ].find((n) => n != null && Number.isFinite(Number(n)) && Number(n) > 0)
+  if (fallbackPositive != null) return formatExactVnd(fallbackPositive)
   if (place?.priceDisplay && !/^0(\s*vnd)?$/i.test(String(place.priceDisplay).trim())) {
     return place.priceDisplay
   }
-  return 'No price data'
+  return place?.costStatus === 'UNVERIFIED' ? 'Price unverified' : 'No price data'
 }
 
 function costStatusClass(place) {
@@ -122,7 +140,7 @@ export default function StopAlternativesDialog({
 
         <div className="stop-dialog-current">
           <span className="stop-current-label">Current stop</span>
-          <strong className="stop-current-name">{currentName || 'Unknown place'}</strong>
+          <strong className="stop-current-name">{cleanDisplayName(currentName) || 'Unknown place'}</strong>
           {(startLabel || endLabel) && (
             <span className="stop-current-time">
               <Icon name="clock" size={14} />
@@ -182,7 +200,7 @@ export default function StopAlternativesDialog({
                     />
                     <span className="stop-option-body">
                       <span className="stop-option-name-row">
-                        <span className="stop-option-name">{place.name}</span>
+                        <span className="stop-option-name">{cleanDisplayName(place.name)}</span>
                         {curated && <span className="stop-option-curated">Curated</span>}
                       </span>
                       {place.address && (
