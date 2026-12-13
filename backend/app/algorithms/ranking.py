@@ -3,6 +3,12 @@ from math import isfinite
 
 INTEREST_TYPES = ("sightseeing", "culture", "nature", "relaxation")
 
+# TPVA-93 (quyết định nhóm 13/12/2026): S = 0.6 * P + 0.4 * C.
+# Bỏ điểm di chuyển T vì số phút giữa các điểm chủ yếu là ước lượng; giới hạn
+# thời gian/khoảng cách vẫn là ràng buộc bắt buộc trong feasibility.
+PREFERENCE_WEIGHT = 0.6
+COST_WEIGHT = 0.4
+
 
 def _interest_weights(interests):
     """Đổi priority 1/2/3/4 thành trọng số 4/3/2/1, mục trùng lấy mức cao nhất."""
@@ -168,37 +174,13 @@ def calculate_cost_score(total_cost, trip_budget):
     return max(0.0, min(1.0, 1 - total_cost / trip_budget))
 
 
-def calculate_travel_score(total_minutes, trip_time_limit_minutes=None,
-                           min_minutes=None, max_minutes=None):
-    """T: tỷ lệ còn lại so với giới hạn cả chuyến, hoặc min–max trong cùng lượt.
-
-    Không có giới hạn và mọi lịch cùng thời gian -> 0.5. min/max chỉ lấy từ
-    các lịch FEASIBLE đã đủ dữ liệu cho mọi thành phần chấm điểm.
-    """
-    total_minutes = _nonnegative_number(total_minutes)
-    if total_minutes is None:
-        return None
-    if trip_time_limit_minutes is not None:
-        limit = _nonnegative_number(trip_time_limit_minutes)
-        if limit is None or limit == 0:
-            return None
-        return max(0.0, min(1.0, 1 - total_minutes / limit))
-    minimum, maximum = _nonnegative_number(min_minutes), _nonnegative_number(max_minutes)
-    if minimum is None or maximum is None or minimum > maximum:
-        return None
-    if maximum == minimum:
-        return 0.5
-    return max(0.0, min(1.0, (maximum - total_minutes) / (maximum - minimum)))
-
-
-def calculate_total_score(personalized_preference, cost_score, travel_score):
-    """S = 0.45 * P cá nhân hóa + 0.30 * C + 0.25 * T; kết quả thuộc 0–1."""
+def calculate_total_score(personalized_preference, cost_score):
+    """S = 0.6 * P cá nhân hóa + 0.4 * C; kết quả thuộc 0–1 (TPVA-93)."""
     preference = _unit_score(personalized_preference, "personalized_preference")
     cost = _unit_score(cost_score, "cost_score")
-    travel = _unit_score(travel_score, "travel_score")
-    if preference is None or cost is None or travel is None:
+    if preference is None or cost is None:
         return None
-    return 0.45 * preference + 0.30 * cost + 0.25 * travel
+    return PREFERENCE_WEIGHT * preference + COST_WEIGHT * cost
 
 
 def sort_scored_plans(scored_plans):
@@ -220,8 +202,9 @@ def _travel_minutes(evaluation):
     """(tổng phút, estimated) từ dailyTotals do M4 tính, không dùng số AI trực tiếp.
 
     M4-6: dailyTotals gồm cả chặng ước lượng (matrix estimated hoặc toạ độ, M4-1/
-    M4-2), nên T vẫn chấm được khi dataset chỉ có số ước lượng; estimated = True
-    nếu có ngày nào dùng số ước lượng. Thiếu phút của một ngày -> (None, ...).
+    M4-2); estimated = True nếu có ngày nào dùng số ước lượng. Thiếu phút của một
+    ngày -> (None, ...). TPVA-93: số phút không còn vào điểm S, chỉ dùng cho giới
+    hạn phút cả chuyến và để hiển thị (travelMinutes/travelEstimated).
     """
     days = (evaluation.get("components") or {}).get("travel", {}).get("dailyTotals")
     if not isinstance(days, list) or not days:
@@ -238,7 +221,7 @@ def _travel_minutes(evaluation):
 
 def _score_feasible(evaluations, interests, tags_by_plan, profile, trip_time_limit_minutes,
                     history_tags_by_plan=None):
-    """Lọc điều kiện trước, lập tập đủ dữ liệu rồi mới chuẩn hóa T theo tập đó."""
+    """Lọc điều kiện (kể cả giới hạn phút cả chuyến) rồi chấm S = 0.6P + 0.4C."""
     if not isinstance(tags_by_plan, dict):
         raise ValueError("tags_by_plan must be a dictionary")
     if trip_time_limit_minutes is not None:
@@ -271,7 +254,7 @@ def _score_feasible(evaluations, interests, tags_by_plan, profile, trip_time_lim
         cost = calculate_cost_score(cost_data.get("total_cost"), cost_data.get("budget"))
         components = {"P_current": current, "P_history": historical,
                       "alpha": profile["alpha"], "P_personalized": personal,
-                      "C": cost, "T": None}
+                      "C": cost}
         missing = []
         if current is None:
             missing.append("P_current")
@@ -279,8 +262,6 @@ def _score_feasible(evaluations, interests, tags_by_plan, profile, trip_time_lim
             missing.append("P_history")
         if cost is None:
             missing.append("C")
-        if minutes is None:
-            missing.append("T")
         tag_set = _tag_set(tags) if tags is not None else set()
         item = {
             "planId": plan_id, "score": None, "score100": None,
@@ -292,19 +273,13 @@ def _score_feasible(evaluations, interests, tags_by_plan, profile, trip_time_lim
             item.update(status="FEASIBLE", scoringStatus="UNVERIFIED", missingComponents=missing)
             unscored.append(item)
         else:
-            eligible.append((item, minutes))
-    times = [minutes for _, minutes in eligible]
-    minimum = min(times) if times else None
-    maximum = max(times) if times else None
-    for item, minutes in eligible:
+            eligible.append(item)
+    for item in eligible:
         components = item["components"]
-        components["T"] = calculate_travel_score(
-            minutes, trip_time_limit_minutes, minimum, maximum,
-        )
-        item["score"] = calculate_total_score(components["P_personalized"], components["C"], components["T"])
+        item["score"] = calculate_total_score(components["P_personalized"], components["C"])
         item["score100"] = item["score"] * 100  # Chỉ đổi thang để hiển thị.
         item["scoringStatus"] = "SCORED"
-    return {"ranked": sort_scored_plans([item for item, _ in eligible]),
+    return {"ranked": sort_scored_plans(eligible),
             "unscored": unscored, "excluded": excluded}
 
 

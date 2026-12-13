@@ -9,7 +9,7 @@ from app.services.planning_service import rank_candidate_plans
 
 from app.algorithms.ranking import (
     build_history_profile, calculate_cost_score, calculate_personalized_preference,
-    calculate_preference_score, calculate_total_score, calculate_travel_score,
+    calculate_preference_score, calculate_total_score,
     _travel_minutes, rank_candidates,
 )
 
@@ -36,13 +36,22 @@ def test_current_preferences_and_total_formula():
     assert current == 0.8
     personal = calculate_personalized_preference(current, 0.3, 0.2)
     assert personal == pytest.approx(0.7)
-    assert calculate_total_score(personal, 0.5, 0.4) == pytest.approx(0.565)
+    # TPVA-93: S = 0.6 * 0.7 + 0.4 * 0.5 = 0.62.
+    assert calculate_total_score(personal, 0.5) == pytest.approx(0.62)
 
 
-def test_history_has_at_most_nine_percent_total_weight():
-    """Lịch sử tối đa đóng góp 0.45 * 0.2 = 0.09 vào S."""
+def test_history_has_at_most_twelve_percent_total_weight():
+    """Lịch sử tối đa đóng góp 0.6 * 0.2 = 0.12 vào S."""
     personal = calculate_personalized_preference(0, 1, 0.2)
-    assert calculate_total_score(personal, 0, 0) == pytest.approx(0.09)
+    assert calculate_total_score(personal, 0) == pytest.approx(0.12)
+
+
+def test_total_score_has_no_travel_component():
+    """TPVA-93: S chỉ gồm P và C; thiếu một trong hai thì không có điểm."""
+    assert calculate_total_score(1, 1) == pytest.approx(1)
+    assert calculate_total_score(0, 1) == pytest.approx(0.4)
+    assert calculate_total_score(None, 1) is None
+    assert calculate_total_score(1, None) is None
 
 
 @pytest.mark.parametrize("cost, budget, expected", [
@@ -52,17 +61,6 @@ def test_history_has_at_most_nine_percent_total_weight():
 def test_cost_formula_and_missing_values(cost, budget, expected):
     """Chi phí thiếu hoặc ngân sách 0 không được tự suy thành điểm 0/1."""
     assert calculate_cost_score(cost, budget) == expected
-
-
-@pytest.mark.parametrize("minutes, limit, low, high, expected", [
-    (20, 100, None, None, 0.8), (100, 100, None, None, 0),
-    (20, None, 20, 40, 1), (30, None, 20, 40, 0.5),
-    (40, None, 20, 40, 0), (20, None, 20, 20, 0.5),
-    (None, 100, None, None, None),
-])
-def test_travel_formula_and_neutral_tie(minutes, limit, low, high, expected):
-    """T được tính lại trong cùng lượt; một lịch hoặc bằng nhau nhận 0.5."""
-    assert calculate_travel_score(minutes, limit, low, high) == expected
 
 
 def test_ranker_never_accepts_a_client_feasible_flag(m4_case):
@@ -260,16 +258,31 @@ def test_rank_reports_verified_travel_minutes(m4_case):
 
 
 def test_rank_scores_plans_whose_travel_is_only_estimated(m4_case):
-    """M4-6: an estimated matrix row is enough for T; the score says it is estimated."""
+    """Estimated travel minutes are reported but do not enter S (TPVA-93)."""
     request, plan, dataset, supplemental = _rank_case(m4_case)
     dataset["travel_matrix"][0]["verificationStatus"] = "estimated"
     result = rank_candidates(request, [plan], dataset=dataset, supplemental_costs_by_plan=supplemental)
     assert result["unscored"] == [] and result["excluded"] == []
     item = result["ranked"][0]
     assert item["scoringStatus"] == "SCORED"
-    assert item["components"]["T"] == 0.5
+    assert "T" not in item["components"]
     assert item["travelMinutes"] == 20
     assert item["travelEstimated"] is True
+
+
+def test_missing_travel_minutes_do_not_block_scoring(m4_case):
+    """TPVA-93: plan FEASIBLE thiếu phút di chuyển vẫn được chấm, không vào unscored vì T."""
+    request, plan, dataset, supplemental = _rank_case(m4_case)
+    evaluation = {"planId": "p1", "status": "FEASIBLE",
+                  "components": {"cost": {"total_cost": 400, "budget": 500},
+                                 "travel": {"dailyTotals": [{"durationMin": None}]}}}
+    result = rank_candidates(request, [plan], dataset=dataset,
+                             supplemental_costs_by_plan=supplemental,
+                             evaluations_by_plan_id={"p1": evaluation})
+    assert result["unscored"] == []
+    item = result["ranked"][0]
+    assert item["travelMinutes"] is None
+    assert item["score"] == pytest.approx(0.6 * 1 + 0.4 * 0.2)
 
 
 def test_trip_time_limit_on_estimated_minutes_is_flagged(m4_case):

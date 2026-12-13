@@ -56,7 +56,7 @@ def test_valid_revision_recalculates_cost_and_score_without_mutation(m4_case):
     assert result["evaluation"]["components"]["cost"]["budget"] == 1000
     scored = result["ranking"]["ranked"][0]
     assert scored["components"]["C"] == 0.6
-    assert scored["score"] == pytest.approx(0.3 * 0.6 + 0.25 * 0.5)
+    assert scored["score"] == pytest.approx(0.4 * 0.6)  # Không có sở thích: P=0, S = 0.4C.
     assert (m4_case, revision) == before
     result["plan"]["days"][0]["activities"][0]["startTime"] = "00:00"
     assert original["days"][0]["activities"][0]["startTime"] == "08:00"
@@ -202,7 +202,8 @@ def test_preference_revision_reorders_all_candidates(comparison_case):
     ]})
     result = revalidate_revision(request, original, revision, **options)
     assert [item["planId"] for item in result["ranking"]["ranked"]] == ["p2", "p1"]
-    assert result["ranking"]["ranked"][0]["score"] == pytest.approx(0.545)
+    # p2 khớp nature (trọng số 4/5): S = 0.6 * 0.8 + 0.4 * 0.2.
+    assert result["ranking"]["ranked"][0]["score"] == pytest.approx(0.56)
     assert comparison_case == before
 
 
@@ -215,14 +216,16 @@ def test_budget_revision_rechecks_other_candidates_too(comparison_case):
     assert {item["planId"] for item in result["ranking"]["excluded"]} == {"p1", "p2"}
 
 
-def test_removed_candidate_does_not_leave_stale_time_minmax(comparison_case):
-    """Sau khi lịch sửa bị loại, lịch còn lại nhận T=.5 cho tập chỉ có một lịch."""
+def test_removed_candidate_leaves_only_the_remaining_plan(comparison_case):
+    """Sau khi lịch sửa bị loại, lịch còn lại được chấm lại chỉ bằng P và C."""
     request, original, peer, options = comparison_case
     revised = deepcopy(original)
     revised["days"][0]["activities"][1]["startTime"] = "08:30"
     result = revalidate_plan(request, revised, **options)
     assert [item["planId"] for item in result["ranking"]["ranked"]] == ["p2"]
-    assert result["ranking"]["ranked"][0]["components"]["T"] == 0.5
+    scored = result["ranking"]["ranked"][0]
+    assert "T" not in scored["components"]
+    assert scored["score"] == pytest.approx(0.6 * 0.2 + 0.4 * 0.2)
 
 
 def test_revised_activity_changes_interest_score(comparison_case):
@@ -233,7 +236,7 @@ def test_revised_activity_changes_interest_score(comparison_case):
     result = revalidate_plan(request, revised, **options)
     scored = next(item for item in result["ranking"]["ranked"] if item["planId"] == "p1")
     assert scored["components"]["P_current"] == 0.2
-    assert scored["score"] == pytest.approx(0.275)
+    assert scored["score"] == pytest.approx(0.6 * 0.2 + 0.4 * 0.2)
 
 
 def test_request_revision_accepts_a_newly_rebuilt_candidate(m4_case):

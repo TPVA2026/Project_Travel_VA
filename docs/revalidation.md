@@ -70,7 +70,7 @@ RevisionRequest; M3/UI cung cấp candidate đã sửa để kiểm tra trực t
 3. Dùng dataset hiện hành để kiểm tra lại ngân sách, ngày/giờ, giờ mở cửa,
    thời lượng tối thiểu, chặng và giới hạn di chuyển.
 4. Tính lại khả thi cho toàn bộ tập so sánh dưới request mới. Sau đó mới chấm
-   P hiện tại/lịch sử, C, T và S. Min/max thời gian dùng tập đủ dữ liệu mới.
+   P hiện tại/lịch sử, C và S = 0.6P + 0.4C (TPVA-93).
 5. Giới hạn phút cả chuyến, nếu có, được phản ánh cả vào evaluation và ranking;
    không trả trạng thái khả thi khi ranking đã phát hiện vi phạm giới hạn đó.
 

@@ -10,14 +10,16 @@ places that have a price, parseable opening hours and a leg in
 `travel_matrix.json`. With the evidence below, all three are `FEASIBLE` and
 ranked:
 
-| Plan | Travel (min, estimated) | C | T | P_current | Score |
+| Rank | Plan | Travel (min, estimated) | C | P_current | Score |
 |---|---|---|---|---|---|
-| A | 19 | 0.29 | 1.0 | 1.0 | 78.8 |
-| B | 33 | 0.36 | 0.6 | 1.0 | 70.8 |
-| C | 54 | 0.31 | 0.0 | 1.0 | 54.2 |
+| 1 | B | 33 | 0.36 | 1.0 | 74.4 |
+| 2 | C | 54 | 0.31 | 1.0 | 72.2 |
+| 3 | A | 19 | 0.29 | 1.0 | 71.8 |
 
-All plans match both interests, so the order is decided by travel time (T)
-and cost (C). Plan C is not the most expensive but travels the most, so it is last.
+Score uses `S = 0.6P + 0.4C` (TPVA-93). All plans match both interests, so the
+order is decided by cost (C) alone: B leaves the most budget. Travel minutes are
+still checked as hard constraints and reported, but no longer change the order
+(under the old formula with T, A ranked first at 78.8).
 
 No check was relaxed to produce this. The fixture adds two pieces of **test
 evidence** that the real dataset does not have yet. Both are applied only inside

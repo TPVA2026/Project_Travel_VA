@@ -3,8 +3,8 @@
 ## Phạm vi
 
 Chỉ chấm các kế hoạch đã qua kiểm tra `FEASIBLE`. Điểm tổng kết hợp mức phù hợp
-sở thích hiện tại/lịch sử, tiết kiệm chi phí và ít di chuyển. Ngân sách, lịch và
-giới hạn di chuyển vẫn là ràng buộc bắt buộc trước bước tính điểm.
+sở thích hiện tại/lịch sử và tiết kiệm chi phí. Ngân sách, lịch và giới hạn di
+chuyển vẫn là ràng buộc bắt buộc trước bước tính điểm.
 
 ## Công thức điểm tổng
 
@@ -12,14 +12,21 @@ Tất cả điểm thành phần và `score` tính nội bộ trong khoảng **0
 
 ```text
 P_personalized = (1 - alpha) * P_current + alpha * P_history
-S = 0.45 * P_personalized + 0.30 * C + 0.25 * T
+S = 0.6 * P_personalized + 0.4 * C
 score = S
 score100 = 100 * S  (chỉ để hiển thị)
 ```
 
-Không trộn các điểm C/T dạng 0–100 vào phép cộng trên; giá trị 0–100 tương ứng
+TPVA-93 (quyết định nhóm 13/12/2026): bỏ điểm di chuyển T khỏi công thức (trước đây
+`S = 0.45P + 0.30C + 0.25T`). Lý do: thời gian giữa các điểm trong dataset gần như
+toàn bộ là số ước lượng (20 km/h, haversine x 1,3), không đủ tin để làm tiêu chí xếp
+hạng; plan thiếu số phút còn bị đẩy vào `unscored`. Trọng số mới giữ nguyên tỉ lệ
+P:C cũ (0.45:0.30 = 3:2). Thời gian di chuyển vẫn được kiểm tra như **ràng buộc bắt
+buộc** trong feasibility (`TRANSFER_GAP`, `TRAVEL_LIMIT`, `TRIP_TIME_LIMIT`).
+
+Không trộn các điểm C dạng 0–100 vào phép cộng trên; giá trị 0–100 tương ứng
 là 100 lần điểm nội bộ. Bằng S giữ thứ tự đầu vào, không làm tròn trước khi sắp.
-Thiếu thành phần bắt buộc thì `score=null`, không tự chia lại trọng số.
+Thiếu thành phần bắt buộc (P hoặc C) thì `score=null`, không tự chia lại trọng số.
 
 ## P hiện tại
 
@@ -43,7 +50,7 @@ P_current = tổng trọng số các sở thích khớp / tổng trọng số s�
 Ví dụ: culture priority 1, nature priority 4. Kế hoạch chỉ đáp ứng culture có
 `P_current = 4 / (4 + 1) = 0.8`; chỉ đáp ứng nature có P bằng 0.2.
 
-- Không có sở thích hiện tại: P_current=0; vẫn tính C/T và lịch sử nếu có.
+- Không có sở thích hiện tại: P_current=0; vẫn tính C và lịch sử nếu có.
 - Thiếu nhãn của sở thích cần kiểm tra: P_current=null, không coi là điểm 0.
 
 ## Lịch sử và alpha
@@ -62,7 +69,7 @@ Chỉ đếm planId khác nhau, tag thuộc danh mục hỗ trợ, không rỗng
 Mỗi tag chỉ tính một lần trong một lịch. Trọng số lịch sử của tag bằng số lịch
 có tag đó. P_history bằng tổng trọng số tag khớp của lịch mới chia tổng trọng số
 tag lịch sử. Khi alpha=0, P_history không cần có giá trị. Ở alpha=0.2, phần lịch
-sử tối đa là `0.45 * 0.2 = 0.09`, tương đương 9 điểm trên thang 100.
+sử tối đa là `0.6 * 0.2 = 0.12`, tương đương 12 điểm trên thang 100.
 Module nhận lịch sử từ bên gọi, không tự ghi lịch sử hoặc lấy danh tính từ client.
 
 ## C — tiết kiệm chi phí
@@ -76,7 +83,7 @@ Ví dụ chi 400 trên ngân sách 500 -> C=0.2 (20 điểm trên thang 100).
 Ngân sách bằng 0 làm tỷ lệ không xác định: C=null và lịch chuyển vào `unscored`.
 Clamp không thay thế kiểm tra vượt ngân sách trước đó.
 
-## T — ít di chuyển
+## Thời gian di chuyển — chỉ là ràng buộc và thông tin, không vào điểm
 
 Tổng phút lấy từ `components.travel.dailyTotals[].durationMin` đã đối chiếu
 dataset, không dùng trực tiếp số AI đưa ra. Phạm vi là các chặng di chuyển
@@ -89,30 +96,14 @@ tổng phút gồm cả số ước lượng từ `travel_matrix.json` (`estimat
 - Mỗi mục trong `ranked`/`unscored` có `travelMinutes` (tổng phút hoặc `null`) và
   `travelEstimated` (`true` nếu có ngày dùng số ước lượng) để UI ghi
   "travel time is estimated".
-- Lý do `TRIP_TIME_LIMIT` dựa trên số ước lượng có thêm `estimated: true`.
-- Chỉ khi một ngày hoàn toàn thiếu số liệu (`durationMin: null`) thì T mới là
-  `null` và plan nằm trong `unscored` với `missingComponents` chứa `T`.
+- TPVA-93: thiếu phút di chuyển **không** còn làm plan rơi vào `unscored`;
+  `travelMinutes` chỉ là `null`.
 
-Nếu có giới hạn phút **cả chuyến** được xác nhận, truyền `trip_time_limit_minutes`:
-
-```text
-T = clamp(1 - total_minutes / trip_time_limit_minutes, 0, 1)
-```
-
-Giới hạn phải hữu hạn, dương. Lịch vượt giới hạn bị loại `INFEASIBLE` trước chấm
+Nếu có giới hạn phút **cả chuyến** được xác nhận, truyền `trip_time_limit_minutes`.
+Giới hạn phải hữu hạn, dương. Lịch vượt giới hạn bị loại `INFEASIBLE`
+(`TRIP_TIME_LIMIT`, có `estimated: true` nếu dựa trên số ước lượng) trước khi chấm
 điểm. Không tự dùng giới hạn daily/betweenActivities/fromDeparture làm giới hạn
 cả chuyến vì chúng có phạm vi khác nhau.
-
-Nếu không có giới hạn cả chuyến:
-
-```text
-T = (t_max - t) / (t_max - t_min)
-```
-
-t_min/t_max chỉ lấy từ các lịch FEASIBLE đủ P, C và tổng phút (xác minh hoặc ước lượng) trong
-cùng lượt. Lịch bị loại hoặc thiếu dữ liệu chấm không làm thay đổi tập chuẩn hóa.
-Nếu chỉ có một lịch hoặc mọi lịch có cùng thời gian: T=0.5 (50 điểm trên thang 100).
-Thiếu phút di chuyển thì T=null, không tự coi là 0 phút.
 
 ## Nhãn từ dữ liệu
 
@@ -150,7 +141,7 @@ result = rank_candidates(
     selected_history=[
         {"planId": "OLD_PLAN", "interestTags": ["culture", "nature"]},
     ],  # Lịch đã chọn có nhãn đáng tin cậy, lấy đúng user từ backend.
-    trip_time_limit_minutes=None,  # None -> dùng min–max trong lượt hiện tại.
+    trip_time_limit_minutes=None,  # Giới hạn phút cả chuyến (ràng buộc), None = không có.
 )
 ```
 
@@ -162,8 +153,8 @@ Kết quả là dict:
 
 - `ranked`: chỉ kế hoạch FEASIBLE có đủ dữ liệu cho công thức S.
   Mỗi mục có `planId`, `score` (0–1), `score100`, `matchedInterests`,
-  `scoringStatus`, `usableHistoryCount` và `components`.
-- `components`: `P_current`, `P_history`, `alpha`, `P_personalized`, `C`, `T`.
+  `scoringStatus`, `usableHistoryCount`, `travelMinutes`, `travelEstimated` và `components`.
+- `components`: `P_current`, `P_history`, `alpha`, `P_personalized`, `C` (không còn `T`).
 - `unscored`: kế hoạch FEASIBLE nhưng thiếu dữ liệu; có `missingTagPlaceIds`,
   `missingComponents` và điểm null.
 - `excluded`: kế hoạch INFEASIBLE/UNVERIFIED; trả trạng thái và lý do từ bộ đánh giá.
@@ -180,11 +171,10 @@ phát sinh ValueError; tầng API cần xử lý các lỗi này khi tích hợp
 - `build_history_profile(selected_history)`: suy tần suất tag và chọn alpha.
 - `calculate_personalized_preference(current_score, history_score, alpha)`: ghép hai điểm P.
 - `calculate_cost_score(total_cost, trip_budget)`: tính C trong khoảng 0–1.
-- `calculate_travel_score(...)`: tính T bằng giới hạn cả chuyến hoặc min–max.
-- `calculate_total_score(personalized_preference, cost_score, travel_score)`: tính S.
+- `calculate_total_score(personalized_preference, cost_score)`: tính S = 0.6P + 0.4C.
 - `sort_scored_plans(scored_plans)`: trả danh sách mới sắp theo điểm giảm dần.
 - `rank_plans(evaluations, interests, tags_by_plan, selected_history=None,
-  trip_time_limit_minutes=None)`: ghép các bước nhỏ, cần cả chi phí và phút đã xác minh.
+  trip_time_limit_minutes=None)`: ghép các bước nhỏ, cần chi phí đã xác minh.
 
 Các hàm nhỏ nhận sở thích dạng chuỗi để luyện tập hoặc dạng `{type, priority}`
 của schema chung. `rank_plans` chỉ dùng cho kết quả nội bộ đã tin cậy và nhãn đã

@@ -52,20 +52,24 @@ def test_at_least_two_feasible_plans_are_scored_and_ranked(evidence_dataset):
     for item in ranked:
         assert item["scoringStatus"] == "SCORED"
         assert 0 <= item["score"] <= 1
-        for key in ("C", "T", "P_current"):
+        for key in ("C", "P_current"):
             assert item["components"][key] is not None
+        assert "T" not in item["components"]
     scores = [item["score"] for item in ranked]
     assert scores == sorted(scores, reverse=True)
 
 
-def test_ranking_order_is_explained_by_cost_and_travel(evidence_dataset):
-    """Same preference match, so the order comes from C and T, not hidden factors."""
+def test_ranking_order_is_explained_by_cost(evidence_dataset):
+    """Same preference match, so with S = 0.6P + 0.4C (TPVA-93) the order comes from C only.
+
+    Travel minutes are still reported (estimated) but no longer change the order:
+    A travels least yet ranks last because it leaves the least budget.
+    """
     by_id = {item["planId"]: item for item in _rank()["ranked"]}
     a, b, c = by_id["A"], by_id["B"], by_id["C"]
     assert a["components"]["P_current"] == b["components"]["P_current"] == c["components"]["P_current"]
-    # A travels least; C travels most and scores lowest even though it is not the most expensive.
+    assert b["components"]["C"] > c["components"]["C"] > a["components"]["C"]
     assert a["travelMinutes"] < b["travelMinutes"] < c["travelMinutes"]
-    assert a["components"]["T"] > b["components"]["T"] > c["components"]["T"]
     assert all(item["travelEstimated"] for item in (a, b, c))
 
 
