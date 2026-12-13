@@ -1045,6 +1045,25 @@ export default function TravelForm({ onValidated } = {}) {
 
   return (
     <form ref={formRef} key={formKey} className="planner compact-form simple-request-form question-form" onSubmit={onSubmit} onInput={onInput} noValidate>
+      <div className="actions request-actions">
+        {errors.form && <p className="error" role="alert" id="request-form-error" tabIndex={-1}>{errors.form}</p>}
+        <BusIllustration progress={progress} />
+        <div className="request-footer">
+          <button className="request-link" type="button" onClick={clearForm}>Clear form</button>
+          <div className="request-footer-right">
+            <p className="completion-label" aria-live="polite">{progress}% complete</p>
+            <button className="primary request-next" type="submit" disabled={sending}>
+              {step === REVIEW ? (sending ? "Creating plans…" : "Create itinerary") : (
+                <>
+                  {nextLabel}
+                  <Icon name="arrowRight" size={15} className="request-next-arrow" />
+                </>
+              )}
+            </button>
+          </div>
+        </div>
+      </div>
+
       <div className={`wizard-stage${step === REVIEW ? " wizard-stage--review" : ""}`}>
         <div className="wizard-main">
           {step > 0 && (
@@ -1384,25 +1403,6 @@ export default function TravelForm({ onValidated } = {}) {
             </div>
           </aside>
         )}
-      </div>
-
-      <div className="actions request-actions">
-        {errors.form && <p className="error" role="alert" id="request-form-error" tabIndex={-1}>{errors.form}</p>}
-        <BusIllustration progress={progress} />
-        <div className="request-footer">
-          <button className="request-link" type="button" onClick={clearForm}>Clear form</button>
-          <div className="request-footer-right">
-            <p className="completion-label" aria-live="polite">{progress}% complete</p>
-            <button className="primary request-next" type="submit" disabled={sending}>
-              {step === REVIEW ? (sending ? "Creating plans…" : "Create itinerary") : (
-                <>
-                  {nextLabel}
-                  <Icon name="arrowRight" size={15} className="request-next-arrow" />
-                </>
-              )}
-            </button>
-          </div>
-        </div>
       </div>
     </form>
   );
