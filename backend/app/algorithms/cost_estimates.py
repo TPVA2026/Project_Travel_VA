@@ -108,7 +108,7 @@ def estimated_accommodation(request, plan, dataset):
         return None
     hotel = hotels[0]
     price = _amount(hotel.get("pricePerRoomNightVnd"))
-    if not price:
+    if price is None:  # 0 is a real (free) price; only a missing price is unknown
         return None
     capacity = hotel.get("capacityAdults")
     assumed = not (isinstance(capacity, int) and not isinstance(capacity, bool) and capacity > 0)
@@ -163,7 +163,7 @@ def estimated_transport(request, plan, dataset):
 
     fares = [r for r in dataset.get("transport", []) if isinstance(r, dict)
              and r.get("destinationId") == plan.get("destinationId") and starts_here(r)
-             and (_known(r) or _estimated(r)) and _amount(r.get("price"))
+             and (_known(r) or _estimated(r)) and _amount(r.get("price")) is not None
              and r.get("priceScope") == "perPerson"
              and (not modes or r.get("kindOfTransport") in modes)]
     if not fares:

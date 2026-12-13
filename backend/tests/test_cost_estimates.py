@@ -70,6 +70,28 @@ def test_known_hotel_price_counts_as_a_normal_price():
     assert item["amountVnd"] == 500000 and item["estimated"] is False
 
 
+def test_free_hotel_counts_as_zero_not_missing():
+    dataset = {"hotels": [{"id": "h1", "pricePerRoomNightVnd": 0, "capacityAdults": 2,
+                           "priceStatus": "KNOWN"}]}
+    item = estimated_accommodation({"durationDays": 2, "travelers": {"count": 2}}, {"hotelId": "h1"}, dataset)
+    assert item["amountVnd"] == 0 and item["estimated"] is False
+
+
+def test_hotel_without_a_price_stays_missing():
+    dataset = {"hotels": [{"id": "h1", "pricePerRoomNightVnd": None, "priceStatus": "KNOWN"}]}
+    assert estimated_accommodation({"durationDays": 2, "travelers": {"count": 2}},
+                                   {"hotelId": "h1"}, dataset) is None
+
+
+def test_free_fare_counts_as_zero_not_missing():
+    dataset = {"transport": [{"id": "t1", "from": "Hà Nội", "to": "Huế", "destinationId": "H",
+                              "price": 0, "priceScope": "perPerson", "priceStatus": "KNOWN",
+                              "kindOfTransport": "bus"}]}
+    request = {"departureLocation": "Hà Nội", "durationDays": 2, "travelers": {"count": 2}}
+    item = estimated_transport(request, {"destinationId": "H"}, dataset)
+    assert item["referenceId"] == "t1" and item["amountVnd"] == 0
+
+
 def lam_dong_case(budget):
     dataset = load_dataset("VN_68")
     hotel = next(h for h in dataset["hotels"] if h.get("pricePerRoomNightVnd"))
