@@ -1,3 +1,5 @@
+import logging
+
 from fastapi import APIRouter, Depends
 from app.auth import AuthenticatedUser, get_optional_user
 from app.services.ai.trip_history import get_trip_history
@@ -22,6 +24,7 @@ from app.services.planning_service import (
 )
 
 router = APIRouter()
+logger = logging.getLogger("uvicorn.error")
 
 
 def _trip_target(request: dict, user) -> tuple[str | None, JSONResponse | None]:
@@ -335,7 +338,7 @@ def pipeline_stream(
         if destination:
             history = get_trip_history(user.id, destination)
 
-        print("[TRIP HISTORY] Matched trips:", len(history), flush=True)
+        logger.info("[TRIP HISTORY] Matched trips: %d", len(history))
 
     def events():
         def emit(kind, **fields):
@@ -409,8 +412,7 @@ def pipeline_stream(
                         rejection_reasons.append("DUPLICATE_THEME")
 
                     if rejection_reasons:
-                        import logging
-                        logging.getLogger("uvicorn.error").info(
+                        logger.info(
                             "[AI] CANDIDATE_REJECTED reasons=%s",
                             rejection_reasons,
                         )
