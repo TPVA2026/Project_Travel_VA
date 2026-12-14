@@ -126,8 +126,8 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(initialThreadText.includes("2 travelers"), false, "Unreached default traveler count is not shown before visiting step 2");
     assert.equal(initialThreadText.includes("5,000,000"), false, "Unreached default budget is not shown before visiting step 2");
     assert.equal(doc.querySelector(".wizard-chat-header"), null, "Outer TRIP SUMMARY / Your trip so far header is removed");
-    assert.equal(doc.querySelectorAll("#request-thread-list .wizard-thread-bubble").length, 4, "All 4 unreached steps render classic question bubbles initially");
-    assert.ok(doc.querySelector("#request-thread-list .wizard-thread-bubble.is-active .wizard-chat-current-pill"), "Current step question bubble shows Current pill");
+    assert.equal(doc.querySelectorAll("#request-thread-list .wizard-thread-bubble-pair").length, 4, "All 4 unreached steps render Q+A bubble pairs initially");
+    assert.ok(doc.querySelector("#request-thread-list .wizard-thread-bubble-pair.is-active .wizard-chat-current-pill"), "Current step question bubble shows Current pill");
     await click("Next");
     assertStep(0, "Empty departure stays on the first question");
     assert.equal(field("departureLocation").getAttribute("aria-invalid"), "true");
@@ -636,7 +636,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(active(), "departureLocation");
     assert.equal(field("departureLocation").value, "");
     assert.equal(field("destination").value, "");
-    assert.equal(doc.querySelectorAll("#request-thread-list .wizard-thread-bubble").length, 4);
+    assert.equal(doc.querySelectorAll("#request-thread-list .wizard-thread-bubble-pair").length, 4);
     assert.equal(doc.querySelector(".wizard-route-answer"), null);
     assert.deepEqual(runtimeErrors, [], "Uncaught DOM runtime errors must fail this test");
   } finally {
