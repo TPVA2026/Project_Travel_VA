@@ -867,6 +867,7 @@ export function normalizePipelineError(error, stage = "pipeline") {
     serverCode === "NO_CANDIDATES" ||
     serverCode === "INSUFFICIENT_CANDIDATES"
   ) code = "NO_CANDIDATES"
+  else if (serverCode === "NETWORK") code = "NETWORK"
   else if (status === 504 || serverCode === "TIMEOUT") code = "TIMEOUT"
   else if (status === 429 || serverCode === "RATE_LIMIT") code = "RATE_LIMIT"
   else if (status === 503) code = "AI_BUSY"
@@ -1186,7 +1187,11 @@ export async function streamItineraryPipeline(payload, opts = {}) {
     const event = JSON.parse(line)
     opts.onEvent?.(event)
     if (event.type === 'complete') finalResult = event.result
-    if (event.type === 'error') throw pipelineError(event.code, event.message)
+    if (event.type === 'error') {
+      throw pipelineError(event.code, event.message, {
+        details: event.details,
+      })
+    }
   }
   try {
     while (true) {

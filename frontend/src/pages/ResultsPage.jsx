@@ -124,6 +124,14 @@ function aiErrorCopy(error) {
         'The assistant did not return a usable itinerary. No sample plan was substituted.',
     }
   }
+  if (code === 'NETWORK') {
+    return {
+      title: 'Connection to the AI service failed',
+      message:
+        'The assistant could not connect to the AI service or receive its response. Please try again in a moment.',
+    }
+  }
+
   if (code === 'TIMEOUT') {
     return {
       title: 'The assistant took too long',

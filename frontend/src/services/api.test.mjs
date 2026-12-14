@@ -1188,3 +1188,20 @@ test('CandidateComparison renders Price unverified instead of 0 VND when known_t
     await cleanup()
   }
 })
+
+
+test('NETWORK errors retain their backend error code', async () => {
+  const { normalizePipelineError } = await import('./api.js')
+
+  const error = normalizePipelineError({
+    status: 502,
+    message: 'Connection failed',
+    body: {
+      error: 'NETWORK',
+    },
+  })
+
+  assert.equal(error.code, 'NETWORK')
+  assert.equal(error.status, 502)
+  assert.equal(error.message, 'Connection failed')
+})
