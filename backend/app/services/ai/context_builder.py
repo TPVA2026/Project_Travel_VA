@@ -173,35 +173,59 @@ def _empty() -> dict:
     return {"destinations": [], "attractions": [], "dining": [], "travelMatrix": []}
 
 
-def _rank_places(places: list, request: dict) -> list:
-    """Rank supported places by preference match, evidence and data completeness."""
+def _rank_places(
+    places: list,
+    request: dict,
+    *,
+    is_dining: bool = False,
+) -> list:
+    """Rank supported places by preferences, evidence and completeness."""
+
     preferences = request.get("preferences") or {}
     if not isinstance(preferences, dict):
         preferences = {}
 
-    interests = preferences.get("interests", request.get("interests", []))
+    interests = preferences.get(
+        "interests", request.get("interests", [])
+    )
     if not isinstance(interests, list):
         interests = []
 
     terms = []
-
     for value in interests:
         if isinstance(value, dict):
             value = value.get("type")
-
         if isinstance(value, str) and value.strip():
             terms.append(value.casefold().strip())
 
-    dining_preferences = request.get("dining") or {}
-    if isinstance(dining_preferences, dict):
-        likes = dining_preferences.get("likes") or []
-        if isinstance(likes, list):
-            terms.extend(
-                value.casefold().strip()
-                for value in likes
-                if isinstance(value, str) and value.strip()
-            )
+    avoid_terms = []
 
+    if is_dining:
+        dining_preferences = preferences.get("dining")
+
+        # Support legacy requests when standard dining is absent.
+        if dining_preferences is None:
+            dining_preferences = request.get("dining") or {}
+
+        if isinstance(dining_preferences, dict):
+            preferred = dining_preferences.get(
+                "preferred", dining_preferences.get("likes", [])
+            )
+            avoid = dining_preferences.get("avoid", [])
+
+            if isinstance(preferred, list):
+                terms.extend(
+                    value.casefold().strip()
+                    for value in preferred
+                    if isinstance(value, str) and value.strip()
+                )
+
+            if isinstance(avoid, list):
+                avoid_terms = [
+                    value.casefold().strip()
+                    for value in avoid
+                    if isinstance(value, str) and value.strip()
+                ]
 
     def score(place):
         data = place.model_dump(by_alias=True)
@@ -214,14 +238,23 @@ def _rank_places(places: list, request: dict) -> list:
         ).casefold()
 
         matches = sum(term in searchable for term in terms)
+        avoided = sum(term in searchable for term in avoid_terms)
+
         source = str(data.get("source") or "")
         curated = source != "OpenTripMap"
+
         completeness = sum(
             data.get(key) is not None
             for key in ("durationMin", "priceVnd", "avgPricePerPersonVnd")
         )
 
-        return (-matches, -int(curated), -completeness, place.id)
+        return (
+            avoided,
+            -matches,
+            -int(curated),
+            -completeness,
+            place.id,
+        )
 
     return sorted(places, key=score)
 
@@ -383,7 +416,7 @@ def build_context(
 
         attractions = curated + imported[:_imported_limit(request, len(curated))]
 
-    dining = _rank_places(dining, request)
+    dining = _rank_places(dining, request, is_dining=True)
 
     hotels = _unique(
         _parse(_Record, dataset.get("hotels"), "hotel"),
