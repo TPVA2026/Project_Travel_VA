@@ -459,7 +459,15 @@ def pipeline_stream(
                         or exc.code in {'TIMEOUT', 'NETWORK'}
                     )
 
-                    if transient:
+                    if exc.code in {'TIMEOUT', 'NETWORK'}:
+                        stop_generation = True
+
+                        logger.warning(
+                            "[AI] PIPELINE_STOP code=%s reason=transport_failure",
+                            error_code,
+                        )
+
+                    elif transient:
                         transient_failures += 1
                         concurrency = 1
 

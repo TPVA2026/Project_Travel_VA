@@ -84,6 +84,67 @@ def _compact_prompt_dataset(dataset):
     return result
 
 
+def _encode_route_place_ids(dataset: dict) -> dict:
+    """Compact route IDs without changing route values."""
+    keys = ("travelMatrix", "planningTravelTimes")
+    tables = {}
+
+    for key in keys:
+        table = dataset.get(key)
+
+        if table is None:
+            continue
+
+        if not isinstance(table, dict):
+            return dataset
+
+        columns = table.get("columns", [])
+        rows = table.get("rows", [])
+
+        if columns[:2] != ["from", "to"]:
+            return dataset
+
+        if any(
+            not isinstance(row, list)
+            or len(row) != len(columns)
+            or not isinstance(row[0], str)
+            or not isinstance(row[1], str)
+            for row in rows
+        ):
+            return dataset
+
+        tables[key] = table
+
+    ids = sorted({
+        pid
+        for table in tables.values()
+        for row in table["rows"]
+        for pid in row[:2]
+    })
+
+    if not ids:
+        return dataset
+
+    index = {
+        pid: i
+        for i, pid in enumerate(ids)
+    }
+
+    result = dict(dataset)
+    result["routePlaceIds"] = ids
+
+    for key, table in tables.items():
+        result[key] = {
+            **table,
+            "rows": [
+                [index[row[0]], index[row[1]], *row[2:]]
+                for row in table["rows"]
+            ],
+        }
+
+    return result
+
+
 def _prompt_dataset(dataset: dict) -> dict:
     """Drop notes, coordinates and cross-place distance lists the model must not copy."""
     legs = dataset.get("travelMatrix", dataset.get("travel_matrix")) or []
@@ -323,9 +384,30 @@ def build_prompt(
     if not request.get("additionalRequirements"):
         request.pop("additionalRequirements", None)
 
+    prompt_dataset = dataset
+
+    if isinstance(dataset, dict):
+        if compact_dataset or compact_repair:
+            prompt_dataset = _compact_prompt_dataset(dataset)
+        else:
+            prompt_dataset = _prompt_dataset(dataset)
+
+        if (
+            compact_dataset
+            and not compact_repair
+            and repair_plan is None
+            and revision_plan is None
+        ):
+            prompt_dataset = _encode_route_place_ids(
+                prompt_dataset
+            )
+
+            if request.get("durationDays") == 1:
+                prompt_dataset.pop("hotels", None)
+
     prompt = (
         f"TRAVEL_REQUEST:\n{json.dumps(request, ensure_ascii=False, separators=(",", ":"))}\n\n"
-        f"DATASET:\n{json.dumps((_compact_prompt_dataset(dataset) if compact_dataset or compact_repair else _prompt_dataset(dataset)) if isinstance(dataset, dict) else dataset, ensure_ascii=False, separators=(",", ":"))}"
+        f"DATASET:\n{json.dumps(prompt_dataset, ensure_ascii=False, separators=(",", ":"))}"
     )
 
     if theme_hint:
@@ -496,6 +578,10 @@ DATASET ENCODING:
 - Match each value to its corresponding column by position.
 - Null means unavailable or unknown, never zero or free.
 - Preserve original place IDs exactly.
+- When routePlaceIds exists, the first two values in each travelMatrix and planningTravelTimes row are zero-based indices into routePlaceIds.
+- Decode those indices before planning transfers.
+- Without routePlaceIds, route endpoints are original place IDs.
+- Always return original string placeIds in activities, never numeric route indices.
 
 COMPACT OUTPUT:
 - Return exactly durationDays days in chronological order.

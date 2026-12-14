@@ -576,3 +576,173 @@ def test_stream_recovers_after_transient_503(monkeypatch):
     assert result["pipelineStatus"] == "COMPLETE"
     assert len(result["candidates"]) == 3
     assert result["warnings"] == []
+
+
+def test_stream_stops_after_transport_failure(monkeypatch):
+    from app.services.ai.freemodel_client import AIError
+
+    request = {"durationDays": 1}
+
+    monkeypatch.setattr(
+        itineraries,
+        "validate_travel_request",
+        lambda x: type("R", (), {
+            "model_dump": lambda self, **kwargs: request
+        })()
+    )
+
+    monkeypatch.setattr(
+        "app.services.planning_service._load_planning_dataset",
+        lambda req: {}
+    )
+
+    for code, phase in [
+        ("TIMEOUT", "ReadTimeout"),
+        ("TIMEOUT", "ConnectTimeout"),
+        ("NETWORK", "ConnectError"),
+        ("NETWORK", "ReadError"),
+    ]:
+        calls = []
+
+        def generate(req, ds, **kwargs):
+            calls.append(1)
+
+            raise AIError(
+                code,
+                "Simulated transport failure",
+                details={"phase": phase}
+            )
+
+        monkeypatch.setattr(
+            itineraries,
+            "generate_candidate",
+            generate
+        )
+
+        with TestClient(app) as client:
+            response = client.post(
+                "/itineraries/pipeline-stream",
+                json={"request": request, "count": 1}
+            )
+
+        assert response.status_code == 200
+
+        events = [
+            json.loads(line)
+            for line in response.text.splitlines()
+            if line.strip()
+        ]
+
+        assert len(calls) == 1
+        assert events[-1]["type"] == "error"
+        assert events[-1]["code"] == code
+        assert events[-1]["details"]["phase"] == phase
+
+
+def test_stream_preserves_candidates_after_timeout(monkeypatch):
+    from app.services.ai.freemodel_client import AIError
+
+    request = {"durationDays": 1}
+
+    monkeypatch.setattr(
+        itineraries, "validate_travel_request",
+        lambda x: type("R", (), {
+            "model_dump": lambda self, **kwargs: request
+        })()
+    )
+
+    monkeypatch.setattr(
+        "app.services.planning_service._load_planning_dataset",
+        lambda req: {}
+    )
+
+    calls = []
+    lock = Lock()
+
+    def generate(req, ds, **kwargs):
+        with lock:
+            calls.append(1)
+            index = len(calls)
+
+        if index == 2:
+            raise AIError(
+                "TIMEOUT",
+                "Simulated read timeout",
+                details={"phase": "ReadTimeout"}
+            )
+
+        return {
+            "planId": f"p{index}",
+            "days": [
+                {
+                    "dayNumber": 1,
+                    "activities": [
+                        {"placeId": f"place-{index}-{k}"}
+                        for k in range(4)
+                    ]
+                }
+            ]
+        }
+
+    monkeypatch.setattr(
+        itineraries, "generate_candidate", generate
+    )
+
+    monkeypatch.setattr(
+        "app.services.ai.itinerary_generator._candidate_signature",
+        lambda plan: plan["planId"]
+    )
+
+    monkeypatch.setattr(
+        itineraries, "evaluate_plan",
+        lambda req, plan: {"status": "FEASIBLE"}
+    )
+
+    monkeypatch.setattr(
+        itineraries, "rank_candidate_plans",
+        lambda req, plans: {
+            "ranked": [],
+            "unscored": [],
+            "excluded": []
+        }
+    )
+
+    with TestClient(app) as client:
+        response = client.post(
+            "/itineraries/pipeline-stream",
+            json={"request": request, "count": 2}
+        )
+
+    assert response.status_code == 200
+
+    events = [
+        json.loads(line)
+        for line in response.text.splitlines()
+        if line.strip()
+    ]
+
+    candidates = [
+        event for event in events
+        if event["type"] == "candidate"
+    ]
+
+    assert len(calls) == 2
+    assert len(candidates) == 1
+    assert events[-1]["type"] == "complete"
+
+    result = events[-1]["result"]
+
+    assert result["pipelineStatus"] == "PARTIAL"
+    assert len(result["candidates"]) == 1
+
+    assert result["candidates"][0]["planId"] == (
+        candidates[0]["candidate"]["planId"]
+    )
+
+    codes = {
+        warning["code"]
+        for warning in result["warnings"]
+    }
+
+    assert "TIMEOUT" in codes
+    assert "INSUFFICIENT_CANDIDATES" in codes
