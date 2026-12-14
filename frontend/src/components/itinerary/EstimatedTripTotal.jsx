@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { fmtMoney, roundVnd100k } from '../../services/mockData.js'
+import { fmtMoney, roundVnd100k } from '../../utils/money.js'
 import { formatMissingCostList } from '../../services/tripEstimate.js'
 import Icon from '../common/Icon.jsx'
 

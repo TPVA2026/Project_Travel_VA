@@ -234,39 +234,7 @@ export const MOCK_PLANS = [
   },
 ]
 
-// Currency and formatting helper (null = unverified, NEVER converted to 0)
-import { fmtMoney, knownTotal, roundVnd100k } from '../utils/money.js'
-
-// Kept as re-exports for older imports; new code should import from utils/money.js.
-export { fmtMoney, knownTotal, roundVnd100k }
-
-/**
- * Asynchronously fetch destination recommendations from mock response.
- * Simulates network latency, error scenarios, and empty states.
- */
-export async function fetchDestinationRecommendations({ delay = 350, shouldFail = false, empty = false } = {}) {
-  await new Promise((resolve) => setTimeout(resolve, delay))
-
-  if (shouldFail) {
-    throw new Error('Failed to fetch destination recommendations. Please check your network and try again.')
-  }
-
-  if (empty) {
-    return {
-      status: 'SUCCESS',
-      data: [],
-      total: 0,
-      timestamp: new Date().toISOString(),
-    }
-  }
-
-  return {
-    status: 'SUCCESS',
-    data: MOCK_PLANS,
-    total: MOCK_PLANS.length,
-    timestamp: new Date().toISOString(),
-  }
-}
+import { knownTotal } from '../utils/money.js'
 
 /**
  * Asynchronously fetch plan details by ID from mock response.
