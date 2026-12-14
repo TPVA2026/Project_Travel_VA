@@ -1333,14 +1333,7 @@ export default function TravelForm({ onValidated } = {}) {
         </div>
 
         {step !== REVIEW && (
-          <aside className="wizard-summary-panel wizard-chat-panel" aria-label="Trip summary">
-            <header className="wizard-chat-header">
-              <div className="wizard-chat-header-top">
-                <span>TRIP SUMMARY</span>
-                <span className="wizard-chat-status">DRAFT</span>
-              </div>
-              <h2 className="wizard-chat-title">Your trip so far</h2>
-            </header>
+          <aside className="wizard-summary-panel" aria-label="Trip summary">
             <ol id="request-thread-list" className="request-thread wizard-thread">
               {summaryItems.map(item => {
                 const isCurrent = item.step === step;
@@ -1367,26 +1360,26 @@ export default function TravelForm({ onValidated } = {}) {
                         </span>
                       </button>
                     ) : (
-                      <div
-                        className={`wizard-thread-bubble ${isCurrent ? "is-active" : "is-upcoming"}`}
-                        aria-current={isCurrent ? "step" : undefined}
-                      >
-                        <span className="request-thread-q">
+                      <>
+                        <div
+                          className={`wizard-thread-bubble ${isCurrent ? "is-active" : "is-upcoming"}`}
+                          aria-current={isCurrent ? "step" : undefined}
+                        >
                           <span>{item.question}</span>
                           {isCurrent && <span className="wizard-chat-current-pill" aria-hidden="true">Current</span>}
-                        </span>
-                        <span className={`request-thread-pending${isCurrent && item.livePreview ? " is-live" : ""}`}>
-                          {isCurrent && item.livePreview ? item.livePreview : "Not added yet"}
-                        </span>
-                      </div>
+                        </div>
+                        {isCurrent && item.livePreview && (
+                          <span className="request-thread-a is-live-preview">
+                            <span className="request-thread-a-text">{item.livePreview}</span>
+                          </span>
+                        )}
+                      </>
                     )}
                   </li>
                 );
               })}
             </ol>
-            <div className="wizard-chat-footer">
-              <p className="wizard-summary-note">Click any completed answer bubble to edit it.</p>
-            </div>
+            <p className="wizard-summary-note">Your answers appear here so you can review and edit them.</p>
           </aside>
         )}
       </div>

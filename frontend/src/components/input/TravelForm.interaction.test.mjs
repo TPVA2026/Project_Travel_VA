@@ -125,7 +125,9 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     const initialThreadText = doc.getElementById("request-thread-list").textContent;
     assert.equal(initialThreadText.includes("2 travelers"), false, "Unreached default traveler count is not shown before visiting step 2");
     assert.equal(initialThreadText.includes("5,000,000"), false, "Unreached default budget is not shown before visiting step 2");
-    assert.equal(doc.querySelectorAll("#request-thread-list .request-thread-pending").length, 4, "All 4 unreached chat bubbles show Not added yet initially");
+    assert.equal(doc.querySelector(".wizard-chat-header"), null, "Outer TRIP SUMMARY / Your trip so far header is removed");
+    assert.equal(doc.querySelectorAll("#request-thread-list .wizard-thread-bubble").length, 4, "All 4 unreached steps render classic question bubbles initially");
+    assert.ok(doc.querySelector("#request-thread-list .wizard-thread-bubble.is-active .wizard-chat-current-pill"), "Current step question bubble shows Current pill");
     await click("Next");
     assertStep(0, "Empty departure stays on the first question");
     assert.equal(field("departureLocation").getAttribute("aria-invalid"), "true");
@@ -305,12 +307,11 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.ok(doc.body.textContent.includes("Choose one"));
     assert.equal(doc.querySelector(".preference-tag-groups"), null, "Quick preferences tags removed from Step 3");
     assert.equal(doc.querySelector(".wizard-skip-btn"), null, "Skip optional button removed from Step 3");
-    // Chat bubble summary shows all 4 pairs with answered steps editable and current step active.
+    // Classic chat bubble summary shows all 4 pairs with answered steps editable and current step highlighted.
     assert.equal(doc.querySelectorAll("#request-thread-list .request-thread-pair").length, 4);
-    assert.equal(doc.querySelector(".wizard-chat-title")?.textContent, "Your trip so far");
-    assert.equal(doc.querySelector(".wizard-chat-status")?.textContent, "DRAFT");
+    assert.equal(doc.querySelector(".wizard-chat-header"), null);
     assert.ok(doc.querySelector(".request-thread-pair.is-current .wizard-chat-current-pill"));
-    assert.equal(doc.querySelector(".wizard-summary-note")?.textContent, "Click any completed answer bubble to edit it.");
+    assert.equal(doc.querySelector(".wizard-summary-note")?.textContent, "Your answers appear here so you can review and edit them.");
     const threadItems = [...doc.querySelectorAll(".request-thread-item")];
     assert.equal(threadItems.length, 3);
     const placesItem = threadItems.find(node => node.textContent.includes("Where are you traveling"));
@@ -635,7 +636,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(active(), "departureLocation");
     assert.equal(field("departureLocation").value, "");
     assert.equal(field("destination").value, "");
-    assert.equal(doc.querySelectorAll("#request-thread-list .request-thread-pending").length, 4);
+    assert.equal(doc.querySelectorAll("#request-thread-list .wizard-thread-bubble").length, 4);
     assert.equal(doc.querySelector(".wizard-route-answer"), null);
     assert.deepEqual(runtimeErrors, [], "Uncaught DOM runtime errors must fail this test");
   } finally {

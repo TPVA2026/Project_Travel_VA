@@ -350,106 +350,18 @@
   outline-offset: 1px;
 }
 
-.wizard-summary-panel.wizard-chat-panel {
-  position: relative;
-  justify-content: flex-start;
-  width: 100%;
-  min-height: 0;
-  gap: 0;
-  padding: 0;
-  border: 1px solid #efe9df;
-  border-radius: 20px;
-  background: #f8f5ef;
-  overflow: hidden;
-}
-
-.wizard-chat-header {
+.plan-page .question-form .request-thread-pair {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 15px 18px 16px;
-  background: #16263b;
-  color: #ffffff;
-}
-
-.wizard-chat-header-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   gap: 8px;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 16px;
-  letter-spacing: 0.02em;
 }
 
-.wizard-chat-status {
-  padding: 3px 9px;
-  border-radius: 999px;
-  background: #ffffff;
-  color: #16263b;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 15px;
-}
-
-.plan-page .planner .wizard-chat-title {
-  display: block;
-  margin: 0;
-  color: #ffffff;
-  font-size: 22px;
-  font-weight: 700;
-  line-height: 29px;
-  letter-spacing: -0.01em;
-}
-
-.plan-page .question-form .wizard-chat-panel .request-thread.wizard-thread {
-  gap: 10px;
-  max-height: none;
-  padding: 14px;
-  background: #f8f5ef;
-  overflow: visible;
-}
-
-.plan-page .question-form .wizard-chat-panel .request-thread-pair {
-  display: flex;
-  flex-direction: column;
-}
-
-.plan-page .question-form .wizard-chat-panel .wizard-thread-bubble {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 5px;
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: transparent;
-}
-
-.plan-page .question-form .wizard-chat-panel .request-thread-item {
-  gap: 5px;
-}
-
-.plan-page .question-form .wizard-chat-panel .request-thread-q {
+.plan-page .question-form .request-thread-q,
+.plan-page .question-form .wizard-thread-bubble {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-  max-width: 90%;
-  padding: 7px 11px;
-  border: 1px solid #e6dfd2;
-  border-radius: 14px 14px 14px 4px;
-  background: #ffffff;
-  color: #172f49;
-  font-size: 12.5px;
-  font-weight: 700;
-  line-height: 1.35;
-}
-
-.plan-page .question-form .wizard-chat-panel .request-thread-pair.is-upcoming:not(.is-current) .request-thread-q {
-  background: #f3efe8;
-  color: #4e5d6c;
 }
 
 .wizard-chat-current-pill {
@@ -462,24 +374,7 @@
   line-height: 16px;
 }
 
-.plan-page .question-form .wizard-chat-panel .request-thread-a {
-  max-width: 92%;
-  padding: 8px 12px;
-  border-radius: 14px 14px 4px 14px;
-  background: var(--rv-terra);
-  color: #ffffff;
-  font-size: 13.5px;
-  font-weight: 700;
-  line-height: 1.4;
-}
-
-.plan-page .question-form .wizard-chat-panel .request-thread-item:hover .request-thread-a,
-.plan-page .question-form .wizard-chat-panel .request-thread-item:focus-visible .request-thread-a,
-.plan-page .question-form .wizard-chat-panel .request-thread-item.is-current .request-thread-a {
-  background: var(--rv-terra-dark);
-}
-
-.plan-page .question-form .wizard-chat-panel .request-thread-edit {
+.plan-page .question-form .request-thread-edit {
   margin-left: 4px;
   color: #ffffff;
   font-size: 12px;
@@ -488,48 +383,14 @@
   white-space: nowrap;
 }
 
-.plan-page .question-form .wizard-chat-panel .request-thread-pending {
-  align-self: flex-end;
-  max-width: 90%;
-  padding: 7px 11px;
-  border: 1px dashed #d5cdbf;
-  border-radius: 14px 14px 4px 14px;
-  background: #f3efe8;
-  color: #566371;
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.35;
-  overflow-wrap: anywhere;
-}
-
-.plan-page .question-form .wizard-chat-panel .request-thread-pending.is-live {
-  border-style: solid;
-  border-color: color-mix(in srgb, var(--rv-terra) 45%, transparent);
-  background: #fff7f0;
-  color: var(--rv-terra-dark);
-  font-weight: 700;
-}
-
-.plan-page .question-form .wizard-chat-panel .request-thread-pending .request-thread-plane {
-  color: var(--rv-terra-dark);
-}
-
 .wizard-route-answer {
   display: inline-flex;
   align-items: center;
   min-width: 0;
 }
 
-.wizard-chat-footer {
-  padding: 11px 16px 13px;
-  border-top: 1px dashed #d7d1c5;
-}
-
-.wizard-chat-footer .wizard-summary-note {
-  margin: 0;
+.wizard-summary-panel .wizard-summary-note {
   color: #4e5d6c;
-  font-size: 12px;
-  line-height: 17px;
 }
 
 .wizard-stage.wizard-stage--review {
