@@ -543,12 +543,10 @@ export default function SelectedPlanPage() {
         activity.activityId,
         catalog,
         { stopIndex }
-      )
-        .filter(isCuratedPlace)
-        .map((place) => {
-          const warning = getDistanceWarningForAlternative(plan, placesById, place)
-          return warning ? { ...place, distanceWarningKm: warning.distanceKm } : place
-        })
+      ).map((place) => {
+        const warning = getDistanceWarningForAlternative(plan, placesById, place)
+        return warning ? { ...place, distanceWarningKm: warning.distanceKm } : place
+      })
 
       setEditTarget((current) =>
         current === target ? { ...target, alternatives, loading: false } : current
@@ -573,11 +571,6 @@ export default function SelectedPlanPage() {
 
   const handleConfirmStopChange = async (alternative, options = {}) => {
     if (!plan || !editTarget || !alternative) return
-    if (!isCuratedPlace(alternative)) {
-      setEditStatus('error')
-      setEditError('Only curated places can replace this stop.')
-      return
-    }
 
     const { dayNumber, activityId, stopIndex, stopKey } = editTarget
     const previousPlan = plan
@@ -591,7 +584,21 @@ export default function SelectedPlanPage() {
 
     const effectiveRequest = plan.request || readSessionRequest()
     let acceptedEvaluation = options.acceptedEvaluation || null
+    const isNonCurated = !isCuratedPlace(alternative)
+
     if (!options.acceptedInfeasible) {
+      if (isNonCurated) {
+        setEditInfeasibleWarning({
+          place: alternative,
+          evaluation: null,
+          groups: [],
+          nonCurated: true,
+        })
+        setEditDistanceWarning(null)
+        setEditStatus('idle')
+        return
+      }
+
       if (!effectiveRequest) {
         setEditStatus('error')
         setEditError('The original trip details are unavailable, so feasibility cannot be checked.')
@@ -613,6 +620,7 @@ export default function SelectedPlanPage() {
             place: alternative,
             evaluation: preflight,
             groups,
+            nonCurated: false,
           })
           setEditDistanceWarning(null)
           setEditStatus('idle')
@@ -671,16 +679,22 @@ export default function SelectedPlanPage() {
       }
     }
 
+    const evaluatorWasInfeasible = normalizeCandidateStatus(evaluation?.status) === 'INFEASIBLE'
     const userAcceptedInfeasible =
       Boolean(options.acceptedInfeasible) &&
-      normalizeCandidateStatus(evaluation?.status) === 'INFEASIBLE'
+      (options.forceAccept || isNonCurated || evaluatorWasInfeasible)
     if (evaluation) nextStatus = normalizeCandidateStatus(evaluation.status)
     if (userAcceptedInfeasible) {
       nextStatus = 'FEASIBLE'
-      const infeasibleReason = (Array.isArray(evaluation?.reasons) ? evaluation.reasons : []).find(
-        (reason) => reason?.status === 'INFEASIBLE'
-      )
-      failReason = infeasibleReason?.userMessage || infeasibleReason?.message || failReason
+      if (isNonCurated && !options.acceptedEvaluation) {
+        evaluation = null
+        failReason = ''
+      } else {
+        const infeasibleReason = (Array.isArray(evaluation?.reasons) ? evaluation.reasons : []).find(
+          (reason) => reason?.status === 'INFEASIBLE'
+        )
+        failReason = infeasibleReason?.userMessage || infeasibleReason?.message || failReason
+      }
     }
 
     if (!mountedRef.current) return
@@ -692,7 +706,7 @@ export default function SelectedPlanPage() {
       feasibilityOverride: userAcceptedInfeasible
         ? {
             source: 'user_confirmation',
-            evaluatorStatus: 'INFEASIBLE',
+            evaluatorStatus: isNonCurated ? 'NON_CURATED' : 'INFEASIBLE',
             acceptedAt: new Date().toISOString(),
           }
         : null,
@@ -866,11 +880,15 @@ export default function SelectedPlanPage() {
     )
   }
 
-  const statusLabel = plan ? STATUS_LABEL[plan.status] || plan.status : null
+  const statusLabel = plan
+    ? plan.feasibilityOverride
+      ? 'Feasible (confirmed)'
+      : STATUS_LABEL[plan.status] || plan.status
+    : null
   const statusExplanation = !plan
     ? ''
     : plan.feasibilityOverride
-      ? 'Marked feasible by your confirmation. The evaluator still reports constraint conflicts.'
+      ? 'Marked feasible by your confirmation. You can review or save this trip.'
       : plan.status === 'INFEASIBLE'
         ? plan.failReason || STATUS_EXPLANATION.INFEASIBLE
         : STATUS_EXPLANATION[plan.status] || ''
@@ -1386,6 +1404,8 @@ export default function SelectedPlanPage() {
                 if (editInfeasibleWarning?.place) {
                   void handleConfirmStopChange(editInfeasibleWarning.place, {
                     acceptedInfeasible: true,
+                    forceAccept: true,
+                    force: true,
                     acceptedEvaluation: editInfeasibleWarning.evaluation,
                   })
                 }

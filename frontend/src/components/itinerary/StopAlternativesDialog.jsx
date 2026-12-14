@@ -112,7 +112,14 @@ export default function StopAlternativesDialog({
     .flatMap((group) => group.reasons || [])
     .map((reason) => reason.userMessage || reason.message || reason.code)
     .filter(Boolean)
-    .slice(0, 2)
+  const fallbackNonCuratedReason = infeasibleWarning?.nonCurated
+    ? ['This place is not in the curated list, so feasibility cannot be guaranteed.']
+    : []
+  const shownInfeasibleReasons = (
+    infeasibleWarning?.nonCurated
+      ? [...fallbackNonCuratedReason, ...infeasibleReasons]
+      : infeasibleReasons
+  ).slice(0, 3)
   const startLabel = activity?.startTime || activity?.start || ''
   const endLabel = activity?.endTime || activity?.end || ''
 
@@ -180,13 +187,17 @@ export default function StopAlternativesDialog({
               <div className="stop-dialog-warning-head">
                 <Icon name="alert" size={16} />
                 <strong>
-                  Changing to {cleanDisplayName(infeasibleWarning.place?.name)} makes this
-                  itinerary infeasible.
+                  {infeasibleWarning.nonCurated
+                    ? `Changing to ${cleanDisplayName(infeasibleWarning.place?.name)} can't be feasibility-checked.`
+                    : `Changing to ${cleanDisplayName(infeasibleWarning.place?.name)} makes this itinerary infeasible.`}
                 </strong>
               </div>
-              {infeasibleReasons.length > 0 ? (
+              <div className="stop-dialog-status-pill" aria-label={infeasibleWarning.nonCurated ? 'Status UNVERIFIED' : 'Status INFEASIBLE'}>
+                {infeasibleWarning.nonCurated ? 'UNVERIFIED' : 'INFEASIBLE'}
+              </div>
+              {shownInfeasibleReasons.length > 0 ? (
                 <ul className="stop-dialog-infeasible-reasons">
-                  {infeasibleReasons.map((reason, index) => (
+                  {shownInfeasibleReasons.map((reason, index) => (
                     <li key={index} title={reason}>{reason}</li>
                   ))}
                 </ul>

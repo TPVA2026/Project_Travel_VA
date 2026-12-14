@@ -899,7 +899,14 @@
 
 .plan-page .question-form .request-link {
   min-height: 38px;
-  padding: 6px 12px;
+  padding: 9px 12px;
+}
+
+@media (max-width: 860px) {
+  .plan-page .question-form .request-link {
+    min-width: 44px;
+    min-height: 44px;
+  }
 }
 
 .activity-details-toggle,
