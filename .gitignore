@@ -42,3 +42,10 @@ awesome-design-md/
 /9de63/
 graphify-out/
 .opencode/
+# TPVA-102: local outputs that must not be committed again
+/artifacts/
+/frontend/shots/
+/skills-lock.json
+/package-lock.json
+/tatus
+*.tar.gz
