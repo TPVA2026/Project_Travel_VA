@@ -340,6 +340,15 @@ def pipeline_stream(
 
         logger.info("[TRIP HISTORY] Matched trips: %d", len(history))
 
+    from app.services.ai.must_visit import (
+        resolve_must_visits,
+        check_must_visit_plan,
+    )
+
+    must_visit_ids, must_visit_warnings = resolve_must_visits(
+        request, dataset.get("attractions", []), dataset.get("destinations")
+    )
+
     def events():
         def emit(kind, **fields):
             return json.dumps({'type': kind, **fields}, ensure_ascii=False) + '\n'
@@ -430,8 +439,14 @@ def pipeline_stream(
                     except PlanningError as exc:
                         evaluation, status = None, 'UNVERIFIED'
                         warnings.append({'code': 'EVALUATION_UNAVAILABLE', 'planId': plan['planId'], 'message': exc.message})
+                    visit_warnings = check_must_visit_plan(
+                        plan, must_visit_ids
+                    )
+
                     candidate = {'planId': plan['planId'], 'plan': plan, 'status': status, 'evaluation': evaluation,
                                  'presentation': presentation(evaluation)}
+                    if visit_warnings:
+                        candidate['mustVisitWarnings'] = visit_warnings
                     candidates.append(candidate)
                     trip_fields = {}
                     if trip_id is not None:
@@ -533,6 +548,12 @@ def pipeline_stream(
             ):
                 error = last_generation_error
 
+            if must_visit_warnings:
+                error = {
+                    **error,
+                    'mustVisitWarnings': must_visit_warnings,
+                }
+
             yield emit('error', **error)
             return
         try:
@@ -541,6 +562,15 @@ def pipeline_stream(
         except PlanningError as exc:
             ranking = {'ranked': [], 'unscored': [], 'excluded': []}
             warnings.append({'code': 'RANKING_UNAVAILABLE', 'message': exc.message})
+        warnings.extend(must_visit_warnings)
+
+        for candidate in candidates:
+            for warning in candidate.get('mustVisitWarnings', []):
+                warnings.append({
+                    **warning,
+                    'planId': candidate['planId'],
+                })
+
         primary = primary_candidate(candidates)
         result = {'pipelineStatus': 'PARTIAL' if warnings else 'COMPLETE',
                   'generator': 'ai', 'candidates': candidates, 'ranking': ranking,
