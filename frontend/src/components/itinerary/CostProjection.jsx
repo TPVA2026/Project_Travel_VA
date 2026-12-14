@@ -1,4 +1,4 @@
-import { fmtMoney } from '../../services/mockData.js'
+import { fmtMoney } from '../../utils/money.js'
 import { getCostItems } from '../../services/api.js'
 
 export default function CostProjection({ projection, estimatedItems = [], compact = false }) {

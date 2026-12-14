@@ -204,7 +204,7 @@ test('checklist items follow the available stay, transport, and activity data', 
   assert.equal(transportItems[0].title, 'Confirm transport prices')
 })
 
-import { fmtMoney, roundVnd100k } from './mockData.js'
+import { fmtMoney, roundVnd100k } from '../utils/money.js'
 
 test('roundVnd100k rounds >= 50,000 up to 100,000 and < 50,000 down to 00,000', () => {
   assert.equal(roundVnd100k(4180952), 4200000)

@@ -1,4 +1,4 @@
-import { fmtMoney, knownTotal } from '../../services/mockData.js'
+import { fmtMoney, knownTotal } from '../../utils/money.js'
 import Icon from '../common/Icon.jsx'
 import CostProjection from './CostProjection.jsx'
 

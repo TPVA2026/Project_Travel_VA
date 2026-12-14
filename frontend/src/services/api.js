@@ -2,9 +2,9 @@ import { getTokenUser as getPipelineUser } from './authSession.js';
 // TODO(M6): API client for the backend. The browser must never hold third-party API credentials.
 export const API_BASE = import.meta.env?.VITE_API_BASE ?? "/api";
 
-import { MOCK_PLANS, roundVnd100k } from "./mockData.js";
+import { roundVnd100k } from "../utils/money.js";
 
-export { knownTotal, fmtMoney, roundVnd100k } from "./mockData.js";
+export { knownTotal, fmtMoney, roundVnd100k } from "../utils/money.js";
 
 export {
   getSelectedPlanId,
@@ -19,11 +19,15 @@ import { getSelectedPlan, getSelectedPlanId, setSelectedPlan, clearSelectedPlan 
 import { getAuthToken } from "./authSession.js";
 import { toCanonicalCandidatePlan } from "./itineraryEdit.js";
 
-const SAMPLE_PLAN_IDS = new Set(
-  MOCK_PLANS.flatMap((plan) => [plan.id, plan.planId])
-    .filter(Boolean)
-    .map(String)
-);
+// IDs of the bundled sample plans (services/mockData.js MOCK_PLANS), listed here
+// so the API client does not import mock data.
+const SAMPLE_PLAN_IDS = new Set([
+  "p1", "plan-ha-giang-01",
+  "p2", "plan-hcmc-02",
+  "p3", "plan-hoi-an-03",
+  "p4", "plan-hue-04",
+  "p5", "plan-ninh-binh-05",
+]);
 
 /**
  * One-time cleanup for the removed sample plan. Earlier builds could save the
