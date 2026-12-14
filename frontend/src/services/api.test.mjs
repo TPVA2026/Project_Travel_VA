@@ -40,6 +40,7 @@ import {
   safeSourceUrl,
   rankItineraries,
   runItineraryPipeline,
+  persistEditedCandidateInSession,
   VERIFICATION_CHECKS,
 } from './api.js'
 
@@ -52,6 +53,50 @@ const plan = {
   planId: 'p1', title: 'Trip', destinationId: 'H', days: [],
   missingData: [], assumptions: [],
 }
+
+test('persisted user feasibility override keeps FEASIBLE plan status and INFEASIBLE evaluation', () => {
+  const previousWindow = globalThis.window
+  const cache = new Map([
+    ['tpva-ai-plan', JSON.stringify({
+      pipeline: {
+        candidates: [{
+          planId: 'p1',
+          plan: { planId: 'p1' },
+          status: 'INFEASIBLE',
+          evaluation: { status: 'INFEASIBLE' },
+        }],
+      },
+    })],
+  ])
+  globalThis.window = {
+    sessionStorage: {
+      getItem: (key) => cache.get(key) || null,
+      setItem: (key, value) => cache.set(key, String(value)),
+    },
+  }
+
+  try {
+    const evaluation = {
+      status: 'INFEASIBLE',
+      reasons: [{ status: 'INFEASIBLE', code: 'TRANSFER_GAP' }],
+    }
+    const updatedPlan = {
+      planId: 'p1',
+      status: 'FEASIBLE',
+      evaluation,
+      feasibilityOverride: { source: 'user_confirmation', evaluatorStatus: 'INFEASIBLE' },
+    }
+
+    assert.equal(persistEditedCandidateInSession('p1', updatedPlan, evaluation), true)
+    const saved = JSON.parse(cache.get('tpva-ai-plan'))
+    assert.equal(saved.pipeline.candidates[0].status, 'FEASIBLE')
+    assert.equal(saved.pipeline.candidates[0].plan.feasibilityOverride.source, 'user_confirmation')
+    assert.equal(saved.pipeline.candidates[0].evaluation.status, 'INFEASIBLE')
+  } finally {
+    if (previousWindow === undefined) delete globalThis.window
+    else globalThis.window = previousWindow
+  }
+})
 
 function candidatePlan(planId, placeId, placeIds = null) {
   const ids = Array.isArray(placeIds) ? placeIds : [placeId]

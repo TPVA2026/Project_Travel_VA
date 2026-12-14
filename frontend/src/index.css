@@ -11981,6 +11981,66 @@ body {
   margin-top: 1px;
 }
 
+.stop-dialog-warning {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #f0d7a8;
+  border-radius: var(--rv-radius-md);
+  background: var(--rv-amber-soft);
+  color: var(--rv-ink);
+}
+
+.stop-dialog-infeasible {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #f3c3bd;
+  border-radius: var(--rv-radius-md);
+  background: var(--rv-red-soft);
+  color: var(--rv-ink);
+}
+
+.stop-dialog-warning-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: var(--rv-red);
+}
+
+.stop-dialog-warning-head .icon {
+  flex: none;
+  margin-top: 2px;
+}
+
+.stop-dialog-warning-text {
+  margin: 0;
+  color: var(--rv-ink);
+  font-size: 0.85rem;
+}
+
+.stop-dialog-infeasible-reasons {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 0.84rem;
+}
+
+.stop-dialog-infeasible-reasons li {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.stop-dialog-risk {
+  color: var(--rv-red);
+  font-size: 0.84rem;
+}
+
 .stop-dialog-actions {
   display: flex;
   flex: none;
