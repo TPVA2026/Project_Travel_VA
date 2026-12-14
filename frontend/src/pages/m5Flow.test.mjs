@@ -18,6 +18,7 @@ async function loadBundledModule(entryPath) {
       platform: 'browser',
       jsx: 'automatic',
       define: { 'import.meta.env': '{}' },
+      loader: { '.png': 'dataurl', '.jpg': 'dataurl', '.webp': 'dataurl' },
       outfile,
       external: ['react', 'react-dom', 'react-router-dom', 'react/jsx-runtime', 'leaflet'],
       logLevel: 'silent',
@@ -430,5 +431,173 @@ test('EstimatedTripTotal aligns total to sum of 100k-rounded categories when cat
   } finally {
     await act(async () => root.unmount())
     await rm(loaded.outDir, { recursive: true, force: true })
+  }
+})
+
+test('TPVA-126: openSampleWelcomeItinerary stores canonical tpva-travel-request and valid plan schema', async () => {
+  const dom = setupDom('http://localhost/welcome')
+  const [sampleLoaded, estimateLoaded, editLoaded] = await Promise.all([
+    loadBundledModule('../data/sampleWelcomePlan.js'),
+    loadBundledModule('../services/tripEstimate.js'),
+    loadBundledModule('../services/itineraryEdit.js'),
+  ])
+  try {
+    sampleLoaded.mod.openSampleWelcomeItinerary()
+    const savedReq = JSON.parse(dom.window.sessionStorage.getItem('tpva-travel-request') || 'null')
+    const savedAi = JSON.parse(dom.window.sessionStorage.getItem('tpva-ai-plan') || 'null')
+    assert.ok(savedReq?.preferences?.destination, 'Uses canonical tpva-travel-request with preferences.destination')
+    assert.equal(savedReq?.budget?.amount, 5000000)
+    assert.ok(Array.isArray(savedAi?.pipeline?.candidates) && savedAi.pipeline.candidates.length === 1)
+    assert.equal(dom.window.sessionStorage.getItem('tpva-trip-request'), null)
+
+    const estimate = estimateLoaded.mod.getPlanEstimate(sampleLoaded.mod.SAMPLE_WELCOME_PLAN)
+    assert.equal(estimate.estimatedTotal, 3200000)
+    assert.equal(estimate.complete, true)
+    assert.equal(
+      editLoaded.mod.activityCategory(sampleLoaded.mod.SAMPLE_WELCOME_PLAN.days[0].activities[0]),
+      'sightseeing'
+    )
+  } finally {
+    await Promise.all([
+      rm(sampleLoaded.outDir, { recursive: true, force: true }),
+      rm(estimateLoaded.outDir, { recursive: true, force: true }),
+      rm(editLoaded.outDir, { recursive: true, force: true }),
+    ])
+  }
+})
+
+test('TPVA-128 & TPVA-129: SignInPage legal modal uses trips-shell classes and rejects malformed JSON backups', async () => {
+  const dom = setupDom('http://localhost/signin')
+  const [{ createRoot }, { MemoryRouter }, authLoaded, signInLoaded] = await Promise.all([
+    import('react-dom/client'),
+    import('react-router-dom'),
+    loadBundledModule('../auth/AuthContext.jsx'),
+    loadBundledModule('./SignInPage.jsx'),
+  ])
+
+  const root = createRoot(dom.window.document.getElementById('root'))
+  try {
+    await act(async () => {
+      root.render(
+        React.createElement(
+          authLoaded.mod.AuthProvider,
+          null,
+          React.createElement(MemoryRouter, { initialEntries: ['/signin'] }, React.createElement(signInLoaded.mod.default))
+        )
+      )
+    })
+
+    // TPVA-128: legal modal classes match trips-shell.css
+    const termsBtn = [...dom.window.document.querySelectorAll('button')].find((b) =>
+      b.textContent.trim().toLowerCase() === 'terms'
+    )
+    assert.ok(termsBtn)
+    await act(async () => { termsBtn.click() })
+    assert.ok(dom.window.document.querySelector('.new-trip-dialog-eyebrow'))
+    assert.ok(dom.window.document.querySelector('.new-trip-dialog-copy'))
+    assert.ok(dom.window.document.querySelector('.new-trip-dialog-actions'))
+    assert.ok(dom.window.document.querySelector('.new-trip-btn--save'))
+
+    // TPVA-129: reject malformed selectedPlan string in JSON backup
+    const fileInput = dom.window.document.querySelector('input[type="file"]')
+    assert.ok(fileInput)
+    const badBackup = JSON.stringify({
+      trips: [{ id: 'bad-trip-1', selectedPlan: 'corrupt-string' }],
+    })
+    Object.defineProperty(fileInput, 'files', {
+      value: [{ text: async () => badBackup }],
+      configurable: true,
+    })
+    await act(async () => {
+      fileInput.dispatchEvent(new dom.window.Event('change', { bubbles: true }))
+    })
+    assert.equal(dom.window.localStorage.getItem('tpva_local_trips'), null)
+    const feedback = dom.window.document.querySelector('.signin-backup-status')?.textContent || ''
+    assert.ok(feedback.includes('No valid saved trips'), `Expected rejection notice, got: ${feedback}`)
+  } finally {
+    await act(async () => root.unmount())
+    await Promise.all([
+      rm(authLoaded.outDir, { recursive: true, force: true }),
+      rm(signInLoaded.outDir, { recursive: true, force: true }),
+    ])
+  }
+})
+
+test('TPVA-130 & TPVA-139: saved ?trip= view hides Remove button and avoids duplicate place catalog fetch', async () => {
+  const dom = setupDom('http://localhost/selected?trip=saved-1')
+  dom.window.localStorage.setItem(
+    'tpva_local_trips',
+    JSON.stringify([
+      {
+        id: 'saved-1',
+        title: 'Hue Heritage Trip',
+        destination: 'Huế',
+        updatedAt: '2026-12-14T10:00:00Z',
+        selectedPlan: {
+          id: 'plan-saved-1',
+          planId: 'plan-saved-1',
+          title: 'Hue Heritage Trip',
+          destinationId: 'H',
+          destination: 'Huế',
+          status: 'FEASIBLE',
+          evaluation: { status: 'FEASIBLE', reasons: [], components: { cost: { status: 'FEASIBLE', known_total: 200000, missing_costs: [] } } },
+          days: [
+            {
+              dayNumber: 1,
+              date: '2026-12-20',
+              activities: [
+                { activityId: 'ATTR_H_01', placeId: 'ATTR_H_01', name: 'Tomb of Khai Dinh', type: 'sightseeing', startTime: '08:00', endTime: '10:00', estimatedCostVnd: 150000, costStatus: 'KNOWN' },
+              ],
+            },
+          ],
+        },
+      },
+    ])
+  )
+
+  let placeFetchCount = 0
+  globalThis.fetch = async (url) => {
+    if (String(url).startsWith('/api/v1/places')) {
+      placeFetchCount += 1
+      return {
+        ok: true,
+        json: async () => ({
+          places: [{ id: 'ATTR_H_01', name: 'Tomb of Khai Dinh', type: 'sightseeing', destinationId: 'H', priceVnd: 150000, costStatus: 'KNOWN' }],
+        }),
+      }
+    }
+    return { ok: true, json: async () => ({}) }
+  }
+
+  const [{ createRoot }, { MemoryRouter }, authLoaded, pageLoaded] = await Promise.all([
+    import('react-dom/client'),
+    import('react-router-dom'),
+    loadBundledModule('../auth/AuthContext.jsx'),
+    loadBundledModule('./SelectedPlanPage.jsx'),
+  ])
+
+  const root = createRoot(dom.window.document.getElementById('root'))
+  try {
+    await act(async () => {
+      root.render(
+        React.createElement(
+          authLoaded.mod.AuthProvider,
+          null,
+          React.createElement(MemoryRouter, { initialEntries: ['/selected?trip=saved-1'] }, React.createElement(pageLoaded.mod.default))
+        )
+      )
+    })
+
+    // TPVA-130: no "Remove from your trip" button when opening ?trip=saved-1
+    assert.equal(dom.window.document.querySelector('.btn-remove'), null)
+    assert.ok(dom.window.document.querySelector('.chosen-notice')?.textContent.includes('Saved as your trip'))
+    // TPVA-139: SelectedPlanPage fetches catalog once; PlacesQuickView does not duplicate it
+    assert.equal(placeFetchCount, 1, `Expected 1 /api/v1/places request, got ${placeFetchCount}`)
+  } finally {
+    await act(async () => root.unmount())
+    await Promise.all([
+      rm(authLoaded.outDir, { recursive: true, force: true }),
+      rm(pageLoaded.outDir, { recursive: true, force: true }),
+    ])
   }
 })
