@@ -354,6 +354,20 @@ def build_context(
     if wanted is not None:
         attractions = [p for p in attractions if _destination_of(p) == wanted]
         dining = [p for p in dining if _destination_of(p) == wanted]
+    from app.services.ai.must_visit import resolve_must_visits
+
+    eligible_places = [
+        p.model_dump(by_alias=True)
+        for p in attractions
+    ]
+    must_visit_ids, must_visit_warnings = resolve_must_visits(
+        request, eligible_places
+    )
+
+    must_visit_places = {
+        p.id: p for p in attractions if p.id in must_visit_ids
+    }
+
     if limit_places and attractions:
         curated = [
             p for p in attractions
@@ -416,6 +430,13 @@ def build_context(
 
         attractions = curated + imported[:_imported_limit(request, len(curated))]
 
+    # Must-visits must survive imported-place ranking and limits.
+    included = {p.id for p in attractions}
+    for place_id in must_visit_ids:
+        if place_id not in included:
+            attractions.append(must_visit_places[place_id])
+            included.add(place_id)
+
     dining = _rank_places(dining, request, is_dining=True)
 
     hotels = _unique(
@@ -451,6 +472,10 @@ def build_context(
         "attractions": [_planning_place(p) for p in attractions],
         "dining": [_planning_place(p) for p in dining],
         "travelMatrix": [leg.model_dump(by_alias=True) for leg in legs],
+        **({"mustVisitPlaceIds": must_visit_ids}
+           if must_visit_ids else {}),
+        **({"mustVisitWarnings": must_visit_warnings}
+           if must_visit_warnings else {}),
         **({"hotels": [h.model_dump() for h in hotels]} if hotels else {}),
     }
 

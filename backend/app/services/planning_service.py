@@ -334,11 +334,20 @@ def run_itinerary_pipeline(
         ) from None
 
     dataset = _load_planning_dataset(normalized_request)
+
+    from app.services.ai.must_visit import (
+        resolve_must_visits,
+        check_must_visit_plan,
+    )
+
+    must_visit_ids, must_visit_warnings = resolve_must_visits(
+        normalized_request, dataset.get("attractions", []), dataset.get("destinations")
+    )
     plans = []
     seen = set()
     seen_ids: set[str] = set()
     similar_backups = []
-    warnings = []
+    warnings = list(must_visit_warnings)
     generation_error = None
     consecutive_failures = 0
     for _ in range(count * 3):
@@ -425,13 +434,26 @@ def run_itinerary_pipeline(
                 "planId": plan["planId"],
                 "message": exc.message,
             })
-        candidates.append({
+        visit_warnings = check_must_visit_plan(
+            plan, must_visit_ids
+        )
+
+        candidate = {
             "planId": plan["planId"],
             "status": status,
             "plan": plan,
             "evaluation": evaluation,
             "presentation": presentation(evaluation),
-        })
+        }
+
+        if visit_warnings:
+            candidate["mustVisitWarnings"] = visit_warnings
+            warnings.extend({
+                **warning,
+                "planId": plan["planId"],
+            } for warning in visit_warnings)
+
+        candidates.append(candidate)
 
     ranking = {"ranked": [], "unscored": [], "excluded": []}
     if rankable_plans:

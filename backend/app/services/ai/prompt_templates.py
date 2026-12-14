@@ -158,6 +158,10 @@ def _prompt_dataset(dataset: dict) -> dict:
            if dataset.get("geographicGroups") else {}),
         **({"mealOptions": dataset["mealOptions"]}
            if dataset.get("mealOptions") else {}),
+        **({"mustVisitPlaceIds": dataset["mustVisitPlaceIds"]}
+           if dataset.get("mustVisitPlaceIds") else {}),
+        **({"mustVisitWarnings": dataset["mustVisitWarnings"]}
+           if dataset.get("mustVisitWarnings") else {}),
         "travelMatrix": _compact_travel_matrix([
             _keep(item, _PROMPT_LEG_KEYS)
             for item in legs
@@ -409,6 +413,28 @@ def build_prompt(
         f"TRAVEL_REQUEST:\n{json.dumps(request, ensure_ascii=False, separators=(",", ":"))}\n\n"
         f"DATASET:\n{json.dumps(prompt_dataset, ensure_ascii=False, separators=(",", ":"))}"
     )
+
+    if isinstance(dataset, dict) and dataset.get("mustVisitPlaceIds"):
+        prompt += (
+            "\\n\\nMUST_VISIT_REQUIREMENTS:\\n"
+            + json.dumps(
+                dataset["mustVisitPlaceIds"],
+                ensure_ascii=False,
+            )
+            + "\\nThese are supported place IDs explicitly requested "
+              "by the user. Include them when a feasible schedule exists. "
+              "Never substitute an invented place."
+        )
+
+    if isinstance(dataset, dict) and dataset.get("mustVisitWarnings"):
+        prompt += (
+            "\\n\\nUNRESOLVED_MUST_VISITS:\\n"
+            + json.dumps(
+                dataset["mustVisitWarnings"],
+                ensure_ascii=False,
+            )
+            + "\\nDo not invent places for unresolved requests."
+        )
 
     if theme_hint:
         prompt += (
