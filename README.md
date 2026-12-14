@@ -1,185 +1,191 @@
-# Personalized Travel Planning Virtual Assistant
+# Personalized Travel Planning Virtual Assistant (TPVA)
 
-Course: Computational Thinking - Group 1. Prototype that collects travel requirements, generates candidate
-itineraries for selected areas of Vietnam with an LLM, then verifies cost/time/distance constraints deterministically.
+Course: Computational Thinking - Group 1. A prototype that collects travel requirements, asks an LLM
+for candidate itineraries in selected areas of Vietnam, then checks cost, opening hours, schedule
+and travel-time constraints with deterministic code. The LLM never decides whether a plan is
+feasible.
 
-## Structure
+## Requirements
 
-```text
-.
-├── .github/
-│   └── workflows/
-│       └── ci.yml
-├── backend/
-│   ├── app/
-│   │   ├── algorithms/               # Feasibility, costs, schedule/travel checks, ranking
-│   │   │   ├── cost_calculator.py
-│   │   │   ├── feasibility.py
-│   │   │   ├── ranking.py
-│   │   │   ├── schedule_validator.py
-│   │   │   └── travel_validator.py
-│   │   ├── api/                      # FastAPI route endpoints
-│   │   │   ├── destinations.py
-│   │   │   ├── itineraries.py
-│   │   │   └── requests.py
-│   │   ├── data/                     # Curated dataset & distance matrix
-│   │   │   ├── destinations.json
-│   │   │   ├── Hue/                  # One folder per destination (34 total)
-│   │   │   │   ├── attractions/      # sightseeing, culture, nature, relaxation
-│   │   │   │   ├── restaurants.json
-│   │   │   │   ├── accomodation.json
-│   │   │   │   └── transport.json
-│   │   │   ├── NhaTrang/              # Same four files, including empty []
-│   │   │   ├── DaNang/
-│   │   │   └── travel_matrix.json
-│   │   ├── schemas/                  # Pydantic schemas & JSON validation schemas
-│   │   │   ├── candidate_plan.py
-│   │   │   ├── candidate_plan.schema.json
-│   │   │   ├── itinerary.py
-│   │   │   ├── revision.py
-│   │   │   ├── travelRequest.fields.md
-│   │   │   ├── travelRequest.schema.json
-│   │   │   └── travel_request.py
-│   │   ├── services/                 # Business logic & LLM services
-│   │   │   ├── ai/
-│   │   │   │   ├── context_builder.py
-│   │   │   │   ├── freemodel_client.py
-│   │   │   │   ├── itinerary_generator.py
-│   │   │   │   └── prompt_templates.py
-│   │   │   ├── data_service.py
-│   │   │   ├── input_service.py
-│   │   │   └── planning_service.py
-│   │   └── main.py                   # FastAPI application entrypoint
-│   ├── scripts/
-│   ├── tests/                        # Unit and integration test suite
-│   │   ├── fixtures/
-│   │   ├── m3_fakes.py
-│   │   ├── test_ai.py
-│   │   ├── test_api.py
-│   │   ├── test_candidate_plan.py
-│   │   ├── test_data.py
-│   │   ├── test_feasibility.py
-│   │   ├── test_input.py
-│   │   └── test_ranking.py
-│   ├── .env.example
-│   ├── pytest.ini
-│   └── requirements.txt
-├── docs/                             # Design, specifications & test documentation
-│   ├── api_contract.md
-│   ├── architecture.md
-│   ├── feasibility_rules.md
-│   ├── m3-freemodel.md
-│   ├── m3-llm-comparison.md
-│   ├── m3-test-output.txt
-│   ├── problem_formulation.md
-│   └── test_scenarios.md
-├── frontend/                         # React + Vite web frontend
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── common/
-│   │   │   │   ├── ErrorMessage.jsx
-│   │   │   │   ├── Loading.jsx
-│   │   │   │   └── Navbar.jsx
-│   │   │   ├── comparison/
-│   │   │   │   └── PlanComparison.jsx
-│   │   │   ├── input/
-│   │   │   │   ├── PromptInput.jsx
-│   │   │   │   └── TravelForm.jsx
-│   │   │   └── itinerary/
-│   │   │       ├── ActivityCard.jsx
-│   │   │       ├── CostSummary.jsx
-│   │   │       └── ItineraryTimeline.jsx
-│   │   ├── pages/
-│   │   │   ├── HomePage.jsx
-│   │   │   ├── ResultsPage.jsx
-│   │   │   └── SelectedPlanPage.jsx
-│   │   ├── services/
-│   │   │   └── api.js
-│   │   ├── App.jsx
-│   │   ├── index.css
-│   │   └── main.jsx
-│   ├── index.html
-│   ├── package.json
-│   └── vite.config.js
-├── .gitignore
-└── README.md
-```
+- Python 3.11 or newer (CI runs 3.12 and 3.14)
+- Node.js 20 or newer, with npm
+- Optional: a FreeModel API key, needed only to generate itineraries
+- Optional: a Google OAuth Web client ID, needed only for Sign-In and server-side My Trips
 
-### Module Responsibilities
+## Quick start
 
-| Folder                                                              | Purpose                                               | Owner            |
-| ------------------------------------------------------------------- | ----------------------------------------------------- | ---------------- |
-| `frontend/`                                                       | React + Vite UI                                       | Thư Lê, Khánh |
-| `backend/app/main.py`, `api/`, `services/planning_service.py` | FastAPI app, endpoints, orchestration                 | ZT               |
-| `backend/app/schemas/`                                            | Pydantic schemas + CandidatePlan JSON schema          | Khánh           |
-| `backend/app/services/input_service.py`                           | Request validation/normalization                      | Khánh           |
-| `backend/app/services/data_service.py`, `backend/app/data/`     | Curated dataset + repository                          | Thư Anh         |
-| `backend/app/services/ai/`                                        | FreeModel client, context, prompts, candidate generation | Thiện           |
-| `backend/app/algorithms/`                                         | Feasibility, costs, schedule/travel checks, ranking   | Sand             |
-| `backend/tests/`                                                  | Each member tests their own module                    | all              |
-| `docs/`                                                           | Design and test documentation                         | all              |
-
-## Setup
-
-Place data is grouped by destination. `destinations.json` maps each destination
-ID to a readable `dataFolder` such as `Hue`, `NhaTrang` or `DaNang`. Each folder
-contains `attractions/` with four category files, `restaurants.json`, `accomodation.json` and
-`transport.json` (reference fares). See
-[dataset management](backend/app/data/README.md). Many attractions were
-originally imported from OpenTripMap; those snapshots are archived for
-provenance and the import tooling has been removed.
-
-Requires Python 3.11+ (backend) and Node 20+ (frontend only).
+### 1. Backend (FastAPI, port 3001)
 
 ```bash
-# backend
 cd backend
 python3 -m venv .venv
-source .venv/bin/activate
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env
-python -m pytest
+cp .env.example .env               # then edit .env, see "Configuration"
 python -m uvicorn app.main:app --reload --port 3001
 ```
 
-Set `FREEMODEL_API_KEY` in `backend/.env`, then restart the backend. FreeModel
-(`https://freemodel.in/v1`, model `gpt-6-luna`) is the only AI provider.
-Travel times come from the dataset's `travel_matrix.json`; there is no external
-routing service.
-Health check: http://localhost:3001/health, API docs: http://localhost:3001/docs
+- Health check: http://localhost:3001/health
+- Interactive API docs (OpenAPI): http://localhost:3001/docs
+
+The backend starts without an AI key. Validation, evaluation, ranking, places and trips work
+normally. Generation endpoints answer with a `CONFIG` error until `FREEMODEL_API_KEY` is set.
+
+### 2. Frontend (React + Vite, port 5173)
+
+In a second terminal:
 
 ```bash
-# frontend (new terminal)
 cd frontend
-npm install
+npm ci
+cp .env.example .env               # optional, only for Google Sign-In
 npm run dev
 ```
 
-Frontend: http://localhost:5173
+Open http://localhost:5173. The Vite dev server proxies `/api` and `/itineraries` to
+`http://localhost:3001`. Set `TRAVEL_API_ORIGIN` if the backend runs on another port.
 
-### Google Sign-In and My Trips
+## Configuration
 
-1. In Google Cloud Console, create an OAuth 2.0 **Web application** client. Add
-   `http://localhost:5173` to Authorized JavaScript origins. No client secret is
-   used by this app.
-2. Copy `backend/.env.example` to `backend/.env` and set `GOOGLE_CLIENT_ID`.
-3. Copy `frontend/.env.example` to `frontend/.env` and set
-   `VITE_GOOGLE_CLIENT_ID` to the same client ID, then restart Vite.
-4. Set `TRIPS_DATABASE_PATH` to a path on persistent storage for a deployed
-   instance. The local default is `backend/data/travel-va.sqlite3`.
+Copy the example files. **Never commit `.env` files or real keys.** `.gitignore` already excludes
+`.env` and `.env.*` (except `.env.example`), and CI fails on anything that looks like a Google API
+key.
 
-The browser sends the Google ID token as `Authorization: Bearer <token>` only to
-the Travel VA API. FastAPI validates its signature, issuer, expiry and audience,
-then derives ownership from Google's stable `sub` claim. Tokens and secrets are
-not logged or stored in the trips database.
+`backend/.env` (from `backend/.env.example`):
 
-## Rules
+| Variable | Purpose |
+| --- | --- |
+| `FREEMODEL_API_KEY` | FreeModel key. Leave empty to run without generation. Server-side only. |
+| `FREEMODEL_BASE_URL`, `FREEMODEL_MODEL` | Defaults: `https://freemodel.in/v1`, `gpt-6-luna` |
+| `FREEMODEL_TIMEOUT_MS`, `FREEMODEL_MAX_RETRIES` | Request timeout; at most one retry for transient HTTP errors |
+| `ALLOWED_ORIGIN` | Comma-separated frontend origins allowed by CORS |
+| `GOOGLE_CLIENT_ID` | OAuth Web client ID used to verify Google ID tokens |
+| `TRIPS_DATABASE_PATH` | SQLite file for saved trips (default `./data/travel-va.sqlite3`) |
 
-- Branch per task: `feat/<member>-<topic>`; merge through a reviewed pull request; one GitHub issue per task.
-- Never commit `.env` or any API key. The FreeModel key lives only in `backend/.env`; the frontend never sees it.
-- LLM output is a *candidate*: only the deterministic checks in `algorithms/` can mark a plan FEASIBLE.
-- Unknown prices/hours/travel times stay `null` ("No data available"); never treat them as 0.
+`frontend/.env` (from `frontend/.env.example`):
 
-For FreeModel configuration and verification, see
-[FreeModel integration (M3)](docs/m3-freemodel.md).
+| Variable | Purpose |
+| --- | --- |
+| `VITE_GOOGLE_CLIENT_ID` | Same client ID as the backend's `GOOGLE_CLIENT_ID` (public, not a secret) |
+| `VITE_API_BASE` | Optional. Only when the API is not served behind the same origin |
+
+### AI provider
+
+The only AI provider is **FreeModel** with the model **`gpt-6-luna`**
+(`backend/app/services/ai/freemodel_client.py`). There is no Gemini, OpenAI or external routing
+service in the code. Travel times come from the dataset's `travel_matrix.json`. The browser never
+sees the AI key. See [docs/m3-freemodel.md](docs/m3-freemodel.md).
+
+### Google Sign-In and My Trips (optional)
+
+1. In Google Cloud Console, create an OAuth 2.0 **Web application** client and add
+   `http://localhost:5173` to Authorized JavaScript origins. The app uses no client secret.
+2. Put the client ID in `backend/.env` (`GOOGLE_CLIENT_ID`) and `frontend/.env`
+   (`VITE_GOOGLE_CLIENT_ID`), then restart both servers.
+
+Without sign-in, chosen trips are saved in the browser's `localStorage` only. With sign-in, the
+browser sends the Google ID token as `Authorization: Bearer <token>` to this API only. The backend
+checks signature, issuer, expiry and audience, and keys ownership on Google's `sub` claim. Tokens
+are not logged or stored.
+
+## Running the tests
+
+```bash
+# Backend: every test under backend/tests (pytest.ini sets testpaths = tests)
+cd backend
+python -m pytest -q
+
+# Frontend: unit tests (node --test) and a production build
+cd frontend
+npm test
+npm run build
+```
+
+CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) runs the same commands on every push to
+`main` and on every pull request, plus a secret scan. Tests never call the real LLM. The one
+live-generation scenario is skipped without a key. Test scenarios and their latest results are in
+[docs/test_scenarios.md](docs/test_scenarios.md) and [docs/e2e_checklist.md](docs/e2e_checklist.md).
+
+## Project structure
+
+```text
+.
+├── .github/workflows/ci.yml     # Backend tests, frontend tests + build, secret scan
+├── backend/
+│   ├── app/
+│   │   ├── main.py              # FastAPI app, CORS, /health, /api/v1/info
+│   │   ├── auth.py              # Google ID token verification
+│   │   ├── api/                 # Routes: itineraries, requests, destinations, places, trips
+│   │   ├── algorithms/          # Deterministic checks (M4): cost, schedule, travel, feasibility, ranking
+│   │   ├── schemas/             # Pydantic models + JSON schemas (TravelRequest, CandidatePlan, revision)
+│   │   ├── services/            # Input validation, dataset loading, planning orchestration, trip store
+│   │   │   └── ai/              # FreeModel client, context building, prompts, generation, repair, revision
+│   │   └── data/                # Curated dataset, one folder per destination (see below)
+│   ├── scripts/                 # Acceptance runner and data helpers
+│   ├── tests/                   # pytest suite and fixtures
+│   ├── .env.example
+│   ├── pytest.ini
+│   └── requirements.txt
+├── frontend/
+│   ├── src/
+│   │   ├── pages/               # Welcome, Home (trip form), Results (compare), Selected plan, My Trips, Sign-in
+│   │   ├── components/          # Form wizard, comparison, itinerary timeline/map, common UI
+│   │   ├── services/            # API client, pipeline stream session, plan selection, auth session
+│   │   └── utils/               # Shared helpers (money formatting)
+│   ├── .env.example
+│   ├── package.json
+│   └── vite.config.js
+└── docs/                        # Architecture, API contract, rules, test scenarios
+```
+
+## Data and its limits
+
+- **11 destinations** in `backend/app/data/destinations.json`, each with its own folder (`Hue/`,
+  `DaNang/`, `HaNoi/`, `HoChiMinh/`, `NhaTrang/`, `LamDong/`, `LaoCai/`, `NinhBinh/`, `QuangNinh/`,
+  `QuangTri/`, `AnGiang/`). Each folder has `attractions/` (four category files),
+  `restaurants.json`, `accomodation.json` and `transport.json`. See
+  [backend/app/data/README.md](backend/app/data/README.md).
+- **Huế** is the most complete MVP destination. Other destinations may have empty or partial
+  collections (`[]`).
+- **Travel times are estimates.** All rows in `travel_matrix.json` are `estimated`, none
+  `verified`. A plan that relies on them is reported as `UNVERIFIED` or flagged as estimated. It is
+  never reported as fully verified.
+- **Unknown data stays unknown.** Missing prices, opening hours or travel times are `null` and
+  make the result `UNVERIFIED`. They are never treated as 0 or filled in by the LLM.
+- Places outside the dataset are rejected by grounding checks, including places proposed by the
+  LLM.
+
+## How a plan is produced
+
+```text
+TravelRequest -> input validation -> scoped dataset + context
+  -> FreeModel candidate (UNVERIFIED) -> schema + grounding checks
+  -> deterministic feasibility (cost, hours, schedule, travel) -> ranking -> UI
+```
+
+Details: [docs/architecture.md](docs/architecture.md), API: [docs/api_contract.md](docs/api_contract.md),
+rules: [docs/feasibility_rules.md](docs/feasibility_rules.md).
+
+## Team rules
+
+- **Every new feature needs a Jira task** (project `TPVA`) and **a pull request reviewed by at
+  least one other member** before it is merged into `main`.
+- One branch per task, created from `main` and named after the Jira key, for example
+  `tpva-101-docs-sync`. Commit messages start with the key, for example `TPVA-101: ...`.
+- CI must be green before merge.
+- Never commit `.env` files or API keys. The FreeModel key lives only in `backend/.env`.
+- LLM output is a *candidate*: only the deterministic checks in `backend/app/algorithms/` can mark
+  a plan `FEASIBLE`.
+- Do not invent data (prices, opening hours, travel times). Leave it `null` / `UNVERIFIED`.
+
+### Module owners
+
+| Area | Owner |
+| --- | --- |
+| `frontend/` | Thư Lê, Khánh |
+| `backend/app/main.py`, `api/`, `services/planning_service.py` | ZT |
+| `backend/app/schemas/`, `services/input_service.py` | Khánh |
+| `backend/app/services/data_service.py`, `backend/app/data/` | Thư Anh |
+| `backend/app/services/ai/` | Thiện |
+| `backend/app/algorithms/` | Sand |
+| `backend/tests/`, `docs/` | everyone, for their own module |
