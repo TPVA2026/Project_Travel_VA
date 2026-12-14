@@ -266,5 +266,5 @@ nhận `INFEASIBLE`. Chức năng nhận revision từ AI và lưu kế hoạch 
 Từ thư mục `backend`:
 
 ```powershell
-..\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider tests/test_feasibility.py tests/test_schedule_validator.py tests/test_travel_validator.py app/algorithms/test/test_cost_validator.py
+..\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider tests/test_feasibility.py tests/test_schedule_validator.py tests/test_travel_validator.py tests/test_cost_validator.py
 ```
