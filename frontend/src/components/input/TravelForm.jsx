@@ -4,6 +4,7 @@ import Icon from "../common/Icon.jsx";
 import { BusIllustration } from "../common/Illustrations.jsx";
 import ProvinceInput from "./ProvinceInput.jsx";
 import { fetchBudgetSuggestion, saveTripForResults, validateTravelRequest } from "../../services/api";
+import { resetPipelineSession } from "../../services/pipelineSession.js";
 import { buildPayload, clientErrors, serverFieldErrors, valueErrors, progressOf, formatBudgetInput, normalizeBudgetInput, inclusiveDays, isSoloTravelerCount, ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, tripLimitHint, startDateBounds, isValidTripDays, endDateFromLength, formatReturnLabel, formatBangkokDate, isIsoDate, MIN_BUDGET_VND, INTERESTS, TRIP_PACES, DEFAULT_TRIP_PACE, paceLabel, extractPaceFromRequirements, localTodayIso, localYearMonth, addDaysIso, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion } from "./travelRequest";
 
 // The slider's standard range is 1,000,000..80,000,000 VND. It is not a limit on valid budget
@@ -881,6 +882,7 @@ export default function TravelForm({ onValidated } = {}) {
     hasInteractedRef.current = false;
     budgetTouchedRef.current = false;
     tripNameTouchedRef.current = false;
+    resetPipelineSession();
     try {
       window.sessionStorage?.removeItem(WIZARD_DRAFT_KEY);
       window.sessionStorage?.removeItem("tpva-travel-request");

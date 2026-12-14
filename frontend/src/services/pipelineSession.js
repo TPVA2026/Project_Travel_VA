@@ -1,4 +1,5 @@
 import { getTokenUser } from './authSession.js'
+import { onCurrentTripReset } from './planSelection.js'
 import {
   streamItineraryPipeline,
   PIPELINE_MAX_CANDIDATES,
@@ -22,6 +23,9 @@ export function resetPipelineSession() {
   activeSession = null
   previous?.controller.abort()
 }
+
+// TPVA-98: Start new trip aborts the previous stream and drops its candidates.
+onCurrentTripReset(resetPipelineSession)
 
 export function getPipelineSession(request) {
   const key = getPipelineIdentity(request)
