@@ -164,6 +164,7 @@ export default function SelectedPlanPage() {
 
   const [activeScheduleDay, setActiveScheduleDay] = useState('all')
   const [hoveredStopKey, setHoveredStopKey] = useState(null)
+  const fetchedPlaceIdsRef = useRef(new Set())
   const [pinnedStopKey, setPinnedStopKey] = useState(null)
   const [celebrate, setCelebrate] = useState(false)
   const [placesById, setPlacesById] = useState(() => new Map())
@@ -223,17 +224,28 @@ export default function SelectedPlanPage() {
 
   useEffect(() => {
     setPlacesById(new Map())
+    fetchedPlaceIdsRef.current = new Set()
     setRevalidationNotice(null)
   }, [activePlanId])
 
+  const planPlaceIdsKey = useMemo(
+    () => collectPlaceIds(plan).slice().sort().join('|'),
+    [plan]
+  )
+  const planDestinationId = plan?.destinationId || ''
+
   useEffect(() => {
+    if (!planPlaceIdsKey) return undefined
+    const missingIds = planPlaceIdsKey
+      .split('|')
+      .filter((id) => id && !fetchedPlaceIdsRef.current.has(id))
+    if (!missingIds.length) return undefined
     let cancelled = false
     setPlaceCatalogError(null)
-    const ids = collectPlaceIds(plan)
-    if (!ids.length) return undefined
-    fetchPlaceCatalog({ ids, destination: plan.destinationId })
+    fetchPlaceCatalog({ ids: missingIds, destination: planDestinationId || undefined })
       .then((places) => {
         if (cancelled) return
+        missingIds.forEach((id) => fetchedPlaceIdsRef.current.add(id))
         const indexed = indexPlaces(places)
         setPlacesById((previous) => {
           const next = new Map(previous)
@@ -249,7 +261,7 @@ export default function SelectedPlanPage() {
     return () => {
       cancelled = true
     }
-  }, [plan])
+  }, [planPlaceIdsKey, planDestinationId])
 
   useEffect(() => {
     if (!checklistStorageKey) {
@@ -287,8 +299,15 @@ export default function SelectedPlanPage() {
         const localTrip = planSelection.getLocalTrips?.().find(
           (trip) => String(trip.id) === String(savedTripId)
         )
-        if (localTrip?.selectedPlan) {
-          response = { data: { ...localTrip.selectedPlan, savedTripId: localTrip.savedTripId } }
+        const validLocalPlan =
+          localTrip?.selectedPlan &&
+          typeof localTrip.selectedPlan === 'object' &&
+          !Array.isArray(localTrip.selectedPlan) &&
+          Array.isArray(localTrip.selectedPlan.days)
+            ? localTrip.selectedPlan
+            : null
+        if (validLocalPlan) {
+          response = { data: { ...validLocalPlan, savedTripId: localTrip.savedTripId } }
         } else if (!user) {
           navigate('/signin', { state: { from: `/selected?trip=${encodeURIComponent(savedTripId)}` } })
           setPlan(null)
@@ -1012,15 +1031,17 @@ export default function SelectedPlanPage() {
             </div>
 
             <div className="selected-hero-actions selected-summary-actions no-print">
-              <button
-                type="button"
-                className={`btn ${isChosen ? 'btn-outline btn-remove' : 'btn-primary btn-choose'}`}
-                disabled={!isChosen && plan.status === 'INFEASIBLE'}
-                onClick={isChosen ? handleRemove : handleToggleChoose}
-              >
-                <Icon name={isChosen ? 'trash' : 'bookmark'} size={16} />
-                {isChosen ? 'Remove from your trip' : 'Save to My Trips'}
-              </button>
+              {!savedTripId && (
+                <button
+                  type="button"
+                  className={`btn ${isChosen ? 'btn-outline btn-remove' : 'btn-primary btn-choose'}`}
+                  disabled={!isChosen && plan.status === 'INFEASIBLE'}
+                  onClick={isChosen ? handleRemove : handleToggleChoose}
+                >
+                  <Icon name={isChosen ? 'trash' : 'bookmark'} size={16} />
+                  {isChosen ? 'Remove from your trip' : 'Save to My Trips'}
+                </button>
+              )}
 
               {isChosen && (
                 <p className="chosen-notice">
@@ -1314,6 +1335,7 @@ export default function SelectedPlanPage() {
             placesById={placesById}
             resolveName={resolveName}
             destinationId={plan.destinationId}
+            catalogManaged
           />
 
           <EstimateDetails plan={plan} estimate={estimate} resolveName={resolveName} />

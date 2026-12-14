@@ -266,21 +266,32 @@ export async function fetchDestinationPlaceCatalog(destination) {
   return body.places;
 }
 
+const inFlightPlaceCatalog = new Map();
+
 export async function fetchPlaceCatalog({ ids, destination } = {}) {
   if (!Array.isArray(ids) || ids.length === 0) return [];
   const uniqueIds = [...new Set(ids.map(String))];
-  const places = [];
-  for (let offset = 0; offset < uniqueIds.length; offset += 100) {
-    const query = new URLSearchParams();
-    if (destination) query.set('destination', destination);
-    uniqueIds.slice(offset, offset + 100).forEach((id) => query.append('ids', id));
-    const response = await fetch(apiUrl(`/api/v1/places?${query}`), { cache: "no-store" });
-    if (!response.ok) throw new Error('Could not load the place name catalog.');
-    const body = await response.json();
-    if (!Array.isArray(body.places)) throw new Error('The place catalog is invalid.');
-    places.push(...body.places);
-  }
-  return places;
+  const requestKey = `${destination || ''}::${[...uniqueIds].sort().join(',')}`;
+  const existing = inFlightPlaceCatalog.get(requestKey);
+  if (existing) return existing;
+  const promise = (async () => {
+    const places = [];
+    for (let offset = 0; offset < uniqueIds.length; offset += 100) {
+      const query = new URLSearchParams();
+      if (destination) query.set('destination', destination);
+      uniqueIds.slice(offset, offset + 100).forEach((id) => query.append('ids', id));
+      const response = await fetch(apiUrl(`/api/v1/places?${query}`), { cache: "no-store" });
+      if (!response.ok) throw new Error('Could not load the place name catalog.');
+      const body = await response.json();
+      if (!Array.isArray(body.places)) throw new Error('The place catalog is invalid.');
+      places.push(...body.places);
+    }
+    return places;
+  })().finally(() => {
+    inFlightPlaceCatalog.delete(requestKey);
+  });
+  inFlightPlaceCatalog.set(requestKey, promise);
+  return promise;
 }
 
 const VALID_STATUSES = new Set(['FEASIBLE', 'INFEASIBLE', 'UNVERIFIED'])
