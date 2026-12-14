@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { isCuratedPlace } from '../../services/itineraryEdit.js'
-import { fmtMoney, roundVnd100k } from '../../services/mockData.js'
+import { fmtMoney, roundVnd100k } from '../../utils/money.js'
 import Icon from '../common/Icon.jsx'
 
 function cleanDisplayName(name) {

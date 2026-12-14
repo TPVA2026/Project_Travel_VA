@@ -2,7 +2,7 @@ import { useRef, useState } from 'react'
 import { safeSourceUrl } from '../../services/api.js'
 import { getPlaceImageUrl } from '../../services/placeImages.js'
 import { resolvePlaceCoords } from '../../data/curatedPlaceCoords.js'
-import { roundVnd100k } from '../../services/mockData.js'
+import { roundVnd100k } from '../../utils/money.js'
 import Icon from '../common/Icon.jsx'
 
 const TYPE_LABEL = {

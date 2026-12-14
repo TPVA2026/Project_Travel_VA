@@ -16,7 +16,7 @@ import {
   getDestinationLabel,
 } from '../../services/destinationImages.js'
 import { getPlaceImageUrl } from '../../services/placeImages.js'
-import { fmtMoney } from '../../services/mockData.js'
+import { fmtMoney } from '../../utils/money.js'
 import { buildCalmCheckNotes, compareCandidatePlans, sharedDestination } from '../../services/planComparison.js'
 import Icon from '../common/Icon.jsx'
 

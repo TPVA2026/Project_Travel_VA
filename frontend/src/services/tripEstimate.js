@@ -1,5 +1,5 @@
 import { collectTravelLegs, getCostItems, getPlanServiceItems } from './api.js'
-import { knownTotal } from './mockData.js'
+import { knownTotal } from '../utils/money.js'
 
 const CATEGORY_LABELS = {
   accommodation: 'Stay',

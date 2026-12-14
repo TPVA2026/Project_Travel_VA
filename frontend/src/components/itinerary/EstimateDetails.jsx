@@ -3,7 +3,7 @@ import {
   groupEvaluationReasons,
   safeSourceUrl,
 } from '../../services/api.js'
-import { fmtMoney } from '../../services/mockData.js'
+import { fmtMoney } from '../../utils/money.js'
 import { formatMissingCostList } from '../../services/tripEstimate.js'
 import EvaluationChecks from './EvaluationChecks.jsx'
 import Icon from '../common/Icon.jsx'
