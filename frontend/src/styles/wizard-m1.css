@@ -209,7 +209,7 @@
 
   .trip-progress .progress-step strong {
     display: block;
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.25;
     white-space: normal;
     overflow: visible;
@@ -246,8 +246,8 @@
 .budget-suggestion-note {
   margin: 0;
   color: var(--rv-muted);
-  font-size: 0.74rem;
-  line-height: 1.35;
+  font-size: 0.78rem;
+  line-height: 1.4;
 }
 
 .budget-tier-pills {
@@ -260,8 +260,10 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 2px;
-  padding: 8px 10px;
+  justify-content: center;
+  gap: 3px;
+  min-height: 60px;
+  padding: 10px 10px;
   border: 1px solid var(--rv-line-strong);
   border-radius: 10px;
   background: var(--rv-sand);
@@ -273,13 +275,15 @@
 }
 
 .budget-tier-chip strong {
-  font-size: 0.74rem;
+  font-size: 0.76rem;
   font-weight: 700;
 }
 
 .budget-tier-chip span {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 800;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 
 .budget-tier-chip:hover,
@@ -304,10 +308,10 @@
 }
 
 .plan-page .planner.question-form textarea.request-describe {
-  min-height: 104px;
+  min-height: 178px;
   padding: 12px 14px;
   font-size: 0.9rem;
-  line-height: 1.45;
+  line-height: 1.48;
 }
 
 .review-trip-name-box {
@@ -374,9 +378,9 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
-  line-height: 15px;
+  line-height: 16px;
   letter-spacing: 0.01em;
 }
 
@@ -385,9 +389,9 @@
   border-radius: 999px;
   background: #ffffff;
   color: #16263b;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
-  line-height: 13px;
+  line-height: 15px;
 }
 
 .plan-page .planner .boarding-pass-title {
@@ -417,9 +421,11 @@
   align-self: stretch;
   gap: 5px;
   width: 100%;
-  padding: 9px 7px;
+  max-width: none;
+  box-sizing: border-box;
+  padding: 10px 12px;
   border: 1px solid transparent;
-  border-radius: 6px;
+  border-radius: 10px;
   background: #ffffff;
   color: #172f49;
   text-align: left;
@@ -428,7 +434,7 @@
 .plan-page .question-form .boarding-pass-answer-button:hover,
 .plan-page .question-form .boarding-pass-answer-button.is-current,
 .plan-page .question-form .boarding-pass-answer-placeholder.is-active {
-  padding: 9px 7px;
+  padding: 10px 12px;
   border: 1px solid transparent;
   background: #ffffff;
   color: #172f49;
@@ -454,18 +460,26 @@
 }
 
 .boarding-pass-answer-label {
-  color: #566371;
-  font-size: 11px;
+  color: #4e5d6c;
+  font-size: 12px;
   font-weight: 700;
-  line-height: 15px;
+  line-height: 16px;
 }
 
 .boarding-pass-edit {
   flex: none;
-  color: #8c5a3c;
+  color: var(--rv-terra-dark);
   font-size: 12px;
   font-weight: 700;
   line-height: 18px;
+}
+
+.boarding-pass-edit.is-current-tag {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+  font-weight: 700;
 }
 
 .boarding-pass-answer-body {
@@ -527,10 +541,10 @@
 
 .plan-page .question-form .boarding-pass-route-value .bp-route-stop::before {
   content: attr(data-label);
-  color: #566371;
-  font-size: 10px;
+  color: #4e5d6c;
+  font-size: 12px;
   font-weight: 600;
-  line-height: 13px;
+  line-height: 15px;
 }
 
 .plan-page .question-form .boarding-pass-route-value .request-thread-plane {
@@ -596,4 +610,38 @@
   .budget-tier-pills {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.request-route-swap-row {
+  display: flex;
+  justify-content: flex-end;
+  margin: -6px 0;
+}
+
+.request-route-swap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 999px;
+  background: var(--rv-sand);
+  color: var(--rv-ink);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.request-route-swap:hover {
+  border-color: var(--rv-terra);
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+}
+
+.request-route-swap:focus-visible {
+  outline: 3px solid rgba(150, 80, 32, 0.4);
+  outline-offset: 2px;
 }

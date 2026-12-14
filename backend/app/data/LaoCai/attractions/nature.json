@@ -164,7 +164,7 @@
     "id": "OTM_VN_15_N4125686590",
     "destinationId": "VN_15",
     "city": "Lao Cai",
-    "name": "Christopher little waterfall;Chris Trezise waterfall",
+    "name": "Christopher Little Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N4125686590",
     "sourceUrl": "https://opentripmap.com/en/card/N4125686590",
@@ -176,8 +176,8 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Lao Cai",
-    "nameEn": "Christopher little waterfall;Chris Trezise waterfall",
-    "intro": "Christopher little waterfall;Chris Trezise waterfall is mapped as a waterfall.",
+    "nameEn": "Christopher Little Waterfall",
+    "intro": "Christopher Little Waterfall is a mapped natural waterfall in Lao Cai.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4125686590"

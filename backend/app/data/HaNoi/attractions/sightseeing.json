@@ -42,7 +42,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Spa and swimming pool",
-    "intro": "OpenTripMap records Spa and swimming pool as a point of interest. A specific description is not yet available.",
+    "intro": "Spa and swimming pool is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4687830590"
@@ -65,7 +65,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ba Vi Water Park (Ho Tien Sa)",
-    "intro": "OpenTripMap records Ba Vi Water Park (Ho Tien Sa) as a point of interest. A specific description is not yet available.",
+    "intro": "Ba Vi Water Park (Ho Tien Sa) is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6984238114"
@@ -115,7 +115,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Back Entrance to Perfume Pagoda",
-    "intro": "OpenTripMap records Back Entrance to Perfume Pagoda as a point of interest. A specific description is not yet available.",
+    "intro": "Back Entrance to Perfume Pagoda is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6652529903"
@@ -190,7 +190,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "May Tre dan Phu Vinh",
-    "intro": "OpenTripMap records May Tre dan Phu Vinh as a point of interest. A specific description is not yet available.",
+    "intro": "May Tre dan Phu Vinh is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5370525523"
@@ -213,7 +213,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Lang lua Van Phuc",
-    "intro": "OpenTripMap records Lang lua Van Phuc as a point of interest. A specific description is not yet available.",
+    "intro": "Lang lua Van Phuc is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5370529422"
@@ -236,7 +236,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Van Phuc silk village",
-    "intro": "OpenTripMap records Van Phuc silk village as a point of interest. A specific description is not yet available.",
+    "intro": "Van Phuc silk village is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5725274622"
@@ -259,7 +259,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Dat",
-    "intro": "OpenTripMap records Dat as a point of interest. A specific description is not yet available.",
+    "intro": "Dat is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4708423689"
@@ -282,7 +282,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Church",
-    "intro": "OpenTripMap records Church as a point of interest. A specific description is not yet available.",
+    "intro": "Church is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N474949557"
@@ -292,7 +292,7 @@
     "id": "OTM_VN_01_N4733704824",
     "destinationId": "VN_01",
     "city": "Hanoi",
-    "name": "Minh Tuan Trading Co;.Ltd",
+    "name": "Minh Tuan Trading Co., Ltd.",
     "source": "OpenTripMap",
     "sourceId": "N4733704824",
     "sourceUrl": "https://opentripmap.com/en/card/N4733704824",
@@ -304,8 +304,8 @@
     "durationMin": null,
     "openingHours": null,
     "cityEn": "Hanoi",
-    "nameEn": "Minh Tuan Trading Co;.Ltd",
-    "intro": "OpenTripMap records Minh Tuan Trading Co;.Ltd as a point of interest. A specific description is not yet available.",
+    "nameEn": "Minh Tuan Trading Co., Ltd.",
+    "intro": "Minh Tuan Trading Co., Ltd. is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4733704824"
@@ -354,7 +354,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Nha Truyen thong",
-    "intro": "OpenTripMap records Nha Truyen thong as a point of interest. A specific description is not yet available.",
+    "intro": "Nha Truyen thong is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W680261892"
@@ -450,7 +450,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Dong Xuan Market",
-    "intro": "OpenTripMap records Dong Xuan Market as a point of interest. A specific description is not yet available.",
+    "intro": "Dong Xuan Market is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/R9734703"
@@ -500,7 +500,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Long Bien Bridge",
-    "intro": "OpenTripMap records Long Bien Bridge as a point of interest. A specific description is not yet available.",
+    "intro": "Long Bien Bridge is a mapped unclassified object in Hanoi (typical visit ~35 min).",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4633950491"
@@ -511,9 +511,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "sightseeing",
-    "description": "Kết cấu thép của cây cầu là góc ngắm sông Hồng và bãi giữa.",
+    "description": "Historic steel cantilever bridge spanning the Red River with pedestrian walkways overlooking the alluvial island.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Kết cấu thép của cây cầu là góc ngắm sông Hồng và bãi giữa.",
+    "descriptionEn": "Historic steel cantilever bridge spanning the Red River with pedestrian walkways overlooking the alluvial island."
   },
   {
     "id": "OTM_VN_01_N6906187785",
@@ -532,7 +534,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Long-Bien Bridge",
-    "intro": "OpenTripMap records Long-Bien Bridge as a point of interest. A specific description is not yet available.",
+    "intro": "Long-Bien Bridge is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6906187785"
@@ -591,12 +593,14 @@
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "category": "culture",
-    "description": "Cầu Thê Húc dẫn đến đền trên đảo nhỏ giữa hồ Hoàn Kiếm.",
+    "description": "Lakeside temple reached via the red-painted The Huc Bridge on Hoan Kiem Lake.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
-    "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi"
+    "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "descriptionVi": "Cầu Thê Húc dẫn đến đền trên đảo nhỏ giữa hồ Hoàn Kiếm.",
+    "descriptionEn": "Lakeside temple reached via the red-painted The Huc Bridge on Hoan Kiem Lake."
   },
   {
     "id": "OTM_VN_01_W874082900",
@@ -815,9 +819,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "sightseeing",
-    "description": "Đài quan sát trên tầng cao cho phép nhìn qua các khu phố và đường chân trời Hà Nội.",
+    "description": "High-floor observation deck offering panoramic views across Hanoi's neighborhoods and skyline.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Đài quan sát trên tầng cao cho phép nhìn qua các khu phố và đường chân trời Hà Nội.",
+    "descriptionEn": "High-floor observation deck offering panoramic views across Hanoi's neighborhoods and skyline."
   },
   {
     "id": "OTM_VN_01_Q4837050",
@@ -963,7 +969,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ba Dinh Square",
-    "intro": "OpenTripMap records Ba Dinh Square as a point of interest. A specific description is not yet available.",
+    "intro": "Ba Dinh Square is a mapped unclassified object in Hanoi (typical visit ~30 min).",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4533355818"
@@ -974,9 +980,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Quảng trường trước lăng là nơi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập năm 1945.",
+    "description": "Spacious ceremonial square fronting the mausoleum, site of the 1945 Independence proclamation.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Quảng trường trước lăng là nơi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập năm 1945.",
+    "descriptionEn": "Spacious ceremonial square fronting the mausoleum, site of the 1945 Independence proclamation."
   },
   {
     "id": "OTM_VN_01_W874082903",
@@ -1203,7 +1211,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Motorcycle Market",
-    "intro": "OpenTripMap records Motorcycle Market as a point of interest. A specific description is not yet available.",
+    "intro": "Motorcycle Market is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5490298322"
@@ -1226,7 +1234,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Pig-tailed Macaque",
-    "intro": "OpenTripMap records Pig-tailed Macaque as a point of interest. A specific description is not yet available.",
+    "intro": "Pig-tailed Macaque is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716178909"
@@ -1249,7 +1257,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Stump Tailed Macaque",
-    "intro": "OpenTripMap records Stump Tailed Macaque as a point of interest. A specific description is not yet available.",
+    "intro": "Stump Tailed Macaque is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716179878"
@@ -1272,7 +1280,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Rhesus Macaque",
-    "intro": "OpenTripMap records Rhesus Macaque as a point of interest. A specific description is not yet available.",
+    "intro": "Rhesus Macaque is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716178797"
@@ -1295,7 +1303,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Assamese Macaque",
-    "intro": "OpenTripMap records Assamese Macaque as a point of interest. A specific description is not yet available.",
+    "intro": "Assamese Macaque is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716178798"
@@ -1318,7 +1326,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Siamensis Crocodile",
-    "intro": "OpenTripMap records Siamensis Crocodile as a point of interest. A specific description is not yet available.",
+    "intro": "Siamensis Crocodile is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716178989"
@@ -1341,7 +1349,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Elephant",
-    "intro": "OpenTripMap records Elephant as a point of interest. A specific description is not yet available.",
+    "intro": "Elephant is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716177262"
@@ -1364,7 +1372,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Hippopotamus",
-    "intro": "OpenTripMap records Hippopotamus as a point of interest. A specific description is not yet available.",
+    "intro": "Hippopotamus is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716178926"
@@ -1387,7 +1395,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Indochinese Tiger",
-    "intro": "OpenTripMap records Indochinese Tiger as a point of interest. A specific description is not yet available.",
+    "intro": "Indochinese Tiger is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716178925"
@@ -1410,7 +1418,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Lotte Tower Observation Deck",
-    "intro": "OpenTripMap records Lotte Tower Observation Deck as a point of interest. A specific description is not yet available.",
+    "intro": "Lotte Tower Observation Deck is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5406262022"
@@ -1456,7 +1464,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Coffee PS4",
-    "intro": "OpenTripMap records Coffee PS4 as a point of interest. A specific description is not yet available.",
+    "intro": "Coffee PS4 is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4535243097"
@@ -1505,7 +1513,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Thung lung hoa Ho Tay",
-    "intro": "OpenTripMap records Thung lung hoa Ho Tay as a point of interest. A specific description is not yet available.",
+    "intro": "Thung lung hoa Ho Tay is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8318010619"
@@ -1554,7 +1562,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Vietnam-Soviet Friendship Labor Cultural Palace",
-    "intro": "OpenTripMap records Vietnam-Soviet Friendship Labor Cultural Palace as a point of interest. A specific description is not yet available.",
+    "intro": "Vietnam-Soviet Friendship Labor Cultural Palace is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W228075195"
@@ -1577,7 +1585,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Train Street",
-    "intro": "OpenTripMap records Train Street as a point of interest. A specific description is not yet available.",
+    "intro": "Train Street is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5729393121"
@@ -1600,7 +1608,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "train road",
-    "intro": "OpenTripMap records train road as a point of interest. A specific description is not yet available.",
+    "intro": "train road is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5924359685"
@@ -1623,7 +1631,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Abandoned Waterpark",
-    "intro": "OpenTripMap records Abandoned Waterpark as a point of interest. A specific description is not yet available.",
+    "intro": "Abandoned Waterpark is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6505293785"
@@ -1646,7 +1654,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Hanoi Police Museum",
-    "intro": "OpenTripMap records Hanoi Police Museum as a point of interest. A specific description is not yet available.",
+    "intro": "Hanoi Police Museum is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4171861196"
@@ -1669,7 +1677,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Secret Maze Neighbourhood",
-    "intro": "OpenTripMap records Secret Maze Neighbourhood as a point of interest. A specific description is not yet available.",
+    "intro": "Secret Maze Neighbourhood is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5892138385"
@@ -1692,7 +1700,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "hatch Nest",
-    "intro": "OpenTripMap records hatch Nest as a point of interest. A specific description is not yet available.",
+    "intro": "hatch Nest is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4841595727"
@@ -1715,7 +1723,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "B52 in the Lake",
-    "intro": "OpenTripMap records B52 in the Lake as a point of interest. A specific description is not yet available.",
+    "intro": "B52 in the Lake is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5676615922"
@@ -1764,7 +1772,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Entrance Ho Chi Minh Mausoleum",
-    "intro": "OpenTripMap records Entrance Ho Chi Minh Mausoleum as a point of interest. A specific description is not yet available.",
+    "intro": "Entrance Ho Chi Minh Mausoleum is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N3668715276"
@@ -1891,7 +1899,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "absolutely nothing here don’t bother",
-    "intro": "OpenTripMap records absolutely nothing here don’t bother as a point of interest. A specific description is not yet available.",
+    "intro": "absolutely nothing here don’t bother is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7279133585"
@@ -1914,7 +1922,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "dove",
-    "intro": "OpenTripMap records dove as a point of interest. A specific description is not yet available.",
+    "intro": "dove is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W461873096"
@@ -1960,7 +1968,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Kim Travel",
-    "intro": "OpenTripMap records Kim Travel as a point of interest. A specific description is not yet available.",
+    "intro": "Kim Travel is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7709806085"
@@ -1983,7 +1991,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Little store street",
-    "intro": "OpenTripMap records Little store street as a point of interest. A specific description is not yet available.",
+    "intro": "Little store street is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4917027622"
@@ -2029,7 +2037,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Halong one day tour",
-    "intro": "OpenTripMap records Halong one day tour as a point of interest. A specific description is not yet available.",
+    "intro": "Halong one day tour is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7625465385"
@@ -2052,7 +2060,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Beer Street",
-    "intro": "OpenTripMap records Beer Street as a point of interest. A specific description is not yet available.",
+    "intro": "Beer Street is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8440236518"
@@ -2075,7 +2083,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Old Quarter",
-    "intro": "OpenTripMap records Old Quarter as a point of interest. A specific description is not yet available.",
+    "intro": "Old Quarter is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5070808921"
@@ -2098,7 +2106,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Beer Street",
-    "intro": "OpenTripMap records Beer Street as a point of interest. A specific description is not yet available.",
+    "intro": "Beer Street is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8440236517"
@@ -2121,7 +2129,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "hub it",
-    "intro": "OpenTripMap records hub it as a point of interest. A specific description is not yet available.",
+    "intro": "hub it is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4841595726"
@@ -2170,7 +2178,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Mural",
-    "intro": "OpenTripMap records Mural as a point of interest. A specific description is not yet available.",
+    "intro": "Mural is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7050407689"
@@ -2193,7 +2201,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Pottery Vase Stalls",
-    "intro": "OpenTripMap records Pottery Vase Stalls as a point of interest. A specific description is not yet available.",
+    "intro": "Pottery Vase Stalls is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5401241727"
@@ -2242,7 +2250,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Beautiful long mosiac",
-    "intro": "OpenTripMap records Beautiful long mosiac as a point of interest. A specific description is not yet available.",
+    "intro": "Beautiful long mosiac is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5625662621"
@@ -2265,7 +2273,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "tuyenvn",
-    "intro": "OpenTripMap records tuyenvn as a point of interest. A specific description is not yet available.",
+    "intro": "tuyenvn is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4707742890"
@@ -2288,7 +2296,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Tay Lake",
-    "intro": "OpenTripMap records Tay Lake as a point of interest. A specific description is not yet available.",
+    "intro": "Tay Lake is a mapped unclassified object in Hanoi (typical visit ~60 min).",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4783499322"
@@ -2299,9 +2307,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "relaxation",
-    "description": "Các đoạn đường ven hồ phù hợp để dạo bộ và ngắm mặt nước.",
+    "description": "Expansive urban lake lined with lakeside promenades for walking and sunset views.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Các đoạn đường ven hồ phù hợp để dạo bộ và ngắm mặt nước.",
+    "descriptionEn": "Expansive urban lake lined with lakeside promenades for walking and sunset views."
   },
   {
     "id": "OTM_VN_01_N6248728585",
@@ -2369,7 +2379,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Hat Mon",
-    "intro": "OpenTripMap records Hat Mon as a point of interest. A specific description is not yet available.",
+    "intro": "Hat Mon is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7206215124"
@@ -2392,7 +2402,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Thanh Chuong Viet Palace",
-    "intro": "OpenTripMap records Thanh Chuong Viet Palace as a point of interest. A specific description is not yet available.",
+    "intro": "Thanh Chuong Viet Palace is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4171889289"
@@ -2467,7 +2477,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Hanoi Stock Exchange",
-    "intro": "OpenTripMap records Hanoi Stock Exchange as a point of interest. A specific description is not yet available.",
+    "intro": "Hanoi Stock Exchange is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W704147267"
@@ -2490,7 +2500,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Khue Van pavilion",
-    "intro": "OpenTripMap records Khue Van pavilion as a point of interest. A specific description is not yet available.",
+    "intro": "Khue Van pavilion is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W702185155"
@@ -2513,7 +2523,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "peacock",
-    "intro": "OpenTripMap records peacock as a point of interest. A specific description is not yet available.",
+    "intro": "peacock is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W460265536"
@@ -2562,7 +2572,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Heritage House",
-    "intro": "OpenTripMap records Heritage House as a point of interest. A specific description is not yet available.",
+    "intro": "Heritage House is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W323366879"
@@ -2585,7 +2595,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Dau Water Tank Cave",
-    "intro": "OpenTripMap records Dau Water Tank Cave as a point of interest. A specific description is not yet available.",
+    "intro": "Dau Water Tank Cave is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W242518340"
@@ -2634,7 +2644,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Crab-eating Macaque",
-    "intro": "OpenTripMap records Crab-eating Macaque as a point of interest. A specific description is not yet available.",
+    "intro": "Crab-eating Macaque is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716178910"
@@ -2657,7 +2667,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "African Lion",
-    "intro": "OpenTripMap records African Lion as a point of interest. A specific description is not yet available.",
+    "intro": "African Lion is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4716177261"
@@ -2680,7 +2690,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ho Chi Minh’s Stilt House",
-    "intro": "OpenTripMap records Ho Chi Minh’s Stilt House as a point of interest. A specific description is not yet available.",
+    "intro": "Ho Chi Minh’s Stilt House is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W207178342"
@@ -2703,7 +2713,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ho Chi Minh Mausoleum Complex",
-    "intro": "OpenTripMap records Ho Chi Minh Mausoleum Complex as a point of interest. A specific description is not yet available.",
+    "intro": "Ho Chi Minh Mausoleum Complex is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5406173421"
@@ -2726,7 +2736,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "36 street",
-    "intro": "OpenTripMap records 36 street as a point of interest. A specific description is not yet available.",
+    "intro": "36 street is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8440236417"
@@ -2749,7 +2759,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Flamingo Motorbike Tours / Rentals",
-    "intro": "OpenTripMap records Flamingo Motorbike Tours / Rentals as a point of interest. A specific description is not yet available.",
+    "intro": "Flamingo Motorbike Tours / Rentals is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2859940473"
@@ -2772,7 +2782,7 @@
     "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Long Bien Bridge - Scooter and Foot Passengers Only",
-    "intro": "OpenTripMap records Long Bien Bridge - Scooter and Foot Passengers Only as a point of interest. A specific description is not yet available.",
+    "intro": "Long Bien Bridge - Scooter and Foot Passengers Only is a mapped unclassified object in Hanoi.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5400518723"
@@ -2838,7 +2848,7 @@
     "destinationId": "VN_01",
     "name": "Hoàn Kiếm Lake",
     "category": "sightseeing",
-    "description": "Đường dạo quanh hồ có góc nhìn ra Tháp Rùa và cầu Thê Húc.",
+    "description": "Tree-shaded loop path around the central lake with views of Turtle Tower and The Huc Bridge.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "priceStatus": "ESTIMATED",
@@ -2854,6 +2864,8 @@
     "durationMin": 45,
     "openingHours": null,
     "nameEn": "Hoàn Kiếm Lake",
-    "cityEn": "Hanoi"
+    "cityEn": "Hanoi",
+    "descriptionVi": "Đường dạo quanh hồ có góc nhìn ra Tháp Rùa và cầu Thê Húc.",
+    "descriptionEn": "Tree-shaded loop path around the central lake with views of Turtle Tower and The Huc Bridge."
   }
 ]

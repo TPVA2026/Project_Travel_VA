@@ -3,7 +3,7 @@ import {
   groupEvaluationReasons,
   safeSourceUrl,
 } from '../../services/api.js'
-import { fmtMoney } from '../../services/mockData.js'
+import { fmtMoney } from '../../utils/money.js'
 import { formatMissingCostList } from '../../services/tripEstimate.js'
 import EvaluationChecks from './EvaluationChecks.jsx'
 import Icon from '../common/Icon.jsx'
@@ -117,6 +117,20 @@ export default function EstimateDetails({ plan, estimate, resolveName }) {
               <Icon name="check" size={15} />
               No missing cost categories are flagged for this plan.
             </p>
+          )}
+
+          {estimate?.minimumEstimate && (
+            <div className="estimate-note">
+              <Icon name="info" size={15} />
+              <span>
+                This total is a minimum estimate; real costs are likely higher.
+                {estimate.minimumEstimateReasons?.length > 0 && (
+                  <ul>
+                    {estimate.minimumEstimateReasons.map((reason) => <li key={reason}>{reason}</li>)}
+                  </ul>
+                )}
+              </span>
+            </div>
           )}
 
           {estimate?.budget == null && (

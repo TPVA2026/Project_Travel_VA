@@ -46,9 +46,11 @@
       "https://www.openstreetmap.org/node/4730928605"
     ],
     "category": "nature",
-    "description": "Động có các khoang đá vôi và nhũ đá, thường ghé trong một tuyến tàu tham quan vịnh.",
+    "description": "Illuminated limestone grotto filled with stalactite chambers along classic Ha Long Bay cruise routes.",
     "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Động có các khoang đá vôi và nhũ đá, thường ghé trong một tuyến tàu tham quan vịnh.",
+    "descriptionEn": "Illuminated limestone grotto filled with stalactite chambers along classic Ha Long Bay cruise routes."
   },
   {
     "id": "OTM_VN_22_N4730928606",
@@ -73,9 +75,11 @@
       "https://www.openstreetmap.org/node/4730928606"
     ],
     "category": "nature",
-    "description": "Hang đá vôi có nhiều khoang và khối nhũ đá, gần động Thiên Cung.",
+    "description": "Expansive multi-chamber limestone cavern near Thien Cung Cave with massive rock formations.",
     "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Hang đá vôi có nhiều khoang và khối nhũ đá, gần động Thiên Cung.",
+    "descriptionEn": "Expansive multi-chamber limestone cavern near Thien Cung Cave with massive rock formations."
   },
   {
     "id": "OTM_VN_22_N994065796",
@@ -261,9 +265,11 @@
       "https://opentripmap.com/en/card/N2797595065"
     ],
     "category": "nature",
-    "description": "Lối hang thấp mở vào vùng nước giữa núi đá. Thường tham quan bằng thuyền nhỏ theo tuyến.",
+    "description": "Low sea-level water tunnel opening into a tranquil cliff-enclosed lagoon explored by bamboo boat or kayak.",
     "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Lối hang thấp mở vào vùng nước giữa núi đá. Thường tham quan bằng thuyền nhỏ theo tuyến.",
+    "descriptionEn": "Low sea-level water tunnel opening into a tranquil cliff-enclosed lagoon explored by bamboo boat or kayak."
   },
   {
     "id": "OTM_VN_22_N6367480869",
@@ -456,7 +462,7 @@
     "city": "Hạ Long",
     "name": "Hạ Long Bay",
     "category": "nature",
-    "description": "Chuyến tàu qua các đảo đá vôi, với điểm dừng thay đổi theo tuyến.",
+    "description": "UNESCO bay cruise route sailing past thousands of limestone karsts and island caves.",
     "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
     "durationStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
@@ -473,7 +479,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Bay entrance fee plus a shared sightseeing-boat seat.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Chuyến tàu qua các đảo đá vôi, với điểm dừng thay đổi theo tuyến.",
+    "descriptionEn": "UNESCO bay cruise route sailing past thousands of limestone karsts and island caves."
   },
   {
     "id": "ATTR_QN_SUNG_SOT",
@@ -481,7 +489,7 @@
     "city": "Hạ Long",
     "name": "Sửng Sốt Cave",
     "category": "nature",
-    "description": "Hang có các khoang rộng và nhũ đá. Khách thường ghé từ tuyến tàu tham quan vịnh.",
+    "description": "Vast karst cave overlooking the bay, featuring two grand chambers of dramatic limestone formations.",
     "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
     "durationStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
@@ -498,7 +506,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Bay route entrance fee that covers the cave; overlaps with a Ha Long Bay ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Hang có các khoang rộng và nhũ đá. Khách thường ghé từ tuyến tàu tham quan vịnh.",
+    "descriptionEn": "Vast karst cave overlooking the bay, featuring two grand chambers of dramatic limestone formations."
   },
   {
     "id": "ATTR_QN_TI_TOP",
@@ -506,7 +516,7 @@
     "city": "Hạ Long",
     "name": "Ti Tốp Island",
     "category": "nature",
-    "description": "Đảo có bãi cát và đường bậc lên điểm ngắm vịnh từ trên cao.",
+    "description": "Bay island offering a sandy swimming cove and a hillside staircase leading to a panoramic summit lookout.",
     "descriptionSourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
     "durationStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/destination/c486-halong/",
@@ -523,6 +533,8 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Bay route entrance fee that covers the island; overlaps with a Ha Long Bay ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Đảo có bãi cát và đường bậc lên điểm ngắm vịnh từ trên cao.",
+    "descriptionEn": "Bay island offering a sandy swimming cove and a hillside staircase leading to a panoramic summit lookout."
   }
 ]

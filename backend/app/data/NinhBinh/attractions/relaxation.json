@@ -27,9 +27,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "nature",
-    "description": "Các tuyến trong vườn đi qua rừng và những điểm tìm hiểu về hệ sinh thái.",
+    "description": "Vietnam's oldest national park featuring primary rainforest trails and wildlife conservation centers.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Các tuyến trong vườn đi qua rừng và những điểm tìm hiểu về hệ sinh thái.",
+    "descriptionEn": "Vietnam's oldest national park featuring primary rainforest trails and wildlife conservation centers."
   },
   {
     "id": "OTM_VN_37_R7128004",

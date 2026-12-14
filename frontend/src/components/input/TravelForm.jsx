@@ -4,6 +4,7 @@ import Icon from "../common/Icon.jsx";
 import { BusIllustration } from "../common/Illustrations.jsx";
 import ProvinceInput from "./ProvinceInput.jsx";
 import { fetchBudgetSuggestion, saveTripForResults, validateTravelRequest } from "../../services/api";
+import { resetPipelineSession } from "../../services/pipelineSession.js";
 import { buildPayload, clientErrors, serverFieldErrors, valueErrors, progressOf, formatBudgetInput, normalizeBudgetInput, inclusiveDays, isSoloTravelerCount, ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, tripLimitHint, startDateBounds, isValidTripDays, endDateFromLength, formatReturnLabel, formatBangkokDate, isIsoDate, MIN_BUDGET_VND, INTERESTS, TRIP_PACES, DEFAULT_TRIP_PACE, paceLabel, extractPaceFromRequirements, localTodayIso, localYearMonth, addDaysIso, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion } from "./travelRequest";
 
 // The slider's standard range is 1,000,000..80,000,000 VND. It is not a limit on valid budget
@@ -586,6 +587,13 @@ export default function TravelForm({ onValidated } = {}) {
     });
     applySuggestion(fallback);
 
+    if (!values.destination.trim() && !values.departureLocation.trim()) {
+      return () => {
+        cancelled = true;
+        controller?.abort();
+      };
+    }
+
     fetchBudgetSuggestion({
       destination: values.destination,
       departure: values.departureLocation,
@@ -643,6 +651,19 @@ export default function TravelForm({ onValidated } = {}) {
     const endInput = form.elements.namedItem("endDate");
     if (!endInput) return;
     endInput.value = endDateFromLength(start, length);
+  }
+
+  function swapRoute() {
+    const form = formRef.current;
+    if (!form) return;
+    hasInteractedRef.current = true;
+    const depEl = form.elements.namedItem("departureLocation");
+    const destEl = form.elements.namedItem("destination");
+    const prevDep = depEl ? depEl.value : values.departureLocation;
+    const prevDest = destEl ? destEl.value : values.destination;
+    if (depEl) depEl.value = prevDest;
+    if (destEl) destEl.value = prevDep;
+    refresh(form);
   }
 
   function setControl(name, value) {
@@ -861,6 +882,7 @@ export default function TravelForm({ onValidated } = {}) {
     hasInteractedRef.current = false;
     budgetTouchedRef.current = false;
     tripNameTouchedRef.current = false;
+    resetPipelineSession();
     try {
       window.sessionStorage?.removeItem(WIZARD_DRAFT_KEY);
       window.sessionStorage?.removeItem("tpva-travel-request");
@@ -1038,6 +1060,18 @@ export default function TravelForm({ onValidated } = {}) {
               <Field label="Departing from" name="departureLocation" error={errors.departureLocation} bad={bad}>
                 <ProvinceInput id="departureLocation" name="departureLocation" maxLength={200} defaultValue={formSeed.departureLocation ?? ""} placeholder="e.g. Hồ Chí Minh" required data-step-focus popularHeading="Popular cities" clearLabel="Clear departing from" onPick={value => setControl("departureLocation", value)} {...described("departureLocation", null, "request-tile-input")} />
               </Field>
+              <div className="request-route-swap-row">
+                <button
+                  type="button"
+                  className="request-route-swap"
+                  onClick={swapRoute}
+                  aria-label="Swap departing from and destination"
+                  title="Swap departing from and destination"
+                >
+                  <Icon name="swap" size={14} />
+                  <span>Swap route</span>
+                </button>
+              </div>
               <Field label="Destination" name="destination" error={errors.destination} bad={bad} optional>
                 <ProvinceInput id="destination" name="destination" defaultValue={formSeed.destination ?? ""} placeholder="e.g. Huế" maxLength={200} clearLabel="Clear destination" onPick={value => setControl("destination", value)} {...described("destination", "destination-hint", "request-tile-input")} />
                 <p className="visually-hidden" id="destination-hint">{DESTINATION_HINT}</p>
@@ -1059,7 +1093,7 @@ export default function TravelForm({ onValidated } = {}) {
                 ))}
               </div>
             </div>
-          </>, "Tell us where you're starting from and where you'd like to go.")}
+          </>) }
 
           {question(DATES, "calendar", STEP_TITLES[DATES], <>
             <div className="request-date-grid">
@@ -1088,7 +1122,7 @@ export default function TravelForm({ onValidated } = {}) {
                 <p className="request-question-hint request-span" aria-live="polite">{formatReturnLabel(endDateFromLength(values.startDate, values.durationDays))}</p>
               )}
             </div>
-          </>, tripLimitHint())}
+          </>)}
 
           {question(PARTY, "travelers", STEP_TITLES[PARTY], <>
             <div className="field">
@@ -1240,11 +1274,11 @@ export default function TravelForm({ onValidated } = {}) {
                 <label htmlFor="tripDescription" className="request-section-label">Notes &amp; extra details</label>
                 <span className="request-section-hint">Optional</span>
               </div>
-              <textarea id="tripDescription" name="additionalRequirements" className="request-describe" rows={4} maxLength={ADDITIONAL_REQUIREMENTS_MAX} value={descriptionDraft} onChange={event => updateDescriptionDraft(event.target.value)} placeholder={DESCRIPTION_PLACEHOLDER} {...described("additionalRequirements", `request-step-${STYLE}-hint request-describe-count`, "request-describe")} />
+              <textarea id="tripDescription" name="additionalRequirements" className="request-describe" rows={4} maxLength={ADDITIONAL_REQUIREMENTS_MAX} value={descriptionDraft} onChange={event => updateDescriptionDraft(event.target.value)} placeholder={DESCRIPTION_PLACEHOLDER} {...described("additionalRequirements", "request-describe-count", "request-describe")} />
               <p className="request-char-count" id="request-describe-count">{descriptionDraft.length}/{ADDITIONAL_REQUIREMENTS_MAX}</p>
               <StepError name="additionalRequirements" error={errors.additionalRequirements} />
             </div>
-          </>, "Choose any interests, pace, or notes.", true)}
+          </>, null, true)}
 
           <section id={`request-step-${REVIEW}`} data-step={REVIEW} className="request-step request-question" hidden={step !== REVIEW} aria-labelledby={`request-step-${REVIEW}-title`}>
             <StepArt name="review" />
@@ -1322,7 +1356,9 @@ export default function TravelForm({ onValidated } = {}) {
                         <span className="visually-hidden">{item.question}</span>
                         <span className="boarding-pass-answer-head">
                           <span className="boarding-pass-answer-label">{item.label}</span>
-                          <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
+                          <span className={`boarding-pass-edit${isCurrent ? " is-current-tag" : ""}`} aria-hidden="true">
+                            {isCurrent ? "Current" : "Edit ›"}
+                          </span>
                         </span>
                         <span className="boarding-pass-answer-body">{item.content}</span>
                       </button>
@@ -1333,7 +1369,9 @@ export default function TravelForm({ onValidated } = {}) {
                       >
                         <span className="boarding-pass-answer-head">
                           <span className="boarding-pass-answer-label">{item.label}</span>
-                          <span className="boarding-pass-edit" aria-hidden="true">Edit ›</span>
+                          {isCurrent && (
+                            <span className="boarding-pass-edit is-current-tag" aria-hidden="true">Current</span>
+                          )}
                         </span>
                         <span className="boarding-pass-answer-body">{item.content}</span>
                       </div>

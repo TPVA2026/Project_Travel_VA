@@ -165,7 +165,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(doc.querySelector(".request-date-prefill-note"), null);
     assert.equal(button("Tomorrow"), undefined);
     assert.equal(button("Next weekend"), undefined);
-    assert.equal(doc.getElementById("request-step-1-hint").textContent, tripLimitHint());
+    assert.equal(doc.getElementById("request-step-1-hint"), null);
     assert.equal(active(), "startDate");
     let pickerCalls = 0;
     field("startDate").showPicker = () => { pickerCalls += 1; };
@@ -315,7 +315,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assertStep(0, "Clicking an answered summary item opens that question for editing");
     await click("Next");
     assertStep(3, "Thread edit from step 3 returns to step 3");
-    assert.equal(doc.getElementById("request-step-3-hint").textContent, "Choose any interests, pace, or notes.");
+    assert.equal(doc.getElementById("request-step-3-hint"), null);
     const draft = field("tripDescription");
     assert.equal(draft.tagName, "TEXTAREA");
     assert.equal(draft.getAttribute("rows"), "4");

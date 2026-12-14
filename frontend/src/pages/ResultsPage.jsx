@@ -4,6 +4,13 @@ import { Link, useNavigate } from 'react-router-dom'
 import {
   collectPlaceIds,
   fetchPlaceCatalog,
+  fetchDestinationPlaceCatalog,
+  evaluateCandidatePlan,
+  rankCandidatePlans,
+  persistEditedCandidateInSession,
+  updateSavedTrip,
+  groupEvaluationReasons,
+  normalizeCandidateStatus,
   getSelectedPlan,
   getSelectedPlanId,
   indexPlaces,
@@ -19,10 +26,17 @@ import {
   saveCurrentTripSnapshot,
 } from '../services/planSelection.js'
 import {
+  applyStopChange,
+  findActivity,
+  findDay,
+  getValidAlternatives,
+} from '../services/itineraryEdit.js'
+import {
   getDestinationImage,
   getDestinationLabel,
 } from '../services/destinationImages.js'
 import CandidateComparison, { PlanSkeletonCard } from '../components/comparison/CandidateComparison.jsx'
+import StopAlternativesDialog from '../components/itinerary/StopAlternativesDialog.jsx'
 import TripProgress from '../components/TripProgress.jsx'
 import Loading from '../components/common/Loading.jsx'
 import ErrorMessage from '../components/common/ErrorMessage.jsx'
@@ -34,6 +48,7 @@ import {
   getPipelineSession,
   startPipelineSession,
   subscribePipelineSession,
+  updatePipelineSessionCandidate,
 } from '../services/pipelineSession.js'
 
 const REQUEST_KEY = 'tpva-travel-request'
@@ -413,10 +428,23 @@ export default function ResultsPage() {
   const [saveError, setSaveError] = useState(null)
   const [actionNotice, setActionNotice] = useState(null)
   const [draftSaved, setDraftSaved] = useState(false)
+  const [editedPlanIds, setEditedPlanIds] = useState(() => new Set())
+  const [compareEditTarget, setCompareEditTarget] = useState(null)
+  const [compareEditStatus, setCompareEditStatus] = useState('idle')
+  const [compareEditError, setCompareEditError] = useState('')
+  const [compareConflictNotice, setCompareConflictNotice] = useState(null)
   const redirectTimerRef = useRef(null)
   const lastAutoSavedRef = useRef('')
   const previousCandidateCountRef = useRef(0)
   const hasAutoScrolledRef = useRef(false)
+  const mountedRef = useRef(true)
+
+  useEffect(() => {
+    mountedRef.current = true
+    return () => {
+      mountedRef.current = false
+    }
+  }, [])
 
   useEffect(() => {
     if (!actionNotice || actionNotice.kind === 'warning') return undefined
@@ -443,8 +471,14 @@ export default function ResultsPage() {
   }, [])
 
   const aiCandidates = pipeline?.candidates || []
-  const shownCandidates = aiCandidates.filter((candidate) => !isHiddenCandidate(candidate))
-  const hiddenCandidates = aiCandidates.filter(isHiddenCandidate)
+  const shownCandidates = aiCandidates.filter((candidate) => {
+    const cid = String(candidate?.planId || candidate?.plan?.planId || '')
+    return editedPlanIds.has(cid) || !isHiddenCandidate(candidate)
+  })
+  const hiddenCandidates = aiCandidates.filter((candidate) => {
+    const cid = String(candidate?.planId || candidate?.plan?.planId || '')
+    return !editedPlanIds.has(cid) && isHiddenCandidate(candidate)
+  })
 
   // Bring the first generated itinerary into view, but only when the reader is
   // still at the top of the page and has not scrolled away.
@@ -482,7 +516,13 @@ export default function ResultsPage() {
   }, [aiCandidates.length, aiLoading])
 
   useEffect(() => {
-    if (!pendingRequest || !pipeline || aiCandidates.length === 0) return
+    const currentSelected = getSelectedPlan()
+    if (!pendingRequest || !pipeline || aiCandidates.length === 0 || !currentSelected) return
+    const selectedId = String(currentSelected.planId || currentSelected.id || '')
+    const matchesCurrent = selectedId
+      ? aiCandidates.some((c) => String(c.planId || c.plan?.planId || '') === selectedId)
+      : false
+    if (!matchesCurrent) return
     const status = pipeline.pipelineStatus || (aiLoading ? 'GENERATING' : 'COMPLETE')
     if (aiLoading && status !== 'COMPLETE') return
     const sig = `${status}:${aiCandidates.map((c) => c.planId || c.plan?.planId || '').join(',')}`
@@ -491,7 +531,7 @@ export default function ResultsPage() {
     const saved = saveCurrentTripSnapshot({
       request: pendingRequest,
       pipeline,
-      selectedPlan: getSelectedPlan(),
+      selectedPlan: currentSelected,
     })
     if (saved) setDraftSaved(true)
   }, [pendingRequest, pipeline, aiCandidates, aiLoading])
@@ -594,11 +634,6 @@ export default function ResultsPage() {
     const id = candidate.planId || candidate.plan?.planId
     if (selectedPlanId === id) {
       clearSelectedPlan()
-      saveCurrentTripSnapshot({
-        request: pendingRequest,
-        pipeline,
-        selectedPlan: null,
-      })
       setSelectedPlanId(null)
       setActionNotice(null)
       return
@@ -670,6 +705,216 @@ export default function ResultsPage() {
       (candidate.planId || candidate.plan?.planId) === selectedPlanId &&
       !isHiddenCandidate(candidate)
   )
+
+  const handleEditCandidateStop = async (candidate, dayNumber, stop, stopIndex) => {
+    const targetPlan = candidate?.plan
+    if (!targetPlan) return
+    const dayObj = findDay(targetPlan, dayNumber)
+    const activityObj = dayObj ? findActivity(dayObj, stop?.activityId, stopIndex) : null
+    const resolvedActivity = activityObj || {
+      activityId: stop?.activityId,
+      placeId: stop?.placeId,
+      name: stop?.name,
+      type: stop?.type,
+      startTime: stop?.startTime,
+      endTime: stop?.endTime,
+    }
+    const targetPlanId = String(candidate.planId || targetPlan.planId || '')
+    const target = {
+      candidate,
+      planId: targetPlanId,
+      dayNumber,
+      stopIndex: stopIndex ?? stop?.stopIndex ?? null,
+      activityId: resolvedActivity.activityId,
+      activity: resolvedActivity,
+      currentName: stop?.name || resolvedActivity.name || 'Unknown place',
+      alternatives: [],
+      loading: true,
+    }
+    setCompareEditError('')
+    setCompareEditStatus('idle')
+    setCompareEditTarget(target)
+    try {
+      const catalog = await fetchDestinationPlaceCatalog(targetPlan.destinationId)
+      const alternatives = getValidAlternatives(
+        targetPlan,
+        dayNumber,
+        resolvedActivity.activityId,
+        catalog,
+        { stopIndex: target.stopIndex }
+      )
+      if (!mountedRef.current) return
+      setCompareEditTarget((current) =>
+        current === target ? { ...target, alternatives, loading: false } : current
+      )
+    } catch {
+      if (!mountedRef.current) return
+      setCompareEditTarget((current) =>
+        current === target
+          ? { ...target, loading: false, loadError: 'Could not load places for this destination.' }
+          : current
+      )
+    }
+  }
+
+  const handleCloseCompareEdit = () => {
+    if (compareEditStatus === 'updating') return
+    setCompareEditTarget(null)
+    setCompareEditError('')
+    setCompareEditStatus('idle')
+  }
+
+  const applyCandidateToState = async (planId, nextCandidate, nextRanking = null) => {
+    const targetId = String(planId)
+    setPipeline((prev) => {
+      if (!prev) return prev
+      const nextCandidates = (prev.candidates || []).map((c) =>
+        String(c.planId || c.plan?.planId || '') === targetId ? nextCandidate : c
+      )
+      return {
+        ...prev,
+        candidates: nextCandidates,
+        ...(nextRanking ? { ranking: nextRanking } : {}),
+      }
+    })
+    persistEditedCandidateInSession(targetId, nextCandidate.plan, nextCandidate.evaluation, nextRanking)
+    updatePipelineSessionCandidate(targetId, nextCandidate.plan, nextCandidate.evaluation, nextRanking)
+
+    if (selectedPlanId && String(selectedPlanId) === targetId) {
+      const currentSelected = getSelectedPlan()
+      const updatedSelected = {
+        ...nextCandidate.plan,
+        id: nextCandidate.plan.planId || targetId,
+        savedTripId: savedTripIds[targetId] ?? currentSelected?.savedTripId,
+        status: nextCandidate.status,
+        evaluation: nextCandidate.evaluation,
+        ranking: nextRanking || pipeline?.ranking || null,
+        request: pendingRequest,
+        destination: currentSelected?.destination || resolveDestinationName(nextCandidate.plan.destinationId, placesById),
+      }
+      setSelectedPlan(updatedSelected)
+      saveCurrentTripSnapshot({
+        request: pendingRequest,
+        pipeline: pipeline
+          ? {
+              ...pipeline,
+              candidates: (pipeline.candidates || []).map((c) =>
+                String(c.planId || c.plan?.planId || '') === targetId ? nextCandidate : c
+              ),
+              ...(nextRanking ? { ranking: nextRanking } : {}),
+            }
+          : null,
+        selectedPlan: updatedSelected,
+        savedTripId: updatedSelected.savedTripId,
+      })
+      if (user && updatedSelected.savedTripId) {
+        updateSavedTrip(updatedSelected.savedTripId, updatedSelected).catch(() => {})
+      }
+    }
+  }
+
+  const handleConfirmCompareStopChange = async (alternative) => {
+    if (!compareEditTarget || !alternative) return
+    const { candidate, planId, dayNumber, activityId, stopIndex } = compareEditTarget
+    const result = applyStopChange(candidate.plan, dayNumber, activityId, alternative, { stopIndex })
+    if (!result.ok) {
+      setCompareEditStatus('error')
+      setCompareEditError(result.error)
+      return
+    }
+
+    setCompareEditStatus('updating')
+    setCompareEditError('')
+    setPlacesById((previous) => {
+      const next = new Map(previous)
+      next.set(String(alternative.id), alternative)
+      return next
+    })
+
+    const previousCandidate = candidate
+    const previousRanking = pipeline?.ranking || null
+    let evaluation = candidate.evaluation || null
+    let nextStatus = candidate.status || 'UNVERIFIED'
+    let nextRanking = previousRanking
+    let evalError = ''
+
+    if (pendingRequest) {
+      try {
+        evaluation = await evaluateCandidatePlan(pendingRequest, result.plan)
+        nextStatus = normalizeCandidateStatus(evaluation?.status)
+        const nextPlans = (pipeline?.candidates || []).map((c) =>
+          String(c.planId || c.plan?.planId || '') === planId ? result.plan : c.plan
+        )
+        const ranked = await rankCandidatePlans(pendingRequest, nextPlans).catch(() => null)
+        if (ranked) nextRanking = ranked
+      } catch (err) {
+        evalError = err?.message || 'Could not verify the updated stop with the backend.'
+      }
+    }
+
+    if (!mountedRef.current) return
+
+    const updatedPlan = {
+      ...result.plan,
+      status: nextStatus,
+      evaluation,
+      missing: (Array.isArray(evaluation?.reasons) ? evaluation.reasons : [])
+        .map((reason) => reason?.userMessage || reason?.message || reason?.code)
+        .filter(Boolean),
+    }
+    const nextCandidate = {
+      ...candidate,
+      planId,
+      plan: updatedPlan,
+      status: nextStatus,
+      evaluation,
+    }
+
+    setEditedPlanIds((prev) => new Set([...prev, planId]))
+    await applyCandidateToState(planId, nextCandidate, nextRanking)
+
+    const groups = groupEvaluationReasons(evaluation, nextRanking, planId)
+    const hasConflict =
+      nextStatus === 'INFEASIBLE' ||
+      groups.some((g) => g.key === 'openingHours' || g.key === 'travelTime' || g.key === 'budget' || g.key === 'schedule') ||
+      Boolean(evalError)
+
+    if (hasConflict) {
+      setCompareConflictNotice({
+        planId,
+        planTitle: updatedPlan.title || planId,
+        status: nextStatus,
+        changedTo: alternative.name,
+        groups,
+        error: evalError,
+        previousCandidate,
+        previousRanking,
+      })
+    } else {
+      setCompareConflictNotice(null)
+    }
+
+    setCompareEditTarget(null)
+    setCompareEditStatus('idle')
+    setCompareEditError('')
+    setActionNotice({
+      kind: nextStatus === 'INFEASIBLE' || evalError ? 'warning' : 'success',
+      message: evalError
+        ? `Changed stop to ${alternative.name}, but live verification failed: ${evalError}`
+        : `Updated stop to ${alternative.name} · Status: ${candidateStatusLabel(nextStatus)}.`,
+    })
+  }
+
+  const handleUndoCompareEdit = async () => {
+    if (!compareConflictNotice?.previousCandidate) return
+    const { planId, previousCandidate, previousRanking } = compareConflictNotice
+    await applyCandidateToState(planId, previousCandidate, previousRanking)
+    setCompareConflictNotice(null)
+    setActionNotice({
+      kind: 'success',
+      message: 'Restored the stop before your last edit.',
+    })
+  }
   const errorCopy = aiError ? aiErrorCopy(aiError) : null
 
   return (
@@ -680,8 +925,9 @@ export default function ResultsPage() {
           <p className="page-eyebrow">Step 2 of 3 · Results</p>
           <h1 className="results-title">Choose the itinerary that fits your trip</h1>
           <p className="results-subtitle muted">
-            Explore recommended destinations and itineraries. Compare the details and choose the
-            plan that fits your trip.
+            {pendingRequest?.preferences?.destination
+              ? `Compare tailored itinerary options for ${pendingRequest.preferences.destination} and choose the plan that fits your trip.`
+              : 'Explore recommended destinations and itineraries. Compare the details and choose the plan that fits your trip.'}
           </p>
         </div>
       </header>
@@ -715,7 +961,7 @@ export default function ResultsPage() {
         request={pendingRequest}
         onSaveDraft={handleSaveDraft}
         draftSaved={draftSaved}
-        canSaveDraft={Boolean(pendingRequest)}
+        canSaveDraft={false}
       />
 
       {pendingRequest && aiLoading && aiCandidates.length === 0 && (
@@ -766,6 +1012,60 @@ export default function ResultsPage() {
             candidate={selectedCandidate}
             onClear={() => handleSelectCandidate(selectedCandidate)}
           />
+          {compareConflictNotice && (
+            <div
+              className={`revalidation-alert ${
+                compareConflictNotice.status === 'INFEASIBLE' ? 'is-infeasible' : 'is-warning'
+              }`}
+              role="alert"
+            >
+              <div className="revalidation-alert-body">
+                <div className="revalidation-alert-head">
+                  <Icon name="alert" size={18} />
+                  <strong>
+                    {compareConflictNotice.status === 'INFEASIBLE'
+                      ? `Constraint conflict after changing to ${compareConflictNotice.changedTo}`
+                      : `Heads up after changing to ${compareConflictNotice.changedTo}`}
+                  </strong>
+                  <span className={`badge badge-${compareConflictNotice.status}`}>
+                    {candidateStatusLabel(compareConflictNotice.status)}
+                  </span>
+                </div>
+                {compareConflictNotice.error ? (
+                  <p className="revalidation-alert-msg">{compareConflictNotice.error}</p>
+                ) : (
+                  <ul className="revalidation-alert-list">
+                    {compareConflictNotice.groups.flatMap((group) =>
+                      group.reasons.slice(0, 2).map((reason, idx) => (
+                        <li key={`${group.key}-${idx}`}>
+                          <strong>{group.label}:</strong>{' '}
+                          {reason.userMessage || reason.message || reason.code}
+                          {reason.fixSuggestion ? ` (${reason.fixSuggestion})` : ''}
+                        </li>
+                      ))
+                    )}
+                  </ul>
+                )}
+              </div>
+              <div className="revalidation-alert-actions">
+                <button
+                  type="button"
+                  className="btn btn-outline btn-sm"
+                  onClick={handleUndoCompareEdit}
+                >
+                  Undo change
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-outline btn-sm"
+                  onClick={() => setCompareConflictNotice(null)}
+                >
+                  Dismiss
+                </button>
+              </div>
+            </div>
+          )}
+
           {!aiLoading && shownCandidates.length === 0 ? (
             <div className="empty-results-box">
               <span className="empty-icon" aria-hidden="true">
@@ -785,10 +1085,12 @@ export default function ResultsPage() {
           ) : aiCandidates.length > 0 ? (
             <CandidateComparison
               candidates={shownCandidates}
+              request={pendingRequest}
               ranking={pipeline.ranking}
               selectedPlanId={selectedPlanId}
               placesById={placesById}
               onSelectPlan={handleSelectCandidate}
+              onEditCandidateStop={handleEditCandidateStop}
               pendingSkeletonCount={
                 aiLoading ? Math.max(0, PIPELINE_MAX_CANDIDATES - aiCandidates.length) : 0
               }
@@ -825,6 +1127,20 @@ export default function ResultsPage() {
             <Icon name="arrowRight" size={15} />
           </Link>
         </div>
+      )}
+
+      {compareEditTarget && (
+        <StopAlternativesDialog
+          dayNumber={compareEditTarget.dayNumber}
+          activity={compareEditTarget.activity}
+          currentName={compareEditTarget.currentName}
+          alternatives={compareEditTarget.alternatives}
+          status={compareEditStatus}
+          loading={compareEditTarget.loading}
+          error={compareEditError || compareEditTarget.loadError}
+          onConfirm={handleConfirmCompareStopChange}
+          onClose={handleCloseCompareEdit}
+        />
       )}
     </section>
   )

@@ -1,6 +1,7 @@
 # API Contract — Travel Planning Virtual Assistant (MVP v0.2)
 
-- Status: Proposed integration contract for TPVA-33; implementation must be verified.
+- Status: checked against the FastAPI routes on `main` (OpenAPI at `/docs`) on 2026-12-14 (TPVA-101).
+  The live schema at `http://localhost:3001/docs` is the source of truth for field-level details.
 - Backend: Python / FastAPI / Pydantic v2
 - Base URL (development): `http://localhost:3001`
 - Media type: `application/json`
@@ -53,12 +54,10 @@ Existing itinerary generation currently uses `/itineraries/generate`.
 
 This endpoint must remain unchanged until Frontend and Backend agree on a coordinated versioning migration.
 
-When OSRM enrichment is explicitly enabled, `POST /itineraries/evaluate` adds
-`components.routing` to its existing evaluation object. Each item records the
-directed leg, provider/profile, distance in kilometers, duration in minutes,
-review flags and evidence status. `PROVISIONAL` routes are display estimates
-only and are not accepted by M4 as verified matrix evidence. See
-`backend/docs/osrm-routing.md` for configuration and failure semantics.
+Travel times and distances come only from the dataset's `travel_matrix.json`.
+There is no external routing service: OSRM enrichment and `components.routing`
+were removed in commit `a9ae229`. All matrix rows are currently `estimated`, so
+legs are flagged as estimates and never count as verified evidence.
 
 ## 2. Endpoint Overview
 
@@ -72,9 +71,16 @@ only and are not accepted by M4 as verified matrix evidence. See
 | POST | `/itineraries/evaluate` | M4/M6 | Implemented — TPVA-34.3 |
 | POST | `/itineraries/rank` | M4/M6 | Implemented — server evaluation required |
 | POST | `/itineraries/revise` | M3/M6 | Implemented — request revision + re-evaluation |
-| POST | `/itineraries/select` | M6 | Browser-local for no-account MVP |
+| POST | `/itineraries/pipeline` | M6 | Implemented — generate, evaluate and rank in one call (§10.1) |
+| POST | `/itineraries/pipeline-stream` | M6 | Implemented — NDJSON stream used by the UI (§10.1) |
+| GET | `/api/v1/requests/budget-suggestion` | M1/M2 | Implemented (§10.2) |
+| GET | `/api/v1/places` | M2/M5 | Implemented — place names and display data (§10.3) |
+| GET, POST | `/api/trips` | M6 | Implemented — Google Sign-In required (§9) |
+| GET, PUT, PATCH, DELETE | `/api/trips/{trip_id}` | M6 | Implemented (§9) |
+| PUT | `/api/trips/{trip_id}/draft` | M6 | Implemented (§9) |
+| — | `/itineraries/select` | M6 | **No route.** Selection is browser-local without sign-in (§7.4) |
 
-The endpoint contracts described below are integration targets. Documentation alone does not establish that the corresponding implementation is complete.
+This table lists every route registered in `backend/app/main.py`.
 
 ## 3. GET `/api/v1/destinations`
 
@@ -355,7 +361,7 @@ and `backend/tests/fixtures/travelInputCases.json`. They change nothing in the s
 | `preferences.destination` | Optional. Sent as typed. Blank means "not chosen" and the key is removed. Nothing fills it in, including `additionalRequirements` text. | `/validate` returns 422 for an unsupported destination (M6). |
 | Unknown keys (e.g. `transportCost`) | `extra="forbid"` everywhere. | 422. The proposed fields below are **not accepted** until the schema changes. |
 
-Generation with no destination currently stops before Gemini with 422 `NO_DATA`. No city is picked automatically.
+Generation with no destination currently stops before the LLM with 422 `NO_DATA`. No city is picked automatically.
 
 ### 4.11 PROPOSED — trip cost input for transport and lodging (needs ZT/Sand sign-off)
 
@@ -417,7 +423,7 @@ A confirmation step needs either a new UI step and a suggestion endpoint (contra
 
 ### 5.1 Description
 
-Generate a candidate itinerary using the Gemini-based AI service.
+Generate one candidate itinerary with the FreeModel AI service (model `gpt-6-luna`).
 
 Status: Existing route; integration behavior may still evolve.
 
@@ -477,14 +483,15 @@ The AI service produces a candidate, and the deterministic validation module mus
 
 Pipeline:
 
-Travel Request → Dataset Context → Gemini → Candidate Plan → Feasibility Validation → Ranking → Frontend
+Travel Request → Dataset Context → FreeModel (`gpt-6-luna`) → Candidate Plan → Feasibility Validation → Ranking → Frontend
 
 ### 5.6 Upstream Errors
 
 The generation endpoint may return:
 
 - 422 — invalid candidate or request-related failure, as handled by the implementation
-- 500 — internal configuration or server failure
+- 429 — `RATE_LIMIT`, the provider is limiting requests
+- 500 — `CONFIG` (for example `FREEMODEL_API_KEY` is not set) or another server failure
 - 502 — upstream generation failure
 - 504 — upstream timeout
 
@@ -515,7 +522,7 @@ Mock data must:
 - Be explicitly marked as test data.
 - Include representative successful and empty/error states.
 
-The fixture `backend/tests/fixtures/mock_itinerary_response.json` may be used for Frontend testing.
+The fixtures `backend/tests/fixtures/sample_response.json` and `generation_response.json` may be used for Frontend testing.
 
 An empty-state fixture alone is insufficient to test a populated activity timeline. A populated fixture should be added after stable dataset identifiers are available.
 
@@ -690,6 +697,15 @@ costs the check counted as known are used.
 `estimated: true` when any of its legs is an estimate. A new `ESTIMATED_LEG`
 check (status `FEASIBLE`) is added for each estimated leg.
 
+**Minimum estimate** (`components.cost`, TPVA-95): the trip total is a lower bound.
+
+- `minimumEstimate: true`.
+- `minimumEstimateReasons: [{code, message}]`, where `code` is one of `CHEAPEST_FARE`,
+  `ROOM_PRICE_FROM` or `LOCAL_TRANSPORT_NOT_INCLUDED`.
+- `uncountedCosts: [{category: "localTransport", name, amountVnd: null, reason}]`.
+
+Uncounted costs are not in `missing_costs` and do not change `status`.
+
 **Cost range** (`components.cost.costRange`, M4-7):
 
 ```json
@@ -728,7 +744,9 @@ candidate is never listed next to passing plans: M3 repairs it with the
 **Ranking** (`/itineraries/rank`, `ranking` in the pipeline):
 
 - `travelMinutes` (number or null) and `travelEstimated` (boolean) on each
-  `ranked` and `unscored` item (M4-6). T is scored from estimated minutes.
+  `ranked` and `unscored` item (M4-6). They are information only: since TPVA-93
+  the score is `S = 0.6 * P_personalized + 0.4 * C` and `components` has no `T`.
+  Missing travel minutes no longer put a plan in `unscored`.
 - `excluded[].reasons[]` with code `TRIP_TIME_LIMIT` has `estimated: true` when
   based on estimated minutes.
 - `diversity` (M4-4), Jaccard similarity of each pair's placeIds:
@@ -915,3 +933,46 @@ Without sign-in nothing is stored and responses are unchanged.
 SQLite storage is configured by `TRIPS_DATABASE_PATH`. Opening an existing
 database adds the TPVA-89 columns (`name`, `status`, `draft_json`, `plans_json`)
 only when missing; existing rows are kept.
+
+## 10. Other endpoints
+
+### 10.1 POST `/itineraries/pipeline` and `/itineraries/pipeline-stream`
+
+Body: `{ "request": TravelRequest, "count": 1..3 }` (`count` defaults to 3, extra keys → 422).
+The server generates up to `count` distinct candidates, evaluates each one on the shared
+evaluation path (§7.1), then ranks them (§7.2). `presentation` and `constraintConflict` are
+described in §7.6 and §7.7. Trip saving for signed-in users is described in §9.3.
+
+- `/itineraries/pipeline` returns a single JSON body with `pipelineStatus`, `request`,
+  `candidates`, `ranking` and `warnings`.
+- `/itineraries/pipeline-stream` returns `application/x-ndjson`, one JSON object per line:
+  `progress` (`candidateIndex`, `requestedCount`), `candidate` (one evaluated candidate),
+  `complete` (`result` = the `/pipeline` body) and `error` (`code`, `message`). Candidates that
+  arrive before an `error` are still valid. The UI keeps them as a `PARTIAL` result.
+
+Errors before streaming starts follow §5.6. A request with fewer distinct candidates than
+`count` adds a warning instead of failing.
+
+### 10.2 GET `/api/v1/requests/budget-suggestion`
+
+Query: `destination`, `departure` (optional strings), `durationDays` (1–30, default 2),
+`travelers` (1–99, default 2). Out-of-range values → 422.
+
+HTTP 200 returns `{basis, destinationId, currency, durationDays, travelers,
+recommendedAmountVnd, minAmountVnd, maxAmountVnd, tiers, note}`. `basis` says whether the
+suggestion came from dataset prices or a reference band. The suggestion is a starting value for
+the form only. It is not evidence for feasibility. Dataset load failure → 500
+`{detail: {code: "DATASET_ERROR"}}`.
+
+### 10.3 GET `/api/v1/places`
+
+Query: `ids` (repeatable, at most 500), `destination`, `catalog` (boolean).
+
+- With `ids`: returns `{places: [...]}` for the requested place IDs, scoped to `destination` when
+  given. Unknown IDs are omitted.
+- With `catalog=true`: returns every place of `destination` (required, otherwise 422).
+- With neither: `{places: []}`.
+
+Each place carries display fields only (`id`, `name`, `nameEn`, `destinationId`, `city`,
+`address`, `openingHours`, `priceDisplay`, `description`, `intro`, `images`, and source
+metadata). Missing values stay `null`. Dataset load failure → 500.

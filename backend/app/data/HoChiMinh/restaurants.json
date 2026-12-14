@@ -3,7 +3,7 @@
     "planningOpeningHours": "16:00 - 22:30",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HCM_TOI_BEN",
-    "description": "Quán trên đường Bến Vân Đồn phục vụ các món gọi chung, phù hợp cho bữa ăn theo nhóm.",
+    "description": "Casual restaurant on Ben Van Don Street serving shareable Vietnamese dishes suited for groups.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "destinationId": "HCM",
     "city": "TP. Hồ Chí Minh",
@@ -28,13 +28,15 @@
       "status": "ESTIMATED"
     },
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
-    "sourceNote": "The budget is a planning estimate based on the published per-person range."
+    "sourceNote": "The budget is a planning estimate based on the published per-person range.",
+    "descriptionVi": "Quán trên đường Bến Vân Đồn phục vụ các món gọi chung, phù hợp cho bữa ăn theo nhóm.",
+    "descriptionEn": "Casual restaurant on Ben Van Don Street serving shareable Vietnamese dishes suited for groups."
   },
   {
     "planningOpeningHours": "18:00 - 21:30",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HCM_TAU_BEN_NGHE",
-    "description": "Nhà hàng trên tàu ở khu vực Nguyễn Tất Thành, nơi khách có thể dùng bữa tối và ngắm cảnh sông.",
+    "description": "Floating dinner cruise restaurant near Nguyen Tat Thanh Pier combining evening dining with Saigon River views.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "destinationId": "HCM",
     "city": "TP. Hồ Chí Minh",
@@ -59,13 +61,15 @@
       "status": "ESTIMATED"
     },
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
-    "sourceNote": "The budget is a planning estimate based on the published per-person range."
+    "sourceNote": "The budget is a planning estimate based on the published per-person range.",
+    "descriptionVi": "Nhà hàng trên tàu ở khu vực Nguyễn Tất Thành, nơi khách có thể dùng bữa tối và ngắm cảnh sông.",
+    "descriptionEn": "Floating dinner cruise restaurant near Nguyen Tat Thanh Pier combining evening dining with Saigon River views."
   },
   {
     "planningOpeningHours": "10:30 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HCM_BIEN_VIET",
-    "description": "Cơ sở trên đường Nguyễn Văn Cừ phục vụ món Việt và có không gian cho bữa ăn theo nhóm.",
+    "description": "Spacious restaurant on Nguyen Van Cu Street serving Vietnamese dishes suitable for group meals.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "destinationId": "HCM",
     "city": "TP. Hồ Chí Minh",
@@ -90,13 +94,15 @@
       "status": "ESTIMATED"
     },
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
-    "sourceNote": "The budget is a planning estimate based on the published per-person range."
+    "sourceNote": "The budget is a planning estimate based on the published per-person range.",
+    "descriptionVi": "Cơ sở trên đường Nguyễn Văn Cừ phục vụ món Việt và có không gian cho bữa ăn theo nhóm.",
+    "descriptionEn": "Spacious restaurant on Nguyen Van Cu Street serving Vietnamese dishes suitable for group meals."
   },
   {
     "planningOpeningHours": "11:00 - 21:30",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HCM_CHANG",
-    "description": "Cơ sở tại khu Mỹ Khánh 2 phục vụ các món Thái.",
+    "description": "Modern Thai restaurant located in the My Khanh 2 neighborhood.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "destinationId": "HCM",
     "city": "TP. Hồ Chí Minh",
@@ -120,13 +126,15 @@
       "status": "ESTIMATED"
     },
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
-    "sourceNote": "The budget is a planning estimate based on the published per-person range."
+    "sourceNote": "The budget is a planning estimate based on the published per-person range.",
+    "descriptionVi": "Cơ sở tại khu Mỹ Khánh 2 phục vụ các món Thái.",
+    "descriptionEn": "Modern Thai restaurant located in the My Khanh 2 neighborhood."
   },
   {
     "planningOpeningHours": "08:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HCM_BANH_CANH_GHE",
-    "description": "Quán trên đường Nguyễn Tri Phương phục vụ bánh canh ghẹ với sợi bánh làm thủ công và muối ớt xanh.",
+    "description": "Noodle restaurant on Nguyen Tri Phuong Street serving handmade crab thick noodle soup with green chili dipping salt.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "destinationId": "HCM",
     "city": "TP. Hồ Chí Minh",
@@ -151,13 +159,15 @@
       "status": "ESTIMATED"
     },
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
-    "sourceNote": "The budget is a planning estimate based on the published per-person range."
+    "sourceNote": "The budget is a planning estimate based on the published per-person range.",
+    "descriptionVi": "Quán trên đường Nguyễn Tri Phương phục vụ bánh canh ghẹ với sợi bánh làm thủ công và muối ớt xanh.",
+    "descriptionEn": "Noodle restaurant on Nguyen Tri Phuong Street serving handmade crab thick noodle soup with green chili dipping salt."
   },
   {
     "planningOpeningHours": "11:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HCM_LAU_GA_109",
-    "description": "Cơ sở ở Gò Vấp chuyên lẩu gà ớt hiểm, phù hợp để gọi chung theo nhóm.",
+    "description": "Go Vap eatery specializing in spicy bird's-eye chili chicken hot pot made for sharing.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "destinationId": "HCM",
     "city": "TP. Hồ Chí Minh",
@@ -182,7 +192,9 @@
       "status": "ESTIMATED"
     },
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
-    "sourceNote": "The budget is a planning estimate based on the published per-person range."
+    "sourceNote": "The budget is a planning estimate based on the published per-person range.",
+    "descriptionVi": "Cơ sở ở Gò Vấp chuyên lẩu gà ớt hiểm, phù hợp để gọi chung theo nhóm.",
+    "descriptionEn": "Go Vap eatery specializing in spicy bird's-eye chili chicken hot pot made for sharing."
   },
   {
     "id": "TPVA83_HOCHIMINH_REST_01",

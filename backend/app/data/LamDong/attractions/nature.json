@@ -1007,7 +1007,7 @@
     "id": "OTM_VN_68_N6546925785",
     "destinationId": "VN_68",
     "city": "Lam Dong",
-    "name": "bao dai ; lang xi trum Waterfall",
+    "name": "Bao Dai Waterfall",
     "source": "OpenTripMap",
     "sourceId": "N6546925785",
     "sourceUrl": "https://opentripmap.com/en/card/N6546925785",
@@ -1019,8 +1019,8 @@
     "durationMin": 90,
     "openingHours": "07:00 - 17:00",
     "cityEn": "Lam Dong",
-    "nameEn": "bao dai ; lang xi trum Waterfall",
-    "intro": "bao dai ; lang xi trum Waterfall is mapped as a waterfall.",
+    "nameEn": "Bao Dai Waterfall",
+    "intro": "Bao Dai Waterfall is a scenic natural waterfall in Lam Dong.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6546925785"

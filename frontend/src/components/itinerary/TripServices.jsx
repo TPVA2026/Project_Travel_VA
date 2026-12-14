@@ -1,5 +1,5 @@
 import { getPlanServiceItems, safeSourceUrl } from '../../services/api.js'
-import { fmtMoney } from '../../services/mockData.js'
+import { fmtMoney } from '../../utils/money.js'
 import Icon from '../common/Icon.jsx'
 
 const TRANSPORT_KINDS = [

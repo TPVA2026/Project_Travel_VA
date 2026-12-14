@@ -8,7 +8,7 @@ This module checks **only the budget constraint**. Whole-plan feasibility also r
 # Chạy từ thư mục gốc repo, dùng môi trường .venv.
 .\.venv\Scripts\python.exe -m pip install "pytest>=8,<9" "pydantic>=2,<3"
 cd backend
-..\.venv\Scripts\python.exe -m pytest -q app/algorithms/test/test_cost_validator.py
+..\.venv\Scripts\python.exe -m pytest -q tests/test_cost_validator.py
 ```
 
 ## Integration

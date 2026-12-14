@@ -15,7 +15,7 @@ const NOTES = [
   },
   {
     icon: 'check',
-    text: 'Sign in to keep selected itineraries in My Trips across sessions.',
+    text: 'Trips save automatically in this browser; sign in to sync My Trips across devices.',
   },
   {
     icon: 'clock',

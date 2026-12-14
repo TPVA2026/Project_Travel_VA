@@ -151,7 +151,7 @@ SCHEDULING:
 - Respect dates, budget, travelers and mandatory request constraints.
 
 DAILY REQUIREMENTS:
-- Every day requires at least 4 distinct sightseeing places and 2 distinct dining places.
+- Every day requires at least 4 distinct sightseeing places and 2 distinct dining places; never repeat the same dining placeId on the same day.
 - Dining, hotels and transport do not count as sightseeing.
 - Include lunch and dinner; breakfast is preferred.
 - Preferred meal windows: breakfast 06:30-09:00, lunch 11:00-14:00, dinner 17:00-20:30.

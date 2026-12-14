@@ -2,9 +2,9 @@ import { getTokenUser as getPipelineUser } from './authSession.js';
 // TODO(M6): API client for the backend. The browser must never hold third-party API credentials.
 export const API_BASE = import.meta.env?.VITE_API_BASE ?? "/api";
 
-import { MOCK_PLANS, roundVnd100k } from "./mockData.js";
+import { roundVnd100k } from "../utils/money.js";
 
-export { knownTotal, fmtMoney, roundVnd100k } from "./mockData.js";
+export { knownTotal, fmtMoney, roundVnd100k } from "../utils/money.js";
 
 export {
   getSelectedPlanId,
@@ -17,12 +17,17 @@ export {
 
 import { getSelectedPlan, getSelectedPlanId, setSelectedPlan, clearSelectedPlan } from "./planSelection.js";
 import { getAuthToken } from "./authSession.js";
+import { toCanonicalCandidatePlan } from "./itineraryEdit.js";
 
-const SAMPLE_PLAN_IDS = new Set(
-  MOCK_PLANS.flatMap((plan) => [plan.id, plan.planId])
-    .filter(Boolean)
-    .map(String)
-);
+// IDs of the bundled sample plans (services/mockData.js MOCK_PLANS), listed here
+// so the API client does not import mock data.
+const SAMPLE_PLAN_IDS = new Set([
+  "p1", "plan-ha-giang-01",
+  "p2", "plan-hcmc-02",
+  "p3", "plan-hoi-an-03",
+  "p4", "plan-hue-04",
+  "p5", "plan-ninh-binh-05",
+]);
 
 /**
  * One-time cleanup for the removed sample plan. Earlier builds could save the
@@ -767,6 +772,65 @@ export async function evaluateItinerary(request, plan) {
 
 export async function rankItineraries(request, plans) {
   return requestJson("/itineraries/rank", { request, plans })
+}
+
+export async function evaluateCandidatePlan(request, plan) {
+  if (!request || !plan) {
+    throw new Error("The original request and itinerary plan are required for validation.")
+  }
+  const canonical = toCanonicalCandidatePlan(plan)
+  return evaluateItinerary(request, canonical)
+}
+
+export async function rankCandidatePlans(request, plans) {
+  if (!request || !Array.isArray(plans) || plans.length === 0) {
+    return null
+  }
+  const canonicalPlans = plans.map(toCanonicalCandidatePlan).filter(Boolean)
+  if (canonicalPlans.length === 0) return null
+  return rankItineraries(request, canonicalPlans)
+}
+
+export function persistEditedCandidateInSession(planId, updatedPlan, evaluation, ranking = null) {
+  try {
+    if (typeof window === "undefined" || !window.sessionStorage || planId == null) return false
+    const raw = window.sessionStorage.getItem(PIPELINE_CACHE_KEY)
+    if (!raw) return false
+    const saved = JSON.parse(raw)
+    if (!saved || typeof saved !== "object") return false
+
+    const targetId = String(planId)
+    const nextStatus = evaluation?.status || updatedPlan?.status || null
+
+    if (saved.pipeline && Array.isArray(saved.pipeline.candidates)) {
+      saved.pipeline = {
+        ...saved.pipeline,
+        candidates: saved.pipeline.candidates.map((cand) => {
+          const cid = String(cand?.planId || cand?.plan?.planId || cand?.plan?.id || "")
+          if (cid !== targetId) return cand
+          return {
+            ...cand,
+            plan: updatedPlan,
+            evaluation: evaluation ?? cand.evaluation ?? null,
+            ...(nextStatus ? { status: normalizeCandidateStatus(nextStatus) } : {}),
+          }
+        }),
+        ...(ranking ? { ranking } : {}),
+      }
+    }
+
+    if (saved.plan && String(saved.plan.planId || saved.plan.id || "") === targetId) {
+      saved.plan = updatedPlan
+      if (evaluation) saved.evaluation = evaluation
+      if (nextStatus) saved.status = normalizeCandidateStatus(nextStatus)
+      if (ranking) saved.ranking = ranking
+    }
+
+    window.sessionStorage.setItem(PIPELINE_CACHE_KEY, JSON.stringify(saved))
+    return true
+  } catch {
+    return false
+  }
 }
 
 export const PIPELINE_MAX_CANDIDATES = 3

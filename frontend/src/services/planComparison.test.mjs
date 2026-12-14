@@ -438,3 +438,88 @@ test('buildCalmCheckNotes says when a complete total uses estimated prices', () 
   const details = buildCalmCheckNotes({ dayStats: [] }, estimated).map((note) => note.detail).join(' ')
   assert.ok(!details.includes('left out of known costs'))
 })
+
+// TPVA-94: labels follow the pace the traveller chose and the plan's real numbers.
+function paced(id, sightsPerDay, { end = '17:00', cost = null, extraPlace = null } = {}) {
+  const ids = ['P1', 'P2', 'P3', 'P4', 'P5', 'P6'].slice(0, sightsPerDay)
+  if (extraPlace) ids[ids.length - 1] = extraPlace
+  const activities = ids.map((placeId, i) => ({
+    ...activity(placeId, `${String(8 + i).padStart(2, '0')}:00`),
+    endTime: i === ids.length - 1 ? end : `${String(8 + i).padStart(2, '0')}:45`,
+  }))
+  const result = candidate(id, [{ dayNumber: 1, activities }])
+  if (cost != null) {
+    result.evaluation = { components: { cost: { known_total: cost, total_cost: cost, missing_costs: [] } } }
+  }
+  return result
+}
+
+test('selectedPaceFromRequest reads the form note; no note means Balanced', async () => {
+  const { selectedPaceFromRequest } = await import('./planComparison.js')
+  assert.equal(selectedPaceFromRequest(null), null)
+  assert.equal(selectedPaceFromRequest({ additionalRequirements: 'Trip pace: Relaxed (4 distinct...).' }), 'relaxed')
+  assert.equal(selectedPaceFromRequest({ additionalRequirements: 'Trip pace: Packed.\nNo spicy food.' }), 'packed')
+  assert.equal(selectedPaceFromRequest({ additionalRequirements: 'Vegetarian meals' }), 'balanced')
+  assert.equal(selectedPaceFromRequest({ preferences: { pace: 'Relaxed' } }), 'relaxed')
+})
+
+test('planPaceLabel keeps the chosen pace inside its range and uses the form ranges outside it', () => {
+  const four = paced('four', 4).plan
+  const five = paced('five', 5).plan
+  const three = paced('three', 3).plan
+  const six = paced('six', 6).plan
+  // Balanced is 4-5 sights a day on the form: both ends stay Balanced.
+  assert.equal(planPaceLabel(four, 'balanced'), 'Balanced pace')
+  assert.equal(planPaceLabel(five, 'balanced'), 'Balanced pace')
+  assert.equal(planPaceLabel(three, 'balanced'), 'Relaxed pace')
+  assert.equal(planPaceLabel(six, 'balanced'), 'Packed pace')
+  // Relaxed is 4 sights a day; Packed 5-6.
+  assert.equal(planPaceLabel(four, 'relaxed'), 'Relaxed pace')
+  assert.equal(planPaceLabel(five, 'packed'), 'Packed pace')
+  assert.equal(planPaceLabel(four, 'packed'), 'Balanced pace')
+  // Without a chosen pace the older thresholds are unchanged.
+  assert.equal(planPaceLabel(five), 'Packed pace')
+})
+
+test('Balanced choice: same-pace plans are not called Relaxed/Full; names come from real differences', () => {
+  const request = { additionalRequirements: '' }
+  const cheap = paced('cheap', 4, { end: '16:00', cost: 1500000 })
+  const dear = paced('dear', 5, { end: '19:00', cost: 2400000, extraPlace: 'P6' })
+  const entries = compareCandidatePlans([cheap, dear], placesById, request)
+
+  assert.deepEqual(entries.map((e) => e.paceLabel), ['Balanced pace', 'Balanced pace'])
+  assert.deepEqual(entries.map((e) => e.paceMatchesSelection), [true, true])
+  assert.equal(entries[0].personaTitle, 'Balanced Highlights · Lowest cost')
+  assert.equal(entries[1].personaTitle, 'Balanced Highlights · With Place 6')
+  assert.match(entries[0].bestForLine, /^Matches your Balanced pace · Lowest known cost of these plans \(1,500,000 VND\)$/)
+  assert.match(entries[1].bestForLine, /^Matches your Balanced pace · Only option with Place 6$/)
+  for (const entry of entries) {
+    assert.doesNotMatch(entry.personaTitle, /Relaxed Explorer|Full Experience/)
+  }
+})
+
+test('a plan outside the chosen pace says so with its real numbers', () => {
+  const request = { additionalRequirements: '' }
+  const light = paced('light', 2, { end: '12:00' })
+  const normal = paced('normal', 4)
+  const entries = compareCandidatePlans([light, normal], placesById, request)
+  assert.equal(entries[0].paceLabel, 'Relaxed pace')
+  assert.equal(entries[0].paceMatchesSelection, false)
+  assert.equal(entries[0].personaTitle, 'Relaxed Explorer')
+  assert.equal(entries[0].bestForLine, 'Lighter than the Balanced pace you chose · 2 sights a day, ~4h out a day')
+  assert.equal(entries[1].personaTitle, 'Balanced Highlights')
+  assert.equal(entries[1].paceMatchesSelection, true)
+})
+
+test('same-pace plans with no difference in cost, stops or hours fall back to the option number', () => {
+  const request = { additionalRequirements: 'Trip pace: Relaxed.' }
+  const entries = compareCandidatePlans([paced('x', 4), paced('y', 4)], placesById, request)
+  assert.deepEqual(entries.map((e) => e.personaTitle),
+    ['Relaxed Explorer · Option 1', 'Relaxed Explorer · Option 2'])
+})
+
+test('a single plan keeps its own title when the pace is known', () => {
+  const [entry] = compareCandidatePlans([paced('Hue Classic', 4)], placesById, { additionalRequirements: '' })
+  assert.equal(entry.personaTitle, 'Hue Classic')
+  assert.match(entry.bestForLine, /^Matches your Balanced pace/)
+})

@@ -3,7 +3,7 @@
     "planningOpeningHours": "06:30 - 11:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HN_AU_TRIEU",
-    "description": "Quán trên phố Âu Triệu chuyên phở bò với thịt thái mỏng và nước dùng nóng.",
+    "description": "Street-side pho stall on Au Trieu Street serving rich beef noodle soup with thinly sliced beef.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "destinationId": "VN_01",
     "city": "Hà Nội",
@@ -22,13 +22,15 @@
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
-    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates."
+    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
+    "descriptionVi": "Quán trên phố Âu Triệu chuyên phở bò với thịt thái mỏng và nước dùng nóng.",
+    "descriptionEn": "Street-side pho stall on Au Trieu Street serving rich beef noodle soup with thinly sliced beef."
   },
   {
     "planningOpeningHours": "06:30 - 12:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HN_BA_XUAN",
-    "description": "Bánh cuốn tráng tại chỗ, cuộn thịt băm và mộc nhĩ rồi rắc hành phi.",
+    "description": "Traditional shop preparing fresh steamed rice rolls stuffed with minced pork and wood-ear mushrooms topped with crispy shallots.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "destinationId": "VN_01",
     "city": "Hà Nội",
@@ -46,13 +48,15 @@
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
-    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates."
+    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
+    "descriptionVi": "Bánh cuốn tráng tại chỗ, cuộn thịt băm và mộc nhĩ rồi rắc hành phi.",
+    "descriptionEn": "Traditional shop preparing fresh steamed rice rolls stuffed with minced pork and wood-ear mushrooms topped with crispy shallots."
   },
   {
     "planningOpeningHours": "10:30 - 20:30",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HN_BUN_CHA_TA",
-    "description": "Quán trên phố Nguyễn Hữu Huân phục vụ bún chả với thịt nướng, bún và rau ăn kèm.",
+    "description": "Popular eatery on Nguyen Huu Huan Street serving charcoal-grilled pork bun cha with vermicelli and herbs.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "destinationId": "VN_01",
     "city": "Hà Nội",
@@ -70,13 +74,15 @@
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
-    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates."
+    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
+    "descriptionVi": "Quán trên phố Nguyễn Hữu Huân phục vụ bún chả với thịt nướng, bún và rau ăn kèm.",
+    "descriptionEn": "Popular eatery on Nguyen Huu Huan Street serving charcoal-grilled pork bun cha with vermicelli and herbs."
   },
   {
     "planningOpeningHours": "16:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HN_OC_DI_TU",
-    "description": "Quán hải sản trên phố Quán Thánh có các món ốc nướng và ngao hấp.",
+    "description": "Seafood eatery on Quan Thanh Street known for grilled snails and steamed clams.",
     "descriptionSourceUrl": "https://hanoigo.hanoi.gov.vn/restaurant/oc-di-tu",
     "destinationId": "VN_01",
     "city": "Hà Nội",
@@ -96,13 +102,15 @@
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
-    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates."
+    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
+    "descriptionVi": "Quán hải sản trên phố Quán Thánh có các món ốc nướng và ngao hấp.",
+    "descriptionEn": "Seafood eatery on Quan Thanh Street known for grilled snails and steamed clams."
   },
   {
     "planningOpeningHours": "11:00 - 14:00; 17:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HN_CHA_CA_THANG_LONG",
-    "description": "Quán trên phố Đường Thành chuyên chả cá ăn cùng bún, rau và mắm tôm.",
+    "description": "Restaurant on Duong Thanh Street specializing in turmeric grilled fish served sizzling with dill, noodles, and shrimp paste.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "destinationId": "VN_01",
     "city": "Hà Nội",
@@ -120,13 +128,15 @@
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
-    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates."
+    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
+    "descriptionVi": "Quán trên phố Đường Thành chuyên chả cá ăn cùng bún, rau và mắm tôm.",
+    "descriptionEn": "Restaurant on Duong Thanh Street specializing in turmeric grilled fish served sizzling with dill, noodles, and shrimp paste."
   },
   {
     "planningOpeningHours": "11:00 - 14:00; 17:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "id": "REST_HN_XOI_COM",
-    "description": "Quán trong ngõ Láng Hạ phục vụ cơm nhà, có các món như rau muống xào và đậu phụ rán hành.",
+    "description": "Cozy alley restaurant off Lang Ha serving homestyle Northern Vietnamese meals such as stir-fried morning glory and scallion-glazed tofu.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "destinationId": "VN_01",
     "city": "Hà Nội",
@@ -144,7 +154,9 @@
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
-    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates."
+    "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
+    "descriptionVi": "Quán trong ngõ Láng Hạ phục vụ cơm nhà, có các món như rau muống xào và đậu phụ rán hành.",
+    "descriptionEn": "Cozy alley restaurant off Lang Ha serving homestyle Northern Vietnamese meals such as stir-fried morning glory and scallion-glazed tofu."
   },
   {
     "id": "TPVA83_HANOI_REST_01",

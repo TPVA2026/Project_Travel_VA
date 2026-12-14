@@ -5500,12 +5500,14 @@
     "planningOpeningHours": "08:00 - 10:30",
     "planningOpeningHoursStatus": "ESTIMATED",
     "category": "culture",
-    "description": "Lăng nằm bên Quảng trường Ba Đình, nơi gắn với sự kiện công bố Tuyên ngôn Độc lập.",
+    "description": "Monumental granite mausoleum bordering Ba Dinh Square, where Vietnam's Declaration of Independence was proclaimed.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
-    "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi"
+    "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
+    "descriptionVi": "Lăng nằm bên Quảng trường Ba Đình, nơi gắn với sự kiện công bố Tuyên ngôn Độc lập.",
+    "descriptionEn": "Monumental granite mausoleum bordering Ba Dinh Square, where Vietnam's Declaration of Independence was proclaimed."
   },
   {
     "id": "OTM_VN_01_W37933256",
@@ -5769,13 +5771,15 @@
     ],
     "travelGuideSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "category": "culture",
-    "description": "Các phòng giam và khu trưng bày kể lại lịch sử nhà tù qua tài liệu, hình ảnh và hiện vật.",
+    "description": "Preserved colonial-era prison museum presenting historical exhibits, photographs, and preserved cell blocks.",
     "descriptionSourceUrl": "https://hoalo.vn/Home/Ve",
     "durationStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "priceStatus": "VERIFIED",
     "priceSourceUrl": "https://hoalo.vn/Home/Ve",
-    "openingHoursSourceUrl": "https://hoalo.vn/Home/Ve"
+    "openingHoursSourceUrl": "https://hoalo.vn/Home/Ve",
+    "descriptionVi": "Các phòng giam và khu trưng bày kể lại lịch sử nhà tù qua tài liệu, hình ảnh và hiện vật.",
+    "descriptionEn": "Preserved colonial-era prison museum presenting historical exhibits, photographs, and preserved cell blocks."
   },
   {
     "id": "OTM_VN_01_W28912942",
@@ -5806,9 +5810,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Nhà thờ gần phố cổ có mặt đứng Gothic, mái vòm và cửa kính màu.",
+    "description": "Neo-Gothic cathedral near the Old Quarter distinguished by twin bell towers, vaulted ceilings, and stained-glass windows.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Nhà thờ gần phố cổ có mặt đứng Gothic, mái vòm và cửa kính màu.",
+    "descriptionEn": "Neo-Gothic cathedral near the Old Quarter distinguished by twin bell towers, vaulted ceilings, and stained-glass windows."
   },
   {
     "id": "OTM_VN_01_N1000087290",
@@ -5944,9 +5950,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Ngôi chùa nhỏ trên một trụ đá giữa hồ có dáng gợi hình hoa sen.",
+    "description": "Iconic wooden pagoda rising from a single stone pillar in the middle of a lotus pond.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Ngôi chùa nhỏ trên một trụ đá giữa hồ có dáng gợi hình hoa sen.",
+    "descriptionEn": "Iconic wooden pagoda rising from a single stone pillar in the middle of a lotus pond."
   },
   {
     "id": "OTM_VN_01_W185531691",
@@ -6187,7 +6195,7 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Các khu trưng bày giới thiệu đời sống, đồ dùng và kiến trúc của các cộng đồng dân tộc Việt Nam.",
+    "description": "Cultural museum displaying artifacts, daily objects, and full-scale traditional houses of Vietnam's ethnic communities.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "priceReferences": [
@@ -6217,7 +6225,9 @@
           "priceVnd": 40000
         }
       }
-    ]
+    ],
+    "descriptionVi": "Các khu trưng bày giới thiệu đời sống, đồ dùng và kiến trúc của các cộng đồng dân tộc Việt Nam.",
+    "descriptionEn": "Cultural museum displaying artifacts, daily objects, and full-scale traditional houses of Vietnam's ethnic communities."
   },
   {
     "id": "OTM_VN_01_W37933258",

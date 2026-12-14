@@ -234,59 +234,7 @@ export const MOCK_PLANS = [
   },
 ]
 
-// Currency and formatting helper (null = unverified, NEVER converted to 0)
-export function roundVnd100k(v) {
-  if (v == null || v === '') return null
-  const n = Number(v)
-  if (!Number.isFinite(n)) return null
-  const sign = n < 0 ? -1 : 1
-  const abs = Math.abs(n)
-  const base = Math.floor(abs / 100000) * 100000
-  const rem = abs - base
-  return sign * (rem >= 50000 ? base + 100000 : base)
-}
-
-export const fmtMoney = (v) => {
-  const rounded = roundVnd100k(v)
-  return rounded == null ? 'Unverified' : `${rounded.toLocaleString('en-US')} VND`
-}
-
-export function knownTotal(plan) {
-  if (!plan?.costs) return { total: 0, missing: [] }
-  const vals = Object.values(plan.costs)
-  return {
-    total: vals.filter((v) => v != null).reduce((a, b) => a + b, 0),
-    missing: Object.keys(plan.costs).filter((k) => plan.costs[k] == null),
-  }
-}
-
-/**
- * Asynchronously fetch destination recommendations from mock response.
- * Simulates network latency, error scenarios, and empty states.
- */
-export async function fetchDestinationRecommendations({ delay = 350, shouldFail = false, empty = false } = {}) {
-  await new Promise((resolve) => setTimeout(resolve, delay))
-
-  if (shouldFail) {
-    throw new Error('Failed to fetch destination recommendations. Please check your network and try again.')
-  }
-
-  if (empty) {
-    return {
-      status: 'SUCCESS',
-      data: [],
-      total: 0,
-      timestamp: new Date().toISOString(),
-    }
-  }
-
-  return {
-    status: 'SUCCESS',
-    data: MOCK_PLANS,
-    total: MOCK_PLANS.length,
-    timestamp: new Date().toISOString(),
-  }
-}
+import { knownTotal } from '../utils/money.js'
 
 /**
  * Asynchronously fetch plan details by ID from mock response.

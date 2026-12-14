@@ -1,7 +1,7 @@
 [
   {
     "id": "HOTEL_HN_TIRANT",
-    "description": "Khách sạn trên phố Gia Ngư trong khu phố cổ. Hạng Superior Double có giường đôi lớn và không có cửa sổ.",
+    "description": "Old Quarter hotel on Gia Ngu Street. The Superior Double room includes one large double bed and no window.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/hanoi-tirant.en-gb.html",
     "destinationId": "VN_01",
     "name": "Hanoi Tirant Hotel",
@@ -21,11 +21,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/hanoi-tirant.en-gb.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote still needs verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote still needs verification.",
+    "descriptionVi": "Khách sạn trên phố Gia Ngư trong khu phố cổ. Hạng Superior Double có giường đôi lớn và không có cửa sổ.",
+    "descriptionEn": "Old Quarter hotel on Gia Ngu Street. The Superior Double room includes one large double bed and no window."
   },
   {
     "id": "HOTEL_HN_LA_SIESTA",
-    "description": "Khách sạn trên phố Mã Mây, gần Ô Quan Chưởng. Hạng Deluxe có lựa chọn giường đôi hoặc hai giường đơn.",
+    "description": "Boutique hotel on Ma May Street near the Old East Gate. The Deluxe room offers a double bed or two twin beds.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/hanoi-la-siesta.html",
     "destinationId": "VN_01",
     "name": "La Siesta Classic Ma May",
@@ -45,11 +47,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/hanoi-la-siesta.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên phố Mã Mây, gần Ô Quan Chưởng. Hạng Deluxe có lựa chọn giường đôi hoặc hai giường đơn.",
+    "descriptionEn": "Boutique hotel on Ma May Street near the Old East Gate. The Deluxe room offers a double bed or two twin beds."
   },
   {
     "id": "HOTEL_HN_WINK_WESTLAKE",
-    "description": "Khách sạn trên đường Thụy Khuê. Hạng Queen Lake View có một giường đôi lớn và nhìn ra hồ.",
+    "description": "Contemporary hotel on Thuy Khue Street. The Queen Lake View room provides one large double bed overlooking West Lake.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/wink-hanoi-westlake-unscripted-by-hyatt.vi.html",
     "destinationId": "VN_01",
     "name": "Wink Hanoi Westlake",
@@ -70,11 +74,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/wink-hanoi-westlake-unscripted-by-hyatt.vi.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên đường Thụy Khuê. Hạng Queen Lake View có một giường đôi lớn và nhìn ra hồ.",
+    "descriptionEn": "Contemporary hotel on Thuy Khue Street. The Queen Lake View room provides one large double bed overlooking West Lake."
   },
   {
     "id": "HOTEL_HN_LOTTE",
-    "description": "Khách sạn trên phố Liễu Giai ở Ba Đình. Hạng Deluxe King có một giường king.",
+    "description": "High-rise hotel on Lieu Giai Street in Ba Dinh. The Deluxe King room features a king-size bed.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/lotte-hanoi.html",
     "destinationId": "VN_01",
     "name": "Lotte Hotel Hanoi",
@@ -94,11 +100,13 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/lotte-hanoi.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên phố Liễu Giai ở Ba Đình. Hạng Deluxe King có một giường king.",
+    "descriptionEn": "High-rise hotel on Lieu Giai Street in Ba Dinh. The Deluxe King room features a king-size bed."
   },
   {
     "id": "HOTEL_HN_METROPOLE",
-    "description": "Khách sạn trên phố Ngô Quyền. Hạng Luxury Queen trong khu Heritage Wing có một giường queen.",
+    "description": "Historic luxury hotel on Ngo Quyen Street. The Heritage Wing Luxury Queen room comes with a queen bed.",
     "descriptionSourceUrl": "https://www.booking.com/hotel/vn/sofitelmetropole.html",
     "destinationId": "VN_01",
     "name": "Sofitel Legend Metropole Hanoi",
@@ -118,7 +126,9 @@
       "quote": null
     },
     "sourceUrl": "https://www.booking.com/hotel/vn/sofitelmetropole.html",
-    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification."
+    "note": "Manual planning estimate for one room and two adults. A dated room quote and property coordinates still need verification.",
+    "descriptionVi": "Khách sạn trên phố Ngô Quyền. Hạng Luxury Queen trong khu Heritage Wing có một giường queen.",
+    "descriptionEn": "Historic luxury hotel on Ngo Quyen Street. The Heritage Wing Luxury Queen room comes with a queen bed."
   },
   {
     "id": "TPVA83_HANOI_HOTEL_01",

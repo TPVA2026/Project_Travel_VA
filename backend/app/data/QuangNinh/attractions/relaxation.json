@@ -145,7 +145,7 @@
     "city": "Hạ Long",
     "name": "Bãi Cháy Beach",
     "category": "relaxation",
-    "description": "Dải cát ven Bãi Cháy có lối dạo và tầm nhìn ra mặt vịnh.",
+    "description": "Wide sandy beachfront along Bai Chay with coastal walkways and views across the bay.",
     "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
     "durationStatus": "ESTIMATED",
     "estimatedPriceVnd": 0,
@@ -165,7 +165,9 @@
     "priceScope": "perPerson",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Public beach; no entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Dải cát ven Bãi Cháy có lối dạo và tầm nhìn ra mặt vịnh.",
+    "descriptionEn": "Wide sandy beachfront along Bai Chay with coastal walkways and views across the bay."
   },
   {
     "id": "ATTR_QN_HON_GAI_BEACH",
@@ -173,7 +175,7 @@
     "city": "Hạ Long",
     "name": "Hòn Gai Beach",
     "category": "relaxation",
-    "description": "Bãi tắm trên trục Trần Quốc Nghiễn, phù hợp cho một đoạn dạo ven biển.",
+    "description": "Urban coastline beach along Tran Quoc Nghien Boulevard suited for seaside walks.",
     "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
     "durationStatus": "ESTIMATED",
     "estimatedPriceVnd": 0,
@@ -193,7 +195,9 @@
     "priceScope": "perPerson",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Public beach; no entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Bãi tắm trên trục Trần Quốc Nghiễn, phù hợp cho một đoạn dạo ven biển.",
+    "descriptionEn": "Urban coastline beach along Tran Quoc Nghien Boulevard suited for seaside walks."
   },
   {
     "id": "ATTR_QN_HA_LONG_FLOWER_PARK",
@@ -201,7 +205,7 @@
     "city": "Hạ Long",
     "name": "Hạ Long Flower Park",
     "category": "relaxation",
-    "description": "Công viên có lối dạo và các mảng trồng hoa để nghỉ giữa lịch tham quan.",
+    "description": "Landscaped waterfront park with shaded walkways and seasonal flower beds.",
     "descriptionSourceUrl": "https://vinpearl.com/vi/bo-tui-16-dia-diem-du-lich-ha-long-lam-say-long-du-khach",
     "durationStatus": "ESTIMATED",
     "estimatedPriceVnd": 0,
@@ -222,6 +226,8 @@
     "priceScope": "perPerson",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Public park; no entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Công viên có lối dạo và các mảng trồng hoa để nghỉ giữa lịch tham quan.",
+    "descriptionEn": "Landscaped waterfront park with shaded walkways and seasonal flower beds."
   }
 ]

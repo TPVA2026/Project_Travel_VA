@@ -5,7 +5,7 @@
     "city": "Hạ Long",
     "name": "Huy Chiên Mantis Shrimp Noodles",
     "address": "2 Thục Thoại, Hồng Hải, Quảng Ninh",
-    "description": "Quán phục vụ bún bề bề, món bún hải sản với bề bề và nước dùng nóng.",
+    "description": "Local eatery serving hot mantis shrimp noodle soup (bun be be), a signature Quang Ninh seafood dish.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/dac-san-ha-long/",
     "sourceUrl": "https://www.klook.com/vi/blog/dac-san-ha-long/",
     "latitude": 20.9453125,
@@ -19,6 +19,8 @@
     "avgPricePerPersonVnd": 70000,
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "priceNote": "Manual per-person planning allowance."
+    "priceNote": "Manual per-person planning allowance.",
+    "descriptionVi": "Quán phục vụ bún bề bề, món bún hải sản với bề bề và nước dùng nóng.",
+    "descriptionEn": "Local eatery serving hot mantis shrimp noodle soup (bun be be), a signature Quang Ninh seafood dish."
   }
 ]

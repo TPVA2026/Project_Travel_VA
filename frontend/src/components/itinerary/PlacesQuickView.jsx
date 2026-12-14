@@ -154,6 +154,7 @@ export default function PlacesQuickView({ days, placesById, resolveName, destina
   useEffect(() => {
     function onKeyDown(event) {
       if (event.defaultPrevented) return
+      if (typeof document !== 'undefined' && document.querySelector('[role="dialog"]')) return
       const tag = event.target?.tagName?.toLowerCase()
       if (tag === 'input' || tag === 'textarea' || tag === 'select' || event.target?.isContentEditable) return
       if (event.key === 'ArrowLeft') {

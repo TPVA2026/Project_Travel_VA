@@ -192,17 +192,29 @@ def check_daily_dining(plan: dict) -> list[str]:
     errors = []
 
     for day in plan["days"]:
-        dining_places = {
+        dining_ids = [
             activity["placeId"]
             for activity in day["activities"]
             if activity["type"] == "dining"
-        }
+        ]
+        dining_places = set(dining_ids)
 
         if len(dining_places) < MIN_DAILY_DINING:
             errors.append(
                 f"Day {day['dayNumber']} requires at least "
                 f"{MIN_DAILY_DINING} distinct dining places, "
                 f"but received {len(dining_places)}."
+            )
+        elif len(dining_ids) > len(dining_places):
+            seen = set()
+            dups = []
+            for pid in dining_ids:
+                if pid in seen and pid not in dups:
+                    dups.append(pid)
+                seen.add(pid)
+            errors.append(
+                f"Day {day['dayNumber']} repeats dining placeId(s) "
+                f"{', '.join(dups)} on the same day; choose a different restaurant for each meal."
             )
 
     return errors

@@ -183,6 +183,15 @@ export function getLocalTrips() {
 }
 
 /**
+ * Read only browser-saved trips that have a chosen/saved itinerary (TPVA-120).
+ * Excludes unchosen comparison drafts so My Trips stays focused on saved plans.
+ * @returns {Array<object>}
+ */
+export function getSavedLocalTrips() {
+  return getLocalTrips().filter((item) => Boolean(item.selectedPlan || item.savedTripId))
+}
+
+/**
  * Upsert the current active trip/draft snapshot into browser localStorage.
  * @param {object} [options]
  * @returns {object|null}
@@ -450,8 +459,27 @@ export function clearSelectedPlan() {
   }
 }
 
+const tripResetHandlers = new Set()
+
+/**
+ * TPVA-98: let in-memory state (the AI pipeline session) clear itself on
+ * Start new trip. A hook instead of an import avoids the cycle
+ * planSelection -> pipelineSession -> api -> planSelection.
+ */
+export function onCurrentTripReset(handler) {
+  tripResetHandlers.add(handler)
+  return () => tripResetHandlers.delete(handler)
+}
+
 /** Reset only the in-progress draft. Saved local trips and server trips remain untouched. */
 export function resetCurrentTrip() {
+  for (const handler of tripResetHandlers) {
+    try {
+      handler()
+    } catch {
+      // One failing handler must not block the storage reset below.
+    }
+  }
   try {
     const session = getSessionStorage()
     if (session) {

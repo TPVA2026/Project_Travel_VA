@@ -218,7 +218,7 @@ def revalidate_plan(request: dict, revised_plan: dict, *, dataset: dict | None =
     Dấu * yêu cầu các đối số phía sau phải viết tên khi gọi để tránh truyền nhầm.
     Chi phí bổ sung phải được bên gọi xác nhận cho phiên bản lịch hiện tại;
     thiếu thì giữ UNVERIFIED, không lấy lại chi phí/kết quả đánh giá cũ.
-    Toàn bộ tập so sánh được đánh giá lại, nên min/max của T không bị lỗi thời.
+    Toàn bộ tập so sánh được đánh giá lại, nên thứ hạng không dùng kết quả cũ.
     """
     updated_request = validate_travel_request(request).model_dump(mode="json", by_alias=True)
     plan = CandidatePlan.model_validate(revised_plan).model_dump(mode="json")

@@ -70,6 +70,28 @@ def test_known_hotel_price_counts_as_a_normal_price():
     assert item["amountVnd"] == 500000 and item["estimated"] is False
 
 
+def test_free_hotel_counts_as_zero_not_missing():
+    dataset = {"hotels": [{"id": "h1", "pricePerRoomNightVnd": 0, "capacityAdults": 2,
+                           "priceStatus": "KNOWN"}]}
+    item = estimated_accommodation({"durationDays": 2, "travelers": {"count": 2}}, {"hotelId": "h1"}, dataset)
+    assert item["amountVnd"] == 0 and item["estimated"] is False
+
+
+def test_hotel_without_a_price_stays_missing():
+    dataset = {"hotels": [{"id": "h1", "pricePerRoomNightVnd": None, "priceStatus": "KNOWN"}]}
+    assert estimated_accommodation({"durationDays": 2, "travelers": {"count": 2}},
+                                   {"hotelId": "h1"}, dataset) is None
+
+
+def test_free_fare_counts_as_zero_not_missing():
+    dataset = {"transport": [{"id": "t1", "from": "Hà Nội", "to": "Huế", "destinationId": "H",
+                              "price": 0, "priceScope": "perPerson", "priceStatus": "KNOWN",
+                              "kindOfTransport": "bus"}]}
+    request = {"departureLocation": "Hà Nội", "durationDays": 2, "travelers": {"count": 2}}
+    item = estimated_transport(request, {"destinationId": "H"}, dataset)
+    assert item["referenceId"] == "t1" and item["amountVnd"] == 0
+
+
 def lam_dong_case(budget):
     dataset = load_dataset("VN_68")
     hotel = next(h for h in dataset["hotels"] if h.get("pricePerRoomNightVnd"))
@@ -114,6 +136,34 @@ def test_plan_without_meals_still_misses_the_dining_cost():
         day["activities"] = [a for a in day["activities"] if a["type"] != "dining"]
     result = evaluate_candidate_costs(request, plan, dataset)
     assert result["status"] == "UNVERIFIED" and result["missing_costs"] == ["dining"]
+
+
+def test_total_is_marked_as_a_minimum_estimate():
+    """TPVA-95: cheapest fare + "from" room price + no local transport = lower bound."""
+    request, plan, dataset, *_ = lam_dong_case(10000000)
+    result = evaluate_candidate_costs(request, plan, dataset)
+    assert result["minimumEstimate"] is True
+    assert [r["code"] for r in result["minimumEstimateReasons"]] == [
+        "CHEAPEST_FARE", "ROOM_PRICE_FROM", "LOCAL_TRANSPORT_NOT_INCLUDED"]
+    assert all(r["message"] for r in result["minimumEstimateReasons"])
+
+
+def test_local_transport_is_listed_as_not_counted_not_as_zero():
+    request, plan, dataset, *_ = lam_dong_case(10000000)
+    result = evaluate_candidate_costs(request, plan, dataset)
+    assert result["uncountedCosts"] == [{
+        "category": "localTransport", "name": "Local transport in the destination",
+        "amountVnd": None,
+        "reason": "No taxi or ride-hailing prices in the dataset; this cost is not in the total."}]
+    # Informational only: it does not make a fully priced plan UNVERIFIED.
+    assert result["status"] == "FEASIBLE" and "localTransport" not in result["missing_costs"]
+
+
+def test_supplied_quotes_are_not_called_cheapest_fare_or_from_price():
+    request, plan, dataset, *_ = lam_dong_case(10000000)
+    result = evaluate_candidate_costs(request, plan, dataset,
+                                      {"transport": 1000000, "accommodation": 800000})
+    assert [r["code"] for r in result["minimumEstimateReasons"]] == ["LOCAL_TRANSPORT_NOT_INCLUDED"]
 
 
 def test_costs_over_budget_make_the_plan_infeasible():

@@ -13,7 +13,7 @@
   border-radius: 999px;
   background: var(--rv-terra-soft);
   color: var(--rv-terra-dark);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   line-height: 1;
 }
@@ -81,7 +81,7 @@
 .new-trip-dialog-eyebrow {
   margin: 0 0 4px;
   color: var(--rv-terra-dark);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -215,7 +215,7 @@
   border-radius: 999px;
   background: var(--rv-green-soft);
   color: var(--rv-green);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -324,7 +324,7 @@
   border-radius: 999px;
   background: #e6f0f5;
   color: #1f5f7a;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -345,8 +345,8 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  min-height: 38px;
-  padding: 6px 12px;
+  min-height: 40px;
+  padding: 8px 14px;
   border: 1px solid var(--rv-line-strong);
   border-radius: 10px;
   background: var(--rv-paper);
@@ -422,4 +422,189 @@
     animation: none;
     transition: none;
   }
+}
+
+/* TPVA-121: Compare Stop Change Button & Revalidation Conflict Alert */
+.route-stop-change-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  min-height: 30px;
+  padding: 3px 10px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--rv-ink);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.route-stop-change-btn:hover {
+  border-color: var(--rv-terra);
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+}
+
+.route-stop-change-btn--compact {
+  min-height: 28px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+}
+
+.revalidation-alert {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 12px 0 18px;
+  padding: 14px 18px;
+  border: 1px solid rgba(180, 120, 24, 0.35);
+  border-radius: 14px;
+  background: #fff9eb;
+  color: var(--rv-ink);
+}
+
+.revalidation-alert.is-infeasible {
+  border-color: rgba(180, 35, 24, 0.35);
+  background: #fff3f2;
+}
+
+.revalidation-alert-body {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.revalidation-alert-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.revalidation-alert-msg {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.revalidation-alert-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.86rem;
+  display: grid;
+  gap: 4px;
+}
+
+.revalidation-alert-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+/* Item 4 & 5: Direct Header Navigation disabled state + Sign-in Backup & Legal Modal */
+.header-nav-link.is-disabled,
+.mobile-nav-link.is-disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  pointer-events: auto;
+}
+
+.header-nav-link.is-disabled:hover,
+.mobile-nav-link.is-disabled:hover {
+  background: transparent;
+  color: var(--rv-ink-soft);
+}
+
+.signin-backup-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 20px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 16px;
+  background: var(--rv-sand);
+}
+
+.signin-backup-copy h2 {
+  margin: 0 0 6px;
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--rv-ink);
+}
+
+.signin-backup-copy p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--rv-muted);
+}
+
+.signin-backup-actions,
+.signin-backup-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.signin-backup-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+}
+
+.signin-backup-status {
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.signin-backup-status.is-success {
+  background: var(--rv-green-soft);
+  color: var(--rv-green);
+}
+
+.signin-backup-status.is-info {
+  background: var(--rv-sand-deep);
+  color: var(--rv-ink);
+}
+
+.signin-backup-status.is-error {
+  background: var(--rv-red-soft);
+  color: var(--rv-red);
+}
+
+.signin-legal-btn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--rv-terra-dark);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.signin-legal-btn:hover {
+  color: var(--rv-ink);
+}
+
+.signin-legal-btn:focus-visible {
+  outline: 2px solid var(--rv-terra);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.signin-legal-modal {
+  max-width: 480px;
 }

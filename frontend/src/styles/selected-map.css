@@ -84,9 +84,9 @@
   gap: 3px;
   padding: 2px 7px;
   border-radius: 999px;
-  background: rgba(21, 128, 61, 0.92);
+  background: rgba(21, 128, 61, 0.94);
   color: #ffffff;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
@@ -257,12 +257,30 @@
   font-weight: 600;
 }
 
+.selected-day-bar-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.selected-checklist-jump {
+  border-color: rgba(164, 91, 40, 0.35);
+  color: var(--rv-terra-dark);
+  background: var(--rv-terra-soft);
+  font-weight: 700;
+}
+
+.selected-checklist-jump:hover {
+  background: rgba(164, 91, 40, 0.16);
+  border-color: var(--rv-terra);
+}
+
 .selected-mobile-jumps {
   display: none;
   gap: 8px;
 }
 
-/* 2-Column Schedule (55%) + Sticky OpenStreetMap (45%) */
+/* 2-Column Schedule (55%) + Sticky OpenStreetMap & Checklist (45%) */
 .selected-workspace {
   display: grid;
   grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
@@ -282,17 +300,25 @@
 .selected-map-col {
   position: sticky;
   top: 88px;
-  height: calc(100vh - 112px);
-  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
   min-width: 0;
+  max-height: calc(100vh - 104px);
+}
+
+.selected-map-col .trip-checklist {
+  margin-top: 0;
+  overflow: auto;
 }
 
 /* Leaflet Map Shell */
 .itinerary-map-shell {
   display: flex;
   flex-direction: column;
+  flex: none;
   width: 100%;
-  height: 100%;
+  height: clamp(360px, 54vh, 510px);
   border: 1px solid var(--rv-line);
   border-radius: var(--rv-radius-lg);
   background: #ffffff;
@@ -349,7 +375,8 @@
   align-items: center;
   gap: 5px;
   flex: none;
-  padding: 5px 10px;
+  min-height: 32px;
+  padding: 6px 12px;
   border: 1px solid var(--rv-line-strong);
   border-radius: 999px;
   background: #ffffff;
@@ -468,13 +495,13 @@
   padding: 2px 8px;
   border-radius: 999px;
   color: #ffffff;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
 .map-stop-approx {
   color: var(--rv-amber);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -483,8 +510,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
   border: 1px solid var(--rv-line);
   border-radius: 50%;
   background: #ffffff;
@@ -507,7 +534,7 @@
   flex-wrap: wrap;
   gap: 6px 12px;
   color: var(--rv-muted);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -529,7 +556,7 @@
 .map-stop-preview-price {
   padding: 2px 8px;
   border-radius: 999px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
@@ -541,9 +568,13 @@
 
 .map-stop-jump-btn,
 .map-stop-gmaps-link {
-  padding: 4px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  padding: 5px 12px;
   border-radius: 999px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-decoration: none;
   cursor: pointer;
@@ -587,7 +618,7 @@
   border-radius: 999px;
   background: #a45b28;
   color: #ffffff;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
 }
@@ -599,18 +630,19 @@
 
 .activity-kind-row {
   display: flex;
-  align-items: center;
-  gap: 8px;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
   min-width: 0;
 }
 
 .activity-address-inline {
   color: var(--rv-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 500;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  line-height: 1.35;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .activity-price-value {
@@ -654,7 +686,7 @@
   border-radius: 999px;
   background: #ffffff;
   color: var(--rv-ink);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -696,13 +728,13 @@
   display: inline-flex;
   align-items: center;
   padding: 2px 7px;
-  border: 1px solid rgba(164, 91, 40, 0.35);
+  border: 1px solid rgba(150, 80, 32, 0.35);
   border-radius: 999px;
   background: var(--rv-terra-soft);
   color: var(--rv-terra-dark);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 800;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
 }
 
@@ -731,8 +763,12 @@
 
   .selected-map-col {
     position: static;
-    height: 430px;
-    min-height: 360px;
+    height: auto;
+    max-height: none;
+  }
+
+  .itinerary-map-shell {
+    height: 400px;
   }
 }
 
@@ -799,7 +835,7 @@
 }
 
 @media print {
-  .selected-map-col,
+  .itinerary-map-shell,
   .selected-day-bar,
   .activity-map-focus-btn,
   .activity-details-toggle {
@@ -809,4 +845,79 @@
   .selected-workspace {
     grid-template-columns: 1fr;
   }
+}
+
+/* Desktop UI/UX polish: rounding clarity, tabular numbers, 12px floor, comfortable click targets */
+.estimate-rounding-note {
+  margin: 10px 0 0;
+  color: var(--rv-muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.card-route-unique,
+.route-stop-unique,
+.my-trips-paper-eyebrow,
+.service-badge,
+.service-leg-status,
+.selected-quick-facts span,
+.activity-type,
+.service-kicker,
+.service-stat span,
+.card-route-day-label,
+.route-compare-column-label,
+.badge-FEASIBLE,
+.badge-INFEASIBLE,
+.badge-UNVERIFIED,
+.badge-suggested,
+.my-trip-cover-label,
+.compare-diff-tag,
+.card-index-label,
+.signin-chip,
+.tl-badge,
+.card-selected-ribbon,
+.my-trips-stat dt,
+.cost-label,
+.route-stop-time,
+.trip-summary-label,
+.compare-matrix thead th,
+.tl-leg,
+.estimate-row-label .cost-status,
+.estimate-legend .cost-status,
+.estimate-legend {
+  font-size: max(0.75rem, 12px);
+}
+
+.trip-estimate-amount,
+.estimate-row strong,
+.activity-price-value,
+.my-trips-stat dd,
+.route-stop-time,
+.activity-time {
+  font-variant-numeric: tabular-nums;
+}
+
+.plan-page .question-form .request-link {
+  min-height: 38px;
+  padding: 6px 12px;
+}
+
+.activity-details-toggle,
+.activity-map-focus-btn,
+.activity-edit-btn {
+  min-height: 32px;
+}
+
+.leaflet-touch .leaflet-bar a,
+.leaflet-bar a {
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+}
+
+.progress-steps small,
+.activity-kind,
+.activity-price-status,
+.welcome-plan-stats dt {
+  font-size: 0.75rem;
 }

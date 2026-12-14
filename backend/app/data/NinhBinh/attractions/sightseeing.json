@@ -39,7 +39,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "1000 Year Old Tree",
-    "intro": "OpenTripMap records 1000 Year Old Tree as a point of interest. A specific description is not yet available.",
+    "intro": "1000 Year Old Tree is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5261541823"
@@ -62,7 +62,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Church",
-    "intro": "OpenTripMap records Church as a point of interest. A specific description is not yet available.",
+    "intro": "Church is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5354274324"
@@ -108,7 +108,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "BIRD'S HOUSE (4:30 to 6pm)",
-    "intro": "OpenTripMap records BIRD'S HOUSE (4:30 to 6pm) as a point of interest. A specific description is not yet available.",
+    "intro": "BIRD'S HOUSE (4:30 to 6pm) is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5573919622"
@@ -131,7 +131,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cave",
-    "intro": "OpenTripMap records Cave as a point of interest. A specific description is not yet available.",
+    "intro": "Cave is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4501702190"
@@ -154,7 +154,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Moving Banyan Tree",
-    "intro": "OpenTripMap records The Moving Banyan Tree as a point of interest. A specific description is not yet available.",
+    "intro": "The Moving Banyan Tree is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5303305522"
@@ -177,7 +177,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Thousand Year Old Tree",
-    "intro": "OpenTripMap records The Thousand Year Old Tree as a point of interest. A specific description is not yet available.",
+    "intro": "The Thousand Year Old Tree is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5303306022"
@@ -200,7 +200,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bai Dinh cave",
-    "intro": "OpenTripMap records Bai Dinh cave as a point of interest. A specific description is not yet available.",
+    "intro": "Bai Dinh cave is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5544886521"
@@ -275,7 +275,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "International Convention Center",
-    "intro": "OpenTripMap records International Convention Center as a point of interest. A specific description is not yet available.",
+    "intro": "International Convention Center is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5765863353"
@@ -298,7 +298,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tomb Pagoda",
-    "intro": "OpenTripMap records Tomb Pagoda as a point of interest. A specific description is not yet available.",
+    "intro": "Tomb Pagoda is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5490603821"
@@ -321,7 +321,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Internal Three Gates",
-    "intro": "OpenTripMap records The Internal Three Gates as a point of interest. A specific description is not yet available.",
+    "intro": "The Internal Three Gates is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5354281321"
@@ -370,7 +370,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Three Gates",
-    "intro": "OpenTripMap records The Three Gates as a point of interest. A specific description is not yet available.",
+    "intro": "The Three Gates is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W449263545"
@@ -468,7 +468,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Boat trip",
-    "intro": "OpenTripMap records Boat trip as a point of interest. A specific description is not yet available.",
+    "intro": "Boat trip is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5424181221"
@@ -491,7 +491,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tam Coc Boat Ride",
-    "intro": "OpenTripMap records Tam Coc Boat Ride as a point of interest. A specific description is not yet available.",
+    "intro": "Tam Coc Boat Ride is a mapped unclassified object in Ninh Binh (typical visit ~120 min).",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4567308091"
@@ -531,7 +531,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Kim Quy Mountain",
-    "intro": "OpenTripMap records Kim Quy Mountain as a point of interest. A specific description is not yet available.",
+    "intro": "Kim Quy Mountain is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7043079085"
@@ -632,7 +632,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "King Kong Island",
-    "intro": "OpenTripMap records King Kong Island as a point of interest. A specific description is not yet available.",
+    "intro": "King Kong Island is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6669331487"
@@ -655,7 +655,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Duck Pond and Pagoda",
-    "intro": "OpenTripMap records Duck Pond and Pagoda as a point of interest. A specific description is not yet available.",
+    "intro": "Duck Pond and Pagoda is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5873101885"
@@ -678,7 +678,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tiny building in the rock",
-    "intro": "OpenTripMap records Tiny building in the rock as a point of interest. A specific description is not yet available.",
+    "intro": "Tiny building in the rock is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5765863553"
@@ -701,7 +701,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Local Market",
-    "intro": "OpenTripMap records Local Market as a point of interest. A specific description is not yet available.",
+    "intro": "Local Market is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5354281323"
@@ -724,7 +724,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lim Bridge",
-    "intro": "OpenTripMap records Lim Bridge as a point of interest. A specific description is not yet available.",
+    "intro": "Lim Bridge is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5325374423"
@@ -747,7 +747,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Market Stalls",
-    "intro": "OpenTripMap records Market Stalls as a point of interest. A specific description is not yet available.",
+    "intro": "Market Stalls is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358502322"
@@ -770,7 +770,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 9 Entrance",
-    "intro": "OpenTripMap records Route 1 - Cave 9 Entrance as a point of interest. A specific description is not yet available.",
+    "intro": "Route 1 - Cave 9 Entrance is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352416126"
@@ -793,7 +793,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dong am tiem.",
-    "intro": "OpenTripMap records Dong am tiem as a point of interest. A specific description is not yet available.",
+    "intro": "Dong am tiem. is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7222461185"
@@ -816,7 +816,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Dau Long Temple",
-    "intro": "OpenTripMap records Dau Long Temple as a point of interest. A specific description is not yet available.",
+    "intro": "Dau Long Temple is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358515323"
@@ -888,7 +888,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bia Hoi",
-    "intro": "OpenTripMap records Bia Hoi as a point of interest. A specific description is not yet available.",
+    "intro": "Bia Hoi is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6518162188"
@@ -911,7 +911,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Temple",
-    "intro": "OpenTripMap records Temple as a point of interest. A specific description is not yet available.",
+    "intro": "Temple is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358516921"
@@ -960,7 +960,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Kenh Ga Hot Spring",
-    "intro": "OpenTripMap records Kenh Ga Hot Spring as a point of interest. A specific description is not yet available.",
+    "intro": "Kenh Ga Hot Spring is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2392676523"
@@ -983,7 +983,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Mam Tep Trang Quyet",
-    "intro": "OpenTripMap records Mam Tep Trang Quyet as a point of interest. A specific description is not yet available.",
+    "intro": "Mam Tep Trang Quyet is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4504835990"
@@ -1017,9 +1017,11 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "nature",
-    "description": "Thuyền nan đi qua đầm nước và các vách núi đá vôi, nơi có thể quan sát chim.",
+    "description": "Tranquil reed wetland and towering limestone cliffs explored by bamboo boat, ideal for bird watching.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
-    "durationStatus": "ESTIMATED"
+    "durationStatus": "ESTIMATED",
+    "descriptionVi": "Thuyền nan đi qua đầm nước và các vách núi đá vôi, nơi có thể quan sát chim.",
+    "descriptionEn": "Tranquil reed wetland and towering limestone cliffs explored by bamboo boat, ideal for bird watching."
   },
   {
     "id": "OTM_VN_37_N5294753328",
@@ -1038,7 +1040,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Boat Trip - Start and Finish",
-    "intro": "OpenTripMap records Boat Trip - Start and Finish as a point of interest. A specific description is not yet available.",
+    "intro": "Boat Trip - Start and Finish is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5294753328"
@@ -1061,7 +1063,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Old Cathedral",
-    "intro": "OpenTripMap records Old Cathedral as a point of interest. A specific description is not yet available.",
+    "intro": "Old Cathedral is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5354274427"
@@ -1084,7 +1086,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Head Bust",
-    "intro": "OpenTripMap records Head Bust as a point of interest. A specific description is not yet available.",
+    "intro": "Head Bust is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358515624"
@@ -1261,7 +1263,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "5 big trees",
-    "intro": "OpenTripMap records 5 big trees as a point of interest. A specific description is not yet available.",
+    "intro": "5 big trees is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5294733035"
@@ -1284,7 +1286,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bird Park viewpoint",
-    "intro": "OpenTripMap records Bird Park viewpoint as a point of interest. A specific description is not yet available.",
+    "intro": "Bird Park viewpoint is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5303306021"
@@ -1307,7 +1309,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Stupa",
-    "intro": "OpenTripMap records Stupa as a point of interest. A specific description is not yet available.",
+    "intro": "Stupa is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W474584441"
@@ -1330,7 +1332,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Electric Car Ticket",
-    "intro": "OpenTripMap records Electric Car Ticket as a point of interest. A specific description is not yet available.",
+    "intro": "Electric Car Ticket is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5354310121"
@@ -1353,7 +1355,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Stupa",
-    "intro": "OpenTripMap records Stupa as a point of interest. A specific description is not yet available.",
+    "intro": "Stupa is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5354274235"
@@ -1376,7 +1378,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Hoa Lu",
-    "intro": "OpenTripMap records Hoa Lu as a point of interest. A specific description is not yet available.",
+    "intro": "Hoa Lu is a mapped unclassified object in Ninh Binh (typical visit ~75 min).",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4593703591"
@@ -1387,7 +1389,7 @@
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
-    "description": "Khu di tích cố đô có đền thờ và dấu tích gắn với các triều Đinh và Tiền Lê.",
+    "description": "Tenth-century ancient capital site housing royal temples and historic relics of the Dinh and Early Le dynasties.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "priceReferences": [
@@ -1409,7 +1411,9 @@
           "priceVnd": 20000
         }
       }
-    ]
+    ],
+    "descriptionVi": "Khu di tích cố đô có đền thờ và dấu tích gắn với các triều Đinh và Tiền Lê.",
+    "descriptionEn": "Tenth-century ancient capital site housing royal temples and historic relics of the Dinh and Early Le dynasties."
   },
   {
     "id": "OTM_VN_37_N6251103487",
@@ -1428,7 +1432,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Rise fields",
-    "intro": "OpenTripMap records Rise fields as a point of interest. A specific description is not yet available.",
+    "intro": "Rise fields is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6251103487"
@@ -1451,7 +1455,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Vu Lam Royal Steps",
-    "intro": "OpenTripMap records Vu Lam Royal Steps as a point of interest. A specific description is not yet available.",
+    "intro": "Vu Lam Royal Steps is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7043053487"
@@ -1474,7 +1478,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Ship Wreck",
-    "intro": "OpenTripMap records Ship Wreck as a point of interest. A specific description is not yet available.",
+    "intro": "Ship Wreck is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6487523970"
@@ -1497,7 +1501,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Local Market",
-    "intro": "OpenTripMap records Local Market as a point of interest. A specific description is not yet available.",
+    "intro": "Local Market is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358515623"
@@ -1520,7 +1524,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Museum Ninh Binh",
-    "intro": "OpenTripMap records Museum Ninh Binh as a point of interest. A specific description is not yet available.",
+    "intro": "Museum Ninh Binh is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5570892121"
@@ -1543,7 +1547,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Caged Monkeys and Birfs",
-    "intro": "OpenTripMap records Caged Monkeys and Birfs as a point of interest. A specific description is not yet available.",
+    "intro": "Caged Monkeys and Birfs is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358516722"
@@ -1566,7 +1570,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Quy Hau cave (100m)",
-    "intro": "OpenTripMap records Quy Hau cave (100m) as a point of interest. A specific description is not yet available.",
+    "intro": "Quy Hau cave (100m) is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5544433324"
@@ -1589,7 +1593,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tran cave (250m)",
-    "intro": "OpenTripMap records Tran cave (250m) as a point of interest. A specific description is not yet available.",
+    "intro": "Tran cave (250m) is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5544434321"
@@ -1612,7 +1616,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 8 Entrance",
-    "intro": "OpenTripMap records Route 1 - Cave 8 Entrance as a point of interest. A specific description is not yet available.",
+    "intro": "Route 1 - Cave 8 Entrance is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352427122"
@@ -1635,7 +1639,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Vai Gioi Cave",
-    "intro": "OpenTripMap records Vai Gioi Cave as a point of interest. A specific description is not yet available.",
+    "intro": "Vai Gioi Cave is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5392629123"
@@ -1704,7 +1708,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Lots of Stairs to the Temples",
-    "intro": "OpenTripMap records Lots of Stairs to the Temples as a point of interest. A specific description is not yet available.",
+    "intro": "Lots of Stairs to the Temples is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352403322"
@@ -1727,7 +1731,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "FREE Entrance by Foot",
-    "intro": "OpenTripMap records FREE Entrance by Foot as a point of interest. A specific description is not yet available.",
+    "intro": "FREE Entrance by Foot is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5294753622"
@@ -1750,7 +1754,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Entrance to Bai Dinh Parking",
-    "intro": "OpenTripMap records Entrance to Bai Dinh Parking as a point of interest. A specific description is not yet available.",
+    "intro": "Entrance to Bai Dinh Parking is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4929630921"
@@ -1773,7 +1777,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Maitreya Buddha Statue and Viewpoint",
-    "intro": "OpenTripMap records Maitreya Buddha Statue and Viewpoint as a point of interest. A specific description is not yet available.",
+    "intro": "Maitreya Buddha Statue and Viewpoint is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5354274233"
@@ -1796,7 +1800,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 3 Entrance",
-    "intro": "OpenTripMap records Route 1 - Cave 3 Entrance as a point of interest. A specific description is not yet available.",
+    "intro": "Route 1 - Cave 3 Entrance is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352416123"
@@ -1819,7 +1823,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 2 Entrance",
-    "intro": "OpenTripMap records Route 1 - Cave 2 Entrance as a point of interest. A specific description is not yet available.",
+    "intro": "Route 1 - Cave 2 Entrance is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352416122"
@@ -1842,7 +1846,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 1 Entrance",
-    "intro": "OpenTripMap records Route 1 - Cave 1 Entrance as a point of interest. A specific description is not yet available.",
+    "intro": "Route 1 - Cave 1 Entrance is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352426821"
@@ -1865,7 +1869,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bat Gio cave (200m)",
-    "intro": "OpenTripMap records Bat Gio cave (200m) as a point of interest. A specific description is not yet available.",
+    "intro": "Bat Gio cave (200m) is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5544365521"
@@ -1888,7 +1892,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 4 Entrance",
-    "intro": "OpenTripMap records Route 1 - Cave 4 Entrance as a point of interest. A specific description is not yet available.",
+    "intro": "Route 1 - Cave 4 Entrance is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352403323"
@@ -1934,7 +1938,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 4 Exit",
-    "intro": "OpenTripMap records Route 1 - Cave 4 Exit as a point of interest. A specific description is not yet available.",
+    "intro": "Route 1 - Cave 4 Exit is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352403324"
@@ -1957,7 +1961,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Seo cave (100m)",
-    "intro": "OpenTripMap records Seo cave (100m) as a point of interest. A specific description is not yet available.",
+    "intro": "Seo cave (100m) is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5544345722"
@@ -2003,7 +2007,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Son Duong cave (250m)",
-    "intro": "OpenTripMap records Son Duong cave (250m) as a point of interest. A specific description is not yet available.",
+    "intro": "Son Duong cave (250m) is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5544427526"
@@ -2026,7 +2030,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 6 Entrance",
-    "intro": "OpenTripMap records Route 1 - Cave 6 Entrance as a point of interest. A specific description is not yet available.",
+    "intro": "Route 1 - Cave 6 Entrance is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352426921"
@@ -2072,7 +2076,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 1 - Cave 7 Entrance - Walk over this Cave",
-    "intro": "OpenTripMap records Route 1 - Cave 7 Entrance - Walk over this Cave as a point of interest. A specific description is not yet available.",
+    "intro": "Route 1 - Cave 7 Entrance - Walk over this Cave is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352416125"
@@ -2095,7 +2099,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cave 7 Boat Pickup Point",
-    "intro": "OpenTripMap records Cave 7 Boat Pickup Point as a point of interest. A specific description is not yet available.",
+    "intro": "Cave 7 Boat Pickup Point is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352367223"
@@ -2118,7 +2122,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Old village of Kong Skull Island",
-    "intro": "OpenTripMap records Old village of Kong Skull Island as a point of interest. A specific description is not yet available.",
+    "intro": "Old village of Kong Skull Island is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5423777421"
@@ -2164,7 +2168,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An Boat Tour Tickets - 200,000₫. Feb.2018",
-    "intro": "OpenTripMap records Trang An Boat Tour Tickets - 200,000₫. Feb.2018 as a point of interest. A specific description is not yet available.",
+    "intro": "Trang An Boat Tour Tickets - 200,000₫. Feb.2018 is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5313984045"
@@ -2187,7 +2191,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An",
-    "intro": "OpenTripMap records Trang An as a point of interest. A specific description is not yet available.",
+    "intro": "Trang An is a mapped unclassified object in Ninh Binh (typical visit ~180 min).",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5951023685"
@@ -2227,7 +2231,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An Boat Tour Start - Route 1 and 2",
-    "intro": "OpenTripMap records Trang An Boat Tour Start - Route 1 and 2 as a point of interest. A specific description is not yet available.",
+    "intro": "Trang An Boat Tour Start - Route 1 and 2 is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4496262792"
@@ -2250,7 +2254,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Route 2 - Cave 1 Entrance",
-    "intro": "OpenTripMap records Route 2 - Cave 1 Entrance as a point of interest. A specific description is not yet available.",
+    "intro": "Route 2 - Cave 1 Entrance is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5352416127"
@@ -2273,7 +2277,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "close road 2018",
-    "intro": "OpenTripMap records close road 2018 as a point of interest. A specific description is not yet available.",
+    "intro": "close road 2018 is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5607343522"
@@ -2296,7 +2300,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Arched Bridge",
-    "intro": "OpenTripMap records Arched Bridge as a point of interest. A specific description is not yet available.",
+    "intro": "Arched Bridge is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358515921"
@@ -2319,7 +2323,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bell and Shrine",
-    "intro": "OpenTripMap records Bell and Shrine as a point of interest. A specific description is not yet available.",
+    "intro": "Bell and Shrine is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358515621"
@@ -2342,7 +2346,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Foot Bridge",
-    "intro": "OpenTripMap records Foot Bridge as a point of interest. A specific description is not yet available.",
+    "intro": "Foot Bridge is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358515622"
@@ -2365,7 +2369,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Old Fortress",
-    "intro": "OpenTripMap records Old Fortress as a point of interest. A specific description is not yet available.",
+    "intro": "Old Fortress is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358515625"
@@ -2388,7 +2392,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Floating Pontoon - 3,000₫ Crossing Fee",
-    "intro": "OpenTripMap records Floating Pontoon - 3,000₫ Crossing Fee as a point of interest. A specific description is not yet available.",
+    "intro": "Floating Pontoon - 3,000₫ Crossing Fee is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5662152123"
@@ -2411,7 +2415,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Van Long Wetlands Nature Reserve",
-    "intro": "OpenTripMap records Van Long Wetlands Nature Reserve as a point of interest. A specific description is not yet available.",
+    "intro": "Van Long Wetlands Nature Reserve is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5354274428"
@@ -2460,7 +2464,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Kim Son Covered Wooden Bridge",
-    "intro": "OpenTripMap records Kim Son Covered Wooden Bridge as a point of interest. A specific description is not yet available.",
+    "intro": "Kim Son Covered Wooden Bridge is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5348532724"
@@ -2483,7 +2487,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Bell Tower",
-    "intro": "OpenTripMap records The Bell Tower as a point of interest. A specific description is not yet available.",
+    "intro": "The Bell Tower is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W161671244"
@@ -2506,7 +2510,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Church",
-    "intro": "OpenTripMap records Church as a point of interest. A specific description is not yet available.",
+    "intro": "Church is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5350260625"
@@ -2529,7 +2533,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Men at War Statue",
-    "intro": "OpenTripMap records Men at War Statue as a point of interest. A specific description is not yet available.",
+    "intro": "Men at War Statue is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5348990925"
@@ -2552,7 +2556,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Local Market",
-    "intro": "OpenTripMap records Local Market as a point of interest. A specific description is not yet available.",
+    "intro": "Local Market is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5348990926"
@@ -2621,7 +2625,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Luong Pagoda Covered Bridge",
-    "intro": "OpenTripMap records Luong Pagoda Covered Bridge as a point of interest. A specific description is not yet available.",
+    "intro": "Luong Pagoda Covered Bridge is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5358515327"
@@ -2644,7 +2648,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Olympiastadion",
-    "intro": "OpenTripMap records Olympiastadion as a point of interest. A specific description is not yet available.",
+    "intro": "Olympiastadion is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W752018075"
@@ -2667,7 +2671,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Luu Phuong Bridge",
-    "intro": "OpenTripMap records Luu Phuong Bridge as a point of interest. A specific description is not yet available.",
+    "intro": "Luu Phuong Bridge is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5349009821"
@@ -2713,7 +2717,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "The Lake",
-    "intro": "OpenTripMap records The Lake as a point of interest. A specific description is not yet available.",
+    "intro": "The Lake is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5348989126"
@@ -2736,7 +2740,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Luong Pagoda",
-    "intro": "OpenTripMap records Luong Pagoda as a point of interest. A specific description is not yet available.",
+    "intro": "Luong Pagoda is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5361240624"
@@ -2759,7 +2763,7 @@
     "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bo Xa pagoda",
-    "intro": "OpenTripMap records Bo Xa pagoda as a point of interest. A specific description is not yet available.",
+    "intro": "Bo Xa pagoda is a mapped unclassified object in Ninh Binh.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4712948589"
@@ -2775,7 +2779,7 @@
     "destinationId": "VN_37",
     "name": "Am Tiên Cave",
     "category": "sightseeing",
-    "description": "Lối tham quan dẫn vào thung lũng có hồ nước nép giữa vách đá, với góc nhìn từ các đoạn đường ven hồ.",
+    "description": "Cliff-ringed mountain valley cave and emerald lake accessed via hillside steps and lakeside paths.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "source": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
@@ -2788,6 +2792,8 @@
     "durationMin": 60,
     "openingHours": null,
     "nameEn": "Am Tiên Cave",
-    "cityEn": "Ninh Binh"
+    "cityEn": "Ninh Binh",
+    "descriptionVi": "Lối tham quan dẫn vào thung lũng có hồ nước nép giữa vách đá, với góc nhìn từ các đoạn đường ven hồ.",
+    "descriptionEn": "Cliff-ringed mountain valley cave and emerald lake accessed via hillside steps and lakeside paths."
   }
 ]

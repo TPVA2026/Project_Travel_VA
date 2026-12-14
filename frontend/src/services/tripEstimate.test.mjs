@@ -204,7 +204,7 @@ test('checklist items follow the available stay, transport, and activity data', 
   assert.equal(transportItems[0].title, 'Confirm transport prices')
 })
 
-import { fmtMoney, roundVnd100k } from './mockData.js'
+import { fmtMoney, roundVnd100k } from '../utils/money.js'
 
 test('roundVnd100k rounds >= 50,000 up to 100,000 and < 50,000 down to 00,000', () => {
   assert.equal(roundVnd100k(4180952), 4200000)
@@ -219,4 +219,39 @@ test('roundVnd100k rounds >= 50,000 up to 100,000 and < 50,000 down to 00,000', 
   assert.equal(fmtMoney(4180952), '4,200,000 VND')
   assert.equal(fmtMoney(2340000), '2,300,000 VND')
   assert.equal(fmtMoney(null), 'Unverified')
+})
+
+test('minimum estimate flag and uncounted local transport come from the backend (TPVA-95)', () => {
+  const plan = {
+    evaluation: {
+      components: {
+        cost: {
+          known_total: 2000000,
+          missing_costs: [],
+          minimumEstimate: true,
+          minimumEstimateReasons: [
+            { code: 'CHEAPEST_FARE', message: 'Transport uses the cheapest matching fare in the dataset.' },
+            { code: 'LOCAL_TRANSPORT_NOT_INCLUDED', message: 'Local transport in the destination is not included.' },
+          ],
+          uncountedCosts: [
+            { category: 'localTransport', name: 'Local transport in the destination', amountVnd: null },
+          ],
+        },
+      },
+    },
+  }
+
+  const estimate = getPlanEstimate(plan)
+  assert.equal(estimate.minimumEstimate, true)
+  assert.equal(estimate.minimumEstimateReasons.length, 2)
+  assert.deepEqual(estimate.uncounted, ['Local transport in the destination'])
+  // Not counted is not the same as missing: the known total is still complete.
+  assert.equal(estimate.complete, true)
+  assert.equal(estimate.estimatedTotal, 2000000)
+})
+
+test('older cost results without the new fields are not called a minimum', () => {
+  const estimate = getPlanEstimate({ evaluation: { components: { cost: { known_total: 1, missing_costs: [] } } } })
+  assert.equal(estimate.minimumEstimate, false)
+  assert.deepEqual(estimate.uncounted, [])
 })

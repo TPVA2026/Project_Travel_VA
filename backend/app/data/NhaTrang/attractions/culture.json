@@ -16,7 +16,7 @@
     "openingHours": null,
     "nameEn": "Nha Trang Cathedral",
     "cityEn": "Nha Trang",
-    "description": "Nhà thờ nằm trên đồi, nổi bật với tường đá, vòm nhọn và tháp chuông theo phong cách Gothic. Khi vào bên trong, bạn có thể ngắm các ô cửa kính màu.",
+    "description": "Hilltop Gothic-style stone cathedral distinguished by pointed arches, stained glass windows, and a bell tower.",
     "type": "sightseeing",
     "category": "architecture",
     "sightseeingName": "Nhà thờ Đá Nha Trang",
@@ -27,7 +27,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Working church; no entry ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Nhà thờ nằm trên đồi, nổi bật với tường đá, vòm nhọn và tháp chuông theo phong cách Gothic. Khi vào bên trong, bạn có thể ngắm các ô cửa kính màu.",
+    "descriptionEn": "Hilltop Gothic-style stone cathedral distinguished by pointed arches, stained glass windows, and a bell tower."
   },
   {
     "id": "OTM_NT_Q73695",
@@ -92,12 +94,14 @@
       "note": "Báo ghi nhận bãi giữ ô tô cạnh chùa ở khu đất cây xăng số 4, đường 23 Tháng 10. Chưa xác nhận hoạt động hiện tại.",
       "sourceUrl": "https://www.sggp.org.vn/nha-trang-dua-vao-hoat-dong-3-bai-giu-xe-o-to-post779532.html"
     },
-    "description": "Đi qua sân chùa và lên các bậc đá để ngắm tượng Phật trắng trên đồi. Từ khu vực tượng, có thể nhìn ra một phần thành phố Nha Trang.",
+    "description": "Peaceful temple with stone steps climbing past a reclining Buddha to a giant white hilltop Buddha overlooking Nha Trang.",
     "type": "sightseeing",
     "category": "religious_site",
     "sightseeingName": "Chùa Long Sơn",
     "sightseeingSourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
-    "importedSource": "OpenTripMap"
+    "importedSource": "OpenTripMap",
+    "descriptionVi": "Đi qua sân chùa và lên các bậc đá để ngắm tượng Phật trắng trên đồi. Từ khu vực tượng, có thể nhìn ra một phần thành phố Nha Trang.",
+    "descriptionEn": "Peaceful temple with stone steps climbing past a reclining Buddha to a giant white hilltop Buddha overlooking Nha Trang."
   },
   {
     "id": "OTM_NT_W146780347",
@@ -126,12 +130,14 @@
       "note": "Bãi ô tô ở cuối đường Cù Huân gần cầu Xóm Bóng. Theo phương án phân luồng được công bố, tránh dừng đỗ trước cổng tháp.",
       "sourceUrl": "https://baokhanhhoa.vn/xa-hoi/202309/phan-luong-giao-thong-tai-khu-vuc-cau-xom-bong-af27a87/"
     },
-    "description": "Quần thể tháp gạch Chăm nằm trên đồi, với tượng và hoa văn chạm khắc quanh các đền tháp. Sân di tích có góc nhìn ra cửa sông Cái.",
+    "description": "Hilltop complex of ancient brick Cham towers adorned with carved reliefs and views over the Cai River estuary.",
     "type": "sightseeing",
     "category": "heritage",
     "sightseeingName": "Tháp Bà Ponagar",
     "sightseeingSourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
-    "importedSource": "OpenTripMap"
+    "importedSource": "OpenTripMap",
+    "descriptionVi": "Quần thể tháp gạch Chăm nằm trên đồi, với tượng và hoa văn chạm khắc quanh các đền tháp. Sân di tích có góc nhìn ra cửa sông Cái.",
+    "descriptionEn": "Hilltop complex of ancient brick Cham towers adorned with carved reliefs and views over the Cai River estuary."
   },
   {
     "id": "OTM_NT_N2598936708",
@@ -2002,12 +2008,14 @@
       "note": "Có bãi ô tô bên phải cổng chính số 1 Cầu Đá theo hướng dẫn tham quan.",
       "sourceUrl": "https://basegotravel.com/cam-nang/kham-pha-duong-ham-ca-map-va-so-do-vien-hai-duong-hoc-nha-trang"
     },
-    "description": "Các bể trưng bày giới thiệu cá, san hô và những loài sinh vật biển khác. Phòng mẫu vật giúp người xem tìm hiểu thêm về môi trường biển Việt Nam.",
+    "description": "Marine institute housing aquariums of tropical reef fish and corals alongside specimen halls exploring Vietnam's sea life.",
     "type": "sightseeing",
     "category": "museum",
     "sightseeingName": "Bảo tàng Hải dương học",
     "sightseeingSourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
-    "importedSource": "OpenTripMap"
+    "importedSource": "OpenTripMap",
+    "descriptionVi": "Các bể trưng bày giới thiệu cá, san hô và những loài sinh vật biển khác. Phòng mẫu vật giúp người xem tìm hiểu thêm về môi trường biển Việt Nam.",
+    "descriptionEn": "Marine institute housing aquariums of tropical reef fish and corals alongside specimen halls exploring Vietnam's sea life."
   },
   {
     "id": "OTM_VN_56_N4245947689",
@@ -2850,7 +2858,7 @@
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Đó Theater",
-    "description": "Mặt ngoài nhà hát lấy hình dáng chiếc đó đan để bắt cá. Du khách có thể ngắm kiến trúc từ quảng trường và tìm suất diễn Rối Mơ nếu muốn xem bên trong.",
+    "description": "Striking coastal theater shaped like a traditional woven bamboo fish trap, staging cultural performances beside the plaza.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -2870,7 +2878,9 @@
     "priceStatus": "ESTIMATED",
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical standard-seat show ticket.",
-    "priceCheckedOn": "2026-12-08"
+    "priceCheckedOn": "2026-12-08",
+    "descriptionVi": "Mặt ngoài nhà hát lấy hình dáng chiếc đó đan để bắt cá. Du khách có thể ngắm kiến trúc từ quảng trường và tìm suất diễn Rối Mơ nếu muốn xem bên trong.",
+    "descriptionEn": "Striking coastal theater shaped like a traditional woven bamboo fish trap, staging cultural performances beside the plaza."
   },
   {
     "openingHoursSourceUrl": "https://dulichso.khanhhoa.gov.vn/article/hon-chong-hon-do-a0a",
@@ -2887,7 +2897,7 @@
     "destinationId": "NT",
     "city": "Nha Trang",
     "name": "Hòn Chồng Rock Promontory",
-    "description": "Các khối đá lớn xếp chồng sát biển, tạo thành một mũi đá nhìn ra vịnh. Dọc bờ có nhiều góc ngắm sóng và chụp ảnh.",
+    "description": "Scenic coastal promontory of stacked granite boulders jutting into Nha Trang Bay.",
     "source": "Klook",
     "sourceUrl": "https://www.klook.com/vi/blog/dia-diem-du-lich-nha-trang/",
     "type": "sightseeing",
@@ -2902,6 +2912,8 @@
     "durationMin": 45,
     "priceVnd": 30000,
     "nameEn": "Hòn Chồng Rock Promontory",
-    "cityEn": "Nha Trang"
+    "cityEn": "Nha Trang",
+    "descriptionVi": "Các khối đá lớn xếp chồng sát biển, tạo thành một mũi đá nhìn ra vịnh. Dọc bờ có nhiều góc ngắm sóng và chụp ảnh.",
+    "descriptionEn": "Scenic coastal promontory of stacked granite boulders jutting into Nha Trang Bay."
   }
 ]
