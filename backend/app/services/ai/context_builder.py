@@ -423,6 +423,15 @@ def build_context(
         imported = _rank_imported_by_accessibility(
             imported, dining, dataset
         )
+        # Price completeness is a soft preference: preserve accessibility
+        # and theme order within each tier, but avoid unpriced imported POIs
+        # when priced alternatives exist.
+        imported = sorted(
+            imported,
+            key=lambda p: planning_price(
+                p.model_dump(by_alias=True)
+            ) is None,
+        )
 
         # Curated places come first. Imported POIs are added only when there are
         # too few curated places to fill MIN_DAILY_PLACES on every day.
