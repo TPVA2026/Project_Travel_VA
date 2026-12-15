@@ -623,6 +623,48 @@ def generate_candidate(
                         return rescheduled
                     remaining = rechecked
 
+                # For compact output only: replace a restaurant scheduled
+                # outside its real hours, or add a reachable sightseeing stop.
+                # This never overrides the same full grounding gates.
+                if use_compact:
+                    from app.services.ai.structural_repair import repair_structure
+
+                    structural = repair_structure(
+                        rescheduled if rescheduled is not None else repaired,
+                        context, dataset, start_date,
+                        previous_plans=previous_plans,
+                    )
+                    if structural is not None:
+                        structural = repair_schedule(
+                            structural, context, dataset
+                        ) or structural
+                        structural_errors = validate_schema(structural)
+                        if not structural_errors:
+                            structural_errors.extend(check_grounding(
+                                structural, context, check_hours=check_hours
+                            ))
+                            structural_errors.extend(check_daily_places(structural))
+                            structural_errors.extend(check_accommodation(
+                                structural, request, context
+                            ))
+                            structural_errors.extend(check_daily_dining(structural))
+                            structural_errors.extend(check_transfer_gaps(
+                                structural, dataset
+                            ))
+                            if theme_hint:
+                                structural_errors.extend(check_candidate_metadata(
+                                    structural
+                                ))
+                        if not structural_errors:
+                            logging.getLogger("uvicorn.error").info(
+                                "[AI] STRUCTURAL_REPAIR_SUCCESS"
+                            )
+                            return structural
+                        logging.getLogger("uvicorn.error").info(
+                            "[AI] STRUCTURAL_REPAIR_REMAINING errors=%s",
+                            len(structural_errors),
+                        )
+
                 for error in remaining[:12]:
                     logging.getLogger("uvicorn.error").info(
                         "[AI] REPAIR_VALIDATION_ERROR %s", error
