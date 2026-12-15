@@ -4,6 +4,15 @@ from app.services.destination_resolution import name_key
 from app.services.ai.planning_price import planning_price
 
 
+def _fare_price(record):
+    value = planning_price(record)
+    if value is not None:
+        return value
+    price = record.get("price")
+    return price if isinstance(price, (int, float)) and not isinstance(price, bool) and price >= 0 else None
+
+
+
 def _transport_estimate(request, plan, dataset):
     origin = name_key(request.get("departureLocation"))
     if origin is None:
@@ -15,15 +24,15 @@ def _transport_estimate(request, plan, dataset):
              if r.get("destinationId") == plan["destinationId"]
              and origin in {name_key(r.get("from")), name_key(r.get("fromDestinationId"))}
              and (not modes or r.get("kindOfTransport") in modes)
-             and planning_price(r) is not None
+             and _fare_price(r) is not None
              and r.get("currency") == "VND" and r.get("priceScope") == "perPerson"
              and r.get("tripType") == "oneWay" and r.get("passengerType") == "adult"]
     if not fares:
         return None
-    fare = min(fares, key=lambda r: (planning_price(r) if planning_price(r) is not None else r.get("price", float("inf")), r["id"]))
+    fare = min(fares, key=lambda r: (_fare_price(r), r["id"]))
     count = request["travelers"]["count"]
     return {"category": "transport", "name": f'{fare["from"]} → {fare["to"]} ({fare["kindOfTransport"]})',
-            "amountVnd": fare["price"] * count, "perPersonVnd": fare["price"], "travelers": count,
+            "amountVnd": _fare_price(fare) * count, "perPersonVnd": _fare_price(fare), "travelers": count,
             "tripType": "oneWay", "passengerType": "adult", "serviceFeesIncluded": True,
             "status": "ESTIMATED", "sourceUrl": fare.get("sourceUrl"),
             "sourceStatus": fare.get("sourceStatus"), "referenceId": fare["id"],
