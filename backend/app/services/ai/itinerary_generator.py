@@ -633,6 +633,13 @@ def generate_candidate(
                         local_errors.append("Repaired day count does not match durationDays")
                 if not local_errors:
                     return locally_fixed
+            rebuilt = try_grounded_rebuild(
+                repaired, request, context, dataset,
+                previous_plans=previous_plans,
+                check_hours=check_hours, theme_hint=theme_hint,
+            )
+            if rebuilt is not None:
+                return rebuilt
             raise AIError(
                 "INVALID_PLAN", "Repair failed validation", 422, repair_errors
             )
