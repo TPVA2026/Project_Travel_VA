@@ -1,6 +1,7 @@
 """Optional demo estimates, separate from verified cost and feasibility."""
 
 from app.services.destination_resolution import name_key
+from app.services.ai.planning_price import planning_price
 
 
 def _transport_estimate(request, plan, dataset):
@@ -14,12 +15,12 @@ def _transport_estimate(request, plan, dataset):
              if r.get("destinationId") == plan["destinationId"]
              and origin in {name_key(r.get("from")), name_key(r.get("fromDestinationId"))}
              and (not modes or r.get("kindOfTransport") in modes)
-             and r.get("priceStatus") == "ESTIMATED"
+             and planning_price(r) is not None
              and r.get("currency") == "VND" and r.get("priceScope") == "perPerson"
              and r.get("tripType") == "oneWay" and r.get("passengerType") == "adult"]
     if not fares:
         return None
-    fare = min(fares, key=lambda r: (r["price"], r["id"]))
+    fare = min(fares, key=lambda r: (planning_price(r) if planning_price(r) is not None else r.get("price", float("inf")), r["id"]))
     count = request["travelers"]["count"]
     return {"category": "transport", "name": f'{fare["from"]} → {fare["to"]} ({fare["kindOfTransport"]})',
             "amountVnd": fare["price"] * count, "perPersonVnd": fare["price"], "travelers": count,
@@ -46,12 +47,11 @@ def project_hue_costs(request, plan, dataset, cost):
             if "hotelId" in plan
             else h.get("demoDefault")
         )
-        and h.get("pricePerRoomNightVnd") is not None
+        and planning_price(h, hotel=True) is not None
         and (
             "hotelId" not in plan
             or (
-                h.get("priceStatus") == "ESTIMATED"
-                and h.get("currency") == "VND"
+                h.get("currency") == "VND"
             )
         )
         and isinstance(h.get("capacityAdults"), int)
@@ -64,8 +64,8 @@ def project_hue_costs(request, plan, dataset, cost):
         if hotel is not None and (nights > 0 or "hotelId" not in plan):
             rooms = (count + hotel["capacityAdults"] - 1) // hotel["capacityAdults"]
             items.append({"category": "accommodation", "name": hotel["name"] + " — " + hotel["roomType"],
-                          "amountVnd": rooms * nights * hotel["pricePerRoomNightVnd"],
-                          **({"hotelId": hotel["id"]} if "id" in hotel else {}), "rooms": rooms, "nights": nights, "unitPriceVnd": hotel["pricePerRoomNightVnd"],
+                          "amountVnd": rooms * nights * planning_price(hotel, hotel=True),
+                          **({"hotelId": hotel["id"]} if "id" in hotel else {}), "rooms": rooms, "nights": nights, "unitPriceVnd": planning_price(hotel, hotel=True),
                           "sourceUrl": hotel["sourceUrl"], "status": "ESTIMATED",
                           "note": hotel["note"]})
             uncovered = [x for x in uncovered if x != "accommodation"]
@@ -79,8 +79,8 @@ def project_hue_costs(request, plan, dataset, cost):
                 continue
             place = dining.get(activity["placeId"], {})
             evidence = place.get("diningEstimateEvidence", {})
-            amount = place.get("avgPricePerPersonVnd")
-            if amount is None or place.get("priceStatus") != "ESTIMATED":
+            amount = planning_price(place, dining=True)
+            if amount is None:
                 continue
             items.append({"category": "dining", "activityId": activity["activityId"],
                           "name": place["name"], "amountVnd": amount * count,
@@ -95,7 +95,7 @@ def project_hue_costs(request, plan, dataset, cost):
             items.append(transport)
             uncovered.remove("transport")
     subtotal = known + sum(i["amountVnd"] for i in items) if known is not None else None
-    return {"status": "ESTIMATED", "currency": "VND", "items": items,
+    return {"status": "KNOWN" if not uncovered else "NO_DATA", "currency": "VND", "items": items,
             "subtotalVnd": subtotal, "totalVnd": subtotal if not uncovered else None,
             "uncovered": uncovered,
             "assumptions": ["Midpoint of published ranges is a demo estimate, not a measured mean.",
