@@ -443,7 +443,7 @@ export default function ResultsPage() {
   const [compareConflictNotice, setCompareConflictNotice] = useState(null)
   const redirectTimerRef = useRef(null)
   const lastAutoSavedRef = useRef('')
-  const previousCandidateCountRef = useRef(0)
+  const hadLoadingRef = useRef(Boolean(readPendingRequest()))
   const hasAutoScrolledRef = useRef(false)
   const mountedRef = useRef(true)
 
@@ -488,21 +488,22 @@ export default function ResultsPage() {
     return !editedPlanIds.has(cid) && isHiddenCandidate(candidate)
   })
 
-  // Bring the first generated itinerary into view, but only when the reader is
-  // still at the top of the page and has not scrolled away.
+  // Automatically scroll down to the generated itineraries as soon as the first
+  // visible plan renders after generation starts (even if the user scrolled slightly
+  // to watch the loading status, or if all options finished in a single batch).
   useEffect(() => {
-    const previousCount = previousCandidateCountRef.current
-    const currentCount = aiCandidates.length
-    previousCandidateCountRef.current = currentCount
+    if (aiLoading) hadLoadingRef.current = true
+  }, [aiLoading])
 
-    if (currentCount === 0) {
+  useEffect(() => {
+    const shownCount = shownCandidates.length
+    if (shownCount === 0) {
       hasAutoScrolledRef.current = false
       return undefined
     }
-    if (hasAutoScrolledRef.current || previousCount !== 0 || !aiLoading) return undefined
-
-    const scrollY = window.scrollY || window.pageYOffset || 0
-    if (scrollY > 140) return undefined
+    if (hasAutoScrolledRef.current || (!hadLoadingRef.current && !aiLoading)) {
+      return undefined
+    }
 
     hasAutoScrolledRef.current = true
     const prefersReducedMotion =
@@ -510,18 +511,34 @@ export default function ResultsPage() {
       window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
     const revealResults = () => {
-      document.getElementById('generated-itineraries')?.scrollIntoView?.({
-        behavior: prefersReducedMotion ? 'auto' : 'smooth',
-        block: 'start',
-      })
+      const target = document.getElementById('generated-itineraries')
+      if (!target) return
+      const rect = target.getBoundingClientRect?.()
+      if (!rect || rect.height === 0) {
+        target.scrollIntoView?.({
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+          block: 'start',
+        })
+        return
+      }
+      if (rect.top <= 96) return
+      const currentY = window.scrollY || window.pageYOffset || 0
+      const targetTop = Math.max(0, Math.round(currentY + rect.top - 24))
+      if (typeof window.scrollTo === 'function') {
+        window.scrollTo({
+          top: targetTop,
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+        })
+      } else {
+        target.scrollIntoView?.({
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+          block: 'start',
+        })
+      }
     }
-    if (typeof window.requestAnimationFrame === 'function') {
-      window.requestAnimationFrame(revealResults)
-    } else {
-      window.setTimeout(revealResults, 0)
-    }
-    return undefined
-  }, [aiCandidates.length, aiLoading])
+    const timerId = window.setTimeout(revealResults, 60)
+    return () => window.clearTimeout(timerId)
+  }, [shownCandidates.length, aiLoading])
 
   useEffect(() => {
     const currentSelected = getSelectedPlan()
