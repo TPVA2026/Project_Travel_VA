@@ -182,10 +182,25 @@ class RankBody(BaseModel):
     plans: list[dict] = Field(min_length=1, max_length=20)
 
 
+def _history_kwargs(user) -> dict:
+    """TPVA-140: the verified account whose saved trips personalize ranking.
+
+    Anonymous callers get no extra argument, so their call is unchanged (alpha 0).
+    """
+    return {"history_owner_id": user.id} if isinstance(user, AuthenticatedUser) else {}
+
+
 @router.post("/rank")
-def rank(body: RankBody):
+def rank(
+    body: RankBody,
+    user: AuthenticatedUser | None = Depends(get_optional_user),
+):
+    # Sign-in is optional. History, tags and alpha are never read from the body
+    # (RankBody forbids extra fields); they come from this user's saved trips.
     try:
-        return rank_candidate_plans(body.request, body.plans)
+        return rank_candidate_plans(
+            body.request, body.plans, **_history_kwargs(user),
+        )
     except PlanningError as exc:
         return JSONResponse(
             {"error": exc.code, "message": exc.message, "details": exc.details},
@@ -214,7 +229,9 @@ def pipeline(
         trip_id, refused = _trip_target(normalized, user) if normalized else (None, None)
         if refused is not None:
             return refused
-        result = run_itinerary_pipeline(body.request, body.count)
+        result = run_itinerary_pipeline(
+            body.request, body.count, **_history_kwargs(user),
+        )
         if trip_id is None:
             return result
         saved = _save_trip_plans(user, trip_id, result["request"], result["candidates"], result)
@@ -558,7 +575,9 @@ def pipeline_stream(
             return
         try:
             rankable = [c['plan'] for c in candidates if c['evaluation'] is not None]
-            ranking = rank_candidate_plans(request, rankable) if rankable else {'ranked': [], 'unscored': [], 'excluded': []}
+            ranking = rank_candidate_plans(
+                request, rankable, **_history_kwargs(user),
+            ) if rankable else {'ranked': [], 'unscored': [], 'excluded': []}
         except PlanningError as exc:
             ranking = {'ranked': [], 'unscored': [], 'excluded': []}
             warnings.append({'code': 'RANKING_UNAVAILABLE', 'message': exc.message})

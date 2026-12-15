@@ -51,7 +51,7 @@ def setup_request(monkeypatch, notes):
     monkeypatch.setattr(
         planning_service,
         "rank_candidate_plans",
-        lambda *args: {"ranked": [], "unscored": [], "excluded": []},
+        lambda *args, **kwargs: {"ranked": [], "unscored": [], "excluded": []},
     )
     monkeypatch.setattr(
         planning_service,
