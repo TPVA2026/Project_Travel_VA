@@ -470,6 +470,70 @@ def generate_candidate(
         if theme_hint:
             errors.extend(check_candidate_metadata(plan))
 
+    # Compact hydration may fail before a CandidatePlan exists (for example
+    # a model returning two days for a three-day request). The raw compact
+    # JSON is still usable as repair input; avoid silently discarding it.
+    # Never accept the raw output without hydrating and validating it again.
+    if errors and repair_invalid and plan is None and isinstance(raw, dict):
+        logging.getLogger("uvicorn.error").info(
+            "[AI] COMPACT_HYDRATION_REPAIR_START errors=%s", errors
+        )
+        feedback = [
+            {"status": "INFEASIBLE", "code": "INVALID_PLAN", "message": str(error)}
+            for error in errors
+        ]
+        repaired = generate_repaired_candidate(
+            request,
+            previous_plan=raw,
+            feedback=feedback,
+            dataset=dataset,
+            prepared_context=context,
+            **({
+                "compact_repair": True,
+                "previous_plans": previous_plans,
+                "theme_hint": theme_hint,
+            } if use_compact else {}),
+            **client_kwargs,
+        )
+        # A repaired model output is still untrusted. All normal gates apply.
+        repair_errors = validate_schema(repaired)
+        if not repair_errors:
+            repair_errors.extend(check_grounding(
+                repaired, context, check_hours=check_hours
+            ))
+            repair_errors.extend(check_daily_places(repaired))
+            repair_errors.extend(check_accommodation(repaired, request, context))
+            repair_errors.extend(check_daily_dining(repaired))
+            repair_errors.extend(check_transfer_gaps(repaired, dataset))
+            if theme_hint:
+                repair_errors.extend(check_candidate_metadata(repaired))
+            if use_compact and len(repaired.get("days", [])) != request["durationDays"]:
+                repair_errors.append("Repaired day count does not match durationDays")
+        if repair_errors:
+            locally_fixed = repair_schedule(repaired, context, dataset)
+            if locally_fixed is not None:
+                local_errors = validate_schema(locally_fixed)
+                if not local_errors:
+                    local_errors.extend(check_grounding(
+                        locally_fixed, context, check_hours=check_hours
+                    ))
+                    local_errors.extend(check_daily_places(locally_fixed))
+                    local_errors.extend(check_accommodation(
+                        locally_fixed, request, context
+                    ))
+                    local_errors.extend(check_daily_dining(locally_fixed))
+                    local_errors.extend(check_transfer_gaps(locally_fixed, dataset))
+                    if theme_hint:
+                        local_errors.extend(check_candidate_metadata(locally_fixed))
+                    if use_compact and len(locally_fixed.get("days", [])) != request["durationDays"]:
+                        local_errors.append("Repaired day count does not match durationDays")
+                if not local_errors:
+                    return locally_fixed
+            raise AIError(
+                "INVALID_PLAN", "Repair failed validation", 422, repair_errors
+            )
+        return repaired
+
     if errors and repair_invalid and plan is not None:
         logger = logging.getLogger("uvicorn.error")
 
