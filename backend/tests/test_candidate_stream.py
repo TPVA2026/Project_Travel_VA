@@ -746,3 +746,64 @@ def test_stream_preserves_candidates_after_timeout(monkeypatch):
 
     assert "TIMEOUT" in codes
     assert "INSUFFICIENT_CANDIDATES" in codes
+
+
+def test_stream_recovers_from_invalid_model_plans_without_faking_candidates(monkeypatch):
+    """Invalid schema/grounding attempts get a bounded extra budget, not duplicates."""
+    from app.services.ai.freemodel_client import AIError
+
+    request = {"durationDays": 3}
+    monkeypatch.setattr(
+        itineraries, "validate_travel_request",
+        lambda x: type("R", (), {"model_dump": lambda self, **kw: request})()
+    )
+    monkeypatch.setattr(
+        "app.services.planning_service._load_planning_dataset", lambda req: {}
+    )
+    calls = []
+    lock = Lock()
+
+    def generate(req, ds, previous_plans=None, max_retries=None,
+                 repair_invalid=False, theme_hint=None, prepared_context=None):
+        with lock:
+            calls.append(1)
+            attempt = len(calls)
+        if attempt <= 9:
+            raise AIError("INVALID_PLAN", "Repair failed validation", 422,
+                          ["days.0: invalid schedule"])
+        number = attempt - 9
+        return {
+            "planId": f"recovered-{number}",
+            "theme": f"theme-{number}",
+            "days": [
+                {"dayNumber": n, "activities": [
+                    {"placeId": f"place-{number}-{n}-{i}"} for i in range(4)
+                ]}
+                for n in range(1, 4)
+            ],
+        }
+
+    monkeypatch.setattr(itineraries, "generate_candidate", generate)
+    monkeypatch.setattr(
+        "app.services.ai.itinerary_generator._candidate_signature",
+        lambda plan: plan["planId"]
+    )
+    monkeypatch.setattr(
+        itineraries, "evaluate_plan",
+        lambda req, plan: {"status": "FEASIBLE"}
+    )
+    monkeypatch.setattr(
+        itineraries, "rank_candidate_plans",
+        lambda req, plans: {"ranked": [], "unscored": [], "excluded": []}
+    )
+    with TestClient(app) as client:
+        response = client.post(
+            "/itineraries/pipeline-stream",
+            json={"request": request, "count": 3}
+        )
+    events = [json.loads(line) for line in response.text.splitlines()]
+    result = events[-1]["result"]
+    assert len(calls) == 12
+    assert len(result["candidates"]) == 3
+    assert result["pipelineStatus"] == "COMPLETE"
+    assert len({c["planId"] for c in result["candidates"]}) == 3
