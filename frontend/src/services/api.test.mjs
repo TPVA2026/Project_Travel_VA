@@ -460,6 +460,38 @@ test('API helpers use their individual endpoint contracts', async () => {
   assert.deepEqual(calls[2].body, { request, plans: [plan] })
 })
 
+test('rankItineraries sends the Google token so ranking can use trip history', async () => {
+  const claims = { sub: 'google-sub-a', exp: Math.floor(Date.now() / 1000) + 3600 }
+  const token = `x.${Buffer.from(JSON.stringify(claims)).toString('base64url')}.y`
+  const store = new Map([['tpva-google-id-token', token]])
+  const previous = globalThis.sessionStorage
+  globalThis.sessionStorage = {
+    getItem: (k) => (store.has(k) ? store.get(k) : null),
+    setItem: (k, v) => store.set(k, String(v)),
+    removeItem: (k) => store.delete(k),
+  }
+  const headers = []
+  globalThis.fetch = async (url, options) => {
+    headers.push([url, options.headers.Authorization || null])
+    return new Response(JSON.stringify({ ok: true }), {
+      status: 200, headers: { 'content-type': 'application/json' },
+    })
+  }
+  try {
+    await rankItineraries(request, [plan])
+    await evaluateItinerary(request, plan)
+    store.clear()
+    await rankItineraries(request, [plan])
+  } finally {
+    globalThis.sessionStorage = previous
+  }
+  assert.deepEqual(headers, [
+    ['/itineraries/rank', `Bearer ${token}`],
+    ['/itineraries/evaluate', null],
+    ['/itineraries/rank', null],
+  ])
+})
+
 test('HTTP status without a message gets a useful user-facing error', async () => {
   globalThis.fetch = async () => new Response('', { status: 501 })
   await assert.rejects(() => rankItineraries(request, [plan]), (error) => {

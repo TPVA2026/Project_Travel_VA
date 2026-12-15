@@ -724,6 +724,16 @@ export function formatReason(reason, context = {}) {
   }
 }
 
+/** Bearer header for a signed-in user; empty when there is no valid token. */
+function authHeaders() {
+  try {
+    const token = getAuthToken()
+    return token ? { Authorization: `Bearer ${token}` } : {}
+  } catch {
+    return {}
+  }
+}
+
 async function requestJson(path, payload, opts = {}) {
   const timeoutMs = Number(opts.timeoutMs) || 0
   const controller = timeoutMs > 0 ? new AbortController() : null
@@ -734,7 +744,7 @@ async function requestJson(path, payload, opts = {}) {
   try {
     res = await fetch(apiUrl(path), {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", ...(opts.auth ? authHeaders() : {}) },
       body: JSON.stringify(payload),
       signal: controller?.signal,
     })
@@ -782,7 +792,9 @@ export async function evaluateItinerary(request, plan) {
 }
 
 export async function rankItineraries(request, plans) {
-  return requestJson("/itineraries/rank", { request, plans })
+  // TPVA-140: signed-in ranking uses the account's saved trips (alpha), the same
+  // as the pipeline stream, so re-ranking after an edit keeps the same scores.
+  return requestJson("/itineraries/rank", { request, plans }, { auth: true })
 }
 
 export async function evaluateCandidatePlan(request, plan) {
