@@ -553,6 +553,18 @@ def build_prompt(
             "M4 evaluation feedback below.\n"
             "Keep the travel request, dataset constraints and output schema unchanged.\n"
             "Fix only supported problems. Do not invent missing evidence.\n"
+            "Return EXACTLY the number of days in TRAVEL_REQUEST.durationDays; "
+            "preserve the requested start date and consecutive dates.\\n"
+            "On EVERY day include at least four DISTINCT sightseeing placeIds "
+            "and two DISTINCT dining placeIds. Check the last day explicitly.\\n"
+            "If a lunch restaurant opens only after 14:00, replace it with "
+            "a DATASET restaurant serving lunch; do not shift lunch to dinner.\\n"
+            "Use openingHours and mealOptions, and respect activity durationMin "
+            "and transfer time for every consecutive pair. Never use a "
+            "zero-minute transfer when the duration is positive or missing.\\n"
+            "For missing sightseeing stops, add supported attractions only when "
+            "they fit the real opening hours and transfers; reorganize affected "
+            "days rather than appending conflicting stops.\\n"
             + ("Return the COMPLETE corrected CompactPlan JSON, not a patch.\n"
                if compact_repair else
                "Return the COMPLETE corrected CandidatePlan JSON, not a patch.\n")
