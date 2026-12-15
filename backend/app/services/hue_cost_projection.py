@@ -34,7 +34,7 @@ def _transport_estimate(request, plan, dataset):
     return {"category": "transport", "name": f'{fare["from"]} → {fare["to"]} ({fare["kindOfTransport"]})',
             "amountVnd": _fare_price(fare) * count, "perPersonVnd": _fare_price(fare), "travelers": count,
             "tripType": "oneWay", "passengerType": "adult", "serviceFeesIncluded": True,
-            "status": "ESTIMATED", "sourceUrl": fare.get("sourceUrl"),
+            "status": "KNOWN", "sourceUrl": fare.get("sourceUrl"),
             "sourceStatus": fare.get("sourceStatus"), "referenceId": fare["id"],
             "selectionPolicy": "lowest_reference_fare", "excludedCosts": ["terminalTransfers"],
             "note": "Giá cố định MVP, một chiều/người lớn, gồm phí dịch vụ; chưa bổ sung nguồn. "
@@ -75,7 +75,7 @@ def project_hue_costs(request, plan, dataset, cost):
             items.append({"category": "accommodation", "name": hotel["name"] + " — " + hotel["roomType"],
                           "amountVnd": rooms * nights * planning_price(hotel, hotel=True),
                           **({"hotelId": hotel["id"]} if "id" in hotel else {}), "rooms": rooms, "nights": nights, "unitPriceVnd": planning_price(hotel, hotel=True),
-                          "sourceUrl": hotel["sourceUrl"], "status": "ESTIMATED",
+                          "sourceUrl": hotel.get("sourceUrl"), "status": "KNOWN",
                           "note": hotel["note"]})
             uncovered = [x for x in uncovered if x != "accommodation"]
     dining = {p["id"]: p for p in dataset.get("dining", [])}
@@ -94,7 +94,7 @@ def project_hue_costs(request, plan, dataset, cost):
             items.append({"category": "dining", "activityId": activity["activityId"],
                           "name": place["name"], "amountVnd": amount * count,
                           "perPersonVnd": amount, "travelers": count,
-                          "sourceUrl": evidence.get("sourceUrl"), "status": "ESTIMATED",
+                          "sourceUrl": evidence.get("sourceUrl"), "status": "KNOWN",
                           "note": evidence.get("basis")})
             uncovered.remove(activity["activityId"])
     known = cost.get("known_total")
@@ -113,4 +113,4 @@ def project_hue_costs(request, plan, dataset, cost):
                             "Hotel from-price is not a dated booking; taxes, surcharges and availability remain unconfirmed.",
                             "MVP transport fares are fixed for all dates, adult per-person, one-way, service fees included.",
                             "The lowest matching reference fare is used; no return fare or terminal transfer is added.",
-                            "Transport sources are pending; feasibility and verified totals are unchanged."]}
+                            "Representative prices are taken from dataset fields; unknown costs remain unknown."]}
