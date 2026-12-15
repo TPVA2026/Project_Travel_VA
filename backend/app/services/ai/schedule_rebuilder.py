@@ -177,6 +177,30 @@ def _build_day(day, context, dataset, used_other_days, previous_ids, variant, li
                         leg = travel(last, pid) if last is not None else 0
                         if leg is None:
                             continue  # no timing evidence: cannot ensure a short schedule
+                        if limits.get("appliesTo") == "daily":
+                            previous_pairs = [
+                                (one[0], two[0])
+                                for one, two in zip(route, route[1:])
+                            ]
+                            candidate_pairs = previous_pairs + (
+                                [(last, pid)] if last is not None else []
+                            )
+                            daily_time = sum(
+                                travel(a, b) for a, b in candidate_pairs
+                            )
+                            max_time = limits.get("maxTravelTimeMinutes")
+                            if max_time is not None and daily_time > max_time:
+                                continue
+                            max_distance = limits.get("maxDistanceKm")
+                            if max_distance is not None:
+                                distances = [
+                                    (route_estimate(dataset, a, b) or {}).get("distanceKm")
+                                    for a, b in candidate_pairs
+                                ]
+                                if any(d is None for d in distances) or (
+                                    sum(distances) > max_distance
+                                ):
+                                    continue
                         start = max(end_prev + leg, window_start, opened)
                         finish = start + duration
                         if finish > min(window_end, closed) or finish >= 1440:
@@ -325,9 +349,28 @@ def _day_is_scheduled(day, context, dataset, limits):
         (a["placeId"], b["placeId"])
         for a, b in zip(activities, activities[1:])
     ]
-    return [
+    if [
         (leg.get("fromPlaceId"), leg.get("toPlaceId")) for leg in legs
-    ] == expected
+    ] != expected:
+        return False
+    if limits.get("appliesTo") == "daily":
+        references = [
+            route_estimate(dataset, origin, target)
+            for origin, target in expected
+        ]
+        max_time = limits.get("maxTravelTimeMinutes")
+        max_distance = limits.get("maxDistanceKm")
+        if max_time is not None and (
+            any(r is None or r.get("durationMin") is None for r in references)
+            or sum(r["durationMin"] for r in references) > max_time
+        ):
+            return False
+        if max_distance is not None and (
+            any(r is None or r.get("distanceKm") is None for r in references)
+            or sum(r["distanceKm"] for r in references) > max_distance
+        ):
+            return False
+    return True
 
 
 def rebuild_candidate(plan, request, context, dataset, previous_plans=None, variant=0):
