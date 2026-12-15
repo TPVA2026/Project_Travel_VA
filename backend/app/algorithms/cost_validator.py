@@ -7,7 +7,7 @@ evaluate_candidate_costs: chuyển TravelRequest/CandidatePlan sang các nhóm �
 from math import isfinite
 
 from app.algorithms.cost_estimates import (MINIMUM_ESTIMATE_REASONS, estimated_accommodation,
-                                           estimated_place_cost, estimated_transport,
+                                           estimated_transport,
                                            minimum_estimate)
 from app.algorithms.cost_range import item_range, trip_range
 from app.services.ai.planning_price import planning_price
@@ -120,6 +120,16 @@ def validate_cost_budget(request: dict, plan: dict) -> dict:
     }
 
 
+def _price_scope(place: dict, *, dining: bool) -> str | None:
+    """Top-level canonical scope; also accept explicit scope in legacy ranges."""
+    scope = place.get("priceScope")
+    if scope is None and isinstance(place.get("priceRangeVnd"), dict):
+        scope = place["priceRangeVnd"].get("scope")
+    if scope is None and dining and "avgPricePerPersonVnd" in place:
+        scope = "perPerson"
+    return scope if scope in ("perPerson", "group") else None
+
+
 def _verified_activity_cost(activity: dict, place: dict, travelers: int):
     """Representative dataset amount for the whole group (not a source quote)."""
     dining = activity.get("type") == "dining"
@@ -129,9 +139,7 @@ def _verified_activity_cost(activity: dict, place: dict, travelers: int):
     # does not erase a known price; a conflicting proposal is rejected.
     if price is None or (proposed is not None and proposed != price):
         return None
-    scope = place.get("priceScope")
-    if scope is None and dining and "avgPricePerPersonVnd" in place:
-        scope = "perPerson"  # legacy dining records already specify per person in field name
+    scope = _price_scope(place, dining=dining)
     if scope == "perPerson":
         return price * travelers
     if scope == "group":
@@ -144,9 +152,7 @@ def _dataset_group_price(place: dict, travelers: int, *, dining: bool = False):
     price = planning_price(place, dining=dining)
     if price is None:
         return None
-    scope = place.get("priceScope")
-    if scope is None and dining and "avgPricePerPersonVnd" in place:
-        scope = "perPerson"
+    scope = _price_scope(place, dining=dining)
     if scope == "perPerson":
         return price * travelers
     if scope == "group":
@@ -203,31 +209,23 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
             category = "dining" if activity["type"] == "dining" else "activities"
             place = places.get((activity["type"], activity["placeId"]), {})
             verified = _verified_activity_cost(activity, place, travelers)
-            estimate = None  # no verified-versus-estimated fallback under unified policy
-            if estimate is not None:
-                estimated_items.append({"category": category, "name": place.get("nameEn") or place.get("name") or activity["placeId"],
-                                        "referenceId": activity["placeId"], "activityId": activity["activityId"],
-                                        "amountVnd": estimate[0], "basis": estimate[1],
-                                        "source": place.get("sourceUrl") or place.get("source")})
             costs[category].append({
                 "name": activity["activityId"],
-                "amount": verified if estimate is None else estimate[0],
+                "amount": verified,
             })
             evidence.append({"activityId": activity["activityId"],
                              "category": category, "currency": "VND",
-                             "scope": place.get("priceScope", "perPerson" if "avgPricePerPersonVnd" in place else None),
+                             "scope": _price_scope(place, dining=activity["type"] == "dining"),
                              "source": place.get("source"),
-                             "knownGroupAmountVnd": verified,
-                             **({"estimatedGroupAmountVnd": estimate[0]} if estimate is not None else {})})
+                             "knownGroupAmountVnd": verified})
             range_input = {"name": activity["activityId"], "category": category,
                            "verified": verified,
-                           "dataset_price": _dataset_group_price(place, travelers, dining=activity["type"] == "dining"),
-                           "estimate": estimate[0] if estimate is not None else None}
+                           "dataset_price": _dataset_group_price(place, travelers, dining=activity["type"] == "dining")}
             range_inputs.append(range_input)
             price_range = place.get("priceRangeVnd")
             if isinstance(price_range, dict):
                 low, high = _amount(price_range.get("min")), _amount(price_range.get("max"))
-                scope = price_range.get("scope", place.get("priceScope"))
+                scope = _price_scope(place, dining=activity["type"] == "dining")
                 source = price_range.get("source", place.get("source"))
                 if low is not None and (high is None or high >= low):
                     factor = travelers if scope == "perPerson" else 1
