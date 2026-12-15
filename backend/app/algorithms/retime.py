@@ -13,14 +13,11 @@ import math
 
 from app.algorithms.feasibility import time_to_minutes
 from app.algorithms.schedule_validator import validate_schedule
+from app.algorithms.user_messages import hhmm
 from app.algorithms.validation_common import route_estimate
 
 STEP_MIN = 5  # new start times are rounded up to 5 minutes
 LAST_MINUTE = 23 * 60 + 59
-
-
-def _clock(minutes: int) -> str:
-    return f"{minutes // 60:02d}:{minutes % 60:02d}"
 
 
 def _travel_minutes(dataset, origin, destination):
@@ -58,7 +55,7 @@ def _retimed_day(day: dict, dataset: dict) -> dict | None:
                 moved = True
         if end > LAST_MINUTE:
             return None
-        activity["startTime"], activity["endTime"] = _clock(start), _clock(end)
+        activity["startTime"], activity["endTime"] = hhmm(start), hhmm(end)
         previous_end = end
     return new_day if moved else None
 

@@ -4,16 +4,17 @@ A single total hides two different cases: 0 VND means the place is free
 (for example Dong Ba Market, priceVnd: 0), while null means nobody knows the
 price. The range keeps them apart:
 
-- KNOWN: verified price -> {a, a}.
-- FREE: price 0 in the dataset -> {0, 0}, even when the 0 is not yet verified.
-- RANGE: published priceRangeVnd -> {min, max} (max may be null).
-- ESTIMATED: an estimate from the cost projection or an unverified price -> {a, a}.
+- RANGE: published priceRangeVnd -> {min, max} (max may be null). Checked first,
+  so the highest price stays visible although the budget check uses the midpoint.
+- KNOWN: one numeric dataset price -> {a, a}.
+- FREE: price 0 in the dataset -> {0, 0}.
+- ESTIMATED: an amount the cost check did not accept, or a projection -> {a, a}.
 - UNKNOWN: no price at all -> {null, null}.
 
 Trip min adds every known lower bound (an unknown cost is at least 0). Trip max
 is null as soon as one item has no upper bound, so the UI can say
 "from X VND" instead of inventing a ceiling. The budget verdict
-(status/total_cost) is unchanged and still uses verified prices only.
+(status/total_cost) uses representative prices; max only feeds budgetWarning.
 """
 
 from math import isfinite

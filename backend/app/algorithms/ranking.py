@@ -62,17 +62,6 @@ def filter_feasible(results):
     return feasible
 
 
-def count_matching_interests(interests, plan_tags):
-    """Đếm loại sở thích khớp, không đếm lại nhãn hoặc sở thích trùng."""
-    weights = _interest_weights(interests)
-    tags = _tag_set(plan_tags)
-    count = 0
-    for kind in weights:
-        if kind in tags:
-            count += 1
-    return count
-
-
 def calculate_preference_score(interests, plan_tags):
     """P hiện tại trong 0–1: trọng số sở thích khớp / tổng trọng số yêu cầu."""
     weights = _interest_weights(interests)

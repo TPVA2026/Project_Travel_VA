@@ -21,10 +21,10 @@ import copy
 
 from app.algorithms.feasibility import evaluate_feasibility, time_to_minutes
 from app.algorithms.retime import retime_for_travel
-from app.algorithms.user_messages import minutes_text, place_label
+from app.algorithms.user_messages import hhmm, minutes_text, place_label
 from app.algorithms.validation_common import known_number, places_by_id, route_estimate
 from app.schemas.candidate_plan import CandidatePlan
-from app.services.price_evidence import price_evidence_status
+from app.services.ai.planning_price import planning_cost_status, planning_price
 
 LAST_MINUTE = 23 * 60 + 59
 
@@ -38,17 +38,13 @@ class StopChangeError(ValueError):
         self.message = message
 
 
-def _clock(minutes):
-    return f"{minutes // 60:02d}:{minutes % 60:02d}"
-
-
 def _dataset_cost(place, dining):
-    """(estimatedCostVnd, costStatus) from the dataset, as M3 writes them."""
-    price = known_number(place.get("avgPricePerPersonVnd" if dining else "priceVnd"))
-    if price is None:
-        return None, "NO_DATA"
-    status = price_evidence_status(place, dining=dining)
-    return price, ("UNVERIFIED" if status == "NO_DATA" else status)
+    """(estimatedCostVnd, costStatus) from the dataset, as M3 writes them.
+
+    Uses the representative price (RANGE midpoint, FROM minimum), the same number
+    the cost check compares with; the raw price field can differ from it.
+    """
+    return planning_price(place, dining=dining), planning_cost_status(place, dining=dining)
 
 
 def _find_activity(plan, day_number, activity_id):
@@ -108,10 +104,10 @@ def apply_stop_change(plan, change, dataset):
     start, end = time_to_minutes(activity["startTime"]), time_to_minutes(activity["endTime"])
     minimum = known_number(place.get("minVisitMinutes"))
     if minimum is not None and end - start < minimum and start + minimum <= LAST_MINUTE:
-        activity["endTime"] = _clock(int(start + minimum))
+        activity["endTime"] = hhmm(int(start + minimum))
         adjustments.append({
             "code": "VISIT_EXTENDED", "dayNumber": day_number, "activityId": activity_id,
-            "endTime": {"from": _clock(end), "to": activity["endTime"]},
+            "endTime": {"from": hhmm(end), "to": activity["endTime"]},
             "userMessage": f"The visit to {name} was lengthened to {minutes_text(minimum)}, "
                            "its minimum visit time.",
         })

@@ -238,7 +238,6 @@ phát sinh ValueError; tầng API cần xử lý các lỗi này khi tích hợp
 ## Các hàm nhỏ để luyện Python
 
 - `filter_feasible(results)`: lọc kết quả đánh giá nội bộ đáng tin cậy.
-- `count_matching_interests(interests, plan_tags)`: đếm số loại sở thích khớp.
 - `calculate_preference_score(interests, plan_tags)`: tính điểm có trọng số.
 - `build_history_profile(selected_history)`: suy tần suất tag và chọn alpha.
 - `calculate_personalized_preference(current_score, history_score, alpha)`: ghép hai điểm P.

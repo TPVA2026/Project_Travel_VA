@@ -10,6 +10,7 @@ from app.algorithms.cost_estimates import (MINIMUM_ESTIMATE_REASONS, estimated_a
                                            estimated_transport,
                                            minimum_estimate)
 from app.algorithms.cost_range import item_range, trip_range
+from app.algorithms.user_messages import budget_warning_text
 from app.services.ai.planning_price import planning_price
 
 
@@ -137,14 +138,9 @@ def _verified_activity_cost(activity: dict, place: dict, travelers: int):
     proposed = _amount(activity.get("estimatedCostVnd"))
     # M4 trusts the dataset, not an AI-declared status. A missing proposal
     # does not erase a known price; a conflicting proposal is rejected.
-    if price is None or (proposed is not None and proposed != price):
+    if proposed is not None and proposed != price:
         return None
-    scope = _price_scope(place, dining=dining)
-    if scope == "perPerson":
-        return price * travelers
-    if scope == "group":
-        return price
-    return None
+    return _dataset_group_price(place, travelers, dining=dining)
 
 
 def _dataset_group_price(place: dict, travelers: int, *, dining: bool = False):
@@ -256,6 +252,9 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
                     priced_items.append(item)
                     verified_fixed[category] = item["amountVnd"]
     result = validate_cost_budget({"budget": budget}, {"costs": costs})
+    # The budget above is for the whole group; keep how the user entered it.
+    result["budgetScope"] = travel_request.budget.scope
+    result["travelers"] = travelers
     result["estimated"] = bool(estimated_items)  # non-price provisional estimates only
     result["estimatedItems"] = estimated_items
     result["pricedItems"] = priced_items
@@ -301,7 +300,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
     )
     ceiling = result["costRange"].get("max")
     result["budgetWarning"] = (
-        "Giá ở mức cao nhất có thể vượt ngân sách."
+        budget_warning_text(ceiling - budget)
         if ceiling is not None and ceiling > budget and result["status"] == "FEASIBLE"
         else None
     )

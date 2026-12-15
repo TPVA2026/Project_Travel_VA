@@ -169,8 +169,10 @@ RANK(request, plans):
 
 - **Bỏ điểm thời gian di chuyển T khỏi công thức (TPVA-93):** số phút giữa các điểm gần như
   toàn là ước lượng. Thời gian di chuyển vẫn là ràng buộc bắt buộc ở bước 4.4.
-- **Lịch sử (α) trong pipeline hiện tại:** `rank_candidate_plans` gọi xếp hạng mà không
-  truyền lịch sử, nên α = 0. Lịch sử chuyến đi chỉ được đưa vào prompt của M3.
+- **Lịch sử (α) trong pipeline hiện tại (TPVA-140):** khi người dùng đã đăng nhập,
+  `rank_candidate_plans` lấy lịch sử chuyến đi của đúng người đó để tính α và P_history.
+  Chưa đăng nhập hoặc không đọc được lịch sử thì α = 0. Lịch sử không bao giờ lấy từ dữ
+  liệu client gửi lên.
 - **Nhãn trên thẻ so sánh (TPVA-94):** theo pace người dùng chọn và số điểm, số giờ thật
   mỗi ngày.
 
@@ -197,8 +199,9 @@ REVALIDATE_STOP_CHANGE(request, plan, {day, activityId, newPlaceId}):
 ## 4.7 Giới hạn hiện tại (để báo cáo trung thực)
 
 - **Đổi điểm trên giao diện:** `applyStopChange` ở SelectedPlanPage chỉ đổi ở phía trình
-  duyệt và chưa gọi `revalidate_stop_change`. Phần nối endpoint là TPVA-107, phần nối
-  giao diện là TPVA-121.
+  duyệt và chưa gọi backend. Endpoint `POST /itineraries/replace-place` (TPVA-107) đã có,
+  dùng `place_replacement.py` chứ không dùng `revalidate_stop_change`; phần nối giao diện
+  là TPVA-121.
 - **Số phút di chuyển phần lớn là ước lượng:** haversine × 1.3, tốc độ 20 km/h. Vì vậy
   thời gian di chuyển chỉ dùng làm ràng buộc, không dùng để chấm điểm.
 - **Nhãn chủ đề (`interestTags`) mới có ở Huế, Lâm Đồng, Quảng Trị và An Giang.** Ở các tỉnh
