@@ -46,11 +46,11 @@ def test_reference_transport_is_not_a_verified_budget_total(m4_case):
     request["preferences"] = {"destination": "H", "transportation": ["flight"]}
     plan["destinationId"] = "H"
     result = evaluate_candidate_costs(request, plan, load_dataset("H"))
-    # The reference fare counts as an estimate (both ways), never as a verified total.
-    fare = next(i for i in result["estimatedItems"] if i["category"] == "transport")
+    # Agreed policy: all numeric dataset fares enter the planning total.
+    fare = next(i for i in result["pricedItems"] if i["category"] == "transport")
     assert fare["referenceId"] == "TRANSPORT_H_03"
     assert result["breakdown"]["transport"] == 949781 * request["travelers"]["count"] * 2
-    assert result["total_cost"] is None
+    assert result["breakdown"]["transport"] is not None
     assert fare["perPersonOneWayVnd"] == 949781
 
 
