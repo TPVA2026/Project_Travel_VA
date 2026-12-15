@@ -200,3 +200,35 @@ def test_generation_falls_back_to_compact_repair(
 
     for call in ai.call_args_list:
         assert call.args[1] == COMPACT_PLAN_SCHEMA
+
+
+def test_compact_repair_retries_wrong_day_count_and_recovers(repair_setup):
+    req, data, original, compact, feedback, ai = repair_setup
+    wrong = copy.deepcopy(compact)
+    wrong["days"].append(copy.deepcopy(wrong["days"][0]))
+    ai.side_effect = [json.dumps(wrong), json.dumps(compact)]
+
+    result = generator.generate_repaired_candidate(
+        req, original, feedback, data, compact_repair=True
+    )
+
+    assert ai.call_count == 2
+    assert len(result["days"]) == req["durationDays"]
+    assert "DAY_COUNT_CORRECTION" in ai.call_args_list[1].args[0]
+    assert "Do not duplicate days" in ai.call_args_list[1].args[0]
+
+
+def test_compact_repair_rejects_wrong_count_after_bounded_retry(repair_setup):
+    req, data, original, compact, feedback, ai = repair_setup
+    wrong = copy.deepcopy(compact)
+    wrong["days"].append(copy.deepcopy(wrong["days"][0]))
+    ai.return_value = json.dumps(wrong)
+
+    with pytest.raises(AIError) as exc:
+        generator.generate_repaired_candidate(
+            req, original, feedback, data, compact_repair=True
+        )
+
+    assert ai.call_count == 2
+    assert exc.value.code == "INVALID_PLAN"
+    assert "Repaired day count does not match durationDays" in exc.value.details
