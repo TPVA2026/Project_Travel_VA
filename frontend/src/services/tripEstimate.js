@@ -151,6 +151,9 @@ export function getPlanEstimate(plan) {
     assumptions: Array.isArray(projection?.assumptions) ? projection.assumptions : [],
     // TPVA-95: the backend says why the total is a lower bound (cheapest fare,
     // "from" room price) and which costs are not counted (local transport).
+    // Set by the backend when the plan fits at typical prices but its highest
+    // listed prices could exceed the budget.
+    budgetWarning: cost?.budgetWarning || null,
     minimumEstimate: cost?.minimumEstimate === true,
     minimumEstimateReasons: Array.isArray(cost?.minimumEstimateReasons)
       ? cost.minimumEstimateReasons.map((reason) => reason?.message).filter(Boolean)

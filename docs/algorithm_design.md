@@ -26,7 +26,11 @@ flowchart TD
     H --> E
     I -- khác --> J["M4: evaluate_feasibility<br/>chi phí và ngân sách, lịch và giờ mở cửa,<br/>chặng di chuyển và giới hạn"]
     J --> K{"Trạng thái<br/>INFEASIBLE > UNVERIFIED > FEASIBLE"}
-    K -- INFEASIBLE --> K1["Ẩn khỏi danh sách chính,<br/>kèm lý do và gợi ý sửa"]
+    K -- INFEASIBLE --> K3{"Lịch AI vừa sinh,<br/>sửa chưa đủ 2 lần?"}
+    K3 -- có --> R["AI sửa lịch theo các lỗi M4 tìm thấy,<br/>giữ nguyên yêu cầu (TPVA-141)"]
+    R -- "kiểm tra lại" --> J
+    R -- "AI lỗi hoặc trùng lịch khác" --> K1
+    K3 -- không --> K1["Ẩn khỏi danh sách chính,<br/>kèm lý do và gợi ý sửa"]
     K -- UNVERIFIED --> K2["Hiện, ghi rõ phần chưa xác minh;<br/>không xếp hạng"]
     K -- FEASIBLE --> L["Xếp hạng: S = 0.6·P + 0.4·C"]
     K1 --> M["Trả từng phương án qua stream (NDJSON);<br/>UI so sánh các phương án"]

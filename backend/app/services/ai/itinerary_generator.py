@@ -863,6 +863,79 @@ def generate_candidate(
                         return fixed
                     remaining = second_remaining
 
+                # The LLM may fix place selection but still leave small transfer
+                # and opening-hour conflicts. Give the deterministic repair one
+                # final chance against the *new* candidate before rejecting it.
+                logging.getLogger("uvicorn.error").info(
+                    "[AI] REPAIRED_LOCAL_REPAIR_START errors=%s",
+                    len(remaining),
+                )
+                rescheduled = repair_schedule(repaired, context, dataset)
+                if rescheduled is not None:
+                    rechecked = validate_schema(rescheduled)
+                    if not rechecked:
+                        rechecked.extend(check_grounding(
+                            rescheduled, context, check_hours=check_hours
+                        ))
+                        rechecked.extend(check_daily_places(rescheduled))
+                        rechecked.extend(check_accommodation(rescheduled, request, context))
+                        rechecked.extend(check_daily_dining(rescheduled))
+                        rechecked.extend(check_transfer_gaps(rescheduled, dataset))
+                        if theme_hint:
+                            rechecked.extend(check_candidate_metadata(rescheduled))
+                    if not rechecked:
+                        logging.getLogger("uvicorn.error").info(
+                            "[AI] REPAIRED_LOCAL_REPAIR_SUCCESS"
+                        )
+                        return rescheduled
+                    remaining = rechecked
+
+                # For compact output only: replace a restaurant scheduled
+                # outside its real hours, or add a reachable sightseeing stop.
+                # This never overrides the same full grounding gates.
+                if use_compact:
+                    from app.services.ai.structural_repair import repair_structure
+
+                    structural = repair_structure(
+                        rescheduled if rescheduled is not None else repaired,
+                        context, dataset, start_date,
+                        previous_plans=previous_plans,
+                    )
+                    if structural is not None:
+                        structural = repair_schedule(
+                            structural, context, dataset
+                        ) or structural
+                        structural_errors = validate_schema(structural)
+                        if not structural_errors:
+                            structural_errors.extend(check_grounding(
+                                structural, context, check_hours=check_hours
+                            ))
+                            structural_errors.extend(check_daily_places(structural))
+                            structural_errors.extend(check_accommodation(
+                                structural, request, context
+                            ))
+                            structural_errors.extend(check_daily_dining(structural))
+                            structural_errors.extend(check_transfer_gaps(
+                                structural, dataset
+                            ))
+                            if theme_hint:
+                                structural_errors.extend(check_candidate_metadata(
+                                    structural
+                                ))
+                        if not structural_errors:
+                            logging.getLogger("uvicorn.error").info(
+                                "[AI] STRUCTURAL_REPAIR_SUCCESS"
+                            )
+                            return structural
+                        logging.getLogger("uvicorn.error").info(
+                            "[AI] STRUCTURAL_REPAIR_REMAINING errors=%s",
+                            len(structural_errors),
+                        )
+
+                for error in remaining[:12]:
+                    logging.getLogger("uvicorn.error").info(
+                        "[AI] REPAIR_VALIDATION_ERROR %s", error
+                    )
                 raise AIError(
                     "INVALID_PLAN",
                     "Repair failed validation",
@@ -1112,6 +1185,12 @@ def generate_repaired_candidate(
         ) from None
 
     except ValueError as exc:
+        # Keep the exact failed contract visible to backend operators. The
+        # frontend continues to receive the existing safe generic message.
+        logging.getLogger("uvicorn.error").warning(
+            "[AI] REPAIR_HYDRATION_ERROR reason=%s",
+            str(exc)[:400],
+        )
         raise AIError(
             "INVALID_PLAN",
             "Repaired plan failed hydration",

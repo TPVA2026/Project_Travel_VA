@@ -37,6 +37,7 @@ import {
   getDestinationLabel,
 } from '../services/destinationImages.js'
 import CandidateComparison, { PlanSkeletonCard } from '../components/comparison/CandidateComparison.jsx'
+import ConstraintConflict from '../components/comparison/ConstraintConflict.jsx'
 import StopAlternativesDialog from '../components/itinerary/StopAlternativesDialog.jsx'
 import TripProgress from '../components/TripProgress.jsx'
 import Loading from '../components/common/Loading.jsx'
@@ -1101,14 +1102,29 @@ export default function ResultsPage() {
               <span className="empty-icon" aria-hidden="true">
                 <Icon name="compass" size={26} />
               </span>
-              <h2>No candidate itineraries were returned</h2>
-              <p className="muted">
-                {hiddenCandidates.length > 0
-                  ? 'Every plan broke at least one of your trip constraints. See what to change below, then retry.'
-                  : 'The assistant did not produce a usable schedule. Try adjusting your trip and retry.'}
-              </p>
+              <h2>
+                {pipeline.constraintConflict
+                  ? 'No plan fits all your requirements'
+                  : 'No candidate itineraries were returned'}
+              </h2>
+              {pipeline.constraintConflict ? (
+                <ConstraintConflict
+                  conflict={pipeline.constraintConflict}
+                  candidates={hiddenCandidates}
+                />
+              ) : (
+                <p className="muted">
+                  {hiddenCandidates.length > 0
+                    ? 'Every plan broke at least one of your trip constraints. See what to change below, then retry.'
+                    : 'The assistant did not produce a usable schedule. Try adjusting your trip and retry.'}
+                </p>
+              )}
               <HiddenCandidatesNote candidates={hiddenCandidates} />
-              <button type="button" className="btn btn-primary" onClick={loadAiPlan}>
+              <button
+                type="button"
+                className={`btn ${pipeline.constraintConflict?.askUser ? 'btn-outline' : 'btn-primary'}`}
+                onClick={loadAiPlan}
+              >
                 Retry
               </button>
             </div>

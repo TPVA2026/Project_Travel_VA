@@ -202,6 +202,27 @@ def test_generation_falls_back_to_compact_repair(
         assert call.args[1] == COMPACT_PLAN_SCHEMA
 
 
+def test_hydration_failure_logs_reason_without_accepting_unknown_place(
+    repair_setup, caplog
+):
+    req, data, original, compact, feedback, ai = repair_setup
+    invalid = copy.deepcopy(compact)
+    invalid["days"][0]["activities"][0]["placeId"] = "NOT_IN_DATASET"
+    ai.return_value = json.dumps(invalid)
+
+    import logging
+    with caplog.at_level(logging.WARNING, logger="uvicorn.error"):
+        with pytest.raises(AIError) as exc:
+            generator.generate_repaired_candidate(
+                req, original, feedback, data, compact_repair=True
+            )
+
+    assert exc.value.code == "INVALID_PLAN"
+    assert exc.value.message == "Repaired plan failed hydration"
+    assert "REPAIR_HYDRATION_ERROR reason=Unknown placeId:" in caplog.text
+    assert "NOT_IN_DATASET" in caplog.text
+
+
 def test_compact_repair_retries_wrong_day_count_and_recovers(repair_setup):
     req, data, original, compact, feedback, ai = repair_setup
     wrong = copy.deepcopy(compact)
