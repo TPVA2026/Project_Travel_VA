@@ -123,7 +123,10 @@ def test_lam_dong_plan_is_feasible_on_dataset_prices():
     result = evaluate_candidate_costs(request, plan, dataset)
     assert result["status"] == "FEASIBLE" and result["estimated"] is False
     assert result["estimatedItems"] == []
-    expected = (249000 * 2 * 2 + hotel["pricePerRoomNightVnd"] * 1
+    # Cheapest bus fare from Ho Chi Minh City in the dataset, both ways for 2 people.
+    bus = min(r["price"] for r in dataset["transport"]
+              if r["fromDestinationId"] == "HCM" and r["kindOfTransport"] == "bus")
+    expected = (bus * 2 * 2 + hotel["pricePerRoomNightVnd"] * 1
                 + sum(p["priceVnd"] * 2 for p in places) + lunch["avgPricePerPersonVnd"] * 2 * 2)
     assert result["total_cost"] == expected
     assert {i["category"] for i in result["pricedItems"]} == {"transport", "accommodation"}
