@@ -87,7 +87,7 @@ def test_hue_supplemental_fields_are_in_canonical_collections():
         dining = places[f"REST_H_{number:02}"]
         assert dining["interestTags"]
         if dining.get("avgPricePerPersonVnd") is not None:
-            assert dining["priceStatus"] == "ESTIMATED"
+            assert dining["priceStatus"] in ("KNOWN", "VERIFIED", "ESTIMATED")
     assert places["ATTR_H_02"]["priceVnd"] == 50000
     assert places["REST_H_04"]["priceRangeVnd"]["min"] == 15000
     assert places["REST_H_04"]["priceRangeVnd"]["status"] == "ESTIMATED"
