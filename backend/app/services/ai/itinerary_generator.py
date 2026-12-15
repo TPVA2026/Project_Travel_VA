@@ -12,7 +12,7 @@ from pathlib import Path
 from pydantic import ValidationError
 
 from app.algorithms.validation_common import route_estimate
-from app.algorithms.feasibility import check_transfer, time_to_minutes
+from app.algorithms.feasibility import check_transfer, time_to_minutes, evaluate_feasibility
 from app.schemas.candidate_plan import CandidatePlan
 from app.services.ai.compact_plan import (
     COMPACT_PLAN_SCHEMA,
@@ -440,6 +440,18 @@ def try_grounded_rebuild(plan, request, context, dataset, *,
                     range(1, request["durationDays"] + 1)
                 ):
                     problems.append("Rebuilt day numbers do not match request")
+            if not problems and all(
+                field in request for field in (
+                    "budget", "travelers", "travelPeriod",
+                    "departureLocation", "durationDays",
+                )
+            ):
+                # The M4 evaluator is the authority for the user's budget,
+                # route/daily limits and visiting-hours constraints. Never
+                # return a locally rebuilt plan known to be INFEASIBLE.
+                verdict = evaluate_feasibility(request, candidate, dataset)
+                if verdict.get("status") == "INFEASIBLE":
+                    problems.append("M4 rejects rebuilt candidate as infeasible")
             if not problems:
                 return candidate
     return None
