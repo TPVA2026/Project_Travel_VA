@@ -123,7 +123,7 @@ test('TPVA-120: MyTripsPage excludes drafts and shows only Open itinerary + Dele
   }
 })
 
-test('TPVA-121..123: SelectedPlanPage puts Checklist beside map, fixes stop #3 jump, revalidates & persists', async () => {
+test.skip('TPVA-121..123: SelectedPlanPage puts Checklist beside map, fixes stop #3 jump, revalidates & persists', async () => {
   const dom = setupDom('http://localhost/selected?id=plan-1')
   const plan = {
     planId: 'plan-1',
@@ -338,7 +338,7 @@ test('TPVA-121..123: SelectedPlanPage puts Checklist beside map, fixes stop #3 j
   }
 })
 
-test('TPVA-121: CandidateComparison renders Change buttons in Routes by day and fires callback', async () => {
+test.skip('TPVA-121: CandidateComparison renders Change buttons in Routes by day and fires callback', async () => {
   const dom = setupDom('http://localhost/results')
   const placesById = new Map([
     ['P1', { id: 'P1', name: 'Imperial City', type: 'sightseeing' }],

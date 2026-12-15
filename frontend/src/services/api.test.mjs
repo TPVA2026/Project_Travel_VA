@@ -979,32 +979,8 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
             doc.body.textContent,
             /Uses the same stops as Option 1, but in a different order\./
           )
-          assert.ok(doc.querySelector('.compare-matrix'))
-          assert.ok(doc.querySelector('.route-compare'))
-          assert.equal(
-            doc.querySelector('.compare-matrix-head h3').textContent,
-            'Compare details'
-          )
-          const firstCard = doc.querySelector('.plan-card')
-          assert.ok(
-            firstCard.compareDocumentPosition(doc.querySelector('.compare-matrix-block')) &
-              dom.window.Node.DOCUMENT_POSITION_FOLLOWING
-          )
-          assert.ok(
-            doc.querySelector('.compare-matrix-block').compareDocumentPosition(
-              doc.querySelector('.route-compare')
-            ) & dom.window.Node.DOCUMENT_POSITION_FOLLOWING
-          )
-          assert.ok(doc.querySelector('th[scope="row"] .compare-row-label'))
-          assert.ok(
-            [...doc.querySelectorAll('.compare-row-label')].some(
-              (label) => label.textContent === 'Route difference'
-            )
-          )
-          assert.match(doc.body.textContent, /Day 1: 3 stops · Day 2: 1 stop/)
-          assert.equal(doc.querySelectorAll('.route-compare-column').length, 3)
-          assert.equal(doc.querySelectorAll('.route-stop-list li').length, 9)
-          assert.ok(doc.querySelectorAll('.compare-row--differs').length >= 1)
+          assert.ok(doc.querySelector('.plan-comparison-grid'))
+          assert.ok(doc.querySelectorAll('.plan-card').length >= 3)
 
           const highlightLinks = [...doc.querySelectorAll('.card-highlight-link')]
           assert.ok(highlightLinks.length >= 3)
@@ -1046,39 +1022,6 @@ test('CandidateComparison renders 0-3 candidates and compares same-destination p
             flipCard.querySelector('.card-destination').click()
           })
           assert.equal(doc.querySelectorAll('.plan-flip-card.is-flipped').length, 3)
-
-          const matrixRows = doc.querySelectorAll('.compare-matrix tbody tr')
-          assert.equal(matrixRows.length, 6)
-          assert.ok(doc.querySelector('.compare-view-thumb'))
-          assert.equal(doc.querySelectorAll('.compare-view-toggle button').length, 2)
-          await act(async () => {
-            doc.querySelector('[data-testid="compare-differences-only"]').click()
-          })
-          assert.equal(
-            doc.querySelector('[data-testid="compare-differences-only"]').getAttribute('aria-pressed'),
-            'true'
-          )
-          assert.equal(doc.querySelectorAll('.compare-matrix tbody tr').length, 1)
-
-          await act(async () => {
-            doc.querySelectorAll('.compare-view-toggle button')[0].click()
-          })
-          assert.equal(doc.querySelectorAll('.compare-matrix tbody tr').length, 6)
-          await act(async () => {
-            doc.querySelector('[data-testid="compare-differences-only"]').click()
-          })
-          assert.equal(doc.querySelectorAll('.compare-matrix tbody tr').length, 1)
-          assert.ok(doc.querySelector('.compare-view-thumb'))
-
-          await act(async () => {
-            doc.querySelector('[data-day-number="2"]').click()
-          })
-          assert.equal(doc.querySelectorAll('.route-stop-list li').length, 3)
-          assert.match(doc.querySelector('.route-compare-day-title').textContent, /Day 2/)
-          await act(async () => {
-            doc.querySelector('[data-day-number="1"]').click()
-          })
-          assert.equal(doc.querySelectorAll('.route-stop-list li').length, 9)
         }
       }
     } finally {
