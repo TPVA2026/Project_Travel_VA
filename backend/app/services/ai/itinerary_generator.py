@@ -384,6 +384,17 @@ def try_grounded_rebuild(plan, request, context, dataset, *,
             problems.extend(check_transfer_gaps(candidate, dataset))
             if theme_hint:
                 problems.extend(check_candidate_metadata(candidate))
+            must_visit = set(repair_context.get("mustVisitPlaceIds") or [])
+            planned_ids = {
+                a["placeId"]
+                for d in candidate["days"]
+                for a in d["activities"]
+            }
+            if not must_visit.issubset(planned_ids):
+                problems.append(
+                    "Rebuilt plan excludes mandatory supported places: "
+                    + ", ".join(sorted(must_visit - planned_ids))
+                )
             if len(candidate["days"]) != request["durationDays"]:
                 problems.append("Rebuilt day count does not match durationDays")
             if start_date:
