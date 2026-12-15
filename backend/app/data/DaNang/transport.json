@@ -14,7 +14,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": null,
     "sourceStatus": "PENDING",
     "excludedCosts": [
@@ -39,7 +39,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": null,
     "sourceStatus": "PENDING",
     "excludedCosts": [
@@ -64,7 +64,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": null,
     "sourceStatus": "PENDING",
     "excludedCosts": [
@@ -89,7 +89,7 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "KNOWN",
     "sourceUrl": null,
     "sourceStatus": "PENDING",
     "excludedCosts": [

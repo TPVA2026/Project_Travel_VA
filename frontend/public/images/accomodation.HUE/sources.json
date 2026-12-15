@@ -840,6 +840,42 @@
           "roomType": null
         }
       ]
+    },
+    {
+      "placeId": "HOTEL_H_EMM_DELUXE",
+      "files": [
+        "HOTEL_H_EMM_DELUXE_01.jpg"
+      ],
+      "placeName": "EMM Hotel Hue",
+      "sourceType": "bing_image_search",
+      "sourceUrl": null,
+      "authorName": null,
+      "license": null,
+      "note": "Downloaded automatically from Bing Image Search. The crawler does not retain the original page URL or reuse license."
+    },
+    {
+      "placeId": "HOTEL_H_EMM_FAMILY",
+      "files": [
+        "HOTEL_H_EMM_FAMILY_01.jpg"
+      ],
+      "placeName": "EMM Hotel Hue",
+      "sourceType": "bing_image_search",
+      "sourceUrl": null,
+      "authorName": null,
+      "license": null,
+      "note": "Downloaded automatically from Bing Image Search. The crawler does not retain the original page URL or reuse license."
+    },
+    {
+      "placeId": "HOTEL_H_ROSALEEN_SUPERIOR",
+      "files": [
+        "HOTEL_H_ROSALEEN_SUPERIOR_01.jpg"
+      ],
+      "placeName": "Rosaleen Boutique Hotel",
+      "sourceType": "bing_image_search",
+      "sourceUrl": null,
+      "authorName": null,
+      "license": null,
+      "note": "Downloaded automatically from Bing Image Search. The crawler does not retain the original page URL or reuse license."
     }
   ]
 }

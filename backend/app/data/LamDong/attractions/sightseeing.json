@@ -1934,11 +1934,18 @@
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.941512107849121,
     "longitude": 108.45445251464844,
-    "priceVnd": 50000,
+    "priceVnd": 0,
     "durationMin": 45,
-    "openingHours": "07:30 - 17:00",
+    "openingHours": "07:00 - 17:30",
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Railway Station",
+    "aliases": [
+      "Ga Đà Lạt",
+      "Ga Da Lat",
+      "Ga xe lửa Đà Lạt",
+      "Ga xe lua Da Lat",
+      "Dalat Railway Station"
+    ],
     "intro": "A 1938 Art Deco station whose three pointed roofs echo the Langbiang peaks. A vintage train runs to Trai Mat.",
     "introEvidence": "team_written_summary",
     "introSources": [
@@ -1958,16 +1965,14 @@
     "curatedOn": "2026-12-05",
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
-    "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
-    "priceNotes": "No station entry price found. The optional Da Lat - Trai Mat train ride is listed at 60,000-148,000 VND per adult one way, depending on seat. Table: 50,000 VND station visit ticket; Trai Mat train ticket 150,000 VND.",
-    "priceCheckedOn": "2026-12-05",
-    "openingHoursSourceUrl": null,
+    "priceSourceUrl": "https://dalat.vn/en/nhagadalat",
+    "priceNotes": "Station visit is free; train tickets and optional services are separate.",
+    "priceCheckedOn": "2026-12-15",
+    "openingHoursSourceUrl": "https://dalat.vn/en/nhagadalat",
     "durationStatus": "ESTIMATED",
     "durationSourceUrl": null,
     "durationEstimateNote": "Station visit allowance; the optional train ride takes about 30 minutes each way.",
-    "unverifiedFields": [
-      "openingHours"
-    ],
+    "unverifiedFields": [],
     "missingFields": [],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -1987,10 +1992,10 @@
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ga+Da+Lat",
     "ticketPricesVnd": {
-      "adult": 50000,
+      "adult": 0,
       "child": null
     },
-    "openingHoursSourceType": "user_provided_table",
+    "openingHoursSourceType": "official_tourism_source",
     "address": "1 Quang Trung, Ward 10, Da Lat",
     "addressEn": "1 Quang Trung, Ward 10, Da Lat",
     "description": "A 1938 Art Deco station whose three pointed roofs echo the Langbiang peaks. A vintage train runs to Trai Mat.",
@@ -2009,7 +2014,7 @@
       "assignedOn": "2026-12-08"
     },
     "priceDisplay": "50,000 VND per person",
-    "openingHoursEn": "07:30 - 17:00",
+    "openingHoursEn": "07:00 - 17:30",
     "images": [
       {
         "url": "/images/attractions.LamDong/OTM_VN_68_W263418651_01.jpg",
@@ -2050,9 +2055,13 @@
       {
         "url": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_02.JPG",
         "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://dalat.vn/en/nhagadalat",
+        "publisher": "Da Lat Tourism Portal"
       }
     ],
-    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+    "preferredSourceUrl": "https://dalat.vn/en/nhagadalat"
   },
   {
     "id": "OTM_VN_68_Q74903337",
@@ -2064,7 +2073,7 @@
     "sourceUrl": "https://opentripmap.com/en/card/Q74903337",
     "kinds": "other,unclassified_objects,tourist_object,interesting_places",
     "rate": 3,
-    "latitude": 12.0,
+    "latitude": 12,
     "longitude": 108.5,
     "priceVnd": 0,
     "durationMin": 45,
@@ -2089,7 +2098,7 @@
     "sourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
     "latitude": 11.930047035217285,
     "longitude": 108.42967224121094,
-    "priceVnd": 45000.0,
+    "priceVnd": 45000,
     "durationMin": 60,
     "openingHours": "07:00 - 17:30",
     "cityEn": "Da Lat",
@@ -2640,31 +2649,6 @@
     "priceStatus": "KNOWN"
   },
   {
-    "id": "OTM_VN_68_N1164597191",
-    "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Datanla Fall",
-    "source": "OpenTripMap",
-    "sourceId": "N1164597191",
-    "sourceUrl": "https://opentripmap.com/en/card/N1164597191",
-    "kinds": "view_points,other,interesting_places",
-    "rate": 1,
-    "latitude": 11.901334762573242,
-    "longitude": 108.44873809814453,
-    "priceVnd": 0,
-    "durationMin": 60,
-    "openingHours": "06:00 - 18:00",
-    "cityEn": "Lam Dong",
-    "nameEn": "Datanla Fall",
-    "intro": "Datanla Fall is mapped as a viewpoint.",
-    "introEvidence": "place_metadata",
-    "introSources": [
-      "https://opentripmap.com/en/card/N1164597191"
-    ],
-    "priceScope": "perPerson",
-    "priceStatus": "KNOWN"
-  },
-  {
     "id": "OTM_VN_68_N4144220200",
     "destinationId": "VN_68",
     "city": "Lam Dong",
@@ -2815,31 +2799,6 @@
     "priceStatus": "KNOWN"
   },
   {
-    "id": "OTM_VN_68_N1152350177",
-    "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Cam Ly Fall",
-    "source": "OpenTripMap",
-    "sourceId": "N1152350177",
-    "sourceUrl": "https://opentripmap.com/en/card/N1152350177",
-    "kinds": "view_points,other,interesting_places",
-    "rate": 1,
-    "latitude": 11.942044258117676,
-    "longitude": 108.42109680175781,
-    "priceVnd": 0,
-    "durationMin": 60,
-    "openingHours": "06:00 - 18:00",
-    "cityEn": "Lam Dong",
-    "nameEn": "Cam Ly Fall",
-    "intro": "Cam Ly Fall is mapped as a viewpoint.",
-    "introEvidence": "place_metadata",
-    "introSources": [
-      "https://opentripmap.com/en/card/N1152350177"
-    ],
-    "priceScope": "perPerson",
-    "priceStatus": "KNOWN"
-  },
-  {
     "id": "OTM_VN_68_N7081709185",
     "destinationId": "VN_68",
     "city": "Lam Dong",
@@ -2910,31 +2869,6 @@
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7004004494"
-    ],
-    "priceScope": "perPerson",
-    "priceStatus": "KNOWN"
-  },
-  {
-    "id": "OTM_VN_68_N5532420621",
-    "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Crazy House (work in progress) 60 000 VND entrance fee",
-    "source": "OpenTripMap",
-    "sourceId": "N5532420621",
-    "sourceUrl": "https://opentripmap.com/en/card/N5532420621",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
-    "latitude": 11.934418678283691,
-    "longitude": 108.4305191040039,
-    "priceVnd": 0,
-    "durationMin": 45,
-    "openingHours": "07:00 - 18:00",
-    "cityEn": "Lam Dong",
-    "nameEn": "Crazy House (work in progress) 60 000 VND entrance fee",
-    "intro": "Crazy House (work in progress) 60 000 VND entrance fee is a mapped unclassified object in Lam Dong (typical visit ~45 min; hours 07:00 - 18:00).",
-    "introEvidence": "limited_metadata",
-    "introSources": [
-      "https://opentripmap.com/en/card/N5532420621"
     ],
     "priceScope": "perPerson",
     "priceStatus": "KNOWN"
@@ -3490,31 +3424,6 @@
     "priceStatus": "KNOWN"
   },
   {
-    "id": "OTM_VN_68_N1160978742",
-    "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Valley of Love",
-    "source": "OpenTripMap",
-    "sourceId": "N1160978742",
-    "sourceUrl": "https://opentripmap.com/en/card/N1160978742",
-    "kinds": "view_points,other,interesting_places",
-    "rate": 1,
-    "latitude": 11.97813606262207,
-    "longitude": 108.4497299194336,
-    "priceVnd": 0,
-    "durationMin": 60,
-    "openingHours": "06:00 - 18:00",
-    "cityEn": "Lam Dong",
-    "nameEn": "Valley of Love",
-    "intro": "Valley of Love is mapped as a viewpoint.",
-    "introEvidence": "place_metadata",
-    "introSources": [
-      "https://www.openstreetmap.org/node/1160978742"
-    ],
-    "priceScope": "perPerson",
-    "priceStatus": "KNOWN"
-  },
-  {
     "id": "OTM_VN_68_N4699135201",
     "destinationId": "VN_68",
     "city": "Lam Dong",
@@ -3800,9 +3709,15 @@
     "longitude": 108.44429779052734,
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": "07:00 - 18:00",
+    "openingHours": "00:00 - 23:59",
     "cityEn": "Da Lat",
     "nameEn": "Xuan Huong Lake",
+    "aliases": [
+      "Hồ Xuân Hương",
+      "Ho Xuan Huong",
+      "Hồ Xuân Hương Đà Lạt",
+      "Ho Xuan Huong Da Lat"
+    ],
     "intro": "A crescent-shaped lake in central Da Lat with a walking loop, tandem bikes and swan boats.",
     "introEvidence": "team_written_summary",
     "introSources": [
@@ -3823,19 +3738,17 @@
     "priceScope": "perPerson",
     "ticketPricesVnd": {
       "adult": 0,
-      "child": 0
+      "child": null
     },
     "priceStatus": "KNOWN",
-    "priceSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat",
-    "priceNotes": "Source lists the lake as free (\"free\"). Table: free, open 24/24.",
-    "priceCheckedOn": "2026-12-05",
-    "openingHoursSourceUrl": null,
+    "priceSourceUrl": "https://dalat.vn/en/hoxuanhuong",
+    "priceNotes": "Free public access; paid services such as boats and bicycles are separate.",
+    "priceCheckedOn": "2026-12-15",
+    "openingHoursSourceUrl": "https://dalat.vn/en/hoxuanhuong",
     "durationStatus": "ESTIMATED",
     "durationSourceUrl": null,
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
-    "unverifiedFields": [
-      "openingHours"
-    ],
+    "unverifiedFields": [],
     "missingFields": [],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -3854,7 +3767,7 @@
       "longitude": 108.4445
     },
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Ho+Xuan+Huong+Da+Lat",
-    "openingHoursSourceType": "user_provided_table",
+    "openingHoursSourceType": "official_tourism_source",
     "address": "Da Lat city centre",
     "addressEn": "Da Lat city centre",
     "description": "A crescent-shaped lake in central Da Lat with a walking loop, tandem bikes and swan boats.",
@@ -3873,7 +3786,7 @@
       "assignedOn": "2026-12-08"
     },
     "priceDisplay": "Free",
-    "openingHoursEn": "07:00 - 18:00",
+    "openingHoursEn": "00:00 - 23:59",
     "images": [
       {
         "url": "/images/attractions.LamDong/OTM_VN_68_N6861462190_01.jpg",
@@ -3914,34 +3827,13 @@
       {
         "url": "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_in_Da_Lat_(28219543381).jpg",
         "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://dalat.vn/en/hoxuanhuong",
+        "publisher": "Da Lat Tourism Portal"
       }
     ],
-    "preferredSourceUrl": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
-  },
-  {
-    "id": "OTM_VN_68_N5872808085",
-    "destinationId": "VN_68",
-    "city": "Lam Dong",
-    "name": "Xuan Huong Lake",
-    "source": "OpenTripMap",
-    "sourceId": "N5872808085",
-    "sourceUrl": "https://opentripmap.com/en/card/N5872808085",
-    "kinds": "other,unclassified_objects,interesting_places,tourist_object",
-    "rate": 1,
-    "latitude": 11.941429138183594,
-    "longitude": 108.44517517089844,
-    "priceVnd": 0,
-    "durationMin": 45,
-    "openingHours": "07:00 - 18:00",
-    "cityEn": "Lam Dong",
-    "nameEn": "Xuan Huong Lake",
-    "intro": "Xuan Huong Lake is a mapped unclassified object in Lam Dong (typical visit ~45 min; hours 07:00 - 18:00).",
-    "introEvidence": "limited_metadata",
-    "introSources": [
-      "https://opentripmap.com/en/card/N5872808085"
-    ],
-    "priceScope": "perPerson",
-    "priceStatus": "KNOWN"
+    "preferredSourceUrl": "https://dalat.vn/en/hoxuanhuong"
   },
   {
     "id": "OTM_VN_68_N5462633521",
@@ -5291,6 +5183,12 @@
     "destinationId": "VN_68",
     "name": "Lam Vien Square",
     "nameEn": "Lam Vien Square",
+    "aliases": [
+      "Quảng trường Lâm Viên",
+      "Quang truong Lam Vien",
+      "Quảng trường Đà Lạt",
+      "Quang truong Da Lat"
+    ],
     "city": "Da Lat",
     "cityEn": "Da Lat",
     "category": "sightseeing",
@@ -5300,16 +5198,14 @@
     "priceVnd": 0,
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
-    "priceCheckedOn": "2026-12-05",
-    "priceNotes": "Table: free; 24/24.",
-    "openingHours": "07:00 - 18:00",
-    "openingHoursSourceType": "user_provided_table",
+    "priceCheckedOn": "2026-12-15",
+    "priceNotes": "Public square access is free.",
+    "openingHours": "07:00 - 22:00",
+    "openingHoursSourceType": "official_tourism_source",
     "durationMin": 45,
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Planning allowance for this site type; no source states a visit length.",
-    "unverifiedFields": [
-      "openingHours"
-    ],
+    "unverifiedFields": [],
     "userProvidedTable": {
       "type": "user_provided_table",
       "providedOn": "2026-12-05",
@@ -5355,7 +5251,7 @@
       "assignedOn": "2026-12-08"
     },
     "priceDisplay": "Free",
-    "openingHoursEn": "07:00 - 18:00",
+    "openingHoursEn": "07:00 - 22:00",
     "images": [
       {
         "url": "/images/attractions.LamDong/ATTR_VN_68_LAM_VIEN_SQUARE_01.jpg",
@@ -5377,8 +5273,74 @@
       {
         "url": "https://mia.vn/cam-nang-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-1340",
         "publisher": "mia.vn"
+      },
+      {
+        "url": "https://dalat.vn/en/quangtruonglamvien",
+        "publisher": "Da Lat Tourism Portal"
       }
     ],
-    "preferredSourceUrl": "https://www.google.com/maps/search/?api=1&query=Quang+Truong+Lam+Vien+Da+Lat"
+    "preferredSourceUrl": "https://dalat.vn/en/quangtruonglamvien",
+    "priceSourceUrl": "https://dalat.vn/en/quangtruonglamvien",
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": null
+    },
+    "openingHoursSourceUrl": "https://dalat.vn/en/quangtruonglamvien"
+  },
+  {
+    "id": "ATTR_VN_68_DA_LAT_MARKET",
+    "destinationId": "VN_68",
+    "city": "Da Lat",
+    "cityEn": "Da Lat",
+    "name": "Da Lat Market",
+    "nameEn": "Da Lat Market",
+    "nameVi": "Chợ Đà Lạt",
+    "aliases": [
+      "Chợ Đà Lạt",
+      "Cho Da Lat",
+      "Dalat Market"
+    ],
+    "source": "TPVA-116 curated",
+    "sourceUrl": "https://csdl.vietnamtourism.gov.vn/shop/?item=424",
+    "category": "sightseeing",
+    "latitude": 11.943,
+    "longitude": 108.4368,
+    "coordinateSourceUrl": "https://dt.gov.vn/data/cho-da-lat",
+    "priceVnd": 0,
+    "ticketPricesVnd": {
+      "adult": 0,
+      "child": 0
+    },
+    "priceScope": "perPerson",
+    "priceStatus": "KNOWN",
+    "priceSourceUrl": "https://csdl.vietnamtourism.gov.vn/shop/?item=424",
+    "priceNotes": "No separate visitor admission fee; purchases at the market are separate.",
+    "priceCheckedOn": "2026-12-15",
+    "durationMin": 60,
+    "openingHours": "07:00 - 19:00",
+    "openingHoursEn": "07:00 - 19:00",
+    "openingHoursSourceUrl": "https://csdl.vietnamtourism.gov.vn/shop/?item=424",
+    "openingHoursSourceType": "official_tourism_source",
+    "address": "4 Nguyen Thi Minh Khai, Da Lat",
+    "addressEn": "4 Nguyen Thi Minh Khai, Da Lat",
+    "description": "Da Lat's central market sells local produce, flowers, food, clothing and regional specialties.",
+    "descriptionEn": "Da Lat's central market sells local produce, flowers, food, clothing and regional specialties.",
+    "descriptionProvenance": {
+      "method": "source_summary",
+      "writtenOn": "2026-12-15"
+    },
+    "descriptionReviewStatus": "source_checked",
+    "sources": [
+      {
+        "url": "https://csdl.vietnamtourism.gov.vn/shop/?item=424",
+        "publisher": "Vietnam National Tourism Database"
+      },
+      {
+        "url": "https://dt.gov.vn/data/cho-da-lat",
+        "publisher": "National Digital Culture Data Repository"
+      }
+    ],
+    "preferredSourceUrl": "https://csdl.vietnamtourism.gov.vn/shop/?item=424",
+    "coordinateSourceType": "national_culture_database"
   }
 ]

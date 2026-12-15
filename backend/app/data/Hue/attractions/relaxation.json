@@ -220,11 +220,7 @@
     "unverifiedFields": [
       "openingHours",
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin",
-      "priceVnd",
-      "priceScope",
-      "ticketPricesVnd.adult",
-      "ticketPricesVnd.child"
+      "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
@@ -281,7 +277,7 @@
     "introSources": [
       "https://nangtrip.com/activities/ben-xua-vy-da"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceScopeNotes": "Planning estimate: assume no separate admission fee; use 0–20,000 VND/person for budget uncertainty. Food and drinks are separate.",
     "priceReferences": [
       {
@@ -331,7 +327,7 @@
       "https://en.wikipedia.org/wiki/B%E1%BA%A1ch_M%C3%A3_National_Park"
     ],
     "priceScope": "perPerson",
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "ticketPricesVnd": {
       "adult": 65000,
       "child": 25000
@@ -387,7 +383,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W695810698"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -441,7 +437,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/531031518"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",

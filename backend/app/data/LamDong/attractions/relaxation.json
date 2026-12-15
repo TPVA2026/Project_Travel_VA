@@ -60,9 +60,14 @@
     "longitude": 108.44893646240234,
     "priceVnd": 250000,
     "durationMin": 180,
-    "openingHours": "07:30 - 17:00",
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Da Lat",
     "nameEn": "Valley of Love",
+    "aliases": [
+      "Thung lũng Tình Yêu",
+      "Thung lung Tinh Yeu",
+      "Love Valley"
+    ],
     "intro": "A park around Da Thien Lake with flower gardens, photo spots and pedal boats.",
     "introEvidence": "team_written_summary",
     "introSources": [
@@ -83,19 +88,17 @@
     "priceScope": "perPerson",
     "ticketPricesVnd": {
       "adult": 250000,
-      "child": 125000
+      "child": null
     },
     "priceStatus": "KNOWN",
-    "priceSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
-    "priceNotes": "Child price for 1-1.39 m; under 1 m free. Source table is headed 2024 (article dated 19/07/2025) and says prices may change. Horse carts and vintage cars are extra. Table: 250,000 VND, 07:30 - 17:00. VinWonders gives 07:00 - 17:00; the overlap is used.",
-    "priceCheckedOn": "2026-12-05",
-    "openingHoursSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
+    "priceSourceUrl": "https://dalat.vn/en/thunglungtinhyeu",
+    "priceNotes": "City tourism portal lists a 250,000 VND entry price.",
+    "priceCheckedOn": "2026-12-15",
+    "openingHoursSourceUrl": "https://dalat.vn/en/thunglungtinhyeu",
     "durationStatus": "SOURCED",
     "durationSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/",
     "durationEstimateNote": "Source suggests a half-day session; 180 minutes is the planning allowance.",
-    "unverifiedFields": [
-      "openingHours"
-    ],
+    "unverifiedFields": [],
     "missingFields": [],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -132,7 +135,7 @@
       "assignedOn": "2026-12-08"
     },
     "priceDisplay": "250,000 VND per person",
-    "openingHoursEn": "07:30 - 17:00",
+    "openingHoursEn": "07:00 - 17:00",
     "images": [
       {
         "url": "/images/attractions.LamDong/OTM_VN_68_W473771564_01.jpg",
@@ -158,9 +161,14 @@
       {
         "url": "https://commons.wikimedia.org/wiki/File:Thung_L%C5%A9ng_T%C3%ACnh_Y%C3%AAu.JPG",
         "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://dalat.vn/en/thunglungtinhyeu",
+        "publisher": "Da Lat Tourism Portal"
       }
     ],
-    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/thung-lung-tinh-yeu-da-lat/"
+    "preferredSourceUrl": "https://dalat.vn/en/thunglungtinhyeu",
+    "openingHoursSourceType": "official_tourism_source"
   },
   {
     "id": "OTM_VN_68_Q10752061",
@@ -171,11 +179,18 @@
     "sourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
     "latitude": 11.9502,
     "longitude": 108.4485,
-    "priceVnd": 40000,
+    "priceVnd": 30000,
     "durationMin": 120,
     "openingHours": "07:00 - 18:00",
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Flower Park",
+    "aliases": [
+      "Vườn hoa thành phố Đà Lạt",
+      "Vuon hoa thanh pho Da Lat",
+      "Vườn hoa Đà Lạt",
+      "Vuon hoa Da Lat",
+      "Dalat Flower Garden"
+    ],
     "intro": "A flower park by Xuan Huong Lake with hundreds of species, an orchid house and garden displays.",
     "introEvidence": "team_written_summary",
     "introSources": [
@@ -200,20 +215,18 @@
     "curatedOn": "2026-12-05",
     "priceScope": "perPerson",
     "ticketPricesVnd": {
-      "adult": 40000,
-      "child": 20000
+      "adult": 30000,
+      "child": null
     },
     "priceStatus": "KNOWN",
-    "priceSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
-    "priceNotes": "Children under 5 free. Single-entry ticket; source says prices may change yearly. Table: 100,000 VND, 07:00 - 18:00. VinWonders (Dec 2025): 40,000 VND. Range spans both.",
-    "priceCheckedOn": "2026-12-05",
-    "openingHoursSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
+    "priceSourceUrl": "https://dalat.vn/en/vuonhoathanhpho",
+    "priceNotes": "City tourism portal lists 30,000 VND per visitor.",
+    "priceCheckedOn": "2026-12-15",
+    "openingHoursSourceUrl": "https://dalat.vn/en/vuonhoathanhpho",
     "durationStatus": "SOURCED",
     "durationSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
     "durationEstimateNote": "Source suggests a morning; 120 minutes is the planning allowance.",
-    "unverifiedFields": [
-      "openingHours"
-    ],
+    "unverifiedFields": [],
     "missingFields": [],
     "userProvidedTable": {
       "type": "user_provided_table",
@@ -297,9 +310,14 @@
       {
         "url": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_V%C6%B0%E1%BB%9Dn_Hoa_-_panoramio.jpg",
         "publisher": "Wikimedia Commons"
+      },
+      {
+        "url": "https://dalat.vn/en/vuonhoathanhpho",
+        "publisher": "Da Lat Tourism Portal"
       }
     ],
-    "preferredSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/"
+    "preferredSourceUrl": "https://dalat.vn/en/vuonhoathanhpho",
+    "openingHoursSourceType": "official_tourism_source"
   },
   {
     "id": "OTM_VN_68_N4293297115",
@@ -575,7 +593,7 @@
     "source": "TPVA-83 curated",
     "sourceUrl": null,
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Mongo+Land+Da+Lat",
-    "priceVnd": 110000.0,
+    "priceVnd": 110000,
     "priceScope": "perPerson",
     "priceStatus": "KNOWN",
     "priceCheckedOn": "2026-12-05",

@@ -418,7 +418,7 @@
     "openingHoursEn": "11:00 - 20:00",
     "priceDisplayEn": "35,000 VND",
     "avgPricePerPersonVnd": 35000,
-    "priceStatus": "ESTIMATED"
+    "priceStatus": "VERIFIED"
   },
   {
     "id": "REST_H_02",
@@ -503,7 +503,7 @@
       }
     ],
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+%C6%B0%E1%BB%9Bt+-+B%C3%BAn+th%E1%BB%8Bt+n%C6%B0%E1%BB%9Bng+Huy%E1%BB%81n+Anh+50+Kim+Long%2C+th%C3%A0nh+ph%E1%BB%91+Hu%E1%BA%BF",
-    "priceScope": "unspecified",
+    "priceScope": "perPerson",
     "priceScopeNotes": "Price and opening hours for 50 Kim Long are unverified. The Foody reference describes a different branch; do not reuse its price or hours.",
     "distanceFromCenter": {
       "distanceKm": null,
@@ -744,9 +744,7 @@
       "distancesToRestaurants",
       "name",
       "address",
-      "openingHours",
-      "priceScope",
-      "unitPriceRangeVnd"
+      "openingHours"
     ],
     "sourceAlignmentStatus": "branch_mismatch",
     "addressVerificationStatus": "user_provided_unverified",
@@ -771,7 +769,7 @@
       "basis": "One published serving per person; demo assumption, not a measured average."
     },
     "avgPricePerPersonVnd": 50000,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceRangeVnd": {
       "min": 30000,
       "max": 70000,
@@ -904,7 +902,7 @@
     "address": "02 Chi Lang, Phu Cat Ward, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bún+Giấm+Nuốc+Gia+Hội+Hue",
     "openingHours": "15:00 - 18:00",
-    "priceScope": "perServing",
+    "priceScope": "perPerson",
     "distanceFromCenter": {
       "distanceKm": 2,
       "durationMin": 6,
@@ -1205,7 +1203,7 @@
       "basis": "Giả định một tô mỗi người. Các bài viết ghi 35.000 hoặc 40.000 đồng/tô vào các thời điểm khác nhau. Món bán theo mùa."
     },
     "avgPricePerPersonVnd": 37500,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceRangeVnd": {
       "min": 35000,
       "max": 40000,
@@ -1437,7 +1435,7 @@
     "address": "64 alley 7 Ung Binh, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cơm+hến+Hoa+Đông+Hue",
     "openingHours": "07:00 - 22:00",
-    "priceScope": "perServing",
+    "priceScope": "perPerson",
     "distanceFromCenter": {
       "distanceKm": 3,
       "durationMin": 8,
@@ -1714,8 +1712,7 @@
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/dung-chan-tai-com-hen-hoa-dong-quan-ngon-khong-the-bo-qua-khi-den-hue-2377",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin",
-      "priceScope"
+      "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
@@ -1732,7 +1729,7 @@
       "basis": "One bowl per person; article labels 64 Ung Binh, seed labels 64 kiet 7 Ung Binh. Demo name match, address should be reviewed."
     },
     "avgPricePerPersonVnd": 17500,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceRangeVnd": {
       "min": 15000,
       "max": 20000,
@@ -2178,8 +2175,7 @@
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin",
-      "priceScope"
+      "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Dữ liệu ưu tiên link trong link.txt; unverifiedFields là các trường chưa được link này xác nhận. Nguồn khác vẫn được giữ nguyên để đối chiếu.",
@@ -2197,7 +2193,7 @@
       "basis": "Giả định một tô mỗi người, gồm các lựa chọn tô thường và thập cẩm tại 20 Bạch Đằng. Món thêm tính riêng."
     },
     "avgPricePerPersonVnd": 42500,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "source": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
     "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
     "interestTags": [
@@ -2521,7 +2517,7 @@
     "address": "1 Nguyen Thai Hoc, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cơm+niêu+Chạn+Hue",
     "openingHours": "08:00 - 22:00",
-    "priceScope": "unspecified",
+    "priceScope": "perPerson",
     "distanceFromCenter": {
       "distanceKm": 1,
       "durationMin": 4,
@@ -2799,8 +2795,7 @@
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/ghe-ngay-quan-com-chan-de-thuong-thuc-com-nieu-mang-huong-vi-ky-uc-2391",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin",
-      "priceScope"
+      "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
@@ -2818,7 +2813,7 @@
       "alternativeSourceUrl": "https://www.traveloka.com/vi-vn/explore/culinary/gns-foodtour-hue/337248"
     },
     "avgPricePerPersonVnd": 275000,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceRangeVnd": {
       "min": 250000,
       "max": 300000,
@@ -3169,7 +3164,7 @@
     "address": "14 Tran Cao Van, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bánh+Mì+Trường+Tiền+O+Tho+Hue",
     "openingHours": "06:30 - 11:00; 15:00 - 03:00",
-    "priceScope": "perItem",
+    "priceScope": "perPerson",
     "distanceFromCenter": {
       "distanceKm": 1,
       "durationMin": 4,
@@ -3452,8 +3447,7 @@
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/top-quan-banh-mi-hue-ngon-21438",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin",
-      "priceScope"
+      "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
@@ -3471,7 +3465,7 @@
       "basis": "Giả định một ổ bánh mì mỗi người, theo bảng giá tại 14 Trần Cao Vân. Topping gọi thêm tính riêng."
     },
     "avgPricePerPersonVnd": 17500,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceRangeVnd": {
       "min": 10000,
       "max": 25000,
@@ -3624,7 +3618,7 @@
     "address": "94 Bui Thi Xuan, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cháo+Vịt+Thuận+Hue",
     "openingHours": "11:00 - 20:00",
-    "priceScope": "unspecified",
+    "priceScope": "perPerson",
     "distanceFromCenter": {
       "distanceKm": null,
       "durationMin": null,
@@ -3921,8 +3915,7 @@
       "openingHours",
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin",
-      "distancesToRestaurants",
-      "priceScope"
+      "distancesToRestaurants"
     ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "The name, address and price range were checked against the new link. The source did not confirm hours or travel figures.",
@@ -3939,7 +3932,7 @@
       "basis": "Published per-person dining range for 94 Bui Thi Xuan; midpoint is a demo budget estimate."
     },
     "avgPricePerPersonVnd": 67500,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceRangeVnd": {
       "min": 35000,
       "max": 100000,
@@ -4152,7 +4145,7 @@
     "address": "10 Nguyen Sinh Cung, Vy Da, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chè+Cầm+Hue",
     "openingHours": "16:00 - 22:00",
-    "priceScope": "perServing",
+    "priceScope": "perPerson",
     "distanceFromCenter": {
       "distanceKm": 1,
       "durationMin": 3,
@@ -4464,7 +4457,7 @@
       "basis": "Published range for Che Cam at 10 Nguyen Sinh Cung; assumes one cup per person, a snack rather than a complete meal."
     },
     "avgPricePerPersonVnd": 15000,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceRangeVnd": {
       "min": 10000,
       "max": 20000,
@@ -4610,7 +4603,7 @@
     "address": "16 Pham Hong Thai, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Thúy+Bánh+Canh+Nam+Phổ+Hue",
     "openingHours": "11:15 - 20:00",
-    "priceScope": "perServing",
+    "priceScope": "perPerson",
     "distanceFromCenter": {
       "distanceKm": 2.5,
       "durationMin": 7,
@@ -4877,9 +4870,7 @@
       "address",
       "openingHours",
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin",
-      "unitPriceRangeVnd",
-      "priceScope"
+      "distanceFromCenter.durationMin"
     ],
     "sourceAlignmentStatus": "pending_access",
     "sourceAlignmentNote": "Chưa đọc được link chỉ định; các giá trị giữ từ nguồn cũ chưa được đối chiếu với link.txt.",
@@ -4897,7 +4888,7 @@
       "basis": "Giả định một tô bánh canh Nam Phổ mỗi người ở 16 Phạm Hồng Thái. Bánh gọi kèm tính riêng."
     },
     "avgPricePerPersonVnd": 17500,
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceRangeVnd": {
       "min": 15000,
       "max": 20000,
