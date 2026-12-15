@@ -26,6 +26,7 @@ from app.services.ai.freemodel_client import AIError, request_text
 from app.services.ai.indexed_routes import IndexedRoutes
 from app.services.ai.opening_hours import check_activity_hours
 from app.services.ai.local_repair import repair_schedule
+from app.services.ai.schedule_rebuilder import rebuild_candidate
 from app.services.ai.prompt_templates import build_prompt
 from app.services.ai.context_builder import planning_travel_times
 from app.services.data_service import load_dataset
@@ -341,6 +342,49 @@ def prepare_generation_context(
     return context
 
 
+def try_grounded_rebuild(plan, request, context, dataset, *,
+                         previous_plans=None, check_hours=True,
+                         theme_hint=None):
+    """Fast, bounded deterministic recovery. Never bypass validation gates."""
+    from datetime import date, timedelta
+    for variant in range(3):
+        candidate = rebuild_candidate(
+            plan, request, context, dataset,
+            previous_plans=previous_plans, variant=variant,
+        )
+        if candidate is None:
+            return None
+        problems = validate_schema(candidate)
+        if problems:
+            continue
+        problems.extend(check_grounding(
+            candidate, context, check_hours=check_hours
+        ))
+        problems.extend(check_daily_places(candidate))
+        problems.extend(check_daily_dining(candidate))
+        problems.extend(check_accommodation(candidate, request, context))
+        problems.extend(check_transfer_gaps(candidate, dataset))
+        if theme_hint:
+            problems.extend(check_candidate_metadata(candidate))
+        start_date = (request.get("travelPeriod") or {}).get("startDate")
+        if len(candidate["days"]) != request["durationDays"]:
+            problems.append("Rebuilt day count does not match durationDays")
+        if start_date:
+            expected = [
+                (date.fromisoformat(start_date) + timedelta(days=i)).isoformat()
+                for i in range(request["durationDays"])
+            ]
+            if [d["date"] for d in candidate["days"]] != expected:
+                problems.append("Rebuilt dates do not match request")
+            if [d["dayNumber"] for d in candidate["days"]] != list(
+                range(1, request["durationDays"] + 1)
+            ):
+                problems.append("Rebuilt day numbers do not match request")
+        if not problems:
+            return candidate
+    return None
+
+
 def generate_candidate(
         request: dict,
         dataset: dict | None = None,
@@ -588,6 +632,18 @@ def generate_candidate(
 
         logger.info("[AI] LOCAL_REPAIR_FALLBACK")
 
+        # A local beam search can replace out-of-hours venues and fill
+        # underfull days without paying for another model repair. Only
+        # supported places and available travel evidence are considered.
+        rebuilt = try_grounded_rebuild(
+            plan, request, context, dataset,
+            previous_plans=previous_plans, check_hours=check_hours,
+            theme_hint=theme_hint,
+        )
+        if rebuilt is not None:
+            logger.info("[AI] GROUNDED_DAY_REBUILD_SUCCESS")
+            return rebuilt
+
     if errors:
         if repair_invalid and isinstance(raw, dict):
             logging.getLogger("uvicorn.error").info(
@@ -662,6 +718,14 @@ def generate_candidate(
                 fixed = attempt_local_schedule(repaired)
                 if fixed is not None:
                     return fixed
+
+                rebuilt = try_grounded_rebuild(
+                    repaired, request, context, dataset,
+                    previous_plans=previous_plans,
+                    check_hours=check_hours, theme_hint=theme_hint,
+                )
+                if rebuilt is not None:
+                    return rebuilt
 
                 # One targeted retry is reserved for schedule repairs the
                 # local timing algorithm cannot solve by shifting activities,
