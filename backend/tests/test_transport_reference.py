@@ -22,7 +22,7 @@ def test_fixed_adult_one_way_fare_is_projected_once_for_group(modes, unit):
     assert item["amountVnd"] == unit * 2
     assert item["tripType"] == "oneWay"
     assert item["sourceUrl"] is None
-    assert item["status"] == "ESTIMATED"
+    assert item["status"] == "KNOWN"
     assert item["excludedCosts"] == ["terminalTransfers"]
     assert projection["totalVnd"] == 100 + unit * 2
     assert (request, plan, dataset, cost) == before
