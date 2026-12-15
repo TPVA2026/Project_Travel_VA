@@ -595,6 +595,7 @@ class ReplacePlaceBody(BaseModel):
     dayNumber: int = Field(ge=1, strict=True)
     activityId: str = Field(min_length=1)
     newPlaceId: str = Field(min_length=1)
+    candidatePlans: list[dict] | None = Field(default=None, min_length=1, max_length=3)
 
 
 @router.post("/replace-place")
@@ -611,6 +612,7 @@ def replace_place_endpoint(body: ReplacePlaceBody):
             body.dayNumber,
             body.activityId,
             body.newPlaceId,
+            candidate_plans=body.candidatePlans,
         )
 
     except ReplacementError as exc:
