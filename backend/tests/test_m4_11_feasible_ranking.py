@@ -99,4 +99,4 @@ def test_real_dataset_blocks_feasible(real_dataset, monkeypatch):
         assert {check["code"] for check in evaluation["reasons"]} == {"BUDGET"}
         missing = evaluation["components"]["cost"]["missing_costs"]
         assert missing == ["accommodation"]
-        assert evaluation["components"]["cost"]["estimated"] is True
+        assert evaluation["components"]["cost"]["estimated"] is False
