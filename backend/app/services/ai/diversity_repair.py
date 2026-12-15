@@ -19,7 +19,7 @@ from app.services.planning_service import PlanningError, evaluate_plan
 logger = logging.getLogger("uvicorn.error")
 
 
-def diversify_candidate(request, plan, earlier, dataset, *, limit=90):
+def diversify_candidate(request, plan, earlier, dataset, *, limit=360):
     """Return a verified distinct candidate, or None when none can be proven.
 
     Only replace sightseeing activities; preserve meal and must-visit IDs,
@@ -34,7 +34,6 @@ def diversify_candidate(request, plan, earlier, dataset, *, limit=90):
     attractions = context.get("attractions") or []
     if not attractions:
         return None
-    attraction_ids = {p["id"] for p in attractions}
     previous_union = set().union(*(set(plan_place_ids(p)) for p in earlier))
     must_visits = set(context.get("mustVisitPlaceIds") or [])
     original = deepcopy(plan)
@@ -67,6 +66,7 @@ def diversify_candidate(request, plan, earlier, dataset, *, limit=90):
 
         best = None
         best_score = baseline
+        round_checked = 0
         already = set(plan_place_ids(current))
         available = [
             p for p in attractions
@@ -82,9 +82,10 @@ def diversify_candidate(request, plan, earlier, dataset, *, limit=90):
                 if activity["placeId"] not in previous_union:
                     continue
                 for place in available:
-                    if checked >= limit:
+                    if checked >= limit or round_checked >= 100:
                         break
                     checked += 1
+                    round_checked += 1
                     try:
                         raw = compact_repair_input(current)
                         target = raw["days"][day_index]["activities"][activity_index]
@@ -97,9 +98,9 @@ def diversify_candidate(request, plan, earlier, dataset, *, limit=90):
                     if score >= best_score or not admissible(trial):
                         continue
                     best, best_score = trial, score
-                if checked >= limit:
+                if checked >= limit or round_checked >= 100:
                     break
-            if checked >= limit:
+            if checked >= limit or round_checked >= 100:
                 break
 
         if best is None:
