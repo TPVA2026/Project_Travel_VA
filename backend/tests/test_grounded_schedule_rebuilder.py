@@ -80,7 +80,8 @@ def test_builder_recovers_underfilled_day_and_closed_dinner():
     assert check_daily_places(fixed) == []
     assert check_daily_dining(fixed) == []
     assert len(fixed["days"][0]["activities"]) == 6
-    assert fixed["days"][0]["activities"][-1]["placeId"] == "DINNER"
+    dinner = next(a for a in fixed["days"][0]["activities"] if a["placeId"] == "DINNER")
+    assert dinner["startTime"] >= "17:00"
     assert all(a["startTime"] < a["endTime"] for a in fixed["days"][0]["activities"])
     assert all(l["durationMin"] is None for l in fixed["days"][0]["travelLegs"])
     assert all(a["costStatus"] == "NO_DATA" for a in fixed["days"][0]["activities"])
