@@ -442,11 +442,24 @@ def run_itinerary_pipeline(
             "message": f"Only {len(plans)} distinct candidate(s) generated; requested {count}.",
         })
 
+    # Imported here: repair_service itself imports evaluate_plan from this module.
+    from app.services.ai.repair_service import repair_candidate
+
     candidates = []
     rankable_plans = []
-    for plan in plans:
+    for index, plan in enumerate(plans):
+        repair_info = None
         try:
             evaluation = evaluate_plan(normalized_request, plan)
+            if evaluation.get("status") == "INFEASIBLE":
+                # TPVA-141: repair from M4 feedback; the result is M4's verdict on
+                # the final plan, for the unchanged request.
+                plan, evaluation, repair_info, repair_warnings = repair_candidate(
+                    normalized_request, plan, evaluation, dataset,
+                    other_plans=[other for other in plans if other is not plan],
+                )
+                plans[index] = plan
+                warnings.extend(repair_warnings)
             status = evaluation.get("status")
             if status not in {"FEASIBLE", "UNVERIFIED", "INFEASIBLE"}:
                 status = "UNVERIFIED"
@@ -470,6 +483,8 @@ def run_itinerary_pipeline(
             "evaluation": evaluation,
             "presentation": presentation(evaluation),
         }
+        if repair_info is not None:
+            candidate["repair"] = repair_info
 
         if visit_warnings:
             candidate["mustVisitWarnings"] = visit_warnings

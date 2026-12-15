@@ -932,6 +932,8 @@ and `/itineraries/pipeline` store server-evaluated plans under that trip id
 (creating a `planned` trip if needed; `tripName` names it). If the id belongs to
 another account they answer 404 `{error: "TRIP_NOT_FOUND"}` before generating.
 Without sign-in nothing is stored and responses are unchanged.
+The stored candidates are the final plans after repair (§10.1), never an original that a
+repair replaced.
 
 - Stream: each `candidate` event gains `tripId` and `tripSaved` (boolean); the
   plans are saved after every candidate, so Back or a reload mid-stream keeps
@@ -966,6 +968,45 @@ described in §7.6 and §7.7. Trip saving for signed-in users is described in §
 
 Errors before streaming starts follow §5.6. A request with fewer distinct candidates than
 `count` adds a warning instead of failing.
+
+**Repair after M4 (TPVA-141).** A candidate that M4 rates `INFEASIBLE` is sent back to the AI
+with its violations and evaluated again, at most `MAX_REPAIRS` (2) times, always with the
+original request. Only the final plan is returned; its `status` and `evaluation` are M4's verdict
+on that plan, and it keeps the original `planId`. Both endpoints apply the same rules.
+
+- `progress` may carry `phase: "repairing"` with `candidateIndex`, `requestedCount` and
+  `planId`, sent before the repaired candidate. Without `phase`, `progress` means generating.
+  Clients that ignore unknown fields need no change.
+- `candidate.repair` (on the candidate envelope, never inside `plan`, which `CandidatePlan`
+  would reject) is present only when the first evaluation was `INFEASIBLE`:
+
+  ```json
+  {
+    "initialStatus": "INFEASIBLE",
+    "repairsUsed": 1,
+    "repairExhausted": false,
+    "fixedCodes": ["OUTSIDE_OPENING_HOURS"],
+    "remainingCodes": [],
+    "failure": {"code": "TIMEOUT", "message": "..."},
+    "discardedDuplicate": true
+  }
+  ```
+
+  `fixedCodes` are the INFEASIBLE check codes of the first evaluation that the final plan no
+  longer has; `remainingCodes` are those of the final plan. `repairExhausted` is true when the
+  final plan is still `INFEASIBLE` after `MAX_REPAIRS` repairs. `failure` appears only after an
+  error and `discardedDuplicate` only when the repair was discarded (below).
+- New `warnings[]` entries:
+  - `{"code": "REPAIR_FAILED", "planId", "errorCode", "message"}`: an AI error (`TIMEOUT`,
+    `NETWORK`, `API_ERROR`, `MALFORMED`, `INVALID_PLAN`, …), an evaluation error or an
+    unexpected error (`INTERNAL`) stopped the repair. The last evaluated plan is kept (the
+    original if no repair succeeded).
+  - `{"code": "REPAIR_DUPLICATE", "planId", "message"}`: the repaired plan matched another
+    candidate (same places, too similar, or same theme). The original `INFEASIBLE` plan is kept
+    (hidden, see §7.6) so no plan appears twice.
+- Plans that are `FEASIBLE` or `UNVERIFIED` at first evaluation are never repaired.
+- `/itineraries/rank` with the same request and the final plans gives the same statuses and
+  order as the pipelines (TPVA-46).
 
 ### 10.2 GET `/api/v1/requests/budget-suggestion`
 
