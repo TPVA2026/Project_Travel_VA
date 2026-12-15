@@ -63,8 +63,8 @@ def test_free_place_is_free_but_missing_price_is_unknown(m4_case):
     result = evaluate_candidate_costs(request, plan, dataset, {})
     items = {item["name"]: item for item in result["costRange"]["items"]}
 
-    # The budget verdict still treats the unverified 0 as missing...
-    assert "a1" in result["missing_costs"]
+    # Under the unified policy, a dataset zero is known free, regardless of old labels.
+    assert "a1" not in result["missing_costs"]
     # ...but the range shows the place as free and the meal as unknown.
     assert items["a1"] == {"name": "a1", "category": "activities", "min": 0, "max": 0, "priceStatus": "FREE"}
     assert items["a2"]["priceStatus"] == "UNKNOWN" and items["a2"]["min"] is None

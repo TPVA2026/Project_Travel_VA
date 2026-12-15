@@ -26,6 +26,24 @@ def test_hue_day2_repair_and_reevaluate(monkeypatch):
     activity["startTime"] = "09:00"
     activity["endTime"] = "10:00"
 
+    # The production dataset only has approximate hours for ATTR_H_08.
+    # This deterministic repair test supplies a strict synthetic window to
+    # exercise the OUTSIDE_OPENING_HOURS -> repair path without promoting
+    # uncertain production hours to confirmed facts.
+    actual_load = planning_service._load_planning_dataset
+
+    def test_hours_dataset(req):
+        dataset = deepcopy(actual_load(req))
+        target = next(p for p in dataset["attractions"] if p["id"] == "ATTR_H_08")
+        target["openingHours"] = "09:00 - 18:00"
+        target["unverifiedFields"] = [
+            field for field in target.get("unverifiedFields", [])
+            if field != "openingHours"
+        ]
+        return dataset
+
+    monkeypatch.setattr(planning_service, "_load_planning_dataset", test_hours_dataset)
+
     initial_evaluation = planning_service.evaluate_plan(request, original)
 
     assert initial_evaluation["status"] == "INFEASIBLE"

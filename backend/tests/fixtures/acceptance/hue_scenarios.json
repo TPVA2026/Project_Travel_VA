@@ -392,7 +392,7 @@
     },
     {
       "id": "S05_attr_h_08_before_opening",
-      "title": "ATTR_H_08 (Làng Hương Thủy Xuân, opens 09:00) scheduled at 08:30",
+      "title": "ATTR_H_08 has approximate household opening hours, so 08:30 cannot be confirmed",
       "endpoint": "/itineraries/evaluate",
       "body": {
         "request": {
@@ -534,13 +534,13 @@
       },
       "expected": {
         "http": 200,
-        "status": "INFEASIBLE",
+        "status": "UNVERIFIED",
         "codes": [
-          "OUTSIDE_OPENING_HOURS"
+          "OPENING_HOURS"
         ]
       },
       "owner": "M4",
-      "rule": "An activity must sit inside one opening window (feasibility_rules.md TPVA-24)."
+      "rule": "Approximate hours cannot prove an OUTSIDE_OPENING_HOURS violation; a confirmed schedule is needed."
     },
     {
       "id": "S06_missing_routing",
@@ -676,7 +676,7 @@
     },
     {
       "id": "S07_over_budget_group",
-      "title": "Low budget with ticket prices lacking full verification",
+      "title": "Low budget with numeric dataset prices",
       "endpoint": "/itineraries/evaluate",
       "body": {
         "request": {
@@ -818,17 +818,17 @@
       },
       "expected": {
         "http": 200,
-        "status": "UNVERIFIED",
+        "status": "INFEASIBLE",
         "codes": [
           "BUDGET"
         ]
       },
       "owner": "M4",
-      "rule": "Unverified price evidence cannot establish that the trip exceeds budget."
+      "rule": "Representative dataset prices exceed the stated budget."
     },
     {
       "id": "S08_over_budget_per_person",
-      "title": "Low budget with ticket prices lacking full verification",
+      "title": "Low budget with numeric dataset prices",
       "endpoint": "/itineraries/evaluate",
       "body": {
         "request": {
@@ -970,13 +970,13 @@
       },
       "expected": {
         "http": 200,
-        "status": "UNVERIFIED",
+        "status": "INFEASIBLE",
         "codes": [
           "BUDGET"
         ]
       },
       "owner": "M4",
-      "rule": "Unverified price evidence cannot establish that the trip exceeds budget."
+      "rule": "Representative dataset prices exceed the stated budget."
     },
     {
       "id": "S09_missing_food_price",

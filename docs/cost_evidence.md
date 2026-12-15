@@ -2,10 +2,9 @@
 
 Cost components expose `estimatedRanges` and `costEvidence` alongside the
 existing known totals and missing categories. A canonical `priceRangeVnd`
-contains numeric `min`, optional `max`, `scope`, and `source`. Ranges never
-contribute to known totals. Per-person ranges are multiplied by party size;
+contains numeric `min`, optional `max`, `scope`, and `source`. RANGE contributes its representative midpoint `(min + max) / 2` to the planning total. Per-person ranges are multiplied by party size;
 per-serving and per-dish estimates retain their units because order quantities
-are unknown. `priceStatus: ESTIMATED` cannot support a KNOWN activity cost.
+are unknown. Legacy `priceStatus: ESTIMATED` does not block a numeric planning price. `KNOWN` means a usable amount in the unified policy; missing prices remain `null`, not zero. Budget warnings use the upper end of `costRange` without changing a midpoint-based FEASIBLE verdict.
 Source JSON is unchanged; ambiguous natural-language prices require a reviewed
 canonical range from the data owner.
 

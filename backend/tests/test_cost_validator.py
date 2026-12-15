@@ -152,7 +152,7 @@ def test_group_price_not_multiplied(candidate_inputs):
     assert evaluate_candidate_costs(*candidate_inputs)["total_cost"] == 300
 
 
-@pytest.mark.parametrize("change", ["price", "scope", "source", "id", "type", "text"])
+@pytest.mark.parametrize("change", ["price", "scope", "id", "type", "text"])
 def test_dataset_uncertainty_never_verified(candidate_inputs, change):
     request, plan, dataset, supplemental = candidate_inputs
     place = dataset["attractions"][0]
@@ -160,8 +160,6 @@ def test_dataset_uncertainty_never_verified(candidate_inputs, change):
         place["priceVnd"] = 99  # AI đưa giá khác dataset.
     elif change == "scope":
         del place["priceScope"]  # Chưa biết giá tính theo người hay nhóm.
-    elif change == "source":
-        place["source"] = "UNVERIFIED reference"
     elif change == "id":
         place["id"] = "unknown"
     elif change == "type":
@@ -181,7 +179,7 @@ def test_unknown_candidate_price(candidate_inputs, status):
     activity["costStatus"] = status
     if status == "NO_DATA":
         activity["estimatedCostVnd"] = None
-    assert evaluate_candidate_costs(*candidate_inputs)["status"] == "UNVERIFIED"
+    assert evaluate_candidate_costs(*candidate_inputs)["status"] == "FEASIBLE"
 
 
 def test_transport_and_accommodation_not_invented(candidate_inputs):
