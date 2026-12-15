@@ -7,7 +7,7 @@ import pytest
 
 from app.services.ai.planning_price import planning_price, planning_cost_status
 from app.services.ai.itinerary_generator import check_accommodation
-from app.services.ai.prompt_templates import _place_for_prompt
+from app.services.ai.prompt_templates import _place_for_prompt, _hotel_for_prompt
 
 
 @pytest.mark.parametrize(("record", "dining", "expected"), [
@@ -24,8 +24,6 @@ def test_representative_planning_price(record, dining, expected):
     status = planning_cost_status(record, dining=dining)
     if expected is None:
         assert status == "NO_DATA"
-    elif record.get("priceType") in ("RANGE", "FROM") and not record.get("planningPriceVnd"):
-        assert status == "UNVERIFIED"
     else:
         assert status == "KNOWN"
 
@@ -57,3 +55,33 @@ def test_multiday_hotel_selection_required_only_when_supported():
         {"durationDays": 2, "preferences": {"accommodation": "none"}},
         context,
     )
+
+
+def test_hotel_prompt_uses_representative_price():
+    hotel = {
+        "id": "H",
+        "pricePerRoomNightVnd": 300000,
+        "priceType": "FIXED",
+        "priceScope": "group",
+    }
+    assert _hotel_for_prompt(hotel)["planningPriceVnd"] == 300000
+
+
+def test_estimated_numeric_price_is_usable_for_planning():
+    record = {"priceVnd": 50000, "priceStatus": "ESTIMATED"}
+    assert planning_price(record) == 50000
+    assert planning_cost_status(record) == "KNOWN"
+
+
+def test_missing_price_never_becomes_free():
+    assert planning_price({"priceType": "RANGE", "priceRangeVnd": {"min": None, "max": None}}) is None
+    assert planning_cost_status({"priceVnd": None}) == "NO_DATA"
+
+
+def test_multiday_hotel_validation_is_independent_of_price_status():
+    plan = {"destinationId": "VN_48", "hotelId": None, "days": [{}, {}]}
+    request = {"durationDays": 2}
+    context = {"hotels": [{"id": "HOTEL_1", "destinationId": "VN_48", "priceStatus": "ESTIMATED"}]}
+    assert check_accommodation(plan, request, context)
+    plan["hotelId"] = "HOTEL_1"
+    assert check_accommodation(plan, request, context) == []
