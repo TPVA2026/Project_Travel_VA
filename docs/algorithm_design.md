@@ -198,10 +198,10 @@ REVALIDATE_STOP_CHANGE(request, plan, {day, activityId, newPlaceId}):
 
 ## 4.7 Giới hạn hiện tại (để báo cáo trung thực)
 
-- **Đổi điểm trên giao diện:** `applyStopChange` ở SelectedPlanPage chỉ đổi ở phía trình
-  duyệt và chưa gọi backend. Endpoint `POST /itineraries/replace-place` (TPVA-107) đã có,
-  dùng `place_replacement.py` chứ không dùng `revalidate_stop_change`; phần nối giao diện
-  là TPVA-121.
+- **Đổi điểm trên giao diện:** `applyStopChange` thay điểm ở phía trình duyệt, rồi giao diện gọi
+  `POST /itineraries/evaluate` để kiểm tra lại; giờ của các hoạt động sau chưa được tự dời.
+  Endpoint `POST /itineraries/replace-place` (TPVA-107) có dời giờ, dùng `place_replacement.py`
+  chứ không dùng `revalidate_stop_change`, nhưng giao diện chưa gọi; phần nối là TPVA-121.
 - **Số phút di chuyển phần lớn là ước lượng:** haversine × 1.3, tốc độ 20 km/h. Vì vậy
   thời gian di chuyển chỉ dùng làm ràng buộc, không dùng để chấm điểm.
 - **Nhãn chủ đề (`interestTags`) mới có ở Huế, Lâm Đồng, Quảng Trị và An Giang.** Ở các tỉnh
