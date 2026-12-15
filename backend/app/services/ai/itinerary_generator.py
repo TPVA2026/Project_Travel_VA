@@ -28,7 +28,7 @@ from app.services.ai.local_repair import repair_schedule
 from app.services.ai.prompt_templates import build_prompt
 from app.services.ai.context_builder import planning_travel_times
 from app.services.data_service import load_dataset
-from app.services.price_evidence import price_evidence_status
+from app.services.ai.planning_price import planning_price, planning_cost_status
 
 SCHEMA_PATH = Path(__file__).resolve().parents[2] / "schemas" / "candidate_plan.schema.json"
 with open(SCHEMA_PATH, encoding="utf-8") as _f:
@@ -118,15 +118,17 @@ def check_grounding(plan: dict, dataset: dict, *, check_hours: bool = True) -> l
                         errs.append(hours_error)
                 if kind[a["placeId"]] != a["type"]:
                     errs.append(f"{a['activityId']}: type {a['type']} does not match place {a['placeId']} ({kind[a['placeId']]})")
-                price = pl.get("priceVnd", pl.get("avgPricePerPersonVnd"))
+                price = planning_price(pl, dining=kind[a["placeId"]] == "dining")
                 if price is not None and a["costStatus"] != "NO_DATA" and a["estimatedCostVnd"] != price:
                     errs.append(f"{a['activityId']}: cost {a['estimatedCostVnd']} != dataset price {price} for {a['placeId']}")
                 if price is None and (a["estimatedCostVnd"] is not None or a["costStatus"] != "NO_DATA"):
                     errs.append(f"{a['activityId']}: dataset has no price for {a['placeId']}; must be null/NO_DATA")
-                expected_status = price_evidence_status(pl, dining=kind[a["placeId"]] == "dining")
-                # The dataset owns this label. A model that copies the price but writes KNOWN must not sink the plan.
-                if a["costStatus"] == "KNOWN" and expected_status == "UNVERIFIED":
-                    a["costStatus"] = "UNVERIFIED"
+                expected_status = planning_cost_status(pl, dining=kind[a["placeId"]] == "dining")
+                if a["costStatus"] != expected_status:
+                    errs.append(
+                        f"{a['activityId']}: costStatus {a['costStatus']} != "
+                        f"planning costStatus {expected_status}"
+                    )
         errs.extend(_check_travel_legs(d, places, matrix))
     return errs
 
