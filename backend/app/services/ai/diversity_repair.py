@@ -60,9 +60,7 @@ def diversify_candidate(request, plan, earlier, dataset, *, limit=360):
     for _ in range(6):
         baseline = similarity(current)
         if baseline < TOO_SIMILAR_THRESHOLD:
-            if _candidate_signature(current) != _candidate_signature(original):
-                return current
-            return None
+            break
 
         best = None
         best_score = baseline
@@ -107,7 +105,8 @@ def diversify_candidate(request, plan, earlier, dataset, *, limit=360):
             break
         current = best
 
-    if similarity(current) >= TOO_SIMILAR_THRESHOLD:
+    if (_candidate_signature(current) == _candidate_signature(original)
+            or similarity(current) >= TOO_SIMILAR_THRESHOLD):
         logger.info("[AI] DIVERSITY_REPAIR_EXHAUSTED checked=%s", checked)
         return None
 
