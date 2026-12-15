@@ -15,6 +15,7 @@ from app.services.ai.prompt_templates import _place_for_prompt, _hotel_for_promp
     ({"priceType": "RANGE", "priceRangeVnd": {"min": 30000, "max": 70000}}, False, 50000),
     ({"priceType": "FROM", "priceRangeVnd": {"min": 100000}}, False, 100000),
     ({"priceVnd": 0}, False, 0),
+    ({"priceType": "FREE"}, False, 0),
     ({"priceVnd": None}, False, None),
     ({"avgPricePerPersonVnd": 60000}, True, 60000),
     ({"planningPriceVnd": 45000, "priceVnd": 50000}, False, 45000),
@@ -85,3 +86,14 @@ def test_multiday_hotel_validation_is_independent_of_price_status():
     assert check_accommodation(plan, request, context)
     plan["hotelId"] = "HOTEL_1"
     assert check_accommodation(plan, request, context) == []
+
+
+def test_opening_hours_checked_after_m2_normalization():
+    from app.services.ai.opening_hours import check_activity_hours
+
+    place = {"openingHours": "07:00 - 17:30"}
+    inside = {"placeId": "A", "startTime": "09:00", "endTime": "10:00"}
+    outside = {"placeId": "A", "startTime": "06:30", "endTime": "07:30"}
+
+    assert check_activity_hours(inside, place) is None
+    assert check_activity_hours(outside, place) is not None
