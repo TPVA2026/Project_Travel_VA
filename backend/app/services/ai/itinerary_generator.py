@@ -133,6 +133,32 @@ def check_grounding(plan: dict, dataset: dict, *, check_hours: bool = True) -> l
     return errs
 
 
+def check_accommodation(plan: dict, request: dict, context: dict) -> list[str]:
+    """Request a supported hotel for multi-day trips when accommodation exists.
+
+    Do not invent a hotel if the dataset has none; that stays missing evidence
+    for M4. A structured explicit opt-out takes priority.
+    """
+    if request.get("durationDays", len(plan.get("days", []))) < 2:
+        return []
+    preferences = request.get("preferences") or {}
+    if not isinstance(preferences, dict):
+        preferences = {}
+    accommodation = preferences.get("accommodation")
+    if accommodation is False or (
+        isinstance(accommodation, str)
+        and accommodation.strip().casefold() in ("none", "no", "declined")
+    ):
+        return []
+    hotels = [
+        h for h in context.get("hotels", [])
+        if h.get("destinationId") == plan.get("destinationId")
+    ]
+    if hotels and not plan.get("hotelId"):
+        return ["Multi-day trip requires a supported hotelId when hotel data exists"]
+    return []
+
+
 def check_transfer_gaps(plan: dict, dataset: dict) -> list[str]:
     errors = []
 
@@ -440,6 +466,7 @@ def generate_candidate(
             plan, context, check_hours=check_hours
         )
         errors.extend(check_daily_places(plan))
+        errors.extend(check_accommodation(plan, request, context))
         errors.extend(check_daily_dining(plan))
         errors.extend(check_transfer_gaps(plan, dataset))
         if theme_hint:
@@ -475,6 +502,10 @@ def generate_candidate(
 
                 local_errors.extend(
                     check_daily_places(locally_repaired)
+                )
+
+                local_errors.extend(
+                    check_accommodation(locally_repaired, request, context)
                 )
 
                 local_errors.extend(
@@ -532,6 +563,7 @@ def generate_candidate(
                 repaired, context, check_hours=check_hours
             )
             remaining.extend(check_daily_places(repaired))
+            remaining.extend(check_accommodation(repaired, request, context))
             remaining.extend(check_daily_dining(repaired))
             remaining.extend(check_transfer_gaps(repaired, dataset))
             if theme_hint:
