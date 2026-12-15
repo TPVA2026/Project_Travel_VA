@@ -51,3 +51,18 @@ def test_m4_does_not_accept_conflicting_ai_price():
     place = {"priceVnd": 40000, "priceScope": "group"}
     activity = {"type": "sightseeing", "estimatedCostVnd": 50000, "costStatus": "KNOWN"}
     assert _verified_activity_cost(activity, place, 3) is None
+
+
+def test_upper_range_warns_without_downgrading_feasibility(m4_case):
+    from app.algorithms.cost_validator import evaluate_candidate_costs
+
+    request, plan, dataset, supplemental = m4_case
+    place = dataset["attractions"][0]
+    place["priceType"] = "RANGE"
+    place["priceRangeVnd"] = {"min": 80, "max": 180, "scope": "perPerson"}
+    plan["days"][0]["activities"][0]["estimatedCostVnd"] = 130
+    result = evaluate_candidate_costs(request, plan, dataset, supplemental)
+    assert result["status"] == "FEASIBLE"
+    assert result["total_cost"] == 460
+    assert result["costRange"]["max"] == 560
+    assert result["budgetWarning"] is not None
