@@ -156,6 +156,13 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
           />
         </div>
 
+        {estimate?.budgetWarning && (
+          <p className="estimate-caveat" data-testid="budget-warning">
+            <Icon name="alert" size={14} />
+            <span>{estimate.budgetWarning}</span>
+          </p>
+        )}
+
         <p className="estimate-rounding-note">
           Amounts are rounded to the nearest 100,000 VND (≥ 50,000 rounds up; &lt; 50,000 rounds down).
         </p>
