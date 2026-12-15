@@ -115,7 +115,7 @@ def test_invalid_local_and_ai_repairs_are_rejected(
         )
 
     assert exc.value.code == "INVALID_PLAN"
-    assert local.call_count == 1
+    assert local.call_count == 2
     assert ai.call_count == 2
 
 
@@ -140,3 +140,35 @@ def test_repair_disabled_does_not_call_repair(
     assert exc.value.code == "INVALID_PLAN"
     assert local.call_count == 0
     assert ai.call_count == 1
+
+
+def test_locally_reschedule_after_llm_repair_still_has_transfer_issue(
+    setup_generation, monkeypatch
+):
+    req, data, valid_plan, ai = setup_generation
+    initial = copy.deepcopy(valid_plan)
+    initial["days"][0]["activities"][0]["placeId"] = "UNKNOWN"
+    not_quite_fixed = copy.deepcopy(valid_plan)
+    not_quite_fixed["days"][0]["activities"][0]["startTime"] = "00:00"
+    ai.side_effect = [
+        json.dumps(initial),
+        json.dumps(not_quite_fixed),
+    ]
+
+    original_check = generator.check_transfer_gaps
+
+    def check_transfer(candidate, dataset):
+        if candidate["days"][0]["activities"][0]["startTime"] == "00:00":
+            return ["TRANSFER_GAP: example schedule conflict"]
+        return original_check(candidate, dataset)
+
+    monkeypatch.setattr(generator, "check_transfer_gaps", check_transfer)
+    local = Mock(side_effect=[None, copy.deepcopy(valid_plan)])
+    monkeypatch.setattr(generator, "repair_schedule", local)
+
+    result = generator.generate_candidate(req, data, repair_invalid=True)
+
+    assert generator.validate_schema(result) == []
+    assert result["days"][0]["activities"][0]["placeId"] != "UNKNOWN"
+    assert local.call_count == 2
+    assert ai.call_count == 2
