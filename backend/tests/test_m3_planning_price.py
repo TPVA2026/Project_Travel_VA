@@ -21,9 +21,13 @@ from app.services.ai.prompt_templates import _place_for_prompt
 ])
 def test_representative_planning_price(record, dining, expected):
     assert planning_price(record, dining=dining) == expected
-    assert planning_cost_status(record, dining=dining) == (
-        "NO_DATA" if expected is None else "KNOWN"
-    )
+    status = planning_cost_status(record, dining=dining)
+    if expected is None:
+        assert status == "NO_DATA"
+    elif record.get("priceType") in ("RANGE", "FROM") and not record.get("planningPriceVnd"):
+        assert status == "UNVERIFIED"
+    else:
+        assert status == "KNOWN"
 
 
 def test_prompt_carries_price_range_and_scope():
