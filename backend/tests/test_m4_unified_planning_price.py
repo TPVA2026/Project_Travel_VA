@@ -39,3 +39,15 @@ def test_budget_uses_midpoint_not_maximum():
     }})
     assert budget["status"] == "FEASIBLE"
     assert budget["total_cost"] == 100000
+
+
+def test_m4_uses_dataset_price_when_ai_cost_is_missing():
+    place = {"priceVnd": 40000, "priceScope": "group", "priceStatus": "ESTIMATED"}
+    activity = {"type": "sightseeing", "estimatedCostVnd": None, "costStatus": "NO_DATA"}
+    assert _verified_activity_cost(activity, place, 3) == 40000
+
+
+def test_m4_does_not_accept_conflicting_ai_price():
+    place = {"priceVnd": 40000, "priceScope": "group"}
+    activity = {"type": "sightseeing", "estimatedCostVnd": 50000, "costStatus": "KNOWN"}
+    assert _verified_activity_cost(activity, place, 3) is None
