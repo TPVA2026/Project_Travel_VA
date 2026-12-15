@@ -36,14 +36,16 @@ def item_range(*, verified=None, dataset_price=None, price_range=None, estimate=
     estimate: group amount from the cost projection.
     """
     verified, dataset_price, estimate = _number(verified), _number(dataset_price), _number(estimate)
-    if verified is not None:
-        return {"min": verified, "max": verified, "priceStatus": FREE if verified == 0 else KNOWN}
-    if dataset_price == 0:
-        return {"min": 0.0, "max": 0.0, "priceStatus": FREE}
+    # Keep the original published interval for budget warnings even when
+    # its midpoint is the trusted representative amount used for FEASIBLE.
     if price_range is not None:
         low, high = _number(price_range[0]), _number(price_range[1])
         if low is not None and (high is None or high >= low):
             return {"min": low, "max": high, "priceStatus": RANGE}
+    if verified is not None:
+        return {"min": verified, "max": verified, "priceStatus": FREE if verified == 0 else KNOWN}
+    if dataset_price == 0:
+        return {"min": 0.0, "max": 0.0, "priceStatus": FREE}
     for amount in (estimate, dataset_price):
         if amount is not None:
             return {"min": amount, "max": amount, "priceStatus": ESTIMATED}

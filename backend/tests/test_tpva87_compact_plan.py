@@ -90,10 +90,10 @@ def test_prices_come_from_dataset():
     assert activities[1]["estimatedCostVnd"] == 100000
 
 
-def test_estimated_price_stays_unverified():
+def test_numeric_dataset_price_is_known_for_planning():
     activity = hydrate()["days"][0]["activities"][1]
 
-    assert activity["costStatus"] == "UNVERIFIED"
+    assert activity["costStatus"] == "KNOWN"
 
 
 def test_unknown_price_stays_null():

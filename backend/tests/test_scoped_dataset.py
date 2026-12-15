@@ -167,6 +167,12 @@ def test_generate_evaluate_rank_pipeline_and_place_names_never_read_other_folder
             "distanceKm": None,
         })
 
+    # M3 requires a hotelId for every multi-day candidate when the destination
+    # has hotel records. Use a real ID, without suppressing the validation rule.
+    hotels = data_service.load_dataset("H")["hotels"]
+    assert hotels
+    body["plan"]["hotelId"] = hotels[0]["id"]
+
     monkeypatch.setattr(itinerary_generator, "request_text", Mock(return_value=json.dumps(to_compact(body["plan"]))))
     opened = watch_hue_files(monkeypatch)
     client = TestClient(app)

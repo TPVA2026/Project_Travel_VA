@@ -9,6 +9,7 @@ flagged so the UI can say so. A missing price is never treated as zero.
 from math import ceil, isfinite
 
 from app.services.destination_resolution import name_key, resolve_destination_id
+from app.services.ai.planning_price import planning_price
 
 # Rooms are shared by this many adults when a hotel record does not say.
 DEFAULT_ROOM_CAPACITY = 2
@@ -66,32 +67,21 @@ def has_source(record):
         isinstance(evidence, dict) and (evidence.get("sourceUrl") or evidence.get("basis")))
 
 
-def _estimated(record):
-    return (isinstance(record, dict) and record.get("priceStatus") == "ESTIMATED"
-            and record.get("currency", "VND") == "VND" and has_source(record))
-
-
 def _known(record):
-    """A price recorded as a normal (known) price in the dataset."""
-    if not isinstance(record, dict) or record.get("currency", "VND") != "VND":
-        return False
-    unverified = record.get("unverifiedFields") or []
-    return (record.get("priceStatus") in (None, "KNOWN", "VERIFIED")
-            and not any(f in unverified for f in ("priceVnd", "pricePerRoomNightVnd", "price", "priceScope")))
+    """Dataset records are eligible when their currency matches VND.
+
+    Price availability is determined exclusively by planning_price.
+    """
+    return isinstance(record, dict) and record.get("currency", "VND") == "VND"
 
 
 def estimated_place_cost(place, travelers):
-    """(groupAmountVnd, basis) for a ticket or meal with a sourced ESTIMATED price, or None."""
-    if not _estimated(place):
-        return None
-    if place.get("priceVnd") is not None:
-        price, scope = _amount(place["priceVnd"]), place.get("priceScope")
-    else:
-        price, scope = _amount(place.get("avgPricePerPersonVnd")), "perPerson"
-    if price is None or scope not in ("perPerson", "group"):
-        return None
-    basis = place.get("priceBasis") or "Estimated price from the dataset."
-    return (price * travelers if scope == "perPerson" else price), basis
+    """Deprecated compatibility entry point.
+
+    Under the unified contract there is no separate estimated-price lane.
+    Call planning_price(place, dining=...) and apply priceScope instead.
+    """
+    return None
 
 
 def estimated_accommodation(request, plan, dataset):
@@ -104,10 +94,10 @@ def estimated_accommodation(request, plan, dataset):
         return None  # day trips need no hotel; handled by the caller
     hotel_id = plan.get("hotelId")
     hotels = [h for h in dataset.get("hotels", []) if isinstance(h, dict) and h.get("id") == hotel_id]
-    if hotel_id is None or len(hotels) != 1 or not (_known(hotels[0]) or _estimated(hotels[0])):
+    if hotel_id is None or len(hotels) != 1 or not _known(hotels[0]):
         return None
     hotel = hotels[0]
-    price = _amount(hotel.get("pricePerRoomNightVnd"))
+    price = planning_price(hotel, hotel=True)
     if price is None:  # 0 is a real (free) price; only a missing price is unknown
         return None
     capacity = hotel.get("capacityAdults")
@@ -121,7 +111,7 @@ def estimated_accommodation(request, plan, dataset):
         "roomCapacity": capacity, "roomCapacityAssumed": assumed,
         "source": hotel.get("sourceUrl") or hotel.get("source"),
         "basis": hotel.get("priceBasis") or "Price per room night from the dataset.",
-        "estimated": not _known(hotel),
+        "estimated": False,
     }
 
 
@@ -134,6 +124,12 @@ def _departure_keys(request, dataset):
             keys |= {key, key.replace(" ", "")}
     destination_id = resolve_destination_id(departure, dataset.get("destinations", []))
     return keys, destination_id
+
+
+def _fare_price(record):
+    """Transport has a legacy price field unlike hotel/activity records."""
+    amount = planning_price(record)
+    return amount if amount is not None else _amount(record.get("price"))
 
 
 def estimated_transport(request, plan, dataset):
@@ -163,20 +159,20 @@ def estimated_transport(request, plan, dataset):
 
     fares = [r for r in dataset.get("transport", []) if isinstance(r, dict)
              and r.get("destinationId") == plan.get("destinationId") and starts_here(r)
-             and (_known(r) or _estimated(r)) and _amount(r.get("price")) is not None
+             and _known(r) and _fare_price(r) is not None
              and r.get("priceScope") == "perPerson"
              and (not modes or r.get("kindOfTransport") in modes)]
     if not fares:
         return None
-    fare = min(fares, key=lambda r: (r["price"], str(r.get("id"))))
+    fare = min(fares, key=lambda r: (_fare_price(r), str(r.get("id"))))
     legs = 1 if fare.get("tripType") == "roundTrip" else 2
     count = request["travelers"]["count"]
     return {
         "category": "transport",
         "name": f'{fare.get("from")} → {fare.get("to")} ({fare.get("kindOfTransport")}, round trip)',
-        "referenceId": fare.get("id"), "amountVnd": fare["price"] * count * legs,
-        "perPersonOneWayVnd": fare["price"] if legs == 2 else fare["price"] / 2,
+        "referenceId": fare.get("id"), "amountVnd": _fare_price(fare) * count * legs,
+        "perPersonOneWayVnd": _fare_price(fare) if legs == 2 else _fare_price(fare) / 2,
         "travelers": count, "source": fare.get("sourceUrl") or fare.get("source"),
         "basis": fare.get("priceBasis") or "One-way fare from the dataset, counted both ways.",
-        "estimated": not _known(fare),
+        "estimated": False,
     }

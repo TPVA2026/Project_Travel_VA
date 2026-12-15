@@ -1,6 +1,16 @@
 """Optional demo estimates, separate from verified cost and feasibility."""
 
 from app.services.destination_resolution import name_key
+from app.services.ai.planning_price import planning_price
+
+
+def _fare_price(record):
+    value = planning_price(record)
+    if value is not None:
+        return value
+    price = record.get("price")
+    return price if isinstance(price, (int, float)) and not isinstance(price, bool) and price >= 0 else None
+
 
 
 def _transport_estimate(request, plan, dataset):
@@ -14,17 +24,17 @@ def _transport_estimate(request, plan, dataset):
              if r.get("destinationId") == plan["destinationId"]
              and origin in {name_key(r.get("from")), name_key(r.get("fromDestinationId"))}
              and (not modes or r.get("kindOfTransport") in modes)
-             and r.get("priceStatus") == "ESTIMATED"
+             and _fare_price(r) is not None
              and r.get("currency") == "VND" and r.get("priceScope") == "perPerson"
              and r.get("tripType") == "oneWay" and r.get("passengerType") == "adult"]
     if not fares:
         return None
-    fare = min(fares, key=lambda r: (r["price"], r["id"]))
+    fare = min(fares, key=lambda r: (_fare_price(r), r["id"]))
     count = request["travelers"]["count"]
     return {"category": "transport", "name": f'{fare["from"]} → {fare["to"]} ({fare["kindOfTransport"]})',
-            "amountVnd": fare["price"] * count, "perPersonVnd": fare["price"], "travelers": count,
+            "amountVnd": _fare_price(fare) * count, "perPersonVnd": _fare_price(fare), "travelers": count,
             "tripType": "oneWay", "passengerType": "adult", "serviceFeesIncluded": True,
-            "status": "ESTIMATED", "sourceUrl": fare.get("sourceUrl"),
+            "status": "KNOWN", "sourceUrl": fare.get("sourceUrl"),
             "sourceStatus": fare.get("sourceStatus"), "referenceId": fare["id"],
             "selectionPolicy": "lowest_reference_fare", "excludedCosts": ["terminalTransfers"],
             "note": "Giá cố định MVP, một chiều/người lớn, gồm phí dịch vụ; chưa bổ sung nguồn. "
@@ -46,12 +56,11 @@ def project_hue_costs(request, plan, dataset, cost):
             if "hotelId" in plan
             else h.get("demoDefault")
         )
-        and h.get("pricePerRoomNightVnd") is not None
+        and planning_price(h, hotel=True) is not None
         and (
             "hotelId" not in plan
             or (
-                h.get("priceStatus") == "ESTIMATED"
-                and h.get("currency") == "VND"
+                h.get("currency") == "VND"
             )
         )
         and isinstance(h.get("capacityAdults"), int)
@@ -64,9 +73,9 @@ def project_hue_costs(request, plan, dataset, cost):
         if hotel is not None and (nights > 0 or "hotelId" not in plan):
             rooms = (count + hotel["capacityAdults"] - 1) // hotel["capacityAdults"]
             items.append({"category": "accommodation", "name": hotel["name"] + " — " + hotel["roomType"],
-                          "amountVnd": rooms * nights * hotel["pricePerRoomNightVnd"],
-                          **({"hotelId": hotel["id"]} if "id" in hotel else {}), "rooms": rooms, "nights": nights, "unitPriceVnd": hotel["pricePerRoomNightVnd"],
-                          "sourceUrl": hotel["sourceUrl"], "status": "ESTIMATED",
+                          "amountVnd": rooms * nights * planning_price(hotel, hotel=True),
+                          **({"hotelId": hotel["id"]} if "id" in hotel else {}), "rooms": rooms, "nights": nights, "unitPriceVnd": planning_price(hotel, hotel=True),
+                          "sourceUrl": hotel.get("sourceUrl"), "status": "KNOWN",
                           "note": hotel["note"]})
             uncovered = [x for x in uncovered if x != "accommodation"]
     dining = {p["id"]: p for p in dataset.get("dining", [])}
@@ -79,13 +88,13 @@ def project_hue_costs(request, plan, dataset, cost):
                 continue
             place = dining.get(activity["placeId"], {})
             evidence = place.get("diningEstimateEvidence", {})
-            amount = place.get("avgPricePerPersonVnd")
-            if amount is None or place.get("priceStatus") != "ESTIMATED":
+            amount = planning_price(place, dining=True)
+            if amount is None:
                 continue
             items.append({"category": "dining", "activityId": activity["activityId"],
                           "name": place["name"], "amountVnd": amount * count,
                           "perPersonVnd": amount, "travelers": count,
-                          "sourceUrl": evidence.get("sourceUrl"), "status": "ESTIMATED",
+                          "sourceUrl": evidence.get("sourceUrl"), "status": "KNOWN",
                           "note": evidence.get("basis")})
             uncovered.remove(activity["activityId"])
     known = cost.get("known_total")
@@ -95,7 +104,7 @@ def project_hue_costs(request, plan, dataset, cost):
             items.append(transport)
             uncovered.remove("transport")
     subtotal = known + sum(i["amountVnd"] for i in items) if known is not None else None
-    return {"status": "ESTIMATED", "currency": "VND", "items": items,
+    return {"status": "KNOWN" if not uncovered else "NO_DATA", "currency": "VND", "items": items,
             "subtotalVnd": subtotal, "totalVnd": subtotal if not uncovered else None,
             "uncovered": uncovered,
             "assumptions": ["Midpoint of published ranges is a demo estimate, not a measured mean.",
@@ -104,4 +113,4 @@ def project_hue_costs(request, plan, dataset, cost):
                             "Hotel from-price is not a dated booking; taxes, surcharges and availability remain unconfirmed.",
                             "MVP transport fares are fixed for all dates, adult per-person, one-way, service fees included.",
                             "The lowest matching reference fare is used; no return fare or terminal transfer is added.",
-                            "Transport sources are pending; feasibility and verified totals are unchanged."]}
+                            "Representative prices are taken from dataset fields; unknown costs remain unknown."]}

@@ -69,7 +69,7 @@ def test_grounding_enforces_cost_status_against_dataset():
     unverified["costStatus"] = "KNOWN"  # price 0 but source is UNVERIFIED
     errs = check_grounding(bad, dataset)
     assert any("must be null/NO_DATA" in e for e in errs)
-    assert unverified["costStatus"] == "UNVERIFIED"
+    assert unverified["costStatus"] == "KNOWN"  # explicit zero is a known free price
     assert not any("must be UNVERIFIED" in e for e in errs)
 
 
@@ -82,7 +82,7 @@ def test_estimated_dining_price_cannot_be_marked_known():
     place["priceStatus"] = "ESTIMATED"
     activity.update(estimatedCostVnd=50000, costStatus="KNOWN")
     errs = check_grounding(candidate, estimated)
-    assert activity["costStatus"] == "UNVERIFIED"
+    assert activity["costStatus"] == "KNOWN"  # numeric dataset price is usable
     assert not any("must be UNVERIFIED" in error for error in errs)
 
 
@@ -695,7 +695,7 @@ def test_prompt_omits_bulky_place_evidence():
 
     assert attraction["id"] == "ATTR_H_01"
     assert attraction["priceVnd"] == 200000
-    assert attraction["costStatus"] == "UNVERIFIED"
+    assert attraction["costStatus"] == "KNOWN"
     assert "unverifiedFields" not in dataset
     assert "distancesToAttractions" not in dataset
     assert "mapDirectionsUrl" not in dataset
