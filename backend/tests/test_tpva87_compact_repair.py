@@ -232,3 +232,40 @@ def test_compact_repair_rejects_wrong_count_after_bounded_retry(repair_setup):
     assert ai.call_count == 2
     assert exc.value.code == "INVALID_PLAN"
     assert "Repaired day count does not match durationDays" in exc.value.details
+
+
+def test_generation_repairs_initial_wrong_day_count(repair_setup):
+    req, data, original, compact, feedback, ai = repair_setup
+    wrong = copy.deepcopy(compact)
+    wrong["days"].append(copy.deepcopy(wrong["days"][0]))
+    ai.side_effect = [json.dumps(wrong), json.dumps(compact)]
+
+    result = generator.generate_candidate(req, data, repair_invalid=True)
+
+    assert len(result["days"]) == req["durationDays"]
+    assert generator.validate_schema(result) == []
+    assert ai.call_count == 2
+    assert "Repaired" not in result["title"]
+
+
+def test_initial_wrong_day_count_repair_does_not_bypass_validation(
+    repair_setup, monkeypatch
+):
+    req, data, original, compact, feedback, ai = repair_setup
+    wrong = copy.deepcopy(compact)
+    wrong["days"].append(copy.deepcopy(wrong["days"][0]))
+    ai.side_effect = [json.dumps(wrong), json.dumps(compact)]
+    monkeypatch.setattr(
+        generator, "check_daily_places",
+        lambda candidate: ["Day 1 requires at least 4 distinct sightseeing places, but received 3."],
+    )
+    monkeypatch.setattr(
+        generator, "repair_schedule", Mock(return_value=None)
+    )
+
+    with pytest.raises(AIError) as exc:
+        generator.generate_candidate(req, data, repair_invalid=True)
+
+    assert exc.value.code == "INVALID_PLAN"
+    assert any("distinct sightseeing places" in msg for msg in exc.value.details)
+    assert ai.call_count == 2
