@@ -1,19 +1,20 @@
 """System/user prompt templates for candidate itinerary generation (M3)."""
 import json
 
-from app.services.price_evidence import price_evidence_status
+from app.services.ai.planning_price import planning_price, planning_cost_status
 
 # Fields the model must copy. Bulky evidence stays in grounding context, not in this prompt.
 _PROMPT_DEST_KEYS = ("id", "city", "name")
 _PROMPT_PLACE_KEYS = (
     "id", "name", "city", "destinationId", "category", "durationMin",
     "openingHours", "source", "priceVnd", "avgPricePerPersonVnd",
+    "planningPriceVnd", "priceType", "priceRangeVnd", "priceScope",
     "interestTags",
 )
 _PROMPT_HOTEL_KEYS = (
     "id", "name", "destinationId", "roomType",
     "capacityAdults", "pricePerRoomNightVnd",
-    "priceStatus", "priceType",
+    "priceStatus", "priceType", "priceRangeVnd", "priceScope", "planningPriceVnd",
 )
 
 _PROMPT_LEG_KEYS = ("from", "to", "durationMin", "distanceKm")
@@ -28,7 +29,8 @@ def _keep(record, keys):
 def _place_for_prompt(item, *, dining: bool):
     kept = _keep(item, _PROMPT_PLACE_KEYS)
     if isinstance(item, dict):
-        kept["costStatus"] = price_evidence_status(item, dining=dining)
+        kept["planningPriceVnd"] = planning_price(item, dining=dining)
+        kept["costStatus"] = planning_cost_status(item, dining=dining)
     return kept
 
 
@@ -180,7 +182,10 @@ SYSTEM_PROMPT = """You generate grounded Vietnam travel itineraries.
 
 GROUNDING AND OUTPUT:
 - Use only DATASET places, destinations and hotels. Never invent evidence.
-- Copy activity prices and costStatus EXACTLY from DATASET.
+- Use planningPriceVnd as the representative activity amount and copy costStatus from DATASET.
+- RANGE uses its midpoint, FROM uses its lower bound.
+- Prefer places with numeric planningPriceVnd where feasible.
+- A planning amount is not a verified booking quote.
 - Unknown costs are null, never zero. Do not multiply by group size.
 - Use sightseeing for attractions and dining for restaurants.
 - Return every required schema field. Never add extra fields, scores or feasibility claims.
