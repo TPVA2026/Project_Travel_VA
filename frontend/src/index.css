@@ -57,7 +57,13 @@ textarea {
 }
 
 .main:has(.welcome-page) {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   max-width: 1300px;
+  min-height: calc(100vh - 74px);
+  padding-top: 14px;
+  padding-bottom: 32px;
 }
 
 /* ==========================================================================
@@ -3003,7 +3009,7 @@ textarea {
 .selected-page-container {
   display: flex;
   flex-direction: column;
-  gap: 26px;
+  gap: 18px;
 }
 
 .results-head {
@@ -6688,12 +6694,12 @@ textarea {
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
-  gap: clamp(32px, 5vw, 72px);
+  gap: clamp(24px, 3.8vw, 52px);
   align-items: center;
-  min-height: calc(100vh - 136px);
-  padding: clamp(28px, 4vw, 56px);
+  min-height: 0;
+  padding: clamp(20px, 2.4vw, 32px) clamp(24px, 3.4vw, 44px);
   border: 1px solid var(--rv-line);
-  border-radius: 32px;
+  border-radius: 28px;
   background:
     radial-gradient(120% 100% at 100% 0%, rgba(164, 91, 40, 0.09), transparent 55%),
     radial-gradient(100% 90% at 0% 100%, rgba(31, 122, 77, 0.07), transparent 60%),
@@ -6723,8 +6729,8 @@ textarea {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin: 0 0 18px;
-  padding: 7px 12px 7px 10px;
+  margin: 0 0 12px;
+  padding: 6px 12px 6px 10px;
   border: 1px solid rgba(23, 47, 73, 0.12);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.72);
@@ -6748,7 +6754,7 @@ textarea {
 .welcome-title {
   margin: 0;
   color: var(--rv-ink);
-  font-size: clamp(2.5rem, 5vw, 4.4rem);
+  font-size: clamp(2.1rem, 3.6vw, 3.35rem);
   font-weight: 800;
   letter-spacing: -0.05em;
   line-height: 1.09;
@@ -6764,26 +6770,26 @@ textarea {
 
 .welcome-lead {
   max-width: 540px;
-  margin: 20px 0 0;
+  margin: 12px 0 0;
   color: var(--rv-muted);
-  font-size: 1.05rem;
-  line-height: 1.65;
+  font-size: 0.98rem;
+  line-height: 1.55;
 }
 
 .welcome-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px 20px;
-  margin-top: 28px;
+  gap: 10px 18px;
+  margin-top: 18px;
 }
 
 .welcome-actions .btn {
   gap: 9px;
-  min-height: 50px;
-  padding: 0 24px;
+  min-height: 44px;
+  padding: 0 22px;
   border-radius: 999px;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 800;
   transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease,
     transform 0.14s ease, box-shadow 0.18s ease;
@@ -6845,7 +6851,7 @@ textarea {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 24px 0 0;
+  margin: 14px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -6854,7 +6860,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 8px 12px;
+  padding: 6px 10px;
   border: 1px solid rgba(23, 47, 73, 0.1);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.6);
@@ -6868,13 +6874,13 @@ textarea {
 }
 
 .welcome-steps {
-  margin-top: 30px;
-  padding-top: 22px;
+  margin-top: 16px;
+  padding-top: 14px;
   border-top: 1px solid rgba(23, 47, 73, 0.12);
 }
 
 .welcome-steps-label {
-  margin: 0 0 12px;
+  margin: 0 0 8px;
   color: var(--rv-terra);
   font-size: 0.75rem;
   font-weight: 800;
@@ -6929,7 +6935,7 @@ textarea {
   position: relative;
   z-index: 1;
   min-width: 0;
-  padding: 10px 0 22px;
+  padding: 4px 0 12px;
 }
 
 .welcome-stage::before {
@@ -6971,7 +6977,7 @@ textarea {
 
 .welcome-plan-media {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 8.6;
   overflow: hidden;
   background: var(--rv-sand-deep);
 }
@@ -7041,7 +7047,7 @@ textarea {
 }
 
 .welcome-plan-body {
-  padding: 20px 22px 22px;
+  padding: 14px 18px 16px;
 }
 
 .welcome-plan-head {
@@ -7071,8 +7077,8 @@ textarea {
 .welcome-plan-stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin: 16px 0 0;
-  padding: 13px 0;
+  margin: 10px 0 0;
+  padding: 9px 0;
   border-top: 1px solid var(--rv-line);
   border-bottom: 1px solid var(--rv-line);
 }
@@ -7114,7 +7120,7 @@ textarea {
 .welcome-plan-days {
   display: flex;
   flex-direction: column;
-  margin: 12px 0 0;
+  margin: 8px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -7124,7 +7130,7 @@ textarea {
   grid-template-columns: 52px minmax(0, 1fr) auto;
   gap: 10px;
   align-items: center;
-  padding: 9px 0;
+  padding: 6px 0;
   border-bottom: 1px dashed var(--rv-line);
 }
 
@@ -8835,20 +8841,25 @@ body {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 8px;
-  padding: 8px 0 16px;
+  gap: 6px;
+  padding: 0 0 12px;
+}
+
+.generating-panel .loading-container {
+  padding: 14px 24px 6px;
+  gap: 10px;
 }
 
 .generating-note {
-  max-width: 46ch;
-  margin: 0 auto 8px;
+  max-width: 58ch;
+  margin: 0 auto 4px;
   text-align: center;
   line-height: 1.5;
 }
 
 .skeleton-grid {
   width: 100%;
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 .plan-card--skeleton {
