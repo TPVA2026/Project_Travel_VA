@@ -304,6 +304,15 @@ def _reorder_sightseeing(plan, context, dataset):
     repaired = deepcopy(plan)
 
     for day in repaired["days"]:
+        # A valid day must remain untouched when only another day needs repair.
+        single_day = {"days": [day]}
+        already_valid = _forward_repair(single_day, context, dataset)
+        if already_valid is None:
+            already_valid = _flexible_repair(single_day, context, dataset)
+        if already_valid is not None:
+            day.update(already_valid["days"][0])
+            continue
+
         activities = day["activities"]
         slots = [
             i for i, activity in enumerate(activities)
