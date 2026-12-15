@@ -230,3 +230,68 @@ def test_reorder_does_not_invent_missing_route():
 
     with patch("app.services.ai.local_repair.route_estimate", side_effect=lookup):
         assert repair_schedule(plan, context, {}) is None
+
+
+def test_reorder_keeps_unaffected_valid_day():
+    base = {
+        "dayNumber": 1,
+        "activities": [
+            {"placeId": "A", "type": "sightseeing", "startTime": "08:00", "endTime": "09:00"},
+            {"placeId": "B", "type": "sightseeing", "startTime": "09:15", "endTime": "10:15"},
+            {"placeId": "C", "type": "sightseeing", "startTime": "10:30", "endTime": "11:30"},
+            {"placeId": "D", "type": "dining", "startTime": "12:00", "endTime": "12:45"},
+        ],
+        "travelLegs": [],
+    }
+    first = deepcopy(base)
+    first["dayNumber"] = 1
+    second = deepcopy(base)
+    second["dayNumber"] = 2
+    second["activities"][0]["startTime"] = "07:00"
+    second["activities"][0]["endTime"] = "08:00"
+    plan = {"days": [first, second]}
+    context = {
+        "attractions": [
+            {"id": pid, "openingHours": "07:00 - 18:00"}
+            for pid in ("A", "B", "C")
+        ],
+        "dining": [{"id": "D", "openingHours": "11:00 - 14:00"}],
+    }
+    routes = {
+        ("A", "B"): 120,
+        ("B", "C"): 120,
+        ("C", "D"): 20,
+        ("A", "C"): 10,
+        ("C", "B"): 10,
+        ("B", "D"): 10,
+    }
+    def lookup(_dataset, origin, destination, **_kwargs):
+        duration = routes.get((origin, destination))
+        if duration is None:
+            return None
+        return {"durationMin": duration, "distanceKm": 1, "estimated": False}
+
+    # Verify that an unrelated day already repaired with a valid route remains
+    # schedulable while the broken day is reordered.
+    second["activities"] = [
+        deepcopy(second["activities"][0]),
+        deepcopy(second["activities"][2]),
+        deepcopy(second["activities"][1]),
+        deepcopy(second["activities"][3]),
+    ]
+    for index, pair in enumerate((("A", "C"), ("C", "B"), ("B", "D"))):
+        second["travelLegs"].append({
+            "fromPlaceId": pair[0], "toPlaceId": pair[1],
+            "durationMin": routes[pair], "distanceKm": 1,
+        })
+    second["activities"][1]["startTime"] = "08:15"
+    second["activities"][1]["endTime"] = "09:15"
+    second["activities"][2]["startTime"] = "09:30"
+    second["activities"][2]["endTime"] = "10:30"
+
+    with patch("app.services.ai.local_repair.route_estimate", side_effect=lookup):
+        result = repair_schedule(plan, context, {})
+
+    assert result is not None
+    assert [a["placeId"] for a in result["days"][0]["activities"]] == ["A", "C", "B", "D"]
+    assert [a["placeId"] for a in result["days"][1]["activities"]] == ["A", "C", "B", "D"]
