@@ -63,7 +63,7 @@ def _slot_window(slot):
     return 480, 1260  # sightseeing, 08:00–21:00
 
 
-def _build_day(day, context, dataset, used_other_days, previous_ids, variant):
+def _build_day(day, context, dataset, used_other_days, previous_ids, variant, limits):
     attractions = list(context.get("attractions", []))
     restaurants = list(context.get("dining", []))
     if len({p["id"] for p in attractions}) < 4 or len({p["id"] for p in restaurants}) < 2:
@@ -82,10 +82,22 @@ def _build_day(day, context, dataset, used_other_days, previous_ids, variant):
         if estimate is None:
             return None
         value = estimate.get("durationMin")
-        if (isinstance(value, (int, float)) and not isinstance(value, bool)
-                and isfinite(value) and 0 <= value <= MAX_LEG_MINUTES):
-            return ceil(value)
-        return None
+        if not (
+            isinstance(value, (int, float)) and not isinstance(value, bool)
+            and isfinite(value) and 0 <= value <= MAX_LEG_MINUTES
+        ):
+            return None
+        if limits.get("appliesTo") == "betweenActivities":
+            max_time = limits.get("maxTravelTimeMinutes")
+            max_distance = limits.get("maxDistanceKm")
+            distance = estimate.get("distanceKm")
+            if max_time is not None and value > max_time:
+                return None
+            if max_distance is not None and (
+                distance is None or distance > max_distance
+            ):
+                return None
+        return ceil(value)
 
     # Prefer the plan's own places, then unused places with recorded hours.
     # Variant rotates ties to allow genuine, different combinations.
@@ -325,6 +337,7 @@ def rebuild_candidate(plan, request, context, dataset, previous_plans=None, vari
             result = _build_day(
                 day, context, dataset, used_other_days, previous_ids,
                 variant + index,
+                request.get("limits") or request.get("travelLimits") or {},
             )
             if result is None:
                 return None
