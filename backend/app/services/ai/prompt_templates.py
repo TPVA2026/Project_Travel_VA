@@ -423,28 +423,21 @@ def build_prompt(
             if request.get("durationDays") == 1:
                 prompt_dataset.pop("hotels", None)
 
+    # Keep DATASET as the final JSON section when no other context follows;
+    # existing consumers parse it directly from the prompt.
+    from app.services.ai.context_builder import MIN_DAILY_PLACES
     prompt = (
         f"TRAVEL_REQUEST:\n{json.dumps(request, ensure_ascii=False, separators=(",", ":"))}\n\n"
-        f"DATASET:\n{json.dumps(prompt_dataset, ensure_ascii=False, separators=(",", ":"))}"
-    )
-
-    # Make the existing deterministic daily minimum explicit during the FIRST
-    # generation call, not only after the model already produced a broken plan.
-    # This is guidance, never a substitute for schema and grounding validation.
-    from app.services.ai.context_builder import MIN_DAILY_PLACES
-    prompt += (
-        "\n\nDAILY_SCHEDULE_VALIDATION_CHECKLIST:\n"
+        "DAILY_SCHEDULE_VALIDATION_CHECKLIST:\n"
         f"For EACH day choose at least {MIN_DAILY_PLACES} DISTINCT sightseeing placeIds "
         "from DATASET (count unique sightseeing placeIds, not visits). "
         "Also include at least 2 DISTINCT dining placeIds per day. "
-        "Before returning, independently count the distinct sightseeing "
-        "and dining placeIds on EVERY day, including the last day. "
-        "A repeat visit to the same place does NOT increase that count. "
-        "All selected places must match the requested destination and be "
-        "scheduled within known opening hours and with enough travel time "
-        "between consecutive activities. "
-        "If the available supported places cannot satisfy these mandatory "
-        "requirements, never fabricate placeIds, costs, routes, or hours."
+        "Before returning, independently count sightseeing and dining placeIds "
+        "on EVERY day, including the last day. "
+        "Repeated visits do not increase these counts. "
+        "Respect the requested destination, supported opening hours, and "
+        "travel times. Never fabricate placeIds, prices, routes, or hours.\n\n"
+        f"DATASET:\n{json.dumps(prompt_dataset, ensure_ascii=False, separators=(",", ":"))}"
     )
 
     if isinstance(dataset, dict) and dataset.get("mustVisitPlaceIds"):
