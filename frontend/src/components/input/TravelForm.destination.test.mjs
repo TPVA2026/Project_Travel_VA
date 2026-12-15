@@ -97,7 +97,7 @@ test("M1 destination: plain input, skipped destination goes straight to results,
       await fill("startDate", startSoon);
       await click("3 days");
       await click("Next");
-      await click("2 travelers");
+      await fill("travelerCount", "2");
       await fill("budgetAmount", "9000000");
       await click("Next");
       await click("Next");
