@@ -345,43 +345,60 @@ def prepare_generation_context(
 def try_grounded_rebuild(plan, request, context, dataset, *,
                          previous_plans=None, check_hours=True,
                          theme_hint=None):
-    """Fast, bounded deterministic recovery. Never bypass validation gates."""
+    """Fast deterministic recovery, accepting only fully grounded plans.
+
+    Try the model's limited catalog first. Large destinations may have enough
+    real nearby options only outside that prompt-sized subset; the extended
+    catalog is used locally, NEVER added to the model prompt.
+    """
     from datetime import date, timedelta
-    for variant in range(3):
-        candidate = rebuild_candidate(
-            plan, request, context, dataset,
-            previous_plans=previous_plans, variant=variant,
-        )
-        if candidate is None:
-            return None
-        problems = validate_schema(candidate)
-        if problems:
-            continue
-        problems.extend(check_grounding(
-            candidate, context, check_hours=check_hours
-        ))
-        problems.extend(check_daily_places(candidate))
-        problems.extend(check_daily_dining(candidate))
-        problems.extend(check_accommodation(candidate, request, context))
-        problems.extend(check_transfer_gaps(candidate, dataset))
-        if theme_hint:
-            problems.extend(check_candidate_metadata(candidate))
-        start_date = (request.get("travelPeriod") or {}).get("startDate")
-        if len(candidate["days"]) != request["durationDays"]:
-            problems.append("Rebuilt day count does not match durationDays")
-        if start_date:
-            expected = [
-                (date.fromisoformat(start_date) + timedelta(days=i)).isoformat()
-                for i in range(request["durationDays"])
-            ]
-            if [d["date"] for d in candidate["days"]] != expected:
-                problems.append("Rebuilt dates do not match request")
-            if [d["dayNumber"] for d in candidate["days"]] != list(
-                range(1, request["durationDays"] + 1)
-            ):
-                problems.append("Rebuilt day numbers do not match request")
-        if not problems:
-            return candidate
+
+    contexts = [context]
+    try:
+        extended = build_context(request, dataset, limit_places=False)
+        scoped_ids = supported_place_ids(context)
+        if supported_place_ids(extended) - scoped_ids:
+            contexts.append(extended)
+    except (TypeError, ValueError):
+        # Invalid catalog does not become fabricated planning evidence.
+        pass
+
+    start_date = (request.get("travelPeriod") or {}).get("startDate")
+    for repair_context in contexts:
+        for variant in range(2):
+            candidate = rebuild_candidate(
+                plan, request, repair_context, dataset,
+                previous_plans=previous_plans, variant=variant,
+            )
+            if candidate is None:
+                break
+            problems = validate_schema(candidate)
+            if problems:
+                continue
+            problems.extend(check_grounding(
+                candidate, repair_context, check_hours=check_hours
+            ))
+            problems.extend(check_daily_places(candidate))
+            problems.extend(check_daily_dining(candidate))
+            problems.extend(check_accommodation(candidate, request, repair_context))
+            problems.extend(check_transfer_gaps(candidate, dataset))
+            if theme_hint:
+                problems.extend(check_candidate_metadata(candidate))
+            if len(candidate["days"]) != request["durationDays"]:
+                problems.append("Rebuilt day count does not match durationDays")
+            if start_date:
+                expected = [
+                    (date.fromisoformat(start_date) + timedelta(days=i)).isoformat()
+                    for i in range(request["durationDays"])
+                ]
+                if [d["date"] for d in candidate["days"]] != expected:
+                    problems.append("Rebuilt dates do not match request")
+                if [d["dayNumber"] for d in candidate["days"]] != list(
+                    range(1, request["durationDays"] + 1)
+                ):
+                    problems.append("Rebuilt day numbers do not match request")
+            if not problems:
+                return candidate
     return None
 
 
