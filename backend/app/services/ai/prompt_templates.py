@@ -572,7 +572,7 @@ def build_prompt(
 COMPACT_SYSTEM_PROMPT = SYSTEM_PROMPT
 
 _COMPACT_REPLACEMENTS = {
-    "- Copy activity prices and costStatus EXACTLY from DATASET.":
+    "- Use planningPriceVnd as the representative activity amount and copy costStatus from DATASET.":
         "- Use DATASET prices to plan within the budget. Backend fills activity prices and costStatus.",
 
     "- Unknown costs are null, never zero. Do not multiply by group size.":
