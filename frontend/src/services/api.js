@@ -406,6 +406,32 @@ export function groupEvaluationReasons(evaluation, ranking, planId) {
     .map((key) => ({ key, label: TOPIC_LABELS.get(key), reasons: buckets.get(key) }))
 }
 
+/**
+ * Collapse duplicate user-visible missing-route warnings from independent
+ * schedule and travel validators. Evaluation and ranking remain untouched.
+ * Preserve all distinct legs and all non-route reasons.
+ */
+export function displayConflictReasons(groups) {
+  const seenUnknownLegs = new Set()
+  return (groups || []).flatMap((group) =>
+    (group.reasons || []).flatMap((reason) => {
+      if (
+        reason.status === 'UNVERIFIED' &&
+        ['TRANSFER_GAP', 'UNSUPPORTED_LEG'].includes(reason.code)
+      ) {
+        const message = reason.userMessage || ''
+        const match = message.match(/^No travel time is available from (.+?) to (.+?)\.?$/i)
+        if (match) {
+          const identity = `${match[1].trim().toLowerCase()}\u0000${match[2].trim().toLowerCase()}`
+          if (seenUnknownLegs.has(identity)) return []
+          seenUnknownLegs.add(identity)
+        }
+      }
+      return [{ group, reason }]
+    })
+  )
+}
+
 export function collectPlaceIds(plan) {
   const ids = new Set()
   const add = (id) => {
