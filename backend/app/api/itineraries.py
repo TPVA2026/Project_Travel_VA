@@ -584,3 +584,49 @@ def pipeline_stream(
 
     return StreamingResponse(events(), media_type='application/x-ndjson',
                              headers={'Cache-Control': 'no-cache', 'X-Accel-Buffering': 'no'})
+
+
+# TPVA-107: replace one stop and revalidate the edited itinerary.
+class ReplacePlaceBody(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    request: dict
+    plan: dict
+    dayNumber: int = Field(ge=1, strict=True)
+    activityId: str = Field(min_length=1)
+    newPlaceId: str = Field(min_length=1)
+
+
+@router.post("/replace-place")
+def replace_place_endpoint(body: ReplacePlaceBody):
+    from app.services.place_replacement import (
+        ReplacementError,
+        replace_place,
+    )
+
+    try:
+        return replace_place(
+            body.request,
+            body.plan,
+            body.dayNumber,
+            body.activityId,
+            body.newPlaceId,
+        )
+
+    except ReplacementError as exc:
+        return JSONResponse(
+            status_code=exc.status_code,
+            content={
+                "error": exc.code,
+                "message": exc.message,
+            },
+        )
+
+    except ValidationError:
+        return JSONResponse(
+            status_code=422,
+            content={
+                "error": "INVALID_INPUT",
+                "message": "Invalid itinerary data.",
+            },
+        )

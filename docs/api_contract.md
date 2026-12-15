@@ -976,3 +976,30 @@ Query: `ids` (repeatable, at most 500), `destination`, `catalog` (boolean).
 Each place carries display fields only (`id`, `name`, `nameEn`, `destinationId`, `city`,
 `address`, `openingHours`, `priceDisplay`, `description`, `intro`, `images`, and source
 metadata). Missing values stay `null`. Dataset load failure → 500.
+
+## TPVA-107 — Replace one itinerary place
+
+### Endpoint
+`POST /itineraries/replace-place`
+
+Replace one activity with a supported place, rebuild travel legs, retime the schedule, and revalidate feasibility. No LLM is called.
+
+### Request
+- `request`: complete TravelRequest
+- `plan`: complete CandidatePlan
+- `dayNumber`: positive integer
+- `activityId`: activity to replace
+- `newPlaceId`: replacement place ID
+
+### Response — HTTP 200
+Returns `request`, updated `plan`, `status`, `evaluation`, `ranking`, `warnings`, and `replacedPlace`.
+
+### Validation
+The replacement must exist in the dataset, match the activity type, belong to the selected destination, and not duplicate another scheduled place. Prices and travel evidence must come from the dataset; missing values remain null. M4 revalidates the edited plan.
+
+### Errors
+- HTTP 404: DAY_NOT_FOUND, ACTIVITY_NOT_FOUND, PLACE_NOT_FOUND.
+- HTTP 422: INVALID_INPUT, INVALID_SELECTION, SAME_PLACE, DUPLICATE_PLACE, DESTINATION_MISMATCH.
+
+### Frontend integration
+M5 should use the returned plan and evaluation rather than stale frontend calculations. The endpoint does not save changes to My Trips automatically.
