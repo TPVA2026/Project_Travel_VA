@@ -66,3 +66,33 @@ def test_upper_range_warns_without_downgrading_feasibility(m4_case):
     assert result["total_cost"] == 460
     assert result["costRange"]["max"] == 560
     assert result["budgetWarning"] is not None
+
+
+def test_hotel_range_uses_midpoint_per_room_night():
+    from app.algorithms.cost_estimates import estimated_accommodation
+
+    dataset = {"hotels": [{
+        "id": "H1", "priceType": "RANGE",
+        "priceRangeVnd": {"min": 100000, "max": 300000},
+        "capacityAdults": 2, "priceScope": "group",
+    }]}
+    request = {"durationDays": 3, "travelers": {"count": 3}}
+    item = estimated_accommodation(request, {"hotelId": "H1"}, dataset)
+    assert item["unitPriceVnd"] == 200000
+    assert item["amountVnd"] == 800000
+    assert item["estimated"] is False
+
+
+def test_transport_range_uses_midpoint_per_person():
+    from app.algorithms.cost_estimates import estimated_transport
+
+    dataset = {"transport": [{
+        "id": "T1", "from": "Ha Noi", "destinationId": "D",
+        "kindOfTransport": "bus", "priceScope": "perPerson",
+        "priceType": "RANGE",
+        "priceRangeVnd": {"min": 100000, "max": 300000},
+    }]}
+    request = {"departureLocation": "Ha Noi", "travelers": {"count": 2}}
+    item = estimated_transport(request, {"destinationId": "D"}, dataset)
+    assert item["amountVnd"] == 800000  # 200k x 2 people x return trip
+    assert item["estimated"] is False
