@@ -161,3 +161,13 @@ def test_geographic_groups_do_not_infer_missing_pairwise_route():
     for group in groups:
         all_stops = group["attractionIds"] + group["diningIds"]
         assert not ("A1" in all_stops and "A2" in all_stops)
+
+
+def test_prompt_warns_against_cross_region_transfers():
+    prompt = build_prompt(
+        {"durationDays": 3}, make_context(), compact_dataset=True
+    )
+    assert "do not mix far-apart regions" in prompt
+    assert "ACTUAL directed" in prompt
+    assert "168 minutes" in prompt
+    assert "rebuild the day" in prompt
