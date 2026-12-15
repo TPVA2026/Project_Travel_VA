@@ -25,6 +25,7 @@ from typing import Annotated, Any
 from pydantic import BaseModel, ConfigDict, Field, StrictStr, ValidationError, field_validator, model_validator
 
 from app.algorithms.validation_common import route_estimate
+from app.services.ai.indexed_routes import IndexedRoutes
 from app.services.ai.opening_hours import normalize_opening_hours
 from app.services.ai.planning_price import planning_price
 from app.services.destination_resolution import request_destination, resolve_destination_id
@@ -470,6 +471,7 @@ def build_context(
     matrix_raw = dataset.get("travel_matrix", dataset.get("travelMatrix"))
     modes = (request.get("preferences") or {}).get("transportation") or []
     transport_mode = modes[0] if modes and isinstance(modes[0], str) else None
+    indexed = IndexedRoutes(dataset)
     legs, pairs = [], set()
     for leg in _parse(_Leg, matrix_raw, "travel leg"):
         pair = (leg.from_, leg.to)
@@ -477,8 +479,10 @@ def build_context(
             continue  # only legs between retrieved places; never invent or repeat one
         pairs.add(pair)
         # Verified and estimated legs keep their numbers so the model plans enough gap.
-        if route_estimate(dataset, leg.from_, leg.to, transport_mode,
-                          use_coordinates=False) is None:
+        if indexed.estimate(
+            leg.from_, leg.to, transport_mode,
+            use_coordinates=False,
+        ) is None:
             leg = leg.model_copy(update={"durationMin": None, "distanceKm": None})
         legs.append(leg)
 
