@@ -97,3 +97,33 @@ def test_opening_hours_checked_after_m2_normalization():
 
     assert check_activity_hours(inside, place) is None
     assert check_activity_hours(outside, place) is not None
+
+
+def test_existing_plan_may_conservatively_report_no_data():
+    """Older incomplete plans must reach M4 budget evaluation instead of HTTP 422."""
+    from app.services.ai.itinerary_generator import check_grounding
+
+    context = {
+        "destinations": [{"id": "D"}],
+        "attractions": [{"id": "A", "destinationId": "D", "priceVnd": 50000}],
+        "dining": [],
+        "travelMatrix": [],
+    }
+    plan = {
+        "destinationId": "D",
+        "hotelId": None,
+        "days": [{
+            "dayNumber": 1,
+            "activities": [{
+                "activityId": "a1",
+                "placeId": "A",
+                "type": "sightseeing",
+                "startTime": "09:00",
+                "endTime": "10:00",
+                "estimatedCostVnd": None,
+                "costStatus": "NO_DATA",
+            }],
+            "travelLegs": [],
+        }],
+    }
+    assert check_grounding(plan, context) == []
