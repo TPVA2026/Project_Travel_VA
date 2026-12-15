@@ -1031,3 +1031,83 @@ Query: `ids` (repeatable, at most 500), `destination`, `catalog` (boolean).
 Each place carries display fields only (`id`, `name`, `nameEn`, `destinationId`, `city`,
 `address`, `openingHours`, `priceDisplay`, `description`, `intro`, `images`, and source
 metadata). Missing values stay `null`. Dataset load failure → 500.
+
+## TPVA-107 — Replace one itinerary place
+
+### Endpoint
+`POST /itineraries/replace-place`
+
+Replace one activity with a supported place, rebuild travel legs, retime the schedule, and revalidate feasibility. No LLM is called.
+
+### Request
+- `request`: complete TravelRequest
+- `plan`: complete CandidatePlan
+- `dayNumber`: positive integer
+- `activityId`: activity to replace
+- `newPlaceId`: replacement place ID
+
+### Response — HTTP 200
+Returns `request`, updated `plan`, `status`, `evaluation`, `ranking`, `warnings`, and `replacedPlace`.
+
+### Validation
+The replacement must exist in the dataset, match the activity type, belong to the selected destination, and not duplicate another scheduled place. Prices and travel evidence must come from the dataset; missing values remain null. M4 revalidates the edited plan.
+
+### Errors
+- HTTP 404: DAY_NOT_FOUND, ACTIVITY_NOT_FOUND, PLACE_NOT_FOUND.
+- HTTP 422: INVALID_INPUT, INVALID_SELECTION, SAME_PLACE, DUPLICATE_PLACE, DESTINATION_MISMATCH.
+
+### Frontend integration
+M5 should use the returned plan and evaluation rather than stale frontend calculations. The endpoint does not save changes to My Trips automatically.
+
+## TPVA-108 — Editing candidates in Compare
+
+### Available endpoints
+
+GET /api/v1/places?catalog=true&destination=H
+
+Returns available places for the selected destination.
+The frontend filters alternatives by activity type, destination,
+duplicate usage and other UI selection rules.
+
+POST /itineraries/replace-place
+
+### Request fields
+
+- request: complete TravelRequest
+- plan: complete CandidatePlan being edited
+- dayNumber: day containing the selected activity
+- activityId: ID of the activity being replaced
+- newPlaceId: replacement place ID
+- candidatePlans: optional array of 1 to 3 complete CandidatePlans
+
+When candidatePlans is supplied:
+- Candidate planIds must be unique.
+- The edited plan must appear exactly once.
+- The matching candidate must equal the supplied plan.
+- The selected candidate is updated and all candidates are reranked.
+- Other candidate plans remain unchanged.
+- Invalid collections return HTTP 422 with INVALID_CANDIDATES.
+
+### Response
+
+The response contains:
+- plan: updated selected CandidatePlan
+- status: updated feasibility status
+- evaluation: updated feasibility evaluation
+- ranking: recalculated ranking
+- warnings: unresolved issues
+- replacedPlace: previous and replacement place IDs
+
+### M5 integration notes
+
+Send the complete candidatePlans array from the current comparison
+state. Use the returned plan to replace only the edited candidate.
+
+Refresh the comparison ranking from the response.
+
+Do not assume a changed candidate is FEASIBLE.
+Display backend warnings and feasibility status.
+
+candidatePlans is optional for backward compatibility with TPVA-107.
+
+The endpoint does not save edited plans automatically.
