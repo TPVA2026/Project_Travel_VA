@@ -193,8 +193,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
             if isinstance(place, dict) and isinstance(place.get("id"), str):
                 places[(kind, place["id"])] = place
 
-    # Verified prices come first. When none exists, an estimate from the
-    # dataset fills the gap and is listed in estimatedItems (see cost_estimates).
+    # All numerical dataset prices use one representative-price contract.
     estimated_items = []
     estimates, evidence, range_inputs = [], [], []
     for day in candidate["days"]:
@@ -228,7 +227,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
                 low, high = _amount(price_range.get("min")), _amount(price_range.get("max"))
                 scope = price_range.get("scope", place.get("priceScope"))
                 source = price_range.get("source", place.get("source"))
-                if low is not None and (high is None or high >= low) and isinstance(source, str) and source.strip():
+                if low is not None and (high is None or high >= low):
                     factor = travelers if scope == "perPerson" else 1
                     estimates.append({"activityId": activity["activityId"], "category": category,
                                       "minVnd": low * factor, "maxVnd": high * factor if high is not None else None,
@@ -257,7 +256,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
                     priced_items.append(item)
                     verified_fixed[category] = item["amountVnd"]
     result = validate_cost_budget({"budget": budget}, {"costs": costs})
-    result["estimated"] = False  # price presence, not legacy evidence status
+    result["estimated"] = bool(estimated_items)  # non-price provisional estimates only
     result["estimatedItems"] = estimated_items
     result["pricedItems"] = priced_items
     # TPVA-95: say why the total is a lower bound; these items do not change status.
