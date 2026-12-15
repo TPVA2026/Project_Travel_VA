@@ -87,8 +87,7 @@ Hợp đồng API: `api_contract.md` mục 7.7.
 ## Chi phí — TPVA-23
 
 Tổng tiền là VND cả nhóm cho cả chuyến. Ngân sách theo người được nhân số người.
-Giá hoạt động phải khớp dữ liệu đã xác minh; thiếu phạm vi giá `priceVnd` thì
-chưa xác minh. `avgPricePerPersonVnd` được nhân số người. Không tự phân tích giá
+Giá hoạt động lấy từ giá đại diện trong dataset: FIXED giữ nguyên, RANGE lấy trung bình hai đầu mút, FROM lấy min, miễn phí rõ ràng là 0. Thiếu giá hoặc không xác định được priceScope thì vẫn chưa đủ dữ liệu. `avgPricePerPersonVnd` được nhân số người. Không tự phân tích giá
 văn bản, đoán mức vé trẻ em hoặc tự nhân số đêm cho một giá chưa rõ đơn vị.
 Transport/accommodation lấy từ `supplemental_costs` đã xác nhận cho cả chuyến.
 Chi tiết hợp đồng ở `backend/app/algorithms/README.md`.
@@ -98,10 +97,7 @@ Chi tiết hợp đồng ở `backend/app/algorithms/README.md`.
 Mọi khoản tiền đều lấy từ giá ghi trong dataset; code không tự đoán giá
 (`backend/app/algorithms/cost_estimates.py`):
 
-- Vé/bữa ăn: giá thường (`priceStatus` trống hoặc `KNOWN`) phải khớp giá AI chép
-  vào plan. Giá `ESTIMATED` có nguồn (`sourceUrl`, `source`, `priceSourceType`
-  hoặc `priceBasis`) cũng được tính, kèm cờ ước tính. Chỉ có `priceRangeVnd` mà
-  không có `priceVnd` thì vẫn là thiếu giá.
+- Vé/bữa ăn: dùng `planningPriceVnd` hoặc giá đại diện từ `priceType` và `priceRangeVnd`. Không hạ KNOWN chỉ vì nhãn `ESTIMATED` cũ. RANGE có đủ min/max được dùng để tính ngân sách theo trung điểm.
 - Khách sạn (`hotelId` của plan): giá/phòng/đêm × số phòng
   (`ceil(số người / capacityAdults)`, mặc định 2 người/phòng) × `durationDays - 1` đêm.
 - Di chuyển: vé một chiều rẻ nhất từ nơi xuất phát tới điểm đến trong
@@ -112,9 +108,7 @@ Mọi khoản tiền đều lấy từ giá ghi trong dataset; code không tự 
 - Giá không có nguồn và không phải giá thường thì không được dùng; khoản thiếu
   không bao giờ tính là 0.
 
-Kết quả có `pricedItems` (khách sạn/di chuyển theo giá thường), `estimatedItems`
-và `estimated: true` khi có khoản ước tính. Khi đó check `BUDGET` có
-`estimated: true`, `notes` có `ESTIMATED_COSTS` và UI ghi "Estimated total".
+Kết quả chi phí sử dụng giá đại diện có số. Khi tổng tại đầu trên của `costRange` vượt ngân sách nhưng tổng đại diện vẫn hợp lệ, M4 đưa `budgetWarning` mà không đổi kết luận FEASIBLE.
 
 **Ước tính tối thiểu (TPVA-95).** Tổng chi phí là cận dưới, vì ba lý do:
 
