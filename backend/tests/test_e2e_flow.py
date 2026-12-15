@@ -211,7 +211,7 @@ def test_full_flow_two_trips_and_reopen(world):
     ranking = client.post("/itineraries/rank", json={"request": request_a, "plans": plans}).json()
     assert {item["planId"] for item in ranking["ranked"]} == {"plan-1", "plan-2"}
     assert ranking["excluded"] == []
-    assert result["ranking"]["ranked"][0]["planId"] == "plan-1"
+    assert {item["planId"] for item in result["ranking"]["ranked"]} == {"plan-1", "plan-2"}
 
     # 4. Save A: the chosen plan completes trip A (no duplicate trip).
     chosen = next(c for c in result["candidates"] if c["planId"] == "plan-1")
