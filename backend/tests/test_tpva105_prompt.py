@@ -152,3 +152,20 @@ def test_initial_generation_prompt_requires_distinct_places_each_day():
     assert "including the last day" in prompt
     assert "Repeated visits do not increase these counts" in prompt
     assert "Never fabricate placeIds" in prompt
+
+
+def test_repair_prompt_restores_meal_and_day_constraints():
+    dataset = sample_dataset()
+    prompt = build_prompt(
+        {"durationDays": 3}, dataset,
+        repair_plan={"days": []},
+        repair_feedback=[{"code": "INVALID_PLAN", "message": "Wrong meal time"}],
+        compact_repair=True,
+    )
+
+    assert "Return EXACTLY the number of days" in prompt
+    assert "four DISTINCT sightseeing placeIds" in prompt
+    assert "two DISTINCT dining placeIds" in prompt
+    assert "lunch restaurant opens only after 14:00" in prompt
+    assert "zero-minute transfer" in prompt
+    assert "reorganize affected" in prompt
