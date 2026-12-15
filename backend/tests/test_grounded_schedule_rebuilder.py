@@ -187,3 +187,34 @@ def test_duplicate_plan_is_rebuilt_with_distinct_real_stops():
     assert check_grounding(current, data) == []
     assert check_daily_places(current) == []
     assert check_daily_dining(current) == []
+
+
+def test_builder_obeys_hard_between_stop_distance_limit():
+    data = catalog()
+    result = rebuild_candidate(
+        broken_plan(),
+        {
+            "durationDays": 1,
+            "limits": {
+                "appliesTo": "betweenActivities",
+                "maxDistanceKm": 0.001,
+            },
+        },
+        data, data,
+    )
+    assert result is None  # Do not silently relax user constraints.
+
+
+def test_builder_honors_minimum_visit_duration():
+    data = catalog()
+    data["attractions"][0]["minVisitMinutes"] = 120
+    result = rebuild_candidate(
+        broken_plan(), {"durationDays": 1}, data, data
+    )
+    assert result is not None
+    for activity in result["days"][0]["activities"]:
+        if activity["placeId"] != "A0":
+            continue
+        from app.algorithms.feasibility import time_to_minutes
+        assert (time_to_minutes(activity["endTime"]) -
+                time_to_minutes(activity["startTime"])) >= 120
