@@ -39,6 +39,7 @@ def replace_place(
     new_place_id,
     *,
     dataset=None,
+    candidate_plans=None,
 ):
     """Replace one stop, rebuild travel legs, retime and re-evaluate."""
 
@@ -69,6 +70,40 @@ def replace_place(
         raise ReplacementError(
             "INVALID_SELECTION", "Invalid stop selection."
         )
+
+    if candidate_plans is not None:
+        if not isinstance(candidate_plans, list) or not 1 <= len(candidate_plans) <= 3:
+            raise ReplacementError(
+                "INVALID_CANDIDATES", "Provide 1 to 3 candidate plans."
+            )
+        try:
+            pool = [
+                CandidatePlan.model_validate(item).model_dump(mode="json")
+                for item in candidate_plans
+            ]
+        except ValidationError as exc:
+            raise ReplacementError(
+                "INVALID_CANDIDATES", "Invalid candidate plans."
+            ) from exc
+
+        ids = [item["planId"] for item in pool]
+        if len(set(ids)) != len(ids) or ids.count(original["planId"]) != 1:
+            raise ReplacementError(
+                "INVALID_CANDIDATES",
+                "Candidates must have unique IDs and include the edited plan.",
+            )
+
+        selected = next(
+            item for item in pool
+            if item["planId"] == original["planId"]
+        )
+        if selected != original:
+            raise ReplacementError(
+                "INVALID_CANDIDATES",
+                "Selected candidate does not match the supplied plan.",
+            )
+
+        candidate_plans = pool
 
     revised = deepcopy(original)
 
@@ -191,6 +226,7 @@ def replace_place(
         request,
         revised,
         dataset=dataset,
+        candidate_plans=candidate_plans,
     )
 
     warnings = []
