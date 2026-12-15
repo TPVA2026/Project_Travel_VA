@@ -216,7 +216,7 @@ def test_generate_evaluate_rank_pipeline(pipeline, case):
     ranking = ranked.json()
     assert ranking["unscored"] == []
     if case == "valid":
-        assert [item["planId"] for item in ranking["ranked"]] == [plan["planId"]]
+        assert [item["planId"] for item in ranking["ranked"]] == [generated.json()["plan"]["planId"]]
         assert ranking["excluded"] == []
     else:
         assert ranking["ranked"] == []
