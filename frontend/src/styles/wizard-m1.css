@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .plan-page {
-  gap: 16px;
+  gap: 10px;
 }
 
 .plan-page .plan-intro {
@@ -11,7 +11,7 @@
 }
 
 .plan-page .question-form {
-  padding: 24px 30px 20px;
+  padding: 10px 30px 12px;
 }
 
 .plan-page .question-form .request-art {
@@ -21,17 +21,17 @@
 }
 
 .plan-page .question-form .request-question {
-  margin-top: 6px;
+  margin-top: 0;
 }
 
 .plan-page .question-form .request-question-body {
-  margin-top: 16px;
-  gap: 14px;
+  margin-top: 6px;
+  gap: 12px;
 }
 
 .plan-page .question-form .request-actions {
-  margin-top: 18px;
-  gap: 10px;
+  margin-top: 0;
+  gap: 0;
 }
 
 /* Province combobox downward panel & clear button */
@@ -79,24 +79,20 @@
   outline-offset: 2px;
 }
 
-/* Bold active/selected question highlight in right summary panel */
-.plan-page .question-form .request-thread-pair.is-current .request-thread-q,
-.plan-page .question-form .request-thread-item.is-current .request-thread-q,
-.plan-page .question-form .wizard-thread-bubble.is-active {
-  background: #172f49;
-  border: 1px solid #172f49;
-  border-color: #172f49;
-  color: #ffffff;
-  font-weight: 800;
-  box-shadow: 0 4px 12px rgba(23, 47, 73, 0.22);
+/* Active/current question+answer pair frame in right chat bubble panel */
+.plan-page .question-form .request-thread-pair.is-current {
+  padding: 6px 8px;
+  border: 1px solid var(--rv-terra);
+  border-radius: 16px;
+  background: rgba(150, 80, 32, 0.07);
+  box-shadow: 0 2px 10px rgba(150, 80, 32, 0.1);
 }
 
 .plan-page .question-form .request-thread-item.is-current {
-  padding: 6px;
-  border: 1.5px solid #172f49;
-  border-radius: 14px;
-  background: rgba(23, 47, 73, 0.06);
-  box-shadow: 0 0 0 2px rgba(23, 47, 73, 0.14);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 /* Step 3: Explicit checkbox/radio indicators & section hints */
@@ -243,13 +239,6 @@
   font-weight: 800;
 }
 
-.budget-suggestion-note {
-  margin: 0;
-  color: var(--rv-muted);
-  font-size: 0.78rem;
-  line-height: 1.4;
-}
-
 .budget-tier-pills {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -262,8 +251,8 @@
   align-items: flex-start;
   justify-content: center;
   gap: 3px;
-  min-height: 60px;
-  padding: 10px 10px;
+  min-height: 54px;
+  padding: 8px 12px;
   border: 1px solid var(--rv-line-strong);
   border-radius: 10px;
   background: var(--rv-sand);
@@ -317,9 +306,9 @@
 .review-trip-name-box {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
   width: 100%;
-  padding: 12px 16px;
+  padding: 10px 14px;
   border-radius: 14px;
   background: var(--rv-sand);
   text-align: left;
@@ -333,8 +322,8 @@
 
 .plan-page .planner.question-form input.review-trip-name-input {
   width: 100%;
-  min-height: 42px;
-  padding: 9px 12px;
+  min-height: 38px;
+  padding: 7px 12px;
   border: 1px solid var(--rv-line-strong);
   border-radius: 10px;
   background: #ffffff;
@@ -350,252 +339,94 @@
   outline-offset: 1px;
 }
 
-.wizard-summary-panel.boarding-pass-panel {
-  position: relative;
-  justify-content: flex-start;
-  width: 100%;
-  min-height: 0;
-  gap: 0;
-  padding: 0;
-  border: 1px solid #efe9df;
-  border-radius: 20px;
-  background: #f8f5ef;
-  overflow: visible;
+.plan-page .question-form .request-thread.wizard-thread {
+  gap: 8px;
 }
 
-.boarding-pass-ticket-header {
+.plan-page .question-form .request-thread-pair {
   display: flex;
   flex-direction: column;
-  gap: 7px;
-  padding: 15px 18px 17px;
-  border-radius: 19px 19px 0 0;
-  background: #16263b;
-  color: #ffffff;
-}
-
-.boarding-pass-ticket-label {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 16px;
-  letter-spacing: 0.01em;
-}
-
-.boarding-pass-status {
-  padding: 3px 8px;
-  border-radius: 999px;
-  background: #ffffff;
-  color: #16263b;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 15px;
-}
-
-.plan-page .planner .boarding-pass-title {
-  display: block;
-  margin: 0;
-  color: #ffffff;
-  font-size: 25px;
-  font-weight: 700;
-  line-height: 33px;
-  letter-spacing: -0.01em;
-}
-
-.plan-page .question-form .request-thread.wizard-thread.boarding-pass-summary {
   gap: 4px;
-  padding: 10px 14px 12px;
-  background: #f8f5ef;
 }
 
-.plan-page .question-form .request-thread-pair.boarding-pass-answer {
-  animation: none;
-}
-
-.plan-page .question-form .boarding-pass-answer-button,
-.plan-page .question-form .boarding-pass-answer-placeholder {
+.plan-page .question-form .wizard-thread-bubble-pair {
   display: flex;
   flex-direction: column;
-  align-self: stretch;
-  gap: 5px;
-  width: 100%;
-  max-width: none;
-  box-sizing: border-box;
-  padding: 10px 12px;
-  border: 1px solid transparent;
-  border-radius: 10px;
-  background: #ffffff;
-  color: #172f49;
-  text-align: left;
-}
-
-.plan-page .question-form .boarding-pass-answer-button:hover,
-.plan-page .question-form .boarding-pass-answer-button.is-current,
-.plan-page .question-form .boarding-pass-answer-placeholder.is-active {
-  padding: 10px 12px;
-  border: 1px solid transparent;
-  background: #ffffff;
-  color: #172f49;
-  box-shadow: none;
-}
-
-.plan-page .question-form .boarding-pass-answer-button:focus-visible {
-  outline: 3px solid rgba(164, 91, 40, 0.45);
-  outline-offset: 2px;
-}
-
-.plan-page .question-form .boarding-pass-answer-placeholder.is-upcoming {
-  background: #f3efe8;
-  color: #566371;
-}
-
-.boarding-pass-answer-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  align-items: stretch;
+  gap: 4px;
   width: 100%;
 }
 
-.boarding-pass-answer-label {
-  color: #4e5d6c;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 16px;
+.plan-page .question-form .request-thread-item {
+  gap: 4px;
 }
 
-.boarding-pass-edit {
-  flex: none;
-  color: var(--rv-terra-dark);
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 18px;
-}
-
-.boarding-pass-edit.is-current-tag {
-  padding: 1px 8px;
-  border-radius: 999px;
-  background: var(--rv-terra-soft);
-  color: var(--rv-terra-dark);
-  font-weight: 700;
-}
-
-.boarding-pass-answer-body {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  width: 100%;
-  min-width: 0;
-}
-
-.boarding-pass-value-main {
-  color: #172f49;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 21px;
-  overflow-wrap: anywhere;
-}
-
-.boarding-pass-value-sub {
-  color: #172f49;
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 19px;
-  overflow-wrap: anywhere;
-}
-
-.plan-page .question-form .boarding-pass-route-value {
-  display: flex;
-  align-self: stretch;
-  align-items: center;
-  width: 100%;
-  max-width: none;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  color: #172f49;
-  font-size: 15px;
-  font-weight: 700;
-  line-height: 20px;
-}
-
-.plan-page .question-form .boarding-pass-route-value .request-route-text {
-  display: flex;
-  flex-wrap: nowrap;
+.plan-page .question-form .request-thread-q {
+  display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-  width: 100%;
-}
-
-.plan-page .question-form .boarding-pass-route-value .bp-route-stop {
-  display: flex;
-  flex: 1 1 0;
-  flex-direction: column;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.plan-page .question-form .boarding-pass-route-value .bp-route-stop::before {
-  content: attr(data-label);
-  color: #4e5d6c;
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 15px;
-}
-
-.plan-page .question-form .boarding-pass-route-value .request-thread-plane {
-  flex: 0 0 auto;
-  width: 15px;
-  height: 15px;
-  color: #8c5a3c;
-}
-
-.boarding-pass-perforation {
-  position: relative;
-  display: flex;
-  align-items: center;
-  height: 1px;
-  padding: 0 17px;
-}
-
-.boarding-pass-perforation > span {
-  flex: 1;
-  border-top: 1px dashed #d7d1c5;
-}
-
-.boarding-pass-perforation::before,
-.boarding-pass-perforation::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
+  align-self: flex-start;
+  max-width: 88%;
+  padding: 4px 12px;
+  border: 1px solid var(--rv-line);
+  border-radius: 14px 14px 14px 4px;
   background: #ffffff;
-  transform: translateY(-50%);
+  color: var(--rv-terra-dark);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.38;
 }
 
-.boarding-pass-perforation::before {
-  left: -10px;
+.plan-page .question-form .request-thread-pair.is-upcoming:not(.is-current) .request-thread-q {
+  opacity: 0.78;
 }
 
-.boarding-pass-perforation::after {
-  right: -10px;
+.plan-page .question-form .request-thread-a {
+  align-self: flex-end;
+  max-width: 88%;
+  padding: 4px 12px;
+  border-radius: 14px 14px 4px 14px;
+  background: var(--rv-terra);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.38;
+  box-shadow: var(--rv-shadow-sm);
 }
 
-.boarding-pass-stub {
-  padding: 15px 18px 16px;
+.plan-page .question-form .request-thread-a.is-pending {
+  border: 1px dashed color-mix(in srgb, var(--rv-terra) 42%, transparent);
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+  box-shadow: none;
+  font-weight: 600;
 }
 
-.boarding-pass-stub .wizard-summary-note {
-  margin: 0;
-  color: #566371;
+.wizard-chat-current-pill {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--rv-terra);
+  color: #ffffff;
   font-size: 12px;
-  line-height: 17.4px;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+.plan-page .question-form .request-thread-edit {
+  margin-left: 2px;
+  color: #ffffff;
+  opacity: 0.85;
+}
+
+.wizard-route-answer {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.wizard-summary-panel .wizard-summary-note {
+  color: #4e5d6c;
 }
 
 .wizard-stage.wizard-stage--review {
@@ -603,7 +434,8 @@
 }
 
 .wizard-stage.wizard-stage--review .request-question {
-  max-width: 520px;
+  max-width: 560px;
+  margin: 0 auto;
 }
 
 @media (max-width: 640px) {
@@ -615,7 +447,7 @@
 .request-route-swap-row {
   display: flex;
   justify-content: flex-end;
-  margin: -6px 0;
+  margin: 0;
 }
 
 .request-route-swap {
@@ -644,4 +476,393 @@
 .request-route-swap:focus-visible {
   outline: 3px solid rgba(150, 80, 32, 0.4);
   outline-offset: 2px;
+}
+
+/* Content-driven height, compact spacing & hidden scrollbars */
+.main:has(.plan-page) {
+  padding-top: 8px;
+  padding-bottom: 12px;
+}
+
+.plan-page {
+  gap: 8px;
+}
+
+.plan-page .question-form .wizard-summary-panel {
+  min-height: auto;
+}
+
+.plan-page .question-form .request-thread.wizard-thread {
+  max-height: none;
+  overflow-y: visible;
+}
+
+html,
+body,
+.shell:has(.plan-page),
+.plan-page .question-form .request-thread,
+.question-form .request-city-panel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+.shell:has(.plan-page)::-webkit-scrollbar,
+.plan-page .question-form .request-thread::-webkit-scrollbar,
+.question-form .request-city-panel::-webkit-scrollbar {
+  display: none;
+}
+
+.plan-page .question-form .request-footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.plan-page .question-form .request-footer-left {
+  justify-self: start;
+}
+
+.plan-page .question-form .request-footer-center {
+  justify-self: center;
+}
+
+.plan-page .question-form .request-footer-right {
+  justify-self: end;
+}
+
+/* Step 4 unified Notes composer with inline Interest keyword tags */
+.notes-composer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(23, 47, 73, 0.04);
+  overflow: hidden;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.notes-composer:focus-within {
+  border-color: var(--rv-terra);
+  box-shadow: 0 0 0 3px rgba(164, 91, 40, 0.14);
+}
+
+.notes-composer.is-invalid {
+  border-color: var(--rv-red);
+}
+
+.notes-tag-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--rv-line);
+  background: #ffffff;
+}
+
+.notes-tag-label {
+  color: var(--rv-ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-right: 2px;
+}
+
+.plan-page .planner.question-form .notes-interest-tag {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 28px;
+  padding: 4px 10px;
+  border: 1px solid #e2e5ea;
+  border-radius: 7px;
+  background: #fafafa;
+  color: #7a8594;
+  font-size: 0.79rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.plan-page .planner.question-form .notes-interest-tag:not(.is-selected):hover {
+  border: 1px dashed var(--rv-terra);
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+}
+
+.plan-page .planner.question-form .notes-interest-tag.is-selected {
+  border: 1px solid var(--rv-terra);
+  background: var(--rv-terra-soft);
+  color: var(--rv-terra-dark);
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px var(--rv-terra);
+}
+
+.plan-page .planner.question-form .notes-interest-tag.is-selected:hover {
+  border-color: var(--rv-terra-dark);
+  background: color-mix(in srgb, var(--rv-terra-soft) 82%, var(--rv-terra) 12%);
+  color: var(--rv-terra-dark);
+}
+
+.notes-tag-check {
+  font-size: 0.76rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.notes-interest-tag:has(input:focus-visible) {
+  outline: 2px solid rgba(164, 91, 40, 0.45);
+  outline-offset: 2px;
+}
+
+.plan-page .planner.question-form .notes-interest-tag input.notes-interest-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  opacity: 0;
+}
+
+.notes-tag-prefix {
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+.notes-tag-remove {
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0.92;
+}
+
+.plan-page .question-form button.notes-clear-tags {
+  min-height: 28px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #2563eb;
+  font: inherit;
+  font-size: 0.79rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.plan-page .question-form button.notes-clear-tags:hover {
+  background: rgba(37, 99, 235, 0.08);
+  text-decoration: underline;
+}
+
+.plan-page .question-form button.notes-clear-tags:focus-visible {
+  outline: 2px solid rgba(37, 99, 235, 0.45);
+  outline-offset: 2px;
+}
+
+.plan-page .planner.question-form .notes-composer textarea.request-describe {
+  width: 100%;
+  min-height: 112px;
+  padding: 12px 14px 4px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.plan-page .planner.question-form .notes-composer textarea.request-describe:focus,
+.plan-page .planner.question-form .notes-composer textarea.request-describe:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.notes-composer-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 2px 14px 8px;
+}
+
+.plan-page .question-form .notes-composer-footer .request-char-count {
+  margin: 0;
+  color: #7c8594;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.wizard-style-answer {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.wizard-style-answer-main {
+  font-weight: 700;
+}
+
+.wizard-style-answer-note {
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 0.76rem;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.35;
+  opacity: 0.94;
+}
+
+/* Step 3 balanced spacing & whole-form typography consistency */
+.plan-page .question-form #request-step-2 .request-question-body {
+  gap: 12px;
+}
+
+.plan-page .question-form .request-travelers-card {
+  gap: 8px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: var(--rv-sand);
+}
+
+.plan-page .question-form .request-budget {
+  gap: 10px;
+  padding: 14px 18px;
+}
+
+.plan-page .planner.question-form #request-step-2 input.request-tile-input:not([type="radio"]) {
+  min-height: 44px;
+  padding: 10px 14px;
+}
+
+.budget-amount-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.plan-page .planner.question-form #request-step-2 .budget-amount-row input#budgetAmount {
+  flex: 1 1 200px;
+  width: auto;
+  min-width: 0;
+}
+
+.plan-page .question-form .budget-per-person-hint {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--rv-line);
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--rv-terra-dark);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+@media (max-width: 540px) {
+  .plan-page .question-form .budget-per-person-hint {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.plan-page .question-form .request-actions {
+  position: sticky;
+  right: auto;
+  left: auto;
+  bottom: var(--request-keyboard-offset, 0px);
+  z-index: 90;
+  width: calc(100% + 60px);
+  margin: 12px -30px -12px;
+  padding: 10px 30px max(11px, env(safe-area-inset-bottom));
+  border-top: 1px solid #e7e3da;
+  border-radius: 0 0 20px 20px;
+  background: #ffffff;
+  box-shadow: 0 -4px 14px rgba(23, 47, 73, 0.04);
+}
+
+.plan-page .question-form .request-footer {
+  width: 100%;
+  padding-top: 0;
+}
+
+.plan-page .question-form .request-progress {
+  margin: 12px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--rv-line);
+}
+
+.plan-page .question-form .bus-motion-lane {
+  height: 32px;
+}
+
+.shell:has(.plan-page) {
+  padding-bottom: var(--request-keyboard-offset, 0px);
+}
+
+.plan-page .question-form .request-review {
+  padding: 4px 16px;
+}
+
+.plan-page .question-form .request-review > div {
+  min-height: 40px;
+  padding: 4px 0;
+}
+
+.plan-page .planner.simple-request-form #budgetSlider {
+  min-height: 32px;
+  margin: 2px 0;
+}
+
+.plan-page .question-form .field-label-row {
+  align-items: baseline;
+}
+
+.plan-page .question-form .field-label-row label,
+.plan-page .question-form .field-label-row .request-section-hint {
+  margin: 0;
+}
+
+.plan-page .question-form .request-pace-section {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* Unified label scale (0.84rem, 700) across Steps 1–5 */
+.plan-page .question-form .field > label,
+.plan-page .question-form .field-label-row label,
+.plan-page .question-form .field > span:not(.error):not(.request-section-hint):not(.request-question-hint),
+.plan-page .question-form .request-budget > label,
+.plan-page .question-form .request-section-label,
+.plan-page .question-form .request-pace-label,
+.plan-page .question-form .review-trip-name-box label {
+  margin: 0;
+  color: #16263b;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* Unified text input size (0.92rem, Inter) across Steps 1–5 */
+.plan-page .planner.question-form input.request-tile-input:not([type="radio"]),
+.plan-page .planner.question-form .request-date-control input:not([type="radio"]),
+.plan-page .planner.question-form input.review-trip-name-input {
+  font-family: inherit;
+  font-size: 0.92rem;
 }

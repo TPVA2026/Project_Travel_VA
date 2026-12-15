@@ -295,6 +295,34 @@ def rank_plans(evaluations, interests, tags_by_plan, selected_history=None,
                            trip_time_limit_minutes)["ranked"]
 
 
+def attraction_index(dataset):
+    """Map attraction id -> record, plus the ids that appear more than once."""
+    places, duplicate_ids = {}, set()
+    for place in dataset.get("attractions", []):
+        place_id = place.get("id")
+        if place_id in places:
+            duplicate_ids.add(place_id)
+        places[place_id] = place
+    return places, duplicate_ids
+
+
+def verified_attraction(place_id, places, duplicate_ids):
+    """The attraction usable for tags, or None (unknown, duplicated or unverified)."""
+    place = places.get(place_id)
+    if (place is None or place_id in duplicate_ids
+            or "unverified" in str(place.get("source", "")).lower()):
+        return None
+    return place
+
+
+def attraction_interest_tags(place):
+    """culture/nature/relaxation tags from metadata; None when missing or invalid."""
+    raw_tags = place.get("interestTags")
+    if not isinstance(raw_tags, list) or any(tag not in INTEREST_TYPES for tag in raw_tags):
+        return None
+    return raw_tags
+
+
 def _candidate_tags(plan, dataset, interests):
     """Lấy nhãn từ attractions đã xác minh; không suy nhãn từ tên/reason của AI.
 
@@ -305,27 +333,20 @@ def _candidate_tags(plan, dataset, interests):
     weights = _interest_weights(interests)
     tags = set()
     missing = []
-    places = {}
-    duplicate_ids = set()
-    for place in dataset.get("attractions", []):
-        place_id = place.get("id")
-        if place_id in places:
-            duplicate_ids.add(place_id)
-        places[place_id] = place
+    places, duplicate_ids = attraction_index(dataset)
     for day in plan["days"]:
         for activity in day["activities"]:
             if activity["type"] != "sightseeing":
                 continue
             place_id = activity["placeId"]
-            place = places.get(place_id)
-            if place is None or place_id in duplicate_ids or "unverified" in str(place.get("source", "")).lower():
+            place = verified_attraction(place_id, places, duplicate_ids)
+            if place is None:
                 missing.append(place_id)
                 continue
             tags.add("sightseeing")
             if any(kind != "sightseeing" for kind in weights):
-                raw_tags = place.get("interestTags")
-                if (not isinstance(raw_tags, list)
-                        or any(tag not in INTEREST_TYPES for tag in raw_tags)):
+                raw_tags = attraction_interest_tags(place)
+                if raw_tags is None:
                     missing.append(place_id)
                     continue
                 tags.update(raw_tags)

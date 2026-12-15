@@ -266,21 +266,32 @@ export async function fetchDestinationPlaceCatalog(destination) {
   return body.places;
 }
 
+const inFlightPlaceCatalog = new Map();
+
 export async function fetchPlaceCatalog({ ids, destination } = {}) {
   if (!Array.isArray(ids) || ids.length === 0) return [];
   const uniqueIds = [...new Set(ids.map(String))];
-  const places = [];
-  for (let offset = 0; offset < uniqueIds.length; offset += 100) {
-    const query = new URLSearchParams();
-    if (destination) query.set('destination', destination);
-    uniqueIds.slice(offset, offset + 100).forEach((id) => query.append('ids', id));
-    const response = await fetch(apiUrl(`/api/v1/places?${query}`), { cache: "no-store" });
-    if (!response.ok) throw new Error('Could not load the place name catalog.');
-    const body = await response.json();
-    if (!Array.isArray(body.places)) throw new Error('The place catalog is invalid.');
-    places.push(...body.places);
-  }
-  return places;
+  const requestKey = `${destination || ''}::${[...uniqueIds].sort().join(',')}`;
+  const existing = inFlightPlaceCatalog.get(requestKey);
+  if (existing) return existing;
+  const promise = (async () => {
+    const places = [];
+    for (let offset = 0; offset < uniqueIds.length; offset += 100) {
+      const query = new URLSearchParams();
+      if (destination) query.set('destination', destination);
+      uniqueIds.slice(offset, offset + 100).forEach((id) => query.append('ids', id));
+      const response = await fetch(apiUrl(`/api/v1/places?${query}`), { cache: "no-store" });
+      if (!response.ok) throw new Error('Could not load the place name catalog.');
+      const body = await response.json();
+      if (!Array.isArray(body.places)) throw new Error('The place catalog is invalid.');
+      places.push(...body.places);
+    }
+    return places;
+  })().finally(() => {
+    inFlightPlaceCatalog.delete(requestKey);
+  });
+  inFlightPlaceCatalog.set(requestKey, promise);
+  return promise;
 }
 
 const VALID_STATUSES = new Set(['FEASIBLE', 'INFEASIBLE', 'UNVERIFIED'])
@@ -713,6 +724,16 @@ export function formatReason(reason, context = {}) {
   }
 }
 
+/** Bearer header for a signed-in user; empty when there is no valid token. */
+function authHeaders() {
+  try {
+    const token = getAuthToken()
+    return token ? { Authorization: `Bearer ${token}` } : {}
+  } catch {
+    return {}
+  }
+}
+
 async function requestJson(path, payload, opts = {}) {
   const timeoutMs = Number(opts.timeoutMs) || 0
   const controller = timeoutMs > 0 ? new AbortController() : null
@@ -723,7 +744,7 @@ async function requestJson(path, payload, opts = {}) {
   try {
     res = await fetch(apiUrl(path), {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", ...(opts.auth ? authHeaders() : {}) },
       body: JSON.stringify(payload),
       signal: controller?.signal,
     })
@@ -771,7 +792,9 @@ export async function evaluateItinerary(request, plan) {
 }
 
 export async function rankItineraries(request, plans) {
-  return requestJson("/itineraries/rank", { request, plans })
+  // TPVA-140: signed-in ranking uses the account's saved trips (alpha), the same
+  // as the pipeline stream, so re-ranking after an edit keeps the same scores.
+  return requestJson("/itineraries/rank", { request, plans }, { auth: true })
 }
 
 export async function evaluateCandidatePlan(request, plan) {
@@ -800,7 +823,9 @@ export function persistEditedCandidateInSession(planId, updatedPlan, evaluation,
     if (!saved || typeof saved !== "object") return false
 
     const targetId = String(planId)
-    const nextStatus = evaluation?.status || updatedPlan?.status || null
+    const nextStatus = updatedPlan?.feasibilityOverride
+      ? updatedPlan.status
+      : evaluation?.status || updatedPlan?.status || null
 
     if (saved.pipeline && Array.isArray(saved.pipeline.candidates)) {
       saved.pipeline = {
@@ -856,6 +881,7 @@ export function normalizePipelineError(error, stage = "pipeline") {
     serverCode === "NO_CANDIDATES" ||
     serverCode === "INSUFFICIENT_CANDIDATES"
   ) code = "NO_CANDIDATES"
+  else if (serverCode === "NETWORK") code = "NETWORK"
   else if (status === 504 || serverCode === "TIMEOUT") code = "TIMEOUT"
   else if (status === 429 || serverCode === "RATE_LIMIT") code = "RATE_LIMIT"
   else if (status === 503) code = "AI_BUSY"
@@ -1175,7 +1201,11 @@ export async function streamItineraryPipeline(payload, opts = {}) {
     const event = JSON.parse(line)
     opts.onEvent?.(event)
     if (event.type === 'complete') finalResult = event.result
-    if (event.type === 'error') throw pipelineError(event.code, event.message)
+    if (event.type === 'error') {
+      throw pipelineError(event.code, event.message, {
+        details: event.details,
+      })
+    }
   }
   try {
     while (true) {

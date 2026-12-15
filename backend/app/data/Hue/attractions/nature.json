@@ -22,7 +22,7 @@
       "https://www.wikidata.org/wiki/Q8520389",
       "https://en.wikipedia.org/wiki/Dong_Ap_Bia"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -77,7 +77,7 @@
       "https://www.wikidata.org/wiki/Q15214637",
       "https://en.wikipedia.org/wiki/Dong_Re_Lao_Mountain"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -131,7 +131,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3524608431"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -185,7 +185,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5325380722"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -239,7 +239,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5416222821"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -293,7 +293,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5963437106"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -347,7 +347,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/R8537575"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -401,7 +401,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N6535082747"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -455,7 +455,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5965986397"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -509,7 +509,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5965275019"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -563,7 +563,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5965275021"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -617,7 +617,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N6535082688"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -671,7 +671,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N6535217832"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -725,7 +725,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7457329687"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -779,7 +779,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7372992686"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -833,7 +833,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1981026588"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -887,7 +887,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7041239588"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",

@@ -30,18 +30,8 @@ const STEP_PRIMARY_ID = {
   [STYLE]: "styleCultural",
   [REVIEW]: "tripName",
 };
-const TRAVELER_OPTIONS = [
-  { value: "1", label: "traveler" },
-  { value: "2", label: "travelers" },
-  { value: "3", label: "travelers" },
-  { value: "4+", label: "group" },
-];
 const DESCRIPTION_PLACEHOLDER = [
-  "For example:",
-  "We love seafood but would rather avoid spicy food.",
-  "We prefer taxis and short walks over motorbikes.",
-  "We enjoy culture, nature and slow mornings.",
-  "One of us is an older adult, so an easy pace helps.",
+  "We love seafood but would rather avoid spicy food. One of us is an older adult, so an easy pace helps.",
   "Ideally no more than 50 km or about an hour of travel per day.",
 ].join("\n");
 // Which question owns each field, for step validation and error routing.
@@ -274,10 +264,10 @@ function RoutePlane({ className = "request-plane" }) {
 function RouteText({ from, to }) {
   return (
     <span className="request-route-text">
-      <span className="bp-route-stop" data-label="FROM">{from}</span>
+      <span>{from}</span>
       <RoutePlane className="request-thread-plane" />
       <span className="visually-hidden"> to </span>
-      <span className="bp-route-stop" data-label="TO">{to}</span>
+      <span>{to}</span>
     </span>
   );
 }
@@ -460,7 +450,6 @@ export default function TravelForm({ onValidated } = {}) {
   const [returnStep, setReturnStep] = useState(null);
   const [formErrorFocus, setFormErrorFocus] = useState(0);
   const [focusRequest, setFocusRequest] = useState(null);
-  const [groupExpanded, setGroupExpanded] = useState(() => Number(initialData?.values?.travelerCount ?? "") >= 4);
   const hasInteractedRef = useRef(Boolean(initialData?.fromDraft));
   const prevBudgetRef = useRef(initialData?.values?.budgetAmount ?? formSeed.budgetAmount ?? "");
   const budgetTouchedRef = useRef(Boolean(initialData?.budgetTouched));
@@ -470,6 +459,83 @@ export default function TravelForm({ onValidated } = {}) {
   useEffect(() => {
     if (formErrorFocus > 0) formRef.current?.querySelector("#request-form-error")?.focus();
   }, [formErrorFocus]);
+
+  useEffect(() => {
+    const form = formRef.current;
+    if (!form) return undefined;
+
+    const scrollFocusedIntoView = () => {
+      const focused = document.activeElement;
+      if (!focused || !form.contains(focused)) return;
+      const scrollRegion = form.querySelector(".wizard-scroll-region");
+      if (scrollRegion && !scrollRegion.contains(focused)) return;
+      const actions = form.querySelector(".request-actions");
+      const viewport = window.visualViewport;
+      const viewportHeight = viewport?.height ?? window.innerHeight;
+      const barTop = actions?.getBoundingClientRect().top || viewportHeight;
+      const headerBottom = 84;
+      const bottomClearance = 28;
+      const focusedRect = focused.getBoundingClientRect();
+      if (!focusedRect.height && !focusedRect.width) return;
+      if (focusedRect.bottom > barTop - bottomClearance) {
+        window.scrollBy?.(0, focusedRect.bottom - (barTop - bottomClearance));
+      } else if (focusedRect.top < headerBottom) {
+        window.scrollBy?.(0, focusedRect.top - headerBottom);
+      }
+    };
+
+    const updateBarMetrics = () => {
+      const viewport = window.visualViewport;
+      const layoutHeight = window.innerHeight;
+      const viewportHeight = viewport?.height ?? layoutHeight;
+      const viewportBottom = (viewport?.offsetTop ?? 0) + viewportHeight;
+      const keyboardOffset = Math.max(0, Math.round(layoutHeight - viewportBottom));
+      const actions = form.querySelector(".request-actions");
+      const actionHeight = Math.ceil(actions?.getBoundingClientRect().height ?? 0);
+      const shell = form.closest(".shell");
+      if (actionHeight > 0 && shell) {
+        shell.style.setProperty("--request-actions-height", `${actionHeight}px`);
+      }
+      if (shell) {
+        shell.style.setProperty("--request-keyboard-offset", `${keyboardOffset}px`);
+      }
+      form.style.setProperty("--request-keyboard-offset", `${keyboardOffset}px`);
+      if (keyboardOffset > 80) scrollFocusedIntoView();
+    };
+
+    const onFocusIn = () => {
+      if (typeof window.requestAnimationFrame === "function") {
+        window.requestAnimationFrame(() => {
+          updateBarMetrics();
+          scrollFocusedIntoView();
+        });
+      } else {
+        updateBarMetrics();
+        scrollFocusedIntoView();
+      }
+    };
+
+    updateBarMetrics();
+    const viewport = window.visualViewport;
+    const actions = form.querySelector(".request-actions");
+    const resizeObserver = typeof ResizeObserver === "function" ? new ResizeObserver(updateBarMetrics) : null;
+    if (actions) resizeObserver?.observe(actions);
+    window.addEventListener("resize", updateBarMetrics);
+    viewport?.addEventListener("resize", updateBarMetrics);
+    viewport?.addEventListener("scroll", updateBarMetrics);
+    form.addEventListener("focusin", onFocusIn);
+
+    return () => {
+      resizeObserver?.disconnect();
+      window.removeEventListener("resize", updateBarMetrics);
+      viewport?.removeEventListener("resize", updateBarMetrics);
+      viewport?.removeEventListener("scroll", updateBarMetrics);
+      form.removeEventListener("focusin", onFocusIn);
+      const shell = form.closest(".shell");
+      shell?.style.removeProperty("--request-actions-height");
+      shell?.style.removeProperty("--request-keyboard-offset");
+    };
+  }, []);
 
   // "New trip" can fire on the current page; reset the mounted form immediately.
   useEffect(() => {
@@ -491,35 +557,36 @@ export default function TravelForm({ onValidated } = {}) {
     const primary = STEP_PRIMARY_ID[focusRequest.step] ? section?.querySelector(`#${STEP_PRIMARY_ID[focusRequest.step]}`) : null;
     const fallbackPrimary = primary && primary.type !== "hidden" && !primary.disabled ? primary : null;
     (control || section?.querySelector("[data-step-focus]:not([disabled])") || fallbackPrimary)?.focus({ preventScroll: true });
-
-    const adjustScroll = () => {
-      const scrollTarget = formRef.current?.querySelector(".request-topbar") || formRef.current?.closest(".plan-panel") || section || formRef.current;
-      if (typeof scrollTarget?.scrollIntoView !== "function") return;
-      const rect = scrollTarget.getBoundingClientRect?.();
-      const isMobile = typeof window !== "undefined" && Boolean(window.matchMedia?.("(max-width: 1040px)")?.matches);
-      const clearance = isMobile ? 76 : 84;
-      const viewportHeight = typeof window !== "undefined" ? (window.innerHeight || 0) : 0;
-      const reduced = typeof window !== "undefined" && Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches);
-      if (isMobile || !rect || rect.top < clearance || (viewportHeight > 0 && rect.top > viewportHeight * 0.45)) {
-        scrollTarget.scrollIntoView({ block: "start", behavior: reduced ? "auto" : "smooth" });
-      } else {
-        scrollTarget.scrollIntoView({ block: "nearest" });
-      }
-    };
-
-    if (typeof requestAnimationFrame === "function") {
-      const frame = requestAnimationFrame(adjustScroll);
-      return () => {
-        if (typeof cancelAnimationFrame === "function") cancelAnimationFrame(frame);
-      };
-    }
-    adjustScroll();
     return undefined;
   }, [focusRequest]);
 
   useEffect(() => {
     if (formKey > 0 && step === PLACES) formRef.current?.querySelector("#departureLocation")?.focus({ preventScroll: true });
   }, [formKey, step]);
+
+  useEffect(() => {
+    if (step !== REVIEW || typeof window === "undefined") return undefined;
+    const raf = typeof window.requestAnimationFrame === "function"
+      ? window.requestAnimationFrame
+      : (cb) => setTimeout(cb, 0);
+    const id = raf(() => {
+      const reviewSection = formRef.current?.querySelector(`#request-step-${REVIEW}`);
+      const progressEl = formRef.current?.querySelector(".request-progress");
+      const actionsEl = formRef.current?.querySelector(".request-actions");
+      if (!reviewSection) return;
+      const targetRect = (progressEl || reviewSection).getBoundingClientRect();
+      const footerRect = actionsEl?.getBoundingClientRect();
+      if (!targetRect.height || !footerRect?.height) return;
+      const overflowBottom = targetRect.bottom - (footerRect.top - 12);
+      if (overflowBottom > 0 && typeof window.scrollBy === "function") {
+        window.scrollBy({ top: overflowBottom, behavior: "smooth" });
+      }
+    });
+    return () => {
+      if (typeof window.cancelAnimationFrame === "function") window.cancelAnimationFrame(id);
+      else clearTimeout(id);
+    };
+  }, [step]);
 
   useEffect(() => {
     const form = formRef.current;
@@ -666,43 +733,21 @@ export default function TravelForm({ onValidated } = {}) {
     refresh(form);
   }
 
+  function clearInterests() {
+    const form = formRef.current;
+    if (!form) return;
+    hasInteractedRef.current = true;
+    for (const input of form.querySelectorAll('input[name="interest"]')) {
+      input.checked = false;
+    }
+    refresh(form);
+  }
+
   function setControl(name, value) {
     hasInteractedRef.current = true;
     formRef.current.elements.namedItem(name).value = value;
     if (name === "startDate" || name === "durationDays") syncComputedEnd(formRef.current);
     refresh(formRef.current);
-  }
-
-  function selectTravelerOption(optionValue) {
-    hasInteractedRef.current = true;
-    const form = formRef.current;
-    if (optionValue === "4+") {
-      const nextCount = Number(values.travelerCount) >= 4 ? String(values.travelerCount) : "4";
-      const wasSolo = isSoloTravelerCount(values.travelerCount);
-      setGroupExpanded(true);
-      const currentEl = form?.elements.namedItem("travelerCount");
-      if (currentEl) currentEl.value = nextCount;
-      if (form) {
-        const scopeEl = form.elements.namedItem("budgetScope");
-        if (scopeEl && (wasSolo || scopeEl.dataset.forced === "solo" || scopeEl.value !== "perPerson")) {
-          scopeEl.value = "group";
-          delete scopeEl.dataset.forced;
-        }
-      }
-      setValues(prev => ({
-        ...prev,
-        travelerCount: nextCount,
-        budgetScope: wasSolo ? "group" : (prev.budgetScope === "perPerson" ? "perPerson" : "group"),
-      }));
-      setErrors(({ travelerCount: _t, ...rest }) => rest);
-      setBad(({ travelerCount: _t, ...rest }) => rest);
-      return;
-    }
-    setGroupExpanded(false);
-    const currentEl = form?.elements.namedItem("travelerCount");
-    if (currentEl) currentEl.value = optionValue;
-    setValues(prev => ({ ...prev, travelerCount: optionValue }));
-    if (form) refresh(form);
   }
 
   function updateDescriptionDraft(nextText) {
@@ -865,7 +910,6 @@ export default function TravelForm({ onValidated } = {}) {
     setBudgetSliderMax(Math.max(BUDGET_SLIDER_MAX, example.budgetAmount));
     setBudgetIsSet(true);
     setDescriptionDraft("");
-    setGroupExpanded(Number(example.travelerCount) >= 4);
     prevBudgetRef.current = formattedBudget;
     setErrors({});
     setBad({});
@@ -909,7 +953,6 @@ export default function TravelForm({ onValidated } = {}) {
     setBudgetSliderValue(initialSuggestion.recommendedAmountVnd);
     setBudgetSliderMax(Math.max(BUDGET_SLIDER_MAX, initialSuggestion.recommendedAmountVnd));
     setBudgetIsSet(true);
-    setGroupExpanded(false);
     prevBudgetRef.current = fresh.budgetAmount;
     setErrors({});
     setBad({});
@@ -993,53 +1036,56 @@ export default function TravelForm({ onValidated } = {}) {
     ["Travel style", styleText, STYLE, "style", "#styleCultural"],
     ["Trip pace", currentPaceLabel, STYLE, "pace", '.request-pace-card[aria-checked="true"], input[name="tripPace"]:checked'],
   ];
-  const showGroupTravelerInput = groupExpanded || Number(values.travelerCount) >= 4;
-  const travelerChoiceValue = showGroupTravelerInput
-    ? "4+"
-    : (["1", "2", "3"].includes(values.travelerCount) ? values.travelerCount : "");
   const currentBudgetNum = Number(normalizeBudgetInput(values.budgetAmount));
   const perPersonHint = formatPerPersonHint(values.budgetAmount, values.travelerCount);
   const nextLabel = returnStep === REVIEW ? "Back to review" : "Next";
+  const hasTypedRoute = Boolean(values.departureLocation?.trim() || values.destination?.trim());
   const departure = values.departureLocation?.trim() || "Not added yet";
   const destination = values.destination?.trim() || "Not added yet";
-  const boardingAnswers = [
+  const notesPreview = hasDraft
+    ? (descriptionDraft.trim().length > 46 ? `${descriptionDraft.trim().slice(0, 46)}...` : descriptionDraft.trim())
+    : "";
+  const styleHeadline = `${styleNames.length ? styleText : "Any style"} · ${currentPaceLabel} pace`;
+  const styleAnswer = hasDraft ? (
+    <span className="wizard-style-answer">
+      <span className="wizard-style-answer-main">{styleHeadline}</span>
+      <span className="wizard-style-answer-note">&ldquo;{notesPreview}&rdquo;</span>
+    </span>
+  ) : styleHeadline;
+  const summaryItems = [
     {
       step: PLACES,
-      label: "ROUTE",
       question: STEP_TITLES[PLACES],
-      content: <span className="boarding-pass-route-value"><RouteText from={departure} to={destination} /></span>,
+      answer: <span className="wizard-route-answer"><RouteText from={departure} to={destination} /></span>,
+      livePreview: hasTypedRoute
+        ? <span className="wizard-route-answer"><RouteText from={departure} to={destination} /></span>
+        : null,
     },
     {
       step: DATES,
-      label: "DATES",
       question: STEP_TITLES[DATES],
-      content: <span className="boarding-pass-value-main">{when || "Not added yet"}</span>,
+      answer: when || "Not added yet",
     },
     {
       step: PARTY,
-      label: "TRAVELERS & BUDGET",
       question: STEP_TITLES[PARTY],
-      content: <>
-        <span className="boarding-pass-value-main">{travelers || "Not added yet"}</span>
-        <span className="boarding-pass-value-sub">{budget || "Not added yet"}</span>
-      </>,
+      answer: [travelers, budget].filter(Boolean).join(" · ") || "Not added yet",
     },
     {
       step: STYLE,
-      label: "TRAVEL STYLE",
       question: STEP_TITLES[STYLE],
-      content: <>
-        <span className="boarding-pass-value-main">{styleNames.length ? styleText : "Not added yet"}</span>
-        <span className="boarding-pass-value-sub">{currentPaceLabel}</span>
-      </>,
+      answer: styleAnswer,
+      livePreview: styleAnswer,
     },
   ];
 
   const question = (index, art, title, children, hint, optional = false) => (
     <section id={`request-step-${index}`} data-step={index} className="request-step request-question" hidden={step !== index} aria-labelledby={`request-step-${index}-title`}>
-      <StepArt name={art} />
+      <div className="request-question-heading">
+        <h2 id={`request-step-${index}-title`} className="request-question-title">{title}</h2>
+        <StepArt name={art} />
+      </div>
       {optional ? <p className="request-optional">Optional</p> : null}
-      <h2 id={`request-step-${index}-title`} className="request-question-title">{title}</h2>
       {hint && <p className="request-question-hint" id={`request-step-${index}-hint`}>{hint}</p>}
       <div className="request-question-body">{children}</div>
     </section>
@@ -1047,14 +1093,10 @@ export default function TravelForm({ onValidated } = {}) {
 
   return (
     <form ref={formRef} key={formKey} className="planner compact-form simple-request-form question-form" onSubmit={onSubmit} onInput={onInput} noValidate>
-      <div className={`wizard-stage${step === REVIEW ? " wizard-stage--review" : ""}`}>
-        <div className="wizard-main">
-          {step > 0 && (
-            <div className="request-topbar">
-              <button className="request-back" type="button" onClick={back}><span aria-hidden="true">‹</span> Back</button>
-            </div>
-          )}
-
+      <div className="wizard-scroll-region">
+        {errors.form && <p className="error" role="alert" id="request-form-error" tabIndex={-1}>{errors.form}</p>}
+        <div className={`wizard-stage${step === REVIEW ? " wizard-stage--review" : ""}`}>
+          <div className="wizard-main">
           {question(PLACES, "describe", STEP_TITLES[PLACES], <>
             <div className="request-route">
               <Field label="Departing from" name="departureLocation" error={errors.departureLocation} bad={bad}>
@@ -1125,41 +1167,30 @@ export default function TravelForm({ onValidated } = {}) {
           </>)}
 
           {question(PARTY, "travelers", STEP_TITLES[PARTY], <>
-            <div className="field">
-              <label id="travelerCount-label" htmlFor="travelerCount">How many travelers?<span className="req" aria-hidden="true">*</span></label>
-              <ChoiceGroup
-                labelledBy="travelerCount-label"
-                className="request-choices"
-                value={travelerChoiceValue}
-                onChange={selectTravelerOption}
-                focusFirst
-                options={TRAVELER_OPTIONS}
+            <div className="field request-travelers-card">
+              <div className="field-label-row">
+                <label id="travelerCount-label" htmlFor="travelerCount">How many travelers?<span className="req" aria-hidden="true">*</span></label>
+                <span className="request-section-hint">Whole number (1–{MAX_TRAVELERS})</span>
+              </div>
+              <input
+                id="travelerCount"
+                name="travelerCount"
+                type="number"
+                inputMode="numeric"
+                min="1"
+                max={MAX_TRAVELERS}
+                step="1"
+                defaultValue={formSeed.travelerCount ?? DEFAULT_TRAVELER_COUNT}
+                onKeyDown={(event) => {
+                  if ([".", ",", "e", "E", "+", "-"].includes(event.key)) {
+                    event.preventDefault();
+                  }
+                }}
+                placeholder="e.g. 2"
+                required
+                data-step-focus
+                {...described("travelerCount", null, "request-tile-input")}
               />
-              {showGroupTravelerInput ? (
-                <input
-                  key="traveler-group-input"
-                  id="travelerCount"
-                  name="travelerCount"
-                  type="number"
-                  min="4"
-                  max={MAX_TRAVELERS}
-                  step="1"
-                  value={values.travelerCount ?? ""}
-                  onChange={() => {}}
-                  placeholder="Enter group size (4+)"
-                  required
-                  {...described("travelerCount", null, "request-tile-input")}
-                />
-              ) : (
-                <input
-                  key="traveler-hidden-input"
-                  id="travelerCount"
-                  name="travelerCount"
-                  type="hidden"
-                  value={values.travelerCount ?? ""}
-                  readOnly
-                />
-              )}
               <StepError name="travelerCount" error={errors.travelerCount} />
             </div>
             <div className="simple-budget request-budget">
@@ -1168,9 +1199,6 @@ export default function TravelForm({ onValidated } = {}) {
                 <div className="budget-suggestion-head">
                   <span className="budget-suggestion-label">Suggested group budget</span>
                 </div>
-                {budgetSuggestion?.note && (
-                  <p className="budget-suggestion-note">{budgetSuggestion.note}</p>
-                )}
                 <div className="budget-tier-pills" role="group" aria-label="Suggested budget tiers">
                   {(budgetSuggestion?.tiers ?? []).map((tier) => {
                     const selected = Number.isSafeInteger(currentBudgetNum) && currentBudgetNum === tier.amountVnd;
@@ -1190,37 +1218,20 @@ export default function TravelForm({ onValidated } = {}) {
                   })}
                 </div>
               </div>
-              <input id="budgetAmount" name="budgetAmount" type="text" inputMode="numeric" defaultValue={formSeed.budgetAmount ?? ""} placeholder="e.g. 5,000,000" onBlur={event => { const shown = formatBudgetInput(event.currentTarget.value); if (shown !== event.currentTarget.value) setControl("budgetAmount", shown); }} required data-step-focus {...described("budgetAmount", null, "request-tile-input")} />
+              <div className="budget-amount-row">
+                <input id="budgetAmount" name="budgetAmount" type="text" inputMode="numeric" defaultValue={formSeed.budgetAmount ?? ""} placeholder="e.g. 5,000,000" onBlur={event => { const shown = formatBudgetInput(event.currentTarget.value); if (shown !== event.currentTarget.value) setControl("budgetAmount", shown); }} required {...described("budgetAmount", null, "request-tile-input")} />
+                {perPersonHint && (
+                  <p className="budget-per-person-hint" aria-live="polite">{perPersonHint}</p>
+                )}
+              </div>
               <StepError name="budgetAmount" error={errors.budgetAmount} />
               <input id="budgetSlider" type="range" min={MIN_BUDGET_VND} max={budgetSliderMax} step="1000000" value={budgetSliderValue} onChange={slideBudget} onPointerUp={slideBudget} onKeyUp={event => { if (["Home", "End", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "PageUp", "PageDown"].includes(event.key)) slideBudget(event); }} aria-label="Budget slider (VND)" aria-valuetext={budgetIsSet ? `${formatBudgetInput(budgetSliderValue)} VND` : "Budget not set"} aria-describedby={errors.budgetAmount ? "budgetAmount-error" : undefined} />
               <div className="budget-range-labels" aria-hidden="true"><span>{formatBudgetInput(MIN_BUDGET_VND)} VND</span><span>{formatBudgetInput(budgetSliderMax)} VND</span></div>
-              {perPersonHint && (
-                <p className="budget-per-person-hint" aria-live="polite">{perPersonHint}</p>
-              )}
               <input type="hidden" name="budgetScope" value={isSoloTravelerCount(values.travelerCount) ? "perPerson" : "group"} readOnly />
             </div>
           </>)}
 
           {question(STYLE, "style", STEP_TITLES[STYLE], <>
-            <div className="request-style-section">
-              <div className="request-section-head">
-                <span className="request-section-label">Interests</span>
-                <span className="request-section-hint">Select all that apply · Optional</span>
-              </div>
-              <div className="request-choices request-choices-style" role="group" aria-labelledby={`request-step-${STYLE}-title`}>
-                {INTERESTS.map(([type, label], index) => (
-                  <label key={type} className="request-choice-check">
-                    <input id={type === "culture" ? "styleCultural" : `style-${type}`} type="checkbox" name="interest" value={type} defaultChecked={Boolean(formSeed.interests?.includes(type))} data-step-focus={index === 0 ? true : undefined} />
-                    <span className="choice-indicator choice-indicator--check" aria-hidden="true">
-                      <svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
-                        <path d="M2.2 6.2 4.8 8.8 9.8 3.4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                      </svg>
-                    </span>
-                    <span>{label}</span>
-                  </label>
-                ))}
-              </div>
-            </div>
             <div className="request-pace-section">
               <div className="request-section-head">
                 <span id="tripPace-label" className="request-pace-label">Trip pace</span>
@@ -1256,6 +1267,7 @@ export default function TravelForm({ onValidated } = {}) {
                       data-testid={`trip-pace-${option.value}`}
                       aria-checked={checked}
                       tabIndex={checked ? 0 : -1}
+                      data-step-focus={checked ? true : undefined}
                       onClick={() => setControl("tripPace", option.value)}
                     >
                       <span className="request-pace-card-top">
@@ -1271,18 +1283,68 @@ export default function TravelForm({ onValidated } = {}) {
             </div>
             <div className="request-style-section">
               <div className="request-section-head">
-                <label htmlFor="tripDescription" className="request-section-label">Notes &amp; extra details</label>
-                <span className="request-section-hint">Optional</span>
+                <label htmlFor="tripDescription" className="request-section-label">Notes</label>
+                <span className="request-section-hint">Tap a tag or write your own · Optional</span>
               </div>
-              <textarea id="tripDescription" name="additionalRequirements" className="request-describe" rows={4} maxLength={ADDITIONAL_REQUIREMENTS_MAX} value={descriptionDraft} onChange={event => updateDescriptionDraft(event.target.value)} placeholder={DESCRIPTION_PLACEHOLDER} {...described("additionalRequirements", "request-describe-count", "request-describe")} />
-              <p className="request-char-count" id="request-describe-count">{descriptionDraft.length}/{ADDITIONAL_REQUIREMENTS_MAX}</p>
+              <div className={`notes-composer${bad.additionalRequirements ? " is-invalid" : ""}`}>
+                <div className="notes-tag-bar" role="group" aria-label="Interests">
+                  <span className="notes-tag-label">Interests:</span>
+                  {INTERESTS.map(([type, label]) => {
+                    const isSelected = (values.interests ?? []).includes(type);
+                    return (
+                      <label
+                        key={type}
+                        className={`notes-interest-tag${isSelected ? " is-selected" : ""}`}
+                        data-testid={`interest-tag-${type}`}
+                      >
+                        <input
+                          id={type === "culture" ? "styleCultural" : `style-${type}`}
+                          className="notes-interest-input"
+                          type="checkbox"
+                          name="interest"
+                          value={type}
+                          defaultChecked={Boolean(formSeed.interests?.includes(type))}
+                        />
+                        {isSelected ? (
+                          <span className="notes-tag-check" aria-hidden="true">&#10003;</span>
+                        ) : (
+                          <span className="notes-tag-prefix" aria-hidden="true">+</span>
+                        )}
+                        <span>{label}</span>
+                        {isSelected && <span className="notes-tag-remove" aria-hidden="true">&times;</span>}
+                      </label>
+                    );
+                  })}
+                  {(values.interests ?? []).length > 0 && (
+                    <button type="button" className="notes-clear-tags" onClick={clearInterests}>
+                      Clear all
+                    </button>
+                  )}
+                </div>
+                <textarea
+                  id="tripDescription"
+                  name="additionalRequirements"
+                  className="request-describe"
+                  rows={4}
+                  maxLength={ADDITIONAL_REQUIREMENTS_MAX}
+                  value={descriptionDraft}
+                  onChange={event => updateDescriptionDraft(event.target.value)}
+                  placeholder={DESCRIPTION_PLACEHOLDER}
+                  {...described("additionalRequirements", "request-describe-count", "request-describe")}
+                />
+                <div className="notes-composer-footer">
+                  <p className="request-char-count" id="request-describe-count">{descriptionDraft.length} / {ADDITIONAL_REQUIREMENTS_MAX}</p>
+                </div>
+              </div>
               <StepError name="additionalRequirements" error={errors.additionalRequirements} />
             </div>
           </>, null, true)}
 
-          <section id={`request-step-${REVIEW}`} data-step={REVIEW} className="request-step request-question" hidden={step !== REVIEW} aria-labelledby={`request-step-${REVIEW}-title`}>
-            <StepArt name="review" />
-            <h2 id={`request-step-${REVIEW}-title`} className="request-question-title" tabIndex={-1} data-step-focus>{STEP_TITLES[REVIEW]}</h2>
+            <section id={`request-step-${REVIEW}`} data-step={REVIEW} className="request-step request-question" hidden={step !== REVIEW} aria-labelledby={`request-step-${REVIEW}-title`}>
+            <div className="request-question-heading">
+              <h2 id={`request-step-${REVIEW}-title`} className="request-question-title" tabIndex={-1} data-step-focus>{STEP_TITLES[REVIEW]}</h2>
+              <StepArt name="review" />
+            </div>
             <div className="request-question-body">
               <input type="hidden" name="tripId" value={values.tripId ?? ""} readOnly />
               <div className="review-trip-name-box">
@@ -1327,74 +1389,84 @@ export default function TravelForm({ onValidated } = {}) {
                 </div>
               </dl>
             </div>
-          </section>
-        </div>
+            </section>
+          </div>
 
-        {step !== REVIEW && (
-          <aside className="wizard-summary-panel boarding-pass-panel" aria-label="Trip summary">
-            <header className="boarding-pass-ticket-header">
-              <div className="boarding-pass-ticket-label">
-                <span>TRIP PLANNER</span>
-                <span className="boarding-pass-status">DRAFT</span>
-              </div>
-              <h2 className="boarding-pass-title">Boarding pass</h2>
-            </header>
-            <ol id="request-thread-list" className="request-thread wizard-thread boarding-pass-summary">
-              {boardingAnswers.map(item => {
+          {step !== REVIEW && (
+            <aside className="wizard-summary-panel" aria-label="Trip summary">
+            <ol id="request-thread-list" className="request-thread wizard-thread">
+              {summaryItems.map(item => {
                 const isCurrent = item.step === step;
                 const isReached = reached.has(item.step);
                 return (
-                  <li key={item.step} className={`request-thread-pair boarding-pass-answer${isCurrent ? " is-current" : ""}${isReached ? " is-answered" : " is-upcoming"}`}>
+                  <li key={item.step} className={`request-thread-pair${isCurrent ? " is-current" : ""}${isReached ? " is-answered" : " is-upcoming"}`}>
                     {isReached ? (
                       <button
                         type="button"
-                        className={`request-thread-item boarding-pass-answer-button${isCurrent ? " is-current" : ""}`}
+                        className={`request-thread-item${isCurrent ? " is-current" : ""}`}
                         aria-current={isCurrent ? "step" : undefined}
                         onClick={() => { if (!isCurrent) goToStep(item.step, { edit: true, returnTo: step }); }}
                         aria-label={`Edit answer: ${item.question}`}
                       >
-                        <span className="visually-hidden">{item.question}</span>
-                        <span className="boarding-pass-answer-head">
-                          <span className="boarding-pass-answer-label">{item.label}</span>
-                          <span className={`boarding-pass-edit${isCurrent ? " is-current-tag" : ""}`} aria-hidden="true">
-                            {isCurrent ? "Current" : "Edit ›"}
+                        <span className="request-thread-q">
+                          <span>{item.question}</span>
+                          {isCurrent && <span className="wizard-chat-current-pill" aria-hidden="true">Current</span>}
+                        </span>
+                        <span className="request-thread-a">
+                          <span className="request-thread-a-text">{item.answer}</span>
+                          <span className="request-thread-edit" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="12" height="12" focusable="false">
+                              <path fill="currentColor" d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm17.71-10.21a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" />
+                            </svg>
                           </span>
                         </span>
-                        <span className="boarding-pass-answer-body">{item.content}</span>
                       </button>
                     ) : (
                       <div
-                        className={`wizard-thread-bubble boarding-pass-answer-placeholder ${isCurrent ? "is-active" : "is-upcoming"}`}
+                        className={`wizard-thread-bubble-pair ${isCurrent ? "is-active" : "is-upcoming"}`}
                         aria-current={isCurrent ? "step" : undefined}
                       >
-                        <span className="boarding-pass-answer-head">
-                          <span className="boarding-pass-answer-label">{item.label}</span>
-                          {isCurrent && (
-                            <span className="boarding-pass-edit is-current-tag" aria-hidden="true">Current</span>
-                          )}
+                        <span className="request-thread-q">
+                          <span>{item.question}</span>
+                          {isCurrent && <span className="wizard-chat-current-pill" aria-hidden="true">Current</span>}
                         </span>
-                        <span className="boarding-pass-answer-body">{item.content}</span>
+                        <span className={`request-thread-a${isCurrent && item.livePreview ? "" : " is-pending"}`}>
+                          <span className="request-thread-a-text">
+                            {isCurrent && item.livePreview ? item.livePreview : "Not added yet"}
+                          </span>
+                        </span>
                       </div>
                     )}
                   </li>
                 );
               })}
             </ol>
-            <div className="boarding-pass-perforation" aria-hidden="true"><span /></div>
-            <div className="boarding-pass-stub">
-              <p className="wizard-summary-note">Review your answers before continuing.</p>
-            </div>
-          </aside>
-        )}
+            <p className="wizard-summary-note">Your answers appear here so you can review and edit them.</p>
+            </aside>
+          )}
+        </div>
+        <div className="request-progress">
+          <div className="request-progress-meta">
+            <strong>Form completion</strong>
+            <p className="completion-label" aria-live="polite">{progress}% complete</p>
+          </div>
+          <BusIllustration progress={progress} />
+        </div>
       </div>
 
       <div className="actions request-actions">
-        {errors.form && <p className="error" role="alert" id="request-form-error" tabIndex={-1}>{errors.form}</p>}
-        <BusIllustration progress={progress} />
         <div className="request-footer">
-          <button className="request-link" type="button" onClick={clearForm}>Clear form</button>
+          <div className="request-footer-left">
+            {step > 0 && (
+              <button className="request-back" type="button" onClick={back}>
+                <span aria-hidden="true">‹</span> Back
+              </button>
+            )}
+          </div>
+          <div className="request-footer-center">
+            <button className="request-link" type="button" onClick={clearForm}>Clear form</button>
+          </div>
           <div className="request-footer-right">
-            <p className="completion-label" aria-live="polite">{progress}% complete</p>
             <button className="primary request-next" type="submit" disabled={sending}>
               {step === REVIEW ? (sending ? "Creating plans…" : "Create itinerary") : (
                 <>

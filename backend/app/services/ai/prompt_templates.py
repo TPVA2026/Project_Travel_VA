@@ -1,19 +1,20 @@
 """System/user prompt templates for candidate itinerary generation (M3)."""
 import json
 
-from app.services.price_evidence import price_evidence_status
+from app.services.ai.planning_price import planning_price, planning_cost_status
 
 # Fields the model must copy. Bulky evidence stays in grounding context, not in this prompt.
 _PROMPT_DEST_KEYS = ("id", "city", "name")
 _PROMPT_PLACE_KEYS = (
     "id", "name", "city", "destinationId", "category", "durationMin",
     "openingHours", "source", "priceVnd", "avgPricePerPersonVnd",
+    "planningPriceVnd", "priceType", "priceRangeVnd", "priceScope",
     "interestTags",
 )
 _PROMPT_HOTEL_KEYS = (
     "id", "name", "destinationId", "roomType",
     "capacityAdults", "pricePerRoomNightVnd",
-    "priceStatus", "priceType",
+    "priceStatus", "priceType", "priceRangeVnd", "priceScope", "planningPriceVnd",
 )
 
 _PROMPT_LEG_KEYS = ("from", "to", "durationMin", "distanceKm")
@@ -28,7 +29,15 @@ def _keep(record, keys):
 def _place_for_prompt(item, *, dining: bool):
     kept = _keep(item, _PROMPT_PLACE_KEYS)
     if isinstance(item, dict):
-        kept["costStatus"] = price_evidence_status(item, dining=dining)
+        kept["planningPriceVnd"] = planning_price(item, dining=dining)
+        kept["costStatus"] = planning_cost_status(item, dining=dining)
+    return kept
+
+
+def _hotel_for_prompt(item):
+    kept = _keep(item, _PROMPT_HOTEL_KEYS)
+    if isinstance(item, dict):
+        kept["planningPriceVnd"] = planning_price(item, hotel=True)
     return kept
 
 
@@ -84,6 +93,67 @@ def _compact_prompt_dataset(dataset):
     return result
 
 
+def _encode_route_place_ids(dataset: dict) -> dict:
+    """Compact route IDs without changing route values."""
+    keys = ("travelMatrix", "planningTravelTimes")
+    tables = {}
+
+    for key in keys:
+        table = dataset.get(key)
+
+        if table is None:
+            continue
+
+        if not isinstance(table, dict):
+            return dataset
+
+        columns = table.get("columns", [])
+        rows = table.get("rows", [])
+
+        if columns[:2] != ["from", "to"]:
+            return dataset
+
+        if any(
+            not isinstance(row, list)
+            or len(row) != len(columns)
+            or not isinstance(row[0], str)
+            or not isinstance(row[1], str)
+            for row in rows
+        ):
+            return dataset
+
+        tables[key] = table
+
+    ids = sorted({
+        pid
+        for table in tables.values()
+        for row in table["rows"]
+        for pid in row[:2]
+    })
+
+    if not ids:
+        return dataset
+
+    index = {
+        pid: i
+        for i, pid in enumerate(ids)
+    }
+
+    result = dict(dataset)
+    result["routePlaceIds"] = ids
+
+    for key, table in tables.items():
+        result[key] = {
+            **table,
+            "rows": [
+                [index[row[0]], index[row[1]], *row[2:]]
+                for row in table["rows"]
+            ],
+        }
+
+    return result
+
+
 def _prompt_dataset(dataset: dict) -> dict:
     """Drop notes, coordinates and cross-place distance lists the model must not copy."""
     legs = dataset.get("travelMatrix", dataset.get("travel_matrix")) or []
@@ -97,6 +167,10 @@ def _prompt_dataset(dataset: dict) -> dict:
            if dataset.get("geographicGroups") else {}),
         **({"mealOptions": dataset["mealOptions"]}
            if dataset.get("mealOptions") else {}),
+        **({"mustVisitPlaceIds": dataset["mustVisitPlaceIds"]}
+           if dataset.get("mustVisitPlaceIds") else {}),
+        **({"mustVisitWarnings": dataset["mustVisitWarnings"]}
+           if dataset.get("mustVisitWarnings") else {}),
         "travelMatrix": _compact_travel_matrix([
             _keep(item, _PROMPT_LEG_KEYS)
             for item in legs
@@ -105,7 +179,7 @@ def _prompt_dataset(dataset: dict) -> dict:
             or item.get("distanceKm") is not None
         ]),
         **({"hotels": [
-            _keep(item, _PROMPT_HOTEL_KEYS)
+            _hotel_for_prompt(item)
             for item in dataset["hotels"]
         ]} if dataset.get("hotels") else {}),
     }
@@ -115,7 +189,10 @@ SYSTEM_PROMPT = """You generate grounded Vietnam travel itineraries.
 
 GROUNDING AND OUTPUT:
 - Use only DATASET places, destinations and hotels. Never invent evidence.
-- Copy activity prices and costStatus EXACTLY from DATASET.
+- Use planningPriceVnd as the representative activity amount and copy costStatus EXACTLY from DATASET.
+- RANGE uses its midpoint, FROM uses its lower bound.
+- Prefer places with numeric planningPriceVnd where feasible.
+- A planning amount is not a verified booking quote.
 - Unknown costs are null, never zero. Do not multiply by group size.
 - Use sightseeing for attractions and dining for restaurants.
 - Return every required schema field. Never add extra fields, scores or feasibility claims.
@@ -192,6 +269,8 @@ REQUEST AND ACCOMMODATION:
 - Never include hotels as daily activities.
 - If accommodation is not required, omit hotelId or use null.
 - If required but unavailable in DATASET, use null and report missing accommodation data.
+- Use hotel planningPriceVnd for budget planning, not as a booking quote.
+- For multi-day trips with supported hotel records, hotelId must be a real supported ID, never null.
 - Estimated hotel prices are not verified booking quotes.
 
 Return only schema-compliant JSON."""
@@ -323,10 +402,53 @@ def build_prompt(
     if not request.get("additionalRequirements"):
         request.pop("additionalRequirements", None)
 
+    prompt_dataset = dataset
+
+    if isinstance(dataset, dict):
+        if compact_dataset or compact_repair:
+            prompt_dataset = _compact_prompt_dataset(dataset)
+        else:
+            prompt_dataset = _prompt_dataset(dataset)
+
+        if (
+            compact_dataset
+            and not compact_repair
+            and repair_plan is None
+            and revision_plan is None
+        ):
+            prompt_dataset = _encode_route_place_ids(
+                prompt_dataset
+            )
+
+            if request.get("durationDays") == 1:
+                prompt_dataset.pop("hotels", None)
+
     prompt = (
         f"TRAVEL_REQUEST:\n{json.dumps(request, ensure_ascii=False, separators=(",", ":"))}\n\n"
-        f"DATASET:\n{json.dumps((_compact_prompt_dataset(dataset) if compact_dataset or compact_repair else _prompt_dataset(dataset)) if isinstance(dataset, dict) else dataset, ensure_ascii=False, separators=(",", ":"))}"
+        f"DATASET:\n{json.dumps(prompt_dataset, ensure_ascii=False, separators=(",", ":"))}"
     )
+
+    if isinstance(dataset, dict) and dataset.get("mustVisitPlaceIds"):
+        prompt += (
+            "\\n\\nMUST_VISIT_REQUIREMENTS:\\n"
+            + json.dumps(
+                dataset["mustVisitPlaceIds"],
+                ensure_ascii=False,
+            )
+            + "\\nThese are supported place IDs explicitly requested "
+              "by the user. Include them when a feasible schedule exists. "
+              "Never substitute an invented place."
+        )
+
+    if isinstance(dataset, dict) and dataset.get("mustVisitWarnings"):
+        prompt += (
+            "\\n\\nUNRESOLVED_MUST_VISITS:\\n"
+            + json.dumps(
+                dataset["mustVisitWarnings"],
+                ensure_ascii=False,
+            )
+            + "\\nDo not invent places for unresolved requests."
+        )
 
     if theme_hint:
         prompt += (
@@ -459,7 +581,7 @@ def build_prompt(
 COMPACT_SYSTEM_PROMPT = SYSTEM_PROMPT
 
 _COMPACT_REPLACEMENTS = {
-    "- Copy activity prices and costStatus EXACTLY from DATASET.":
+    "- Use planningPriceVnd as the representative activity amount and copy costStatus EXACTLY from DATASET.":
         "- Use DATASET prices to plan within the budget. Backend fills activity prices and costStatus.",
 
     "- Unknown costs are null, never zero. Do not multiply by group size.":
@@ -496,6 +618,10 @@ DATASET ENCODING:
 - Match each value to its corresponding column by position.
 - Null means unavailable or unknown, never zero or free.
 - Preserve original place IDs exactly.
+- When routePlaceIds exists, the first two values in each travelMatrix and planningTravelTimes row are zero-based indices into routePlaceIds.
+- Decode those indices before planning transfers.
+- Without routePlaceIds, route endpoints are original place IDs.
+- Always return original string placeIds in activities, never numeric route indices.
 
 COMPACT OUTPUT:
 - Return exactly durationDays days in chronological order.

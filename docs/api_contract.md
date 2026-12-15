@@ -603,6 +603,20 @@ or unverified plans stay in `excluded`. No missing component is invented.
 M4 additions (see 7.6): each `ranked`/`unscored` item has `travelMinutes` and
 `travelEstimated`, and the response has `diversity`.
 
+**Optional sign-in (TPVA-140).** `Authorization: Bearer <Google ID token>` is
+optional. When it is present and valid, the server reads that account's saved
+trips (status `selected`, same destination) and passes them to ranking as
+`selected_history`. This only changes `components.P_history`, `components.alpha`
+(0 / 0.1 / 0.2 for 0 / 1–2 / ≥3 usable trips), `components.P_personalized`, the
+score and so the order. Feasibility, `excluded` and `C` do not change. Without a
+token, or when the account has no usable trip, `alpha` is 0 and the result is the
+same as before TPVA-140. An invalid token is 401, as on other routes.
+`/itineraries/pipeline` and `/itineraries/pipeline-stream` use the same history,
+so a user gets the same scores from both pipelines and from `/rank`. History, tags
+and alpha are never read from the body: extra fields such as `selectedHistory` or
+`alpha` fail with 422. Rules: `docs/ranking_rules.md` ("Lịch sử và alpha").
+Tests: `backend/tests/test_ranking_history.py`.
+
 **Shared evaluation (TPVA-46).** `/evaluate` and `/rank` run the same two steps in
 `planning_service.py`: `_prepare_evaluation_inputs` (TravelRequest validation,
 CandidatePlan schema, grounding against one dataset snapshot) and
@@ -918,6 +932,8 @@ and `/itineraries/pipeline` store server-evaluated plans under that trip id
 (creating a `planned` trip if needed; `tripName` names it). If the id belongs to
 another account they answer 404 `{error: "TRIP_NOT_FOUND"}` before generating.
 Without sign-in nothing is stored and responses are unchanged.
+The stored candidates are the final plans after repair (§10.1), never an original that a
+repair replaced.
 
 - Stream: each `candidate` event gains `tripId` and `tripSaved` (boolean); the
   plans are saved after every candidate, so Back or a reload mid-stream keeps
@@ -953,6 +969,45 @@ described in §7.6 and §7.7. Trip saving for signed-in users is described in §
 Errors before streaming starts follow §5.6. A request with fewer distinct candidates than
 `count` adds a warning instead of failing.
 
+**Repair after M4 (TPVA-141).** A candidate that M4 rates `INFEASIBLE` is sent back to the AI
+with its violations and evaluated again, at most `MAX_REPAIRS` (2) times, always with the
+original request. Only the final plan is returned; its `status` and `evaluation` are M4's verdict
+on that plan, and it keeps the original `planId`. Both endpoints apply the same rules.
+
+- `progress` may carry `phase: "repairing"` with `candidateIndex`, `requestedCount` and
+  `planId`, sent before the repaired candidate. Without `phase`, `progress` means generating.
+  Clients that ignore unknown fields need no change.
+- `candidate.repair` (on the candidate envelope, never inside `plan`, which `CandidatePlan`
+  would reject) is present only when the first evaluation was `INFEASIBLE`:
+
+  ```json
+  {
+    "initialStatus": "INFEASIBLE",
+    "repairsUsed": 1,
+    "repairExhausted": false,
+    "fixedCodes": ["OUTSIDE_OPENING_HOURS"],
+    "remainingCodes": [],
+    "failure": {"code": "TIMEOUT", "message": "..."},
+    "discardedDuplicate": true
+  }
+  ```
+
+  `fixedCodes` are the INFEASIBLE check codes of the first evaluation that the final plan no
+  longer has; `remainingCodes` are those of the final plan. `repairExhausted` is true when the
+  final plan is still `INFEASIBLE` after `MAX_REPAIRS` repairs. `failure` appears only after an
+  error and `discardedDuplicate` only when the repair was discarded (below).
+- New `warnings[]` entries:
+  - `{"code": "REPAIR_FAILED", "planId", "errorCode", "message"}`: an AI error (`TIMEOUT`,
+    `NETWORK`, `API_ERROR`, `MALFORMED`, `INVALID_PLAN`, …), an evaluation error or an
+    unexpected error (`INTERNAL`) stopped the repair. The last evaluated plan is kept (the
+    original if no repair succeeded).
+  - `{"code": "REPAIR_DUPLICATE", "planId", "message"}`: the repaired plan matched another
+    candidate (same places, too similar, or same theme). The original `INFEASIBLE` plan is kept
+    (hidden, see §7.6) so no plan appears twice.
+- Plans that are `FEASIBLE` or `UNVERIFIED` at first evaluation are never repaired.
+- `/itineraries/rank` with the same request and the final plans gives the same statuses and
+  order as the pipelines (TPVA-46).
+
 ### 10.2 GET `/api/v1/requests/budget-suggestion`
 
 Query: `destination`, `departure` (optional strings), `durationDays` (1–30, default 2),
@@ -976,3 +1031,83 @@ Query: `ids` (repeatable, at most 500), `destination`, `catalog` (boolean).
 Each place carries display fields only (`id`, `name`, `nameEn`, `destinationId`, `city`,
 `address`, `openingHours`, `priceDisplay`, `description`, `intro`, `images`, and source
 metadata). Missing values stay `null`. Dataset load failure → 500.
+
+## TPVA-107 — Replace one itinerary place
+
+### Endpoint
+`POST /itineraries/replace-place`
+
+Replace one activity with a supported place, rebuild travel legs, retime the schedule, and revalidate feasibility. No LLM is called.
+
+### Request
+- `request`: complete TravelRequest
+- `plan`: complete CandidatePlan
+- `dayNumber`: positive integer
+- `activityId`: activity to replace
+- `newPlaceId`: replacement place ID
+
+### Response — HTTP 200
+Returns `request`, updated `plan`, `status`, `evaluation`, `ranking`, `warnings`, and `replacedPlace`.
+
+### Validation
+The replacement must exist in the dataset, match the activity type, belong to the selected destination, and not duplicate another scheduled place. Prices and travel evidence must come from the dataset; missing values remain null. M4 revalidates the edited plan.
+
+### Errors
+- HTTP 404: DAY_NOT_FOUND, ACTIVITY_NOT_FOUND, PLACE_NOT_FOUND.
+- HTTP 422: INVALID_INPUT, INVALID_SELECTION, SAME_PLACE, DUPLICATE_PLACE, DESTINATION_MISMATCH.
+
+### Frontend integration
+M5 should use the returned plan and evaluation rather than stale frontend calculations. The endpoint does not save changes to My Trips automatically.
+
+## TPVA-108 — Editing candidates in Compare
+
+### Available endpoints
+
+GET /api/v1/places?catalog=true&destination=H
+
+Returns available places for the selected destination.
+The frontend filters alternatives by activity type, destination,
+duplicate usage and other UI selection rules.
+
+POST /itineraries/replace-place
+
+### Request fields
+
+- request: complete TravelRequest
+- plan: complete CandidatePlan being edited
+- dayNumber: day containing the selected activity
+- activityId: ID of the activity being replaced
+- newPlaceId: replacement place ID
+- candidatePlans: optional array of 1 to 3 complete CandidatePlans
+
+When candidatePlans is supplied:
+- Candidate planIds must be unique.
+- The edited plan must appear exactly once.
+- The matching candidate must equal the supplied plan.
+- The selected candidate is updated and all candidates are reranked.
+- Other candidate plans remain unchanged.
+- Invalid collections return HTTP 422 with INVALID_CANDIDATES.
+
+### Response
+
+The response contains:
+- plan: updated selected CandidatePlan
+- status: updated feasibility status
+- evaluation: updated feasibility evaluation
+- ranking: recalculated ranking
+- warnings: unresolved issues
+- replacedPlace: previous and replacement place IDs
+
+### M5 integration notes
+
+Send the complete candidatePlans array from the current comparison
+state. Use the returned plan to replace only the edited candidate.
+
+Refresh the comparison ranking from the response.
+
+Do not assume a changed candidate is FEASIBLE.
+Display backend warnings and feasibility status.
+
+candidatePlans is optional for backward compatibility with TPVA-107.
+
+The endpoint does not save edited plans automatically.

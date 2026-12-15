@@ -23,7 +23,12 @@ globalThis.window = {
 }
 
 const { resetCurrentTrip } = await import('./planSelection.js')
-const { getPipelineSession, startPipelineSession, subscribePipelineSession } =
+const {
+  getPipelineSession,
+  startPipelineSession,
+  subscribePipelineSession,
+  updatePipelineSessionCandidate,
+} =
   await import('./pipelineSession.js')
 
 /** A pipeline-stream response that stays open until the test pushes more lines or the fetch is aborted. */
@@ -102,4 +107,71 @@ test('a new trip with the same inputs starts fresh instead of showing the old it
   newStream.push({ type: 'candidate', candidate: candidate('new-trip-plan') })
   await tick()
   assert.deepEqual(newSession.pipeline.candidates.map((c) => c.planId), ['new-trip-plan'])
+})
+
+test('user feasibility override keeps session status FEASIBLE and evaluator result INFEASIBLE', async () => {
+  resetCurrentTrip()
+  sessionStore.clear()
+  sessionStore.set('tpva-travel-request', JSON.stringify(requestA))
+  const stream = openStream()
+  const session = startPipelineSession(requestA)
+  await tick()
+
+  const evaluation = {
+    status: 'INFEASIBLE',
+    reasons: [{ status: 'INFEASIBLE', code: 'TRANSFER_GAP' }],
+  }
+  stream.push({
+    type: 'candidate',
+    candidate: {
+      planId: 'override-plan',
+      plan: { planId: 'override-plan' },
+      status: 'INFEASIBLE',
+      evaluation,
+    },
+  })
+  await tick()
+
+  const updatedPlan = {
+    planId: 'override-plan',
+    status: 'FEASIBLE',
+    evaluation,
+    feasibilityOverride: { source: 'user_confirmation', evaluatorStatus: 'INFEASIBLE' },
+  }
+  const updated = updatePipelineSessionCandidate(
+    'override-plan',
+    updatedPlan,
+    evaluation
+  )
+
+  assert.equal(updated.candidates[0].status, 'FEASIBLE')
+  assert.equal(updated.candidates[0].evaluation.status, 'INFEASIBLE')
+  assert.equal(updated.candidates[0].plan.feasibilityOverride.source, 'user_confirmation')
+  resetCurrentTrip()
+})
+
+test('TPVA-141: a repairing progress event and candidate.repair do not break the session', async () => {
+  sessionStore.clear()
+  sessionStore.set('tpva-travel-request', JSON.stringify(requestA))
+  const stream = openStream()
+
+  const session = startPipelineSession(requestA)
+  await tick()
+  stream.push({ type: 'progress', phase: 'repairing', candidateIndex: 1, requestedCount: 3, planId: 'plan-1' })
+  await tick()
+  assert.deepEqual(session.progress, { candidateIndex: 1, requestedCount: 3 })
+
+  const repaired = {
+    ...candidate('plan-1'),
+    repair: { initialStatus: 'INFEASIBLE', repairsUsed: 1, repairExhausted: false,
+              fixedCodes: ['OUTSIDE_OPENING_HOURS'], remainingCodes: [] },
+  }
+  stream.push({ type: 'candidate', candidateIndex: 1, requestedCount: 3, candidate: repaired })
+  await tick()
+  assert.equal(session.pipeline.candidates.length, 1)
+  assert.equal(session.pipeline.candidates[0].planId, 'plan-1')
+  assert.equal(session.error ?? null, null)
+
+  resetCurrentTrip()
+  await tick()
 })

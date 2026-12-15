@@ -159,7 +159,9 @@ export function updatePipelineSessionCandidate(planId, updatedPlan, evaluation, 
     ? activeSession.pipeline.candidates.map((cand) => {
         const cid = String(cand?.planId || cand?.plan?.planId || cand?.plan?.id || '')
         if (cid !== targetId) return cand
-        const nextStatus = evaluation?.status || cand.status
+        const nextStatus = updatedPlan?.feasibilityOverride
+          ? updatedPlan.status
+          : evaluation?.status || cand.status
         return {
           ...cand,
           plan: updatedPlan,

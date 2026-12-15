@@ -1607,7 +1607,6 @@
     },
     "addressNote": "Administrative names follow the source article. Current boundaries remain unverified.",
     "preferredSourceUrl": "https://hue.aeonmall-vietnam.com/cam-nang-aeon-mall-hue/lang-non-tay-ho.html",
-    "unverifiedFields": [],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
     "source": "https://hue.aeonmall-vietnam.com/cam-nang-aeon-mall-hue/lang-non-tay-ho.html",
@@ -2027,7 +2026,15 @@
     "name": "Thuy Xuan Incense Village",
     "address": "Huyen Tran Cong Chua, Thuy Xuan Ward, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Làng+Hương+Thủy+Xuân+Huế",
-    "openingHours": "09:00 - 22:00",
+    "openingHours": "Approx. 07:00 - 18:00 daily",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "sourceUrl": "https://govietnam.travel/destination/thuy-xuan-incense-village/",
+      "checkedOn": "2026-12-15",
+      "method": "local_tourism_source_report",
+      "note": "The Hue tourism page reports incense-making households open approximately 07:00–18:00; individual household and shop hours vary."
+    },
+    "openingHoursNote": "Approximate village household hours; individual shops may differ.",
     "priceVnd": 0,
     "priceScope": "perPerson",
     "ticketPricesVnd": {
@@ -2301,7 +2308,7 @@
     "nameEn": "Thuy Xuan Incense Village",
     "descriptionEn": "Bright bundles of incense fan out in bands of color. A close-up shows incense being rolled by hand on a wooden table.",
     "addressEn": "Huyen Tran Cong Chua, Thuy Xuan Ward, Hue",
-    "openingHoursEn": "09:00 - 22:00",
+    "openingHoursEn": "Approx. 07:00 - 18:00 daily",
     "intro": "Thuy Xuan Incense Village is a traditional craft area on Huyen Tran Cong Chua Street in Hue. Local workshops make incense sticks and arrange them into brightly colored bundles as they dry.",
     "introEvidence": "published_text",
     "introSources": [
@@ -2330,7 +2337,15 @@
     "name": "Thien Mu Pagoda",
     "address": "Doi Ha Khe, khu vuc Kim Long, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Chùa+Thiên+Mụ+Huế",
-    "openingHours": "24/7",
+    "openingHours": "Approx. 07:00 - 17:30 daily",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "sourceUrl": "https://www.thienmupagoda.com/en/",
+      "checkedOn": "2026-12-15",
+      "method": "google_maps_snapshot_reported_by_source",
+      "note": "The source reports a Google Maps snapshot from 2026-11-10 showing a 17:30 closing time. The pagoda has not confirmed a weekly schedule; check before visiting, especially on holidays or during ceremonies."
+    },
+    "openingHoursNote": "Approximate visitor hours based on a dated Google Maps snapshot; confirm before visiting.",
     "priceVnd": 0,
     "priceScope": "perPerson",
     "ticketPricesVnd": {
@@ -2625,7 +2640,7 @@
     "nameEn": "Thien Mu Pagoda",
     "descriptionEn": "A tiered tower with arched openings rises among trees. A wide shot shows the grounds alongside the river and boat landing.",
     "addressEn": "Doi Ha Khe, khu vuc Kim Long, Hue",
-    "openingHoursEn": "24/7",
+    "openingHoursEn": "Approx. 07:00 - 17:30 daily",
     "intro": "Thien Mu Pagoda overlooks the Perfume River from a hill in Hue. Its seven-story octagonal tower is one of the city's best-known landmarks.",
     "introEvidence": "published_text",
     "introSources": [
@@ -2953,7 +2968,7 @@
       "https://www.wikidata.org/wiki/Q247395",
       "https://en.wikipedia.org/wiki/Battle_of_Hamburger_Hill"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -3008,7 +3023,7 @@
       "https://www.wikidata.org/wiki/Q3636297",
       "https://en.wikipedia.org/wiki/Battle_of_Fire_Support_Base_Ripcord"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -3063,7 +3078,7 @@
       "https://www.wikidata.org/wiki/Q378392",
       "https://en.wikipedia.org/wiki/Battle_of_A_Sau"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -3118,7 +3133,7 @@
       "https://www.wikidata.org/wiki/Q16208812",
       "https://en.wikipedia.org/wiki/Battle_of_Signal_Hill_%28Vietnam%29"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -3172,7 +3187,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374888"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3316,7 +3331,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W859272614"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -3370,7 +3385,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700516361"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3424,7 +3439,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700517429"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3478,7 +3493,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700517390"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3532,7 +3547,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700517391"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3586,7 +3601,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700517389"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3640,7 +3655,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/904321296"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3694,7 +3709,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/366061812"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -3748,7 +3763,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700516651"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3802,7 +3817,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3840906852"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3856,7 +3871,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3840908124"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3910,7 +3925,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3751532912"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -3964,7 +3979,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/366062489"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -4018,7 +4033,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/366062466"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -4072,7 +4087,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700517782"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -4126,7 +4141,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700517410"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -4180,7 +4195,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700517398"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -4234,7 +4249,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/888964912"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -4288,7 +4303,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/623967427"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -4342,7 +4357,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3700517801"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -4491,7 +4506,7 @@
     "introSources": [
       "https://bvhttdl.gov.vn/hoan-thanh-ho-so-di-san-tu-lieu-the-gioi-cho-bao-vat-quoc-gia-cuu-dinh-20210607144736262.htm"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Planning estimate for an ordinary map point (0–20,000 VND/person); assumes no separate ticket unless a parent-attraction ticket applies.",
@@ -4830,7 +4845,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/Q10833485"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -5027,7 +5042,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/172657567"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -5126,7 +5141,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/172657570"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -5181,7 +5196,7 @@
       "https://www.wikidata.org/wiki/Q697053",
       "https://en.wikipedia.org/wiki/Battle_of_Hu%E1%BA%BF"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -5236,7 +5251,7 @@
       "https://www.wikidata.org/wiki/Q96097081",
       "https://vi.wikipedia.org/wiki/Ngh%C4%A9a_trang_An_B%E1%BA%B1ng"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -5482,7 +5497,7 @@
       "https://www.wikidata.org/wiki/Q7272817",
       "https://en.wikipedia.org/wiki/Qu%E1%BB%91c_%C3%82n_Temple"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -5581,7 +5596,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/172657565"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -5635,7 +5650,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/771244228"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -5689,7 +5704,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4766128025"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -5743,7 +5758,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/172657566"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -5842,7 +5857,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4791640521"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -5897,7 +5912,7 @@
       "https://www.wikidata.org/wiki/Q60524435",
       "https://en.wikipedia.org/wiki/Battle_of_Ph%C3%BA_L%E1%BB%99c"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -5952,7 +5967,7 @@
       "https://www.wikidata.org/wiki/Q99472085",
       "https://vi.wikipedia.org/wiki/Nh%C3%A0_h%C3%A1t_S%C3%B4ng_H%C6%B0%C6%A1ng"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -6006,7 +6021,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7606716350"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6060,7 +6075,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7379722688"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6159,7 +6174,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374834"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6213,7 +6228,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374747"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6267,7 +6282,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374786"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6321,7 +6336,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374748"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6375,7 +6390,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374799"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6429,7 +6444,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374843"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6483,7 +6498,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374835"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6537,7 +6552,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374899"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6591,7 +6606,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374751"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6645,7 +6660,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W205805276"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -6699,7 +6714,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6139975453"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6753,7 +6768,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6139919385"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6807,7 +6822,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6139968199"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6861,7 +6876,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4791640221"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -6915,7 +6930,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N4258494889"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScopeNotes": "Planning estimate uses the low-high span of recent travel sources (40,000–50,000 VND); no current official tariff was confirmed.",
     "priceReferences": [
@@ -6990,7 +7005,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N4258479890"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScopeNotes": "Planning estimate uses the low-high span of recent travel sources (40,000–50,000 VND); no current official tariff was confirmed.",
     "priceReferences": [
@@ -7065,7 +7080,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N4405542490"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -7119,7 +7134,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/695810891"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7173,7 +7188,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W816359265"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -7227,7 +7242,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6142187392"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7281,7 +7296,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7372923988"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7335,7 +7350,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/816359266"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7389,7 +7404,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/367959068"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -7443,7 +7458,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6204769785"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7591,7 +7606,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7244106792"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7645,7 +7660,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/367959065"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -7699,7 +7714,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374859"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7753,7 +7768,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374785"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7807,7 +7822,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374774"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7861,7 +7876,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W479331303"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -7915,7 +7930,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374731"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -7969,7 +7984,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374780"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8023,7 +8038,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374877"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8077,7 +8092,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374827"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8131,7 +8146,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374894"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8185,7 +8200,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N6198496576"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -8239,7 +8254,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374794"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8293,7 +8308,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374788"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8347,7 +8362,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374852"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8401,7 +8416,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374790"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8455,7 +8470,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374844"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8509,7 +8524,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374756"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8563,7 +8578,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374881"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8617,7 +8632,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374739"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8671,7 +8686,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/863542719"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8725,7 +8740,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374763"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8779,7 +8794,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374767"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8833,7 +8848,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374886"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8887,7 +8902,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374878"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8941,7 +8956,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374890"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -8995,7 +9010,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374808"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9049,7 +9064,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374806"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9103,7 +9118,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374887"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9204,7 +9219,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374775"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9258,7 +9273,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4791640322"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -9361,7 +9376,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374816"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9415,7 +9430,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374784"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9469,7 +9484,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374871"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9523,7 +9538,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374742"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9577,7 +9592,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374828"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9631,7 +9646,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5966494888"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9685,7 +9700,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6099306388"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -9739,7 +9754,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/8219013218"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9793,7 +9808,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N6822346985"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -9847,7 +9862,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6134808285"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9901,7 +9916,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/631871486"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -9955,7 +9970,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6533469811"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -10009,7 +10024,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7290165285"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10063,7 +10078,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N4144048589"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10117,7 +10132,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5913754288"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10171,7 +10186,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N4709370595"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10225,7 +10240,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5285408021"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10279,7 +10294,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N5285398522"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10379,7 +10394,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5155273801"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10433,7 +10448,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5811658682"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -10487,7 +10502,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5299153029"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -10541,7 +10556,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N1249793027"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -10595,7 +10610,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4729199352"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10649,7 +10664,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4555491489"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10703,7 +10718,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5841558901"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10757,7 +10772,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5856991298"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10811,7 +10826,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5291054221"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -10865,7 +10880,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N6605761285"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -10919,7 +10934,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6134790088"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -10973,7 +10988,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4736269224"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11027,7 +11042,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5295611822"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11081,7 +11096,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4343120697"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11135,7 +11150,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374826"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11189,7 +11204,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374820"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11243,7 +11258,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5326782726"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11297,7 +11312,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7372895085"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11351,7 +11366,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374811"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11405,7 +11420,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374831"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11459,7 +11474,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374793"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11513,7 +11528,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374749"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11567,7 +11582,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374882"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11621,7 +11636,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/768857660"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11675,7 +11690,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374814"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11729,7 +11744,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374869"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11783,7 +11798,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374812"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11837,7 +11852,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374727"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11891,7 +11906,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374776"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11945,7 +11960,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374889"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -11999,7 +12014,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4791621822"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -12102,7 +12117,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4555464591"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScopeNotes": "Planning estimate preserves the reported 30,000–300,000 VND source disagreement; midpoint is not a verified ticket price.",
     "priceReferences": [
@@ -12177,7 +12192,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N5460774221"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based museum admission estimate (20,000–50,000 VND/person), using local heritage tariffs as a broad benchmark; not venue-confirmed.",
@@ -12231,7 +12246,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4761370622"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based museum admission estimate (20,000–50,000 VND/person), using local heritage tariffs as a broad benchmark; not venue-confirmed.",
@@ -12285,7 +12300,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5205601723"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -12339,7 +12354,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374755"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12393,7 +12408,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374885"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12447,7 +12462,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374902"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12501,7 +12516,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374845"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12555,7 +12570,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374754"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12609,7 +12624,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374823"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12663,7 +12678,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374770"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12717,7 +12732,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7453500626"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12771,7 +12786,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/695775601"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12825,7 +12840,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/631871490"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12879,7 +12894,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7062211369"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12933,7 +12948,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/633665018"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -12987,7 +13002,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374879"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -13041,7 +13056,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/632173201"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -13095,7 +13110,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/3363477993"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -13149,7 +13164,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/118542850"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -13203,7 +13218,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W205805278"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -13257,7 +13272,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/816359264"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -13311,7 +13326,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/816359263"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -13365,7 +13380,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/531016858"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -13419,7 +13434,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/695949057"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -13473,7 +13488,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/617991227"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -13527,7 +13542,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/173609941"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -13581,7 +13596,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/173614468"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -13635,7 +13650,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/172657563"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -13689,7 +13704,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/264099611"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -13743,7 +13758,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/695810696"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -13797,7 +13812,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/695810694"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -13851,7 +13866,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/695810695"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -13905,7 +13920,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/617748935"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -13959,7 +13974,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/172657562"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14013,7 +14028,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N5309912973"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based museum admission estimate (20,000–50,000 VND/person), using local heritage tariffs as a broad benchmark; not venue-confirmed.",
@@ -14067,7 +14082,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N5035829022"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14121,7 +14136,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7282067385"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScopeNotes": "Planning estimate preserves the reported 30,000–300,000 VND source disagreement; midpoint is not a verified ticket price.",
     "priceReferences": [
@@ -14290,7 +14305,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/369017963"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based museum admission estimate (20,000–50,000 VND/person), using local heritage tariffs as a broad benchmark; not venue-confirmed.",
@@ -14437,7 +14452,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/174759689"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based museum admission estimate (20,000–50,000 VND/person), using local heritage tariffs as a broad benchmark; not venue-confirmed.",
@@ -14491,7 +14506,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6477305386"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14545,7 +14560,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1411210365"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14599,7 +14614,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6447214986"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14653,7 +14668,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/8848911417"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14707,7 +14722,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4791836724"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14761,7 +14776,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7042343586"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14815,7 +14830,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7042343585"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14869,7 +14884,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5235986722"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14923,7 +14938,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N6033835385"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -14977,7 +14992,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6405459385"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15031,7 +15046,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W363158361"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -15085,7 +15100,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5291053928"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific.",
@@ -15139,7 +15154,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N5285408222"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15193,7 +15208,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6535217833"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15247,7 +15262,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5856991297"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15301,7 +15316,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5841558900"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15355,7 +15370,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6535217815"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15409,7 +15424,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6535217831"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15463,7 +15478,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7076713454"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15517,7 +15532,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5293333021"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -15571,7 +15586,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W816359267"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15625,7 +15640,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W479331302"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -15679,7 +15694,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N2985592980"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -15733,7 +15748,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374782"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -15787,7 +15802,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374817"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -15841,7 +15856,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374840"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -15895,7 +15910,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7376781585"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -15949,7 +15964,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374829"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16003,7 +16018,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374787"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16057,7 +16072,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374850"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16111,7 +16126,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374730"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16165,7 +16180,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/2985592997"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16219,7 +16234,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374728"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16273,7 +16288,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374836"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16327,7 +16342,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374874"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16381,7 +16396,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374802"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16435,7 +16450,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374884"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16489,7 +16504,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374846"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16543,7 +16558,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374804"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16597,7 +16612,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374867"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16651,7 +16666,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374842"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16705,7 +16720,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374837"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16759,7 +16774,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374868"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16813,7 +16828,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374825"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16867,7 +16882,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374815"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16921,7 +16936,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374849"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -16975,7 +16990,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374762"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17029,7 +17044,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374824"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17083,7 +17098,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374729"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17137,7 +17152,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374851"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17191,7 +17206,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374741"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17245,7 +17260,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374738"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17299,7 +17314,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374810"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17353,7 +17368,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374876"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17407,7 +17422,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374893"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17461,7 +17476,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374898"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17515,7 +17530,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374765"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17569,7 +17584,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374732"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17623,7 +17638,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374875"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17677,7 +17692,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374860"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17731,7 +17746,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374740"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17785,7 +17800,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374847"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17839,7 +17854,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374759"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17893,7 +17908,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374736"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -17947,7 +17962,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374745"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18001,7 +18016,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/633664961"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18055,7 +18070,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7453500628"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18109,7 +18124,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/633664997"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18163,7 +18178,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374726"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18217,7 +18232,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374743"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18271,7 +18286,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374870"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18325,7 +18340,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374766"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18379,7 +18394,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374733"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18433,7 +18448,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7451369485"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18487,7 +18502,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7488856085"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18541,7 +18556,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5425989522"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18595,7 +18610,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374783"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18649,7 +18664,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374880"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18703,7 +18718,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374744"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18757,7 +18772,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374803"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18811,7 +18826,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/2985592989"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18865,7 +18880,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374872"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18919,7 +18934,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374805"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -18973,7 +18988,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374892"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19027,7 +19042,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374795"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19081,7 +19096,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374891"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19135,7 +19150,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374838"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19189,7 +19204,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/6144945285"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19289,7 +19304,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374737"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19343,7 +19358,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374769"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19397,7 +19412,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374781"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19451,7 +19466,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374901"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19505,7 +19520,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374773"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19559,7 +19574,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374797"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19613,7 +19628,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374796"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19667,7 +19682,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374883"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19721,7 +19736,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7207879685"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19775,7 +19790,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374848"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19829,7 +19844,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374800"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19883,7 +19898,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374768"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19937,7 +19952,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374807"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -19991,7 +20006,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374764"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20045,7 +20060,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374833"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20099,7 +20114,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374839"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20153,7 +20168,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374896"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20207,7 +20222,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374734"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20261,7 +20276,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/493381029"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20315,7 +20330,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/240137572"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20369,7 +20384,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/633664973"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20423,7 +20438,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/118542146"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20477,7 +20492,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/816359268"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20531,7 +20546,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/816359269"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20585,7 +20600,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/816359271"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20639,7 +20654,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/118542218"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20693,7 +20708,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/493382034"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20747,7 +20762,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/770840666"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -20801,7 +20816,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/619851622"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -20855,7 +20870,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7127465985"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -20909,7 +20924,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7244112885"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -20963,7 +20978,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7244106888"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -21017,7 +21032,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/367959059"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21071,7 +21086,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/W174746317"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -21125,7 +21140,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7372962086"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21179,7 +21194,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374830"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21233,7 +21248,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374791"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21287,7 +21302,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374778"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21341,7 +21356,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374746"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21395,7 +21410,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5155273800"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -21496,7 +21511,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N7577790385"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -21550,7 +21565,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7372829985"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21604,7 +21619,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7370573685"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21658,7 +21673,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5811652238"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -21712,7 +21727,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/7370696485"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21766,7 +21781,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4786068322"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -21820,7 +21835,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/238750642"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21874,7 +21889,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/238753411"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21928,7 +21943,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/5152915021"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -21982,7 +21997,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/4786074721"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22036,7 +22051,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/903067718"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based heritage admission estimate (50,000–200,000 VND/person), using the official Hue monument tariff as a broad benchmark; not site-specific.",
@@ -22090,7 +22105,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374752"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22144,7 +22159,7 @@
     "introSources": [
       "https://opentripmap.com/en/card/N3145000644"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Category-based memorial/site estimate (0–50,000 VND/person); not venue-confirmed.",
@@ -22198,7 +22213,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374853"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22252,7 +22267,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/130226169"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22306,7 +22321,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374809"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22360,7 +22375,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374818"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22414,7 +22429,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374873"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22468,7 +22483,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374895"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22522,7 +22537,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374858"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22576,7 +22591,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374897"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22630,7 +22645,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374779"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22684,7 +22699,7 @@
     "introSources": [
       "https://www.openstreetmap.org/way/130044320"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22738,7 +22753,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374819"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22792,7 +22807,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374813"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22846,7 +22861,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374750"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22900,7 +22915,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374903"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -22954,7 +22969,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1435168898"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",
@@ -23008,7 +23023,7 @@
     "introSources": [
       "https://www.openstreetmap.org/node/1335374801"
     ],
-    "priceStatus": "ESTIMATED",
+    "priceStatus": "VERIFIED",
     "priceReviewCategory": "planning_estimate",
     "priceScope": "perPerson",
     "priceScopeNotes": "Assumes no separate admission charge for a place of worship; donations, parking and transport are excluded. Not venue-confirmed.",

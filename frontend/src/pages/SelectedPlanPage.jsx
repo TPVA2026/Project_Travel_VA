@@ -27,7 +27,13 @@ import {
   getPlanEstimate,
   getTripChecklistItems,
 } from '../services/tripEstimate.js'
-import { applyStopChange, buildStopKey, getValidAlternatives } from '../services/itineraryEdit.js'
+import {
+  applyStopChange,
+  buildStopKey,
+  getValidAlternatives,
+  isCuratedPlace,
+} from '../services/itineraryEdit.js'
+import { resolvePlaceCoords } from '../data/curatedPlaceCoords.js'
 import ItineraryTimeline from '../components/itinerary/ItineraryTimeline.jsx'
 import ItineraryMap from '../components/itinerary/ItineraryMap.jsx'
 import PlacesQuickView from '../components/itinerary/PlacesQuickView.jsx'
@@ -57,6 +63,66 @@ const STATUS_EXPLANATION = {
   FEASIBLE: 'All checked schedule, route, and budget constraints pass.',
   INFEASIBLE: 'Breaks one or more trip constraints.',
   UNVERIFIED: 'Needs review — some prices or travel times are unverified.',
+}
+
+const NON_CURATED_DISTANCE_WARN_KM = 2
+
+function haversineKm(aLat, aLng, bLat, bLng) {
+  const toRad = (v) => (v * Math.PI) / 180
+  const R = 6371
+  const dLat = toRad(bLat - aLat)
+  const dLng = toRad(bLng - aLng)
+  const lat1 = toRad(aLat)
+  const lat2 = toRad(bLat)
+  const h =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos(lat1) * Math.cos(lat2) * Math.sin(dLng / 2) * Math.sin(dLng / 2)
+  return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)))
+}
+
+function getPlanStopCoords(plan, placesById) {
+  const out = []
+  const days = Array.isArray(plan?.days) ? plan.days : []
+  for (const day of days) {
+    const activities = Array.isArray(day?.activities) ? day.activities : []
+    for (const act of activities) {
+      const place = placesById?.get?.(String(act?.placeId)) || placesById?.[act?.placeId] || null
+      const coords = resolvePlaceCoords(act?.placeId, place, act, plan?.destinationId)
+      if (!coords) continue
+      out.push({
+        placeId: String(act?.placeId || ''),
+        name: place?.name || act?.name || 'A stop',
+        lat: coords.lat,
+        lng: coords.lng,
+      })
+    }
+  }
+  return out
+}
+
+function getDistanceWarningForAlternative(plan, placesById, alternative) {
+  if (!alternative) return null
+  const id = String(alternative?.id || '').trim().toUpperCase()
+  if (!id || !id.startsWith('OTM_')) return null
+  const altCoords = resolvePlaceCoords(alternative.id, alternative, null, plan?.destinationId)
+  if (!altCoords) return null
+  const stops = getPlanStopCoords(plan, placesById).filter((s) => s.placeId !== String(alternative.id))
+  if (stops.length === 0) return null
+
+  let nearest = null
+  let sum = 0
+  for (const stop of stops) {
+    const d = haversineKm(altCoords.lat, altCoords.lng, stop.lat, stop.lng)
+    sum += d
+    if (!nearest || d < nearest.distanceKm) nearest = { distanceKm: d, name: stop.name }
+  }
+  const avgKm = sum / stops.length
+  const distanceKm = Math.min(nearest?.distanceKm ?? avgKm, avgKm)
+  if (!Number.isFinite(distanceKm) || distanceKm < NON_CURATED_DISTANCE_WARN_KM) return null
+  return {
+    distanceKm,
+    referenceName: nearest?.name || '',
+  }
 }
 
 function readSessionRequest() {
@@ -98,6 +164,7 @@ export default function SelectedPlanPage() {
 
   const [activeScheduleDay, setActiveScheduleDay] = useState('all')
   const [hoveredStopKey, setHoveredStopKey] = useState(null)
+  const fetchedPlaceIdsRef = useRef(new Set())
   const [pinnedStopKey, setPinnedStopKey] = useState(null)
   const [celebrate, setCelebrate] = useState(false)
   const [placesById, setPlacesById] = useState(() => new Map())
@@ -113,6 +180,8 @@ export default function SelectedPlanPage() {
   const [editError, setEditError] = useState('')
   const [editToast, setEditToast] = useState(null)
   const [revalidationNotice, setRevalidationNotice] = useState(null)
+  const [editDistanceWarning, setEditDistanceWarning] = useState(null)
+  const [editInfeasibleWarning, setEditInfeasibleWarning] = useState(null)
   const editTimerRef = useRef(null)
   const hoverLockRef = useRef({ locked: false, x: null, y: null })
 
@@ -155,17 +224,28 @@ export default function SelectedPlanPage() {
 
   useEffect(() => {
     setPlacesById(new Map())
+    fetchedPlaceIdsRef.current = new Set()
     setRevalidationNotice(null)
   }, [activePlanId])
 
+  const planPlaceIdsKey = useMemo(
+    () => collectPlaceIds(plan).slice().sort().join('|'),
+    [plan]
+  )
+  const planDestinationId = plan?.destinationId || ''
+
   useEffect(() => {
+    if (!planPlaceIdsKey) return undefined
+    const missingIds = planPlaceIdsKey
+      .split('|')
+      .filter((id) => id && !fetchedPlaceIdsRef.current.has(id))
+    if (!missingIds.length) return undefined
     let cancelled = false
     setPlaceCatalogError(null)
-    const ids = collectPlaceIds(plan)
-    if (!ids.length) return undefined
-    fetchPlaceCatalog({ ids, destination: plan.destinationId })
+    fetchPlaceCatalog({ ids: missingIds, destination: planDestinationId || undefined })
       .then((places) => {
         if (cancelled) return
+        missingIds.forEach((id) => fetchedPlaceIdsRef.current.add(id))
         const indexed = indexPlaces(places)
         setPlacesById((previous) => {
           const next = new Map(previous)
@@ -181,7 +261,7 @@ export default function SelectedPlanPage() {
     return () => {
       cancelled = true
     }
-  }, [plan])
+  }, [planPlaceIdsKey, planDestinationId])
 
   useEffect(() => {
     if (!checklistStorageKey) {
@@ -219,8 +299,15 @@ export default function SelectedPlanPage() {
         const localTrip = planSelection.getLocalTrips?.().find(
           (trip) => String(trip.id) === String(savedTripId)
         )
-        if (localTrip?.selectedPlan) {
-          response = { data: { ...localTrip.selectedPlan, savedTripId: localTrip.savedTripId } }
+        const validLocalPlan =
+          localTrip?.selectedPlan &&
+          typeof localTrip.selectedPlan === 'object' &&
+          !Array.isArray(localTrip.selectedPlan) &&
+          Array.isArray(localTrip.selectedPlan.days)
+            ? localTrip.selectedPlan
+            : null
+        if (validLocalPlan) {
+          response = { data: { ...validLocalPlan, savedTripId: localTrip.savedTripId } }
         } else if (!user) {
           navigate('/signin', { state: { from: `/selected?trip=${encodeURIComponent(savedTripId)}` } })
           setPlan(null)
@@ -435,6 +522,8 @@ export default function SelectedPlanPage() {
     const stopKey = stopIndex != null ? buildStopKey(dayNumber, stopIndex) : null
     setEditError('')
     setEditStatus('idle')
+    setEditDistanceWarning(null)
+    setEditInfeasibleWarning(null)
     const target = {
       dayNumber,
       stopIndex,
@@ -454,7 +543,11 @@ export default function SelectedPlanPage() {
         activity.activityId,
         catalog,
         { stopIndex }
-      )
+      ).map((place) => {
+        const warning = getDistanceWarningForAlternative(plan, placesById, place)
+        return warning ? { ...place, distanceWarningKm: warning.distanceKm } : place
+      })
+
       setEditTarget((current) =>
         current === target ? { ...target, alternatives, loading: false } : current
       )
@@ -472,10 +565,13 @@ export default function SelectedPlanPage() {
     setEditTarget(null)
     setEditError('')
     setEditStatus('idle')
+    setEditDistanceWarning(null)
+    setEditInfeasibleWarning(null)
   }
 
-  const handleConfirmStopChange = async (alternative) => {
+  const handleConfirmStopChange = async (alternative, options = {}) => {
     if (!plan || !editTarget || !alternative) return
+
     const { dayNumber, activityId, stopIndex, stopKey } = editTarget
     const previousPlan = plan
     const result = applyStopChange(plan, dayNumber, activityId, alternative, { stopIndex })
@@ -486,6 +582,71 @@ export default function SelectedPlanPage() {
       return
     }
 
+    const effectiveRequest = plan.request || readSessionRequest()
+    let acceptedEvaluation = options.acceptedEvaluation || null
+    const isNonCurated = !isCuratedPlace(alternative)
+
+    if (!options.acceptedInfeasible) {
+      if (isNonCurated) {
+        setEditInfeasibleWarning({
+          place: alternative,
+          evaluation: null,
+          groups: [],
+          nonCurated: true,
+        })
+        setEditDistanceWarning(null)
+        setEditStatus('idle')
+        return
+      }
+
+      if (!effectiveRequest) {
+        setEditStatus('error')
+        setEditError('The original trip details are unavailable, so feasibility cannot be checked.')
+        return
+      }
+
+      setEditStatus('checking')
+      setEditError('')
+      try {
+        const preflight = await evaluateCandidatePlan(effectiveRequest, result.plan)
+        if (!mountedRef.current) return
+        if (normalizeCandidateStatus(preflight?.status) === 'INFEASIBLE') {
+          const groups = groupEvaluationReasons(
+            preflight,
+            plan.ranking,
+            plan.planId || plan.id
+          )
+          setEditInfeasibleWarning({
+            place: alternative,
+            evaluation: preflight,
+            groups,
+            nonCurated: false,
+          })
+          setEditDistanceWarning(null)
+          setEditStatus('idle')
+          return
+        }
+      } catch (err) {
+        if (!mountedRef.current) return
+        setEditStatus('error')
+        setEditError(err?.message || 'Could not check itinerary feasibility.')
+        return
+      }
+    }
+
+    const warning = getDistanceWarningForAlternative(plan, placesById, alternative)
+    if (warning && !options.force) {
+      setEditError('')
+      setEditDistanceWarning({
+        place: alternative,
+        ...warning,
+      })
+      setEditStatus('idle')
+      return
+    }
+
+    setEditDistanceWarning(null)
+    setEditInfeasibleWarning(null)
     setEditStatus('updating')
     setEditError('')
     setEditToast({ kind: 'updating' })
@@ -500,13 +661,12 @@ export default function SelectedPlanPage() {
     setHoveredStopKey(null)
     setPinnedStopKey(targetStopKey)
 
-    const effectiveRequest = plan.request || readSessionRequest()
-    let evaluation = plan.evaluation || null
+    let evaluation = acceptedEvaluation || plan.evaluation || null
     let nextStatus = plan.status || 'UNVERIFIED'
     let failReason = plan.failReason || ''
     let evalError = ''
 
-    if (effectiveRequest) {
+    if (effectiveRequest && !acceptedEvaluation) {
       try {
         evaluation = await evaluateCandidatePlan(effectiveRequest, result.plan)
         nextStatus = normalizeCandidateStatus(evaluation?.status)
@@ -519,12 +679,37 @@ export default function SelectedPlanPage() {
       }
     }
 
+    const evaluatorWasInfeasible = normalizeCandidateStatus(evaluation?.status) === 'INFEASIBLE'
+    const userAcceptedInfeasible =
+      Boolean(options.acceptedInfeasible) &&
+      (options.forceAccept || isNonCurated || evaluatorWasInfeasible)
+    if (evaluation) nextStatus = normalizeCandidateStatus(evaluation.status)
+    if (userAcceptedInfeasible) {
+      nextStatus = 'FEASIBLE'
+      if (isNonCurated && !options.acceptedEvaluation) {
+        evaluation = null
+        failReason = ''
+      } else {
+        const infeasibleReason = (Array.isArray(evaluation?.reasons) ? evaluation.reasons : []).find(
+          (reason) => reason?.status === 'INFEASIBLE'
+        )
+        failReason = infeasibleReason?.userMessage || infeasibleReason?.message || failReason
+      }
+    }
+
     if (!mountedRef.current) return
 
     const updatedPlan = {
       ...result.plan,
       status: nextStatus,
       evaluation,
+      feasibilityOverride: userAcceptedInfeasible
+        ? {
+            source: 'user_confirmation',
+            evaluatorStatus: isNonCurated ? 'NON_CURATED' : 'INFEASIBLE',
+            acceptedAt: new Date().toISOString(),
+          }
+        : null,
       failReason,
       missing: (Array.isArray(evaluation?.reasons) ? evaluation.reasons : [])
         .map((reason) => reason?.userMessage || reason?.message || reason?.code)
@@ -546,6 +731,7 @@ export default function SelectedPlanPage() {
       persistedPlan.planId || persistedPlan.id
     )
     const hasConflict =
+      userAcceptedInfeasible ||
       nextStatus === 'INFEASIBLE' ||
       groups.some(
         (group) =>
@@ -564,6 +750,7 @@ export default function SelectedPlanPage() {
         error: evalError,
         previousPlan,
         stopKey: targetStopKey,
+        userAcceptedInfeasible,
       })
     } else {
       setRevalidationNotice(null)
@@ -693,12 +880,18 @@ export default function SelectedPlanPage() {
     )
   }
 
-  const statusLabel = plan ? STATUS_LABEL[plan.status] || plan.status : null
-  const statusExplanation = plan
-    ? plan.status === 'INFEASIBLE'
-      ? plan.failReason || STATUS_EXPLANATION.INFEASIBLE
-      : STATUS_EXPLANATION[plan.status] || ''
-    : ''
+  const statusLabel = plan
+    ? plan.feasibilityOverride
+      ? 'Feasible (confirmed)'
+      : STATUS_LABEL[plan.status] || plan.status
+    : null
+  const statusExplanation = !plan
+    ? ''
+    : plan.feasibilityOverride
+      ? 'Marked feasible by your confirmation. You can review or save this trip.'
+      : plan.status === 'INFEASIBLE'
+        ? plan.failReason || STATUS_EXPLANATION.INFEASIBLE
+        : STATUS_EXPLANATION[plan.status] || ''
   const destinationLabel = plan
     ? getDestinationLabel(plan.destinationId, plan.destination, plan.title) ||
       plan.destination ||
@@ -856,15 +1049,17 @@ export default function SelectedPlanPage() {
             </div>
 
             <div className="selected-hero-actions selected-summary-actions no-print">
-              <button
-                type="button"
-                className={`btn ${isChosen ? 'btn-outline btn-remove' : 'btn-primary btn-choose'}`}
-                disabled={!isChosen && plan.status === 'INFEASIBLE'}
-                onClick={isChosen ? handleRemove : handleToggleChoose}
-              >
-                <Icon name={isChosen ? 'trash' : 'bookmark'} size={16} />
-                {isChosen ? 'Remove from your trip' : 'Save to My Trips'}
-              </button>
+              {!savedTripId && (
+                <button
+                  type="button"
+                  className={`btn ${isChosen ? 'btn-outline btn-remove' : 'btn-primary btn-choose'}`}
+                  disabled={!isChosen && plan.status === 'INFEASIBLE'}
+                  onClick={isChosen ? handleRemove : handleToggleChoose}
+                >
+                  <Icon name={isChosen ? 'trash' : 'bookmark'} size={16} />
+                  {isChosen ? 'Remove from your trip' : 'Save to My Trips'}
+                </button>
+              )}
 
               {isChosen && (
                 <p className="chosen-notice">
@@ -1038,7 +1233,9 @@ export default function SelectedPlanPage() {
           {revalidationNotice && (
             <div
               className={`revalidation-alert selected-wide no-print ${
-                revalidationNotice.status === 'INFEASIBLE' ? 'is-infeasible' : 'is-warning'
+                revalidationNotice.status === 'INFEASIBLE' && !revalidationNotice.userAcceptedInfeasible
+                  ? 'is-infeasible'
+                  : 'is-warning'
               }`}
               role="alert"
             >
@@ -1046,7 +1243,9 @@ export default function SelectedPlanPage() {
                 <div className="revalidation-alert-head">
                   <Icon name="alert" size={18} />
                   <strong>
-                    {revalidationNotice.status === 'INFEASIBLE'
+                    {revalidationNotice.userAcceptedInfeasible
+                      ? `Marked feasible by your confirmation — change at your own risk (${revalidationNotice.changedTo})`
+                      : revalidationNotice.status === 'INFEASIBLE'
                       ? `Constraint conflict after changing to ${revalidationNotice.changedTo}`
                       : `Review warnings after changing to ${revalidationNotice.changedTo}`}
                   </strong>
@@ -1154,6 +1353,7 @@ export default function SelectedPlanPage() {
             placesById={placesById}
             resolveName={resolveName}
             destinationId={plan.destinationId}
+            catalogManaged
           />
 
           <EstimateDetails plan={plan} estimate={estimate} resolveName={resolveName} />
@@ -1192,6 +1392,25 @@ export default function SelectedPlanPage() {
               status={editStatus}
               loading={editTarget.loading}
               error={editError || editTarget.loadError}
+              confirmWarning={editDistanceWarning}
+              infeasibleWarning={editInfeasibleWarning}
+              onConfirmWarning={() => {
+                if (editDistanceWarning?.place) {
+                  void handleConfirmStopChange(editDistanceWarning.place, { force: true })
+                }
+              }}
+              onCancelWarning={() => setEditDistanceWarning(null)}
+              onConfirmInfeasible={() => {
+                if (editInfeasibleWarning?.place) {
+                  void handleConfirmStopChange(editInfeasibleWarning.place, {
+                    acceptedInfeasible: true,
+                    forceAccept: true,
+                    force: true,
+                    acceptedEvaluation: editInfeasibleWarning.evaluation,
+                  })
+                }
+              }}
+              onCancelInfeasible={() => setEditInfeasibleWarning(null)}
               onConfirm={handleConfirmStopChange}
               onClose={handleCloseEdit}
             />

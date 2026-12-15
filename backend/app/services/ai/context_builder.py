@@ -25,7 +25,9 @@ from typing import Annotated, Any
 from pydantic import BaseModel, ConfigDict, Field, StrictStr, ValidationError, field_validator, model_validator
 
 from app.algorithms.validation_common import route_estimate
+from app.services.ai.indexed_routes import IndexedRoutes
 from app.services.ai.opening_hours import normalize_opening_hours
+from app.services.ai.planning_price import planning_price
 from app.services.destination_resolution import request_destination, resolve_destination_id
 
 log = logging.getLogger(__name__)
@@ -173,35 +175,59 @@ def _empty() -> dict:
     return {"destinations": [], "attractions": [], "dining": [], "travelMatrix": []}
 
 
-def _rank_places(places: list, request: dict) -> list:
-    """Rank supported places by preference match, evidence and data completeness."""
+def _rank_places(
+    places: list,
+    request: dict,
+    *,
+    is_dining: bool = False,
+) -> list:
+    """Rank supported places by preferences, evidence and completeness."""
+
     preferences = request.get("preferences") or {}
     if not isinstance(preferences, dict):
         preferences = {}
 
-    interests = preferences.get("interests", request.get("interests", []))
+    interests = preferences.get(
+        "interests", request.get("interests", [])
+    )
     if not isinstance(interests, list):
         interests = []
 
     terms = []
-
     for value in interests:
         if isinstance(value, dict):
             value = value.get("type")
-
         if isinstance(value, str) and value.strip():
             terms.append(value.casefold().strip())
 
-    dining_preferences = request.get("dining") or {}
-    if isinstance(dining_preferences, dict):
-        likes = dining_preferences.get("likes") or []
-        if isinstance(likes, list):
-            terms.extend(
-                value.casefold().strip()
-                for value in likes
-                if isinstance(value, str) and value.strip()
-            )
+    avoid_terms = []
 
+    if is_dining:
+        dining_preferences = preferences.get("dining")
+
+        # Support legacy requests when standard dining is absent.
+        if dining_preferences is None:
+            dining_preferences = request.get("dining") or {}
+
+        if isinstance(dining_preferences, dict):
+            preferred = dining_preferences.get(
+                "preferred", dining_preferences.get("likes", [])
+            )
+            avoid = dining_preferences.get("avoid", [])
+
+            if isinstance(preferred, list):
+                terms.extend(
+                    value.casefold().strip()
+                    for value in preferred
+                    if isinstance(value, str) and value.strip()
+                )
+
+            if isinstance(avoid, list):
+                avoid_terms = [
+                    value.casefold().strip()
+                    for value in avoid
+                    if isinstance(value, str) and value.strip()
+                ]
 
     def score(place):
         data = place.model_dump(by_alias=True)
@@ -214,14 +240,25 @@ def _rank_places(places: list, request: dict) -> list:
         ).casefold()
 
         matches = sum(term in searchable for term in terms)
+        avoided = sum(term in searchable for term in avoid_terms)
+
         source = str(data.get("source") or "")
         curated = source != "OpenTripMap"
+
+        has_price = planning_price(data, dining=is_dining) is not None
         completeness = sum(
             data.get(key) is not None
             for key in ("durationMin", "priceVnd", "avgPricePerPersonVnd")
         )
 
-        return (-matches, -int(curated), -completeness, place.id)
+        return (
+            avoided,
+            -matches,
+            -int(curated),
+            -int(has_price),
+            -completeness,
+            place.id,
+        )
 
     return sorted(places, key=score)
 
@@ -283,6 +320,9 @@ def _rank_imported_by_accessibility(
 def _planning_place(place) -> dict:
     data = place.model_dump(by_alias=True)
     data["openingHours"] = normalize_opening_hours(data)
+    data["planningPriceVnd"] = planning_price(
+        data, dining="avgPricePerPersonVnd" in data
+    )
     # Legacy place-level route estimates are not accepted routing evidence.
     # The travel matrix is the sole source of inter-place measurements.
     for key in ("distancesToAttractions", "distancesToRestaurants", "distanceFromCenter",
@@ -321,6 +361,20 @@ def build_context(
     if wanted is not None:
         attractions = [p for p in attractions if _destination_of(p) == wanted]
         dining = [p for p in dining if _destination_of(p) == wanted]
+    from app.services.ai.must_visit import resolve_must_visits
+
+    eligible_places = [
+        p.model_dump(by_alias=True)
+        for p in attractions
+    ]
+    must_visit_ids, must_visit_warnings = resolve_must_visits(
+        request, eligible_places
+    )
+
+    must_visit_places = {
+        p.id: p for p in attractions if p.id in must_visit_ids
+    }
+
     if limit_places and attractions:
         curated = [
             p for p in attractions
@@ -370,6 +424,15 @@ def build_context(
         imported = _rank_imported_by_accessibility(
             imported, dining, dataset
         )
+        # Price completeness is a soft preference: preserve accessibility
+        # and theme order within each tier, but avoid unpriced imported POIs
+        # when priced alternatives exist.
+        imported = sorted(
+            imported,
+            key=lambda p: planning_price(
+                p.model_dump(by_alias=True)
+            ) is None,
+        )
 
         # Curated places come first. Imported POIs are added only when there are
         # too few curated places to fill MIN_DAILY_PLACES on every day.
@@ -383,7 +446,14 @@ def build_context(
 
         attractions = curated + imported[:_imported_limit(request, len(curated))]
 
-    dining = _rank_places(dining, request)
+    # Must-visits must survive imported-place ranking and limits.
+    included = {p.id for p in attractions}
+    for place_id in must_visit_ids:
+        if place_id not in included:
+            attractions.append(must_visit_places[place_id])
+            included.add(place_id)
+
+    dining = _rank_places(dining, request, is_dining=True)
 
     hotels = _unique(
         _parse(_Record, dataset.get("hotels"), "hotel"),
@@ -401,6 +471,7 @@ def build_context(
     matrix_raw = dataset.get("travel_matrix", dataset.get("travelMatrix"))
     modes = (request.get("preferences") or {}).get("transportation") or []
     transport_mode = modes[0] if modes and isinstance(modes[0], str) else None
+    indexed = IndexedRoutes(dataset)
     legs, pairs = [], set()
     for leg in _parse(_Leg, matrix_raw, "travel leg"):
         pair = (leg.from_, leg.to)
@@ -408,8 +479,10 @@ def build_context(
             continue  # only legs between retrieved places; never invent or repeat one
         pairs.add(pair)
         # Verified and estimated legs keep their numbers so the model plans enough gap.
-        if route_estimate(dataset, leg.from_, leg.to, transport_mode,
-                          use_coordinates=False) is None:
+        if indexed.estimate(
+            leg.from_, leg.to, transport_mode,
+            use_coordinates=False,
+        ) is None:
             leg = leg.model_copy(update={"durationMin": None, "distanceKm": None})
         legs.append(leg)
 
@@ -418,6 +491,10 @@ def build_context(
         "attractions": [_planning_place(p) for p in attractions],
         "dining": [_planning_place(p) for p in dining],
         "travelMatrix": [leg.model_dump(by_alias=True) for leg in legs],
+        **({"mustVisitPlaceIds": must_visit_ids}
+           if must_visit_ids else {}),
+        **({"mustVisitWarnings": must_visit_warnings}
+           if must_visit_warnings else {}),
         **({"hotels": [h.model_dump() for h in hotels]} if hotels else {}),
     }
 

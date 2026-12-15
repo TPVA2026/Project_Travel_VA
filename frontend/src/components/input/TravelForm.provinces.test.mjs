@@ -237,7 +237,7 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     await fill("startDate", startSoon);
     await fill("endDate", endSoon);
     await click("Next");
-    await click("2 travelers");
+    await fill("travelerCount", "2");
     await fill("budgetAmount", "9000000");
     await click("Next");
     await click("Next");
@@ -259,7 +259,7 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     await fill("startDate", startSoon);
     await fill("endDate", endSoon);
     await click("Next");
-    await click("2 travelers");
+    await fill("travelerCount", "2");
     await fill("budgetAmount", "9000000");
     await click("Next");
     await click("Next");

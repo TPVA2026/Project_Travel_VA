@@ -71,7 +71,7 @@ function cardOffset(index, active, total) {
   return diff
 }
 
-export default function PlacesQuickView({ days, placesById, resolveName, destinationId }) {
+export default function PlacesQuickView({ days, placesById, resolveName, destinationId, catalogManaged = false }) {
   const [remotePlacesById, setRemotePlacesById] = useState(() => new Map())
   const [active, setActive] = useState(0)
   const [direction, setDirection] = useState(0)
@@ -95,18 +95,22 @@ export default function PlacesQuickView({ days, placesById, resolveName, destina
   const total = stops.length
 
   useEffect(() => {
-    if (!stopIdsKey) {
-      setRemotePlacesById(new Map())
+    if (catalogManaged || !stopIdsKey) {
+      if (!stopIdsKey) setRemotePlacesById(new Map())
       return undefined
     }
+    const missingIds = stopIdsKey
+      .split('|')
+      .filter((id) => id && !placesById?.has?.(id))
+    if (!missingIds.length) return undefined
     let cancelled = false
-    fetchPlaceCatalog({ ids: stopIdsKey.split('|'), destination: destinationId })
+    fetchPlaceCatalog({ ids: missingIds, destination: destinationId })
       .then((places) => {
         if (!cancelled) setRemotePlacesById(indexPlaces(places))
       })
       .catch(() => {})
     return () => { cancelled = true }
-  }, [stopIdsKey, destinationId])
+  }, [catalogManaged, stopIdsKey, destinationId, placesById])
 
   useEffect(() => {
     setActive((current) => (total === 0 ? 0 : Math.min(current, total - 1)))

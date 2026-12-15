@@ -84,7 +84,15 @@ sequenceDiagram
     PS->>PS: schema + grounding against dataset
     PS->>M4: evaluate_feasibility
     M4-->>PS: FEASIBLE / INFEASIBLE / UNVERIFIED + reasons
-    API-->>FE: event candidate (plan + evaluation)
+    opt INFEASIBLE: repair after M4 (TPVA-141), at most MAX_REPAIRS = 2 times
+      API-->>FE: event progress {phase: "repairing"}
+      API->>AI: generate_repaired_candidate(original request, plan, M4 violations)
+      AI-->>API: repaired CandidatePlan (UNVERIFIED, same planId)
+      API->>PS: evaluate_plan(original request, repaired plan)
+      PS-->>API: M4 verdict; stop when not INFEASIBLE or repairs run out
+      API->>API: duplicate of another candidate? keep the original (hidden)
+    end
+    API-->>FE: event candidate (final plan + evaluation + repair)
   end
   API->>PS: rank_candidate_plans(request, plans)
   PS->>M4: re-evaluate on the same path, then rank FEASIBLE plans
@@ -95,6 +103,20 @@ sequenceDiagram
 Stream events: `progress`, `candidate`, `complete`, `error`. Near-duplicate candidates are rejected
 by diversity checks and generated again. If the caller is signed in and the request has a
 `tripId`, plans are saved after each candidate (see api_contract §9.3).
+
+Repair after M4 (TPVA-141). When M4 rates a candidate `INFEASIBLE`, the server sends M4's
+violations (`select_repair_feedback`) to the AI, evaluates the repaired plan again with the
+original request, and repeats at most `MAX_REPAIRS` (2) times. The user only receives the final
+plan. Both pipelines use the same functions in `services/ai/repair_service.py`:
+`repair_until_feasible` (the bounded loop) and `settle_repair` (duplicate check against the other
+candidates). The stream runs the repair in a pool worker, so other candidates keep arriving; the
+main thread then evaluates the final plan with M4 once more before it emits it. Rules:
+
+- The request is never changed: no budget, day, destination or travel-limit edits. If every plan
+  is still over budget, `constraintConflict` (`NO_FEASIBLE_PLAN`, `askUser`) asks the user.
+- Only M4 sets the status. An AI or evaluation error during a repair keeps the last evaluated plan
+  and adds a `REPAIR_FAILED` warning; the stream still ends with `complete`.
+- LLM calls: at most `count·3` generation attempts plus `count·MAX_REPAIRS` repairs.
 
 ## Revision flow
 

@@ -141,7 +141,7 @@ test("M1 date limits: start date, 1–3 day cards, computed return date, start c
     assert.equal(doc.querySelector("#request-step-1 .request-question-hint.request-span").textContent, formatReturnLabel(endCross));
     await click("Next");
     assert.deepEqual(visible(), [2]);
-    await click("2 travelers");
+    await fill("travelerCount", "2");
     await fill("budgetAmount", "2000000");
     await click("Next");
     await click("Next");

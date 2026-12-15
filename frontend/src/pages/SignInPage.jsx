@@ -95,17 +95,51 @@ export default function SignInPage() {
     const file = event.target.files?.[0]
     event.target.value = ''
     if (!file) return
+    let parsed
     try {
-      const parsed = JSON.parse(await file.text())
-      const incoming = Array.isArray(parsed) ? parsed : parsed?.trips
-      if (!Array.isArray(incoming)) throw new Error('Invalid format')
-      const valid = incoming.filter(
-        (item) => item && typeof item === 'object' && item.id && (item.selectedPlan || item.savedTripId || item.destination)
-      )
-      if (!valid.length) {
-        setBackupStatus({ kind: 'error', text: 'No valid saved trips found in that backup file.' })
-        return
+      parsed = JSON.parse(await file.text())
+    } catch {
+      setBackupStatus({
+        kind: 'error',
+        text: 'Could not read that file. Choose a JSON backup exported from Travel Assistant.',
+      })
+      return
+    }
+    const incoming = Array.isArray(parsed) ? parsed : parsed?.trips
+    if (!Array.isArray(incoming)) {
+      setBackupStatus({ kind: 'error', text: 'Invalid backup format. Expected a list of saved trips.' })
+      return
+    }
+    const valid = incoming.filter((item) => {
+      if (!item || typeof item !== 'object' || Array.isArray(item)) return false
+      const validId =
+        (typeof item.id === 'string' && item.id.trim() !== '') ||
+        (typeof item.id === 'number' && Number.isFinite(item.id))
+      if (!validId) return false
+      if (item.selectedPlan !== undefined && item.selectedPlan !== null) {
+        if (
+          typeof item.selectedPlan !== 'object' ||
+          Array.isArray(item.selectedPlan) ||
+          !Array.isArray(item.selectedPlan.days)
+        ) {
+          return false
+        }
       }
+      const hasValidSavedTripId =
+        (typeof item.savedTripId === 'string' && item.savedTripId.trim() !== '') ||
+        (typeof item.savedTripId === 'number' && Number.isFinite(item.savedTripId))
+      const hasValidDestination = typeof item.destination === 'string' && item.destination.trim() !== ''
+      return Boolean(
+        (item.selectedPlan && Array.isArray(item.selectedPlan.days)) ||
+          hasValidSavedTripId ||
+          hasValidDestination
+      )
+    })
+    if (!valid.length) {
+      setBackupStatus({ kind: 'error', text: 'No valid saved trips found in that backup file.' })
+      return
+    }
+    try {
       const existing = getLocalTrips()
       const merged = new Map(existing.map((trip) => [String(trip.id), trip]))
       for (const item of valid) {
@@ -120,7 +154,7 @@ export default function SignInPage() {
     } catch {
       setBackupStatus({
         kind: 'error',
-        text: 'Could not read that file. Choose a JSON backup exported from Travel Assistant.',
+        text: 'Could not save imported trips to browser storage (storage may be full).',
       })
     }
   }
@@ -312,27 +346,27 @@ export default function SignInPage() {
             aria-modal="true"
             aria-labelledby="signin-legal-modal-title"
           >
-            <p className="new-trip-eyebrow">Project policy</p>
+            <p className="new-trip-dialog-eyebrow">Project policy</p>
             <h2 id="signin-legal-modal-title">
               {legalModal === 'terms' ? 'Terms of Use' : 'Privacy Notice'}
             </h2>
             {legalModal === 'terms' ? (
-              <p className="new-trip-copy">
+              <p className="new-trip-dialog-copy">
                 Travel Planning Assistant generates sample travel itineraries and reference cost
                 estimates for planning and coursework demonstration. Always confirm room rates,
                 transport fares, and opening hours directly with providers before booking.
               </p>
             ) : (
-              <p className="new-trip-copy">
+              <p className="new-trip-dialog-copy">
                 Without signing in, your drafts and saved itineraries stay strictly inside your
                 current browser&apos;s storage. If you choose optional Google Sign-In when configured,
                 only your basic profile identifier and saved trip JSON are synced for backup.
               </p>
             )}
-            <div className="new-trip-actions">
+            <div className="new-trip-dialog-actions">
               <button
                 type="button"
-                className="new-trip-btn new-trip-btn--primary"
+                className="new-trip-btn new-trip-btn--save"
                 onClick={() => setLegalModal(null)}
               >
                 Close

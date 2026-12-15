@@ -88,15 +88,16 @@ test("M1 budget scope: groups default to a total budget; solo stays per person",
     await mount();
     await toParty();
     const segmented = () => doc.querySelector(".request-scope-segmented");
+    assert.equal(doc.querySelector("#request-step-2 [role='radiogroup']"), null, "No preset traveler choice buttons");
     assert.equal(segmented(), null, "Budget scope segmented toggle is removed");
-    await click("1 traveler");
+    await fill("travelerCount", "1");
     assert.equal(segmented(), null);
     assert.equal(field("budgetScope").value, "perPerson");
     await fill("budgetAmount", "3000000");
     assert.equal(doc.querySelector(".budget-per-person-hint")?.textContent, "Solo traveler · per-person budget");
     await click("Next");
     await click("Back");
-    await click("4+ group");
+    await fill("travelerCount", "4");
     assert.equal(field("travelerCount").type, "number");
     assert.equal(field("travelerCount").value, "4");
     assert.equal(segmented(), null, "No segmented toggle shown for groups either");
@@ -113,7 +114,7 @@ test("M1 budget scope: groups default to a total budget; solo stays per person",
 
     await mount();
     await toParty();
-    await click("2 travelers");
+    await fill("travelerCount", "2");
     await fill("budgetAmount", "3500000");
     assert.equal(field("budgetScope").value, "group");
     assert.equal(doc.querySelector(".budget-per-person-hint")?.textContent, "~1,750,000 VND / traveler");
@@ -127,7 +128,7 @@ test("M1 budget scope: groups default to a total budget; solo stays per person",
 
     await mount();
     await toParty();
-    await click("1 traveler");
+    await fill("travelerCount", "1");
     await fill("budgetAmount", "1000000");
     await click("Next");
     await click("Next");

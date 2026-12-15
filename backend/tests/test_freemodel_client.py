@@ -165,7 +165,7 @@ def test_respects_retry_after_without_long_wait(header, expected_calls, delay):
     assert sleeps == ([] if delay is None else [delay])
 
 
-@pytest.mark.parametrize("exception", [httpx.ReadTimeout, httpx.ConnectTimeout, httpx.WriteTimeout, httpx.PoolTimeout, httpx.ConnectError, httpx.ReadError])
+@pytest.mark.parametrize("exception", [httpx.ReadTimeout, httpx.WriteTimeout, httpx.ReadError])
 def test_no_retry_for_timeouts_or_ambiguous_network_failures(exception):
     calls = []
     def handler(request):
@@ -264,3 +264,91 @@ def test_invalid_settings_are_sanitized(timeout, retries):
     with pytest.raises(AIError) as caught:
         request_text("prompt", {}, api_key=SECRET, timeout_s=timeout, max_retries=retries)
     assert caught.value.code == "CONFIG"
+
+
+@pytest.mark.parametrize("exception, expected_code", [
+    (httpx.ConnectTimeout, "TIMEOUT"),
+    (httpx.PoolTimeout, "TIMEOUT"),
+    (httpx.ConnectError, "NETWORK"),
+])
+@pytest.mark.parametrize("max_retries, expected_calls", [
+    (0, 1),
+    (1, 2),
+    (3, 2),
+])
+def test_safe_connection_retry_limit(
+    exception, expected_code, max_retries, expected_calls
+):
+    calls = []
+    delays = []
+
+    def handler(request):
+        calls.append(request)
+        raise exception(SECRET, request=request)
+
+    with transport(handler) as client:
+        with pytest.raises(AIError) as caught:
+            request_text(
+                "prompt",
+                {},
+                api_key=SECRET,
+                client=client,
+                max_retries=max_retries,
+                sleep=delays.append,
+            )
+
+    assert len(calls) == expected_calls
+    assert delays == [1.0] * (expected_calls - 1)
+    assert caught.value.code == expected_code
+    assert caught.value.details["phase"] == exception.__name__
+    assert caught.value.details["attempts"] == expected_calls
+    assert SECRET not in str(caught.value)
+    assert SECRET not in str(caught.value.details)
+
+
+@pytest.mark.parametrize("exception", [
+    httpx.ConnectTimeout,
+    httpx.PoolTimeout,
+    httpx.ConnectError,
+])
+def test_safe_connection_retry_recovers(exception):
+    calls = []
+    delays = []
+
+    def handler(request):
+        calls.append(request)
+
+        if len(calls) == 1:
+            raise exception(SECRET, request=request)
+
+        return httpx.Response(
+            200,
+            json={
+                "choices": [{
+                    "finish_reason": "tool_calls",
+                    "message": {
+                        "tool_calls": [{
+                            "type": "function",
+                            "function": {
+                                "name": "submit_itinerary",
+                                "arguments": "{}",
+                            },
+                        }],
+                    },
+                }],
+            },
+        )
+
+    with transport(handler) as client:
+        result = request_text(
+            "prompt",
+            {},
+            api_key=SECRET,
+            client=client,
+            max_retries=1,
+            sleep=delays.append,
+        )
+
+    assert result == "{}"
+    assert len(calls) == 2
+    assert delays == [1.0]

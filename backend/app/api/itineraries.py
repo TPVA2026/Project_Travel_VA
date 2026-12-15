@@ -182,10 +182,25 @@ class RankBody(BaseModel):
     plans: list[dict] = Field(min_length=1, max_length=20)
 
 
+def _history_kwargs(user) -> dict:
+    """TPVA-140: the verified account whose saved trips personalize ranking.
+
+    Anonymous callers get no extra argument, so their call is unchanged (alpha 0).
+    """
+    return {"history_owner_id": user.id} if isinstance(user, AuthenticatedUser) else {}
+
+
 @router.post("/rank")
-def rank(body: RankBody):
+def rank(
+    body: RankBody,
+    user: AuthenticatedUser | None = Depends(get_optional_user),
+):
+    # Sign-in is optional. History, tags and alpha are never read from the body
+    # (RankBody forbids extra fields); they come from this user's saved trips.
     try:
-        return rank_candidate_plans(body.request, body.plans)
+        return rank_candidate_plans(
+            body.request, body.plans, **_history_kwargs(user),
+        )
     except PlanningError as exc:
         return JSONResponse(
             {"error": exc.code, "message": exc.message, "details": exc.details},
@@ -214,7 +229,9 @@ def pipeline(
         trip_id, refused = _trip_target(normalized, user) if normalized else (None, None)
         if refused is not None:
             return refused
-        result = run_itinerary_pipeline(body.request, body.count)
+        result = run_itinerary_pipeline(
+            body.request, body.count, **_history_kwargs(user),
+        )
         if trip_id is None:
             return result
         saved = _save_trip_plans(user, trip_id, result["request"], result["candidates"], result)
@@ -340,6 +357,15 @@ def pipeline_stream(
 
         logger.info("[TRIP HISTORY] Matched trips: %d", len(history))
 
+    from app.services.ai.must_visit import (
+        resolve_must_visits,
+        check_must_visit_plan,
+    )
+
+    must_visit_ids, must_visit_warnings = resolve_must_visits(
+        request, dataset.get("attractions", []), dataset.get("destinations")
+    )
+
     def events():
         def emit(kind, **fields):
             return json.dumps({'type': kind, **fields}, ensure_ascii=False) + '\n'
@@ -352,8 +378,14 @@ def pipeline_stream(
         from app.algorithms.diversity import (
             compare_plans, too_similar_to_any
         )
+        from app.services.ai.repair_service import (
+            MAX_REPAIRS, build_repair_info, repair_until_feasible, settle_repair,
+        )
 
         plans, candidates, warnings, seen = [], [], [], set()
+        # TPVA-141: futures repairing an INFEASIBLE plan -> (plan, evaluation).
+        # A repair occupies a worker and a candidate slot like a generation.
+        repair_jobs = {}
         seen_ids = set()
         attempts = 0
         max_attempts = body.count * 3
@@ -380,6 +412,32 @@ def pipeline_stream(
                                         max_retries=1))
                 attempts += 1
 
+        def deliver(plan, evaluation, repair=None):
+            """Emit one final, M4-evaluated candidate and save it to the trip."""
+            status = 'UNVERIFIED' if evaluation is None else evaluation.get('status', 'UNVERIFIED')
+            if status not in {'FEASIBLE', 'UNVERIFIED', 'INFEASIBLE'}:
+                status = 'UNVERIFIED'
+            visit_warnings = check_must_visit_plan(
+                plan, must_visit_ids
+            )
+
+            candidate = {'planId': plan['planId'], 'plan': plan, 'status': status, 'evaluation': evaluation,
+                         'presentation': presentation(evaluation)}
+            if repair is not None:
+                candidate['repair'] = repair
+            if visit_warnings:
+                candidate['mustVisitWarnings'] = visit_warnings
+            candidates.append(candidate)
+            trip_fields = {}
+            if trip_id is not None:
+                # Save each plan as it arrives, so Back or a reload mid-stream keeps it.
+                saved = _save_trip_plans(user, trip_id, request, candidates)
+                trip_fields = {'tripId': trip_id, 'tripSaved': saved}
+            yield emit('candidate', candidateIndex=len(candidates), requestedCount=body.count,
+                       candidate=candidate, **trip_fields)
+            if len(candidates) < body.count and (pending or (not stop_generation and attempts < max_attempts)):
+                yield emit('progress', candidateIndex=len(candidates) + 1, requestedCount=body.count)
+
         try:
             refill()
             yield emit('progress', candidateIndex=1, requestedCount=body.count)
@@ -397,6 +455,36 @@ def pipeline_stream(
                 # Process one completed future at a time; retain the other futures.
                 future = next(iter(done))
                 pending.remove(future)
+                if future in repair_jobs:
+                    original, original_evaluation = repair_jobs.pop(future)
+                    try:
+                        repaired, repaired_evaluation, info = future.result()
+                    except Exception:
+                        logger.exception("[AI] REPAIR_ERROR planId=%s", original.get('planId'))
+                        repaired, repaired_evaluation = original, original_evaluation
+                        info = build_repair_info(
+                            original_evaluation, original_evaluation, 0, MAX_REPAIRS,
+                            {'code': 'INTERNAL', 'message': 'Unexpected repair error'},
+                        )
+                    others = [other for other in plans if other is not original]
+                    final, evaluation, info, repair_warnings = settle_repair(
+                        original, original_evaluation, repaired, repaired_evaluation, info,
+                        other_plans=others,
+                    )
+                    warnings.extend(repair_warnings)
+                    if final is not original:
+                        # The stream's verdict is always M4's own, recomputed here.
+                        plans[next(i for i, other in enumerate(plans) if other is original)] = final
+                        seen.discard(_candidate_signature(original))
+                        seen.add(_candidate_signature(final))
+                        try:
+                            evaluation = evaluate_plan(request, final)
+                        except PlanningError as exc:
+                            evaluation = None
+                            warnings.append({'code': 'EVALUATION_UNAVAILABLE', 'planId': final['planId'],
+                                             'message': exc.message})
+                    yield from deliver(final, evaluation, info)
+                    continue
                 try:
                     plan = future.result()
                     signature = _candidate_signature(plan)
@@ -424,24 +512,23 @@ def pipeline_stream(
                     plans.append(plan)
                     try:
                         evaluation = evaluate_plan(request, plan)
-                        status = evaluation.get('status', 'UNVERIFIED')
-                        if status not in {'FEASIBLE', 'UNVERIFIED', 'INFEASIBLE'}:
-                            status = 'UNVERIFIED'
                     except PlanningError as exc:
-                        evaluation, status = None, 'UNVERIFIED'
+                        evaluation = None
                         warnings.append({'code': 'EVALUATION_UNAVAILABLE', 'planId': plan['planId'], 'message': exc.message})
-                    candidate = {'planId': plan['planId'], 'plan': plan, 'status': status, 'evaluation': evaluation,
-                                 'presentation': presentation(evaluation)}
-                    candidates.append(candidate)
-                    trip_fields = {}
-                    if trip_id is not None:
-                        # Save each plan as it arrives, so Back or a reload mid-stream keeps it.
-                        saved = _save_trip_plans(user, trip_id, request, candidates)
-                        trip_fields = {'tripId': trip_id, 'tripSaved': saved}
-                    yield emit('candidate', candidateIndex=len(candidates), requestedCount=body.count,
-                               candidate=candidate, **trip_fields)
-                    if len(candidates) < body.count and (pending or (not stop_generation and attempts < max_attempts)):
-                        yield emit('progress', candidateIndex=len(candidates) + 1, requestedCount=body.count)
+                    if evaluation is not None and evaluation.get('status') == 'INFEASIBLE':
+                        # TPVA-141: repair from M4 feedback in a worker, so other plans keep
+                        # streaming; the plan stays in `plans` to hold its slot meanwhile.
+                        job = pool.submit(
+                            repair_until_feasible, request, plan, evaluation, dataset,
+                            previous_plans=[other for other in plans if other is not plan],
+                            max_retries=1,
+                        )
+                        repair_jobs[job] = (plan, evaluation)
+                        pending.add(job)
+                        yield emit('progress', phase='repairing', candidateIndex=len(candidates) + 1,
+                                   requestedCount=body.count, planId=plan['planId'])
+                        continue
+                    yield from deliver(plan, evaluation)
                 except AIError as exc:
                     error_code = (
                         'RATE_LIMIT' if exc.status == 429
@@ -459,7 +546,15 @@ def pipeline_stream(
                         or exc.code in {'TIMEOUT', 'NETWORK'}
                     )
 
-                    if transient:
+                    if exc.code in {'TIMEOUT', 'NETWORK'}:
+                        stop_generation = True
+
+                        logger.warning(
+                            "[AI] PIPELINE_STOP code=%s reason=transport_failure",
+                            error_code,
+                        )
+
+                    elif transient:
                         transient_failures += 1
                         concurrency = 1
 
@@ -525,14 +620,31 @@ def pipeline_stream(
             ):
                 error = last_generation_error
 
+            if must_visit_warnings:
+                error = {
+                    **error,
+                    'mustVisitWarnings': must_visit_warnings,
+                }
+
             yield emit('error', **error)
             return
         try:
             rankable = [c['plan'] for c in candidates if c['evaluation'] is not None]
-            ranking = rank_candidate_plans(request, rankable) if rankable else {'ranked': [], 'unscored': [], 'excluded': []}
+            ranking = rank_candidate_plans(
+                request, rankable, **_history_kwargs(user),
+            ) if rankable else {'ranked': [], 'unscored': [], 'excluded': []}
         except PlanningError as exc:
             ranking = {'ranked': [], 'unscored': [], 'excluded': []}
             warnings.append({'code': 'RANKING_UNAVAILABLE', 'message': exc.message})
+        warnings.extend(must_visit_warnings)
+
+        for candidate in candidates:
+            for warning in candidate.get('mustVisitWarnings', []):
+                warnings.append({
+                    **warning,
+                    'planId': candidate['planId'],
+                })
+
         primary = primary_candidate(candidates)
         result = {'pipelineStatus': 'PARTIAL' if warnings else 'COMPLETE',
                   'generator': 'ai', 'candidates': candidates, 'ranking': ranking,
@@ -546,3 +658,51 @@ def pipeline_stream(
 
     return StreamingResponse(events(), media_type='application/x-ndjson',
                              headers={'Cache-Control': 'no-cache', 'X-Accel-Buffering': 'no'})
+
+
+# TPVA-107: replace one stop and revalidate the edited itinerary.
+class ReplacePlaceBody(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    request: dict
+    plan: dict
+    dayNumber: int = Field(ge=1, strict=True)
+    activityId: str = Field(min_length=1)
+    newPlaceId: str = Field(min_length=1)
+    candidatePlans: list[dict] | None = Field(default=None, min_length=1, max_length=3)
+
+
+@router.post("/replace-place")
+def replace_place_endpoint(body: ReplacePlaceBody):
+    from app.services.place_replacement import (
+        ReplacementError,
+        replace_place,
+    )
+
+    try:
+        return replace_place(
+            body.request,
+            body.plan,
+            body.dayNumber,
+            body.activityId,
+            body.newPlaceId,
+            candidate_plans=body.candidatePlans,
+        )
+
+    except ReplacementError as exc:
+        return JSONResponse(
+            status_code=exc.status_code,
+            content={
+                "error": exc.code,
+                "message": exc.message,
+            },
+        )
+
+    except ValidationError:
+        return JSONResponse(
+            status_code=422,
+            content={
+                "error": "INVALID_INPUT",
+                "message": "Invalid itinerary data.",
+            },
+        )

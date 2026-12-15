@@ -158,6 +158,45 @@ def request_text(
                     headers={"Authorization": "Bearer " + api_key},
                     timeout=timeout_s, follow_redirects=False,
                 )
+            except (
+                httpx.ConnectTimeout,
+                httpx.PoolTimeout,
+                httpx.ConnectError,
+            ) as exc:
+                phase = type(exc).__name__
+
+                code = (
+                    "TIMEOUT"
+                    if isinstance(exc, httpx.TimeoutException)
+                    else "NETWORK"
+                )
+
+                logger.warning(
+                    "[AI] %s elapsed=%.2fs phase=%s",
+                    code,
+                    time.perf_counter() - started,
+                    phase,
+                )
+
+                if attempt < max_retries:
+                    logger.info(
+                        "[AI] RETRY code=%s phase=%s delay=1.0s",
+                        code,
+                        phase,
+                    )
+                    sleep(1.0)
+                    continue
+
+                raise AIError(
+                    code,
+                    f"{provider_name} connection failed",
+                    details={
+                        "phase": phase,
+                        "timeout_seconds": timeout_s,
+                        "attempts": attempt + 1,
+                    },
+                ) from None
+
             except httpx.TimeoutException as exc:
                 logger.warning(
                     "[AI] TIMEOUT elapsed=%.2fs phase=%s",
@@ -168,8 +207,17 @@ def request_text(
                 raise AIError("TIMEOUT", f"{provider_name} request timed out; it was not retried", details={
                     "phase": type(exc).__name__, "timeout_seconds": timeout_s,
                 }) from None
-            except httpx.HTTPError:
-                raise AIError("NETWORK", f"{provider_name} request failed; it was not retried") from None
+            except httpx.HTTPError as exc:
+                logger.warning(
+                    "[AI] NETWORK elapsed=%.2fs phase=%s",
+                    time.perf_counter() - started,
+                    type(exc).__name__,
+                )
+                raise AIError(
+                    "NETWORK",
+                    f"{provider_name} request failed; it was not retried",
+                    details={"phase": type(exc).__name__},
+                ) from None
             if response.is_success:
                 try:
                     body = response.json()
