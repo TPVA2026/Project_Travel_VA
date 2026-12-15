@@ -273,7 +273,34 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
     projection = project_hue_costs(request_json, candidate, dataset, result)
     if projection is not None:
         result["projection"] = projection
-    result["costRange"] = _cost_range(verified_fixed, estimated_items, range_inputs, projection)
+    # Preserve hotel and fare intervals as well as attraction/meal intervals.
+    fixed_ranges = {}
+    for item in dataset_fixed_items:
+        category = item.get("category")
+        collection = "hotels" if category == "accommodation" else "transport"
+        original = next(
+            (row for row in dataset.get(collection, [])
+             if row.get("id") == item.get("referenceId")), None
+        )
+        if original is None or not isinstance(original.get("priceRangeVnd"), dict):
+            continue
+        raw = original["priceRangeVnd"]
+        low, high = _amount(raw.get("min")), _amount(raw.get("max"))
+        if low is None or (high is not None and high < low):
+            continue
+        if category == "accommodation":
+            multiplier = item.get("rooms", 0) * item.get("nights", 0)
+        else:
+            multiplier = item.get("travelers", 0) * (
+                1 if original.get("tripType") == "roundTrip" else 2
+            )
+        fixed_ranges[category] = (
+            low * multiplier,
+            high * multiplier if high is not None else None,
+        )
+    result["costRange"] = _cost_range(
+        verified_fixed, estimated_items, range_inputs, projection, fixed_ranges
+    )
     ceiling = result["costRange"].get("max")
     result["budgetWarning"] = (
         "Giá ở mức cao nhất có thể vượt ngân sách."
@@ -283,9 +310,10 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
     return result
 
 
-def _cost_range(verified_fixed, estimated_items, range_inputs, projection):
+def _cost_range(verified_fixed, estimated_items, range_inputs, projection, fixed_ranges=None):
     """M4-7: {min, max} for the trip; free (0) and unknown (null) stay apart."""
     projected = {}
+    fixed_ranges = fixed_ranges or {}
     for item in (projection or {}).get("items") or []:
         key = item.get("activityId") or item.get("category")
         projected[key] = item.get("amountVnd")
@@ -296,7 +324,7 @@ def _cost_range(verified_fixed, estimated_items, range_inputs, projection):
         verified = _amount(verified_fixed.get(category)) if not isinstance(verified_fixed.get(category), list) else None
         estimate = fixed_estimates.get(category, projected.get(category))
         items.append({"name": category, "category": category, **item_range(
-            verified=verified, estimate=estimate)})
+            verified=verified, price_range=fixed_ranges.get(category), estimate=estimate)})
     for entry in range_inputs:
         estimate = entry.get("estimate")
         items.append({"name": entry["name"], "category": entry["category"], **item_range(
