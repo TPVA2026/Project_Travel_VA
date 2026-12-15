@@ -309,7 +309,7 @@ def _reorder_sightseeing(plan, context, dataset):
             i for i, activity in enumerate(activities)
             if activity["type"] == "sightseeing"
         ]
-        if len(slots) < 2 or len(slots) > 6:
+        if len(slots) < 3 or len(slots) > 6:
             return None
 
         sightseeing = [activities[i] for i in slots]
