@@ -375,9 +375,13 @@ def run_itinerary_pipeline(
     warnings = list(must_visit_warnings)
     generation_error = None
     consecutive_failures = 0
-    for _ in range(count * 3):
+    max_attempts = count * 3
+    validation_retries_left = count
+    attempts = 0
+    while attempts < max_attempts:
         if len(plans) == count:
             break
+        attempts += 1
         try:
             plan = generate_candidate(
                 normalized_request,
@@ -386,7 +390,10 @@ def run_itinerary_pipeline(
             )
         except AIError as exc:
             generation_error = exc
-            if exc.code in {"MALFORMED", "INVALID_PLAN", "EMPTY"} and consecutive_failures < 2:
+            if exc.code == "INVALID_PLAN" and validation_retries_left > 0:
+                validation_retries_left -= 1
+                max_attempts += 1
+            if exc.code in {"MALFORMED", "INVALID_PLAN", "EMPTY"} and consecutive_failures < count * 2:
                 consecutive_failures += 1
                 continue
             break
@@ -395,7 +402,10 @@ def run_itinerary_pipeline(
             generation_error = AIError(
                 "INVALID_PLAN", "Plan has no activities", 422
             )
-            if consecutive_failures < 2:
+            if validation_retries_left > 0:
+                validation_retries_left -= 1
+                max_attempts += 1
+            if consecutive_failures < count * 2:
                 consecutive_failures += 1
                 continue
             break
@@ -432,10 +442,13 @@ def run_itinerary_pipeline(
             "No distinct candidate itineraries could be generated.",
         )
     if generation_error:
-        warnings.append({
+        warning = {
             "code": "PARTIAL_GENERATION",
             "message": generation_error.message,
-        })
+        }
+        if generation_error.code == "INVALID_PLAN" and generation_error.details:
+            warning["details"] = generation_error.details
+        warnings.append(warning)
     if len(plans) < count:
         warnings.append({
             "code": "INSUFFICIENT_CANDIDATES",
