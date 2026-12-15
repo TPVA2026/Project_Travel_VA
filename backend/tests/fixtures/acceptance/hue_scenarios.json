@@ -676,7 +676,7 @@
     },
     {
       "id": "S07_over_budget_group",
-      "title": "Low budget with ticket prices lacking full verification",
+      "title": "Low budget with numeric dataset prices",
       "endpoint": "/itineraries/evaluate",
       "body": {
         "request": {
@@ -818,17 +818,17 @@
       },
       "expected": {
         "http": 200,
-        "status": "UNVERIFIED",
+        "status": "INFEASIBLE",
         "codes": [
           "BUDGET"
         ]
       },
       "owner": "M4",
-      "rule": "Unverified price evidence cannot establish that the trip exceeds budget."
+      "rule": "Representative dataset prices exceed the stated budget."
     },
     {
       "id": "S08_over_budget_per_person",
-      "title": "Low budget with ticket prices lacking full verification",
+      "title": "Low budget with numeric dataset prices",
       "endpoint": "/itineraries/evaluate",
       "body": {
         "request": {
@@ -970,13 +970,13 @@
       },
       "expected": {
         "http": 200,
-        "status": "UNVERIFIED",
+        "status": "INFEASIBLE",
         "codes": [
           "BUDGET"
         ]
       },
       "owner": "M4",
-      "rule": "Unverified price evidence cannot establish that the trip exceeds budget."
+      "rule": "Representative dataset prices exceed the stated budget."
     },
     {
       "id": "S09_missing_food_price",
