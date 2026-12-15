@@ -10,7 +10,7 @@ from app.algorithms.cost_estimates import (MINIMUM_ESTIMATE_REASONS, estimated_a
                                            estimated_place_cost, estimated_transport,
                                            minimum_estimate)
 from app.algorithms.cost_range import item_range, trip_range
-from app.services.price_evidence import price_evidence_status
+from app.services.ai.planning_price import planning_price
 
 
 
@@ -121,42 +121,35 @@ def validate_cost_budget(request: dict, plan: dict) -> dict:
 
 
 def _verified_activity_cost(activity: dict, place: dict, travelers: int):
-    """Lấy giá hoạt động từ dataset và quy đổi sang tổng tiền của nhóm.
-
-    Giá AI phải khớp dataset và có trạng thái KNOWN. Không đoán giá từ chuỗi
-    như '30k - 70k'. priceVnd cần priceScope rõ ràng; avgPricePerPersonVnd
-    đã thể hiện đơn vị theo người ngay trong tên trường.
-    """
-    if activity["costStatus"] != "KNOWN":
+    """Representative dataset amount for the whole group (not a source quote)."""
+    dining = activity.get("type") == "dining"
+    price = planning_price(place, dining=dining)
+    proposed = _amount(activity.get("estimatedCostVnd"))
+    if price is None or proposed is None or proposed != price:
         return None
-    # 'in' kiểm tra chuỗi con; lower() chuyển chữ thường để so sánh ổn định.
-    if price_evidence_status(place, dining=place.get("priceVnd") is None) != "KNOWN":
-        return None
-    if place.get("priceVnd") is not None:
-        price = _amount(place["priceVnd"])
-        scope = place.get("priceScope")
-    else:
-        price = _amount(place.get("avgPricePerPersonVnd"))
-        scope = "perPerson"
-    proposed = _amount(activity["estimatedCostVnd"])
-    if price is None or proposed != price or scope not in ("perPerson", "group"):
-        return None
-    return price * travelers if scope == "perPerson" else price
-
-
-def _dataset_group_price(place: dict, travelers: int):
-    """Group amount from the dataset price, verified or not; None if absent."""
-    if place.get("priceVnd") is not None:
-        price, scope = _amount(place["priceVnd"]), place.get("priceScope")
-    else:
-        price, scope = _amount(place.get("avgPricePerPersonVnd")), "perPerson"
-    if price is None:
-        return None
-    if price == 0:
-        return 0.0
+    scope = place.get("priceScope")
+    if scope is None and dining and "avgPricePerPersonVnd" in place:
+        scope = "perPerson"  # legacy dining records already specify per person in field name
     if scope == "perPerson":
         return price * travelers
-    return price if scope == "group" else None
+    if scope == "group":
+        return price
+    return None
+
+
+def _dataset_group_price(place: dict, travelers: int, *, dining: bool = False):
+    """Representative price converted to a group amount; unknown never means free."""
+    price = planning_price(place, dining=dining)
+    if price is None:
+        return None
+    scope = place.get("priceScope")
+    if scope is None and dining and "avgPricePerPersonVnd" in place:
+        scope = "perPerson"
+    if scope == "perPerson":
+        return price * travelers
+    if scope == "group":
+        return price
+    return None
 
 
 def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
@@ -209,7 +202,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
             category = "dining" if activity["type"] == "dining" else "activities"
             place = places.get((activity["type"], activity["placeId"]), {})
             verified = _verified_activity_cost(activity, place, travelers)
-            estimate = estimated_place_cost(place, travelers) if verified is None else None
+            estimate = None  # no verified-versus-estimated fallback under unified policy
             if estimate is not None:
                 estimated_items.append({"category": category, "name": place.get("nameEn") or place.get("name") or activity["placeId"],
                                         "referenceId": activity["placeId"], "activityId": activity["activityId"],
@@ -227,7 +220,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
                              **({"estimatedGroupAmountVnd": estimate[0]} if estimate is not None else {})})
             range_input = {"name": activity["activityId"], "category": category,
                            "verified": verified,
-                           "dataset_price": _dataset_group_price(place, travelers),
+                           "dataset_price": _dataset_group_price(place, travelers, dining=activity["type"] == "dining"),
                            "estimate": estimate[0] if estimate is not None else None}
             range_inputs.append(range_input)
             price_range = place.get("priceRangeVnd")
@@ -264,11 +257,9 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
                     priced_items.append(item)
                     verified_fixed[category] = item["amountVnd"]
     result = validate_cost_budget({"budget": budget}, {"costs": costs})
-    result["estimated"] = bool(estimated_items)
+    result["estimated"] = False  # price presence, not legacy evidence status
     result["estimatedItems"] = estimated_items
     result["pricedItems"] = priced_items
-    if estimated_items and result["status"] == "FEASIBLE":
-        result["reasons"] = ["Total includes estimated prices from the dataset; check them before booking."]
     # TPVA-95: say why the total is a lower bound; these items do not change status.
     reasons, uncounted = minimum_estimate(dataset_fixed_items)
     result["minimumEstimate"] = True
@@ -282,6 +273,12 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
     if projection is not None:
         result["projection"] = projection
     result["costRange"] = _cost_range(verified_fixed, estimated_items, range_inputs, projection)
+    ceiling = result["costRange"].get("max")
+    result["budgetWarning"] = (
+        "Giá ở mức cao nhất có thể vượt ngân sách."
+        if ceiling is not None and ceiling > budget and result["status"] == "FEASIBLE"
+        else None
+    )
     return result
 
 
