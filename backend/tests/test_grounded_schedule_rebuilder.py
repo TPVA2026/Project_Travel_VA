@@ -121,3 +121,35 @@ def test_builder_preserves_unknown_prices_and_does_not_invent_dates():
         {"durationDays": 1, "travelPeriod": {"startDate": "2026-12-16"}},
         data, data,
     ) is None
+
+
+def test_real_anggiang_catalog_can_rebuild_three_days():
+    """No Gemini call; uses real An Giang places and genuine catalog hours."""
+    from app.services.data_service import load_dataset
+    from app.services.ai.context_builder import build_context
+
+    request = {
+        "durationDays": 3,
+        "travelPeriod": {"startDate": "2026-12-16"},
+        "preferences": {"destination": "VN_91"},
+    }
+    dataset = load_dataset(request=request)
+    context = build_context(request, dataset, limit_places=False)
+    assert len(context["attractions"]) >= 4
+    assert len(context["dining"]) >= 2
+    plan = broken_plan()
+    plan["destinationId"] = "VN_91"
+    plan["days"] = [
+        {"dayNumber": i + 1, "date": f"2026-12-{16 + i:02d}",
+         "activities": [], "travelLegs": []}
+        for i in range(3)
+    ]
+    rebuilt = try_grounded_rebuild(plan, request, context, dataset)
+
+    assert rebuilt is not None
+    assert len(rebuilt["days"]) == 3
+    assert check_daily_places(rebuilt) == []
+    assert check_daily_dining(rebuilt) == []
+    assert check_transfer_gaps(rebuilt, dataset) == []
+    assert validate_schema(rebuilt) == []
+    assert check_grounding(rebuilt, context) == []
