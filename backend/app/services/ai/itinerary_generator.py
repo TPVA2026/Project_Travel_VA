@@ -878,6 +878,12 @@ def generate_repaired_candidate(
         ) from None
 
     except ValueError as exc:
+        # Keep the exact failed contract visible to backend operators. The
+        # frontend continues to receive the existing safe generic message.
+        logging.getLogger("uvicorn.error").warning(
+            "[AI] REPAIR_HYDRATION_ERROR reason=%s",
+            str(exc)[:400],
+        )
         raise AIError(
             "INVALID_PLAN",
             "Repaired plan failed hydration",
