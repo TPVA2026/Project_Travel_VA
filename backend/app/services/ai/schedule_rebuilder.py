@@ -206,6 +206,53 @@ def _build_day(day, context, dataset, used_other_days, previous_ids, variant):
     return {**day, "activities": activities, "travelLegs": travel_legs}
 
 
+def _day_is_scheduled(day, context, dataset):
+    """Keep an already workable day rather than needlessly replacing it."""
+    places = {
+        p["id"]: p
+        for p in context.get("attractions", []) + context.get("dining", [])
+    }
+    activities = day.get("activities", [])
+    sights = {
+        a["placeId"] for a in activities if a.get("type") == "sightseeing"
+    }
+    food = [
+        a["placeId"] for a in activities if a.get("type") == "dining"
+    ]
+    if len(sights) < 4 or len(set(food)) < 2 or len(food) != len(set(food)):
+        return False
+    previous = None
+    for activity in activities:
+        place = places.get(activity["placeId"])
+        if place is None:
+            return False
+        start = _minutes(activity.get("startTime"))
+        end = _minutes(activity.get("endTime"))
+        hours = _opening(place)
+        if (start is None or end is None or hours is None or
+                not (hours[0] <= start < end <= hours[1])):
+            return False
+        if previous is not None:
+            prev_end = _minutes(previous.get("endTime"))
+            if prev_end is None or prev_end > start:
+                return False
+            reference = route_estimate(
+                dataset, previous["placeId"], activity["placeId"]
+            )
+            duration = reference.get("durationMin") if reference else None
+            if duration is not None and start - prev_end < ceil(duration):
+                return False
+        previous = activity
+    legs = day.get("travelLegs", [])
+    expected = [
+        (a["placeId"], b["placeId"])
+        for a, b in zip(activities, activities[1:])
+    ]
+    return [
+        (leg.get("fromPlaceId"), leg.get("toPlaceId")) for leg in legs
+    ] == expected
+
+
 def rebuild_candidate(plan, request, context, dataset, previous_plans=None, variant=0):
     """Return a rebuilt plan, or None when supported places cannot form a day.
 
@@ -223,13 +270,16 @@ def rebuild_candidate(plan, request, context, dataset, previous_plans=None, vari
     }
     used_other_days = set()
     for index, day in enumerate(repaired["days"]):
-        result = _build_day(
-            day, context, dataset, used_other_days, previous_ids,
-            variant + index,
-        )
-        if result is None:
-            return None
-        repaired["days"][index] = result
+        if _day_is_scheduled(day, context, dataset):
+            result = day
+        else:
+            result = _build_day(
+                day, context, dataset, used_other_days, previous_ids,
+                variant + index,
+            )
+            if result is None:
+                return None
+            repaired["days"][index] = result
         used_other_days.update(a["placeId"] for a in result["activities"])
 
     hotels = [
