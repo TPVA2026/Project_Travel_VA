@@ -556,91 +556,111 @@ def generate_candidate(
             except AIError as exc:
                 raise
 
-            remaining = check_grounding(
-                repaired, context, check_hours=check_hours
-            )
-            remaining.extend(check_daily_places(repaired))
-            remaining.extend(check_accommodation(repaired, request, context))
-            remaining.extend(check_daily_dining(repaired))
-            remaining.extend(check_transfer_gaps(repaired, dataset))
-            if theme_hint:
-                remaining.extend(check_candidate_metadata(repaired))
+            def validate_repair_result(candidate):
+                """Recheck all deterministic gates, including request dates."""
+                problems = validate_schema(candidate)
+                if problems:
+                    return problems
+                problems.extend(check_grounding(
+                    candidate, context, check_hours=check_hours
+                ))
+                problems.extend(check_daily_places(candidate))
+                problems.extend(check_accommodation(candidate, request, context))
+                problems.extend(check_daily_dining(candidate))
+                problems.extend(check_transfer_gaps(candidate, dataset))
+                if theme_hint:
+                    problems.extend(check_candidate_metadata(candidate))
+                if use_compact:
+                    from datetime import date, timedelta
+                    expected = [
+                        (date.fromisoformat(start_date) + timedelta(days=i)).isoformat()
+                        for i in range(request["durationDays"])
+                    ]
+                    if [day["date"] for day in candidate["days"]] != expected:
+                        problems.append("Repaired plan dates do not match request")
+                    if [day["dayNumber"] for day in candidate["days"]] != list(
+                        range(1, request["durationDays"] + 1)
+                    ):
+                        problems.append("Repaired plan day numbers do not match request")
+                return problems
 
-            if use_compact:
-                from datetime import date, timedelta
-
-                expected_dates = [
-                    (
-                        date.fromisoformat(start_date)
-                        + timedelta(days=i)
-                    ).isoformat()
-                    for i in range(request["durationDays"])
-                ]
-
-                actual_dates = [
-                    day["date"]
-                    for day in repaired["days"]
-                ]
-
-                if actual_dates != expected_dates:
-                    remaining.append(
-                        "Repaired plan dates do not match request"
+            def attempt_local_schedule(candidate):
+                fixed = repair_schedule(candidate, context, dataset)
+                if fixed is not None and not validate_repair_result(fixed):
+                    logging.getLogger("uvicorn.error").info(
+                        "[AI] POST_LLM_LOCAL_REPAIR_SUCCESS"
                     )
+                    return fixed
+                return None
 
-                if [
-                    day["dayNumber"]
-                    for day in repaired["days"]
-                ] != list(range(1, request["durationDays"] + 1)):
-                    remaining.append(
-                        "Repaired plan day numbers do not match request"
-                    )
-
+            remaining = validate_repair_result(repaired)
             if remaining:
-                # The model often fixes the place choice but leaves small
-                # opening-hour or transfer gaps. Reuse the conservative local
-                # scheduler once, then run every validation gate again.
-                locally_fixed = repair_schedule(repaired, context, dataset)
-                if locally_fixed is not None:
-                    local_remaining = validate_schema(locally_fixed)
-                    if not local_remaining:
-                        local_remaining.extend(check_grounding(
-                            locally_fixed, context, check_hours=check_hours
-                        ))
-                        local_remaining.extend(check_daily_places(locally_fixed))
-                        local_remaining.extend(check_accommodation(
-                            locally_fixed, request, context
-                        ))
-                        local_remaining.extend(check_daily_dining(locally_fixed))
-                        local_remaining.extend(check_transfer_gaps(
-                            locally_fixed, dataset
-                        ))
-                        if theme_hint:
-                            local_remaining.extend(check_candidate_metadata(
-                                locally_fixed
-                            ))
-                        if use_compact:
-                            if [day["date"] for day in locally_fixed["days"]] != expected_dates:
-                                local_remaining.append(
-                                    "Repaired plan dates do not match request"
-                                )
-                            if [day["dayNumber"] for day in locally_fixed["days"]] != list(
-                                range(1, request["durationDays"] + 1)
-                            ):
-                                local_remaining.append(
-                                    "Repaired plan day numbers do not match request"
-                                )
-                    if not local_remaining:
-                        logging.getLogger("uvicorn.error").info(
-                            "[AI] POST_LLM_LOCAL_REPAIR_SUCCESS"
+                fixed = attempt_local_schedule(repaired)
+                if fixed is not None:
+                    return fixed
+
+                # One targeted retry is reserved for schedule repairs the
+                # local timing algorithm cannot solve by shifting activities,
+                # e.g. a lunch place opening in the afternoon or a day with
+                # too few distinct attractions. Keep every validation gate.
+                schedule_errors = (
+                    "outside dataset opening hours",
+                    "distinct sightseeing places",
+                    "TRANSFER_GAP:",
+                )
+                if any(
+                    any(marker in issue for marker in schedule_errors)
+                    for issue in remaining
+                ):
+                    logging.getLogger("uvicorn.error").info(
+                        "[AI] TARGETED_REPAIR_START remaining=%s",
+                        len(remaining),
+                    )
+                    second_feedback = [
+                        {
+                            "status": "INFEASIBLE",
+                            "code": "INVALID_PLAN",
+                            "message": issue,
+                        }
+                        for issue in remaining
+                    ]
+                    try:
+                        second = generate_repaired_candidate(
+                            request,
+                            previous_plan=repaired,
+                            feedback=second_feedback,
+                            dataset=dataset,
+                            prepared_context=context,
+                            **({
+                                "compact_repair": True,
+                                "previous_plans": previous_plans,
+                                "theme_hint": theme_hint,
+                            } if use_compact else {}),
+                            **client_kwargs,
                         )
-                        return locally_fixed
-                    remaining = local_remaining
+                    except AIError as exc:
+                        # Keep the original errors when a second repair call
+                        # fails, while recording the concrete model failure.
+                        raise AIError(
+                            "INVALID_PLAN",
+                            "Repair failed validation",
+                            422,
+                            remaining + [f"Targeted repair failed: {exc.message}"],
+                        ) from exc
+
+                    second_remaining = validate_repair_result(second)
+                    if not second_remaining:
+                        return second
+                    fixed = attempt_local_schedule(second)
+                    if fixed is not None:
+                        return fixed
+                    remaining = second_remaining
 
                 raise AIError(
                     "INVALID_PLAN",
                     "Repair failed validation",
                     422,
-                    remaining
+                    remaining,
                 )
 
             return repaired
