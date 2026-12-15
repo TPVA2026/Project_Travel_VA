@@ -333,6 +333,57 @@ function HiddenCandidatesNote({ candidates }) {
   )
 }
 
+function PipelineNoticesBanner({ pipeline }) {
+  const budgetWarning = pipeline?.budgetWarning
+  const constraintConflict = pipeline?.constraintConflict
+  if (!budgetWarning && !constraintConflict) return null
+
+  const budgetMessage =
+    typeof budgetWarning === 'string'
+      ? budgetWarning
+      : budgetWarning?.message || budgetWarning?.summary || ''
+
+  const conflictMessage =
+    typeof constraintConflict === 'string'
+      ? constraintConflict
+      : constraintConflict?.summary || constraintConflict?.message || ''
+
+  const conflictIssues = Array.isArray(constraintConflict?.issues)
+    ? constraintConflict.issues
+    : []
+
+  if (!budgetMessage && !conflictMessage && conflictIssues.length === 0) return null
+
+  return (
+    <div className="plan-alert-box alert-unverified" role="status" data-testid="pipeline-notices-banner">
+      <Icon name="alert" size={16} />
+      <div className="plan-alert-groups">
+        {budgetMessage && (
+          <div>
+            <strong>Budget warning</strong>
+            <p className="muted small">{budgetMessage}</p>
+          </div>
+        )}
+        {(conflictMessage || conflictIssues.length > 0) && (
+          <div>
+            <strong>Constraint conflict</strong>
+            {conflictMessage && <p className="muted small">{conflictMessage}</p>}
+            {conflictIssues.length > 0 && (
+              <ul>
+                {conflictIssues.map((issue, idx) => (
+                  <li key={`conflict-${idx}`}>
+                    <span>{typeof issue === 'string' ? issue : issue?.message || issue?.summary || JSON.stringify(issue)}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}
+
 function PartialResultsBanner({ pipeline }) {
   const warnings = Array.isArray(pipeline?.warnings) ? pipeline.warnings : []
   if (warnings.length === 0) return null
@@ -1037,6 +1088,7 @@ export default function ResultsPage() {
             candidate={selectedCandidate}
             onClear={() => handleSelectCandidate(selectedCandidate)}
           />
+          <PipelineNoticesBanner pipeline={pipeline} />
           {compareConflictNotice && (
             <div
               className={`revalidation-alert ${
