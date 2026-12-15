@@ -291,10 +291,115 @@ def _flexible_repair(plan, context, dataset):
     return repaired
 
 
+
+def _reorder_sightseeing(plan, context, dataset):
+    """Try short, dataset-grounded sightseeing reorderings before giving up.
+
+    Meals remain in their original slots. Only known directed routes are used
+    to choose an order, and regular hour/meal constraints still gate the result.
+    This does not drop activities or relax any validation rule.
+    """
+    from itertools import permutations
+
+    repaired = deepcopy(plan)
+
+    for day in repaired["days"]:
+        activities = day["activities"]
+        slots = [
+            i for i, activity in enumerate(activities)
+            if activity["type"] == "sightseeing"
+        ]
+        if len(slots) < 2 or len(slots) > 6:
+            return None
+
+        sightseeing = [activities[i] for i in slots]
+        places_by_id = {
+            place["id"]: place
+            for place in context.get("attractions", []) + context.get("dining", [])
+        }
+
+        # A small bounded search: at most 6! candidate orders per day.
+        route_cache = {}
+
+        def leg(origin, destination):
+            key = (origin, destination)
+            if key not in route_cache:
+                route_cache[key] = route_estimate(dataset, *key)
+            return route_cache[key]
+
+        options = []
+        original_ids = tuple(a["placeId"] for a in sightseeing)
+        for ordering in permutations(sightseeing):
+            if tuple(a["placeId"] for a in ordering) == original_ids:
+                continue
+            candidate = deepcopy(activities)
+            for slot, activity in zip(slots, ordering):
+                placed = deepcopy(activity)
+                duration = (
+                    time_to_minutes(activity["endTime"])
+                    - time_to_minutes(activity["startTime"])
+                )
+                slot_start = time_to_minutes(activities[slot]["startTime"])
+                placed["startTime"] = format_time(slot_start)
+                placed["endTime"] = format_time(slot_start + duration)
+                candidate[slot] = placed
+
+            transfers = [
+                leg(left["placeId"], right["placeId"])
+                for left, right in zip(candidate, candidate[1:])
+            ]
+            # Unknown transfers are not silently treated as zero.
+            if any(
+                transfer is None or transfer.get("durationMin") is None
+                for transfer in transfers
+            ):
+                continue
+            score = sum(transfer["durationMin"] for transfer in transfers)
+            options.append((score, candidate))
+
+        options.sort(key=lambda option: option[0])
+        selected = None
+        for _, candidate in options[:60]:
+            trial_day = deepcopy(day)
+            trial_day["activities"] = candidate
+            # Keep travel legs matched to the reordered directed route.
+            trial_day["travelLegs"] = []
+            for left, right in zip(candidate, candidate[1:]):
+                reference = route_estimate(
+                    context, left["placeId"], right["placeId"],
+                    use_coordinates=False,
+                )
+                # Estimated routes remain provisional; no invented values.
+                verified = reference and not reference.get("estimated")
+                trial_day["travelLegs"].append({
+                    "fromPlaceId": left["placeId"],
+                    "toPlaceId": right["placeId"],
+                    "durationMin": reference.get("durationMin") if verified else None,
+                    "distanceKm": reference.get("distanceKm") if verified else None,
+                })
+
+            trial = {"days": [trial_day]}
+            adjusted = _forward_repair(trial, context, dataset)
+            if adjusted is None:
+                adjusted = _flexible_repair(trial, context, dataset)
+            if adjusted is not None:
+                selected = adjusted["days"][0]
+                break
+
+        if selected is None:
+            return None
+        day.update(selected)
+
+    return repaired
+
+
 def repair_schedule(plan, context, dataset):
     result = _forward_repair(plan, context, dataset)
-
     if result is not None:
         return result
 
-    return _flexible_repair(plan, context, dataset)
+    result = _flexible_repair(plan, context, dataset)
+    if result is not None:
+        return result
+
+    return _reorder_sightseeing(plan, context, dataset)
