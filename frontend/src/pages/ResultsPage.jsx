@@ -10,6 +10,7 @@ import {
   persistEditedCandidateInSession,
   updateSavedTrip,
   groupEvaluationReasons,
+  displayConflictReasons,
   normalizeCandidateStatus,
   getSelectedPlan,
   getSelectedPlanId,
@@ -1066,15 +1067,13 @@ export default function ResultsPage() {
                   <p className="revalidation-alert-msg">{compareConflictNotice.error}</p>
                 ) : (
                   <ul className="revalidation-alert-list">
-                    {compareConflictNotice.groups.flatMap((group) =>
-                      group.reasons.slice(0, 2).map((reason, idx) => (
-                        <li key={`${group.key}-${idx}`}>
-                          <strong>{group.label}:</strong>{' '}
-                          {reason.userMessage || reason.message || reason.code}
-                          {reason.fixSuggestion ? ` (${reason.fixSuggestion})` : ''}
-                        </li>
-                      ))
-                    )}
+                    {displayConflictReasons(compareConflictNotice.groups).map(({ group, reason }, idx) => (
+                      <li key={`${group.key}-${reason.code}-${idx}`}>
+                        <strong>{group.label}:</strong>{' '}
+                        {reason.userMessage || reason.message || reason.code}
+                        {reason.fixSuggestion ? ` (${reason.fixSuggestion})` : ''}
+                      </li>
+                    ))}
                   </ul>
                 )}
               </div>
