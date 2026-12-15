@@ -152,3 +152,81 @@ def test_reject_when_fixed_dining_requires_movement():
     context["attractions"][0]["openingHours"] = "08:00 - 22:00"
 
     assert repair(plan, context) is None
+
+
+def test_reorder_sightseeing_salvages_long_transfer_without_moving_meal():
+    plan = {
+        "days": [{
+            "dayNumber": 1,
+            "activities": [
+                {"placeId": "A", "type": "sightseeing", "startTime": "08:00", "endTime": "09:00"},
+                {"placeId": "B", "type": "sightseeing", "startTime": "09:15", "endTime": "10:15"},
+                {"placeId": "C", "type": "sightseeing", "startTime": "10:30", "endTime": "11:30"},
+                {"placeId": "D", "type": "dining", "startTime": "12:00", "endTime": "12:45"},
+            ],
+            "travelLegs": [],
+        }],
+    }
+    original = deepcopy(plan)
+    context = {
+        "attractions": [
+            {"id": pid, "openingHours": "07:00 - 18:00"}
+            for pid in ("A", "B", "C")
+        ],
+        "dining": [{"id": "D", "openingHours": "11:00 - 14:00"}],
+    }
+    routes = {
+        ("A", "B"): 120,
+        ("B", "C"): 120,
+        ("C", "D"): 20,
+        ("A", "C"): 10,
+        ("C", "B"): 10,
+        ("B", "D"): 10,
+    }
+
+    def lookup(_dataset, origin, destination, **_kwargs):
+        duration = routes.get((origin, destination))
+        if duration is None:
+            return None
+        return {"durationMin": duration, "distanceKm": 1, "estimated": False}
+
+    with patch("app.services.ai.local_repair.route_estimate", side_effect=lookup):
+        result = repair_schedule(plan, context, {})
+
+    assert result is not None
+    activities = result["days"][0]["activities"]
+    assert [a["placeId"] for a in activities] == ["A", "C", "B", "D"]
+    assert activities[-1]["startTime"] == "12:00"
+    assert [(leg["fromPlaceId"], leg["toPlaceId"]) for leg in result["days"][0]["travelLegs"]] == [
+        ("A", "C"), ("C", "B"), ("B", "D"),
+    ]
+    assert plan == original
+
+
+def test_reorder_does_not_invent_missing_route():
+    plan = {
+        "days": [{
+            "dayNumber": 1,
+            "activities": [
+                {"placeId": "A", "type": "sightseeing", "startTime": "08:00", "endTime": "09:00"},
+                {"placeId": "B", "type": "sightseeing", "startTime": "09:15", "endTime": "10:15"},
+                {"placeId": "C", "type": "sightseeing", "startTime": "10:30", "endTime": "11:30"},
+            ],
+            "travelLegs": [],
+        }],
+    }
+    context = {
+        "attractions": [
+            {"id": pid, "openingHours": "07:00 - 12:00"}
+            for pid in ("A", "B", "C")
+        ],
+        "dining": [],
+    }
+
+    def lookup(_dataset, origin, destination, **_kwargs):
+        if (origin, destination) in {("A", "B"), ("B", "C")}:
+            return {"durationMin": 120, "distanceKm": 10, "estimated": False}
+        return None
+
+    with patch("app.services.ai.local_repair.route_estimate", side_effect=lookup):
+        assert repair_schedule(plan, context, {}) is None
