@@ -38,14 +38,14 @@ def _duration(place, dining):
     if (isinstance(value, (int, float)) and not isinstance(value, bool)
             and isfinite(value) and value > 0):
         return ceil(value)
-    return 45 if dining else 60  # explicitly an assumption when missing
+    return 60  # explicit assumption for missing visit/meal durations
 
 
 def _opening(place):
     hours = normalize_opening_hours(place)
     typ = hours.get("scheduleType")
     if typ == "ALWAYS":
-        return 0, 1440, 0
+        return 0, 1440, 0 if hours.get("status") in ("REPORTED", "VERIFIED") else 1
     if typ == "DAILY":
         start, end = _minutes(hours.get("open")), _minutes(hours.get("close"))
         if start is None or end is None or start >= end:
@@ -293,6 +293,13 @@ def _day_is_scheduled(day, context, dataset, limits):
         if (start is None or end is None or hours is None or
                 not (hours[0] <= start < end <= hours[1])):
             return False
+        recorded_duration = place.get("durationMin")
+        if (isinstance(recorded_duration, (int, float))
+                and not isinstance(recorded_duration, bool)
+                and isfinite(recorded_duration)
+                and recorded_duration > 0
+                and end - start < ceil(recorded_duration)):
+            return False
         if previous is not None:
             prev_end = _minutes(previous.get("endTime"))
             if prev_end is None or prev_end > start:
@@ -359,7 +366,13 @@ def rebuild_candidate(plan, request, context, dataset, previous_plans=None, vari
         h for h in context.get("hotels", [])
         if h.get("destinationId") == repaired.get("destinationId")
     ]
-    if request.get("durationDays", 0) > 1 and not repaired.get("hotelId") and hotels:
+    accommodation = (request.get("preferences") or {}).get("accommodation")
+    declined = accommodation is False or (
+        isinstance(accommodation, str)
+        and accommodation.strip().casefold() in ("none", "no", "declined")
+    )
+    if (request.get("durationDays", 0) > 1 and not declined
+            and not repaired.get("hotelId") and hotels):
         repaired["hotelId"] = hotels[0]["id"]
 
     repaired.setdefault("assumptions", [])
@@ -370,7 +383,7 @@ def rebuild_candidate(plan, request, context, dataset, previous_plans=None, vari
         for a in context.get(category, [])
         if a.get("id") in used_other_days
     ):
-        note = "Where visit durations were missing, scheduling assumes 60 minutes for sightseeing and 45 minutes for dining."
+        note = "Where visit durations were missing, scheduling assumes 60 minutes per sightseeing or dining stop."
         if note not in repaired["assumptions"]:
             repaired["assumptions"].append(note)
 
