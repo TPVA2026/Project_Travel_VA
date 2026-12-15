@@ -34,6 +34,13 @@ def _place_for_prompt(item, *, dining: bool):
     return kept
 
 
+def _hotel_for_prompt(item):
+    kept = _keep(item, _PROMPT_HOTEL_KEYS)
+    if isinstance(item, dict):
+        kept["planningPriceVnd"] = planning_price(item, hotel=True)
+    return kept
+
+
 def _compact_travel_matrix(legs):
     """Encode travel legs without repeating column names."""
     columns = list(_PROMPT_LEG_KEYS)
@@ -172,7 +179,7 @@ def _prompt_dataset(dataset: dict) -> dict:
             or item.get("distanceKm") is not None
         ]),
         **({"hotels": [
-            _keep(item, _PROMPT_HOTEL_KEYS)
+            _hotel_for_prompt(item)
             for item in dataset["hotels"]
         ]} if dataset.get("hotels") else {}),
     }
@@ -262,6 +269,8 @@ REQUEST AND ACCOMMODATION:
 - Never include hotels as daily activities.
 - If accommodation is not required, omit hotelId or use null.
 - If required but unavailable in DATASET, use null and report missing accommodation data.
+- Use hotel planningPriceVnd for budget planning, not as a booking quote.
+- For multi-day trips with supported hotel records, hotelId must be a real supported ID, never null.
 - Estimated hotel prices are not verified booking quotes.
 
 Return only schema-compliant JSON."""
@@ -572,7 +581,7 @@ def build_prompt(
 COMPACT_SYSTEM_PROMPT = SYSTEM_PROMPT
 
 _COMPACT_REPLACEMENTS = {
-    "- Use planningPriceVnd as the representative activity amount and copy costStatus from DATASET.":
+    "- Use planningPriceVnd as the representative activity amount and copy costStatus EXACTLY from DATASET.":
         "- Use DATASET prices to plan within the budget. Backend fills activity prices and costStatus.",
 
     "- Unknown costs are null, never zero. Do not multiply by group size.":
