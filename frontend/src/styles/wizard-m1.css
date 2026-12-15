@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .plan-page {
-  gap: 16px;
+  gap: 10px;
 }
 
 .plan-page .plan-intro {
@@ -11,7 +11,7 @@
 }
 
 .plan-page .question-form {
-  padding: 24px 30px 20px;
+  padding: 14px 30px;
 }
 
 .plan-page .question-form .request-art {
@@ -21,17 +21,17 @@
 }
 
 .plan-page .question-form .request-question {
-  margin-top: 6px;
+  margin-top: 0;
 }
 
 .plan-page .question-form .request-question-body {
-  margin-top: 16px;
-  gap: 14px;
+  margin-top: 6px;
+  gap: 12px;
 }
 
 .plan-page .question-form .request-actions {
-  margin-top: 18px;
-  gap: 10px;
+  margin-top: 0;
+  gap: 0;
 }
 
 /* Province combobox downward panel & clear button */
@@ -81,8 +81,8 @@
 
 /* Active/current question+answer pair frame in right chat bubble panel */
 .plan-page .question-form .request-thread-pair.is-current {
-  padding: 8px;
-  border: 1.5px solid var(--rv-terra);
+  padding: 6px 8px;
+  border: 1px solid var(--rv-terra);
   border-radius: 16px;
   background: rgba(150, 80, 32, 0.07);
   box-shadow: 0 2px 10px rgba(150, 80, 32, 0.1);
@@ -347,25 +347,25 @@
 }
 
 .plan-page .question-form .request-thread.wizard-thread {
-  gap: 14px;
+  gap: 8px;
 }
 
 .plan-page .question-form .request-thread-pair {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 
 .plan-page .question-form .wizard-thread-bubble-pair {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 6px;
+  gap: 4px;
   width: 100%;
 }
 
 .plan-page .question-form .request-thread-item {
-  gap: 6px;
+  gap: 4px;
 }
 
 .plan-page .question-form .request-thread-q {
@@ -375,7 +375,7 @@
   gap: 6px;
   align-self: flex-start;
   max-width: 88%;
-  padding: 7px 12px;
+  padding: 4px 12px;
   border: 1px solid var(--rv-line);
   border-radius: 14px 14px 14px 4px;
   background: #ffffff;
@@ -392,7 +392,7 @@
 .plan-page .question-form .request-thread-a {
   align-self: flex-end;
   max-width: 88%;
-  padding: 7px 12px;
+  padding: 4px 12px;
   border-radius: 14px 14px 4px 14px;
   background: var(--rv-terra);
   color: #ffffff;
@@ -442,6 +442,7 @@
 
 .wizard-stage.wizard-stage--review .request-question {
   max-width: 520px;
+  margin: 0 auto;
 }
 
 @media (max-width: 640px) {
@@ -453,7 +454,7 @@
 .request-route-swap-row {
   display: flex;
   justify-content: flex-end;
-  margin: -6px 0;
+  margin: 0;
 }
 
 .request-route-swap {
@@ -482,4 +483,58 @@
 .request-route-swap:focus-visible {
   outline: 3px solid rgba(150, 80, 32, 0.4);
   outline-offset: 2px;
+}
+
+/* Content-driven height, compact spacing & hidden scrollbars */
+.main:has(.plan-page) {
+  padding-top: 8px;
+  padding-bottom: 12px;
+}
+
+.plan-page {
+  gap: 8px;
+}
+
+.plan-page .question-form .wizard-summary-panel {
+  min-height: auto;
+}
+
+.plan-page .question-form .request-thread.wizard-thread {
+  max-height: none;
+  overflow-y: visible;
+}
+
+html,
+body,
+.shell:has(.plan-page),
+.plan-page .question-form .request-thread,
+.question-form .request-city-panel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+.shell:has(.plan-page)::-webkit-scrollbar,
+.plan-page .question-form .request-thread::-webkit-scrollbar,
+.question-form .request-city-panel::-webkit-scrollbar {
+  display: none;
+}
+
+.plan-page .question-form .request-footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.plan-page .question-form .request-footer-left {
+  justify-self: start;
+}
+
+.plan-page .question-form .request-footer-center {
+  justify-self: center;
+}
+
+.plan-page .question-form .request-footer-right {
+  justify-self: end;
 }

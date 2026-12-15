@@ -59,13 +59,20 @@ export default function StopAlternativesDialog({
   loading = false,
   status = 'idle',
   error = '',
+  confirmWarning = null,
+  infeasibleWarning = null,
+  onConfirmWarning,
+  onCancelWarning,
+  onConfirmInfeasible,
+  onCancelInfeasible,
   onConfirm,
   onClose,
 }) {
   const [selectedId, setSelectedId] = useState(null)
   const [searchQuery, setSearchQuery] = useState('')
   const dialogRef = useRef(null)
-  const updating = status === 'updating'
+  const updating = status === 'updating' || status === 'checking'
+  const confirmationPending = Boolean(confirmWarning || infeasibleWarning)
 
   useEffect(() => {
     const previouslyFocused = document.activeElement
@@ -101,7 +108,18 @@ export default function StopAlternativesDialog({
     () => alternatives.find((place) => String(place.id) === String(selectedId)) || null,
     [alternatives, selectedId]
   )
-
+  const infeasibleReasons = (infeasibleWarning?.groups || [])
+    .flatMap((group) => group.reasons || [])
+    .map((reason) => reason.userMessage || reason.message || reason.code)
+    .filter(Boolean)
+  const fallbackNonCuratedReason = infeasibleWarning?.nonCurated
+    ? ['This place is not in the curated list, so feasibility cannot be guaranteed.']
+    : []
+  const shownInfeasibleReasons = (
+    infeasibleWarning?.nonCurated
+      ? [...fallbackNonCuratedReason, ...infeasibleReasons]
+      : infeasibleReasons
+  ).slice(0, 3)
   const startLabel = activity?.startTime || activity?.start || ''
   const endLabel = activity?.endTime || activity?.end || ''
 
@@ -149,7 +167,7 @@ export default function StopAlternativesDialog({
           )}
         </div>
 
-        {!loading && alternatives.length > 0 && (
+        {!loading && alternatives.length > 0 && !confirmationPending && (
           <div className="stop-dialog-search">
             <input
               type="search"
@@ -164,12 +182,51 @@ export default function StopAlternativesDialog({
         )}
 
         <div className="stop-dialog-list">
-          {loading ? (
-            <p className="stop-dialog-empty" role="status">Loading places…</p>
+          {infeasibleWarning ? (
+            <div className="stop-dialog-infeasible" role="alert">
+              <div className="stop-dialog-warning-head">
+                <Icon name="alert" size={16} />
+                <strong>
+                  {infeasibleWarning.nonCurated
+                    ? `Changing to ${cleanDisplayName(infeasibleWarning.place?.name)} can't be feasibility-checked.`
+                    : `Changing to ${cleanDisplayName(infeasibleWarning.place?.name)} makes this itinerary infeasible.`}
+                </strong>
+              </div>
+              <div className="stop-dialog-status-pill" aria-label={infeasibleWarning.nonCurated ? 'Status UNVERIFIED' : 'Status INFEASIBLE'}>
+                {infeasibleWarning.nonCurated ? 'UNVERIFIED' : 'INFEASIBLE'}
+              </div>
+              {shownInfeasibleReasons.length > 0 ? (
+                <ul className="stop-dialog-infeasible-reasons">
+                  {shownInfeasibleReasons.map((reason, index) => (
+                    <li key={index} title={reason}>{reason}</li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="stop-dialog-warning-text">
+                  The evaluator did not return a specific reason.
+                </p>
+              )}
+              <strong className="stop-dialog-risk">Change at your own risk.</strong>
+            </div>
+          ) : confirmWarning ? (
+            <div className="stop-dialog-warning" role="alert">
+              <div className="stop-dialog-warning-head">
+                <Icon name="alert" size={16} />
+                <strong>Far from your current route</strong>
+              </div>
+              <p className="stop-dialog-warning-text">
+                {cleanDisplayName(confirmWarning.place?.name)} is about{' '}
+                {confirmWarning.distanceKm.toFixed(1)} km from the nearest itinerary stop.
+              </p>
+            </div>
+          ) : loading ? (
+            <p className="stop-dialog-empty" role="status">
+              Loading alternatives…
+            </p>
           ) : alternatives.length === 0 && !error ? (
             <p className="stop-dialog-empty">
               <Icon name="info" size={16} />
-              No valid alternatives are open at this time. Your itinerary stays the same.
+              No alternatives are available for this time slot.
             </p>
           ) : filteredAlternatives.length === 0 && !error ? (
             <p className="stop-dialog-empty">
@@ -179,11 +236,12 @@ export default function StopAlternativesDialog({
           ) : alternatives.length > 0 && (
             <fieldset className="stop-options">
               <legend className="stop-options-legend">
-                Valid alternatives for this time slot ({filteredAlternatives.length})
+                Alternatives for this time slot ({filteredAlternatives.length})
               </legend>
               {filteredAlternatives.map((place) => {
                 const isSelected = String(place.id) === String(selectedId)
                 const curated = isCuratedPlace(place)
+                const distanceKm = place?.distanceWarningKm
                 return (
                   <label
                     key={place.id}
@@ -195,12 +253,15 @@ export default function StopAlternativesDialog({
                       value={place.id}
                       checked={isSelected}
                       onChange={() => setSelectedId(place.id)}
-                      disabled={updating}
+                      disabled={updating || confirmationPending}
                     />
                     <span className="stop-option-body">
                       <span className="stop-option-name-row">
                         <span className="stop-option-name">{cleanDisplayName(place.name)}</span>
                         {curated && <span className="stop-option-curated">Curated</span>}
+                        {!curated && Number.isFinite(distanceKm) && (
+                          <span className="stop-option-distance-warn">Far from route</span>
+                        )}
                       </span>
                       {place.address && (
                         <span className="stop-option-address">{place.address}</span>
@@ -215,6 +276,12 @@ export default function StopAlternativesDialog({
                         <span className={`cost-status ${costStatusClass(place)}`}>
                           {priceLabel(place)}
                         </span>
+                        {!curated && Number.isFinite(distanceKm) && (
+                          <span className="stop-option-distance-note">
+                            <Icon name="mapPin" size={13} />
+                            ~{distanceKm.toFixed(1)} km from nearby stops
+                          </span>
+                        )}
                       </span>
                     </span>
                   </label>
@@ -224,7 +291,7 @@ export default function StopAlternativesDialog({
           )}
         </div>
 
-        {error && (
+        {error && !confirmWarning && !infeasibleWarning && (
           <p className="stop-dialog-error" role="alert">
             <Icon name="alert" size={15} />
             {error}
@@ -232,32 +299,74 @@ export default function StopAlternativesDialog({
         )}
 
         <footer className="stop-dialog-actions">
-          <button
-            type="button"
-            className="btn btn-outline"
-            onClick={onClose}
-            disabled={updating}
-          >
-            Cancel
-          </button>
-          <button
-            type="button"
-            className="btn btn-primary"
-            onClick={() => onConfirm(selected)}
-            disabled={!selected || updating || filteredAlternatives.length === 0}
-          >
-            {updating ? (
-              <>
-                <Icon name="refresh" size={16} className="spin" />
-                Updating…
-              </>
-            ) : (
-              <>
-                <Icon name="check" size={16} />
-                Apply change
-              </>
-            )}
-          </button>
+          {infeasibleWarning ? (
+            <>
+              <button
+                type="button"
+                className="btn btn-outline"
+                onClick={onCancelInfeasible}
+                disabled={updating}
+              >
+                Keep current stop
+              </button>
+              <button
+                type="button"
+                className="btn btn-primary"
+                onClick={onConfirmInfeasible}
+                disabled={updating}
+              >
+                Apply anyway
+              </button>
+            </>
+          ) : confirmWarning ? (
+            <>
+              <button
+                type="button"
+                className="btn btn-outline"
+                onClick={onCancelWarning}
+                disabled={updating}
+              >
+                Keep current stop
+              </button>
+              <button
+                type="button"
+                className="btn btn-primary"
+                onClick={onConfirmWarning}
+                disabled={updating}
+              >
+                Yes, change it
+              </button>
+            </>
+          ) : (
+            <>
+            <button
+              type="button"
+              className="btn btn-outline"
+              onClick={onClose}
+              disabled={updating}
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              className="btn btn-primary"
+              onClick={() => onConfirm(selected)}
+              disabled={!selected || updating || filteredAlternatives.length === 0}
+            >
+              {updating ? (
+                <>
+                  <Icon name="refresh" size={16} className="spin" />
+                  {status === 'checking' ? 'Checking feasibility…' : 'Updating…'}
+                </>
+              ) : (
+                <>
+                  <Icon name="check" size={16} />
+                  Apply change
+                </>
+              )}
+            </button>
+            </>
+          )}
         </footer>
       </div>
     </div>

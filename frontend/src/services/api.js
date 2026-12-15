@@ -811,7 +811,9 @@ export function persistEditedCandidateInSession(planId, updatedPlan, evaluation,
     if (!saved || typeof saved !== "object") return false
 
     const targetId = String(planId)
-    const nextStatus = evaluation?.status || updatedPlan?.status || null
+    const nextStatus = updatedPlan?.feasibilityOverride
+      ? updatedPlan.status
+      : evaluation?.status || updatedPlan?.status || null
 
     if (saved.pipeline && Array.isArray(saved.pipeline.candidates)) {
       saved.pipeline = {

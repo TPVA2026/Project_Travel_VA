@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import Icon from '../components/common/Icon.jsx'
 import FlightIntro from '../components/intro/FlightIntro.jsx'
 import { INTRO_STORAGE_KEY } from '../components/intro/introAssets.js'
 import TravelForm from '../components/input/TravelForm.jsx'
@@ -57,47 +56,6 @@ export default function HomePage() {
       <TripProgress currentStep={1} />
 
       <div className="plan-layout">
-        <aside className="plan-aside" aria-label="Planning help">
-          <section className="plan-prep" aria-labelledby="plan-prep-title">
-            <div className="plan-prep-body">
-              <p className="preview-kicker">Before you start</p>
-              <h2 id="plan-prep-title">Three quick basics</h2>
-              <ul className="plan-prep-list">
-                <li>
-                  <Icon name="calendar" size={16} />
-                  <span>Pick dates (1 to 3 days)</span>
-                </li>
-                <li>
-                  <Icon name="wallet" size={16} />
-                  <span>Set a budget in VND</span>
-                </li>
-                <li>
-                  <Icon name="clock" size={16} />
-                  <span>Pick your travel style</span>
-                </li>
-              </ul>
-            </div>
-          </section>
-
-          <section className="plan-outcomes">
-            <h2>What you get</h2>
-            <ul>
-              <li>
-                <Icon name="calendar" size={16} />
-                <span>Day-by-day route &amp; timings</span>
-              </li>
-              <li>
-                <Icon name="wallet" size={16} />
-                <span>Verified costs, no guessing</span>
-              </li>
-              <li>
-                <Icon name="route" size={16} />
-                <span>Save, print, or copy</span>
-              </li>
-            </ul>
-          </section>
-        </aside>
-
         <div className="plan-workspace">
           <div id="trip-form-panel" className="input-panel plan-panel" ref={formPanelRef}>
             <TravelForm />

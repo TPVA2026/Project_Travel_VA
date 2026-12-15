@@ -471,6 +471,83 @@ export default function TravelForm({ onValidated } = {}) {
     if (formErrorFocus > 0) formRef.current?.querySelector("#request-form-error")?.focus();
   }, [formErrorFocus]);
 
+  useEffect(() => {
+    const form = formRef.current;
+    if (!form) return undefined;
+
+    const scrollFocusedIntoView = () => {
+      const focused = document.activeElement;
+      if (!focused || !form.contains(focused)) return;
+      const scrollRegion = form.querySelector(".wizard-scroll-region");
+      if (scrollRegion && !scrollRegion.contains(focused)) return;
+      const actions = form.querySelector(".request-actions");
+      const viewport = window.visualViewport;
+      const viewportHeight = viewport?.height ?? window.innerHeight;
+      const barTop = actions?.getBoundingClientRect().top || viewportHeight;
+      const headerBottom = 84;
+      const bottomClearance = 28;
+      const focusedRect = focused.getBoundingClientRect();
+      if (!focusedRect.height && !focusedRect.width) return;
+      if (focusedRect.bottom > barTop - bottomClearance) {
+        window.scrollBy?.(0, focusedRect.bottom - (barTop - bottomClearance));
+      } else if (focusedRect.top < headerBottom) {
+        window.scrollBy?.(0, focusedRect.top - headerBottom);
+      }
+    };
+
+    const updateBarMetrics = () => {
+      const viewport = window.visualViewport;
+      const layoutHeight = window.innerHeight;
+      const viewportHeight = viewport?.height ?? layoutHeight;
+      const viewportBottom = (viewport?.offsetTop ?? 0) + viewportHeight;
+      const keyboardOffset = Math.max(0, Math.round(layoutHeight - viewportBottom));
+      const actions = form.querySelector(".request-actions");
+      const actionHeight = Math.ceil(actions?.getBoundingClientRect().height ?? 0);
+      const shell = form.closest(".shell");
+      if (actionHeight > 0 && shell) {
+        shell.style.setProperty("--request-actions-height", `${actionHeight}px`);
+      }
+      if (shell) {
+        shell.style.setProperty("--request-keyboard-offset", `${keyboardOffset}px`);
+      }
+      form.style.setProperty("--request-keyboard-offset", `${keyboardOffset}px`);
+      if (keyboardOffset > 80) scrollFocusedIntoView();
+    };
+
+    const onFocusIn = () => {
+      if (typeof window.requestAnimationFrame === "function") {
+        window.requestAnimationFrame(() => {
+          updateBarMetrics();
+          scrollFocusedIntoView();
+        });
+      } else {
+        updateBarMetrics();
+        scrollFocusedIntoView();
+      }
+    };
+
+    updateBarMetrics();
+    const viewport = window.visualViewport;
+    const actions = form.querySelector(".request-actions");
+    const resizeObserver = typeof ResizeObserver === "function" ? new ResizeObserver(updateBarMetrics) : null;
+    if (actions) resizeObserver?.observe(actions);
+    window.addEventListener("resize", updateBarMetrics);
+    viewport?.addEventListener("resize", updateBarMetrics);
+    viewport?.addEventListener("scroll", updateBarMetrics);
+    form.addEventListener("focusin", onFocusIn);
+
+    return () => {
+      resizeObserver?.disconnect();
+      window.removeEventListener("resize", updateBarMetrics);
+      viewport?.removeEventListener("resize", updateBarMetrics);
+      viewport?.removeEventListener("scroll", updateBarMetrics);
+      form.removeEventListener("focusin", onFocusIn);
+      const shell = form.closest(".shell");
+      shell?.style.removeProperty("--request-actions-height");
+      shell?.style.removeProperty("--request-keyboard-offset");
+    };
+  }, []);
+
   // "New trip" can fire on the current page; reset the mounted form immediately.
   useEffect(() => {
     const handleTripReset = () => clearForm();
@@ -491,29 +568,6 @@ export default function TravelForm({ onValidated } = {}) {
     const primary = STEP_PRIMARY_ID[focusRequest.step] ? section?.querySelector(`#${STEP_PRIMARY_ID[focusRequest.step]}`) : null;
     const fallbackPrimary = primary && primary.type !== "hidden" && !primary.disabled ? primary : null;
     (control || section?.querySelector("[data-step-focus]:not([disabled])") || fallbackPrimary)?.focus({ preventScroll: true });
-
-    const adjustScroll = () => {
-      const scrollTarget = formRef.current?.querySelector(".request-topbar") || formRef.current?.closest(".plan-panel") || section || formRef.current;
-      if (typeof scrollTarget?.scrollIntoView !== "function") return;
-      const rect = scrollTarget.getBoundingClientRect?.();
-      const isMobile = typeof window !== "undefined" && Boolean(window.matchMedia?.("(max-width: 1040px)")?.matches);
-      const clearance = isMobile ? 76 : 84;
-      const viewportHeight = typeof window !== "undefined" ? (window.innerHeight || 0) : 0;
-      const reduced = typeof window !== "undefined" && Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches);
-      if (isMobile || !rect || rect.top < clearance || (viewportHeight > 0 && rect.top > viewportHeight * 0.45)) {
-        scrollTarget.scrollIntoView({ block: "start", behavior: reduced ? "auto" : "smooth" });
-      } else {
-        scrollTarget.scrollIntoView({ block: "nearest" });
-      }
-    };
-
-    if (typeof requestAnimationFrame === "function") {
-      const frame = requestAnimationFrame(adjustScroll);
-      return () => {
-        if (typeof cancelAnimationFrame === "function") cancelAnimationFrame(frame);
-      };
-    }
-    adjustScroll();
     return undefined;
   }, [focusRequest]);
 
@@ -1039,9 +1093,11 @@ export default function TravelForm({ onValidated } = {}) {
 
   const question = (index, art, title, children, hint, optional = false) => (
     <section id={`request-step-${index}`} data-step={index} className="request-step request-question" hidden={step !== index} aria-labelledby={`request-step-${index}-title`}>
-      <StepArt name={art} />
+      <div className="request-question-heading">
+        <h2 id={`request-step-${index}-title`} className="request-question-title">{title}</h2>
+        <StepArt name={art} />
+      </div>
       {optional ? <p className="request-optional">Optional</p> : null}
-      <h2 id={`request-step-${index}-title`} className="request-question-title">{title}</h2>
       {hint && <p className="request-question-hint" id={`request-step-${index}-hint`}>{hint}</p>}
       <div className="request-question-body">{children}</div>
     </section>
@@ -1049,14 +1105,17 @@ export default function TravelForm({ onValidated } = {}) {
 
   return (
     <form ref={formRef} key={formKey} className="planner compact-form simple-request-form question-form" onSubmit={onSubmit} onInput={onInput} noValidate>
-      <div className={`wizard-stage${step === REVIEW ? " wizard-stage--review" : ""}`}>
-        <div className="wizard-main">
-          {step > 0 && (
-            <div className="request-topbar">
-              <button className="request-back" type="button" onClick={back}><span aria-hidden="true">‹</span> Back</button>
-            </div>
-          )}
-
+      <div className="wizard-scroll-region">
+        <div className="request-progress">
+          <div className="request-progress-meta">
+            <strong>Form completion</strong>
+            <p className="completion-label" aria-live="polite">{progress}% complete</p>
+          </div>
+          <BusIllustration progress={progress} />
+        </div>
+        {errors.form && <p className="error" role="alert" id="request-form-error" tabIndex={-1}>{errors.form}</p>}
+        <div className={`wizard-stage${step === REVIEW ? " wizard-stage--review" : ""}`}>
+          <div className="wizard-main">
           {question(PLACES, "describe", STEP_TITLES[PLACES], <>
             <div className="request-route">
               <Field label="Departing from" name="departureLocation" error={errors.departureLocation} bad={bad}>
@@ -1282,9 +1341,11 @@ export default function TravelForm({ onValidated } = {}) {
             </div>
           </>, null, true)}
 
-          <section id={`request-step-${REVIEW}`} data-step={REVIEW} className="request-step request-question" hidden={step !== REVIEW} aria-labelledby={`request-step-${REVIEW}-title`}>
-            <StepArt name="review" />
-            <h2 id={`request-step-${REVIEW}-title`} className="request-question-title" tabIndex={-1} data-step-focus>{STEP_TITLES[REVIEW]}</h2>
+            <section id={`request-step-${REVIEW}`} data-step={REVIEW} className="request-step request-question" hidden={step !== REVIEW} aria-labelledby={`request-step-${REVIEW}-title`}>
+            <div className="request-question-heading">
+              <h2 id={`request-step-${REVIEW}-title`} className="request-question-title" tabIndex={-1} data-step-focus>{STEP_TITLES[REVIEW]}</h2>
+              <StepArt name="review" />
+            </div>
             <div className="request-question-body">
               <input type="hidden" name="tripId" value={values.tripId ?? ""} readOnly />
               <div className="review-trip-name-box">
@@ -1329,11 +1390,11 @@ export default function TravelForm({ onValidated } = {}) {
                 </div>
               </dl>
             </div>
-          </section>
-        </div>
+            </section>
+          </div>
 
-        {step !== REVIEW && (
-          <aside className="wizard-summary-panel" aria-label="Trip summary">
+          {step !== REVIEW && (
+            <aside className="wizard-summary-panel" aria-label="Trip summary">
             <ol id="request-thread-list" className="request-thread wizard-thread">
               {summaryItems.map(item => {
                 const isCurrent = item.step === step;
@@ -1382,17 +1443,24 @@ export default function TravelForm({ onValidated } = {}) {
               })}
             </ol>
             <p className="wizard-summary-note">Your answers appear here so you can review and edit them.</p>
-          </aside>
-        )}
+            </aside>
+          )}
+        </div>
       </div>
 
       <div className="actions request-actions">
-        {errors.form && <p className="error" role="alert" id="request-form-error" tabIndex={-1}>{errors.form}</p>}
-        <BusIllustration progress={progress} />
         <div className="request-footer">
-          <button className="request-link" type="button" onClick={clearForm}>Clear form</button>
+          <div className="request-footer-left">
+            {step > 0 && (
+              <button className="request-back" type="button" onClick={back}>
+                <span aria-hidden="true">‹</span> Back
+              </button>
+            )}
+          </div>
+          <div className="request-footer-center">
+            <button className="request-link" type="button" onClick={clearForm}>Clear form</button>
+          </div>
           <div className="request-footer-right">
-            <p className="completion-label" aria-live="polite">{progress}% complete</p>
             <button className="primary request-next" type="submit" disabled={sending}>
               {step === REVIEW ? (sending ? "Creating plans…" : "Create itinerary") : (
                 <>

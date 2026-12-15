@@ -12,24 +12,8 @@ import Icon from './Icon.jsx'
 import { useAuth } from '../../auth/AuthContext.jsx'
 
 const NAV_LINKS = [
-  { to: '/', label: 'Plan', icon: 'compass', end: true },
-  { to: '/results', label: 'Compare', icon: 'route', requires: 'canCompare', hint: 'Enter trip details first' },
-  { to: '/selected', label: 'Itinerary', icon: 'mapPin', requires: 'canItinerary', hint: 'Choose a plan first' },
   { to: '/my-trips', label: 'My Trips', icon: 'bookmark', showBadge: true },
 ]
-
-function readNavUnlocks() {
-  try {
-    const hasReq = Boolean(
-      window.sessionStorage?.getItem('tpva-travel-request') ||
-      window.sessionStorage?.getItem('tpva-ai-plan')
-    )
-    const hasSel = hasReq && Boolean(getSelectedPlan())
-    return { canCompare: hasReq, canItinerary: hasSel }
-  } catch {
-    return { canCompare: false, canItinerary: false }
-  }
-}
 
 function readActiveTripSummary() {
   try {
@@ -58,7 +42,6 @@ export default function Navbar() {
   const [hasChosenToSave, setHasChosenToSave] = useState(false)
   const countSavedLocal = () => getSavedLocalTrips().length
   const [localTripCount, setLocalTripCount] = useState(countSavedLocal)
-  const [navUnlocks, setNavUnlocks] = useState(readNavUnlocks)
   const headerRef = useRef(null)
   const toggleRef = useRef(null)
   const firstLinkRef = useRef(null)
@@ -67,7 +50,6 @@ export default function Navbar() {
 
   const refreshLocalCount = useCallback(() => {
     setLocalTripCount(countSavedLocal())
-    setNavUnlocks(readNavUnlocks())
   }, [])
 
   useEffect(() => {
@@ -193,38 +175,22 @@ export default function Navbar() {
             </span>
             <span className="brand-copy">
               <strong>Travel Assistant</strong>
-              <span>Plan, compare, save</span>
+              <span>Your saved itineraries</span>
             </span>
           </NavLink>
 
           <nav className="header-nav" aria-label="Primary">
-            {NAV_LINKS.map((link) => {
-              const disabled = Boolean(link.requires && !navUnlocks[link.requires])
-              if (disabled) {
-                return (
-                  <span
-                    key={link.to}
-                    className="header-nav-link is-disabled"
-                    aria-disabled="true"
-                    title={link.hint}
-                  >
-                    <Icon name={link.icon} size={16} />
-                    <span>{link.label}</span>
+            {NAV_LINKS.map((link) => (
+              <NavLink key={link.to} to={link.to} end={Boolean(link.end)} className={navClass}>
+                <Icon name={link.icon} size={16} />
+                <span>{link.label}</span>
+                {link.showBadge && localTripCount > 0 && (
+                  <span className="nav-trip-count" aria-label={`${localTripCount} saved`}>
+                    {localTripCount}
                   </span>
-                )
-              }
-              return (
-                <NavLink key={link.to} to={link.to} end={Boolean(link.end)} className={navClass}>
-                  <Icon name={link.icon} size={16} />
-                  <span>{link.label}</span>
-                  {link.showBadge && localTripCount > 0 && (
-                    <span className="nav-trip-count" aria-label={`${localTripCount} saved`}>
-                      {localTripCount}
-                    </span>
-                  )}
-                </NavLink>
-              )
-            })}
+                )}
+              </NavLink>
+            ))}
           </nav>
 
           <div className="header-actions">
@@ -274,45 +240,27 @@ export default function Navbar() {
 
         <div id="mobile-menu" className={`mobile-menu${open ? ' is-open' : ''}`}>
           <nav className="mobile-nav" aria-label="Mobile">
-            {NAV_LINKS.map((link, index) => {
-              const disabled = Boolean(link.requires && !navUnlocks[link.requires])
-              if (disabled) {
-                return (
-                  <span
-                    key={link.to}
-                    className="mobile-nav-link is-disabled"
-                    aria-disabled="true"
-                    title={link.hint}
-                  >
-                    <Icon name={link.icon} size={18} />
-                    <span className="mobile-nav-copy">
-                      <strong>{link.label}</strong>
-                    </span>
+            {NAV_LINKS.map((link, index) => (
+              <NavLink
+                key={link.to}
+                to={link.to}
+                end={Boolean(link.end)}
+                ref={index === 0 ? firstLinkRef : undefined}
+                className={({ isActive }) => `mobile-nav-link${isActive ? ' is-active' : ''}`}
+                onClick={() => setOpen(false)}
+              >
+                <Icon name={link.icon} size={18} />
+                <span className="mobile-nav-copy">
+                  <strong>{link.label}</strong>
+                </span>
+                {link.showBadge && localTripCount > 0 && (
+                  <span className="nav-trip-count nav-trip-count--mobile" aria-label={`${localTripCount} saved`}>
+                    {localTripCount}
                   </span>
-                )
-              }
-              return (
-                <NavLink
-                  key={link.to}
-                  to={link.to}
-                  end={Boolean(link.end)}
-                  ref={index === 0 ? firstLinkRef : undefined}
-                  className={({ isActive }) => `mobile-nav-link${isActive ? ' is-active' : ''}`}
-                  onClick={() => setOpen(false)}
-                >
-                  <Icon name={link.icon} size={18} />
-                  <span className="mobile-nav-copy">
-                    <strong>{link.label}</strong>
-                  </span>
-                  {link.showBadge && localTripCount > 0 && (
-                    <span className="nav-trip-count nav-trip-count--mobile" aria-label={`${localTripCount} saved`}>
-                      {localTripCount}
-                    </span>
-                  )}
-                  <Icon name="arrowRight" size={16} />
-                </NavLink>
-              )
-            })}
+                )}
+                <Icon name="arrowRight" size={16} />
+              </NavLink>
+            ))}
           </nav>
 
           <div className="mobile-account">

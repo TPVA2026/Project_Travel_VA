@@ -32,6 +32,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
   const virtualConsole = new VirtualConsole();
   virtualConsole.on("jsdomError", error => runtimeErrors.push(error.message));
   const dom = new JSDOM('<div id="root"></div>', { url: "http://localhost/", virtualConsole });
+  dom.window.scrollBy = () => {};
   const doc = dom.window.document;
   let fetchCalls = [];
   let fetchImpl = async url => {
@@ -86,18 +87,14 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     root = createRoot(doc.querySelector("#root"));
     await actOn(() => root.render(React.createElement(MemoryRouter, null, React.createElement(HomePage))));
     const form = doc.querySelector("form");
-    // The surrounding page is unchanged. Start planning lands on the first form question; no chooser.
+    // The form matches the compact planning layout; start on its first question without a chooser.
     assert.ok(doc.querySelector(".plan-intro"));
     assert.equal(doc.querySelector(".plan-facts"), null, "Three-tick facts list is removed");
-    assert.ok(doc.querySelector(".plan-layout .plan-aside"));
     const layoutChildren = [...doc.querySelector(".plan-layout").children];
-    assert.ok(layoutChildren[0].classList.contains("plan-aside"), "Sidebar comes before workspace on the left");
-    assert.ok(layoutChildren[1].classList.contains("plan-workspace"));
-    assert.equal(doc.querySelector("#plan-prep-title").textContent, "Three quick basics");
-    assert.match(doc.querySelector(".plan-prep-list").textContent, /1 to 3 days/);
-    assert.doesNotMatch(doc.querySelector(".plan-prep-list").textContent, /week or month/);
+    assert.equal(layoutChildren.length, 1, "The form spans the planning layout beside its own summary");
+    assert.ok(layoutChildren[0].classList.contains("plan-workspace"));
+    assert.equal(doc.querySelector(".plan-aside"), null, "No extra sidebar narrows the form");
     assert.equal(doc.querySelector(".page-eyebrow")?.textContent, "Plan a trip");
-    assert.equal(doc.querySelector(".plan-outcomes h2").textContent, "What you get");
     assert.equal(doc.querySelector(".trip-progress--sidebar"), null, "HomePage uses horizontal TripProgress bar above .plan-layout");
     const stepItems = [...doc.querySelectorAll(".trip-progress .progress-steps > li")];
     assert.equal(stepItems.length, 3);
@@ -120,6 +117,10 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(doc.querySelector("#request-step-0 h2").textContent, "Where are you traveling?");
     assert.equal(button("Back"), undefined);
     assert.equal(button("Next").type, "submit");
+    assert.equal(form.querySelectorAll(".request-next").length, 1, "The form has a single Next action");
+    assert.equal(form.querySelector(".wizard-scroll-region").nextElementSibling, form.querySelector(".request-actions"), "The action row is separate from scrollable form content");
+    assert.ok(form.querySelector(".request-progress").compareDocumentPosition(form.querySelector(".wizard-stage")) & dom.window.Node.DOCUMENT_POSITION_FOLLOWING, "Form completion appears before the wizard questions");
+    assert.equal(form.querySelector(".request-actions .completion-label"), null, "Completion progress stays out of the action row");
 
     // Current-step validation only; no API until the final review.
     const initialThreadText = doc.getElementById("request-thread-list").textContent;
@@ -332,6 +333,8 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(doc.querySelector(".request-draft-note"), null, "No draft-only note");
     await click("Next");
     assertStep(4, "Next advances cleanly from optional Step 3 to Review (Step 4)");
+    assert.ok(form.querySelector(".request-actions .request-footer .request-back"), "Back sits on the left side of the bottom action bar on later steps");
+    assert.equal(form.querySelector(".wizard-scroll-region .request-back"), null, "Back is not inside the scrollable top area");
     await click("Back");
     assertStep(3);
     await actOn(() => {
@@ -666,6 +669,7 @@ test("Start planning goes straight to the first form question; old describe rout
   for (const [key, value] of Object.entries(replacements)) Object.defineProperty(globalThis, key, { configurable: true, writable: true, value });
   if (replacements.matchMedia) dom.window.matchMedia = replacements.matchMedia;
   dom.window.scrollTo = () => {};
+  dom.window.scrollBy = () => {};
   const temp = await mkdtemp(fileURLToPath(new URL("../../../node_modules/.request-form-test-", import.meta.url)));
   const output = join(temp, "App.mjs");
   await build({
