@@ -26,6 +26,7 @@ from pydantic import BaseModel, ConfigDict, Field, StrictStr, ValidationError, f
 
 from app.algorithms.validation_common import route_estimate
 from app.services.ai.opening_hours import normalize_opening_hours
+from app.services.ai.planning_price import planning_price
 from app.services.destination_resolution import request_destination, resolve_destination_id
 
 log = logging.getLogger(__name__)
@@ -243,6 +244,7 @@ def _rank_places(
         source = str(data.get("source") or "")
         curated = source != "OpenTripMap"
 
+        has_price = planning_price(data, dining=is_dining) is not None
         completeness = sum(
             data.get(key) is not None
             for key in ("durationMin", "priceVnd", "avgPricePerPersonVnd")
@@ -252,6 +254,7 @@ def _rank_places(
             avoided,
             -matches,
             -int(curated),
+            -int(has_price),
             -completeness,
             place.id,
         )
@@ -316,6 +319,9 @@ def _rank_imported_by_accessibility(
 def _planning_place(place) -> dict:
     data = place.model_dump(by_alias=True)
     data["openingHours"] = normalize_opening_hours(data)
+    data["planningPriceVnd"] = planning_price(
+        data, dining="avgPricePerPersonVnd" in data
+    )
     # Legacy place-level route estimates are not accepted routing evidence.
     # The travel matrix is the sole source of inter-place measurements.
     for key in ("distancesToAttractions", "distancesToRestaurants", "distanceFromCenter",
