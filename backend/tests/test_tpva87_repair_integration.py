@@ -115,7 +115,9 @@ def test_invalid_local_and_ai_repairs_are_rejected(
         )
 
     assert exc.value.code == "INVALID_PLAN"
-    assert local.call_count == 2
+    # Unknown placeIds fail grounding inside generate_repaired_candidate;
+    # unsafe repairs never reach a second local schedule pass.
+    assert local.call_count == 1
     assert ai.call_count == 2
 
 
