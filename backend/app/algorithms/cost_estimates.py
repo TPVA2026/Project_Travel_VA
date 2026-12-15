@@ -67,29 +67,21 @@ def has_source(record):
         isinstance(evidence, dict) and (evidence.get("sourceUrl") or evidence.get("basis")))
 
 
-def _estimated(record):
-    """Legacy evidence label used by callers requesting an explicit estimate."""
-    return (isinstance(record, dict) and record.get("priceStatus") == "ESTIMATED"
-            and record.get("currency", "VND") == "VND" and has_source(record))
-
-
 def _known(record):
-    """All numeric dataset prices count, regardless of legacy verification labels."""
+    """Dataset records are eligible when their currency matches VND.
+
+    Price availability is determined exclusively by planning_price.
+    """
     return isinstance(record, dict) and record.get("currency", "VND") == "VND"
 
 
 def estimated_place_cost(place, travelers):
-    """Compatibility helper; M4's evaluator now uses planning_price instead."""
-    if not _estimated(place):
-        return None
-    if place.get("priceVnd") is not None:
-        price, scope = _amount(place["priceVnd"]), place.get("priceScope")
-    else:
-        price, scope = _amount(place.get("avgPricePerPersonVnd")), "perPerson"
-    if price is None or scope not in ("perPerson", "group"):
-        return None
-    basis = place.get("priceBasis") or "Estimated price from the dataset."
-    return (price * travelers if scope == "perPerson" else price), basis
+    """Deprecated compatibility entry point.
+
+    Under the unified contract there is no separate estimated-price lane.
+    Call planning_price(place, dining=...) and apply priceScope instead.
+    """
+    return None
 
 
 def estimated_accommodation(request, plan, dataset):
