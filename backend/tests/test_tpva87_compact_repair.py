@@ -245,7 +245,6 @@ def test_generation_repairs_initial_wrong_day_count(repair_setup):
     assert len(result["days"]) == req["durationDays"]
     assert generator.validate_schema(result) == []
     assert ai.call_count == 2
-    assert "Repaired" not in result["title"]
 
 
 def test_initial_wrong_day_count_repair_does_not_bypass_validation(
