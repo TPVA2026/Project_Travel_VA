@@ -12,7 +12,7 @@ def _number(value):
     return value if isfinite(value) and value >= 0 else None
 
 
-def planning_price(place: dict, *, dining: bool = False):
+def planning_price(place: dict, *, dining: bool = False, hotel: bool = False):
     """Representative VND amount; never fabricate a value for missing data."""
     explicit = _number(place.get("planningPriceVnd"))
     if explicit is not None:
@@ -29,7 +29,10 @@ def planning_price(place: dict, *, dining: bool = False):
     if price_type == "FROM" and low is not None:
         return low
 
-    field = "avgPricePerPersonVnd" if dining else "priceVnd"
+    field = (
+        "pricePerRoomNightVnd" if hotel else
+        "avgPricePerPersonVnd" if dining else "priceVnd"
+    )
     direct = _number(place.get(field))
     if direct is not None:
         return direct
