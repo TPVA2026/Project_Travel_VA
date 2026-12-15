@@ -352,6 +352,12 @@ function PartialResultsBanner({ pipeline }) {
           {warnings.map((warning, index) => (
             <li key={`${warning.code || 'warning'}-${index}`}>
               <span>{warning.message}</span>
+              {Array.isArray(warning.details) && warning.details.length > 0 && (
+                <div className="muted small">
+                  Validation details: {warning.details.slice(0, 3).map(String).join('; ')}
+                  {warning.details.length > 3 ? ` (+${warning.details.length - 3} more)` : ''}
+                </div>
+              )}
             </li>
           ))}
         </ul>
