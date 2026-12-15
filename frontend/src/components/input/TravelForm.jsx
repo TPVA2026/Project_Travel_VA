@@ -487,6 +487,7 @@ export default function TravelForm({ onValidated } = {}) {
       const headerBottom = 84;
       const bottomClearance = 28;
       const focusedRect = focused.getBoundingClientRect();
+      if (!focusedRect.height && !focusedRect.width) return;
       if (focusedRect.bottom > barTop - bottomClearance) {
         window.scrollBy?.(0, focusedRect.bottom - (barTop - bottomClearance));
       } else if (focusedRect.top < headerBottom) {
