@@ -99,69 +99,94 @@ def _build_day(day, context, dataset, used_other_days, previous_ids, variant):
                 (sum(ord(c) for c in pid) + variant * 37) % 31,
                 pid)
 
-    # Bring enough alternatives into the beam; do not restrict by name.
-    attractions.sort(key=base_score)
-    restaurants.sort(key=base_score)
-    attractions = attractions[:MAX_CANDIDATES_PER_SLOT]
-    restaurants = restaurants[:MAX_CANDIDATES_PER_SLOT]
+    # Region-aware shortlists: a large destination can contain hundreds
+    # of attractions across far-apart towns. Build a separate bounded beam
+    # around each actual dinner venue, rather than taking the first N POIs.
+    def proximity(first, second):
+        lat1, lon1 = first.get("latitude"), first.get("longitude")
+        lat2, lon2 = second.get("latitude"), second.get("longitude")
+        if any(
+            not isinstance(v, (int, float)) or isinstance(v, bool)
+            or not isfinite(v) for v in (lat1, lon1, lat2, lon2)
+        ):
+            return float("inf")
+        # Sorting hint only; not a travel-time or route measurement.
+        return abs(lat1 - lat2) * 111 + abs(lon1 - lon2) * 109
 
+    anchors = [
+        p for p in restaurants if (
+            _opening(p) is not None
+            and _opening(p)[0] <= 1020
+            and _opening(p)[1] >= 1080
+        )
+    ]
+    anchors.sort(key=base_score)
     best = None
-    for pattern in PATTERNS:
-        # State: (score, finishing-minute, ordered (id,start,end,slot), used ids)
-        beam = [(0.0, 480, (), frozenset())]
-        for slot in pattern:
-            pool = restaurants if slot in ("L", "D") else attractions
-            window_start, window_end = _slot_window(slot)
-            expanded = []
-            for score, end_prev, route, used in beam:
-                last = route[-1][0] if route else None
-                for place in pool:
-                    pid = place["id"]
-                    if pid in used:
-                        continue
-                    hours = _opening(place)
-                    if hours is None:
-                        continue
-                    opened, closed, evidence_penalty = hours
-                    duration = _duration(place, slot in ("L", "D"))
-                    if duration <= 0 or duration > 300:
-                        continue
-                    leg = travel(last, pid) if last is not None else 0
-                    if leg is None:
-                        continue  # no timing evidence: cannot ensure a short schedule
-                    start = max(end_prev + leg, window_start, opened)
-                    finish = start + duration
-                    if finish > min(window_end, closed) or finish >= 1440:
-                        continue
-                    # Penalize long detours and repeated cross-day choices.
-                    penalty = (leg * 0.5 + evidence_penalty * 4
-                               + (0 if pid in seeded else 3)
-                               + (9 if pid in used_other_days else 0)
-                               + (12 if pid in previous_ids else 0))
-                    expanded.append((
-                        score + penalty + max(0, start - end_prev - leg) * 0.015,
-                        finish,
-                        route + ((pid, start, finish, slot),),
-                        used | {pid},
-                    ))
-            if not expanded:
-                beam = []
-                break
-            expanded.sort(key=lambda item: (item[0], item[1], item[2]))
-            # Keep geographic alternatives rather than 36 nearly identical
-            # variants with only a different last stop.
-            beam = []
-            signatures = set()
-            for candidate in expanded:
-                signature = tuple(x[0] for x in candidate[2][-3:])
-                if signature in signatures:
-                    continue
-                signatures.add(signature)
-                beam.append(candidate)
-                if len(beam) == BEAM_WIDTH:
+    for anchor in anchors[:8]:
+        nearby_attractions = sorted(
+            attractions,
+            key=lambda p: (proximity(anchor, p), base_score(p)),
+        )[:MAX_CANDIDATES_PER_SLOT]
+        nearby_restaurants = sorted(
+            restaurants,
+            key=lambda p: (proximity(anchor, p), base_score(p)),
+        )[:MAX_CANDIDATES_PER_SLOT]
+        for pattern in PATTERNS:
+            # State: (score, finishing-minute, ordered (id,start,end,slot), used ids)
+            beam = [(0.0, 480, (), frozenset())]
+            for slot in pattern:
+                pool = nearby_restaurants if slot in ("L", "D") else nearby_attractions
+                window_start, window_end = _slot_window(slot)
+                expanded = []
+                for score, end_prev, route, used in beam:
+                    last = route[-1][0] if route else None
+                    for place in pool:
+                        pid = place["id"]
+                        if pid in used:
+                            continue
+                        hours = _opening(place)
+                        if hours is None:
+                            continue
+                        opened, closed, evidence_penalty = hours
+                        duration = _duration(place, slot in ("L", "D"))
+                        if duration <= 0 or duration > 300:
+                            continue
+                        leg = travel(last, pid) if last is not None else 0
+                        if leg is None:
+                            continue  # no timing evidence: cannot ensure a short schedule
+                        start = max(end_prev + leg, window_start, opened)
+                        finish = start + duration
+                        if finish > min(window_end, closed) or finish >= 1440:
+                            continue
+                        # Penalize long detours and repeated cross-day choices.
+                        penalty = (leg * 0.5 + evidence_penalty * 4
+                                   + (0 if pid in seeded else 3)
+                                   + (9 if pid in used_other_days else 0)
+                                   + (12 if pid in previous_ids else 0))
+                        expanded.append((
+                            score + penalty + max(0, start - end_prev - leg) * 0.015,
+                            finish,
+                            route + ((pid, start, finish, slot),),
+                            used | {pid},
+                        ))
+                if not expanded:
+                    beam = []
                     break
-        if beam and (best is None or beam[0][0] < best[0]):
-            best = beam[0]
+                expanded.sort(key=lambda item: (item[0], item[1], item[2]))
+                # Keep geographic alternatives rather than 36 nearly identical
+                # variants with only a different last stop.
+                beam = []
+                signatures = set()
+                for candidate in expanded:
+                    signature = tuple(x[0] for x in candidate[2][-3:])
+                    if signature in signatures:
+                        continue
+                    signatures.add(signature)
+                    beam.append(candidate)
+                    if len(beam) == BEAM_WIDTH:
+                        break
+            if beam and (best is None or beam[0][0] < best[0]):
+                best = beam[0]
 
     if best is None:
         return None
