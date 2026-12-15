@@ -199,7 +199,12 @@ def test_generate_evaluate_rank_pipeline(pipeline, case):
     evaluated = client.post("/itineraries/evaluate", json={"request": request, "plan": generated.json()["plan"]})
     assert evaluated.status_code == 200
     result = evaluated.json()
-    assert result["status"] == ("INFEASIBLE" if case == "budget" else "UNVERIFIED")
+    expected_status = {
+        "valid": "FEASIBLE",
+        "budget": "INFEASIBLE",
+        "missing_matrix": "UNVERIFIED",
+    }[case]
+    assert result["status"] == expected_status
     if case == "missing_matrix":
         assert any(c["code"] == "UNSUPPORTED_LEG" for c in result["reasons"])
         assert plan["days"][0]["travelLegs"][0]["durationMin"] is None
@@ -209,11 +214,13 @@ def test_generate_evaluate_rank_pipeline(pipeline, case):
     )
     assert ranked.status_code == 200
     ranking = ranked.json()
-    assert ranking["ranked"] == []
     assert ranking["unscored"] == []
-    assert ranking["excluded"][0]["status"] == (
-        "INFEASIBLE" if case == "budget" else "UNVERIFIED"
-    )
+    if case == "valid":
+        assert [item["planId"] for item in ranking["ranked"]] == [plan["planId"]]
+        assert ranking["excluded"] == []
+    else:
+        assert ranking["ranked"] == []
+        assert ranking["excluded"][0]["status"] == expected_status
     # Evaluate and rank use the same planning-service evaluation policy.
     assert evaluator.call_count == 2
     assert (request, plan, dataset) == before
