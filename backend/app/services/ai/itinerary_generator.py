@@ -123,12 +123,9 @@ def check_grounding(plan: dict, dataset: dict, *, check_hours: bool = True) -> l
                     errs.append(f"{a['activityId']}: cost {a['estimatedCostVnd']} != dataset price {price} for {a['placeId']}")
                 if price is None and (a["estimatedCostVnd"] is not None or a["costStatus"] != "NO_DATA"):
                     errs.append(f"{a['activityId']}: dataset has no price for {a['placeId']}; must be null/NO_DATA")
-                # Price evidence status does not downgrade a numeric planning
-                # amount. M4 is responsible for final budget feasibility.
-                if price is not None and a["costStatus"] == "NO_DATA":
-                    errs.append(
-                        f"{a['activityId']}: numeric planning price cannot be NO_DATA"
-                    )
+                # Do not downgrade numeric costs using price_evidence_status.
+                # Existing imported/legacy plans may conservatively say NO_DATA;
+                # M4 evaluates incomplete costs rather than returning HTTP 422.
         errs.extend(_check_travel_legs(d, places, matrix))
     return errs
 
