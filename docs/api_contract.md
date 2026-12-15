@@ -603,6 +603,20 @@ or unverified plans stay in `excluded`. No missing component is invented.
 M4 additions (see 7.6): each `ranked`/`unscored` item has `travelMinutes` and
 `travelEstimated`, and the response has `diversity`.
 
+**Optional sign-in (TPVA-140).** `Authorization: Bearer <Google ID token>` is
+optional. When it is present and valid, the server reads that account's saved
+trips (status `selected`, same destination) and passes them to ranking as
+`selected_history`. This only changes `components.P_history`, `components.alpha`
+(0 / 0.1 / 0.2 for 0 / 1–2 / ≥3 usable trips), `components.P_personalized`, the
+score and so the order. Feasibility, `excluded` and `C` do not change. Without a
+token, or when the account has no usable trip, `alpha` is 0 and the result is the
+same as before TPVA-140. An invalid token is 401, as on other routes.
+`/itineraries/pipeline` and `/itineraries/pipeline-stream` use the same history,
+so a user gets the same scores from both pipelines and from `/rank`. History, tags
+and alpha are never read from the body: extra fields such as `selectedHistory` or
+`alpha` fail with 422. Rules: `docs/ranking_rules.md` ("Lịch sử và alpha").
+Tests: `backend/tests/test_ranking_history.py`.
+
 **Shared evaluation (TPVA-46).** `/evaluate` and `/rank` run the same two steps in
 `planning_service.py`: `_prepare_evaluation_inputs` (TravelRequest validation,
 CandidatePlan schema, grounding against one dataset snapshot) and
