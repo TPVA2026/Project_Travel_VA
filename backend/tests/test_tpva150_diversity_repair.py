@@ -34,7 +34,9 @@ def plan(ids, *, theme="Culture"):
 
 def hydrate_like(raw, _context, _start_date):
     rebuilt = deepcopy(raw)
-    for day in rebuilt["days"]:
+    for day_index, day in enumerate(rebuilt["days"]):
+        day["dayNumber"] = day_index + 1
+        day["date"] = "2027-01-01"
         for i, activity in enumerate(day["activities"]):
             activity["type"] = "sightseeing"
             activity["activityId"] = f"d1-a{i+1}"
