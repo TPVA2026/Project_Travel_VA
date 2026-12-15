@@ -249,7 +249,7 @@ def _build_day(day, context, dataset, used_other_days, previous_ids, variant, li
     return {**day, "activities": activities, "travelLegs": travel_legs}
 
 
-def _day_is_scheduled(day, context, dataset):
+def _day_is_scheduled(day, context, dataset, limits):
     """Keep an already workable day rather than needlessly replacing it."""
     places = {
         p["id"]: p
@@ -303,6 +303,14 @@ def _day_is_scheduled(day, context, dataset):
             duration = reference.get("durationMin") if reference else None
             if duration is not None and start - prev_end < ceil(duration):
                 return False
+            if reference and limits.get("appliesTo") == "betweenActivities":
+                max_time = limits.get("maxTravelTimeMinutes")
+                max_distance = limits.get("maxDistanceKm")
+                distance = reference.get("distanceKm")
+                if max_time is not None and duration is not None and duration > max_time:
+                    return False
+                if max_distance is not None and distance is not None and distance > max_distance:
+                    return False
         previous = activity
     legs = day.get("travelLegs", [])
     expected = [
@@ -331,7 +339,10 @@ def rebuild_candidate(plan, request, context, dataset, previous_plans=None, vari
     }
     used_other_days = set()
     for index, day in enumerate(repaired["days"]):
-        if _day_is_scheduled(day, context, dataset):
+        if _day_is_scheduled(
+            day, context, dataset,
+            request.get("limits") or request.get("travelLimits") or {},
+        ):
             result = day
         else:
             result = _build_day(
