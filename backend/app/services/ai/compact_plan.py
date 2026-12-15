@@ -7,7 +7,7 @@ from pydantic import BaseModel, ConfigDict, Field, StrictStr
 
 from app.schemas.candidate_plan import CandidatePlan, Id, HHMM
 from app.algorithms.validation_common import route_estimate
-from app.services.price_evidence import price_evidence_status
+from app.services.ai.planning_price import planning_price, planning_cost_status
 
 
 class CompactBase(BaseModel):
@@ -90,17 +90,8 @@ def hydrate_plan(raw, context, start_date):
             else:
                 raise ValueError(f"Unknown placeId: {pid}")
 
-            price_field = (
-                "avgPricePerPersonVnd"
-                if is_dining
-                else "priceVnd"
-            )
-
-            price = place.get(price_field)
-
-            status = price_evidence_status(
-                place, dining=is_dining
-            )
+            price = planning_price(place, dining=is_dining)
+            status = planning_cost_status(place, dining=is_dining)
 
             activities.append({
                 "activityId": f"d{day_number}-a{index}",
