@@ -417,6 +417,16 @@ def rebuild_candidate(plan, request, context, dataset, previous_plans=None, vari
     )
     if (request.get("durationDays", 0) > 1 and not declined
             and not repaired.get("hotelId") and hotels):
+        # Prefer a real catalog option with a known lower planning price.
+        # The amount remains a projection, not a verified booking quote.
+        hotels = sorted(
+            hotels,
+            key=lambda h: (
+                planning_price(h, hotel=True) is None,
+                planning_price(h, hotel=True) or 0,
+                h["id"],
+            ),
+        )
         repaired["hotelId"] = hotels[0]["id"]
 
     repaired.setdefault("assumptions", [])
