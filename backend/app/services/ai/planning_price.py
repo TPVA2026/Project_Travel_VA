@@ -5,8 +5,6 @@ has verified it. Keep raw evidence fields for M4 and the UI.
 """
 from math import isfinite
 
-from app.services.price_evidence import price_evidence_status
-
 
 def _number(value):
     if isinstance(value, bool) or not isinstance(value, (int, float)):
@@ -43,10 +41,9 @@ def planning_price(place: dict, *, dining: bool = False):
 
 
 def planning_cost_status(place: dict, *, dining: bool = False) -> str:
-    """Preserve evidence status until M4 adopts the shared representative-price policy."""
-    if planning_price(place, dining=dining) is None:
-        return "NO_DATA"
-    status = price_evidence_status(place, dining=dining)
-    # An explicit price range can provide a provisional planning number
-    # even when legacy priceVnd / avgPricePerPersonVnd is absent.
-    return "UNVERIFIED" if status == "NO_DATA" else status
+    """Under the proposed price policy, KNOWN means a usable numeric amount.
+
+    The source's evidence/verification labels remain in the dataset. M4 must
+    consume the unified planning price instead of using priceStatus as a gate.
+    """
+    return "KNOWN" if planning_price(place, dining=dining) is not None else "NO_DATA"
