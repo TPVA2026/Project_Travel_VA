@@ -58,14 +58,36 @@ def build_geographic_groups(context):
             anchor, dining, MAX_DINING
         )
 
-        attraction_ids = [
-            anchor,
-            *[pid for _, pid in nearby_attractions],
-        ]
+        # Anchor-only proximity can put two far-away places in the same
+        # cluster (each near the anchor but distant from each other).
+        # Require directed travel evidence in BOTH directions for every
+        # pair of suggested stops. Never interpret missing route as zero.
+        chosen = [anchor]
 
-        dining_ids = [
-            pid for _, pid in nearby_dining
-        ]
+        def compatible(target):
+            return all(
+                target == other or (
+                    routes.get((target, other)) is not None
+                    and routes.get((other, target)) is not None
+                    and max(
+                        routes[(target, other)],
+                        routes[(other, target)],
+                    ) <= MAX_TRAVEL_MINUTES
+                )
+                for other in chosen
+            )
+
+        attraction_ids = [anchor]
+        for _, pid in nearby_attractions:
+            if compatible(pid):
+                chosen.append(pid)
+                attraction_ids.append(pid)
+
+        dining_ids = []
+        for _, pid in nearby_dining:
+            if compatible(pid):
+                chosen.append(pid)
+                dining_ids.append(pid)
 
         if len(attraction_ids) < 4 or len(dining_ids) < 2:
             continue
