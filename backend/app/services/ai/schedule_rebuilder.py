@@ -34,11 +34,16 @@ def _time(value):
 
 
 def _duration(place, dining):
-    value = place.get("durationMin")
-    if (isinstance(value, (int, float)) and not isinstance(value, bool)
-            and isfinite(value) and value > 0):
-        return ceil(value)
-    return 60  # explicit assumption for missing visit/meal durations
+    values = [
+        value for value in (
+            place.get("durationMin"),
+            place.get("minVisitMinutes"),
+        )
+        if (isinstance(value, (int, float))
+            and not isinstance(value, bool)
+            and isfinite(value) and value > 0)
+    ]
+    return ceil(max(values)) if values else 60
 
 
 def _opening(place):
@@ -293,12 +298,8 @@ def _day_is_scheduled(day, context, dataset, limits):
         if (start is None or end is None or hours is None or
                 not (hours[0] <= start < end <= hours[1])):
             return False
-        recorded_duration = place.get("durationMin")
-        if (isinstance(recorded_duration, (int, float))
-                and not isinstance(recorded_duration, bool)
-                and isfinite(recorded_duration)
-                and recorded_duration > 0
-                and end - start < ceil(recorded_duration)):
+        required = _duration(place, activity.get("type") == "dining")
+        if end - start < required:
             return False
         if previous is not None:
             prev_end = _minutes(previous.get("endTime"))
