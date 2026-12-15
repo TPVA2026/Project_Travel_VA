@@ -68,8 +68,9 @@ def has_source(record):
 
 
 def _estimated(record):
-    """Legacy helper: planning does not classify numeric dataset prices as estimates."""
-    return False
+    """Legacy evidence label used by callers requesting an explicit estimate."""
+    return (isinstance(record, dict) and record.get("priceStatus") == "ESTIMATED"
+            and record.get("currency", "VND") == "VND" and has_source(record))
 
 
 def _known(record):
@@ -78,8 +79,17 @@ def _known(record):
 
 
 def estimated_place_cost(place, travelers):
-    """No fallback estimation: shared representative prices are handled by M4."""
-    return None
+    """Compatibility helper; M4's evaluator now uses planning_price instead."""
+    if not _estimated(place):
+        return None
+    if place.get("priceVnd") is not None:
+        price, scope = _amount(place["priceVnd"]), place.get("priceScope")
+    else:
+        price, scope = _amount(place.get("avgPricePerPersonVnd")), "perPerson"
+    if price is None or scope not in ("perPerson", "group"):
+        return None
+    basis = place.get("priceBasis") or "Estimated price from the dataset."
+    return (price * travelers if scope == "perPerson" else price), basis
 
 
 def estimated_accommodation(request, plan, dataset):
