@@ -153,3 +153,37 @@ def test_real_anggiang_catalog_can_rebuild_three_days():
     assert check_transfer_gaps(rebuilt, dataset) == []
     assert validate_schema(rebuilt) == []
     assert check_grounding(rebuilt, context) == []
+
+
+def test_duplicate_plan_is_rebuilt_with_distinct_real_stops():
+    from app.algorithms.diversity import too_similar_to_any
+
+    data = catalog()
+    # Enough real options to form a genuinely different candidate.
+    for i in range(7, 24):
+        data["attractions"].append({
+            "id": f"A{i}", "destinationId": "D",
+            "name": f"Attraction {i}", "durationMin": 60,
+            "openingHours": "08:00 - 20:00",
+            "priceVnd": None, "latitude": 10.001 + (i % 10) * .001,
+            "longitude": 105.001,
+        })
+    previous = try_grounded_rebuild(
+        broken_plan(),
+        {"durationDays": 1, "travelPeriod": {"startDate": "2026-12-16"}},
+        data, data,
+    )
+    assert previous is not None
+    current = try_grounded_rebuild(
+        previous,
+        {"durationDays": 1, "travelPeriod": {"startDate": "2026-12-16"}},
+        data, data,
+        previous_plans=[previous], theme_hint="Different local sights",
+        force=True,
+    )
+
+    assert current is not None
+    assert not too_similar_to_any(current, [previous])
+    assert check_grounding(current, data) == []
+    assert check_daily_places(current) == []
+    assert check_daily_dining(current) == []
