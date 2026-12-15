@@ -596,6 +596,46 @@ def generate_candidate(
                     )
 
             if remaining:
+                # The model often fixes the place choice but leaves small
+                # opening-hour or transfer gaps. Reuse the conservative local
+                # scheduler once, then run every validation gate again.
+                locally_fixed = repair_schedule(repaired, context, dataset)
+                if locally_fixed is not None:
+                    local_remaining = validate_schema(locally_fixed)
+                    if not local_remaining:
+                        local_remaining.extend(check_grounding(
+                            locally_fixed, context, check_hours=check_hours
+                        ))
+                        local_remaining.extend(check_daily_places(locally_fixed))
+                        local_remaining.extend(check_accommodation(
+                            locally_fixed, request, context
+                        ))
+                        local_remaining.extend(check_daily_dining(locally_fixed))
+                        local_remaining.extend(check_transfer_gaps(
+                            locally_fixed, dataset
+                        ))
+                        if theme_hint:
+                            local_remaining.extend(check_candidate_metadata(
+                                locally_fixed
+                            ))
+                        if use_compact:
+                            if [day["date"] for day in locally_fixed["days"]] != expected_dates:
+                                local_remaining.append(
+                                    "Repaired plan dates do not match request"
+                                )
+                            if [day["dayNumber"] for day in locally_fixed["days"]] != list(
+                                range(1, request["durationDays"] + 1)
+                            ):
+                                local_remaining.append(
+                                    "Repaired plan day numbers do not match request"
+                                )
+                    if not local_remaining:
+                        logging.getLogger("uvicorn.error").info(
+                            "[AI] POST_LLM_LOCAL_REPAIR_SUCCESS"
+                        )
+                        return locally_fixed
+                    remaining = local_remaining
+
                 raise AIError(
                     "INVALID_PLAN",
                     "Repair failed validation",
