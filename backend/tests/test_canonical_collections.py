@@ -67,7 +67,30 @@ def test_every_imported_place_id_is_preserved():
     current = {p["id"] for p in dataset["attractions"]}
     # Only destinations still in destinations.json keep their places; NT was VN_56.
     kept = {d["id"] for d in dataset["destinations"]} | {"VN_56"}
-    assert {p["id"] for p in original["attractions"] if p["destinationId"] in kept} <= current
+    imported = {p["id"] for p in original["attractions"] if p["destinationId"] in kept}
+
+    # M2 deliberately curated these 12 Lam Dong OpenTripMap records out in
+    # commit cf70d8481 (2026-12-15). Some are misleading classifications
+    # (e.g. a petrol station listed as a museum), duplicate waterfall/landmark
+    # representations, or placeholders. The archived snapshot is provenance,
+    # not an unconditional mandate to expose every original raw record.
+    curated_out = {
+        "OTM_VN_68_N4661290789",  # snack shop categorized as museum
+        "OTM_VN_68_N4817287024",  # petrol station categorized as museum
+        "OTM_VN_68_N6147212485",  # generic waterfall
+        "OTM_VN_68_N6438221484",  # generic waterfall
+        "OTM_VN_68_N4961718824",  # legacy Pongour representation
+        "OTM_VN_68_N1164597191",  # legacy Datanla representation
+        "OTM_VN_68_N1152350177",  # legacy Cam Ly representation
+        "OTM_VN_68_N5532420621",  # legacy Crazy House entry
+        "OTM_VN_68_N1160978742",  # legacy Valley of Love entry
+        "OTM_VN_68_N4701301589",  # alternate Cam Ly representation
+        "OTM_VN_68_N5872808085",  # legacy Xuan Huong Lake entry
+        "OTM_VN_68_N7019446390",  # legacy railway tunnel entry
+    }
+    # Exact-set check: no additional imported IDs may disappear unnoticed.
+    assert imported - current == curated_out
+    assert not curated_out & current
     assert not (DATA_DIR / "opentripmap_vietnam.json").exists()
     assert not (DATA_DIR / "hue_mvp_enrichment.json").exists()
 
