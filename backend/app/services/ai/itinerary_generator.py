@@ -344,7 +344,7 @@ def prepare_generation_context(
 
 def try_grounded_rebuild(plan, request, context, dataset, *,
                          previous_plans=None, check_hours=True,
-                         theme_hint=None):
+                         theme_hint=None, force=False):
     """Fast deterministic recovery, accepting only fully grounded plans.
 
     Try the model's limited catalog first. Large destinations may have enough
@@ -368,7 +368,7 @@ def try_grounded_rebuild(plan, request, context, dataset, *,
         for variant in range(2):
             candidate = rebuild_candidate(
                 plan, request, repair_context, dataset,
-                previous_plans=previous_plans, variant=variant,
+                previous_plans=previous_plans, variant=variant, force=force,
             )
             if candidate is None:
                 break
@@ -395,6 +395,38 @@ def try_grounded_rebuild(plan, request, context, dataset, *,
                     "Rebuilt plan excludes mandatory supported places: "
                     + ", ".join(sorted(must_visit - planned_ids))
                 )
+            if previous_plans:
+                from app.algorithms.diversity import too_similar_to_any
+                if too_similar_to_any(candidate, previous_plans):
+                    problems.append("Rebuilt candidate too similar to previous options")
+                elif duplicate_candidate_theme(candidate, previous_plans):
+                    # Theme labels are descriptive, not claimed evidence.
+                    # Name the genuinely new place to describe the route.
+                    prior_ids = {
+                        a["placeId"]
+                        for p in previous_plans for d in p.get("days", [])
+                        for a in d.get("activities", [])
+                    }
+                    catalog = {
+                        p["id"]: p.get("name", p["id"])
+                        for p in repair_context.get("attractions", [])
+                        + repair_context.get("dining", [])
+                    }
+                    new_places = [
+                        a["placeId"] for d in candidate["days"]
+                        for a in d["activities"]
+                        if a["placeId"] not in prior_ids
+                    ]
+                    if new_places:
+                        candidate["theme"] = (
+                            "Discovering " + catalog.get(new_places[0], new_places[0])
+                        )
+                        candidate["differenceSummary"] = (
+                            "Different supported sights and dining stops "
+                            "with schedule-aware travel gaps."
+                        )
+                    if duplicate_candidate_theme(candidate, previous_plans):
+                        problems.append("Rebuilt candidate theme still duplicated")
             if len(candidate["days"]) != request["durationDays"]:
                 problems.append("Rebuilt day count does not match durationDays")
             if start_date:
@@ -827,6 +859,21 @@ def generate_candidate(
             422,
             errors
         )
+
+    if previous_plans and theme_hint:
+        from app.algorithms.diversity import too_similar_to_any
+        if (too_similar_to_any(plan, previous_plans)
+                or duplicate_candidate_theme(plan, previous_plans)):
+            alternative = try_grounded_rebuild(
+                plan, request, context, dataset,
+                previous_plans=previous_plans, check_hours=check_hours,
+                theme_hint=theme_hint, force=True,
+            )
+            if alternative is not None:
+                logging.getLogger("uvicorn.error").info(
+                    "[AI] DIVERSE_GROUNDED_REBUILD_SUCCESS"
+                )
+                return alternative
 
     return plan
 
