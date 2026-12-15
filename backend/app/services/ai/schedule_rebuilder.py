@@ -373,7 +373,7 @@ def _day_is_scheduled(day, context, dataset, limits):
     return True
 
 
-def rebuild_candidate(plan, request, context, dataset, previous_plans=None, variant=0):
+def rebuild_candidate(plan, request, context, dataset, previous_plans=None, variant=0, force=False):
     """Return a rebuilt plan, or None when supported places cannot form a day.
 
     Always validate the result with normal schema / grounding / feasibility
@@ -390,7 +390,7 @@ def rebuild_candidate(plan, request, context, dataset, previous_plans=None, vari
     }
     used_other_days = set()
     for index, day in enumerate(repaired["days"]):
-        if _day_is_scheduled(
+        if not force and _day_is_scheduled(
             day, context, dataset,
             request.get("limits") or request.get("travelLimits") or {},
         ):
