@@ -125,7 +125,9 @@ def _verified_activity_cost(activity: dict, place: dict, travelers: int):
     dining = activity.get("type") == "dining"
     price = planning_price(place, dining=dining)
     proposed = _amount(activity.get("estimatedCostVnd"))
-    if price is None or proposed is None or proposed != price:
+    # M4 trusts the dataset, not an AI-declared status. A missing proposal
+    # does not erase a known price; a conflicting proposal is rejected.
+    if price is None or (proposed is not None and proposed != price):
         return None
     scope = place.get("priceScope")
     if scope is None and dining and "avgPricePerPersonVnd" in place:
