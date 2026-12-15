@@ -821,39 +821,64 @@ def generate_repaired_candidate(
         "COMPACT" if use_compact else "FULL",
     )
 
-    text = request_text(
-        build_prompt(
-            request,
-            context,
-            repair_plan=repair_input,
-            repair_feedback=feedback,
-            **({
-                "compact_repair": True,
-                "previous_plans": previous_plans,
-                "theme_hint": theme_hint,
-            } if use_compact else {}),
-        ),
-        (
-            COMPACT_PLAN_SCHEMA
-            if use_compact
-            else CANDIDATE_PLAN_SCHEMA
-        ),
-        **client_kwargs,
+    prompt = build_prompt(
+        request,
+        context,
+        repair_plan=repair_input,
+        repair_feedback=feedback,
+        **({
+            "compact_repair": True,
+            "previous_plans": previous_plans,
+            "theme_hint": theme_hint,
+        } if use_compact else {}),
     )
+    if use_compact:
+        prompt += (
+            "\n\nREPAIR_DAY_COUNT_REQUIREMENT:\n"
+            f"Return EXACTLY {request['durationDays']} days in the days array, "
+            "in chronological order, with a complete schedule for each day. "
+            "Do not omit, merge, duplicate, or invent days or places. "
+            "Each day must satisfy sightseeing, dining, opening-hours, "
+            "and transfer requirements independently."
+        )
 
-    try:
-        raw = json.loads(text)
-    except ValueError:
-        raise AIError("MALFORMED", "Repair output is not valid JSON") from None
+    schema = COMPACT_PLAN_SCHEMA if use_compact else CANDIDATE_PLAN_SCHEMA
+    # One additional call only if compact repair returns the wrong number
+    # of days. Never invent or clone missing days in Python.
+    for attempt in range(2 if use_compact else 1):
+        text = request_text(prompt, schema, **client_kwargs)
+        try:
+            raw = json.loads(text)
+        except ValueError:
+            raise AIError("MALFORMED", "Repair output is not valid JSON") from None
+
+        days = raw.get("days") if isinstance(raw, dict) else None
+        if (
+            use_compact and isinstance(days, list)
+            and len(days) != request["durationDays"] and attempt == 0
+        ):
+            logging.getLogger("uvicorn.error").info(
+                "[AI] REPAIR_DAY_COUNT_RETRY expected=%s received=%s",
+                request["durationDays"], len(days),
+            )
+            prompt += (
+                "\n\nDAY_COUNT_CORRECTION:\n"
+                f"The previous output contained {len(days)} day(s) but "
+                f"the request requires EXACTLY {request['durationDays']}. "
+                "Return a COMPLETE repaired CompactPlan, with every day "
+                "properly scheduled using supported DATASET places only. "
+                "Do not duplicate days to reach the count."
+            )
+            continue
+        break
 
     try:
         if use_compact:
+            # Check count before hydration; no silent truncation or padding.
+            if isinstance(raw, dict) and isinstance(raw.get("days"), list):
+                if len(raw["days"]) != request["durationDays"]:
+                    raise ValueError("Repaired day count does not match durationDays")
             plan = hydrate_plan(raw, context, start_date)
-
-            if len(plan["days"]) != request["durationDays"]:
-                raise ValueError(
-                    "Repaired day count does not match durationDays"
-                )
         else:
             plan = CandidatePlan.model_validate(raw).model_dump()
     except ValidationError as exc:
