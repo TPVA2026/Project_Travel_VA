@@ -15,7 +15,7 @@ from app.services.ai.planning_price import planning_cost_status, planning_price
 
 # These are search limits, not asserted travel measurements.
 MAX_LEG_MINUTES = 60
-BEAM_WIDTH = 36
+BEAM_WIDTH = 24
 MAX_CANDIDATES_PER_SLOT = 26
 # Sightseeing remains subject to known dataset durationMin.
 PATTERNS = (("S", "S", "L", "S", "S", "D"),
@@ -122,7 +122,7 @@ def _build_day(day, context, dataset, used_other_days, previous_ids, variant):
     ]
     anchors.sort(key=base_score)
     best = None
-    for anchor in anchors[:8]:
+    for anchor in anchors[:5]:
         nearby_attractions = sorted(
             attractions,
             key=lambda p: (proximity(anchor, p), base_score(p)),
@@ -245,6 +245,24 @@ def _day_is_scheduled(day, context, dataset):
         a["placeId"] for a in activities if a.get("type") == "dining"
     ]
     if len(sights) < 4 or len(set(food)) < 2 or len(food) != len(set(food)):
+        return False
+    # A valid day must include separate lunch and dinner stops, not two
+    # arbitrary meals (or a morning-only restaurant assigned to dinner).
+    meal_times = [
+        (_minutes(a.get("startTime")), _minutes(a.get("endTime")))
+        for a in activities if a.get("type") == "dining"
+    ]
+    has_lunch = any(
+        start is not None and end is not None
+        and 660 <= start < end <= 840
+        for start, end in meal_times
+    )
+    has_dinner = any(
+        start is not None and end is not None
+        and 1020 <= start < end <= 1230
+        for start, end in meal_times
+    )
+    if not (has_lunch and has_dinner):
         return False
     previous = None
     for activity in activities:
