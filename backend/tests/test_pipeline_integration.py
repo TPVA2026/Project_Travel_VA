@@ -164,7 +164,7 @@ def test_generate_evaluate_rank_pipeline(pipeline, case):
         for day in plan["days"]:
             for activity in day["activities"]:
                 if activity["placeId"] == "r1":
-                    activity["costStatus"] = "UNVERIFIED"
+                    activity["costStatus"] = "KNOWN"  # numeric dataset price remains usable
 
     before = deepcopy((request, plan, dataset))
     generated = client.post("/itineraries/generate", json=request)
