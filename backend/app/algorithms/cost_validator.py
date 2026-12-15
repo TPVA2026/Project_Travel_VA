@@ -215,7 +215,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
             })
             evidence.append({"activityId": activity["activityId"],
                              "category": category, "currency": "VND",
-                             "scope": _price_scope(place, dining=activity["type"] == "dining"),
+                             "scope": place.get("priceScope") or (place.get("priceRangeVnd") or {}).get("scope") or _price_scope(place, dining=activity["type"] == "dining"),
                              "source": place.get("source"),
                              "knownGroupAmountVnd": verified})
             range_input = {"name": activity["activityId"], "category": category,
@@ -225,7 +225,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
             price_range = place.get("priceRangeVnd")
             if isinstance(price_range, dict):
                 low, high = _amount(price_range.get("min")), _amount(price_range.get("max"))
-                scope = _price_scope(place, dining=activity["type"] == "dining")
+                scope = place.get("priceScope") or price_range.get("scope") or _price_scope(place, dining=activity["type"] == "dining")
                 source = price_range.get("source", place.get("source"))
                 if low is not None and (high is None or high >= low):
                     factor = travelers if scope == "perPerson" else 1
