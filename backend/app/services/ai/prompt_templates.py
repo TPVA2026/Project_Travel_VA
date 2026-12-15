@@ -182,7 +182,7 @@ SYSTEM_PROMPT = """You generate grounded Vietnam travel itineraries.
 
 GROUNDING AND OUTPUT:
 - Use only DATASET places, destinations and hotels. Never invent evidence.
-- Use planningPriceVnd as the representative activity amount and copy costStatus from DATASET.
+- Use planningPriceVnd as the representative activity amount and copy costStatus EXACTLY from DATASET.
 - RANGE uses its midpoint, FROM uses its lower bound.
 - Prefer places with numeric planningPriceVnd where feasible.
 - A planning amount is not a verified booking quote.
