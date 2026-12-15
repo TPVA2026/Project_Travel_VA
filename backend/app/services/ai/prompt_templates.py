@@ -423,11 +423,10 @@ def build_prompt(
             if request.get("durationDays") == 1:
                 prompt_dataset.pop("hotels", None)
 
-    # Keep DATASET as the final JSON section when no other context follows;
-    # existing consumers parse it directly from the prompt.
+    # Keep TRAVEL_REQUEST and DATASET adjacent JSON sections for existing
+    # consumers, placing planning guidance before both sections.
     from app.services.ai.context_builder import MIN_DAILY_PLACES
     prompt = (
-        f"TRAVEL_REQUEST:\n{json.dumps(request, ensure_ascii=False, separators=(",", ":"))}\n\n"
         "DAILY_SCHEDULE_VALIDATION_CHECKLIST:\n"
         f"For EACH day choose at least {MIN_DAILY_PLACES} DISTINCT sightseeing placeIds "
         "from DATASET (count unique sightseeing placeIds, not visits). "
@@ -437,6 +436,7 @@ def build_prompt(
         "Repeated visits do not increase these counts. "
         "Respect the requested destination, supported opening hours, and "
         "travel times. Never fabricate placeIds, prices, routes, or hours.\n\n"
+        f"TRAVEL_REQUEST:\n{json.dumps(request, ensure_ascii=False, separators=(",", ":"))}\n\n"
         f"DATASET:\n{json.dumps(prompt_dataset, ensure_ascii=False, separators=(",", ":"))}"
     )
 
