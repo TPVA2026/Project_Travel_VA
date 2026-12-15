@@ -23,6 +23,7 @@ from app.services.ai.context_builder import (
     MIN_DAILY_PLACES, build_context, supported_place_ids, valid_destination_ids,
 )
 from app.services.ai.freemodel_client import AIError, request_text
+from app.services.ai.indexed_routes import IndexedRoutes
 from app.services.ai.opening_hours import check_activity_hours
 from app.services.ai.local_repair import repair_schedule
 from app.services.ai.prompt_templates import build_prompt
@@ -63,10 +64,10 @@ def check_grounding(plan: dict, dataset: dict, *, check_hours: bool = True) -> l
         return [f"unknown destinationId {plan['destinationId']}"]
     places = {p["id"]: p for p in [*dataset.get("attractions", []), *dataset.get("dining", [])]}
     kind = {**{p["id"]: "dining" for p in dataset.get("dining", [])}, **{p["id"]: "sightseeing" for p in dataset.get("attractions", [])}}
+    indexed = IndexedRoutes(dataset)
     matrix = {}
-    for leg in dataset.get("travelMatrix", dataset.get("travel_matrix", [])):
-        pair = (leg.get("from"), leg.get("to"))
-        reference = route_estimate(dataset, *pair, use_coordinates=False)
+    for pair in indexed.routes:
+        reference = indexed.estimate(*pair, use_coordinates=False)
         matrix[pair] = reference or {
             "durationMin": None, "distanceKm": None,
         }
