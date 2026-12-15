@@ -596,6 +596,37 @@ def generate_candidate(
                     )
 
             if remaining:
+                # The LLM may fix place selection but still leave small transfer
+                # and opening-hour conflicts. Give the deterministic repair one
+                # final chance against the *new* candidate before rejecting it.
+                logging.getLogger("uvicorn.error").info(
+                    "[AI] REPAIRED_LOCAL_REPAIR_START errors=%s",
+                    len(remaining),
+                )
+                rescheduled = repair_schedule(repaired, context, dataset)
+                if rescheduled is not None:
+                    rechecked = validate_schema(rescheduled)
+                    if not rechecked:
+                        rechecked.extend(check_grounding(
+                            rescheduled, context, check_hours=check_hours
+                        ))
+                        rechecked.extend(check_daily_places(rescheduled))
+                        rechecked.extend(check_accommodation(rescheduled, request, context))
+                        rechecked.extend(check_daily_dining(rescheduled))
+                        rechecked.extend(check_transfer_gaps(rescheduled, dataset))
+                        if theme_hint:
+                            rechecked.extend(check_candidate_metadata(rescheduled))
+                    if not rechecked:
+                        logging.getLogger("uvicorn.error").info(
+                            "[AI] REPAIRED_LOCAL_REPAIR_SUCCESS"
+                        )
+                        return rescheduled
+                    remaining = rechecked
+
+                for error in remaining[:12]:
+                    logging.getLogger("uvicorn.error").info(
+                        "[AI] REPAIR_VALIDATION_ERROR %s", error
+                    )
                 raise AIError(
                     "INVALID_PLAN",
                     "Repair failed validation",
