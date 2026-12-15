@@ -85,8 +85,9 @@ bao giờ lấy từ body:
    đúng quy tắc của `_candidate_tags` (các hàm dùng chung `attraction_index`,
    `verified_attraction`, `attraction_interest_tags` trong `ranking.py`): phải nằm
    trong `dataset["attractions"]`, id không trùng, `source` không chứa
-   `unverified`, và có `interestTags` hợp lệ (list chỉ gồm sightseeing / culture /
-   nature / relaxation; list rỗng được chấp nhận). Địa điểm đạt thêm `sightseeing`
+   `unverified`, và có `interestTags` hợp lệ (list có ít nhất một nhãn sightseeing /
+   culture / nature / relaxation, nhãn khác bị bỏ qua; list rỗng được chấp nhận).
+   Địa điểm đạt thêm `sightseeing`
    và các tag của nó; địa điểm không đạt bị **bỏ qua**, không bịa tag.
 3. Chuyến có ít nhất một tag thành record
    `{"planId": <trip id>, "interestTags": [...], "source": "saved_trip"}`.
@@ -157,6 +158,8 @@ Các nhãn khác đọc từ metadata `interestTags` của địa điểm, ví d
 bắt buộc của dataset hiện tại. Danh sách rỗng thể hiện đã xác nhận không có
 nhãn phù hợp; thiếu field, sai định dạng, id lặp hoặc nguồn `UNVERIFIED` không
 đủ để chấm. Không suy nhãn từ tên, mô tả hoặc `reason` do AI viết.
+Nhãn ngoài bốn loại sở thích (ví dụ `food`, `history`) bị bỏ qua, các nhãn hợp lệ còn lại
+vẫn được dùng. Nếu địa điểm chỉ có nhãn ngoài bốn loại này thì coi là thiếu nhãn.
 Chỉ xét các hoạt động sightseeing. Nhãn món ăn/nhà hàng không tự trở thành nhãn tham quan.
 
 Dataset hiện tại chưa có đầy đủ metadata này, nên kế hoạch có thể khả thi nhưng

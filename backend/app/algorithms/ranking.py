@@ -305,11 +305,17 @@ def verified_attraction(place_id, places, duplicate_ids):
 
 
 def attraction_interest_tags(place):
-    """culture/nature/relaxation tags from metadata; None when missing or invalid."""
+    """Scorable tags (INTEREST_TYPES) from metadata, or None when they are missing.
+
+    Other tags, such as "food" or "history", are ignored so they do not discard
+    the valid ones next to them. A place with only unsupported tags gives None:
+    that says nothing about how well it matches the traveller's interests.
+    """
     raw_tags = place.get("interestTags")
-    if not isinstance(raw_tags, list) or any(tag not in INTEREST_TYPES for tag in raw_tags):
+    if not isinstance(raw_tags, list):
         return None
-    return raw_tags
+    tags = [tag for tag in raw_tags if tag in INTEREST_TYPES]
+    return None if raw_tags and not tags else tags
 
 
 def _candidate_tags(plan, dataset, interests):
