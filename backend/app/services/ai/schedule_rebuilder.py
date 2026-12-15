@@ -125,7 +125,13 @@ def _build_day(day, context, dataset, used_other_days, previous_ids, variant):
     for anchor in anchors[:5]:
         nearby_attractions = sorted(
             attractions,
-            key=lambda p: (proximity(anchor, p), base_score(p)),
+            key=lambda p: (
+                0 if proximity(anchor, p) <= 10 else 1,
+                (_opening(p) or (0, 0, 3))[2],
+                0 if p.get("source") != "OpenTripMap" else 1,
+                proximity(anchor, p),
+                base_score(p),
+            ),
         )[:MAX_CANDIDATES_PER_SLOT]
         nearby_restaurants = sorted(
             restaurants,
