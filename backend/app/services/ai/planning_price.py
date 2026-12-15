@@ -46,4 +46,7 @@ def planning_cost_status(place: dict, *, dining: bool = False) -> str:
     """Preserve evidence status until M4 adopts the shared representative-price policy."""
     if planning_price(place, dining=dining) is None:
         return "NO_DATA"
-    return price_evidence_status(place, dining=dining)
+    status = price_evidence_status(place, dining=dining)
+    # An explicit price range can provide a provisional planning number
+    # even when legacy priceVnd / avgPricePerPersonVnd is absent.
+    return "UNVERIFIED" if status == "NO_DATA" else status
