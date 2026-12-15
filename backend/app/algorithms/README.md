@@ -1,83 +1,68 @@
-# Python Cost & Budget Validator
+# M4: kiểm chứng và xếp hạng lịch trình
 
-This module checks **only the budget constraint**. Whole-plan feasibility also requires schedule and travel validation.
+Thư mục này quyết định một lịch trình do AI sinh ra có khả thi không và lịch nào phù
+hợp hơn. Code ở đây tất định: không gọi AI, không gọi mạng, không sửa dữ liệu đầu vào.
 
-## Quick start
+Quy tắc chi tiết: [feasibility_rules.md](../../../docs/feasibility_rules.md),
+[ranking_rules.md](../../../docs/ranking_rules.md),
+[algorithm_design.md](../../../docs/algorithm_design.md).
+
+## Các file
+
+| File | Việc | Hàm chính |
+|---|---|---|
+| `feasibility.py` | Điểm vào: ghép ba bộ kiểm tra thành một kết luận | `evaluate_feasibility` |
+| `cost_validator.py` | Tổng chi phí so với ngân sách | `evaluate_candidate_costs` |
+| `cost_estimates.py` | Tiền khách sạn và vé liên tỉnh từ dataset | `estimated_accommodation`, `estimated_transport` |
+| `cost_range.py` | Khoảng chi phí thấp nhất đến cao nhất | `item_range`, `trip_range` |
+| `schedule_validator.py` | Ngày, giờ, giờ mở cửa, khoảng trống giữa hai điểm | `validate_schedule` |
+| `travel_validator.py` | Chặng di chuyển và giới hạn của người dùng | `validate_travel` |
+| `validation_common.py` | Phần dùng chung: gộp check, tra chặng, ước lượng chặng | `result_from_checks`, `route_estimate` |
+| `user_messages.py` | Câu giải thích và gợi ý sửa cho người dùng | `fill_user_text`, `budget_text` |
+| `ranking.py` | Chấm điểm và xếp hạng lịch khả thi | `rank_candidates` |
+| `diversity.py` | Đo độ giống nhau giữa các lịch | `compare_plans`, `too_similar_to_any` |
+| `quality.py` | Cảnh báo mềm, không đổi trạng thái | `evaluate_quality` |
+| `presentation.py` | Hiện hay ẩn một lịch | `presentation`, `primary_candidate` |
+| `constraint_conflict.py` | Giải thích khi mọi lịch đều không khả thi | `attach_constraint_conflict` |
+| `retime.py` | Dời giờ cho đủ thời gian di chuyển | `retime_for_travel` |
+| `stop_change.py` | Đổi một điểm rồi kiểm tra lại | `revalidate_stop_change` |
+
+## Dùng từ module khác
+
+```python
+from app.algorithms.feasibility import evaluate_feasibility
+from app.algorithms.ranking import rank_candidates
+
+evaluation = evaluate_feasibility(request, plan, dataset)
+# evaluation["status"]: FEASIBLE | INFEASIBLE | UNVERIFIED
+# evaluation["reasons"]: các check chưa đạt, có userMessage và có thể có fixSuggestion
+
+ranking = rank_candidates(request, plans, dataset)
+# ranking["ranked"], ranking["unscored"], ranking["excluded"]
+```
+
+Thứ tự kết luận: `INFEASIBLE` > `UNVERIFIED` > `FEASIBLE`. Dữ liệu thiếu không bao giờ
+được tính là 0.
+
+## Quy tắc giá
+
+- Giá có số trong dataset là giá dùng được, kể cả khi nhãn cũ ghi `ESTIMATED`. Không có
+  số thì khoản đó thiếu và kết quả là `UNVERIFIED`.
+- Mọi nơi lấy giá qua `planning_price()` (`app/services/ai/planning_price.py`), để AI và M4
+  dùng cùng một số: `FREE` là 0, `RANGE` là điểm giữa `(min + max) / 2`, `FROM` là `min`.
+- Nếu AI ghi một giá khác giá dataset, khoản đó không được chấp nhận.
+- Giá theo người được nhân số người. Ngân sách `perPerson` cũng được nhân số người trước
+  khi so sánh. Thiếu phạm vi giá (theo người hay theo nhóm) thì chưa xác minh.
+- Giá cao nhất chỉ dùng cho `budgetWarning`; nó không đổi trạng thái.
+
+`validate_cost_budget({"budget": ...}, {"costs": {...}})` là phần lõi, nhận tổng tiền VND của
+cả nhóm cho cả chuyến ở bốn nhóm `transport`, `accommodation`, `dining`, `activities`.
+`None` là chưa biết, `0` là miễn phí.
+
+## Chạy test
+
+Từ thư mục `backend`:
 
 ```powershell
-# Chạy từ thư mục gốc repo, dùng môi trường .venv.
-.\.venv\Scripts\python.exe -m pip install "pytest>=8,<9" "pydantic>=2,<3"
-cd backend
-..\.venv\Scripts\python.exe -m pytest -q tests/test_cost_validator.py
+..\.venv\Scripts\python.exe -m pytest -q
 ```
-
-## Integration
-
-```python
-from app.algorithms.cost_validator import validate_cost_budget
-
-result = validate_cost_budget(
-    {"budget": 3_000_000},
-    {"costs": {
-        "transport": 500_000,
-        "accommodation": 1_200_000,
-        "dining": [{"name": "day 1", "amount": 200_000},
-                   {"name": "day 2", "amount": 250_000}],
-        "activities": 300_000,
-    }},
-)
-print(result)
-```
-
-**Contract:** `budget` and all cost entries are **total trip VND**, not per-person. Required keys are `transport`, `accommodation`, `dining`, `activities`. Each cost accepts a nonnegative number, numeric string, or an array of items `{name, amount}`. `None` or an omitted category indicates unknown cost, **never zero**. To represent a confirmed free category use explicit `0`. For itemized categories, use an empty list only when confirmed to have no charges.
-
-**Result:** `status` (`FEASIBLE`, `INFEASIBLE`, `UNVERIFIED`), `budget`, `known_total`, `total_cost` (null if missing), `remaining_budget` (null if missing), `breakdown`, `missing_costs`, `reasons`.
-
-**Priority:** known subtotal > valid budget = `INFEASIBLE`; otherwise missing essential data = `UNVERIFIED`; otherwise all categories known and total <= budget = `FEASIBLE`.
-
-Note: if group size is involved, callers must compute whole-group trip costs *before* calling the validator; this module does not silently multiply per-person costs. Invalid negative/nonfinite values are not accepted as known costs. `FEASIBLE` here means budget-only feasible, not an approved itinerary.
-
-## Sử dụng schema chung của dự án
-
-Gọi từ backend (để Python tìm được package `app`):
-
-```python
-from app.algorithms.cost_validator import evaluate_candidate_costs
-
-result = evaluate_candidate_costs(
-    request,  # Dictionary TravelRequest: budget.amount/currency/scope, travelers.count.
-    candidate_plan,  # Dictionary theo schema CandidatePlan.
-    dataset,  # Dataset có attractions và dining, lấy từ load_dataset().
-    supplemental_costs={
-        "transport": 500_000,
-        "accommodation": 1_200_000,
-    },  # Tổng tiền VND cho cả nhóm, cả chuyến; chỉ dùng dữ liệu đã xác nhận.
-)
-```
-
-- Hàm kiểm tra TravelRequest/CandidatePlan bằng Pydantic; sai cấu trúc sẽ phát sinh
-  `pydantic.ValidationError`. Bên gọi phải xử lý lỗi này.
-- Ngân sách `perPerson` được nhân với `travelers.count`; `group` giữ nguyên.
-- Hoạt động phải có `costStatus="KNOWN"`, địa điểm và loại hoạt động phải khớp
-  dataset, giá AI phải bằng giá dataset, nguồn không được ghi `UNVERIFIED`.
-- `avgPricePerPersonVnd` nhân theo số người. Với `priceVnd`, dataset phải có thêm
-  `priceScope="perPerson"` hoặc `priceScope="group"`; thiếu phạm vi thì chưa xác minh.
-  Đây là metadata giá được adapter hỗ trợ, không phải trường bắt buộc của dataset hiện tại.
-- Không tự phân tích các giá văn bản như `30k - 70k` hoặc suy đoán giá vé trẻ em.
-  Dataset hiện tại có nhiều giá dạng này nên có thể trả `UNVERIFIED`.
-- Thiếu transport/accommodation, hoạt động chưa xác minh, hoặc không có hoạt động
-  của một nhóm chi phí đều không được tự coi là miễn phí. Các nhóm supplemental
-  `dining`/`activities` bị bỏ qua để không ghi đè giá từ dataset.
-- Kết quả `FEASIBLE` của hàm này chỉ nói về ngân sách; đánh giá toàn lịch trình
-  cần kết hợp kiểm tra lịch và di chuyển.
-
-## Các hàm và cú pháp Python
-
-- `_amount(value)`: đổi dữ liệu tiền thành số hợp lệ; `None` thể hiện chưa biết.
-- `validate_cost_budget(request, plan)`: cộng các khoản chi và quyết định trạng thái ngân sách.
-- `_verified_activity_cost(activity, place, travelers)`: kiểm chứng giá hoạt động và quy đổi theo nhóm.
-- `evaluate_candidate_costs(request, plan, dataset, supplemental_costs=None)`: nối schema chung với validator.
-
-Các hàm đều có docstring/chú thích tiếng Việt trong file. `dict` là bảng key/value,
-`list` là danh sách; `.get()` đọc key an toàn; `for` duyệt phần tử; `return` trả kết quả;
-`is None` kiểm tra dữ liệu chưa có; `_` đầu tên hàm thể hiện hàm hỗ trợ nội bộ.

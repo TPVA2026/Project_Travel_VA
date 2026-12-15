@@ -1,9 +1,9 @@
-"""Hotel, transport and estimated place costs read from the dataset.
+"""Hotel and intercity transport costs read from the dataset.
 
 Every amount comes from a price written in the dataset; nothing is guessed
-here. Hotel and transport prices count when the record is a normal (KNOWN)
-price, or an ESTIMATED price that names a source; ESTIMATED amounts are
-flagged so the UI can say so. A missing price is never treated as zero.
+here. Any numeric VND price counts through planning_price (RANGE -> midpoint,
+FROM -> minimum), whatever its old priceStatus label says. A missing price is
+None, never zero.
 """
 
 from math import ceil, isfinite
@@ -55,16 +55,6 @@ def _amount(value):
     if isinstance(value, float) and not isfinite(value):
         return None
     return value if value >= 0 else None
-
-
-def has_source(record):
-    """True when an estimated price says where it came from."""
-    if not isinstance(record, dict):
-        return False
-    evidence = record.get("diningEstimateEvidence") or {}
-    keys = ("sourceUrl", "priceSourceUrl", "source", "priceSourceType", "priceBasis")
-    return any(isinstance(record.get(k), str) and record[k].strip() for k in keys) or bool(
-        isinstance(evidence, dict) and (evidence.get("sourceUrl") or evidence.get("basis")))
 
 
 def _known(record):

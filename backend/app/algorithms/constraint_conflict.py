@@ -35,7 +35,24 @@ def _budget_need(evaluation):
     budget, known = cost.get("budget"), cost.get("known_total")
     if not isinstance(budget, (int, float)) or not isinstance(known, (int, float)) or known <= budget:
         return None
-    return {"requested": budget, "needed": known, "atLeast": bool(cost.get("missing_costs"))}
+    need = {"requested": budget, "needed": known, "atLeast": bool(cost.get("missing_costs"))}
+    travelers = cost.get("travelers")
+    if cost.get("budgetScope") == "perPerson" and travelers:
+        need["travelers"] = travelers
+    return need
+
+
+def _budget_change(need):
+    """The new value for budget.amount, in the unit the user entered it.
+
+    M4 compares whole-group totals, but a perPerson request stores the amount for
+    one traveller. Suggesting the group total there would multiply it twice.
+    """
+    travelers = need.get("travelers", 1)
+    return {"constraint": "BUDGET", "field": "budget.amount",
+            "from": need["requested"] / travelers if travelers > 1 else need["requested"],
+            "to": _round_up(need["needed"] / travelers), "atLeast": need["atLeast"],
+            **({"scope": "perPerson"} if "travelers" in need else {})}
 
 
 def _travel_needs(evaluation):
@@ -79,9 +96,7 @@ def summarize_conflicts(evaluations):
         budget = _budget_need(evaluation)
         if budget:
             budget_rows.append({"planId": plan_id, **budget})
-            changes.append({"constraint": "BUDGET", "field": "budget.amount",
-                            "from": budget["requested"], "to": _round_up(budget["needed"]),
-                            "atLeast": budget["atLeast"]})
+            changes.append(_budget_change(budget))
         for field, (limit, measured, estimated) in _travel_needs(evaluation).items():
             travel_rows.setdefault(field, []).append(
                 {"planId": plan_id, "requested": limit, "needed": measured, "estimated": estimated})
@@ -105,6 +120,8 @@ def summarize_conflicts(evaluations):
             "closestPlanValue": closest["needed"], "closestPlanId": closest["planId"],
             "gap": closest["needed"] - closest["requested"], "atLeast": closest["atLeast"],
             "plansAffected": len(budget_rows),
+            **({"requestedPerPerson": closest["requested"] / closest["travelers"]}
+               if "travelers" in closest else {}),
         })
     for field, rows in travel_rows.items():
         closest = min(rows, key=lambda row: row["needed"])
@@ -134,8 +151,10 @@ def _summary_text(conflicts, issues):
     for conflict in conflicts:
         if conflict["constraint"] == "BUDGET":
             more = "at least " if conflict["atLeast"] else ""
+            each = (f" ({format_vnd(conflict['requestedPerPerson'])} per person)"
+                    if "requestedPerPerson" in conflict else "")
             parts.append(f"the cheapest plan costs {more}{format_vnd(conflict['closestPlanValue'])}, "
-                         f"above your budget of {format_vnd(conflict['requested'])}")
+                         f"above your budget of {format_vnd(conflict['requested'])}{each}")
         else:
             about = "about " if conflict["estimated"] else ""
             needed, limit = conflict["closestPlanValue"], conflict["requested"]

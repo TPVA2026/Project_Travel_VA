@@ -50,8 +50,9 @@ kèm số cụ thể khi có, và `fixSuggestion` khi có cách sửa cụ thể
   (làm tròn lên 5 phút, giữ thời lượng), các hoạt động sau chỉ lùi khi cần. Một
   ngày chỉ nhận giờ mới khi số check INFEASIBLE giảm, nên dời giờ không bao giờ làm
   lịch tệ hơn (ví dụ trễ giờ đóng cửa hay qua nửa đêm thì giữ giờ AI). Ngày được
-  dời có thêm một dòng trong `assumptions`. Hàm không sửa plan đầu vào; M3 gọi nó
-  ngay sau khi AI sinh plan. `/evaluate` không dời giờ plan người dùng gửi.
+  dời có thêm một dòng trong `assumptions`. Hàm không sửa plan đầu vào. Nó chạy khi
+  đổi một điểm (`place_replacement.py`, `stop_change.py`); lịch AI vừa sinh thì M3 sửa giờ
+  bằng `repair_schedule` riêng. `/evaluate` không dời giờ plan người dùng gửi.
 - `VISIT_DURATION`, `TRAVEL_LIMIT`, `OPENING_HOURS`, `UNSUPPORTED_LEG`: nêu số đo
   hoặc dữ liệu đang thiếu.
 
@@ -77,7 +78,8 @@ Khi **mọi** candidate đều `INFEASIBLE`, `constraint_conflict.py` trả kh�
 `constraintConflict` (`status: NO_FEASIBLE_PLAN`) thay vì chọn plan bị ẩn làm
 plan chính. Chỉ có hai ràng buộc người dùng được hỏi để nới: `BUDGET` và
 `TRAVEL_LIMIT`. Mức đề xuất lấy từ chính kết quả đánh giá: ngân sách đề xuất là
-chi phí đã biết của plan, làm tròn lên 10.000 VND; giới hạn di chuyển đề xuất là
+chi phí đã biết của plan, làm tròn lên 10.000 VND (ngân sách `perPerson` thì đề xuất theo
+một người và có `scope: "perPerson"`); giới hạn di chuyển đề xuất là
 số đo lớn nhất vượt giới hạn. Không bịa giá trị. Plan còn thiếu chi phí thì mức
 ngân sách chỉ là cận dưới (`atLeast: true`). Vi phạm khác (giờ mở cửa, lịch,
 điểm dừng lặp lại...) nằm trong `planIssues` và do M3 sửa plan, không hỏi
@@ -105,10 +107,12 @@ Mọi khoản tiền đều lấy từ giá ghi trong dataset; code không tự 
   Xuất phát ngay tại điểm đến -> 0.
 - Plan không có bữa ăn nào thì chi phí ăn uống vẫn thiếu (`UNVERIFIED`). Prompt
   yêu cầu AI xếp một bữa trưa mỗi ngày khi dataset có nhà hàng.
-- Giá không có nguồn và không phải giá thường thì không được dùng; khoản thiếu
-  không bao giờ tính là 0.
+- Giá có số là giá dùng được, không xét nhãn `ESTIMATED` hay nguồn. Khoản không có
+  số là khoản thiếu và không bao giờ tính là 0.
 
-Kết quả chi phí sử dụng giá đại diện có số. Khi tổng tại đầu trên của `costRange` vượt ngân sách nhưng tổng đại diện vẫn hợp lệ, M4 đưa `budgetWarning` mà không đổi kết luận FEASIBLE.
+Kết quả chi phí sử dụng giá đại diện có số. Khi tổng tại đầu trên của `costRange` vượt ngân sách nhưng tổng đại diện vẫn hợp lệ, M4 đưa `budgetWarning` mà không đổi kết luận FEASIBLE. Câu cảnh báo bằng tiếng Anh và nêu số tiền có thể vượt, ví dụ "At the highest listed prices, this trip could go over your budget by about 576,824 VND." Không có cận trên (`max` là `null`) thì không có cảnh báo, vì không tính được mức vượt.
+
+Số tiền trong gợi ý được làm tròn theo hướng an toàn: "tăng ít nhất" làm tròn lên, "tối đa" làm tròn xuống, để làm theo đúng gợi ý là đủ.
 
 **Ước tính tối thiểu (TPVA-95).** Tổng chi phí là cận dưới, vì ba lý do:
 
@@ -146,10 +150,10 @@ tách hai trường hợp này:
  "items": [{"name": "d1b", "category": "activities", "min": 0, "max": 0, "priceStatus": "FREE"}]}
 ```
 
-- Mỗi khoản lấy bằng chứng mạnh nhất: `KNOWN` (giá đã xác minh), `FREE` (giá
-  dataset là 0, kể cả khi số 0 chưa xác minh, ví dụ Chợ Đông Ba `priceVnd: 0`),
-  `RANGE` (`priceRangeVnd`, đã nhân số người nếu theo người), `ESTIMATED` (số từ
-  `projection` hoặc giá chưa xác minh), `UNKNOWN` (`min`/`max` là `null`).
+- Mỗi khoản có một nhãn: `RANGE` (`priceRangeVnd`, đã nhân số người nếu theo người;
+  xét trước để không mất giá cao nhất), `KNOWN` (một giá có số), `FREE` (giá dataset là
+  0, ví dụ Chợ Đông Ba `priceVnd: 0`), `ESTIMATED` (số từ `projection` hoặc số mà bước
+  kiểm tra chi phí không nhận), `UNKNOWN` (`min`/`max` là `null`).
 - `min` cộng mọi cận dưới đã biết (khoản chưa biết tính tối thiểu 0). `max` là
   `null` ngay khi có một khoản không có cận trên: UI ghi "From X VND", không tự
   đặt trần.
