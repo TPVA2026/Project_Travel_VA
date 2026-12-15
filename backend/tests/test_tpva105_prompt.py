@@ -140,3 +140,15 @@ def test_unsupported_route_format_is_preserved():
     }
 
     assert _encode_route_place_ids(dataset) == dataset
+
+
+def test_initial_generation_prompt_requires_distinct_places_each_day():
+    prompt = build_prompt(
+        {"durationDays": 3}, sample_dataset(), compact_dataset=True
+    )
+    assert "DAILY_SCHEDULE_VALIDATION_CHECKLIST" in prompt
+    assert "at least 4 DISTINCT sightseeing placeIds" in prompt
+    assert "2 DISTINCT dining placeIds per day" in prompt
+    assert "including the last day" in prompt
+    assert "Repeated visits do not increase these counts" in prompt
+    assert "Never fabricate placeIds" in prompt
