@@ -19,6 +19,9 @@ def planning_price(place: dict, *, dining: bool = False, hotel: bool = False):
         return explicit
 
     price_type = str(place.get("priceType") or "").upper()
+    # Explicitly free is numeric zero; missing price is not free.
+    if price_type in ("FREE", "MIEN_PHI"):
+        return 0
     raw_range = place.get("priceRangeVnd")
     bounds = raw_range if isinstance(raw_range, dict) else {}
     low = _number(bounds.get("min"))
