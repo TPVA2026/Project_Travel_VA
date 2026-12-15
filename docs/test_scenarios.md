@@ -18,6 +18,10 @@ Checklist end-to-end có giao diện nằm ở [e2e_checklist.md](e2e_checklist.
 - `cd backend && python -m pytest -q` → **1143 passed, 7 skipped, 1 xfailed**
   (trước TPVA-100: 1100 passed; +43 test của `tests/test_cost_validator.py`).
 - Không có `FREEMODEL_API_KEY`: các kịch bản cần gọi LLM thật ghi **CHƯA CHẠY**.
+- Ngày 2026-12-15, nhánh `tpva-141-pipeline-repair` (tách từ `main` @ `85b7d76`), WSL2 Linux,
+  Python 3.14: `python -m pytest -q` → **11 failed, 1191 passed, 7 skipped, 1 xfailed**.
+  Trên `main` chưa sửa: 11 failed, 1172 passed; 11 test fail giống hệt nhau (do commit dữ liệu
+  ngày 15/12, xem mục 14), +19 test mới của TPVA-141 đều PASS.
 
 Kết quả: **PASS** = khớp mong đợi; **FAIL** = lệch (có ghi lỗi đã biết, chạy dưới dạng
 `xfail`); **CHƯA CHẠY** = cần môi trường thật, ghi lý do.
@@ -46,6 +50,7 @@ Các tham chiếu test bên dưới tính từ thư mục `backend/`. `A[...]` l
 | 11 | Sửa input rồi đánh giá lại | T07 | PASS |
 | 12 | Lỗi dịch vụ không biến thành FEASIBLE | T08 (thay S18) | PASS |
 | 13 | Sinh lịch trình bằng LLM thật | S02 | CHƯA CHẠY |
+| 14 | Tự sửa phương án INFEASIBLE sau M4 (TPVA-141) | R01–R09 | PASS (LLM giả lập) |
 
 13 kịch bản: 11 PASS, 1 FAIL (lỗi đã biết), 1 CHƯA CHẠY.
 
@@ -213,10 +218,40 @@ Các tham chiếu test bên dưới tính từ thư mục `backend/`. `A[...]` l
   `backend/.env` rồi chạy `python scripts/run_acceptance_scenarios.py`. Các bước parse, schema,
   grounding và stream đã được kiểm thử với LLM giả lập (xem [e2e_checklist.md](e2e_checklist.md)).
 
+### 14. Tự sửa phương án INFEASIBLE sau M4 — R01–R09 (TPVA-141)
+
+LLM được giả lập ở `itinerary_generator.request_text` như `tests/test_e2e_flow.py`; parse,
+grounding, M4, phản hồi sửa và xếp hạng là code thật. Phương án vi phạm có hoạt động đầu tiên
+lúc 06:00 trong khi điểm mở cửa 07:00 (`OUTSIDE_OPENING_HOURS`). Test nằm ở
+`tests/test_tpva141_pipeline_repair.py` (viết tắt `R[...]`).
+
+| # | Đầu vào | Mong đợi | Test |
+| --- | --- | --- | --- |
+| R01 | Phương án INFEASIBLE, lần sửa 1 trả bản hợp lệ | stream chỉ emit bản đã sửa, status khác INFEASIBLE, `repair.repairsUsed = 1`, `fixedCodes` chứa `OUTSIDE_OPENING_HOURS`, có `progress.phase = "repairing"` trước candidate | `R[test_stream_emits_only_the_repaired_plan]` |
+| R02 | Sửa 2 lần vẫn INFEASIBLE | phương án bị ẩn (`display: HIDDEN`), `repairExhausted = true`, đúng `MAX_REPAIRS` lần gọi sửa | `R[test_repair_stops_after_max_repairs_and_hides_the_plan]` |
+| R03 | `TIMEOUT`/`NETWORK`/`API_ERROR`/`MALFORMED`/`INVALID_PLAN` lúc sửa; lỗi lần sửa 2; lỗi bất ngờ | giữ bản đã đánh giá cuối cùng, warning `REPAIR_FAILED` kèm `errorCode`, stream kết thúc bằng `complete`, `/pipeline` trả 200 | `R[test_ai_error_during_repair_keeps_the_original]`, `R[test_timeout_on_second_repair_keeps_the_last_evaluated_plan]`, `R[test_unexpected_repair_error_does_not_break_either_pipeline]` |
+| R04 | Bản sửa trùng phương án khác | không nhân đôi; `/pipeline` giữ bản gốc INFEASIBLE và warning `REPAIR_DUPLICATE` | `R[test_repaired_duplicate_is_not_delivered_twice_in_the_pipeline]`, `R[..._in_the_stream]`, `R[test_settle_repair_keeps_the_original_when_the_repair_duplicates]` |
+| R05 | Ngân sách 100 VND (mọi phương án vượt) | request sau pipeline giống hệt request gửi lên (so sánh sâu); mọi lần sửa nhận đúng budget, số ngày, điểm đến; `NO_FEASIBLE_PLAN` + `askUser: true` | `R[test_over_budget_never_changes_the_request]` |
+| R06 | Phương án FEASIBLE/UNVERIFIED ngay từ đầu | không gọi sửa (0 lần), không có `repair`, không có `phase: "repairing"` | `R[test_feasible_or_unverified_plans_are_never_repaired]` |
+| R07 | Cùng dữ liệu giả lập cho `/pipeline` và `/pipeline-stream` | cùng status, `repair`, plan; `/rank` và `/evaluate` trên các phương án cuối cho cùng thứ tự và trạng thái | `R[test_pipeline_stream_and_rank_agree_after_repair]` |
+| R08 | Đăng nhập + `tripId` | trip lưu bản cuối cùng (đã sửa) ở cả stream và `/pipeline` | `R[test_signed_in_trip_stores_the_final_plan]`, `R[test_signed_in_non_stream_pipeline_stores_the_final_plan]` |
+| R09 | `count = 3`, mọi lần sinh và sửa đều INFEASIBLE | gọi sinh ≤ `count·3`, gọi sửa ≤ `count·MAX_REPAIRS` | `R[test_llm_calls_are_bounded]` |
+
+- **Kết quả:** PASS (19/19), chạy lặp 8 lần các test stream không thấy dao động.
+- **Test cũ của vòng sửa:** `tests/test_fix05_multiple_repair.py` PASS (3/3) sau khi
+  `generate_candidates_with_repair` dùng `repair_until_feasible`.
+- **Lỗi có sẵn, không thuộc TPVA-141** (fail cả trên `main` @ `85b7d76`):
+  `A[S05_attr_h_08_before_opening]`, `test_canonical_collections.py` (2),
+  `test_fix05_hue_acceptance.py::test_hue_day2_repair_and_reevaluate`,
+  `test_hue_cost_projection.py::test_demo_estimates_cannot_become_known_costs`,
+  `test_m4_11_feasible_ranking.py` (4), `test_tpva_75_danang_feasibility.py` (2).
+- **Chưa chạy với LLM thật:** chưa đo tỉ lệ sửa thành công và thời gian chờ thực tế.
+
 ## Chạy lại
 
 ```bash
 cd backend
 python -m pytest -q                               # toàn bộ, giống CI
 python -m pytest -q tests/test_acceptance_scenarios.py tests/test_cost_validator.py
+python -m pytest -q tests/test_tpva141_pipeline_repair.py tests/test_fix05_multiple_repair.py
 ```

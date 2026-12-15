@@ -149,3 +149,29 @@ test('user feasibility override keeps session status FEASIBLE and evaluator resu
   assert.equal(updated.candidates[0].plan.feasibilityOverride.source, 'user_confirmation')
   resetCurrentTrip()
 })
+
+test('TPVA-141: a repairing progress event and candidate.repair do not break the session', async () => {
+  sessionStore.clear()
+  sessionStore.set('tpva-travel-request', JSON.stringify(requestA))
+  const stream = openStream()
+
+  const session = startPipelineSession(requestA)
+  await tick()
+  stream.push({ type: 'progress', phase: 'repairing', candidateIndex: 1, requestedCount: 3, planId: 'plan-1' })
+  await tick()
+  assert.deepEqual(session.progress, { candidateIndex: 1, requestedCount: 3 })
+
+  const repaired = {
+    ...candidate('plan-1'),
+    repair: { initialStatus: 'INFEASIBLE', repairsUsed: 1, repairExhausted: false,
+              fixedCodes: ['OUTSIDE_OPENING_HOURS'], remainingCodes: [] },
+  }
+  stream.push({ type: 'candidate', candidateIndex: 1, requestedCount: 3, candidate: repaired })
+  await tick()
+  assert.equal(session.pipeline.candidates.length, 1)
+  assert.equal(session.pipeline.candidates[0].planId, 'plan-1')
+  assert.equal(session.error ?? null, null)
+
+  resetCurrentTrip()
+  await tick()
+})
