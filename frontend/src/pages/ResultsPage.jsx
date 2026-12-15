@@ -10,6 +10,7 @@ import {
   persistEditedCandidateInSession,
   updateSavedTrip,
   groupEvaluationReasons,
+  displayConflictReasons,
   normalizeCandidateStatus,
   getSelectedPlan,
   getSelectedPlanId,
@@ -353,6 +354,12 @@ function PartialResultsBanner({ pipeline }) {
           {warnings.map((warning, index) => (
             <li key={`${warning.code || 'warning'}-${index}`}>
               <span>{warning.message}</span>
+              {Array.isArray(warning.details) && warning.details.length > 0 && (
+                <div className="muted small">
+                  Validation details: {warning.details.slice(0, 3).map(String).join('; ')}
+                  {warning.details.length > 3 ? ` (+${warning.details.length - 3} more)` : ''}
+                </div>
+              )}
             </li>
           ))}
         </ul>
@@ -1061,15 +1068,13 @@ export default function ResultsPage() {
                   <p className="revalidation-alert-msg">{compareConflictNotice.error}</p>
                 ) : (
                   <ul className="revalidation-alert-list">
-                    {compareConflictNotice.groups.flatMap((group) =>
-                      group.reasons.slice(0, 2).map((reason, idx) => (
-                        <li key={`${group.key}-${idx}`}>
-                          <strong>{group.label}:</strong>{' '}
-                          {reason.userMessage || reason.message || reason.code}
-                          {reason.fixSuggestion ? ` (${reason.fixSuggestion})` : ''}
-                        </li>
-                      ))
-                    )}
+                    {displayConflictReasons(compareConflictNotice.groups).map(({ group, reason }, idx) => (
+                      <li key={`${group.key}-${reason.code}-${idx}`}>
+                        <strong>{group.label}:</strong>{' '}
+                        {reason.userMessage || reason.message || reason.code}
+                        {reason.fixSuggestion ? ` (${reason.fixSuggestion})` : ''}
+                      </li>
+                    ))}
                   </ul>
                 )}
               </div>

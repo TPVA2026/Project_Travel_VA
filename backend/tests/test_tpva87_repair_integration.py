@@ -174,3 +174,62 @@ def test_locally_reschedule_after_llm_repair_still_has_transfer_issue(
     assert result["days"][0]["activities"][0]["placeId"] != "UNKNOWN"
     assert local.call_count == 2
     assert ai.call_count == 2
+
+
+def test_targeted_second_repair_fixes_missing_daily_sightseeing(
+    setup_generation, monkeypatch
+):
+    """One extra model repair may fix an underfilled day; checks still run."""
+    req, data, valid_plan, ai = setup_generation
+    initial = copy.deepcopy(valid_plan)
+    initial["title"] = "underfilled"
+    first_repair = copy.deepcopy(valid_plan)
+    first_repair["title"] = "still underfilled"
+    final_repair = copy.deepcopy(valid_plan)
+
+    ai.return_value = json.dumps(initial)
+    monkeypatch.setattr(generator, "repair_schedule", Mock(return_value=None))
+    actual_check = generator.check_daily_places
+
+    def missing_places(candidate):
+        if "underfilled" in candidate.get("title", ""):
+            return [
+                "Day 3 requires at least 4 distinct sightseeing places, "
+                "but received 3."
+            ]
+        return actual_check(candidate)
+
+    monkeypatch.setattr(generator, "check_daily_places", missing_places)
+    repair = Mock(side_effect=[first_repair, final_repair])
+    monkeypatch.setattr(generator, "generate_repaired_candidate", repair)
+
+    result = generator.generate_candidate(req, data, repair_invalid=True)
+
+    assert result == final_repair
+    assert repair.call_count == 2
+    assert "Day 3 requires at least 4" in repair.call_args.kwargs["feedback"][0]["message"]
+
+
+def test_targeted_second_repair_still_rejects_unfixed_day(
+    setup_generation, monkeypatch
+):
+    req, data, valid_plan, ai = setup_generation
+    bad = copy.deepcopy(valid_plan)
+    bad["title"] = "underfilled"
+    ai.return_value = json.dumps(bad)
+    monkeypatch.setattr(generator, "repair_schedule", Mock(return_value=None))
+    monkeypatch.setattr(
+        generator, "check_daily_places",
+        lambda candidate: [
+            "Day 3 requires at least 4 distinct sightseeing places, but received 3."
+        ],
+    )
+    repair = Mock(return_value=bad)
+    monkeypatch.setattr(generator, "generate_repaired_candidate", repair)
+
+    with pytest.raises(AIError) as exc:
+        generator.generate_candidate(req, data, repair_invalid=True)
+
+    assert exc.value.code == "INVALID_PLAN"
+    assert repair.call_count == 2
+    assert any("distinct sightseeing places" in str(x) for x in exc.value.details)

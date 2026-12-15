@@ -423,7 +423,28 @@ def build_prompt(
             if request.get("durationDays") == 1:
                 prompt_dataset.pop("hotels", None)
 
+    # Keep TRAVEL_REQUEST and DATASET adjacent JSON sections for existing
+    # consumers, placing planning guidance before both sections.
+    from app.services.ai.context_builder import MIN_DAILY_PLACES
     prompt = (
+        "DAILY_SCHEDULE_VALIDATION_CHECKLIST:\n"
+        f"For EACH day choose at least {MIN_DAILY_PLACES} DISTINCT sightseeing placeIds "
+        "from DATASET (count unique sightseeing placeIds, not visits). "
+        "Also include at least 2 DISTINCT dining placeIds per day. "
+        "Before returning, independently count sightseeing and dining placeIds "
+        "on EVERY day, including the last day. "
+        "Repeated visits do not increase these counts. "
+        "Respect the requested destination, supported opening hours, and "
+        "travel times. Never fabricate placeIds, prices, routes, or hours. "
+        "For each day, choose a compact geographic cluster when supported; "
+        "do not mix far-apart regions just to reach the minimum stop count. "
+        "geographicGroups are hints, not evidence: check ACTUAL directed "
+        "travel time for EVERY consecutive pair, including transitions "
+        "between dining and sightseeing. A transfer requiring 168 minutes "
+        "cannot fit a 20-minute gap. If a long cross-region transfer is "
+        "unavoidable, explicitly reserve that full travel time or rebuild "
+        "the day with closer supported places. Never fill the day with "
+        "unreachable attractions.\n\n"
         f"TRAVEL_REQUEST:\n{json.dumps(request, ensure_ascii=False, separators=(",", ":"))}\n\n"
         f"DATASET:\n{json.dumps(prompt_dataset, ensure_ascii=False, separators=(",", ":"))}"
     )
@@ -546,6 +567,18 @@ def build_prompt(
             "If a place requires a long transfer or has incompatible hours, substitute a nearer supported attraction rather than squeezing the gap.\n"
             "Place all activities within their opening hours and leave enough time to travel between consecutive stops.\n"
             "Keep mandatory places and user constraints; do not invent routes, prices or opening hours.\n"
+            "Return EXACTLY the number of days in TRAVEL_REQUEST.durationDays; "
+            "preserve the requested start date and consecutive dates.\n"
+            "On EVERY day include at least four DISTINCT sightseeing placeIds "
+            "and two DISTINCT dining placeIds. Check the last day explicitly.\n"
+            "If a lunch restaurant opens only after 14:00, replace it with "
+            "a DATASET restaurant serving lunch; do not shift lunch to dinner.\n"
+            "Use openingHours and mealOptions, and respect activity durationMin "
+            "and transfer time for every consecutive pair. Never use a "
+            "zero-minute transfer when the duration is positive or missing.\n"
+            "For missing sightseeing stops, add supported attractions only when "
+            "they fit the real opening hours and transfers; reorganize affected "
+            "days rather than appending conflicting stops.\n"
             + ("Return the COMPLETE corrected CompactPlan JSON, not a patch.\n"
                if compact_repair else
                "Return the COMPLETE corrected CandidatePlan JSON, not a patch.\n")

@@ -133,3 +133,41 @@ def test_include_groups_in_prompt():
     assert '"geographicGroups"' in prompt
     assert '"anchorId"' in prompt
     assert '"maxAnchorTravelMin"' in prompt
+
+
+def test_geographic_groups_reject_far_apart_stops_under_same_anchor():
+    context = make_context()
+    # A0 appears 10 minutes from every stop, but A1 and A2 are
+    # three hours apart. An anchor-only group could wrongly include both.
+    for row in context["planningTravelTimes"]["rows"]:
+        if set(row[:2]) == {"A1", "A2"}:
+            row[2] = 180
+
+    groups = build_geographic_groups(context)
+    assert groups
+    for group in groups:
+        all_stops = group["attractionIds"] + group["diningIds"]
+        assert not ("A1" in all_stops and "A2" in all_stops)
+
+
+def test_geographic_groups_do_not_infer_missing_pairwise_route():
+    context = make_context()
+    context["planningTravelTimes"]["rows"] = [
+        row
+        for row in context["planningTravelTimes"]["rows"]
+        if not (row[0] == "A1" and row[1] == "A2")
+    ]
+    groups = build_geographic_groups(context)
+    for group in groups:
+        all_stops = group["attractionIds"] + group["diningIds"]
+        assert not ("A1" in all_stops and "A2" in all_stops)
+
+
+def test_prompt_warns_against_cross_region_transfers():
+    prompt = build_prompt(
+        {"durationDays": 3}, make_context(), compact_dataset=True
+    )
+    assert "do not mix far-apart regions" in prompt
+    assert "ACTUAL directed" in prompt
+    assert "168 minutes" in prompt
+    assert "rebuild the day" in prompt

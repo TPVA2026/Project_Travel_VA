@@ -34,6 +34,7 @@ import {
   getPlanServiceItems,
   getRoutingEvidence,
   groupEvaluationReasons,
+  displayConflictReasons,
   indexPlaces,
   normalizeCandidateStatus,
   planSignature,
@@ -1224,4 +1225,44 @@ test('NETWORK errors retain their backend error code', async () => {
   assert.equal(error.code, 'NETWORK')
   assert.equal(error.status, 502)
   assert.equal(error.message, 'Connection failed')
+})
+
+test('post-edit missing travel time is shown once per directed leg', () => {
+  const first = 'No travel time is available from Mỹ Khê Beach to Bep Cuon.'
+  const second = 'No travel time is available from Bep Cuon to Cau Thuan Phuoc Bridge.'
+  const groups = [
+    { key: 'travelTime', label: 'Travel time', reasons: [
+      { status: 'UNVERIFIED', code: 'TRANSFER_GAP', userMessage: first },
+      { status: 'UNVERIFIED', code: 'TRANSFER_GAP', userMessage: second },
+    ] },
+    { key: 'routing', label: 'Unverified route', reasons: [
+      { status: 'UNVERIFIED', code: 'UNSUPPORTED_LEG', userMessage: first },
+      { status: 'UNVERIFIED', code: 'UNSUPPORTED_LEG', userMessage: second },
+    ] },
+  ]
+  const displayed = displayConflictReasons(groups)
+  assert.equal(displayed.length, 2)
+  assert.deepEqual(displayed.map(({ reason }) => reason.userMessage), [first, second])
+  assert.equal(groups[1].reasons.length, 2) // Underlying checks remain unchanged.
+})
+
+test('post-edit warnings preserve other route failures and distinct legs', () => {
+  const groups = [
+    { key: 'travelTime', label: 'Travel time', reasons: [
+      { status: 'UNVERIFIED', code: 'TRANSFER_GAP',
+        userMessage: 'No travel time is available from A to B.' },
+      { status: 'INFEASIBLE', code: 'TRANSFER_GAP',
+        userMessage: 'Not enough travel time between B and C.' },
+    ] },
+    { key: 'routing', label: 'Unverified route', reasons: [
+      { status: 'UNVERIFIED', code: 'UNSUPPORTED_LEG',
+        userMessage: 'No travel time is available from A to B.' },
+      { status: 'UNVERIFIED', code: 'UNSUPPORTED_LEG',
+        userMessage: 'No travel time is available from B to A.' },
+    ] },
+  ]
+  const displayed = displayConflictReasons(groups)
+  assert.equal(displayed.length, 3)
+  assert.equal(displayed[1].reason.status, 'INFEASIBLE')
+  assert.match(displayed[2].reason.userMessage, /from B to A/)
 })

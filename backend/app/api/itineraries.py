@@ -389,6 +389,9 @@ def pipeline_stream(
         seen_ids = set()
         attempts = 0
         max_attempts = body.count * 3
+        # Reserve a small, bounded recovery budget for invalid model output.
+        # Duplicate-only requests keep the original attempt cap.
+        validation_retries_left = body.count
         concurrency = min(2, body.count)
         transient_failures = 0
         stop_generation = False
@@ -547,6 +550,15 @@ def pipeline_stream(
                         continue
                     yield from deliver(plan, evaluation)
                 except AIError as exc:
+                    if exc.code == 'INVALID_PLAN' and validation_retries_left > 0:
+                        # A failed schema/grounding repair should not consume a
+                        # candidate slot permanently. Retry with the next theme.
+                        validation_retries_left -= 1
+                        max_attempts += 1
+                        logger.warning(
+                            '[AI] VALIDATION_RECOVERY remaining=%s errors=%s',
+                            validation_retries_left, exc.details,
+                        )
                     error_code = (
                         'RATE_LIMIT' if exc.status == 429
                         else exc.code
@@ -610,10 +622,13 @@ def pipeline_stream(
                 w['code'] == last_generation_error['code']
                 for w in warnings
             ):
-                warnings.append({
+                warning = {
                     'code': last_generation_error['code'],
                     'message': last_generation_error['message'],
-                })
+                }
+                if last_generation_error['code'] == 'INVALID_PLAN' and last_generation_error.get('details'):
+                    warning['details'] = last_generation_error['details']
+                warnings.append(warning)
 
             warnings.append({'code': 'INSUFFICIENT_CANDIDATES',
                              'message': f'Only {len(candidates)} distinct candidate(s) generated; requested {body.count}.'})
