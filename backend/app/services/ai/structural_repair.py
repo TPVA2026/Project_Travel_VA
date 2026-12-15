@@ -68,12 +68,12 @@ def repair_structure(plan, context, dataset, start_date, *, previous_plans=None)
     }
     changed = False
 
-    for day in compact["days"]:
+    for day_index, day in enumerate(compact["days"]):
         activities = day.get("activities", [])
         if not activities:
             return None
 
-        original = plan["days"][compact["days"].index(day)]["activities"]
+        original = plan["days"][day_index]["activities"]
         kind = {
             item["placeId"]: item["type"]
             for item in original
