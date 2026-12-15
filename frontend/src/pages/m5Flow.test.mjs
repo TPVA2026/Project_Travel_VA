@@ -640,3 +640,115 @@ test('TPVA-130 & TPVA-139: saved ?trip= view hides Remove button and avoids dupl
     ])
   }
 })
+
+async function renderComponent(entryPath, props) {
+  const dom = setupDom('http://localhost/results')
+  const [{ createRoot }, { MemoryRouter }, loaded] = await Promise.all([
+    import('react-dom/client'),
+    import('react-router-dom'),
+    loadBundledModule(entryPath),
+  ])
+  const root = createRoot(dom.window.document.getElementById('root'))
+  const cleanup = async () => {
+    await act(async () => root.unmount())
+    await rm(loaded.outDir, { recursive: true, force: true })
+  }
+  try {
+    await act(async () => {
+      root.render(React.createElement(MemoryRouter, null, React.createElement(loaded.mod.default, props)))
+    })
+  } catch (err) {
+    await cleanup()
+    throw err
+  }
+  return { document: dom.window.document, cleanup }
+}
+
+const BUDGET_WARNING =
+  'At the highest listed prices, this trip could go over your budget by about 576,824 VND.'
+
+test('budgetWarning shows on the comparison card only when the backend sends one', async () => {
+  const candidate = (planId, budgetWarning) => ({
+    planId,
+    status: 'FEASIBLE',
+    plan: { planId, title: planId, destinationId: 'H', days: [] },
+    evaluation: {
+      status: 'FEASIBLE',
+      components: { cost: { known_total: 200000, total_cost: 200000, budgetWarning } },
+    },
+  })
+  const { document, cleanup } = await renderComponent('../components/comparison/CandidateComparison.jsx', {
+    candidates: [candidate('c-1', BUDGET_WARNING), candidate('c-2', null)],
+    ranking: { ranked: [{ planId: 'c-1' }, { planId: 'c-2' }], unscored: [], excluded: [] },
+    selectedPlanId: null,
+    placesById: new Map(),
+    onSelectPlan: () => {},
+  })
+  try {
+    const warnings = [...document.querySelectorAll('[data-testid="budget-warning"]')]
+    assert.deepEqual(warnings.map((node) => node.textContent), [BUDGET_WARNING])
+  } finally {
+    await cleanup()
+  }
+})
+
+test('budgetWarning shows next to the budget on the selected plan', async () => {
+  const { document, cleanup } = await renderComponent('../components/itinerary/EstimatedTripTotal.jsx', {
+    dayCount: 2,
+    estimate: { estimatedTotal: 200000, knownTotal: 200000, complete: true, budgetWarning: BUDGET_WARNING },
+  })
+  try {
+    assert.equal(document.querySelector('[data-testid="budget-warning"]')?.textContent, BUDGET_WARNING)
+  } finally {
+    await cleanup()
+  }
+})
+
+test('ConstraintConflict lists exact changes and flags plans that would still fail', async () => {
+  const { document, cleanup } = await renderComponent('../components/comparison/ConstraintConflict.jsx', {
+    candidates: [{ planId: 'p1', plan: { title: 'Hue Heritage' } }],
+    conflict: {
+      status: 'NO_FEASIBLE_PLAN',
+      userMessage: 'No plan fits all your requirements.',
+      askUser: true,
+      adjustOptions: [
+        {
+          planId: 'p1',
+          resolvesPlan: true,
+          changes: [
+            { constraint: 'BUDGET', field: 'budget.amount', from: 1000000, to: 1230000, atLeast: true, scope: 'perPerson' },
+          ],
+        },
+        {
+          planId: 'p2',
+          resolvesPlan: false,
+          changes: [
+            { constraint: 'TRAVEL_LIMIT', field: 'limits.maxTravelTimeMinutes', from: 60, to: 95, estimated: true },
+          ],
+        },
+        { planId: 'p3', resolvesPlan: true, changes: [{ field: 'limits.unknown', from: 1, to: 2 }] },
+      ],
+    },
+  })
+  try {
+    const items = [...document.querySelectorAll('li')].map((node) => node.textContent)
+    assert.equal(items.length, 2)
+    assert.match(items[0], /Hue Heritage.*Budget per person: 1,000,000 VND → at least 1,230,000 VND/)
+    assert.doesNotMatch(items[0], /not enough/)
+    assert.match(items[1], /Maximum travel time: 60 minutes → about 95 minutes.*not enough/)
+    assert.equal(document.querySelector('a')?.getAttribute('href'), '/')
+  } finally {
+    await cleanup()
+  }
+})
+
+test('ConstraintConflict offers no change when the problem is not a user limit', async () => {
+  const { document, cleanup } = await renderComponent('../components/comparison/ConstraintConflict.jsx', {
+    conflict: { userMessage: 'No plan passed all checks.', askUser: false, adjustOptions: [] },
+  })
+  try {
+    assert.equal(document.querySelector('.constraint-conflict')?.textContent, 'No plan passed all checks.')
+  } finally {
+    await cleanup()
+  }
+})

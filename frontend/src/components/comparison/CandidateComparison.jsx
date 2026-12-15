@@ -331,6 +331,13 @@ function CandidateCard({
                 </div>
               </div>
 
+              {cost.budgetWarning && (
+                <p className="ai-plan-note ai-plan-note--warn" data-testid="budget-warning">
+                  <Icon name="alert" size={16} />
+                  <span>{cost.budgetWarning}</span>
+                </p>
+              )}
+
               {highlightItems.length > 0 && (
                 <div className="card-highlights">
                   <span className="card-section-label">Highlights</span>

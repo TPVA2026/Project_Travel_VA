@@ -962,6 +962,7 @@ export function getCandidateCost(candidate) {
     budget: cost.budget ?? null,
     remaining: cost.remaining_budget ?? null,
     range: cost.costRange && typeof cost.costRange === 'object' ? cost.costRange : null,
+    budgetWarning: cost.budgetWarning || null,
     ...(cost.projection ? { projection: cost.projection } : {}),
   }
 }
