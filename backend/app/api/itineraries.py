@@ -499,6 +499,23 @@ def pipeline_stream(
                     if duplicate_candidate_theme(plan, plans):
                         rejection_reasons.append("DUPLICATE_THEME")
 
+                    if rejection_reasons and plans and 'HIGH_JACCARD' in rejection_reasons:
+                        # Keep M4's 0.6 diversity threshold. Try a bounded set
+                        # of real, reachable sightseeing substitutions rather
+                        # than lowering the threshold or duplicating a route.
+                        from app.services.ai.diversity_repair import diversify_candidate
+                        diverse = diversify_candidate(request, plan, plans, dataset)
+                        if diverse is not None:
+                            plan = diverse
+                            signature = _candidate_signature(plan)
+                            rejection_reasons = []
+                            if signature in seen:
+                                rejection_reasons.append("DUPLICATE_SIGNATURE")
+                            if too_similar_to_any(plan, plans):
+                                rejection_reasons.append("HIGH_JACCARD")
+                            if duplicate_candidate_theme(plan, plans):
+                                rejection_reasons.append("DUPLICATE_THEME")
+
                     if rejection_reasons:
                         logger.info(
                             "[AI] CANDIDATE_REJECTED reasons=%s",

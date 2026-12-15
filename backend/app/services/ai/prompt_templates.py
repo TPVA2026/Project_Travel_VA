@@ -540,7 +540,12 @@ def build_prompt(
             "Revise the previous candidate itinerary using the deterministic "
             "M4 evaluation feedback below.\n"
             "Keep the travel request, dataset constraints and output schema unchanged.\n"
-            "Fix only supported problems. Do not invent missing evidence.\n"
+            "Rebuild affected days rather than preserving a broken activity order.\n"
+            "For EVERY day include at least four distinct sightseeing places and two different dining places.\n"
+            "Choose geographically close, supported stops and check every directed transfer time against the dataset BEFORE returning.\n"
+            "If a place requires a long transfer or has incompatible hours, substitute a nearer supported attraction rather than squeezing the gap.\n"
+            "Place all activities within their opening hours and leave enough time to travel between consecutive stops.\n"
+            "Keep mandatory places and user constraints; do not invent routes, prices or opening hours.\n"
             + ("Return the COMPLETE corrected CompactPlan JSON, not a patch.\n"
                if compact_repair else
                "Return the COMPLETE corrected CandidatePlan JSON, not a patch.\n")
