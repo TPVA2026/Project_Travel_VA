@@ -57,7 +57,7 @@ def planning_price(place: dict, *, dining: bool = False, hotel: bool = False):
     if floor is None:
         return source_price
     if source_price is None:
-        return floor
+        return None
     return max(source_price, floor)
 
 
