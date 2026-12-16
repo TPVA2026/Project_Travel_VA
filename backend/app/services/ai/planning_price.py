@@ -5,6 +5,8 @@ has verified it. Keep raw evidence fields for M4 and the UI.
 """
 from math import isfinite
 
+MIN_DINING_PLANNING_PRICE_VND = 50_000
+
 
 def _number(value):
     if isinstance(value, bool) or not isinstance(value, (int, float)):
@@ -12,8 +14,8 @@ def _number(value):
     return value if isfinite(value) and value >= 0 else None
 
 
-def planning_price(place: dict, *, dining: bool = False, hotel: bool = False):
-    """Representative VND amount; never fabricate a value for missing data."""
+def _source_planning_price(place: dict, *, dining: bool = False, hotel: bool = False):
+    """Representative amount from the place record, before dining floor policy."""
     explicit = _number(place.get("planningPriceVnd"))
     if explicit is not None:
         return explicit
@@ -46,10 +48,33 @@ def planning_price(place: dict, *, dining: bool = False, hotel: bool = False):
     return None
 
 
+def planning_price(place: dict, *, dining: bool = False, hotel: bool = False):
+    """Return the representative amount, applying marked dataset dining policy."""
+    source_price = _source_planning_price(place, dining=dining, hotel=hotel)
+    if not dining:
+        return source_price
+    floor = _number(place.get("minimumDiningPlanningPriceVnd"))
+    if floor is None:
+        return source_price
+    if source_price is None:
+        return None
+    return max(source_price, floor)
+
+
 def planning_cost_status(place: dict, *, dining: bool = False) -> str:
     """Under the proposed price policy, KNOWN means a usable numeric amount.
 
-    The source's evidence/verification labels remain in the dataset. M4 must
-    consume the unified planning price instead of using priceStatus as a gate.
+    A dining floor is a planning estimate, so it stays UNVERIFIED. The source's
+    evidence labels remain in the dataset; M4 consumes the unified amount.
     """
-    return "KNOWN" if planning_price(place, dining=dining) is not None else "NO_DATA"
+    price = planning_price(place, dining=dining)
+    if price is None:
+        return "NO_DATA"
+    if dining:
+        floor = _number(place.get("minimumDiningPlanningPriceVnd"))
+        if floor is None:
+            return "KNOWN"
+        source_price = _source_planning_price(place, dining=True)
+        if source_price is None or source_price < floor:
+            return "UNVERIFIED"
+    return "KNOWN"

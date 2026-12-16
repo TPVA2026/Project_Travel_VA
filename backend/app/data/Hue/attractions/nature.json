@@ -52,8 +52,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_Q15214637",
     "destinationId": "H",
@@ -107,8 +108,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N3524608431",
     "destinationId": "H",
@@ -161,8 +163,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5325380722",
     "destinationId": "H",
@@ -215,8 +218,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5416222821",
     "destinationId": "H",
@@ -269,8 +273,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5963437106",
     "destinationId": "H",
@@ -323,8 +328,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_R8537575",
     "destinationId": "H",
@@ -377,8 +383,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6535082747",
     "destinationId": "H",
@@ -431,8 +438,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5965986397",
     "destinationId": "H",
@@ -485,8 +493,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5965275019",
     "destinationId": "H",
@@ -539,8 +548,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5965275021",
     "destinationId": "H",
@@ -593,8 +603,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6535082688",
     "destinationId": "H",
@@ -647,8 +658,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6535217832",
     "destinationId": "H",
@@ -701,8 +713,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7457329687",
     "destinationId": "H",
@@ -755,8 +768,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7372992686",
     "destinationId": "H",
@@ -809,8 +823,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N1981026588",
     "destinationId": "H",
@@ -863,8 +878,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7041239588",
     "destinationId": "H",
@@ -917,6 +933,7 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  }
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+}
 ]

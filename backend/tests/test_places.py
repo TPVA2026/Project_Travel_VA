@@ -41,6 +41,21 @@ def test_place_lookup_returns_an_openable_source_per_place():
         assert places[place_id]["source"]
 
 
+def test_dining_catalog_never_returns_zero_or_below_the_planning_floor():
+    response = client.get(
+        "/api/v1/places",
+        params={"destination": "H", "catalog": "true"},
+    )
+
+    assert response.status_code == 200
+    places = {place["id"]: place for place in response.json()["places"]}
+    for place_id in (f"REST_H_{number:02}" for number in range(1, 11)):
+        place = places[place_id]
+        assert place["priceVnd"] >= 50000
+        assert place["planningPriceVnd"] >= 50000
+    assert places["REST_H_04"]["costStatus"] == "UNVERIFIED"
+
+
 def test_source_metadata_keeps_curated_urls_and_prefers_wikipedia_over_opentripmap():
     dataset = load_dataset()
     all_places = [

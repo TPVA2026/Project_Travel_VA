@@ -4,6 +4,7 @@ from app.services.hue_cost_projection import project_hue_costs
 from app.algorithms.cost_validator import evaluate_candidate_costs
 from app.services.data_service import load_dataset
 from app.services.price_evidence import price_evidence_status
+from app.services.ai.planning_price import planning_price
 
 
 def projection_case():
@@ -73,7 +74,8 @@ def test_canonical_dataset_evaluate_api_returns_lodging_projection(monkeypatch):
     for day in body["plan"]["days"]:
         for activity in day["activities"]:
             place = places[activity["placeId"]]
-            price = place.get("avgPricePerPersonVnd") if activity["type"] == "dining" else place.get("priceVnd")
+            price = (planning_price(place, dining=True) if activity["type"] == "dining"
+                     else place.get("priceVnd"))
             activity.update(
                 estimatedCostVnd=price,
                 costStatus=price_evidence_status(place, dining=activity["type"] == "dining"),

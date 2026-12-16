@@ -15,16 +15,17 @@
     "plusCode": "7P8C36RH+2G8",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": "06:30 - 13:00",
+    "openingHours": null,
     "durationMin": 35,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 40000,
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/mon-an-da-nang/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Quán chuyên bánh canh ruộng trên đường Bùi Dương Lịch, với sợi bánh dày và nước dùng nóng.",
-    "descriptionEn": "Neighborhood eatery on Bui Duong Lich Street specializing in thick rice noodle soup (banh canh ruong) with rich hot broth."
+    "descriptionEn": "Neighborhood eatery on Bui Duong Lich Street specializing in thick rice noodle soup (banh canh ruong) with rich hot broth.",
+    "unverifiedFields": ["avgPricePerPersonVnd"]
   },
   {
     "planningOpeningHours": "07:00 - 20:00",
@@ -41,16 +42,17 @@
     "longitude": 108.2171979,
     "coordinateSourceUrl": "https://www.openstreetmap.org/node/5983039285",
     "coordinateKind": "PROPERTY_POINT",
-    "openingHours": "07:00 - 20:00",
+    "openingHours": null,
     "durationMin": 40,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 55000,
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/mon-an-da-nang/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Quán mì Quảng trên đường Hoàng Diệu. Món ăn có sợi mì bản rộng và rau ăn kèm.",
-    "descriptionEn": "Popular noodle shop on Hoang Dieu Street serving traditional Quang-style wide rice noodles with fresh herbs."
+    "descriptionEn": "Popular noodle shop on Hoang Dieu Street serving traditional Quang-style wide rice noodles with fresh herbs.",
+    "unverifiedFields": ["avgPricePerPersonVnd"]
   },
   {
     "planningOpeningHours": "07:00 - 20:30",
@@ -68,16 +70,17 @@
     "plusCode": "7P8C3689+9M",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": "07:00 - 20:30",
+    "openingHours": null,
     "durationMin": 40,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 60000,
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/mon-an-da-nang/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Cơ sở Bà Mua trên đường Trần Bình Trọng là điểm dừng để thử mì Quảng đặc trưng miền Trung.",
-    "descriptionEn": "Ba Mua branch on Tran Binh Trong Street serving classic Central Vietnamese Quang noodles."
+    "descriptionEn": "Ba Mua branch on Tran Binh Trong Street serving classic Central Vietnamese Quang noodles.",
+    "unverifiedFields": ["avgPricePerPersonVnd"]
   },
   {
     "planningOpeningHours": "10:00 - 21:00",
@@ -94,16 +97,17 @@
     "longitude": 108.2208559,
     "coordinateSourceUrl": "https://www.openstreetmap.org/node/12612220045",
     "coordinateKind": "PROPERTY_POINT",
-    "openingHours": "10:00 - 21:00",
+    "openingHours": null,
     "durationMin": 50,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 95000,
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/mon-an-da-nang/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Quán phục vụ bánh tráng cuốn thịt heo. Thực khách tự cuốn thịt và rau rồi chấm mắm nêm.",
-    "descriptionEn": "Local specialty spot serving sliced pork with rice paper, fresh greens, and fermented anchovy dipping sauce."
+    "descriptionEn": "Local specialty spot serving sliced pork with rice paper, fresh greens, and fermented anchovy dipping sauce.",
+    "unverifiedFields": ["avgPricePerPersonVnd"]
   },
   {
     "planningOpeningHours": "10:00 - 21:00",
@@ -120,16 +124,17 @@
     "longitude": 108.2100572,
     "coordinateSourceUrl": "https://www.openstreetmap.org/node/6152679485",
     "coordinateKind": "PROPERTY_POINT",
-    "openingHours": "10:00 - 21:00",
+    "openingHours": null,
     "durationMin": 55,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 110000,
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/mon-an-da-nang/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Quán chuyên thịt heo cuốn bánh tráng với rau sống và mắm nêm.",
-    "descriptionEn": "Long-standing restaurant known for pork rice paper rolls paired with crisp herbs and bold dipping sauce."
+    "descriptionEn": "Long-standing restaurant known for pork rice paper rolls paired with crisp herbs and bold dipping sauce.",
+    "unverifiedFields": ["avgPricePerPersonVnd"]
   },
   {
     "planningOpeningHours": "15:00 - 21:00",
@@ -146,16 +151,17 @@
     "longitude": 108.2200018,
     "coordinateSourceUrl": "https://www.openstreetmap.org/node/14348370922",
     "coordinateKind": "PROPERTY_POINT",
-    "openingHours": "15:00 - 21:00",
+    "openingHours": null,
     "durationMin": 30,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 45000,
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "sourceUrl": "https://www.klook.com/vi/blog/mon-an-da-nang/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Điểm ăn vặt trong kiệt Núi Thành để thử bánh tráng kẹp nướng giòn.",
-    "descriptionEn": "Street-food stall tucked in a Nui Thanh alley serving crispy grilled rice paper snacks."
+    "descriptionEn": "Street-food stall tucked in a Nui Thanh alley serving crispy grilled rice paper snacks.",
+    "unverifiedFields": ["avgPricePerPersonVnd"]
   },
   {
     "id": "TPVA83_DANANG_REST_01",
@@ -167,7 +173,7 @@
     "address": "31-33 Tran Bach Dang Street, An Hai Ward, Da Nang",
     "addressEn": "31-33 Tran Bach Dang Street, An Hai Ward, Da Nang",
     "cuisine": "Vietnamese",
-    "openingHours": "10:30-21:00",
+    "openingHours": "10:30 - 21:00",
     "openingHoursEn": "10:30-21:00",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bep+Cuon%2C+Da+Nang%2C+Vietnam",
     "durationMin": 60,
@@ -191,15 +197,27 @@
         "reportedValues": {
           "openingHours": "10:30-21:00"
         }
+      },
+      {
+        "url": "https://guide.michelin.com/vn/en/da-nang-region/da-nang_2984390/restaurant/bep-cuon",
+        "publisher": "MICHELIN Guide map listing",
+        "accessedOn": "2026-12-16",
+        "reportedValues": {
+          "latitude": 16.0579365,
+          "longitude": 108.2451728
+        }
       }
     ],
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "diningEstimateEvidence": {
       "status": "ESTIMATED",
       "sourceUrl": "https://bepcuon.net/thuc-don/",
       "basis": "One main or roll platter plus a nonalcoholic drink. Planning allowance based on the menu format, with no claim about an exact basket price."
     },
     "durationStatus": "ESTIMATED",
-    "durationEstimateNote": "Seated meal planning allowance."
+    "durationEstimateNote": "Seated meal planning allowance.",
+    "unverifiedFields": ["avgPricePerPersonVnd"],
+    "latitude": 16.0579365,
+    "longitude": 108.2451728
   }
 ]

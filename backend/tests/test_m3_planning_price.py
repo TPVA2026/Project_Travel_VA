@@ -29,6 +29,34 @@ def test_representative_planning_price(record, dining, expected):
         assert status == "KNOWN"
 
 
+@pytest.mark.parametrize("record", [
+    {"avgPricePerPersonVnd": 0, "minimumDiningPlanningPriceVnd": 50000},
+    {"avgPricePerPersonVnd": 17500, "minimumDiningPlanningPriceVnd": 50000},
+    {"priceType": "FREE", "minimumDiningPlanningPriceVnd": 50000},
+])
+def test_dining_planning_price_has_unverified_50k_floor(record):
+    assert planning_price(record, dining=True) == 50000
+    assert planning_cost_status(record, dining=True) == "UNVERIFIED"
+
+
+def test_missing_dining_price_stays_unknown_even_with_floor_policy():
+    record = {"avgPricePerPersonVnd": None, "minimumDiningPlanningPriceVnd": 50000}
+    assert planning_price(record, dining=True) is None
+    assert planning_cost_status(record, dining=True) == "NO_DATA"
+
+
+def test_dining_price_above_floor_keeps_its_amount():
+    record = {"avgPricePerPersonVnd": 75000, "minimumDiningPlanningPriceVnd": 50000}
+    assert planning_price(record, dining=True) == 75000
+    assert planning_cost_status(record, dining=True) == "KNOWN"
+
+
+def test_unmarked_synthetic_dining_price_keeps_its_unit_test_value():
+    record = {"avgPricePerPersonVnd": 50}
+    assert planning_price(record, dining=True) == 50
+    assert planning_cost_status(record, dining=True) == "KNOWN"
+
+
 def test_prompt_carries_price_range_and_scope():
     place = {
         "id": "R",

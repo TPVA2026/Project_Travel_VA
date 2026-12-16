@@ -13,6 +13,7 @@ import re
 import unicodedata
 
 from app.services.destination_resolution import request_destination, resolve_destination_id
+from app.services.ai.planning_price import MIN_DINING_PLANNING_PRICE_VND
 from app.schemas.transport_reference import TransportReference
 
 
@@ -103,6 +104,10 @@ def _normalize_place(raw: dict, destination_ids: dict[str, str], dining: bool) -
     )
     price_field = "avgPricePerPersonVnd" if dining else "priceVnd"
     item[price_field] = _exact_number(item.get(price_field, item.get("cost")), "vnd")
+    if dining:
+        # Apply the app's dining planning floor only to canonical dataset records.
+        # Synthetic algorithm fixtures remain free to use small unit-test numbers.
+        item["minimumDiningPlanningPriceVnd"] = MIN_DINING_PLANNING_PRICE_VND
     if dining and item.get("priceScope", "perPerson") != "perPerson" and item.get("priceStatus") != "ESTIMATED":
         item["avgPricePerPersonVnd"] = None
     return item

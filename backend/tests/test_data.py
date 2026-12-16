@@ -1,6 +1,7 @@
 from copy import deepcopy
 
 from app.services.data_service import load_dataset, normalize_dataset
+from app.services.ai.planning_price import planning_cost_status, planning_price
 
 
 def test_dataset_has_expected_keys():
@@ -38,6 +39,9 @@ def test_adapter_is_conservative_and_does_not_mutate_input():
     assert normalized["attractions"][1]["durationMin"] is None
     assert normalized["dining"][0]["avgPricePerPersonVnd"] == 0
     assert normalized["dining"][0]["destinationId"] == "H"
+    assert normalized["dining"][0]["minimumDiningPlanningPriceVnd"] == 50000
+    assert planning_price(normalized["dining"][0], dining=True) == 50000
+    assert planning_cost_status(normalized["dining"][0], dining=True) == "UNVERIFIED"
     assert normalized["travel_matrix"][0]["durationMin"] is None
     assert raw == before
 

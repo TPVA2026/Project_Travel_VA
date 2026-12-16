@@ -613,7 +613,7 @@
     "longitude": 108.26375579833984,
     "priceVnd": 20000,
     "durationMin": 90,
-    "openingHours": "07:00-17:00",
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Da Nang",
     "nameEn": "Am Phu Cave",
     "intro": "Am Phu Cave is mapped as a viewpoint.",
@@ -638,7 +638,14 @@
         }
       }
     ],
-    "category": "nature"
+    "category": "nature",
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "nature"
+    ],
+    "priceSourceUrl": "https://danangfantasticity.com/discovery/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites"
   },
   {
     "id": "OTM_VN_48_N1758586686",
