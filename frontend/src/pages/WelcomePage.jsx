@@ -7,7 +7,7 @@ import {
   INTRO_STORAGE_KEY,
 } from '../components/intro/introAssets.js'
 import { getDestinationImage } from '../services/destinationImages.js'
-import { getLocalTrips, hasActiveDraftOrTrip } from '../services/planSelection.js'
+import { getLocalTrips, hasActiveDraftOrTrip, resetCurrentTrip } from '../services/planSelection.js'
 import { openSampleWelcomeItinerary } from '../data/sampleWelcomePlan.js'
 
 const previewImage = getDestinationImage('H')
@@ -57,13 +57,13 @@ export default function WelcomePage() {
   }, [])
 
   const handleStartPlanning = () => {
+    resetCurrentTrip()
     try {
       sessionStorage.setItem(INTRO_STORAGE_KEY, '1')
     } catch {}
   }
 
   const handleReviewSampleItinerary = () => {
-    handleStartPlanning()
     openSampleWelcomeItinerary()
   }
 
@@ -141,10 +141,6 @@ export default function WelcomePage() {
           <Link to="/selected" className="welcome-plan-card" onClick={handleReviewSampleItinerary}>
             <div className="welcome-plan-media">
               <img src={previewImage} alt="Huế landscape" decoding="async" />
-              <span className="welcome-plan-badge">
-                <Icon name="check" size={13} />
-                Backend checked
-              </span>
               <span className="welcome-plan-location">
                 <span>Sample itinerary</span>
                 <strong>Huế · 2 days</strong>

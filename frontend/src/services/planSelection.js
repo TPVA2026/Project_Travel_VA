@@ -284,6 +284,22 @@ export function saveCurrentTripSnapshot({
  * @param {string} tripId
  * @returns {object|null}
  */
+export function updateLocalTripSessionPlan(tripId, rawSessionPlan) {
+  if (tripId == null || !rawSessionPlan) return null
+  const trips = getLocalTrips()
+  const index = trips.findIndex((item) => String(item.id) === String(tripId))
+  if (index < 0) return null
+  const updated = {
+    ...trips[index],
+    rawSessionPlan,
+    updatedAt: new Date().toISOString(),
+  }
+  const nextTrips = [...trips]
+  nextTrips[index] = updated
+  writeLocalTrips(nextTrips)
+  return updated
+}
+
 export function openLocalTrip(tripId) {
   if (tripId == null) return null
   const trip = getLocalTrips().find((item) => String(item.id) === String(tripId)) || null

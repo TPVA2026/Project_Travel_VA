@@ -9,9 +9,12 @@ import {
   deleteLocalTrip,
   deriveTripTitle,
   getLocalTrips,
+  hasActiveDraftOrTrip,
   openLocalTrip,
   resetCurrentTrip,
+  saveCurrentTripSnapshot,
 } from '../services/planSelection.js'
+import { isPipelineGenerating, resetPipelineSession } from '../services/pipelineSession.js'
 import { getDestinationLabel, getDestinationMedia } from '../services/destinationImages.js'
 
 const TRIP_TONES = [
@@ -290,6 +293,16 @@ export default function MyTripsPage() {
   }
 
   const handleOpenItinerary = (trip) => {
+    if (isPipelineGenerating() || hasActiveDraftOrTrip()) {
+      const shouldSave = window.confirm(
+        'Bạn đang tạo lịch trình. Mở chuyến này sẽ dừng việc tạo. Lưu bản nháp vào My Trips trước?'
+      )
+      if (!shouldSave) return
+      saveCurrentTripSnapshot()
+      if (isPipelineGenerating()) {
+        resetPipelineSession()
+      }
+    }
     if (trip.isLocal) {
       openLocalTrip(trip.localId)
       const planId = trip.selectedPlan?.planId || trip.selectedPlan?.id

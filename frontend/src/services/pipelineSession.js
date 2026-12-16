@@ -1,5 +1,5 @@
 import { getTokenUser } from './authSession.js'
-import { onCurrentTripReset } from './planSelection.js'
+import { onCurrentTripReset, updateLocalTripSessionPlan } from './planSelection.js'
 import {
   streamItineraryPipeline,
   PIPELINE_MAX_CANDIDATES,
@@ -27,6 +27,10 @@ export function resetPipelineSession() {
 // TPVA-98: Start new trip aborts the previous stream and drops its candidates.
 onCurrentTripReset(resetPipelineSession)
 
+export function isPipelineGenerating() {
+  return Boolean(activeSession?.loading)
+}
+
 export function getPipelineSession(request) {
   const key = getPipelineIdentity(request)
 
@@ -40,12 +44,16 @@ export function startPipelineSession(request) {
 
   if (existing?.loading) return existing
 
-  resetPipelineSession()
+  let tripId = null
+  try {
+    tripId = sessionStorage.getItem('tpva-current-trip-id')
+  } catch {}
 
   const session = {
     controller: new AbortController(),
     key: getPipelineIdentity(request),
     requestKey: JSON.stringify(request),
+    tripId,
     pipeline: null,
     loading: true,
     error: null,
@@ -56,26 +64,27 @@ export function startPipelineSession(request) {
   activeSession = session
 
   function publish() {
-    if (
-      activeSession !== session ||
-      sessionStorage.getItem(REQUEST_KEY) !== session.requestKey ||
-      getPipelineIdentity(request) !== session.key
-    ) return
+    if (activeSession !== session) return
 
-    if (
-      session.pipeline &&
+    const isCurrentSession =
       sessionStorage.getItem(REQUEST_KEY) === session.requestKey &&
       getPipelineIdentity(request) === session.key
-    ) {
-      sessionStorage.setItem(
-        PLAN_KEY,
-        JSON.stringify({
-          requestKey: session.requestKey,
-          identity: session.key,
-          pipeline: session.pipeline,
-        })
-      )
+
+    if (session.pipeline) {
+      const rawSessionPlan = {
+        requestKey: session.requestKey,
+        identity: session.key,
+        pipeline: session.pipeline,
+      }
+      if (isCurrentSession) {
+        sessionStorage.setItem(PLAN_KEY, JSON.stringify(rawSessionPlan))
+      }
+      if (session.tripId) {
+        updateLocalTripSessionPlan(session.tripId, rawSessionPlan)
+      }
     }
+
+    if (!isCurrentSession) return
 
     for (const listener of session.listeners) {
       listener(session)
