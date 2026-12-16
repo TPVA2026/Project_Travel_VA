@@ -8,16 +8,7 @@ $files = @(
   'backend/app/data/Hue/attractions/sightseeing.json',
   'backend/app/data/Hue/restaurants.json'
 )
-$guesses = @{
-  'ATTR_H_06' = @{
-    hours = '08:00 - 17:00'
-    note = 'Estimated daytime visitor window for demo planning. The village has no single confirmed public schedule; household activity varies.'
-  }
-  'ATTR_H_07' = @{
-    hours = '08:00 - 17:00'
-    note = 'Estimated daytime visitor window for demo planning. The school is active; visitor access and permission may restrict entry.'
-  }
-}
+$nonDailySchedules = @('ATTR_H_06', 'ATTR_H_07')
 
 function Get-JsonObjectEnd([string]$Text, [int]$Start) {
   $depth = 0; $inString = $false; $escaped = $false
@@ -47,11 +38,11 @@ foreach ($relative in $files) {
     if ([string]::IsNullOrWhiteSpace([string]$record.openingHours)) {
       throw "Missing openingHours on $id in $relative"
     }
+    if ($nonDailySchedules -contains $id) { continue }
     $status = [string]$record.openingHoursEvidence.status
     $needsEvidence = [string]::IsNullOrWhiteSpace($status)
     $needsUnverified = $status -in @('ESTIMATED', 'SOURCE_REPORTED_UNVERIFIED') -and @($record.unverifiedFields) -notcontains 'openingHours'
-    $needsGuess = $guesses.ContainsKey($id) -and [string]$record.openingHours -ne [string]$guesses[$id].hours
-    if (-not $needsEvidence -and -not $needsUnverified -and -not $needsGuess) { continue }
+    if (-not $needsEvidence -and -not $needsUnverified) { continue }
 
     $isReported = $id -eq 'REST_H_07' -and [string]$record.openingHoursNote -match 'MIA.vn'
     if ($needsEvidence -and -not $isReported) { $needsUnverified = $true }
@@ -63,7 +54,6 @@ foreach ($relative in $files) {
       } else {
         'Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit.'
       }
-      if ($guesses.ContainsKey($id)) { $note = $guesses[$id].note }
       $evidenceJson = [ordered]@{
         status = $status
         checkedOn = '2026-12-16'
@@ -77,16 +67,6 @@ foreach ($relative in $files) {
     $start = $text.LastIndexOf('{', $idMatch.Index)
     $end = Get-JsonObjectEnd $text $start
     $block = $text.Substring($start, $end - $start + 1)
-
-    if ($needsGuess) {
-      foreach ($field in @('openingHours', 'openingHoursEn')) {
-        $fieldMatch = [regex]::Match($block, '(?m)^([ \t]*"' + $field + '"\s*:\s*)"(?:\\.|[^"\\])*"')
-        if ($fieldMatch.Success) {
-          $valueJson = ConvertTo-Json -InputObject $guesses[$id].hours -Compress
-          $block = $block.Substring(0, $fieldMatch.Index) + $fieldMatch.Groups[1].Value + $valueJson + $block.Substring($fieldMatch.Index + $fieldMatch.Length)
-        }
-      }
-    }
 
     $recordIndent = [regex]::Match($block, '(?m)^([ \t]*)\{').Groups[1].Value
     $fieldIndent = $recordIndent + '  '

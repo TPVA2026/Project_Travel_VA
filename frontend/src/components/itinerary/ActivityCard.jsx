@@ -17,6 +17,7 @@ const COST_STATUS_LABEL = {
   UNVERIFIED: 'Price unverified',
   NO_DATA: 'No price data',
 }
+const MIN_DINING_PRICE_VND = 50000
 
 function parseClockMinutes(value) {
   const match = /^(\d{1,2}):(\d{2})$/.exec(String(value || '').trim())
@@ -98,11 +99,15 @@ function positiveNum(val) {
  * Guarantees unknown/unverified prices NEVER render as "0 VND".
  */
 export function resolveActivityPrice(activity, place, diningEstimate = null) {
+  const isDiningActivity = activity?.type === 'dining' || activity?.type === 'meal'
   const rawCost = activity?.cost ?? activity?.estimatedCostVnd
-  const costStatus = activity?.costStatus || (rawCost == null ? 'NO_DATA' : 'KNOWN')
   const numeric = rawCost == null || rawCost === '' ? null : Number(rawCost)
+  const reportedCostStatus = activity?.costStatus || (rawCost == null ? 'NO_DATA' : 'KNOWN')
+  // Dining is budgeted at 50,000 VND minimum even if a stale plan says zero.
+  const unsupportedDiningPrice = isDiningActivity && numeric != null && numeric < MIN_DINING_PRICE_VND
+  const costStatus = unsupportedDiningPrice ? 'UNVERIFIED' : reportedCostStatus
 
-  if (costStatus === 'KNOWN' && numeric === 0) {
+  if (costStatus === 'KNOWN' && numeric === 0 && !isDiningActivity) {
     return {
       value: 'Free',
       unit: '',
@@ -112,11 +117,29 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
   }
 
   if (numeric != null && Number.isFinite(numeric) && numeric > 0) {
+    const diningFloor = positiveNum(place?.planningPriceVnd) ?? MIN_DINING_PRICE_VND
+    const displayAmount = isDiningActivity ? Math.max(numeric, diningFloor) : numeric
     return {
-      value: roundVnd100k(numeric).toLocaleString('en-US'),
+      value: Math.round(isDiningActivity ? displayAmount : roundVnd100k(numeric)).toLocaleString('en-US'),
       unit: 'VND',
-      statusLabel: COST_STATUS_LABEL[costStatus] || COST_STATUS_LABEL.KNOWN,
-      statusKey: costStatusClass(costStatus),
+      statusLabel: COST_STATUS_LABEL[unsupportedDiningPrice || place?.costStatus === 'UNVERIFIED' ? 'UNVERIFIED' : costStatus] || COST_STATUS_LABEL.KNOWN,
+      statusKey: costStatusClass(unsupportedDiningPrice || place?.costStatus === 'UNVERIFIED' ? 'UNVERIFIED' : costStatus),
+    }
+  }
+
+  const planningPrice = isDiningActivity
+    ? Math.max(positiveNum(place?.planningPriceVnd) ?? positiveNum(place?.avgPricePerPersonVnd) ?? 0, MIN_DINING_PRICE_VND)
+    : null
+  if (planningPrice != null) {
+    const planningStatus =
+      place?.costStatus === 'UNVERIFIED' || costStatus === 'UNVERIFIED'
+        ? 'UNVERIFIED'
+        : costStatus
+    return {
+      value: Math.round(planningPrice).toLocaleString('en-US'),
+      unit: 'VND',
+      statusLabel: COST_STATUS_LABEL[planningStatus] || COST_STATUS_LABEL.KNOWN,
+      statusKey: costStatusClass(planningStatus),
     }
   }
 

@@ -4,6 +4,7 @@ from urllib.parse import urlparse
 
 from fastapi import APIRouter, HTTPException, Query
 
+from app.services.ai.planning_price import planning_price
 from app.services.data_service import load_dataset
 from app.services.price_evidence import price_evidence_status
 
@@ -102,18 +103,25 @@ def list_places(ids: list[str] = Query(default=[], max_length=500), destination:
         "openingHours", "priceDisplay", "description", "descriptionEn", "intro", "images",
         "latitude", "longitude", "googlemapid",
         "unitPriceVnd", "avgPricePerPersonVnd", "priceType", "priceVerificationStatus",
-        "ticketPricesVnd", "diningEstimateEvidence",
+        "planningPriceVnd", "ticketPricesVnd", "diningEstimateEvidence",
     )
     places = []
     for collection, kind in (("attractions", "sightseeing"), ("dining", "dining"), ("hotels", "accommodation")):
         for place in dataset.get(collection, []):
             if (catalog and not ids) or place["id"] in wanted:
                 details = {}
-                if catalog:
-                    dining = kind == "dining"
+                dining = kind == "dining"
+                if dining:
+                    plan_price = planning_price(place, dining=True)
                     details = {
-                        "priceVnd": place.get("avgPricePerPersonVnd" if dining else "priceVnd"),
-                        "costStatus": price_evidence_status(place, dining=dining),
+                        "priceVnd": plan_price,
+                        "planningPriceVnd": plan_price,
+                        "costStatus": price_evidence_status(place, dining=True),
+                    }
+                elif catalog:
+                    details = {
+                        "priceVnd": place.get("priceVnd"),
+                        "costStatus": price_evidence_status(place, dining=False),
                     }
                 places.append(
                     {

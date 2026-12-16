@@ -1430,7 +1430,7 @@
     "name": "Tay Ho Conical Hat Village",
     "address": "Tay Ho Hamlet, Phu Ho Commune, Phu Vang District, Thua Thien Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Làng+nón+lá+Tây+Hồ+Huế",
-    "openingHours": "08:00 - 17:00",
+    "openingHours": "Hours vary",
     "priceVnd": 0,
     "priceScope": "perPerson",
     "ticketPricesVnd": {
@@ -1741,7 +1741,7 @@
     "nameEn": "Tay Ho Conical Hat Village",
     "descriptionEn": "Stacks and hanging clusters of conical hats illustrate the local craft. The photos show a maker working by hand and hats with decorative patterns.",
     "addressEn": "Tay Ho Hamlet, Phu Ho Commune, Phu Vang District, Thua Thien Hue",
-    "openingHoursEn": "08:00 - 17:00",
+    "openingHoursEn": "Hours vary",
     "intro": "Tay Ho is a traditional conical-hat village in Hue. Its signature poetry hats have verses placed between layers of palm leaves.",
     "introEvidence": "published_text",
     "introSources": [
@@ -1764,7 +1764,6 @@
     "coordinateSource": "https://mapcarta.com/15529934",
     "coordinateCheckedOn": "2026-12-07",
     "coordinateNote": "Approximate marker for Tay Ho Hamlet. The craft village visitor entrance is unverified.",
-  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Estimated daytime visitor window for demo planning. The village has no single confirmed public schedule; household activity varies."},
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -1774,7 +1773,7 @@
     "name": "Quoc Hoc Hue High School",
     "address": "12 Le Loi, Thuan Hoa Ward, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Quoc+Hoc+Hue",
-    "openingHours": "08:00 - 17:00",
+    "openingHours": "Weekdays: afternoons; Sunday: all day",
     "priceVnd": 0,
     "priceScope": "perPerson",
     "ticketPricesVnd": {
@@ -2057,7 +2056,7 @@
     "nameEn": "Quoc Hoc Hue High School",
     "descriptionEn": "Deep red walls, pale trim and tiled roofs frame a large courtyard shaded by trees.",
     "addressEn": "12 Le Loi, Thuan Hoa Ward, Hue",
-    "openingHoursEn": "08:00 - 17:00",
+    "openingHoursEn": "Weekdays: afternoons; Sunday: all day",
     "intro": "Quoc Hoc Hue High School was founded in 1896. The historic school stands on Le Loi Street on the south bank of the Perfume River.",
     "introEvidence": "published_text",
     "introSources": [
@@ -2079,7 +2078,8 @@
     "longitude": 107.5838074,
     "coordinateSource": "https://www.openstreetmap.org/way/695775622",
     "coordinateCheckedOn": "2026-12-07",
-  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Estimated daytime visitor window for demo planning. The school is active; visitor access and permission may restrict entry."}
+    "openingHoursNote": "Visitor access is conditional; precise public hours are unconfirmed.",
+    "unverifiedFields": ["openingHours"]
 },
   {
     "id": "ATTR_H_08",

@@ -3,13 +3,29 @@ import { isCuratedPlace } from '../../services/itineraryEdit.js'
 import { fmtMoney, roundVnd100k } from '../../utils/money.js'
 import Icon from '../common/Icon.jsx'
 
+const MIN_DINING_PRICE_VND = 50000
+
 function cleanDisplayName(name) {
   const raw = String(name || '').trim()
   if (!raw) return ''
   return raw.split(';')[0].trim() || raw
 }
 
-function priceLabel(place) {
+function priceLabel(place, isDining = false) {
+  if (isDining) {
+    const estimate = place?.diningEstimateEvidence
+    const sourcePrice = [
+      place?.planningPriceVnd,
+      place?.priceVnd,
+      place?.avgPricePerPersonVnd,
+      place?.unitPriceVnd,
+      estimate?.min,
+      estimate?.upperPerPersonVnd,
+    ].find((value) => value != null && Number.isFinite(Number(value)) && Number(value) > 0)
+    const amount = Math.max(Number(sourcePrice) || 0, MIN_DINING_PRICE_VND)
+    return `${Math.round(amount).toLocaleString('en-US')} VND`
+  }
+
   if (place?.priceVnd != null && Number.isFinite(Number(place.priceVnd))) {
     const val = Number(place.priceVnd)
     if (val === 0) {
@@ -29,18 +45,27 @@ function priceLabel(place) {
   }
   if (max != null) return `Up to ${roundVnd100k(max).toLocaleString('en-US')} VND`
   const fallbackPositive = [
+    place?.planningPriceVnd,
     place?.avgPricePerPersonVnd,
     place?.unitPriceVnd,
     place?.ticketPricesVnd?.adult,
   ].find((n) => n != null && Number.isFinite(Number(n)) && Number(n) > 0)
-  if (fallbackPositive != null) return fmtMoney(fallbackPositive)
+  if (fallbackPositive != null) {
+    return fmtMoney(fallbackPositive)
+  }
   if (place?.priceDisplay && !/^0(\s*vnd)?$/i.test(String(place.priceDisplay).trim())) {
     return place.priceDisplay
   }
   return place?.costStatus === 'UNVERIFIED' ? 'Price unverified' : 'No price data'
 }
 
-function costStatusClass(place) {
+function costStatusClass(place, isDining = false) {
+  if (isDining) {
+    const sourcePrice = Number(place?.planningPriceVnd ?? place?.priceVnd ?? place?.avgPricePerPersonVnd)
+    if (!Number.isFinite(sourcePrice) || sourcePrice < MIN_DINING_PRICE_VND || place?.costStatus === 'UNVERIFIED') {
+      return 'cost-status--unverified'
+    }
+  }
   const status = String(place?.costStatus || 'NO_DATA').toLowerCase().replace('_', '-')
   return `cost-status--${status}`
 }
@@ -122,6 +147,7 @@ export default function StopAlternativesDialog({
   ).slice(0, 3)
   const startLabel = activity?.startTime || activity?.start || ''
   const endLabel = activity?.endTime || activity?.end || ''
+  const isDiningSlot = stopKindLabel(activity) === 'dining'
 
   return (
     <div
@@ -273,8 +299,8 @@ export default function StopAlternativesDialog({
                             {place.openingHours}
                           </span>
                         )}
-                        <span className={`cost-status ${costStatusClass(place)}`}>
-                          {priceLabel(place)}
+                        <span className={`cost-status ${costStatusClass(place, isDiningSlot)}`}>
+                          {priceLabel(place, isDiningSlot)}
                         </span>
                         {!curated && Number.isFinite(distanceKm) && (
                           <span className="stop-option-distance-note">
