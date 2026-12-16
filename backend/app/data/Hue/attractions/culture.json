@@ -1,1059 +1,1116 @@
 [
   {
-    "id": "ATTR_H_01",
-    "destinationId": "H",
-    "city": "Hue",
-    "name": "Tomb of Khai Dinh",
-    "address": "Nui Chau Chu, Thuy Xuan Ward, Hue",
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Lăng+Khải+Định+Huế",
-    "openingHours": "07:00 - 17:30",
-    "priceVnd": 150000,
-    "priceScope": "perPerson",
-    "ticketPricesVnd": {
-      "adult": 150000,
-      "child": 30000
-    },
-    "distanceFromCenter": {
-      "distanceKm": 10,
-      "durationMin": 18,
-      "verificationStatus": "unverified",
-      "notes": "City-center reference point and coordinates are unspecified. The figures are from the article or older data and are unsuitable for inter-site routing."
-    },
-    "distancesToAttractions": [
-      {
-        "toAttractionId": "ATTR_H_03",
-        "distanceKm": 11,
-        "verificationStatus": "estimated",
-        "durationMin": 33,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_04",
-        "distanceKm": 10,
-        "verificationStatus": "estimated",
-        "durationMin": 30,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_05",
-        "distanceKm": 9.7,
-        "verificationStatus": "estimated",
-        "durationMin": 30,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_06",
-        "distanceKm": 9.1,
-        "verificationStatus": "estimated",
-        "durationMin": 28,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_07",
-        "distanceKm": 7.7,
-        "verificationStatus": "estimated",
-        "durationMin": 24,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_08",
-        "distanceKm": 7.1,
-        "verificationStatus": "estimated",
-        "durationMin": 22,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_09",
-        "distanceKm": 11,
-        "verificationStatus": "estimated",
-        "durationMin": 33,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_10",
-        "distanceKm": 9.1,
-        "verificationStatus": "estimated",
-        "durationMin": 28,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_02",
-        "distanceKm": 8.6,
-        "verificationStatus": "estimated",
-        "durationMin": 26,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      }
-    ],
-    "ticketPriceNotes": "Single admission per person per visit. priceVnd is the adult fare. Children aged 7–12 enter An Dinh Palace free. Other discounts follow applicable rules.",
-    "sources": [
-      {
-        "url": "https://vbpl.moj.gov.vn/FileData/TW/Lists/vbpq/Attachments/185769/VanBanGoc_55.2025.NQ.HDND.signed.pdf",
-        "publisher": "Hue City People's Council — Resolution 55/2025/NQ-HĐND",
-        "publishedOn": "2025-12-25",
-        "accessedOn": "2026-11-11",
-        "fields": [
-          "priceVnd"
-        ],
-        "notes": "Admission fees are in the resolution appendix. The PDF is indexed but direct access returned HTTP 502."
-      },
-      {
-        "url": "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen",
-        "publisher": "Vinpearl",
-        "providedVia": "backend/app/data/link.txt",
-        "accessedOn": "2026-11-11",
-        "verificationStatus": "partial",
-        "accessStatus": "read",
-        "fields": [
-          "name",
-          "city",
-          "address",
-          "openingHours",
-          "openingHoursBySeason",
-          "priceVnd",
-          "ticketPricesVnd.adult",
-          "ticketPricesVnd.child",
-          "distanceFromCenter.distanceKm"
-        ],
-        "notes": "Vinpearl gives an estimated distance from the center without a fixed reference point. Travel times and routes remain unverified.",
-        "reportedValues": {
-          "address": "Nui Chau Chu, Thuy Xuan Ward, Hue",
-          "priceVnd": 150000,
-          "ticketPricesVnd.adult": 150000,
-          "ticketPricesVnd.child": 30000,
-          "distanceFromCenter.distanceKm": "10 km"
-        }
-      },
-      {
-        "url": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=2",
-        "publisher": "Hue City public information portal",
-        "accessedOn": "2026-12-04",
-        "fields": [
-          "priceVnd",
-          "priceScope"
-        ],
-        "reportedValues": {
-          "priceVnd": 150000,
-          "priceScope": "perPerson"
-        }
-      }
-    ],
-    "openingHoursBySeason": {
-      "summer": {
-        "from": "03-16",
-        "to": "10-15",
-        "hours": "06:30 - 18:00",
-        "ticketSalesHours": "06:30 - 17:30"
-      },
-      "winter": {
-        "from": "10-16",
-        "to": "03-15",
-        "hours": "07:00 - 17:30",
-        "ticketSalesHours": "07:00 - 17:00"
-      }
-    },
-    "openingHoursNote": "openingHours contains the winter schedule. See openingHoursBySeason for the visit date.",
-    "preferredSourceUrl": "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen",
-    "unverifiedFields": [
-      "distanceFromCenter.durationMin"
-    ],
-    "sourceAlignmentStatus": "partial",
-    "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
-    "source": "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen",
-    "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
-    "interestTags": [
-      "sightseeing",
-      "culture"
-    ],
-    "interestTagProvenance": {
-      "method": "Manual MVP taxonomy based on the named attraction/food experience and M2 source descriptions; not an external rating or a verified travel measurement.",
-      "reviewedOn": "2026-11-12",
-      "sourceUrl": "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen"
-    },
-    "description": "Broad stone steps lead past decorated gates and pillars. Rows of stone figures and horses stand in the courtyard, with wooded hills beyond.",
-    "descriptionProvenance": {
-      "method": "visual_observation_of_user_supplied_images",
-      "images": [
-        "/images/attractions.HUE/ATTR_H_01_01.jpg",
-        "/images/attractions.HUE/ATTR_H_01_02.jpg",
-        "/images/attractions.HUE/ATTR_H_01_03.jpg"
-      ],
-      "sourceManifest": "/images/attractions.HUE/sources.json"
-    },
-    "descriptionReviewStatus": "draft_visual_description",
-    "images": [
-      {
-        "url": "/images/attractions.HUE/ATTR_H_01_01.jpg",
-        "alt": "Tomb of Khai Dinh",
-        "sourceUrl": null,
-        "sourceType": "user_original_photo",
-        "credit": "Original photo supplied by the user",
-        "authorName": null,
-        "license": null,
-        "verificationStatus": "user_reported"
-      },
-      {
-        "url": "/images/attractions.HUE/ATTR_H_01_02.jpg",
-        "alt": "Tomb of Khai Dinh",
-        "sourceUrl": null,
-        "sourceType": "user_original_photo",
-        "credit": "Original photo supplied by the user",
-        "authorName": null,
-        "license": null,
-        "verificationStatus": "user_reported"
-      },
-      {
-        "url": "/images/attractions.HUE/ATTR_H_01_03.jpg",
-        "alt": "Tomb of Khai Dinh",
-        "sourceUrl": null,
-        "sourceType": "user_original_photo",
-        "credit": "Original photo supplied by the user",
-        "authorName": null,
-        "license": null,
-        "verificationStatus": "user_reported"
-      }
-    ],
-    "cityEn": "Hue",
-    "nameEn": "Tomb of Khai Dinh",
-    "descriptionEn": "Broad stone steps lead past decorated gates and pillars. Rows of stone figures and horses stand in the courtyard, with wooded hills beyond.",
-    "addressEn": "Nui Chau Chu, Thuy Xuan Ward, Hue",
-    "openingHoursEn": "07:00 - 17:30",
-    "intro": "Khai Dinh Tomb is the mausoleum of Nguyen emperor Khai Dinh. Its design combines Vietnamese imperial architecture with European influences.",
-    "introEvidence": "published_text",
-    "introSources": [
-      "https://vietnam.travel/things-to-do/an-inside-guide-hue-tombs/"
-    ],
-    "priceStatus": "VERIFIED",
-    "priceVerificationStatus": "verified_public_adult_admission",
-    "priceScopeNotes": "General admission per adult per visit.",
-    "priceReferences": [
-      {
-        "source": "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2026/Thang1/000.00.00.K57-55-2025-NQ-HDND-2025-PL1.pdf#page=3",
-        "status": "VERIFIED",
-        "checkedOn": "2026-12-09",
-        "scope": "perPerson",
-        "note": "Individual-site admission fee for Khai Dinh Tomb, taken from Hue Resolution 55/2025/NQ-HDND effective 2026-01-04."
-      }
-    ],
-    "latitude": 16.3990174,
-    "longitude": 107.5903393,
-    "coordinateSource": "https://www.openstreetmap.org/way/175035807",
-    "coordinateCheckedOn": "2026-12-07"
-  },
+    "id":  "ATTR_H_01",
+    "destinationId":  "H",
+    "city":  "Hue",
+    "name":  "Tomb of Khai Dinh",
+    "address":  "Nui Chau Chu, Thuy Xuan Ward, Hue",
+    "googlemapid":  "https://www.google.com/maps/search/?api=1\u0026query=Lăng+Khải+Định+Huế",
+    "openingHours":  "07:00 - 17:30",
+    "priceVnd":  150000,
+    "priceScope":  "perPerson",
+    "ticketPricesVnd":  {
+                            "adult":  150000,
+                            "child":  30000
+                        },
+    "distanceFromCenter":  {
+                               "distanceKm":  10,
+                               "durationMin":  18,
+                               "verificationStatus":  "unverified",
+                               "notes":  "City-center reference point and coordinates are unspecified. The figures are from the article or older data and are unsuitable for inter-site routing."
+                           },
+    "distancesToAttractions":  [
+                                   {
+                                       "toAttractionId":  "ATTR_H_03",
+                                       "distanceKm":  11,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  33,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_04",
+                                       "distanceKm":  10,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  30,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_05",
+                                       "distanceKm":  9.7,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  30,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_06",
+                                       "distanceKm":  9.1,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  28,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_07",
+                                       "distanceKm":  7.7,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  24,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_08",
+                                       "distanceKm":  7.1,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  22,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_09",
+                                       "distanceKm":  11,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  33,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_10",
+                                       "distanceKm":  9.1,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  28,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_02",
+                                       "distanceKm":  8.6,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  26,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   }
+                               ],
+    "ticketPriceNotes":  "Single admission per person per visit. priceVnd is the adult fare. Children aged 7–12 enter An Dinh Palace free. Other discounts follow applicable rules.",
+    "sources":  [
+                    {
+                        "url":  "https://vbpl.moj.gov.vn/FileData/TW/Lists/vbpq/Attachments/185769/VanBanGoc_55.2025.NQ.HDND.signed.pdf",
+                        "publisher":  "Hue City People\u0027s Council — Resolution 55/2025/NQ-HĐND",
+                        "publishedOn":  "2025-12-25",
+                        "accessedOn":  "2026-11-11",
+                        "fields":  [
+                                       "priceVnd"
+                                   ],
+                        "notes":  "Admission fees are in the resolution appendix. The PDF is indexed but direct access returned HTTP 502."
+                    },
+                    {
+                        "url":  "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen",
+                        "publisher":  "Vinpearl",
+                        "providedVia":  "backend/app/data/link.txt",
+                        "accessedOn":  "2026-11-11",
+                        "verificationStatus":  "partial",
+                        "accessStatus":  "read",
+                        "fields":  [
+                                       "name",
+                                       "city",
+                                       "address",
+                                       "openingHours",
+                                       "openingHoursBySeason",
+                                       "priceVnd",
+                                       "ticketPricesVnd.adult",
+                                       "ticketPricesVnd.child",
+                                       "distanceFromCenter.distanceKm"
+                                   ],
+                        "notes":  "Vinpearl gives an estimated distance from the center without a fixed reference point. Travel times and routes remain unverified.",
+                        "reportedValues":  {
+                                               "address":  "Nui Chau Chu, Thuy Xuan Ward, Hue",
+                                               "priceVnd":  150000,
+                                               "ticketPricesVnd.adult":  150000,
+                                               "ticketPricesVnd.child":  30000,
+                                               "distanceFromCenter.distanceKm":  "10 km"
+                                           }
+                    },
+                    {
+                        "url":  "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=2",
+                        "publisher":  "Hue City public information portal",
+                        "accessedOn":  "2026-12-04",
+                        "fields":  [
+                                       "priceVnd",
+                                       "priceScope"
+                                   ],
+                        "reportedValues":  {
+                                               "priceVnd":  150000,
+                                               "priceScope":  "perPerson"
+                                           }
+                    },
+                    {
+                        "url":  "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
+                        "publisher":  "Hue World Heritage; posted by Phong Dien District Portal",
+                        "accessedOn":  "2026-12-16",
+                        "fields":  [
+                                       "openingHours",
+                                       "openingHoursBySeason"
+                                   ],
+                        "notes":  "Official visitor-hours notice effective 2026-01-04. Summer (Mar 16-Oct 15): ticket counter 06:30-17:30, site entry closes 18:00. Winter (Oct 16-Mar 15): ticket counter 07:00-17:00, site entry closes 17:30. Applied to this Hue World Heritage managed monument."
+                    }
+                ],
+    "openingHoursBySeason":  {
+                                 "summer":  {
+                                                "from":  "03-16",
+                                                "to":  "10-15",
+                                                "hours":  "06:30 - 18:00",
+                                                "ticketSalesHours":  "06:30 - 17:30"
+                                            },
+                                 "winter":  {
+                                                "from":  "10-16",
+                                                "to":  "03-15",
+                                                "hours":  "07:00 - 17:30",
+                                                "ticketSalesHours":  "07:00 - 17:00"
+                                            }
+                             },
+    "openingHoursNote":  "Default openingHours is the winter schedule. Apply openingHoursBySeason for the visit date; source distinguishes ticket sales from site closing.",
+    "preferredSourceUrl":  "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen",
+    "unverifiedFields":  [
+                             "distanceFromCenter.durationMin"
+                         ],
+    "sourceAlignmentStatus":  "partial",
+    "sourceAlignmentNote":  "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
+    "source":  "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen",
+    "sourceNote":  "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
+    "interestTags":  [
+                         "sightseeing",
+                         "culture"
+                     ],
+    "interestTagProvenance":  {
+                                  "method":  "Manual MVP taxonomy based on the named attraction/food experience and M2 source descriptions; not an external rating or a verified travel measurement.",
+                                  "reviewedOn":  "2026-11-12",
+                                  "sourceUrl":  "https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen"
+                              },
+    "description":  "Broad stone steps lead past decorated gates and pillars. Rows of stone figures and horses stand in the courtyard, with wooded hills beyond.",
+    "descriptionProvenance":  {
+                                  "method":  "visual_observation_of_user_supplied_images",
+                                  "images":  [
+                                                 "/images/attractions.HUE/ATTR_H_01_01.jpg",
+                                                 "/images/attractions.HUE/ATTR_H_01_02.jpg",
+                                                 "/images/attractions.HUE/ATTR_H_01_03.jpg"
+                                             ],
+                                  "sourceManifest":  "/images/attractions.HUE/sources.json"
+                              },
+    "descriptionReviewStatus":  "draft_visual_description",
+    "images":  [
+                   {
+                       "url":  "/images/attractions.HUE/ATTR_H_01_01.jpg",
+                       "alt":  "Tomb of Khai Dinh",
+                       "sourceUrl":  null,
+                       "sourceType":  "user_original_photo",
+                       "credit":  "Original photo supplied by the user",
+                       "authorName":  null,
+                       "license":  null,
+                       "verificationStatus":  "user_reported"
+                   },
+                   {
+                       "url":  "/images/attractions.HUE/ATTR_H_01_02.jpg",
+                       "alt":  "Tomb of Khai Dinh",
+                       "sourceUrl":  null,
+                       "sourceType":  "user_original_photo",
+                       "credit":  "Original photo supplied by the user",
+                       "authorName":  null,
+                       "license":  null,
+                       "verificationStatus":  "user_reported"
+                   },
+                   {
+                       "url":  "/images/attractions.HUE/ATTR_H_01_03.jpg",
+                       "alt":  "Tomb of Khai Dinh",
+                       "sourceUrl":  null,
+                       "sourceType":  "user_original_photo",
+                       "credit":  "Original photo supplied by the user",
+                       "authorName":  null,
+                       "license":  null,
+                       "verificationStatus":  "user_reported"
+                   }
+               ],
+    "cityEn":  "Hue",
+    "nameEn":  "Tomb of Khai Dinh",
+    "descriptionEn":  "Broad stone steps lead past decorated gates and pillars. Rows of stone figures and horses stand in the courtyard, with wooded hills beyond.",
+    "addressEn":  "Nui Chau Chu, Thuy Xuan Ward, Hue",
+    "openingHoursEn":  "07:00 - 17:30",
+    "intro":  "Khai Dinh Tomb is the mausoleum of Nguyen emperor Khai Dinh. Its design combines Vietnamese imperial architecture with European influences.",
+    "introEvidence":  "published_text",
+    "introSources":  [
+                         "https://vietnam.travel/things-to-do/an-inside-guide-hue-tombs/"
+                     ],
+    "priceStatus":  "VERIFIED",
+    "priceVerificationStatus":  "verified_public_adult_admission",
+    "priceScopeNotes":  "General admission per adult per visit.",
+    "priceReferences":  [
+                            {
+                                "source":  "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2026/Thang1/000.00.00.K57-55-2025-NQ-HDND-2025-PL1.pdf#page=3",
+                                "status":  "VERIFIED",
+                                "checkedOn":  "2026-12-09",
+                                "scope":  "perPerson",
+                                "note":  "Individual-site admission fee for Khai Dinh Tomb, taken from Hue Resolution 55/2025/NQ-HDND effective 2026-01-04."
+                            }
+                        ],
+    "latitude":  16.3990174,
+    "longitude":  107.5903393,
+    "coordinateSource":  "https://www.openstreetmap.org/way/175035807",
+    "coordinateCheckedOn":  "2026-12-07",
+    "openingHoursEvidence":  {
+                                 "status":  "VERIFIED",
+                                 "sourceUrl":  "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
+                                 "checkedOn":  "2026-12-16",
+                                 "method":  "official_hue_world_heritage_visiting_hours_notice",
+                                 "note":  "Official public notice effective 2026-01-04; seasonal hours transcribed from the visitor-hours section. The source separates ticket counter closing from monument access closing."
+                             }
+},
   {
-    "id": "ATTR_H_02",
-    "destinationId": "H",
-    "city": "Hue",
-    "name": "An Dinh Palace",
-    "address": "97 Phan Dinh Phung, Hue",
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cung+An+Định+Huế",
-    "openingHours": "07:00 - 17:00",
-    "priceVnd": 50000,
-    "priceScope": "perPerson",
-    "ticketPricesVnd": {
-      "adult": 50000,
-      "child": 0
-    },
-    "distanceFromCenter": {
-      "distanceKm": 3.3,
-      "durationMin": 10,
-      "verificationStatus": "unverified",
-      "notes": "City-center reference point and coordinates are unspecified. The figures are from the article or older data and are unsuitable for inter-site routing."
-    },
-    "distancesToAttractions": [
-      {
-        "toAttractionId": "ATTR_H_01",
-        "distanceKm": 8.6,
-        "verificationStatus": "estimated",
-        "durationMin": 26,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_03",
-        "distanceKm": 4.3,
-        "verificationStatus": "estimated",
-        "durationMin": 13,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_04",
-        "distanceKm": 2.9,
-        "verificationStatus": "estimated",
-        "durationMin": 9,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_05",
-        "distanceKm": 2.8,
-        "verificationStatus": "estimated",
-        "durationMin": 9,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_06",
-        "distanceKm": 5,
-        "verificationStatus": "estimated",
-        "durationMin": 15,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_07",
-        "distanceKm": 2.1,
-        "verificationStatus": "estimated",
-        "durationMin": 7,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_08",
-        "distanceKm": 5.8,
-        "verificationStatus": "estimated",
-        "durationMin": 18,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_09",
-        "distanceKm": 6.5,
-        "verificationStatus": "estimated",
-        "durationMin": 20,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_10",
-        "distanceKm": 2.1,
-        "verificationStatus": "estimated",
-        "durationMin": 7,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      }
-    ],
-    "ticketPriceNotes": "Vinpearl lists adult admission at VND 25,000 and free admission for children. It gives no age threshold, so the separate 7–12 bracket cannot be assumed.",
-    "sources": [
-      {
-        "url": "https://vbpl.moj.gov.vn/FileData/TW/Lists/vbpq/Attachments/185769/VanBanGoc_55.2025.NQ.HDND.signed.pdf",
-        "publisher": "Hue City People's Council — Resolution 55/2025/NQ-HĐND",
-        "publishedOn": "2025-12-25",
-        "accessedOn": "2026-11-11",
-        "fields": [
-          "ticketPricesVnd.child"
-        ],
-        "notes": "Admission fees are in the resolution appendix. The PDF is indexed but direct access returned HTTP 502."
-      },
-      {
-        "url": "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue",
-        "publisher": "Vinpearl",
-        "providedVia": "backend/app/data/link.txt",
-        "accessedOn": "2026-11-11",
-        "verificationStatus": "partial",
-        "accessStatus": "read",
-        "fields": [
-          "name",
-          "city",
-          "address",
-          "openingHours",
-          "openingHoursBySeason",
-          "ticketPricesVnd.child",
-          "priceVnd",
-          "ticketPricesVnd.adult"
-        ],
-        "notes": "Vinpearl lists 97 Phan Dinh Phung Street, VND 25,000 adult admission, free child admission and seasonal hours. Current fees remain unconfirmed.",
-        "reportedValues": {
-          "priceVnd": 25000,
-          "address": "97 Phan Dinh Phung, Hue",
-          "ticketPricesVnd.adult": 25000,
-          "ticketPricesVnd.child": 0
-        }
-      },
-      {
-        "url": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=2",
-        "publisher": "Hue City public information portal",
-        "accessedOn": "2026-12-04",
-        "fields": [
-          "priceVnd",
-          "priceScope"
-        ],
-        "reportedValues": {
-          "priceVnd": 50000,
-          "priceScope": "perPerson"
-        }
-      }
-    ],
-    "openingHoursBySeason": {
-      "summer": {
-        "hours": "06:30 - 17:30"
-      },
-      "winter": {
-        "hours": "07:00 - 17:00"
-      }
-    },
-    "openingHoursNote": "The default schedule is for winter. Seasonal changeover dates are unspecified.",
-    "priceReviewNote": "Vinpearl lists VND 25,000. A separate resolution lists VND 50,000. Confirm the current price before booking.",
-    "preferredSourceUrl": "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue",
-    "priceVerificationStatus": "verified_public_adult_admission",
-    "unverifiedFields": [
-      "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
-    ],
-    "sourceAlignmentStatus": "partial",
-    "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
-    "source": "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue",
-    "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
-    "interestTags": [
-      "sightseeing",
-      "culture"
-    ],
-    "interestTagProvenance": {
-      "method": "Manual MVP taxonomy based on the named attraction/food experience and M2 source descriptions; not an external rating or a verified travel measurement.",
-      "reviewedOn": "2026-11-12",
-      "sourceUrl": "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue"
-    },
-    "enrichmentEvidence": [
-      {
-        "sourceUrl": "https://huetourism.gov.vn/goi-y-nhung-goc-check-in-sieu-tho-tai-hue/?pid=MjI5NTJ8Y3NkbGRs0",
-        "publisher": "Hue tourism department portal",
-        "checkedOn": "2026-11-12",
-        "status": "SOURCE_REPORTED",
-        "fields": [
-          "priceVnd",
-          "priceScope"
-        ],
-        "note": "Portal lists Cung An Dinh admission at 50,000 VND/person, rather than the seed's 25,000. Does not verify the visit date's promotions, admission eligibility, opening hours or address.",
-        "previousValues": {
-          "priceVnd": 25000,
-          "priceScope": "perPerson"
-        }
-      }
-    ],
-    "description": "An ornate gate and small pavilion stand among trees. Interior photos show a double curved stairway, yellow tones and patterned walls.",
-    "descriptionProvenance": {
-      "method": "visual_observation_of_user_supplied_images",
-      "images": [
-        "/images/attractions.HUE/ATTR_H_02_01.png",
-        "/images/attractions.HUE/ATTR_H_02_02.png",
-        "/images/attractions.HUE/ATTR_H_02_03.png"
-      ],
-      "sourceManifest": "/images/attractions.HUE/sources.json"
-    },
-    "descriptionReviewStatus": "draft_visual_description",
-    "images": [
-      {
-        "url": "/images/attractions.HUE/ATTR_H_02_01.png",
-        "alt": "An Dinh Palace",
-        "sourceUrl": "https://eticket.hueworldheritage.org.vn/diem-den/cung-an-dinh",
-        "sourceType": "web",
-        "credit": null,
-        "authorName": null,
-        "license": null,
-        "verificationStatus": "user_reported"
-      },
-      {
-        "url": "/images/attractions.HUE/ATTR_H_02_02.png",
-        "alt": "An Dinh Palace",
-        "sourceUrl": "https://eticket.hueworldheritage.org.vn/diem-den/cung-an-dinh",
-        "sourceType": "web",
-        "credit": null,
-        "authorName": null,
-        "license": null,
-        "verificationStatus": "user_reported"
-      },
-      {
-        "url": "/images/attractions.HUE/ATTR_H_02_03.png",
-        "alt": "An Dinh Palace",
-        "sourceUrl": "https://eticket.hueworldheritage.org.vn/diem-den/cung-an-dinh",
-        "sourceType": "web",
-        "credit": null,
-        "authorName": null,
-        "license": null,
-        "verificationStatus": "user_reported"
-      }
-    ],
-    "cityEn": "Hue",
-    "nameEn": "An Dinh Palace",
-    "descriptionEn": "An ornate gate and small pavilion stand among trees. Interior photos show a double curved stairway, yellow tones and patterned walls.",
-    "addressEn": "97 Phan Dinh Phung, Hue",
-    "openingHoursEn": "07:00 - 17:00",
-    "intro": "An Dinh Palace stands on the An Cuu River in Hue. Emperor Khai Dinh began rebuilding his former residence in 1917, and the palace later housed Bao Dai and his family.",
-    "introEvidence": "published_text",
-    "introSources": [
-      "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue"
-    ],
-    "priceStatus": "VERIFIED",
-    "priceScopeNotes": "General admission per adult per visit.",
-    "priceReferences": [
-      {
-        "source": "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2026/Thang1/000.00.00.K57-55-2025-NQ-HDND-2025-PL1.pdf#page=3",
-        "status": "VERIFIED",
-        "checkedOn": "2026-12-09",
-        "scope": "perPerson",
-        "note": "Individual-site admission fee for An Dinh Palace, taken from Hue Resolution 55/2025/NQ-HDND effective 2026-01-04."
-      }
-    ],
-    "latitude": 16.4566343,
-    "longitude": 107.5983094,
-    "coordinateSource": "https://mapcarta.com/W1172897446",
-    "coordinateCheckedOn": "2026-12-07"
-  },
+    "id":  "ATTR_H_02",
+    "destinationId":  "H",
+    "city":  "Hue",
+    "name":  "An Dinh Palace",
+    "address":  "97 Phan Dinh Phung, Hue",
+    "googlemapid":  "https://www.google.com/maps/search/?api=1\u0026query=Cung+An+Định+Huế",
+    "openingHours":  "07:00 - 17:30",
+    "priceVnd":  50000,
+    "priceScope":  "perPerson",
+    "ticketPricesVnd":  {
+                            "adult":  50000,
+                            "child":  0
+                        },
+    "distanceFromCenter":  {
+                               "distanceKm":  3.3,
+                               "durationMin":  10,
+                               "verificationStatus":  "unverified",
+                               "notes":  "City-center reference point and coordinates are unspecified. The figures are from the article or older data and are unsuitable for inter-site routing."
+                           },
+    "distancesToAttractions":  [
+                                   {
+                                       "toAttractionId":  "ATTR_H_01",
+                                       "distanceKm":  8.6,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  26,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_03",
+                                       "distanceKm":  4.3,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  13,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_04",
+                                       "distanceKm":  2.9,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  9,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_05",
+                                       "distanceKm":  2.8,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  9,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_06",
+                                       "distanceKm":  5,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  15,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_07",
+                                       "distanceKm":  2.1,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  7,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_08",
+                                       "distanceKm":  5.8,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  18,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_09",
+                                       "distanceKm":  6.5,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  20,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_10",
+                                       "distanceKm":  2.1,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  7,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   }
+                               ],
+    "ticketPriceNotes":  "Vinpearl lists adult admission at VND 25,000 and free admission for children. It gives no age threshold, so the separate 7–12 bracket cannot be assumed.",
+    "sources":  [
+                    {
+                        "url":  "https://vbpl.moj.gov.vn/FileData/TW/Lists/vbpq/Attachments/185769/VanBanGoc_55.2025.NQ.HDND.signed.pdf",
+                        "publisher":  "Hue City People\u0027s Council — Resolution 55/2025/NQ-HĐND",
+                        "publishedOn":  "2025-12-25",
+                        "accessedOn":  "2026-11-11",
+                        "fields":  [
+                                       "ticketPricesVnd.child"
+                                   ],
+                        "notes":  "Admission fees are in the resolution appendix. The PDF is indexed but direct access returned HTTP 502."
+                    },
+                    {
+                        "url":  "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue",
+                        "publisher":  "Vinpearl",
+                        "providedVia":  "backend/app/data/link.txt",
+                        "accessedOn":  "2026-11-11",
+                        "verificationStatus":  "partial",
+                        "accessStatus":  "read",
+                        "fields":  [
+                                       "name",
+                                       "city",
+                                       "address",
+                                       "openingHours",
+                                       "openingHoursBySeason",
+                                       "ticketPricesVnd.child",
+                                       "priceVnd",
+                                       "ticketPricesVnd.adult"
+                                   ],
+                        "notes":  "Vinpearl lists 97 Phan Dinh Phung Street, VND 25,000 adult admission, free child admission and seasonal hours. Current fees remain unconfirmed.",
+                        "reportedValues":  {
+                                               "priceVnd":  25000,
+                                               "address":  "97 Phan Dinh Phung, Hue",
+                                               "ticketPricesVnd.adult":  25000,
+                                               "ticketPricesVnd.child":  0
+                                           }
+                    },
+                    {
+                        "url":  "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=2",
+                        "publisher":  "Hue City public information portal",
+                        "accessedOn":  "2026-12-04",
+                        "fields":  [
+                                       "priceVnd",
+                                       "priceScope"
+                                   ],
+                        "reportedValues":  {
+                                               "priceVnd":  50000,
+                                               "priceScope":  "perPerson"
+                                           }
+                    },
+                    {
+                        "url":  "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
+                        "publisher":  "Hue World Heritage; posted by Phong Dien District Portal",
+                        "accessedOn":  "2026-12-16",
+                        "fields":  [
+                                       "openingHours",
+                                       "openingHoursBySeason"
+                                   ],
+                        "notes":  "Official visitor-hours notice effective 2026-01-04. Summer (Mar 16-Oct 15): ticket counter 06:30-17:30, site entry closes 18:00. Winter (Oct 16-Mar 15): ticket counter 07:00-17:00, site entry closes 17:30. Applied to this Hue World Heritage managed monument."
+                    }
+                ],
+    "openingHoursBySeason":  {
+                                 "summer":  {
+                                                "from":  "03-16",
+                                                "to":  "10-15",
+                                                "hours":  "06:30 - 18:00",
+                                                "ticketSalesHours":  "06:30 - 17:30"
+                                            },
+                                 "winter":  {
+                                                "from":  "10-16",
+                                                "to":  "03-15",
+                                                "hours":  "07:00 - 17:30",
+                                                "ticketSalesHours":  "07:00 - 17:00"
+                                            }
+                             },
+    "openingHoursNote":  "Default openingHours is the winter schedule. Apply openingHoursBySeason for the visit date; source distinguishes ticket sales from site closing.",
+    "priceReviewNote":  "Vinpearl lists VND 25,000. A separate resolution lists VND 50,000. Confirm the current price before booking.",
+    "preferredSourceUrl":  "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue",
+    "priceVerificationStatus":  "verified_public_adult_admission",
+    "unverifiedFields":  [
+                             "distanceFromCenter.distanceKm",
+                             "distanceFromCenter.durationMin"
+                         ],
+    "sourceAlignmentStatus":  "partial",
+    "sourceAlignmentNote":  "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
+    "source":  "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue",
+    "sourceNote":  "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
+    "interestTags":  [
+                         "sightseeing",
+                         "culture"
+                     ],
+    "interestTagProvenance":  {
+                                  "method":  "Manual MVP taxonomy based on the named attraction/food experience and M2 source descriptions; not an external rating or a verified travel measurement.",
+                                  "reviewedOn":  "2026-11-12",
+                                  "sourceUrl":  "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue"
+                              },
+    "enrichmentEvidence":  [
+                               {
+                                   "sourceUrl":  "https://huetourism.gov.vn/goi-y-nhung-goc-check-in-sieu-tho-tai-hue/?pid=MjI5NTJ8Y3NkbGRs0",
+                                   "publisher":  "Hue tourism department portal",
+                                   "checkedOn":  "2026-11-12",
+                                   "status":  "SOURCE_REPORTED",
+                                   "fields":  [
+                                                  "priceVnd",
+                                                  "priceScope"
+                                              ],
+                                   "note":  "Portal lists Cung An Dinh admission at 50,000 VND/person, rather than the seed\u0027s 25,000. Does not verify the visit date\u0027s promotions, admission eligibility, opening hours or address.",
+                                   "previousValues":  {
+                                                          "priceVnd":  25000,
+                                                          "priceScope":  "perPerson"
+                                                      }
+                               }
+                           ],
+    "description":  "An ornate gate and small pavilion stand among trees. Interior photos show a double curved stairway, yellow tones and patterned walls.",
+    "descriptionProvenance":  {
+                                  "method":  "visual_observation_of_user_supplied_images",
+                                  "images":  [
+                                                 "/images/attractions.HUE/ATTR_H_02_01.png",
+                                                 "/images/attractions.HUE/ATTR_H_02_02.png",
+                                                 "/images/attractions.HUE/ATTR_H_02_03.png"
+                                             ],
+                                  "sourceManifest":  "/images/attractions.HUE/sources.json"
+                              },
+    "descriptionReviewStatus":  "draft_visual_description",
+    "images":  [
+                   {
+                       "url":  "/images/attractions.HUE/ATTR_H_02_01.png",
+                       "alt":  "An Dinh Palace",
+                       "sourceUrl":  "https://eticket.hueworldheritage.org.vn/diem-den/cung-an-dinh",
+                       "sourceType":  "web",
+                       "credit":  null,
+                       "authorName":  null,
+                       "license":  null,
+                       "verificationStatus":  "user_reported"
+                   },
+                   {
+                       "url":  "/images/attractions.HUE/ATTR_H_02_02.png",
+                       "alt":  "An Dinh Palace",
+                       "sourceUrl":  "https://eticket.hueworldheritage.org.vn/diem-den/cung-an-dinh",
+                       "sourceType":  "web",
+                       "credit":  null,
+                       "authorName":  null,
+                       "license":  null,
+                       "verificationStatus":  "user_reported"
+                   },
+                   {
+                       "url":  "/images/attractions.HUE/ATTR_H_02_03.png",
+                       "alt":  "An Dinh Palace",
+                       "sourceUrl":  "https://eticket.hueworldheritage.org.vn/diem-den/cung-an-dinh",
+                       "sourceType":  "web",
+                       "credit":  null,
+                       "authorName":  null,
+                       "license":  null,
+                       "verificationStatus":  "user_reported"
+                   }
+               ],
+    "cityEn":  "Hue",
+    "nameEn":  "An Dinh Palace",
+    "descriptionEn":  "An ornate gate and small pavilion stand among trees. Interior photos show a double curved stairway, yellow tones and patterned walls.",
+    "addressEn":  "97 Phan Dinh Phung, Hue",
+    "openingHoursEn":  "07:00 - 17:30",
+    "intro":  "An Dinh Palace stands on the An Cuu River in Hue. Emperor Khai Dinh began rebuilding his former residence in 1917, and the palace later housed Bao Dai and his family.",
+    "introEvidence":  "published_text",
+    "introSources":  [
+                         "https://vinpearl.com/vi/cung-an-dinh-hue-diem-check-in-noi-tieng-hon-100-nam-tuoi-o-hue"
+                     ],
+    "priceStatus":  "VERIFIED",
+    "priceScopeNotes":  "General admission per adult per visit.",
+    "priceReferences":  [
+                            {
+                                "source":  "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2026/Thang1/000.00.00.K57-55-2025-NQ-HDND-2025-PL1.pdf#page=3",
+                                "status":  "VERIFIED",
+                                "checkedOn":  "2026-12-09",
+                                "scope":  "perPerson",
+                                "note":  "Individual-site admission fee for An Dinh Palace, taken from Hue Resolution 55/2025/NQ-HDND effective 2026-01-04."
+                            }
+                        ],
+    "latitude":  16.4566343,
+    "longitude":  107.5983094,
+    "coordinateSource":  "https://mapcarta.com/W1172897446",
+    "coordinateCheckedOn":  "2026-12-07",
+    "openingHoursEvidence":  {
+                                 "status":  "VERIFIED",
+                                 "sourceUrl":  "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
+                                 "checkedOn":  "2026-12-16",
+                                 "method":  "official_hue_world_heritage_visiting_hours_notice",
+                                 "note":  "Official public notice effective 2026-01-04; seasonal hours transcribed from the visitor-hours section. The source separates ticket counter closing from monument access closing."
+                             }
+},
   {
-    "id": "ATTR_H_03",
-    "destinationId": "H",
-    "city": "Hue",
-    "name": "Hue Imperial City",
-    "address": "23/8, Phu Xuan Ward, Hue",
-    "googlemapid": "https://www.google.com/maps/search/?api=1&query=Hoàng+Thành+Huế",
-    "openingHours": "07:00 - 17:30",
-    "priceVnd": 200000,
-    "priceScope": "perPerson",
-    "ticketPricesVnd": {
-      "adult": 200000,
-      "child": 40000
-    },
-    "distanceFromCenter": {
-      "distanceKm": 2.6,
-      "durationMin": 7,
-      "verificationStatus": "unverified",
-      "notes": "City-center reference point and coordinates are unspecified. The figures are from the article or older data and are unsuitable for inter-site routing."
-    },
-    "distancesToAttractions": [
-      {
-        "toAttractionId": "ATTR_H_01",
-        "distanceKm": 10,
-        "verificationStatus": "estimated",
-        "durationMin": 30,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_04",
-        "distanceKm": 4.1,
-        "verificationStatus": "estimated",
-        "durationMin": 13,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_05",
-        "distanceKm": 2.1,
-        "verificationStatus": "estimated",
-        "durationMin": 7,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_06",
-        "distanceKm": 4.3,
-        "verificationStatus": "estimated",
-        "durationMin": 13,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_07",
-        "distanceKm": 2.7,
-        "verificationStatus": "estimated",
-        "durationMin": 9,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_08",
-        "distanceKm": 6.2,
-        "verificationStatus": "estimated",
-        "durationMin": 19,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_09",
-        "distanceKm": 4.8,
-        "verificationStatus": "estimated",
-        "durationMin": 15,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_10",
-        "distanceKm": 2.5,
-        "verificationStatus": "estimated",
-        "durationMin": 8,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      },
-      {
-        "toAttractionId": "ATTR_H_02",
-        "distanceKm": 4.1,
-        "verificationStatus": "estimated",
-        "durationMin": 13,
-        "durationVerificationStatus": "estimated",
-        "durationEstimate": {
-          "transportMode": "motorcycle",
-          "assumedAverageSpeedKmh": 20,
-          "method": "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
-          "basis": "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
-          "excludes": [
-            "parking",
-            "stops",
-            "traffic delays"
-          ]
-        },
-        "distanceVerificationStatus": "unverified"
-      }
-    ],
-    "ticketPriceNotes": "Single admission per person per visit. priceVnd is the adult fare. Children aged 7–12 enter An Dinh Palace free. Other discounts follow applicable rules.",
-    "sources": [
-      {
-        "url": "https://vbpl.moj.gov.vn/FileData/TW/Lists/vbpq/Attachments/185769/VanBanGoc_55.2025.NQ.HDND.signed.pdf",
-        "publisher": "Hue City People's Council — Resolution 55/2025/NQ-HĐND",
-        "publishedOn": "2025-12-25",
-        "accessedOn": "2026-11-11",
-        "fields": [
-          "priceVnd"
-        ],
-        "notes": "Admission fees are in the resolution appendix. The PDF is indexed but direct access returned HTTP 502."
-      },
-      {
-        "url": "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
-        "publisher": "Vinpearl",
-        "providedVia": "backend/app/data/link.txt",
-        "accessedOn": "2026-11-11",
-        "verificationStatus": "partial",
-        "accessStatus": "read",
-        "fields": [
-          "name",
-          "city",
-          "address",
-          "openingHours",
-          "openingHoursBySeason",
-          "priceVnd",
-          "ticketPricesVnd.adult",
-          "ticketPricesVnd.child"
-        ],
-        "notes": "The address and hours come from Vinpearl. Seasonal schedules are stored separately.",
-        "reportedValues": {
-          "address": "23/8, Phu Xuan Ward, Hue",
-          "priceVnd": 200000,
-          "ticketPricesVnd.adult": 200000,
-          "ticketPricesVnd.child": 40000
-        }
-      },
-      {
-        "url": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=2",
-        "publisher": "Hue City public information portal",
-        "accessedOn": "2026-12-04",
-        "fields": [
-          "priceVnd",
-          "priceScope"
-        ],
-        "reportedValues": {
-          "priceVnd": 200000,
-          "priceScope": "perPerson"
-        }
-      }
-    ],
-    "openingHoursBySeason": {
-      "summer": {
-        "from": "03-16",
-        "to": "10-15",
-        "hours": "06:30 - 18:00",
-        "ticketSalesHours": "06:30 - 17:30"
-      },
-      "winter": {
-        "from": "10-16",
-        "to": "03-15",
-        "hours": "07:00 - 17:30",
-        "ticketSalesHours": "07:00 - 17:00"
-      }
-    },
-    "openingHoursNote": "openingHours contains the winter schedule. Ticket sales may end earlier than visiting hours.",
-    "preferredSourceUrl": "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
-    "unverifiedFields": [
-      "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
-    ],
-    "sourceAlignmentStatus": "partial",
-    "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
-    "source": "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
-    "sourceNote": "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
-    "interestTags": [
-      "sightseeing",
-      "culture"
-    ],
-    "interestTagProvenance": {
-      "method": "Manual MVP taxonomy based on the named attraction/food experience and M2 source descriptions; not an external rating or a verified travel measurement.",
-      "reviewedOn": "2026-11-12",
-      "sourceUrl": "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do"
-    },
-    "description": "The photographs show a tiered citadel gate, cannons displayed under cover and the Flag Tower seen across a lawn. These views include the wider heritage area and should be distinguished from the visitor area inside the Imperial City.",
-    "descriptionProvenance": {
-      "method": "visual_observation_of_user_supplied_images",
-      "images": [
-        "/images/attractions.HUE/ATTR_H_03_01.jpg",
-        "/images/attractions.HUE/ATTR_H_03_02.jpg",
-        "/images/attractions.HUE/ATTR_H_03_03.jpg"
-      ],
-      "sourceManifest": "/images/attractions.HUE/sources.json"
-    },
-    "descriptionReviewStatus": "draft_visual_description",
-    "images": [
-      {
-        "url": "/images/attractions.HUE/ATTR_H_03_01.jpg",
-        "alt": "Hue Imperial City",
-        "sourceUrl": null,
-        "sourceType": "user_original_photo",
-        "credit": "Original photo supplied by the user",
-        "authorName": null,
-        "license": null,
-        "verificationStatus": "user_reported"
-      },
-      {
-        "url": "/images/attractions.HUE/ATTR_H_03_02.jpg",
-        "alt": "Hue Imperial City",
-        "sourceUrl": null,
-        "sourceType": "user_original_photo",
-        "credit": "Original photo supplied by the user",
-        "authorName": null,
-        "license": null,
-        "verificationStatus": "user_reported"
-      },
-      {
-        "url": "/images/attractions.HUE/ATTR_H_03_03.jpg",
-        "alt": "Hue Imperial City",
-        "sourceUrl": null,
-        "sourceType": "user_original_photo",
-        "credit": "Original photo supplied by the user",
-        "authorName": null,
-        "license": null,
-        "verificationStatus": "user_reported"
-      }
-    ],
-    "cityEn": "Hue",
-    "nameEn": "Hue Imperial City",
-    "descriptionEn": "The photographs show a tiered citadel gate, cannons displayed under cover and the Flag Tower seen across a lawn. These views include the wider heritage area and should be distinguished from the visitor area inside the Imperial City.",
-    "addressEn": "23/8, Phu Xuan Ward, Hue",
-    "openingHoursEn": "07:00 - 17:30",
-    "intro": "The Hue Imperial City encloses the former royal palaces and the Forbidden Purple City. It was the seat of the Nguyen court and forms part of the UNESCO-listed Complex of Hue Monuments.",
-    "introEvidence": "published_text",
-    "introSources": [
-      "https://whc.unesco.org/en/list/678"
-    ],
-    "priceStatus": "VERIFIED",
-    "priceVerificationStatus": "verified_public_adult_admission",
-    "priceScopeNotes": "General admission per adult per visit.",
-    "priceReferences": [
-      {
-        "source": "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2026/Thang1/000.00.00.K57-55-2025-NQ-HDND-2025-PL1.pdf#page=3",
-        "status": "VERIFIED",
-        "checkedOn": "2026-12-09",
-        "scope": "perPerson",
-        "note": "Individual-site admission fee for Hue Imperial City, taken from Hue Resolution 55/2025/NQ-HDND effective 2026-01-04."
-      }
-    ],
-    "latitude": 16.46768,
-    "longitude": 107.57918,
-    "coordinateSource": "https://mapcarta.com/W172657562",
-    "coordinateCheckedOn": "2026-12-07",
-    "coordinateNote": "Meridian Gate (Ngo Mon), the map marker for the Imperial City."
-  },
+    "id":  "ATTR_H_03",
+    "destinationId":  "H",
+    "city":  "Hue",
+    "name":  "Hue Imperial City",
+    "address":  "23/8, Phu Xuan Ward, Hue",
+    "googlemapid":  "https://www.google.com/maps/search/?api=1\u0026query=Hoàng+Thành+Huế",
+    "openingHours":  "07:00 - 17:30",
+    "priceVnd":  200000,
+    "priceScope":  "perPerson",
+    "ticketPricesVnd":  {
+                            "adult":  200000,
+                            "child":  40000
+                        },
+    "distanceFromCenter":  {
+                               "distanceKm":  2.6,
+                               "durationMin":  7,
+                               "verificationStatus":  "unverified",
+                               "notes":  "City-center reference point and coordinates are unspecified. The figures are from the article or older data and are unsuitable for inter-site routing."
+                           },
+    "distancesToAttractions":  [
+                                   {
+                                       "toAttractionId":  "ATTR_H_01",
+                                       "distanceKm":  10,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  30,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_04",
+                                       "distanceKm":  4.1,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  13,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_05",
+                                       "distanceKm":  2.1,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  7,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_06",
+                                       "distanceKm":  4.3,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  13,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_07",
+                                       "distanceKm":  2.7,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  9,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_08",
+                                       "distanceKm":  6.2,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  19,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_09",
+                                       "distanceKm":  4.8,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  15,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_10",
+                                       "distanceKm":  2.5,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  8,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   },
+                                   {
+                                       "toAttractionId":  "ATTR_H_02",
+                                       "distanceKm":  4.1,
+                                       "verificationStatus":  "estimated",
+                                       "durationMin":  13,
+                                       "durationVerificationStatus":  "estimated",
+                                       "durationEstimate":  {
+                                                                "transportMode":  "motorcycle",
+                                                                "assumedAverageSpeedKmh":  20,
+                                                                "method":  "ceil(distanceKm / assumedAverageSpeedKmh * 60)",
+                                                                "basis":  "User-requested estimate from existing unverified distance; speed is an assumption, not a measured average.",
+                                                                "excludes":  [
+                                                                                 "parking",
+                                                                                 "stops",
+                                                                                 "traffic delays"
+                                                                             ]
+                                                            },
+                                       "distanceVerificationStatus":  "unverified"
+                                   }
+                               ],
+    "ticketPriceNotes":  "Single admission per person per visit. priceVnd is the adult fare. Children aged 7–12 enter An Dinh Palace free. Other discounts follow applicable rules.",
+    "sources":  [
+                    {
+                        "url":  "https://vbpl.moj.gov.vn/FileData/TW/Lists/vbpq/Attachments/185769/VanBanGoc_55.2025.NQ.HDND.signed.pdf",
+                        "publisher":  "Hue City People\u0027s Council — Resolution 55/2025/NQ-HĐND",
+                        "publishedOn":  "2025-12-25",
+                        "accessedOn":  "2026-11-11",
+                        "fields":  [
+                                       "priceVnd"
+                                   ],
+                        "notes":  "Admission fees are in the resolution appendix. The PDF is indexed but direct access returned HTTP 502."
+                    },
+                    {
+                        "url":  "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
+                        "publisher":  "Vinpearl",
+                        "providedVia":  "backend/app/data/link.txt",
+                        "accessedOn":  "2026-11-11",
+                        "verificationStatus":  "partial",
+                        "accessStatus":  "read",
+                        "fields":  [
+                                       "name",
+                                       "city",
+                                       "address",
+                                       "openingHours",
+                                       "openingHoursBySeason",
+                                       "priceVnd",
+                                       "ticketPricesVnd.adult",
+                                       "ticketPricesVnd.child"
+                                   ],
+                        "notes":  "The address and hours come from Vinpearl. Seasonal schedules are stored separately.",
+                        "reportedValues":  {
+                                               "address":  "23/8, Phu Xuan Ward, Hue",
+                                               "priceVnd":  200000,
+                                               "ticketPricesVnd.adult":  200000,
+                                               "ticketPricesVnd.child":  40000
+                                           }
+                    },
+                    {
+                        "url":  "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=2",
+                        "publisher":  "Hue City public information portal",
+                        "accessedOn":  "2026-12-04",
+                        "fields":  [
+                                       "priceVnd",
+                                       "priceScope"
+                                   ],
+                        "reportedValues":  {
+                                               "priceVnd":  200000,
+                                               "priceScope":  "perPerson"
+                                           }
+                    },
+                    {
+                        "url":  "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
+                        "publisher":  "Hue World Heritage; posted by Phong Dien District Portal",
+                        "accessedOn":  "2026-12-16",
+                        "fields":  [
+                                       "openingHours",
+                                       "openingHoursBySeason"
+                                   ],
+                        "notes":  "Official visitor-hours notice effective 2026-01-04. Summer (Mar 16-Oct 15): ticket counter 06:30-17:30, site entry closes 18:00. Winter (Oct 16-Mar 15): ticket counter 07:00-17:00, site entry closes 17:30. Applied to this Hue World Heritage managed monument."
+                    }
+                ],
+    "openingHoursBySeason":  {
+                                 "summer":  {
+                                                "from":  "03-16",
+                                                "to":  "10-15",
+                                                "hours":  "06:30 - 18:00",
+                                                "ticketSalesHours":  "06:30 - 17:30"
+                                            },
+                                 "winter":  {
+                                                "from":  "10-16",
+                                                "to":  "03-15",
+                                                "hours":  "07:00 - 17:30",
+                                                "ticketSalesHours":  "07:00 - 17:00"
+                                            }
+                             },
+    "openingHoursNote":  "Default openingHours is the winter schedule. Apply openingHoursBySeason for the visit date; source distinguishes ticket sales from site closing.",
+    "preferredSourceUrl":  "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
+    "unverifiedFields":  [
+                             "distanceFromCenter.distanceKm",
+                             "distanceFromCenter.durationMin"
+                         ],
+    "sourceAlignmentStatus":  "partial",
+    "sourceAlignmentNote":  "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
+    "source":  "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do",
+    "sourceNote":  "Reference URL only; see sources, unverifiedFields and enrichmentEvidence for field-level confidence.",
+    "interestTags":  [
+                         "sightseeing",
+                         "culture"
+                     ],
+    "interestTagProvenance":  {
+                                  "method":  "Manual MVP taxonomy based on the named attraction/food experience and M2 source descriptions; not an external rating or a verified travel measurement.",
+                                  "reviewedOn":  "2026-11-12",
+                                  "sourceUrl":  "https://vinpearl.com/vi/dai-noi-hue-huong-dan-tham-quan-tim-ve-dau-an-lich-su-co-do"
+                              },
+    "description":  "The photographs show a tiered citadel gate, cannons displayed under cover and the Flag Tower seen across a lawn. These views include the wider heritage area and should be distinguished from the visitor area inside the Imperial City.",
+    "descriptionProvenance":  {
+                                  "method":  "visual_observation_of_user_supplied_images",
+                                  "images":  [
+                                                 "/images/attractions.HUE/ATTR_H_03_01.jpg",
+                                                 "/images/attractions.HUE/ATTR_H_03_02.jpg",
+                                                 "/images/attractions.HUE/ATTR_H_03_03.jpg"
+                                             ],
+                                  "sourceManifest":  "/images/attractions.HUE/sources.json"
+                              },
+    "descriptionReviewStatus":  "draft_visual_description",
+    "images":  [
+                   {
+                       "url":  "/images/attractions.HUE/ATTR_H_03_01.jpg",
+                       "alt":  "Hue Imperial City",
+                       "sourceUrl":  null,
+                       "sourceType":  "user_original_photo",
+                       "credit":  "Original photo supplied by the user",
+                       "authorName":  null,
+                       "license":  null,
+                       "verificationStatus":  "user_reported"
+                   },
+                   {
+                       "url":  "/images/attractions.HUE/ATTR_H_03_02.jpg",
+                       "alt":  "Hue Imperial City",
+                       "sourceUrl":  null,
+                       "sourceType":  "user_original_photo",
+                       "credit":  "Original photo supplied by the user",
+                       "authorName":  null,
+                       "license":  null,
+                       "verificationStatus":  "user_reported"
+                   },
+                   {
+                       "url":  "/images/attractions.HUE/ATTR_H_03_03.jpg",
+                       "alt":  "Hue Imperial City",
+                       "sourceUrl":  null,
+                       "sourceType":  "user_original_photo",
+                       "credit":  "Original photo supplied by the user",
+                       "authorName":  null,
+                       "license":  null,
+                       "verificationStatus":  "user_reported"
+                   }
+               ],
+    "cityEn":  "Hue",
+    "nameEn":  "Hue Imperial City",
+    "descriptionEn":  "The photographs show a tiered citadel gate, cannons displayed under cover and the Flag Tower seen across a lawn. These views include the wider heritage area and should be distinguished from the visitor area inside the Imperial City.",
+    "addressEn":  "23/8, Phu Xuan Ward, Hue",
+    "openingHoursEn":  "07:00 - 17:30",
+    "intro":  "The Hue Imperial City encloses the former royal palaces and the Forbidden Purple City. It was the seat of the Nguyen court and forms part of the UNESCO-listed Complex of Hue Monuments.",
+    "introEvidence":  "published_text",
+    "introSources":  [
+                         "https://whc.unesco.org/en/list/678"
+                     ],
+    "priceStatus":  "VERIFIED",
+    "priceVerificationStatus":  "verified_public_adult_admission",
+    "priceScopeNotes":  "General admission per adult per visit.",
+    "priceReferences":  [
+                            {
+                                "source":  "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2026/Thang1/000.00.00.K57-55-2025-NQ-HDND-2025-PL1.pdf#page=3",
+                                "status":  "VERIFIED",
+                                "checkedOn":  "2026-12-09",
+                                "scope":  "perPerson",
+                                "note":  "Individual-site admission fee for Hue Imperial City, taken from Hue Resolution 55/2025/NQ-HDND effective 2026-01-04."
+                            }
+                        ],
+    "latitude":  16.46768,
+    "longitude":  107.57918,
+    "coordinateSource":  "https://mapcarta.com/W172657562",
+    "coordinateCheckedOn":  "2026-12-07",
+    "coordinateNote":  "Meridian Gate (Ngo Mon), the map marker for the Imperial City.",
+    "openingHoursEvidence":  {
+                                 "status":  "VERIFIED",
+                                 "sourceUrl":  "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
+                                 "checkedOn":  "2026-12-16",
+                                 "method":  "official_hue_world_heritage_visiting_hours_notice",
+                                 "note":  "Official public notice effective 2026-01-04; seasonal hours transcribed from the visitor-hours section. The source separates ticket counter closing from monument access closing."
+                             }
+},
   {
     "id": "ATTR_H_05",
     "destinationId": "H",
