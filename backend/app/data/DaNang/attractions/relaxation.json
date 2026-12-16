@@ -13,7 +13,7 @@
     "longitude": 107.9947280883789,
     "priceVnd": 1000000,
     "durationMin": 240,
-    "openingHours": null,
+    "openingHours": "08:00 - 17:00",
     "cityEn": "Da Nang",
     "nameEn": "Ba Na Hills",
     "intro": "Ba Na Hills is mapped as a mountain peak. OpenStreetMap records its elevation as 1487 meters.",
@@ -37,7 +37,10 @@
     "interestTags": [
       "relaxation"
     ],
-    "priceSourceUrl": "https://sunworld.vn/vi/banahills/cam-nang-du-lich/bang-gia-ve-va-dich-vu-tai-sun-world-ba-na-hills-nam-2026-19796"
+    "priceSourceUrl": "https://sunworld.vn/vi/banahills/cam-nang-du-lich/bang-gia-ve-va-dich-vu-tai-sun-world-ba-na-hills-nam-2026-19796",
+    "openingHoursEn": "08:00 - 17:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."
   },
   {
     "id": "OTM_VN_48_W630377259",
@@ -53,7 +56,7 @@
     "longitude": 108.22100067138672,
     "priceVnd": 30000,
     "durationMin": 60,
-    "openingHours": null,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Da Nang",
     "nameEn": "Tien Sa Beach",
     "intro": "Tien Sa Beach is mapped as a beach.",
@@ -77,7 +80,10 @@
     ],
     "interestTags": [
       "relaxation"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."
   },
   {
     "id": "OTM_VN_48_W279353637",
@@ -93,7 +99,7 @@
     "longitude": 108.52069854736328,
     "priceVnd": null,
     "durationMin": 60,
-    "openingHours": null,
+    "openingHours": "05:00 - 19:00",
     "cityEn": "Da Nang",
     "nameEn": "Bai Bim",
     "intro": "Bai Bim is mapped as a beach.",
@@ -103,7 +109,11 @@
     ],
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Typical planning allowance for the mapped nature category and site type.",
-    "category": "nature"
+    "category": "nature",
+    "openingHoursEn": "05:00 - 19:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
+    "unverifiedFields": ["openingHours"]
   },
     {
     "planningOpeningHours": "06:00 - 18:00",
@@ -126,7 +136,7 @@
     "coordinateKind": "AREA_POINT",
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": null,
+    "openingHours": "06:00 - 18:00",
     "nameEn": "Mỹ Khê Beach",
     "cityEn": "Da Nang",
     "descriptionVi": "Dải cát ven thành phố là nơi đi dạo, ngắm bình minh và quan sát sinh hoạt ven biển.",
@@ -136,6 +146,9 @@
     ],
     "interestTags": [
       "relaxation"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."
   }
 ]

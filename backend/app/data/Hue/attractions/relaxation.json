@@ -6,7 +6,7 @@
     "name": "Ben Xua Vy Da",
     "address": "alley 73 Nguyen Sinh Cung, Vy Da, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Bến+Xưa+Vỹ+Dạ+Kiệt+73+Nguyễn+Sinh+Cung+Huế",
-    "openingHours": "24/7",
+    "openingHours": "06:00 - 22:00",
     "priceVnd": 0,
     "priceScope": "perPerson",
     "ticketPricesVnd": {
@@ -271,7 +271,7 @@
     "nameEn": "Ben Xua Vy Da",
     "descriptionEn": "A path is lined with plants, flowers and small tables and chairs. Another view opens onto the water under the shade of trees.",
     "addressEn": "alley 73 Nguyen Sinh Cung, Vy Da, Hue",
-    "openingHoursEn": "24/7",
+    "openingHoursEn": "06:00 - 22:00",
     "intro": "Ben Xua Vy Da is a riverside stop on the Perfume River in Hue's Vy Da area. The local travel guide describes paths along the waterfront and small refreshment stalls near the landing.",
     "introEvidence": "published_text",
     "introSources": [
@@ -302,7 +302,8 @@
     "longitude": 107.5948485,
     "coordinateSource": "https://nangtrip.com/activities/ben-xua-vy-da",
     "coordinateCheckedOn": "2026-12-07",
-  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."
 },
   {
     "id": "OTM_H_R7122565",
@@ -318,7 +319,7 @@
     "longitude": 107.81302642822266,
     "priceVnd": 65000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Bach Ma National Park",
     "intro": "Wikidata identifies Bach Ma National Park as a national park.",
@@ -352,15 +353,9 @@
       "status": "ESTIMATED"
     },
     "priceScopeNotes": "Planning range of 50,000–80,000 VND/adult around the 65,000 VND source-reported ticket; confirm current rates and eligibility on site.",
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -377,7 +372,7 @@
     "longitude": 107.58364868164062,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "08:00 - 17:00",
     "cityEn": "Hue",
     "nameEn": "Vien Co Mat - Tam Toa",
     "intro": "Vien Co Mat - Tam Toa is mapped as a museum.",
@@ -407,15 +402,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "08:00 - 17:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -432,7 +421,7 @@
     "longitude": 107.58248901367188,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 7:00 AM–5:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Imperial Academy",
     "intro": "Imperial Academy is mapped as a park.",
@@ -462,15 +451,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 7:00 AM–5:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 }
 ]

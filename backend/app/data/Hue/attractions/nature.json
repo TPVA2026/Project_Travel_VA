@@ -13,7 +13,7 @@
     "longitude": 107.18333435058594,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Dong Ap Bia",
     "intro": "Wikidata identifies Dong Ap Bia as a mountain in Vietnam.",
@@ -44,15 +44,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -69,7 +63,7 @@
     "longitude": 107.2479019165039,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Dong Re Lao Mountain",
     "intro": "Wikidata identifies Dong Re Lao Mountain as a mountain in Vietnam.",
@@ -100,15 +94,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -125,7 +113,7 @@
     "longitude": 107.17488098144531,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Hamburger Hill (Hill 937)",
     "intro": "Hamburger Hill (Hill 937) is mapped as a mountain peak. OpenStreetMap records its elevation as 983 meters.",
@@ -155,15 +143,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -180,7 +162,7 @@
     "longitude": 107.48835754394531,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Waterfall",
     "intro": "Waterfall is mapped as a stretch of rapids.",
@@ -210,15 +192,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -235,7 +211,7 @@
     "longitude": 107.48833465576172,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "A Pat Stream",
     "intro": "A Pat Stream is mapped as a waterfall.",
@@ -265,15 +241,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -290,7 +260,7 @@
     "longitude": 107.21714782714844,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "A Nor waterfall",
     "intro": "A Nor waterfall is mapped as a waterfall.",
@@ -320,15 +290,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -345,7 +309,7 @@
     "longitude": 107.5759506225586,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "The Back Lake",
     "intro": "The Back Lake is mapped as a natural feature.",
@@ -375,15 +339,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -400,7 +358,7 @@
     "longitude": 107.57823181152344,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Phuoc Duyen Cave",
     "intro": "Phuoc Duyen Cave is mapped as a cave.",
@@ -430,15 +388,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -455,7 +407,7 @@
     "longitude": 107.59026336669922,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Ban Mountain",
     "intro": "Ban Mountain is mapped as a mountain peak.",
@@ -485,15 +437,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -510,7 +456,7 @@
     "longitude": 107.59468078613281,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Huu Bat Son",
     "intro": "Huu Bat Son is mapped as a mountain peak.",
@@ -540,15 +486,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -565,7 +505,7 @@
     "longitude": 107.59613037109375,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Ta Bat Son",
     "intro": "Ta Bat Son is mapped as a mountain peak. OpenStreetMap records its elevation as 103 meters.",
@@ -595,15 +535,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -620,7 +554,7 @@
     "longitude": 107.57909393310547,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Quan Tu Mountain",
     "intro": "Quan Tu Mountain is mapped as a mountain peak.",
@@ -650,15 +584,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -675,7 +603,7 @@
     "longitude": 107.57897186279297,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Tho An Mountain",
     "intro": "Tho An Mountain is mapped as a mountain peak.",
@@ -705,15 +633,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -730,7 +652,7 @@
     "longitude": 107.8953628540039,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Nhi Ho Waterfall (Thac Nhi Ho)",
     "intro": "Nhi Ho Waterfall (Thac Nhi Ho) is mapped as a waterfall.",
@@ -760,15 +682,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -785,7 +701,7 @@
     "longitude": 107.89805603027344,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Nhi Ho Waterfall",
     "intro": "Nhi Ho Waterfall is mapped as a waterfall.",
@@ -815,15 +731,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -840,7 +750,7 @@
     "longitude": 107.98932647705078,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "Suoi Voi (Elephant Springs",
     "intro": "Suoi Voi (Elephant Springs is mapped as a waterfall.",
@@ -870,15 +780,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 },
   {
@@ -895,7 +799,7 @@
     "longitude": 107.61392974853516,
     "priceVnd": 25000,
     "durationMin": null,
-    "openingHours": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Hue",
     "nameEn": "My An",
     "intro": "My An is mapped as a hot spring.",
@@ -925,15 +829,9 @@
         "note": "Low-high planning estimate for outdoor access (0–50,000 VND/person), using local visitor fees as a broad benchmark; not site-specific."
       }
     ],
-    "openingHoursEn": "Approx. 6:00 AM–6:00 PM daily (estimated; unverified)",
-    "openingHoursEvidence": {
-      "status": "ESTIMATED",
-      "sourceUrl": "https://phongdien.hue.gov.vn/Portals/0/Uploads/00.00.H57/Nam2026/Thang4/Thong_tin_ve_tham_quan.pdf#page=5",
-      "note": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed. The local monument schedule is only a benchmark, not confirmation for this specific map point.",
-      "checkedOn": "2026-12-09",
-      "method": "category_based_planning_estimate"
-    },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"category_based_planning_estimate","note":"Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting."},
+    "openingHoursNote": "Suggested planning hours based on the attraction type; not confirmed with the venue. Check directly with the venue before visiting.",
   "unverifiedFields": ["openingHours"]
 }
 ]
