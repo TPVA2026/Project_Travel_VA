@@ -1,10 +1,29 @@
-// Vietnam's 34 provincial-level units after the 2025 reorganisation.
-// Display names keep Vietnamese accents ("Hà Nội", "Huế"). Suggestions only:
-// the inputs accept and send any text the user types.
+// The 11 Vietnamese provincial-level units supported by backend/app/data/destinations.json
+// (2025 reorganisation dataset v5.2.0). Display names keep Vietnamese accents ("Hà Nội", "Huế").
+// Suggestions only: the inputs accept and send any text the user types.
 import provinces from "../../data/vietnam-provinces.js";
 
+const SUPPORTED_PROVINCE_CODES = Object.freeze([
+  "01", // Hà Nội (VN_01)
+  "15", // Lào Cai (VN_15)
+  "22", // Quảng Ninh (VN_22)
+  "37", // Ninh Bình (VN_37)
+  "44", // Quảng Trị (VN_44)
+  "46", // Huế (H)
+  "48", // Đà Nẵng (VN_48)
+  "56", // Khánh Hoà / Nha Trang (NT)
+  "68", // Lâm Đồng / Đà Lạt (VN_68)
+  "79", // Hồ Chí Minh (HCM)
+  "91", // An Giang (VN_91)
+]);
+const SUPPORTED_PROVINCE_SET = new Set(SUPPORTED_PROVINCE_CODES);
+
 export const DATASET_VERSION = "v5.2.0";
-export const VIETNAM_PROVINCE_LOCATIONS = Object.freeze(provinces.map(province => Object.freeze({ ...province })));
+export const VIETNAM_PROVINCE_LOCATIONS = Object.freeze(
+  provinces
+    .filter(province => SUPPORTED_PROVINCE_SET.has(province.code))
+    .map(province => Object.freeze({ ...province })),
+);
 export const VIETNAM_PROVINCES = Object.freeze(VIETNAM_PROVINCE_LOCATIONS.map(province => province.name));
 
 export const POPULAR_PROVINCES = Object.freeze(["Hồ Chí Minh", "Hà Nội", "Đà Nẵng", "Huế", "Lâm Đồng"]);
@@ -14,8 +33,7 @@ const ALIASES = {
   "Hà Nội": ["Hanoi", "Ha Noi"],
   "Hồ Chí Minh": ["HCMC", "TP HCM", "Sai Gon", "Saigon", "Ho Chi Minh City", "Ho Chi Minh"],
   "Huế": ["Thua Thien Hue", "Hue"],
-  "Đắk Lắk": ["Daklak", "Dac Lac", "Dak Lak"],
-  "Hải Phòng": ["Haiphong", "Hai Phong"],
+  "Khánh Hoà": ["Nha Trang", "Khanh Hoa", "Khánh Hòa"],
   "Lâm Đồng": ["Da Lat", "Dalat", "Đà Lạt"],
 };
 
@@ -55,7 +73,9 @@ export function allProvincesSorted() {
 }
 
 export function provinceHint(name) {
-  return name === "Lâm Đồng" ? "Da Lat · Vietnam" : "Vietnam";
+  if (name === "Lâm Đồng") return "Da Lat · Vietnam";
+  if (name === "Khánh Hoà") return "Nha Trang · Vietnam";
+  return "Vietnam";
 }
 
 // Names that start with the text first, then names with a later word that starts with it;

@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 import Icon from "../common/Icon.jsx";
 import { allProvincesSorted, foldText, matchProvinces, POPULAR_PROVINCES, provinceHint } from "./provinces";
 
-// Accessible combobox (ARIA 1.2 list autocomplete) over Vietnam's 34 provinces.
+// Accessible combobox (ARIA 1.2 list autocomplete) over the 11 supported Vietnam provinces.
 // The browse panel opens on a user click, on typing, or on ArrowDown / Alt+ArrowDown —
 // not on programmatic or step autofocus. The text is never replaced unless the user
 // picks an option; Enter without a highlighted option keeps its normal meaning

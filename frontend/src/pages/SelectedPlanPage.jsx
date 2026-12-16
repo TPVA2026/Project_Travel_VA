@@ -52,6 +52,7 @@ import {
   getDestinationLabel,
 } from '../services/destinationImages.js'
 import { useAuth } from '../auth/AuthContext.jsx'
+import { SAMPLE_WELCOME_PLAN, SAMPLE_WELCOME_REQUEST } from '../data/sampleWelcomePlan.js'
 
 const STATUS_LABEL = {
   FEASIBLE: 'Feasible',
@@ -148,9 +149,11 @@ export default function SelectedPlanPage() {
   const [params] = useSearchParams()
   const queryId = params.get('id')
   const savedTripId = params.get('trip')
+  const isSampleView = params.get('sample') === 'hue'
+  const isMyTripsView = Boolean(savedTripId) || params.get('from') === 'my-trips'
   const storedId = getSelectedPlanId()
   const [activePlanId, setActivePlanId] = useState(
-    () => savedTripId || queryId || storedId || null
+    () => (isSampleView ? SAMPLE_WELCOME_PLAN.planId : savedTripId || queryId || storedId || null)
   )
 
   const [plan, setPlan] = useState(null)
@@ -218,9 +221,9 @@ export default function SelectedPlanPage() {
     : null
 
   useEffect(() => {
-    const requestedId = savedTripId || queryId
+    const requestedId = isSampleView ? SAMPLE_WELCOME_PLAN.planId : savedTripId || queryId
     if (requestedId && requestedId !== activePlanId) setActivePlanId(requestedId)
-  }, [savedTripId, queryId, activePlanId])
+  }, [isSampleView, savedTripId, queryId, activePlanId])
 
   useEffect(() => {
     setPlacesById(new Map())
@@ -295,7 +298,14 @@ export default function SelectedPlanPage() {
     setError(null)
     try {
       let response
-      if (savedTripId) {
+      if (isSampleView) {
+        response = {
+          data: {
+            ...SAMPLE_WELCOME_PLAN,
+            request: SAMPLE_WELCOME_REQUEST,
+          },
+        }
+      } else if (savedTripId) {
         const localTrip = planSelection.getLocalTrips?.().find(
           (trip) => String(trip.id) === String(savedTripId)
         )
@@ -307,7 +317,15 @@ export default function SelectedPlanPage() {
             ? localTrip.selectedPlan
             : null
         if (validLocalPlan) {
-          response = { data: { ...validLocalPlan, savedTripId: localTrip.savedTripId } }
+          response = {
+            data: {
+              ...validLocalPlan,
+              ...(validLocalPlan.request || localTrip.request
+                ? { request: validLocalPlan.request || localTrip.request }
+                : {}),
+              savedTripId: localTrip.savedTripId ?? validLocalPlan.savedTripId,
+            },
+          }
         } else if (!user) {
           navigate('/signin', { state: { from: `/selected?trip=${encodeURIComponent(savedTripId)}` } })
           setPlan(null)
@@ -327,9 +345,10 @@ export default function SelectedPlanPage() {
       setPinnedStopKey(null)
       const currentSelected = getSelectedPlanId()
       setIsChosen(
-        Boolean(savedTripId) ||
-          currentSelected === response.data.id ||
-          currentSelected === response.data.planId
+        !isSampleView &&
+          (Boolean(savedTripId) ||
+            currentSelected === response.data.id ||
+            currentSelected === response.data.planId)
       )
     } catch (err) {
       if (!mountedRef.current) return
@@ -338,7 +357,7 @@ export default function SelectedPlanPage() {
     } finally {
       if (mountedRef.current) setLoading(false)
     }
-  }, [activePlanId, navigate, savedTripId, user])
+  }, [activePlanId, isSampleView, navigate, savedTripId, user])
 
   useEffect(() => {
     loadPlan()
@@ -474,7 +493,34 @@ export default function SelectedPlanPage() {
       persistEditedCandidateInSession(targetId, updatedPlan, updatedPlan?.evaluation, updatedPlan?.ranking)
       updatePipelineSessionCandidate(targetId, updatedPlan, updatedPlan?.evaluation, updatedPlan?.ranking)
 
-      if (!isChosen) return updatedPlan
+      if (!isChosen || isSampleView) return updatedPlan
+
+      if (savedTripId) {
+        if (user && updatedPlan.savedTripId) {
+          try {
+            const trip = await updateSavedTrip(updatedPlan.savedTripId, updatedPlan)
+            const synced = { ...updatedPlan, savedTripId: trip?.id || updatedPlan.savedTripId }
+            planSelection.saveCurrentTripSnapshot?.({
+              id: savedTripId,
+              selectedPlan: synced,
+              savedTripId: synced.savedTripId,
+              preserveActiveSession: true,
+            })
+            return synced
+          } catch (err) {
+            if (mountedRef.current) {
+              setActionMessage(err?.message || 'The edit was applied locally but could not sync to cloud.')
+            }
+          }
+        }
+        planSelection.saveCurrentTripSnapshot?.({
+          id: savedTripId,
+          selectedPlan: updatedPlan,
+          savedTripId: updatedPlan.savedTripId,
+          preserveActiveSession: true,
+        })
+        return updatedPlan
+      }
 
       if (user) {
         try {
@@ -513,7 +559,7 @@ export default function SelectedPlanPage() {
       planSelection.saveCurrentTripSnapshot?.({ selectedPlan: updatedPlan })
       return updatedPlan
     },
-    [activePlanId, isChosen, user]
+    [activePlanId, isChosen, isSampleView, savedTripId, user]
   )
 
   const handleEditStop = async (dayNumber, activity, stopIndex = null) => {
@@ -845,12 +891,14 @@ export default function SelectedPlanPage() {
     }
     return (
       <div className="selected-page-container">
-        <TripProgress currentStep={3} sticky={false} />
+        {!isMyTripsView && <TripProgress currentStep={3} sticky={false} />}
         <div className="empty-chosen-view">
           <span className="empty-chosen-icon" aria-hidden="true">
             <Icon name="compass" size={34} />
           </span>
-          <p className="page-eyebrow">Step 3 of 3 · Review</p>
+          <p className="page-eyebrow">
+            {isMyTripsView ? 'Saved itinerary · My Trips' : 'Step 3 of 3 · Review'}
+          </p>
           <h1>Your next trip starts here</h1>
           <p className="muted">
             {hasCachedResults
@@ -935,14 +983,26 @@ export default function SelectedPlanPage() {
   return (
     <div className={`selected-page-container${isChosen ? ' is-chosen' : ''}`}>
       <Fireworks active={celebrate} onDone={() => setCelebrate(false)} />
-      <nav className="page-back no-print" aria-label="Breadcrumb">
-        <Link to="/results" className="back-link">
+      <nav
+        className={`page-back no-print${isMyTripsView || isSampleView ? ' page-back--split current-trip-bar' : ''}`}
+        aria-label="Breadcrumb"
+      >
+        <Link
+          to={isSampleView ? '/welcome' : isMyTripsView ? '/my-trips' : '/results'}
+          className="back-link"
+        >
           <Icon name="arrowLeft" size={16} />
-          Back to compare plans
+          {isSampleView ? 'Back to Welcome' : isMyTripsView ? 'Back to My Trips' : 'Back to compare plans'}
         </Link>
+        {(isMyTripsView || isSampleView) && (
+          <Link to={planSelection.getCurrentTripResumePath()} className="current-trip-bar-link">
+            <span>Back to your current trip</span>
+            <Icon name="arrowRight" size={16} />
+          </Link>
+        )}
       </nav>
 
-      <TripProgress currentStep={3} sticky={false} />
+      {!isMyTripsView && !isSampleView && <TripProgress currentStep={3} sticky={false} />}
 
       {loading && (
         <Loading message="Loading daily activity timeline, attractions, and dining..." />
@@ -1020,7 +1080,8 @@ export default function SelectedPlanPage() {
 
               <div className="selected-hero-copy">
                 <p className="page-eyebrow">
-                  Step 3 of 3 · {destinationLabel || 'Your destination'}
+                  {isSampleView ? 'Sample itinerary' : isMyTripsView ? 'Saved itinerary' : 'Step 3 of 3'} ·{' '}
+                  {destinationLabel || 'Your destination'}
                 </p>
                 <h1 className="selected-hero-title">{plan.title}</h1>
                 <div className="selected-hero-status-row">
@@ -1069,10 +1130,12 @@ export default function SelectedPlanPage() {
               )}
 
               <div className="selected-hero-secondary">
-                <Link to="/results" className="btn btn-outline btn-sm selected-summary-back">
-                  <Icon name="swap" size={14} />
-                  Back to compare plans
-                </Link>
+                {!isMyTripsView && (
+                  <Link to="/results" className="btn btn-outline btn-sm selected-summary-back">
+                    <Icon name="swap" size={14} />
+                    Back to compare plans
+                  </Link>
+                )}
                 <div className="intro-actions">
                   <button
                     type="button"

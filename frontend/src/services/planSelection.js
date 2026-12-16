@@ -203,6 +203,7 @@ export function saveCurrentTripSnapshot({
   pipeline,
   selectedPlan,
   savedTripId,
+  preserveActiveSession = false,
 } = {}) {
   const session = getSessionStorage()
   const local = getLocalStorage()
@@ -264,7 +265,9 @@ export function saveCurrentTripSnapshot({
   }
 
   try {
-    session?.setItem(CURRENT_TRIP_ID_KEY, resolvedId)
+    if (!preserveActiveSession) {
+      session?.setItem(CURRENT_TRIP_ID_KEY, resolvedId)
+    }
   } catch {
     // Ignore sessionStorage errors
   }
@@ -284,6 +287,22 @@ export function saveCurrentTripSnapshot({
  * @param {string} tripId
  * @returns {object|null}
  */
+export function updateLocalTripSessionPlan(tripId, rawSessionPlan) {
+  if (tripId == null || !rawSessionPlan) return null
+  const trips = getLocalTrips()
+  const index = trips.findIndex((item) => String(item.id) === String(tripId))
+  if (index < 0) return null
+  const updated = {
+    ...trips[index],
+    rawSessionPlan,
+    updatedAt: new Date().toISOString(),
+  }
+  const nextTrips = [...trips]
+  nextTrips[index] = updated
+  writeLocalTrips(nextTrips)
+  return updated
+}
+
 export function openLocalTrip(tripId) {
   if (tripId == null) return null
   const trip = getLocalTrips().find((item) => String(item.id) === String(tripId)) || null
@@ -396,6 +415,20 @@ export function hasActiveDraftOrTrip() {
       session?.getItem(AI_PLAN_KEY)
   )
   return hasSessionDraft || Boolean(getSelectedPlan())
+}
+
+/**
+ * Resolve the route to resume the user's current trip (`/results` if an AI
+ * plan session exists, otherwise Step 1 `/`).
+ * @returns {string}
+ */
+export function getCurrentTripResumePath() {
+  const session = getSessionStorage()
+  const aiPlan = readJson(session, AI_PLAN_KEY)
+  if (aiPlan?.pipeline?.generator === 'sample') {
+    return '/'
+  }
+  return aiPlan ? '/results' : '/'
 }
 
 /**

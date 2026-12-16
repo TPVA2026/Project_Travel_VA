@@ -14,7 +14,7 @@ const startSoon = today;
 const endSoon = addDaysIso(today, MAX_TRIP_DAYS - 1);
 
 // DOM-level integration: departure and destination open a city picker on click
-// (not autofocus), suggest the 34 provinces as you type, and never require a list value.
+// (not autofocus), suggest the 11 supported provinces as you type, and never require a list value.
 test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; free text sent as typed", async () => {
   const runtimeErrors = [];
   const virtualConsole = new VirtualConsole();
@@ -114,7 +114,7 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     assert.equal(departure.value, "");
     assert.equal(doc.querySelector('[aria-label="Clear departing from"]'), null);
 
-    // A user click opens the browse panel: popular (5) then all 34, A–Z.
+    // A user click opens the browse panel: popular (5) then all 11 supported provinces, A–Z.
     await clickField("departureLocation");
     assert.equal(departure.getAttribute("aria-expanded"), "true");
     assert.equal(listShown("departureLocation"), true);
@@ -122,7 +122,7 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     assert.deepEqual(sectionNames("departureLocation", "popular"), [...POPULAR_PROVINCES]);
     assert.equal(heading("departureLocation", "all"), "All provinces & cities");
     assert.deepEqual(sectionNames("departureLocation", "all"), allProvincesSorted());
-    assert.equal(sectionNames("departureLocation", "all").length, 34);
+    assert.equal(sectionNames("departureLocation", "all").length, 11);
     const lamDongHint = [...doc.querySelectorAll("#departureLocation-suggestions [data-section=\"popular\"] [role=\"option\"]")]
       .find(node => node.querySelector(".request-city-name")?.textContent === "Lâm Đồng")
       ?.querySelector(".request-city-hint")?.textContent;
@@ -161,8 +161,8 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     assert.equal(doc.getElementById("departureLocation-suggestions-popular"), null, "No section headers while typing");
     assert.equal(departure.value, "h", "Never auto-filled");
     assert.equal(departure.hasAttribute("aria-activedescendant"), false, "Nothing preselected");
-    await fill("departureLocation", "HÀ");
-    assert.deepEqual(optionNames("departureLocation"), ["Hà Nội", "Hà Tĩnh", "Hải Phòng"]);
+    await fill("departureLocation", "H");
+    assert.deepEqual(optionNames("departureLocation"), ["Hà Nội", "Hồ Chí Minh", "Huế", "Khánh Hoà"]);
 
     // Keyboard: ArrowDown highlights, Enter picks the highlighted option and stays on the question.
     await key("departureLocation", "ArrowDown");
@@ -170,7 +170,7 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     assert.equal(departure.getAttribute("aria-activedescendant"), "departureLocation-suggestions-1");
     assert.equal(doc.getElementById("departureLocation-suggestions-1").getAttribute("aria-selected"), "true");
     await key("departureLocation", "Enter");
-    assert.equal(departure.value, "Hà Tĩnh");
+    assert.equal(departure.value, "Hồ Chí Minh");
     assert.deepEqual(visible(), [0], "Picking does not submit the step");
     assert.equal(listShown("departureLocation"), false);
 
@@ -198,11 +198,11 @@ test("M1 city picker: opens on click, typing or ArrowDown, not on autofocus; fre
     assert.equal(listShown("destination"), true);
     assert.equal(heading("destination", "popular"), "Popular destinations");
     assert.deepEqual(sectionNames("destination", "popular"), [...POPULAR_PROVINCES]);
-    assert.equal(sectionNames("destination", "all").length, 34);
+    assert.equal(sectionNames("destination", "all").length, 11);
 
     await fill("destination", "hu");
     const huOptions = optionNames("destination");
-    assert.deepEqual(huOptions.slice(0, 2), ["Huế", "Hưng Yên"]);
+    assert.deepEqual(huOptions, ["Huế"]);
     noWards(huOptions);
     await actOn(() => doc.getElementById("destination-suggestions-0").click());
     assert.equal(destination.value, "Huế");

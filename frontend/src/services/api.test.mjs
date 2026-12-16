@@ -1137,14 +1137,19 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
     assert.ok(doc.querySelector('[data-testid="candidate-recommended-p-feasible"]'))
     assert.equal(doc.querySelector('[data-testid="candidate-recommended-p-unverified"]'), null)
     assert.equal(doc.querySelector('[data-testid="candidate-recommended-p-infeasible"]'), null)
+    // Numeric rank and score are never shown in comparison cards.
+    assert.equal(doc.querySelector('.card-why-rank'), null)
+    assert.doesNotMatch(doc.body.textContent, /Rank #\d+/)
+    assert.doesNotMatch(doc.body.textContent, /80\.0\/100/)
 
     // Known vs unknown costs are never conflated.
     assert.match(doc.body.textContent, /Total cost/)
     assert.match(doc.body.textContent, /Known costs · partial/)
     assert.doesNotMatch(doc.body.textContent, /Unverified 1 cost item/)
 
-    // Routing evidence is summarised per candidate on the card.
-    assert.match(doc.body.textContent, /Route: 2\/2 legs verified/)
+    // Check note alerts (Busy day / Limited flexibility / Needs review boxes) are hidden in comparison cards.
+    assert.equal(doc.querySelector('.card-calm-notes'), null)
+    assert.doesNotMatch(doc.body.textContent, /Busy day:|Limited flexibility:/)
 
     // INFEASIBLE cannot be selected and is never called verified/recommended.
     const infeasibleCard = [...doc.querySelectorAll('.plan-card')].find((node) => node.textContent.includes('Not feasible'))

@@ -8,8 +8,8 @@ import ErrorMessage from '../components/common/ErrorMessage.jsx'
 import {
   deleteLocalTrip,
   deriveTripTitle,
+  getCurrentTripResumePath,
   getLocalTrips,
-  openLocalTrip,
   resetCurrentTrip,
 } from '../services/planSelection.js'
 import { getDestinationLabel, getDestinationMedia } from '../services/destinationImages.js'
@@ -290,28 +290,30 @@ export default function MyTripsPage() {
   }
 
   const handleOpenItinerary = (trip) => {
-    if (trip.isLocal) {
-      openLocalTrip(trip.localId)
-      const planId = trip.selectedPlan?.planId || trip.selectedPlan?.id
-      if (planId) {
-        navigate(`/selected?id=${encodeURIComponent(planId)}`)
-      } else if (trip.savedTripId) {
-        navigate(`/selected?trip=${encodeURIComponent(trip.savedTripId)}`)
-      } else {
-        navigate('/selected')
-      }
+    const tripKey = trip.isLocal ? (trip.localId || trip.savedTripId) : trip.savedTripId
+    if (tripKey) {
+      navigate(`/selected?trip=${encodeURIComponent(tripKey)}`)
       return
     }
-    if (trip.savedTripId) {
-      navigate(`/selected?trip=${encodeURIComponent(trip.savedTripId)}`)
-    }
+    const planId = trip.selectedPlan?.planId || trip.selectedPlan?.id
+    navigate(
+      planId ? `/selected?id=${encodeURIComponent(planId)}&from=my-trips` : '/selected?from=my-trips'
+    )
   }
 
   const destinationCount = new Set(trips.map((trip) => trip.destination).filter(Boolean)).size
   const latestTrip = trips[0]
+  const currentTripPath = getCurrentTripResumePath()
 
   return (
     <section className="my-trips-page">
+      <nav className="page-back current-trip-bar no-print" aria-label="Return to current trip">
+        <Link to={currentTripPath} className="current-trip-bar-link">
+          <Icon name="arrowLeft" size={16} />
+          <span>Back to your current trip</span>
+        </Link>
+        <span className="current-trip-bar-hint">Continue planning where you left off</span>
+      </nav>
       <header className="my-trips-hero">
         <div className="my-trips-hero-copy">
           <p className="page-eyebrow">My Trips</p>
