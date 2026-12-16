@@ -301,8 +301,9 @@
     "latitude": 16.4770521,
     "longitude": 107.5948485,
     "coordinateSource": "https://nangtrip.com/activities/ben-xua-vy-da",
-    "coordinateCheckedOn": "2026-12-07"
-  },
+    "coordinateCheckedOn": "2026-12-07",
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+},
   {
     "id": "OTM_H_R7122565",
     "destinationId": "H",
@@ -359,8 +360,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W695810698",
     "destinationId": "H",
@@ -413,8 +415,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W531031518",
     "destinationId": "H",
@@ -467,6 +470,7 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  }
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+}
 ]

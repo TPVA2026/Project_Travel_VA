@@ -51,8 +51,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N8213632817",
     "destinationId": "H",
@@ -105,8 +106,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N8218999117",
     "destinationId": "H",
@@ -159,8 +161,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7150243385",
     "destinationId": "H",
@@ -213,8 +216,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W859265185",
     "destinationId": "H",
@@ -267,8 +271,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5406339024",
     "destinationId": "H",
@@ -321,8 +326,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5323088722",
     "destinationId": "H",
@@ -375,8 +381,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5841556640",
     "destinationId": "H",
@@ -429,8 +436,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W161714451",
     "destinationId": "H",
@@ -485,8 +493,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4969684721",
     "destinationId": "H",
@@ -539,8 +548,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4934339622",
     "destinationId": "H",
@@ -586,8 +596,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W172802373",
     "destinationId": "H",
@@ -640,8 +651,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W695949048",
     "destinationId": "H",
@@ -694,8 +706,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W531031566",
     "destinationId": "H",
@@ -748,8 +761,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W285990349",
     "destinationId": "H",
@@ -802,8 +816,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314501321",
     "destinationId": "H",
@@ -856,8 +871,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W172763420",
     "destinationId": "H",
@@ -910,8 +926,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_Q66213344",
     "destinationId": "H",
@@ -964,8 +981,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W531031548",
     "destinationId": "H",
@@ -1018,8 +1036,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W617944737",
     "destinationId": "H",
@@ -1072,8 +1091,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612027",
     "destinationId": "H",
@@ -1126,8 +1146,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295611826",
     "destinationId": "H",
@@ -1180,8 +1201,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295611827",
     "destinationId": "H",
@@ -1234,8 +1256,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5285954623",
     "destinationId": "H",
@@ -1281,8 +1304,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612029",
     "destinationId": "H",
@@ -1335,8 +1359,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4603986390",
     "destinationId": "H",
@@ -1389,8 +1414,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7199631609",
     "destinationId": "H",
@@ -1443,8 +1469,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7606715295",
     "destinationId": "H",
@@ -1497,8 +1524,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7606715213",
     "destinationId": "H",
@@ -1551,8 +1579,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4509981891",
     "destinationId": "H",
@@ -1605,8 +1634,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4510048591",
     "destinationId": "H",
@@ -1659,8 +1689,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4597354989",
     "destinationId": "H",
@@ -1713,8 +1744,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295611828",
     "destinationId": "H",
@@ -1767,8 +1799,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295611829",
     "destinationId": "H",
@@ -1821,8 +1854,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295611831",
     "destinationId": "H",
@@ -1875,8 +1909,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4314519789",
     "destinationId": "H",
@@ -1929,8 +1964,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N2741677429",
     "destinationId": "H",
@@ -2004,8 +2040,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6507664485",
     "destinationId": "H",
@@ -2058,8 +2095,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7030069085",
     "destinationId": "H",
@@ -2112,8 +2150,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N2392676528",
     "destinationId": "H",
@@ -2166,8 +2205,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6533792207",
     "destinationId": "H",
@@ -2220,8 +2260,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5293333321",
     "destinationId": "H",
@@ -2274,8 +2315,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W690841004",
     "destinationId": "H",
@@ -2328,8 +2370,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W617437880",
     "destinationId": "H",
@@ -2382,8 +2425,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W285990345",
     "destinationId": "H",
@@ -2436,8 +2480,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W285990344",
     "destinationId": "H",
@@ -2490,8 +2535,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W285990348",
     "destinationId": "H",
@@ -2544,8 +2590,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W285990343",
     "destinationId": "H",
@@ -2598,8 +2645,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6968644586",
     "destinationId": "H",
@@ -2652,8 +2700,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5291054227",
     "destinationId": "H",
@@ -2706,8 +2755,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7244106590",
     "destinationId": "H",
@@ -2760,8 +2810,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6338347813",
     "destinationId": "H",
@@ -2814,8 +2865,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6198418687",
     "destinationId": "H",
@@ -2868,8 +2920,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6198497624",
     "destinationId": "H",
@@ -2922,8 +2975,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5449523521",
     "destinationId": "H",
@@ -2976,8 +3030,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4601507798",
     "destinationId": "H",
@@ -3030,8 +3085,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7103267385",
     "destinationId": "H",
@@ -3084,8 +3140,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7973115090",
     "destinationId": "H",
@@ -3138,8 +3195,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5285954624",
     "destinationId": "H",
@@ -3186,8 +3244,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4430357690",
     "destinationId": "H",
@@ -3240,8 +3299,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314525123",
     "destinationId": "H",
@@ -3294,8 +3354,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7453466433",
     "destinationId": "H",
@@ -3348,8 +3409,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326782724",
     "destinationId": "H",
@@ -3402,8 +3464,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326782725",
     "destinationId": "H",
@@ -3456,8 +3519,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7489108686",
     "destinationId": "H",
@@ -3510,8 +3574,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4551047991",
     "destinationId": "H",
@@ -3564,8 +3629,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153421",
     "destinationId": "H",
@@ -3618,8 +3684,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153424",
     "destinationId": "H",
@@ -3663,8 +3730,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5965986499",
     "destinationId": "H",
@@ -3710,8 +3778,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299123826",
     "destinationId": "H",
@@ -3764,8 +3833,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4938348921",
     "destinationId": "H",
@@ -3818,8 +3888,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153427",
     "destinationId": "H",
@@ -3872,8 +3943,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4709651590",
     "destinationId": "H",
@@ -3918,8 +3990,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5291053929",
     "destinationId": "H",
@@ -3972,8 +4045,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7141792885",
     "destinationId": "H",
@@ -4019,8 +4093,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299123831",
     "destinationId": "H",
@@ -4073,8 +4148,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4709613791",
     "destinationId": "H",
@@ -4127,8 +4203,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6635002185",
     "destinationId": "H",
@@ -4181,8 +4258,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5304068621",
     "destinationId": "H",
@@ -4235,8 +4313,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5304068821",
     "destinationId": "H",
@@ -4282,8 +4361,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4761370722",
     "destinationId": "H",
@@ -4336,8 +4416,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5285788321",
     "destinationId": "H",
@@ -4390,8 +4471,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153021",
     "destinationId": "H",
@@ -4444,8 +4526,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153030",
     "destinationId": "H",
@@ -4498,8 +4581,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W695810763",
     "destinationId": "H",
@@ -4552,8 +4636,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W695949060",
     "destinationId": "H",
@@ -4606,8 +4691,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W695810733",
     "destinationId": "H",
@@ -4660,8 +4746,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5293333022",
     "destinationId": "H",
@@ -4714,8 +4801,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5293332826",
     "destinationId": "H",
@@ -4768,8 +4856,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W531031513",
     "destinationId": "H",
@@ -4822,8 +4911,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5291054241",
     "destinationId": "H",
@@ -4876,8 +4966,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6228389685",
     "destinationId": "H",
@@ -4930,8 +5021,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5291053921",
     "destinationId": "H",
@@ -4984,8 +5076,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5285408226",
     "destinationId": "H",
@@ -5038,8 +5131,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5322030726",
     "destinationId": "H",
@@ -5092,8 +5186,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5323669423",
     "destinationId": "H",
@@ -5146,8 +5241,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314360724",
     "destinationId": "H",
@@ -5200,8 +5296,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314360728",
     "destinationId": "H",
@@ -5254,8 +5351,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5323683221",
     "destinationId": "H",
@@ -5308,8 +5406,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314360729",
     "destinationId": "H",
@@ -5362,8 +5461,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326790726",
     "destinationId": "H",
@@ -5416,8 +5516,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326854421",
     "destinationId": "H",
@@ -5470,8 +5571,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326854221",
     "destinationId": "H",
@@ -5524,8 +5626,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612024",
     "destinationId": "H",
@@ -5578,8 +5681,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295611823",
     "destinationId": "H",
@@ -5632,8 +5736,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326790724",
     "destinationId": "H",
@@ -5686,8 +5791,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314360725",
     "destinationId": "H",
@@ -5740,8 +5846,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314371123",
     "destinationId": "H",
@@ -5794,8 +5901,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314360726",
     "destinationId": "H",
@@ -5848,8 +5956,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314371122",
     "destinationId": "H",
@@ -5902,8 +6011,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326810022",
     "destinationId": "H",
@@ -5956,8 +6066,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326790725",
     "destinationId": "H",
@@ -6010,8 +6121,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326854222",
     "destinationId": "H",
@@ -6064,8 +6176,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326854021",
     "destinationId": "H",
@@ -6118,8 +6231,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7223194686",
     "destinationId": "H",
@@ -6172,8 +6286,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4196506889",
     "destinationId": "H",
@@ -6226,8 +6341,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4342033991",
     "destinationId": "H",
@@ -6280,8 +6396,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W172763427",
     "destinationId": "H",
@@ -6334,8 +6451,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W695810789",
     "destinationId": "H",
@@ -6388,8 +6506,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W618267901",
     "destinationId": "H",
@@ -6442,8 +6561,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W239568223",
     "destinationId": "H",
@@ -6496,8 +6616,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W172763419",
     "destinationId": "H",
@@ -6550,8 +6671,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W285990346",
     "destinationId": "H",
@@ -6604,8 +6726,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4509981892",
     "destinationId": "H",
@@ -6658,8 +6781,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4509995591",
     "destinationId": "H",
@@ -6712,8 +6836,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5314533321",
     "destinationId": "H",
@@ -6766,8 +6891,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W617944738",
     "destinationId": "H",
@@ -6820,8 +6946,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W617991266",
     "destinationId": "H",
@@ -6874,8 +7001,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5841077608",
     "destinationId": "H",
@@ -6928,8 +7056,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5325306721",
     "destinationId": "H",
@@ -6982,8 +7111,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295611830",
     "destinationId": "H",
@@ -7036,8 +7166,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7244110586",
     "destinationId": "H",
@@ -7090,8 +7221,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326810421",
     "destinationId": "H",
@@ -7144,8 +7276,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7148187186",
     "destinationId": "H",
@@ -7198,8 +7331,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5512663324",
     "destinationId": "H",
@@ -7252,8 +7386,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153422",
     "destinationId": "H",
@@ -7306,8 +7441,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5236780093",
     "destinationId": "H",
@@ -7360,8 +7496,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5291054235",
     "destinationId": "H",
@@ -7414,8 +7551,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7242693686",
     "destinationId": "H",
@@ -7461,8 +7599,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326810422",
     "destinationId": "H",
@@ -7515,8 +7654,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4418432010",
     "destinationId": "H",
@@ -7569,8 +7709,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4694613691",
     "destinationId": "H",
@@ -7623,8 +7764,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5587512421",
     "destinationId": "H",
@@ -7677,8 +7819,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4549033989",
     "destinationId": "H",
@@ -7731,8 +7874,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4672217692",
     "destinationId": "H",
@@ -7785,8 +7929,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326790723",
     "destinationId": "H",
@@ -7839,8 +7984,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326790722",
     "destinationId": "H",
@@ -7893,8 +8039,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326810021",
     "destinationId": "H",
@@ -7947,8 +8094,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299123828",
     "destinationId": "H",
@@ -8001,8 +8149,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299154421",
     "destinationId": "H",
@@ -8055,8 +8204,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153425",
     "destinationId": "H",
@@ -8109,8 +8259,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153423",
     "destinationId": "H",
@@ -8163,8 +8314,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299123825",
     "destinationId": "H",
@@ -8217,8 +8369,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153023",
     "destinationId": "H",
@@ -8271,8 +8424,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299123827",
     "destinationId": "H",
@@ -8318,8 +8472,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5304068222",
     "destinationId": "H",
@@ -8372,8 +8527,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5299153430",
     "destinationId": "H",
@@ -8426,8 +8582,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5236780092",
     "destinationId": "H",
@@ -8480,8 +8637,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7208621585",
     "destinationId": "H",
@@ -8534,8 +8692,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7207976985",
     "destinationId": "H",
@@ -8588,8 +8747,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary."
-  },
+    "openingHoursNote": "Typical market-access estimate; individual stalls and night-market schedules vary.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5285408225",
     "destinationId": "H",
@@ -8642,8 +8802,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5291054021",
     "destinationId": "H",
@@ -8696,8 +8857,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5285398524",
     "destinationId": "H",
@@ -8750,8 +8912,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612022",
     "destinationId": "H",
@@ -8804,8 +8967,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612321",
     "destinationId": "H",
@@ -8858,8 +9022,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612023",
     "destinationId": "H",
@@ -8912,8 +9077,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612025",
     "destinationId": "H",
@@ -8966,8 +9132,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612124",
     "destinationId": "H",
@@ -9020,8 +9187,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5125830621",
     "destinationId": "H",
@@ -9074,8 +9242,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5326782723",
     "destinationId": "H",
@@ -9128,8 +9297,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4934339921",
     "destinationId": "H",
@@ -9182,8 +9352,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612030",
     "destinationId": "H",
@@ -9229,8 +9400,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4935194821",
     "destinationId": "H",
@@ -9276,8 +9448,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5295612028",
     "destinationId": "H",
@@ -9323,8 +9496,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ."
-  },
+    "openingHoursNote": "Typical daytime heritage-site window; seasonal schedules and ticket-counter closing times may differ.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W218427614",
     "destinationId": "H",
@@ -9377,8 +9551,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_W683633953",
     "destinationId": "H",
@@ -9431,8 +9606,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5320014321",
     "destinationId": "H",
@@ -9485,8 +9661,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5320014421",
     "destinationId": "H",
@@ -9539,8 +9716,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N6181892185",
     "destinationId": "H",
@@ -9593,8 +9771,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4693171289",
     "destinationId": "H",
@@ -9647,8 +9826,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5302765921",
     "destinationId": "H",
@@ -9701,8 +9881,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7372876886",
     "destinationId": "H",
@@ -9755,8 +9936,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4708238491",
     "destinationId": "H",
@@ -9809,8 +9991,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5320014222",
     "destinationId": "H",
@@ -9863,8 +10046,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7247234085",
     "destinationId": "H",
@@ -9917,8 +10101,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7042313286",
     "destinationId": "H",
@@ -9971,8 +10156,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5141997521",
     "destinationId": "H",
@@ -10025,8 +10211,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7042310586",
     "destinationId": "H",
@@ -10079,8 +10266,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N7410126185",
     "destinationId": "H",
@@ -10133,8 +10321,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4171968896",
     "destinationId": "H",
@@ -10190,8 +10379,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only."
-  },
+    "openingHoursNote": "No venue-specific schedule found; public-area access is assumed for planning only.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N4943668921",
     "destinationId": "H",
@@ -10244,8 +10434,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5594232527",
     "destinationId": "H",
@@ -10298,8 +10489,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N8505886517",
     "destinationId": "H",
@@ -10352,8 +10544,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5594253423",
     "destinationId": "H",
@@ -10406,8 +10599,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N8385783217",
     "destinationId": "H",
@@ -10460,8 +10654,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N5647688721",
     "destinationId": "H",
@@ -10514,8 +10709,9 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  },
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+},
   {
     "id": "OTM_H_N8357325318",
     "destinationId": "H",
@@ -10568,6 +10764,7 @@
       "checkedOn": "2026-12-09",
       "method": "category_based_planning_estimate"
     },
-    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed."
-  }
+    "openingHoursNote": "Daylight-access estimate for an outdoor site; access rules and seasonal conditions are not confirmed.",
+  "unverifiedFields": ["openingHours"]
+}
 ]

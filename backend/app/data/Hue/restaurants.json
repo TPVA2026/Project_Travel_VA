@@ -418,8 +418,9 @@
     "openingHoursEn": "11:00 - 20:00",
     "priceDisplayEn": "35,000 VND",
     "avgPricePerPersonVnd": 35000,
-    "priceStatus": "VERIFIED"
-  },
+    "priceStatus": "VERIFIED",
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+},
   {
     "id": "REST_H_02",
     "menu": {
@@ -1185,8 +1186,9 @@
     "preferredSourceUrl": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Bun-Giam-Nuoc-chan-cau-Gia-Hoi.html/pid/3957/cid/383",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
-    ],
+      "distanceFromCenter.durationMin",
+    "openingHours"
+  ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Dữ liệu ưu tiên link trong link.txt; unverifiedFields là các trường chưa được link này xác nhận. Nguồn khác vẫn được giữ nguyên để đối chiếu.",
     "priceDisplay": "35,000 - 40,000 VND/bowl",
@@ -1264,8 +1266,9 @@
     "descriptionEn": "The noodle bowl is shown with vegetables and translucent toppings. The storefront sign names the dish, and low seating sits near the entrance.",
     "addressEn": "02 Chi Lang, Phu Cat Ward, Hue",
     "openingHoursEn": "15:00 - 18:00",
-    "priceDisplayEn": "35,000 - 40,000 VND/bowl"
-  },
+    "priceDisplayEn": "35,000 - 40,000 VND/bowl",
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+},
   {
     "id": "REST_H_04",
     "menu": {
@@ -1712,8 +1715,9 @@
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/dung-chan-tai-com-hen-hoa-dong-quan-ngon-khong-the-bo-qua-khi-den-hue-2377",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
-    ],
+      "distanceFromCenter.durationMin",
+    "openingHours"
+  ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
     "priceDisplay": "7,000 - 10,000 VND",
@@ -1786,8 +1790,9 @@
     "descriptionEn": "The small storefront advertises Hoa Dong and its clam dishes. The food photos show bowls with clams, vegetables and toppings.",
     "addressEn": "64 alley 7 Ung Binh, Hue",
     "openingHoursEn": "07:00 - 22:00",
-    "priceDisplayEn": "7,000 - 10,000 VND"
-  },
+    "priceDisplayEn": "7,000 - 10,000 VND",
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+},
   {
     "id": "REST_H_05",
     "menu": {
@@ -2175,8 +2180,9 @@
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/quan-me-keo-kham-pha-quan-bun-bo-hue-70-nam-luon-dong-nghet-khach-o-vung-dat-co-do-2322",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
-    ],
+      "distanceFromCenter.durationMin",
+    "openingHours"
+  ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Dữ liệu ưu tiên link trong link.txt; unverifiedFields là các trường chưa được link này xác nhận. Nguồn khác vẫn được giữ nguyên để đối chiếu.",
     "priceDisplay": "25,000 - 60,000 VND/bowl",
@@ -2250,8 +2256,9 @@
     "descriptionEn": "The noodle bowls in the photos have orange-red broth, meat and herbs, with vegetables and small bowls of seasoning or dipping sauce on the side.",
     "addressEn": "20 Bach Dang, Hue",
     "openingHoursEn": "06:00 - 10:00",
-    "priceDisplayEn": "25,000 - 60,000 VND/bowl"
-  },
+    "priceDisplayEn": "25,000 - 60,000 VND/bowl",
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+},
   {
     "id": "REST_H_06",
     "menu": {
@@ -2795,8 +2802,9 @@
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/ghe-ngay-quan-com-chan-de-thuong-thuc-com-nieu-mang-huong-vi-ky-uc-2391",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
-    ],
+      "distanceFromCenter.durationMin",
+    "openingHours"
+  ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
     "priceDisplay": "50,000 - 250,000 VND",
@@ -2870,8 +2878,9 @@
     "descriptionEn": "The storefront has an arched doorway flanked by plants. The photos show a family-style meal with clay pots, bowls and shared dishes.",
     "addressEn": "1 Nguyen Thai Hoc, Hue",
     "openingHoursEn": "08:00 - 22:00",
-    "priceDisplayEn": "50,000 - 250,000 VND"
-  },
+    "priceDisplayEn": "50,000 - 250,000 VND",
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+},
   {
     "id": "REST_H_07",
     "menu": {
@@ -3447,8 +3456,9 @@
     "preferredSourceUrl": "https://mia.vn/cam-nang-du-lich/top-quan-banh-mi-hue-ngon-21438",
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
-      "distanceFromCenter.durationMin"
-    ],
+      "distanceFromCenter.durationMin",
+    "openingHours"
+  ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "Links in link.txt take precedence. unverifiedFields lists what they did not confirm. Other sources remain for comparison.",
     "priceDisplay": "10,000 - 25,000 VND",
@@ -3522,8 +3532,9 @@
     "descriptionEn": "A glass-front counter sits beneath a Trang Tien banh mi sign. A close-up shows sandwiches prepared at the counter beside trays of ingredients.",
     "addressEn": "14 Tran Cao Van, Hue",
     "openingHoursEn": "06:30 - 11:00; 15:00 - 03:00",
-    "priceDisplayEn": "10,000 - 25,000 VND"
-  },
+    "priceDisplayEn": "10,000 - 25,000 VND",
+  "openingHoursEvidence": {"status":"SOURCE_REPORTED_UNVERIFIED","checkedOn":"2026-12-16","method":"secondary_listing_not_venue_confirmed","note":"The second service window ends at 03:00 the next day. Hours are from MIA.vn in link.txt. This secondary listing has not been checked with the venue."}
+},
   {
     "id": "REST_H_08",
     "menu": {
@@ -3978,8 +3989,9 @@
     "descriptionEn": "The open storefront advertises duck specialties, with motorbike parking out front and tables farther inside.",
     "addressEn": "94 Bui Thi Xuan, Hue",
     "openingHoursEn": "11:00 - 20:00",
-    "priceDisplayEn": "35,000 - 100,000 VND"
-  },
+    "priceDisplayEn": "35,000 - 100,000 VND",
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+},
   {
     "id": "REST_H_09",
     "menu": {
@@ -4442,8 +4454,9 @@
     "unverifiedFields": [
       "distanceFromCenter.distanceKm",
       "distanceFromCenter.durationMin",
-      "distancesToRestaurants"
-    ],
+      "distancesToRestaurants",
+    "openingHours"
+  ],
     "sourceAlignmentStatus": "partial",
     "sourceAlignmentNote": "The address, hours and starting price were checked against the Cam Sweet Soup entry in iVIVU. Route data is unverified.",
     "priceType": "from",
@@ -4503,8 +4516,9 @@
     "descriptionEn": "The photos show a small shop with low seating, patterned tiles and diners. They do not include a close-up of the sweet soups.",
     "addressEn": "10 Nguyen Sinh Cung, Vy Da, Hue",
     "openingHoursEn": "16:00 - 22:00",
-    "priceDisplayEn": "From 15,000 VND per glass"
-  },
+    "priceDisplayEn": "From 15,000 VND per glass",
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+},
   {
     "id": "REST_H_10",
     "menu": {
@@ -4937,6 +4951,7 @@
     "descriptionEn": "The open storefront advertises Nam Pho thick noodle soup. Low tables are visible inside; the photos do not include a close-up of the dish.",
     "addressEn": "16 Pham Hong Thai, Hue",
     "openingHoursEn": "11:15 - 20:00",
-    "priceDisplayEn": "15,000 - 20,000 VND/bowl"
-  }
+    "priceDisplayEn": "15,000 - 20,000 VND/bowl",
+  "openingHoursEvidence": {"status":"ESTIMATED","checkedOn":"2026-12-16","method":"demo_planning_estimate","note":"Planning-only estimate for demo; not verified with the venue. Confirm before relying on it for a real visit."}
+}
 ]
