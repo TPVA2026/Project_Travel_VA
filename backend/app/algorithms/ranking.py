@@ -268,8 +268,13 @@ def _score_feasible(evaluations, interests, tags_by_plan, profile, trip_time_lim
         item["score"] = calculate_total_score(components["P_personalized"], components["C"])
         item["score100"] = item["score"] * 100  # Chỉ đổi thang để hiển thị.
         item["scoringStatus"] = "SCORED"
-    return {"ranked": sort_scored_plans(eligible),
-            "unscored": unscored, "excluded": excluded}
+    ranked = sort_scored_plans(eligible)
+    return {
+        "ranked": ranked,
+        "unscored": unscored,
+        "excluded": excluded,
+        "suggestedPlanId": ranked[0]["planId"] if len(ranked) == 3 else None,
+    }
 
 
 def rank_plans(evaluations, interests, tags_by_plan, selected_history=None,

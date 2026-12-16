@@ -57,12 +57,10 @@ export default function WelcomePage() {
   }, [])
 
   const markIntroSeen = () => {
-    try {
-      sessionStorage.setItem(INTRO_STORAGE_KEY, '1')
-    } catch {}
   }
 
   const handleStartPlanning = () => {
+    handleStartPlanning()
     resetCurrentTrip()
     markIntroSeen()
   }

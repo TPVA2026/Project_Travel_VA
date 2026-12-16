@@ -1133,8 +1133,10 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
     assert.equal(doc.querySelector('[data-testid="candidate-status-p-unverified"]').textContent, 'Unverified')
     assert.equal(doc.querySelector('[data-testid="candidate-status-p-infeasible"]').textContent, 'Not feasible')
 
-    // Only the ranked FEASIBLE candidate carries a verified recommendation tag.
+    // Only the highest-ranked FEASIBLE candidate carries the suggestion tag.
     assert.ok(doc.querySelector('[data-testid="candidate-recommended-p-feasible"]'))
+    assert.match(doc.querySelector('[data-testid="candidate-recommended-p-feasible"]').textContent, /Suggested/)
+    assert.doesNotMatch(doc.body.textContent, /\bRecommended\b/)
     assert.equal(doc.querySelector('[data-testid="candidate-recommended-p-unverified"]'), null)
     assert.equal(doc.querySelector('[data-testid="candidate-recommended-p-infeasible"]'), null)
     // Numeric rank and score are never shown in comparison cards.
@@ -1155,7 +1157,7 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
     const infeasibleCard = [...doc.querySelectorAll('.plan-card')].find((node) => node.textContent.includes('Not feasible'))
     const selectButton = [...infeasibleCard.querySelectorAll('button')].find((node) => node.textContent.includes('Choose plan'))
     assert.equal(selectButton.disabled, true)
-    assert.equal(infeasibleCard.textContent.includes('Recommended'), false)
+    assert.equal(infeasibleCard.textContent.includes('Suggested'), false)
     assert.match(infeasibleCard.textContent, /Breaks trip constraints/)
   } finally {
     await cleanup()

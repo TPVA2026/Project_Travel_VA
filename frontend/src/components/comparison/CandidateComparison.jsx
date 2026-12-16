@@ -174,7 +174,6 @@ function CandidateCard({
     plan.image ||
     getDestinationImage(plan.destinationId, destination, plan.title)
   const isInfeasible = status === 'INFEASIBLE'
-  const isRecommended = status === 'FEASIBLE' && rank.kind === 'ranked'
   const activityCount =
     plan.days?.reduce((count, day) => count + (day.activities?.length || 0), 0) || 0
   const dayCount = plan.days?.length || 0
@@ -196,6 +195,12 @@ function CandidateCard({
   )
   const diffMeta = differenceTypeMeta(entry)
   const hasKnownCost = cost.complete || (cost.knownTotal != null && cost.knownTotal > 0)
+  const planId = candidate.planId || plan.planId
+  const isSuggested =
+    status === 'FEASIBLE' &&
+    (ranking?.suggestedPlanId
+      ? String(ranking.suggestedPlanId) === String(planId)
+      : rank.position === 1)
   const flipLabel = flipped ? 'Show plan details' : 'Show what is different'
   const frontTabIndex = flipped ? -1 : undefined
   const backTabIndex = flipped ? undefined : -1
@@ -261,10 +266,10 @@ function CandidateCard({
                 <span className={statusClass(status)} data-testid={`candidate-status-${candidate.planId}`}>
                   {candidateStatusLabel(status)}
                 </span>
-                {isRecommended && (
+                {isSuggested && (
                   <span className="badge badge-suggested" data-testid={`candidate-recommended-${candidate.planId}`}>
                     <Icon name="sparkle" size={13} />
-                    Recommended
+                    Suggested
                   </span>
                 )}
               </div>
@@ -284,7 +289,7 @@ function CandidateCard({
 
             <div className="card-body">
               <span className="card-option-kicker">
-                {entriesCount > 1 ? `Option ${entry.index + 1}` : 'Recommended option'}
+                {entriesCount > 1 ? `Option ${entry.index + 1}` : 'Suggested option'}
               </span>
               <h3 className="card-plan-name">{entry.personaTitle || plan.title || destination}</h3>
               <p className="card-destination">
