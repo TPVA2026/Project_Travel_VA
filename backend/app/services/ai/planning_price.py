@@ -49,13 +49,16 @@ def _source_planning_price(place: dict, *, dining: bool = False, hotel: bool = F
 
 
 def planning_price(place: dict, *, dining: bool = False, hotel: bool = False):
-    """Return the representative amount, with a conservative minimum for meals."""
+    """Return the representative amount, applying marked dataset dining policy."""
     source_price = _source_planning_price(place, dining=dining, hotel=hotel)
     if not dining:
         return source_price
+    floor = _number(place.get("minimumDiningPlanningPriceVnd"))
+    if floor is None:
+        return source_price
     if source_price is None:
-        return MIN_DINING_PLANNING_PRICE_VND
-    return max(source_price, MIN_DINING_PLANNING_PRICE_VND)
+        return floor
+    return max(source_price, floor)
 
 
 def planning_cost_status(place: dict, *, dining: bool = False) -> str:
@@ -68,7 +71,10 @@ def planning_cost_status(place: dict, *, dining: bool = False) -> str:
     if price is None:
         return "NO_DATA"
     if dining:
+        floor = _number(place.get("minimumDiningPlanningPriceVnd"))
+        if floor is None:
+            return "KNOWN"
         source_price = _source_planning_price(place, dining=True)
-        if source_price is None or source_price < MIN_DINING_PLANNING_PRICE_VND:
+        if source_price is None or source_price < floor:
             return "UNVERIFIED"
     return "KNOWN"

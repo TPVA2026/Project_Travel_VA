@@ -111,7 +111,7 @@ def lam_dong_case(budget):
                  "startTime": "09:00", "endTime": "10:00", "estimatedCostVnd": place["priceVnd"],
                  "costStatus": "KNOWN", "reason": "Visit"},
                 {"activityId": f"m{n}", "placeId": lunch["id"], "type": "dining",
-                 "startTime": "11:30", "endTime": "12:30", "estimatedCostVnd": lunch["avgPricePerPersonVnd"],
+                 "startTime": "11:30", "endTime": "12:30", "estimatedCostVnd": planning_price(lunch, dining=True),
                  "costStatus": "KNOWN", "reason": "Lunch"}]} for n, place in enumerate(places)]}
     return request, plan, dataset, hotel, places
 
@@ -127,7 +127,7 @@ def test_lam_dong_plan_is_feasible_on_dataset_prices():
     bus = min(r["price"] for r in dataset["transport"]
               if r["fromDestinationId"] == "HCM" and r["kindOfTransport"] == "bus")
     expected = (bus * 2 * 2 + hotel["pricePerRoomNightVnd"] * 1
-                + sum(p["priceVnd"] * 2 for p in places) + lunch["avgPricePerPersonVnd"] * 2 * 2)
+                + sum(p["priceVnd"] * 2 for p in places) + planning_price(lunch, dining=True) * 2 * 2)
     assert result["total_cost"] == expected
     assert {i["category"] for i in result["pricedItems"]} == {"transport", "accommodation"}
     assert (request, plan) == before
