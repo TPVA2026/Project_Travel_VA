@@ -197,6 +197,15 @@
         "reportedValues": {
           "openingHours": "10:30-21:00"
         }
+      },
+      {
+        "url": "https://guide.michelin.com/vn/en/da-nang-region/da-nang_2984390/restaurant/bep-cuon",
+        "publisher": "MICHELIN Guide map listing",
+        "accessedOn": "2026-12-16",
+        "reportedValues": {
+          "latitude": 16.0579365,
+          "longitude": 108.2451728
+        }
       }
     ],
     "priceStatus": "ESTIMATED",
@@ -207,6 +216,8 @@
     },
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Seated meal planning allowance.",
-    "unverifiedFields": ["avgPricePerPersonVnd"]
+    "unverifiedFields": ["avgPricePerPersonVnd"],
+    "latitude": 16.0579365,
+    "longitude": 108.2451728
   }
 ]

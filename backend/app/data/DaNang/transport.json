@@ -98,5 +98,30 @@
     "priceSourceType": "assistant_estimate",
     "priceBasis": "Assistant estimate, not a quote: Typical one-way adult fare for this route and mode (economy seat or sleeper bus).",
     "priceCheckedOn": "2026-12-08"
+  },
+  {
+    "id": "EST_DANANG_TRANSPORT_05",
+    "destinationId": "VN_48",
+    "fromDestinationId": "H",
+    "from": "Hue",
+    "to": "Da Nang",
+    "fromEn": "Hue",
+    "toEn": "Da Nang",
+    "kindOfTransport": "bus",
+    "price": 80000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "VERIFIED",
+    "sourceUrl": "https://danangfantasticity.com/xe-buyt-da-nang-2026-tong-hop-tuyen-lo-trinh-gia-ve-va-cach-di-chuyen",
+    "sourceStatus": "VERIFIED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceSourceType": "published_fare",
+    "priceBasis": "Published full-route fare for bus route LK01 between Da Nang Central Bus Station and Hue South Bus Station.",
+    "priceCheckedOn": "2026-12-16"
   }
 ]

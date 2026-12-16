@@ -55,7 +55,7 @@
     "id": "OTM_VN_48_W683416736",
     "destinationId": "VN_48",
     "city": "Da Nang",
-    "name": "Golden Brdige",
+    "name": "Golden Bridge",
     "source": "OpenTripMap",
     "sourceId": "W683416736",
     "sourceUrl": "https://opentripmap.com/en/card/W683416736",
@@ -63,7 +63,7 @@
     "rate": 3,
     "latitude": 15.9951810836792,
     "longitude": 107.99617767333984,
-    "priceVnd": null,
+    "priceVnd": 0,
     "durationMin": 30,
     "openingHours": null,
     "cityEn": "Da Nang",
@@ -76,7 +76,14 @@
     ],
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Typical planning allowance for the mapped sightseeing category and site type.",
-    "category": "sightseeing"
+    "category": "sightseeing",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceSourceUrl": "https://sunworld.vn/en/banahills/sunworld-news/price-list-tickets-services-sun-world-ba-na-hills-year-2026-19796",
+    "interestTags": [
+      "sightseeing"
+    ],
+    "priceScopeNotes": "No separate admission: access is included in the Ba Na Hills admission ticket. Do not add this as a separate ticket cost."
   },
   {
     "id": "OTM_VN_48_N8659162917",
@@ -3959,7 +3966,7 @@
     ],
     "planningOpeningHours": "17:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "nameVi": "Cầu Rồng",
@@ -3971,7 +3978,12 @@
     "showScheduleSourceUrl": "https://danangfantasticity.com/en/nhung-khung-gio-vang-cho-lich-trinh-kham-pha-da-nang",
     "descriptionVi": "Cây cầu bắc qua sông Hàn có thân hình rồng uốn dọc mặt cầu. Hai bờ sông là nơi ngắm cầu và chụp ảnh khi thành phố lên đèn.",
     "descriptionEn": "Iconic Han River bridge shaped like an undulating dragon, popular on both banks for evening strolls and night photography.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "sightseeing"
+    ]
   },
   {
     "id": "OTM_VN_48_N8260988017",
@@ -4126,16 +4138,23 @@
     "rate": 3,
     "latitude": 16.072139739990234,
     "longitude": 108.22681427001953,
-    "priceVnd": null,
+    "priceVnd": 0,
     "durationMin": null,
-    "openingHours": null,
+    "openingHours": "24/7",
     "cityEn": "Da Nang",
     "nameEn": "Han Bridge",
     "intro": "Han Bridge is a mapped unclassified object in Da Nang.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7276380289"
-    ]
+    ],
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceSourceUrl": "https://cityguide.vn/en/da-nang/places/cau-song-han",
+    "interestTags": [
+      "sightseeing"
+    ],
+    "priceScopeNotes": "Public bridge access; no separate admission fee."
   },
   {
     "id": "OTM_VN_48_R8552348",
@@ -4173,7 +4192,12 @@
     "priceNote": "Vé người lớn vào ngọn Thủy Sơn, chưa gồm thang máy hoặc vé Động Âm Phủ.",
     "descriptionVi": "Quần thể núi đá vôi có đường bậc đá dẫn tới chùa và hang động. Lịch mẫu tập trung vào ngọn Thủy Sơn, nơi có chùa Tam Thai và động Huyền Không.",
     "descriptionEn": "Limestone hill cluster with stone stairways leading to pagodas and caves, centering on Thuy Son Peak with Tam Thai Pagoda and Huyen Khong Cave.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "nature"
+    ]
   },
   {
     "id": "OTM_VN_48_N4423177890",
@@ -4222,7 +4246,7 @@
     ],
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "nature",
@@ -4231,7 +4255,12 @@
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Các điểm dừng trên đèo nhìn xuống bờ biển và những sườn núi.",
     "descriptionEn": "Scenic mountain pass viewpoints overlooking curving coastline and forested slopes.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "nature"
+    ]
   },
   {
     "id": "OTM_VN_48_Q7798648",
@@ -4771,7 +4800,7 @@
       "https://opentripmap.com/en/card/N4278085690"
     ]
   },
-  {
+      {
     "id": "OTM_VN_48_N5319399622",
     "destinationId": "VN_48",
     "city": "Da Nang",
@@ -4794,10 +4823,16 @@
       "https://www.openstreetmap.org/node/5319399622"
     ],
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_N8260978117",
@@ -5042,7 +5077,7 @@
     ],
     "planningOpeningHours": "16:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "sightseeing",
@@ -5051,7 +5086,12 @@
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Lối đi ven sông có đèn trang trí hình trái tim và tầm nhìn hướng về Cầu Rồng.",
     "descriptionEn": "Riverside promenade decorated with heart-shaped lanterns and direct views toward the Dragon Bridge.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "sightseeing"
+    ]
   },
   {
     "id": "OTM_VN_48_N5273998830",
@@ -5128,7 +5168,7 @@
       "https://opentripmap.com/en/card/N5273999622"
     ]
   },
-  {
+      {
     "id": "OTM_VN_48_N6679908458",
     "destinationId": "VN_48",
     "city": "Da Nang",
@@ -5151,10 +5191,16 @@
       "https://opentripmap.com/en/card/N6679908458"
     ],
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "planningOpeningHours": "06:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "interestTags": [
+      "sightseeing"
+    ]
   },
   {
     "id": "OTM_VN_48_N8170053817",
@@ -5225,7 +5271,7 @@
       "https://opentripmap.com/en/card/N4306102392"
     ]
   },
-  {
+      {
     "id": "OTM_VN_48_N5272091026",
     "destinationId": "VN_48",
     "city": "Da Nang",
@@ -5248,10 +5294,17 @@
       "https://opentripmap.com/en/card/N5272091026"
     ],
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "planningOpeningHours": "06:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "interestTags": [
+      "sightseeing",
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_N5272119221",
@@ -5277,7 +5330,7 @@
     ],
     "planningOpeningHours": "16:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "sightseeing",
@@ -5286,7 +5339,12 @@
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Tượng cá chép hóa rồng nằm gần Cầu Tình Yêu, cạnh lối đi ngắm sông Hàn.",
     "descriptionEn": "Carp-to-Dragon fountain sculpture on the Han Riverfront next to the Love Bridge walkway.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "sightseeing"
+    ]
   },
   {
     "id": "OTM_VN_48_N7027625985",
@@ -5311,7 +5369,7 @@
       "https://opentripmap.com/en/card/N7027625985"
     ]
   },
-  {
+      {
     "id": "OTM_VN_48_N5273999821",
     "destinationId": "VN_48",
     "city": "Da Nang",
@@ -5334,10 +5392,16 @@
       "https://opentripmap.com/en/card/N5273999821"
     ],
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "planningOpeningHours": "06:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "interestTags": [
+      "sightseeing"
+    ]
   },
   {
     "id": "OTM_VN_48_N5272117925",
@@ -5628,7 +5692,7 @@
     ],
     "planningOpeningHours": "07:00 - 19:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "sightseeing",
@@ -5637,7 +5701,12 @@
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Cây cầu dây võng bắc qua cửa sông Hàn, có góc nhìn ra vịnh và đường chân trời thành phố.",
     "descriptionEn": "Suspension bridge spanning the Han River mouth with wide views of the bay and city skyline.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "sightseeing"
+    ]
   },
   {
     "id": "OTM_VN_48_N8300346317",
@@ -6122,7 +6191,7 @@
     ],
     "planningOpeningHours": "07:00 - 16:30",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "nature",
@@ -6131,7 +6200,12 @@
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Bán đảo có rừng ven biển, các bãi nhỏ và điểm nhìn ra thành phố.",
     "descriptionEn": "Forested coastal peninsula offering quiet coves, winding roads, and panoramic overlooks above Da Nang.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "nature"
+    ]
   },
   {
     "id": "OTM_VN_48_N4222784590",

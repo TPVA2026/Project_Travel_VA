@@ -639,7 +639,13 @@
       }
     ],
     "category": "nature",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "nature"
+    ],
+    "priceSourceUrl": "https://danangfantasticity.com/discovery/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites"
   },
   {
     "id": "OTM_VN_48_N1758586686",

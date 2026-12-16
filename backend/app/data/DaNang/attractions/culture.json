@@ -519,7 +519,7 @@
     "id": "OTM_VN_48_W198804483",
     "destinationId": "VN_48",
     "city": "Da Nang",
-    "name": "My Son Ruins",
+    "name": "My Son Sanctuary",
     "source": "OpenTripMap",
     "sourceId": "W198804483",
     "sourceUrl": "https://opentripmap.com/en/card/W198804483",
@@ -527,9 +527,9 @@
     "rate": 6,
     "latitude": 15.766641616821289,
     "longitude": 108.12195587158203,
-    "priceVnd": null,
+    "priceVnd": 150000,
     "durationMin": 60,
-    "openingHours": null,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Da Nang",
     "nameEn": "My Son Ruins",
     "intro": "Wikidata identifies My Son Ruins as The World Cultural Heritage in Vietnam.",
@@ -540,7 +540,15 @@
     ],
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
-    "category": "culture"
+    "category": "culture",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceSourceUrl": "https://danangfantasticity.com/see-and-do/my-son-sanctuary",
+    "interestTags": [
+      "sightseeing",
+      "culture"
+    ],
+    "priceScopeNotes": "International visitor adult admission; Vietnamese visitor fare is lower."
   },
   {
     "id": "OTM_VN_48_Q5965459",
@@ -554,9 +562,9 @@
     "rate": 6,
     "latitude": 15.878604888916016,
     "longitude": 108.33483123779297,
-    "priceVnd": null,
+    "priceVnd": 120000,
     "durationMin": 25,
-    "openingHours": null,
+    "openingHours": "08:00 - 17:00",
     "cityEn": "Da Nang",
     "nameEn": "Hoi An Ancient Town",
     "intro": "Hoi An Ancient Town preserves the street plan and many timber buildings of a historic trading port. Its surviving houses, religious buildings and market reflect the town's role in regional trade.",
@@ -566,7 +574,15 @@
     ],
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
-    "category": "culture"
+    "category": "culture",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceSourceUrl": "https://danangfantasticity.com/en/hoi-an-ancient-town-entrance-tickets-2026/",
+    "interestTags": [
+      "sightseeing",
+      "culture"
+    ],
+    "priceScopeNotes": "International adult entry; city tourism portal also lists a lower Vietnamese visitor price."
   },
   {
     "id": "OTM_VN_48_N4359751695",
@@ -1518,7 +1534,7 @@
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
     "category": "culture"
   },
-  {
+      {
     "id": "OTM_VN_48_N2093848425",
     "destinationId": "VN_48",
     "city": "Da Nang",
@@ -1544,12 +1560,18 @@
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
     "category": "culture",
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceDisplay": "Free",
     "priceCheckedOn": "2026-12-15",
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_N3775971223",
@@ -3904,7 +3926,7 @@
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
     "category": "culture"
   },
-  {
+      {
     "id": "OTM_VN_48_N1538331409",
     "destinationId": "VN_48",
     "city": "Da Nang",
@@ -3930,11 +3952,17 @@
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
     "category": "culture",
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "openingHoursNote": "No field-level source for this time range; retained only as an unverified planning window.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_N4944327526",
@@ -3971,7 +3999,12 @@
     "priceNote": "Nguồn ghi miễn phí tham quan.",
     "descriptionVi": "Chùa trên bán đảo Sơn Trà có sân rộng và tượng Quan Thế Âm hướng ra biển. Từ sân có thể nhìn xuống bờ biển và thành phố.",
     "descriptionEn": "Hillside pagoda on the Son Tra Peninsula featuring an expansive courtyard and a towering Guan Yin statue overlooking the bay and city.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_W302872188",
@@ -4027,7 +4060,13 @@
     ],
     "descriptionVi": "Các phòng trưng bày giới thiệu tượng đá, phù điêu và nghệ thuật Chăm Pa.",
     "descriptionEn": "Exhibition galleries showcasing ancient Cham stone sculptures, reliefs, and sandstone artifacts.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "culture"
+    ],
+    "priceSourceUrl": "https://danangfantasticity.com/en/bao-tang-lich-su-va-van-hoa/bao-tang-dieu-khac-cham-da-nang"
   },
   {
     "id": "OTM_VN_48_Q74723",
@@ -4095,9 +4134,9 @@
     "rate": 2,
     "latitude": 16.076223373413086,
     "longitude": 108.22177124023438,
-    "priceVnd": null,
+    "priceVnd": 20000,
     "durationMin": 60,
-    "openingHours": null,
+    "openingHours": "08:00 - 17:00",
     "cityEn": "Da Nang",
     "nameEn": "Dien Hai Citadel",
     "intro": "Dien Hai Citadel is mapped as a ruined site.",
@@ -4107,7 +4146,15 @@
     ],
     "durationStatus": "ESTIMATED",
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
-    "category": "culture"
+    "category": "culture",
+    "priceScope": "perPerson",
+    "priceStatus": "ESTIMATED",
+    "priceSourceUrl": "https://vinwonders.com/vi/wonderpedia/news/di-tich-thanh-dien-hai-da-nang-kham-pha-kien-truc-thanh-co-doc-dao/",
+    "interestTags": [
+      "sightseeing",
+      "culture"
+    ],
+    "priceScopeNotes": "Published third-party reference fare; conflicting secondary sources exist, so this remains estimated pending confirmation by the site operator."
   },
   {
     "id": "OTM_VN_48_W404717623",
@@ -5373,13 +5420,18 @@
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
     "category": "culture",
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceDisplay": "Free",
-    "priceSourceUrl": "https://visitdanang.travel/en/explore-the-spiritual-journey-architecture-of-linh-ung-son-tra-pagoda-10839",
     "priceCheckedOn": "2026-12-15",
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_N3760247201",
@@ -5561,7 +5613,7 @@
     ],
     "planningOpeningHours": "09:00 - 11:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "category": "culture",
@@ -5570,7 +5622,12 @@
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Nhà thờ trên đường Trần Phú có tháp cao và tượng gà trên đỉnh.",
     "descriptionEn": "Pink-facade Catholic cathedral on Tran Phu Street known for its tall spire topped with a rooster weathervane.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_N3076962095",
@@ -5598,14 +5655,19 @@
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
     "category": "culture",
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceDisplay": "60,000 VND/person",
-    "priceSourceUrl": "https://danangfantasticity.com/en/culture/ho-chi-minh-museum",
     "priceCheckedOn": "2026-12-15",
     "planningOpeningHours": "08:00 - 16:30",
     "planningOpeningHoursStatus": "ESTIMATED",
     "openingHoursNote": "No field-level source for this time range; retained only as an unverified planning window.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_N4782520524",
@@ -6045,7 +6107,12 @@
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
     "openingHoursNote": "No field-level source for this time range; retained only as an unverified planning window.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_N4692968491",
@@ -6480,13 +6547,18 @@
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
     "category": "culture",
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceDisplay": "Free",
-    "priceSourceUrl": "https://visitdanang.travel/en/explore-the-spiritual-journey-architecture-of-linh-ung-son-tra-pagoda-10839",
     "priceCheckedOn": "2026-12-15",
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours",
+      "priceVnd"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   },
   {
     "id": "OTM_VN_48_W372172907",
@@ -6947,10 +7019,10 @@
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
     "category": "culture"
   },
-  {
+    {
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
-    "priceStatus": "VERIFIED",
+    "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
     "id": "ATTR_VN_48_CHILDRENS_CULTURAL_CENTER",
@@ -6973,6 +7045,11 @@
     "cityEn": "Da Nang",
     "descriptionVi": "Công trình trên đường 2 Tháng 9 có các mảng màu và hình khối lấy cảm hứng từ trò xếp hình Tangram.",
     "descriptionEn": "Cultural complex on 2 Thang 9 Street featuring colorful geometric blocks inspired by Tangram puzzles.",
-    "unverifiedFields": ["openingHours"]
+    "unverifiedFields": [
+      "openingHours"
+    ],
+    "interestTags": [
+      "culture"
+    ]
   }
 ]
