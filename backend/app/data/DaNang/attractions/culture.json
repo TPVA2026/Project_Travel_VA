@@ -1532,7 +1532,7 @@
     "longitude": 108.25544738769531,
     "priceVnd": 0,
     "durationMin": 45,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Pho Da Son Pagoda",
     "intro": "Pho Da Son Pagoda is mapped as a Buddhist place of worship.",
@@ -1548,7 +1548,8 @@
     "priceDisplay": "Free",
     "priceCheckedOn": "2026-12-15",
     "planningOpeningHours": "07:00 - 17:00",
-    "planningOpeningHoursStatus": "ESTIMATED"
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N3775971223",
@@ -3917,7 +3918,7 @@
     "longitude": 108.2770004272461,
     "priceVnd": 0,
     "durationMin": 25,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Lady Buddha",
     "intro": "Lady Buddha is mapped as a Buddhist site.",
@@ -3929,7 +3930,11 @@
     "durationEstimateNote": "Typical planning allowance for the mapped culture category and site type.",
     "category": "culture",
     "priceScope": "perPerson",
-    "priceStatus": "VERIFIED"
+    "priceStatus": "VERIFIED",
+    "planningOpeningHours": "07:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHoursNote": "No field-level source for this time range; retained only as an unverified planning window.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N4944327526",
@@ -3945,7 +3950,7 @@
     "longitude": 108.27786254882812,
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Linh Ung Pagoda",
     "intro": "Linh Ung Pagoda is mapped as a place of worship.",
@@ -3965,7 +3970,8 @@
     "priceSourceUrl": "https://danangfantasticity.com/tin-tuc/gia-ve-cac-diem-tham-quan-tai-da-nang-2023.html",
     "priceNote": "Nguồn ghi miễn phí tham quan.",
     "descriptionVi": "Chùa trên bán đảo Sơn Trà có sân rộng và tượng Quan Thế Âm hướng ra biển. Từ sân có thể nhìn xuống bờ biển và thành phố.",
-    "descriptionEn": "Hillside pagoda on the Son Tra Peninsula featuring an expansive courtyard and a towering Guan Yin statue overlooking the bay and city."
+    "descriptionEn": "Hillside pagoda on the Son Tra Peninsula featuring an expansive courtyard and a towering Guan Yin statue overlooking the bay and city.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_W302872188",
@@ -3981,7 +3987,7 @@
     "longitude": 108.22306060791016,
     "priceVnd": 60000,
     "durationMin": 90,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": "07:30 - 17:00",
     "cityEn": "Da Nang",
     "nameEn": "Museum of Cham Sculpture",
     "intro": "Wikidata identifies Museum of Cham Sculpture as a museum in Da Nang, Vietnam.",
@@ -4020,7 +4026,8 @@
       }
     ],
     "descriptionVi": "Các phòng trưng bày giới thiệu tượng đá, phù điêu và nghệ thuật Chăm Pa.",
-    "descriptionEn": "Exhibition galleries showcasing ancient Cham stone sculptures, reliefs, and sandstone artifacts."
+    "descriptionEn": "Exhibition galleries showcasing ancient Cham stone sculptures, reliefs, and sandstone artifacts.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_Q74723",
@@ -5354,7 +5361,7 @@
     "longitude": 108.26429748535156,
     "priceVnd": 0,
     "durationMin": 45,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Linh Ung Pagoda",
     "intro": "Linh Ung Pagoda is mapped as a Buddhist site.",
@@ -5371,7 +5378,8 @@
     "priceSourceUrl": "https://visitdanang.travel/en/explore-the-spiritual-journey-architecture-of-linh-ung-son-tra-pagoda-10839",
     "priceCheckedOn": "2026-12-15",
     "planningOpeningHours": "07:00 - 17:00",
-    "planningOpeningHoursStatus": "ESTIMATED"
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N3760247201",
@@ -5543,7 +5551,7 @@
     "longitude": 108.22306060791016,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": "09:00 - 11:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Da Nang Cathedral",
     "intro": "Da Nang Cathedral is mapped as a Roman Catholic cathedral in Hai Chau.",
@@ -5561,7 +5569,8 @@
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Nhà thờ trên đường Trần Phú có tháp cao và tượng gà trên đỉnh.",
-    "descriptionEn": "Pink-facade Catholic cathedral on Tran Phu Street known for its tall spire topped with a rooster weathervane."
+    "descriptionEn": "Pink-facade Catholic cathedral on Tran Phu Street known for its tall spire topped with a rooster weathervane.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N3076962095",
@@ -5577,7 +5586,7 @@
     "longitude": 108.2177963256836,
     "priceVnd": 60000,
     "durationMin": 75,
-    "openingHours": "08:00 - 16:30",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Quan khu 5 Museum",
     "intro": "Quan khu 5 Museum is mapped as a museum.",
@@ -5592,7 +5601,11 @@
     "priceStatus": "VERIFIED",
     "priceDisplay": "60,000 VND/person",
     "priceSourceUrl": "https://danangfantasticity.com/en/culture/ho-chi-minh-museum",
-    "priceCheckedOn": "2026-12-15"
+    "priceCheckedOn": "2026-12-15",
+    "planningOpeningHours": "08:00 - 16:30",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHoursNote": "No field-level source for this time range; retained only as an unverified planning window.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N4782520524",
@@ -6011,7 +6024,7 @@
     "longitude": 108.21771240234375,
     "priceVnd": 20000,
     "durationMin": 60,
-    "openingHours": "08:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "DaNang Fine Arts Museum",
     "intro": "DaNang Fine Arts Museum is mapped as a public artwork.",
@@ -6028,7 +6041,11 @@
     "priceScope": "perPerson",
     "priceSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "descriptionVi": "Bảo tàng giới thiệu mỹ thuật hiện đại, mỹ thuật dân gian và đồ thủ công.",
-    "descriptionEn": "Fine arts museum presenting modern paintings, folk art, and regional handicrafts."
+    "descriptionEn": "Fine arts museum presenting modern paintings, folk art, and regional handicrafts.",
+    "planningOpeningHours": "08:00 - 17:00",
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHoursNote": "No field-level source for this time range; retained only as an unverified planning window.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N4692968491",
@@ -6451,7 +6468,7 @@
     "longitude": 108.26424407958984,
     "priceVnd": 0,
     "durationMin": 45,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Sea Watching Tower",
     "intro": "Sea Watching Tower is mapped as a Buddhist site.",
@@ -6468,7 +6485,8 @@
     "priceSourceUrl": "https://visitdanang.travel/en/explore-the-spiritual-journey-architecture-of-linh-ung-son-tra-pagoda-10839",
     "priceCheckedOn": "2026-12-15",
     "planningOpeningHours": "07:00 - 17:00",
-    "planningOpeningHoursStatus": "ESTIMATED"
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_W372172907",
@@ -6950,10 +6968,11 @@
     "coordinateKind": "PROPERTY_POINT",
     "priceVnd": 0,
     "durationMin": 45,
-    "openingHours": "08:00 - 17:00",
+    "openingHours": null,
     "nameEn": "Da Nang Children’s Cultural Center",
     "cityEn": "Da Nang",
     "descriptionVi": "Công trình trên đường 2 Tháng 9 có các mảng màu và hình khối lấy cảm hứng từ trò xếp hình Tangram.",
-    "descriptionEn": "Cultural complex on 2 Thang 9 Street featuring colorful geometric blocks inspired by Tangram puzzles."
+    "descriptionEn": "Cultural complex on 2 Thang 9 Street featuring colorful geometric blocks inspired by Tangram puzzles.",
+    "unverifiedFields": ["openingHours"]
   }
 ]

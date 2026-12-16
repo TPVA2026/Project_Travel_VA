@@ -38,7 +38,7 @@
   "scenarios": [
     {
       "id": "DN01_structurally_valid_baseline",
-      "title": "Structurally valid one-stop plan uses known opening hours but lacks complete budget",
+      "title": "Valid stop remains unverified because its opening hours are only an estimate",
       "endpoint": "/itineraries/evaluate",
       "plan": {
         "planId": "tpva-75-dn-baseline",
@@ -65,7 +65,7 @@
           }
         ],
         "missingData": [
-          "verified attraction price",
+          "venue-confirmed opening hours",
           "transport and dining costs"
         ],
         "assumptions": []
@@ -86,7 +86,7 @@
     },
     {
       "id": "DN02_missing_route_evidence",
-      "title": "Two valid stops remain unverified when the plan omits the travel leg",
+      "title": "Two stops remain unverified when the plan omits a route estimate",
       "endpoint": "/itineraries/evaluate",
       "plan": {
         "planId": "tpva-75-dn-missing-route",
@@ -123,9 +123,8 @@
           }
         ],
         "missingData": [
-          "directed route duration and distance",
-          "verified attraction prices",
-          "opening hours",
+          "road-verified route duration and distance",
+          "venue-confirmed opening hours",
           "transport and dining costs"
         ],
         "assumptions": []
@@ -190,9 +189,8 @@
           }
         ],
         "missingData": [
-          "directed route duration and distance",
-          "verified attraction prices",
-          "opening hours",
+          "road-verified route duration and distance",
+          "venue-confirmed opening hours",
           "transport and dining costs"
         ],
         "assumptions": []

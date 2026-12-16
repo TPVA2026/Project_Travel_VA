@@ -3948,7 +3948,7 @@
     "longitude": 108.22789764404297,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": "17:00 - 22:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Dragon Bridge",
     "intro": "Wikidata identifies Dragon Bridge as a bridge in Vietnam.",
@@ -3970,7 +3970,8 @@
     "showScheduleNote": "Màn phun lửa và nước được cổng du lịch công bố khoảng 21:00 tối thứ Sáu đến Chủ Nhật. Đây là giờ biểu diễn.",
     "showScheduleSourceUrl": "https://danangfantasticity.com/en/nhung-khung-gio-vang-cho-lich-trinh-kham-pha-da-nang",
     "descriptionVi": "Cây cầu bắc qua sông Hàn có thân hình rồng uốn dọc mặt cầu. Hai bờ sông là nơi ngắm cầu và chụp ảnh khi thành phố lên đèn.",
-    "descriptionEn": "Iconic Han River bridge shaped like an undulating dragon, popular on both banks for evening strolls and night photography."
+    "descriptionEn": "Iconic Han River bridge shaped like an undulating dragon, popular on both banks for evening strolls and night photography.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N8260988017",
@@ -4150,7 +4151,7 @@
     "longitude": 108.26277160644531,
     "priceVnd": 40000,
     "durationMin": 120,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Marble Mountains",
     "intro": "Wikidata identifies Marble Mountains as a group of mountains near Da Nang, Vietnam.",
@@ -4171,7 +4172,8 @@
     "priceSourceUrl": "https://danangfantasticity.com/en/di-tich-quoc-gia-dac-biet/danh-thang-ngu-hanh-son",
     "priceNote": "Vé người lớn vào ngọn Thủy Sơn, chưa gồm thang máy hoặc vé Động Âm Phủ.",
     "descriptionVi": "Quần thể núi đá vôi có đường bậc đá dẫn tới chùa và hang động. Lịch mẫu tập trung vào ngọn Thủy Sơn, nơi có chùa Tam Thai và động Huyền Không.",
-    "descriptionEn": "Limestone hill cluster with stone stairways leading to pagodas and caves, centering on Thuy Son Peak with Tam Thai Pagoda and Huyen Khong Cave."
+    "descriptionEn": "Limestone hill cluster with stone stairways leading to pagodas and caves, centering on Thuy Son Peak with Tam Thai Pagoda and Huyen Khong Cave.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N4423177890",
@@ -4210,7 +4212,7 @@
     "longitude": 108.13082122802734,
     "priceVnd": 0,
     "durationMin": 45,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Hai Van Pass",
     "intro": "Hai Van Pass is mapped as a viewpoint.",
@@ -4228,7 +4230,8 @@
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Các điểm dừng trên đèo nhìn xuống bờ biển và những sườn núi.",
-    "descriptionEn": "Scenic mountain pass viewpoints overlooking curving coastline and forested slopes."
+    "descriptionEn": "Scenic mountain pass viewpoints overlooking curving coastline and forested slopes.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_Q7798648",
@@ -4782,7 +4785,7 @@
     "longitude": 108.17228698730469,
     "priceVnd": 0,
     "durationMin": null,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Giant Lady Buddha",
     "intro": "Giant Lady Buddha is mapped as a public artwork.",
@@ -4793,7 +4796,8 @@
     "priceScope": "perPerson",
     "priceStatus": "VERIFIED",
     "planningOpeningHours": "07:00 - 17:00",
-    "planningOpeningHoursStatus": "ESTIMATED"
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N8260978117",
@@ -5028,7 +5032,7 @@
     "longitude": 108.23090362548828,
     "priceVnd": 0,
     "durationMin": 25,
-    "openingHours": "16:00 - 22:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Love Bridge",
     "intro": "Love Bridge is a mapped unclassified object in Da Nang (typical visit ~25 min).",
@@ -5046,7 +5050,8 @@
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Lối đi ven sông có đèn trang trí hình trái tim và tầm nhìn hướng về Cầu Rồng.",
-    "descriptionEn": "Riverside promenade decorated with heart-shaped lanterns and direct views toward the Dragon Bridge."
+    "descriptionEn": "Riverside promenade decorated with heart-shaped lanterns and direct views toward the Dragon Bridge.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N5273998830",
@@ -5137,7 +5142,7 @@
     "longitude": 108.2316665649414,
     "priceVnd": 0,
     "durationMin": null,
-    "openingHours": "06:00 - 22:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Son Tra Night Market",
     "intro": "Son Tra Night Market is a mapped unclassified object in Da Nang.",
@@ -5148,7 +5153,8 @@
     "priceScope": "perPerson",
     "priceStatus": "VERIFIED",
     "planningOpeningHours": "06:00 - 22:00",
-    "planningOpeningHoursStatus": "ESTIMATED"
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N8170053817",
@@ -5233,7 +5239,7 @@
     "longitude": 108.22396087646484,
     "priceVnd": 0,
     "durationMin": null,
-    "openingHours": "06:00 - 22:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Indoor Market",
     "intro": "Indoor Market is a mapped unclassified object in Da Nang.",
@@ -5244,7 +5250,8 @@
     "priceScope": "perPerson",
     "priceStatus": "VERIFIED",
     "planningOpeningHours": "06:00 - 22:00",
-    "planningOpeningHoursStatus": "ESTIMATED"
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N5272119221",
@@ -5260,7 +5267,7 @@
     "longitude": 108.22986602783203,
     "priceVnd": 0,
     "durationMin": 20,
-    "openingHours": "16:00 - 22:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Dragon Carp Fountain Statue",
     "intro": "Dragon Carp Fountain Statue is mapped as a public artwork.",
@@ -5278,7 +5285,8 @@
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Tượng cá chép hóa rồng nằm gần Cầu Tình Yêu, cạnh lối đi ngắm sông Hàn.",
-    "descriptionEn": "Carp-to-Dragon fountain sculpture on the Han Riverfront next to the Love Bridge walkway."
+    "descriptionEn": "Carp-to-Dragon fountain sculpture on the Han Riverfront next to the Love Bridge walkway.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N7027625985",
@@ -5317,7 +5325,7 @@
     "longitude": 108.23136901855469,
     "priceVnd": 0,
     "durationMin": null,
-    "openingHours": "06:00 - 22:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Day Market",
     "intro": "Day Market is a mapped unclassified object in Da Nang.",
@@ -5328,7 +5336,8 @@
     "priceScope": "perPerson",
     "priceStatus": "VERIFIED",
     "planningOpeningHours": "06:00 - 22:00",
-    "planningOpeningHoursStatus": "ESTIMATED"
+    "planningOpeningHoursStatus": "ESTIMATED",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N5272117925",
@@ -5609,7 +5618,7 @@
     "longitude": 108.22042846679688,
     "priceVnd": 0,
     "durationMin": 25,
-    "openingHours": "07:00 - 19:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Cau Thuan Phuoc Bridge",
     "intro": "Cau Thuan Phuoc Bridge is a mapped unclassified object in Da Nang (typical visit ~25 min).",
@@ -5627,7 +5636,8 @@
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Cây cầu dây võng bắc qua cửa sông Hàn, có góc nhìn ra vịnh và đường chân trời thành phố.",
-    "descriptionEn": "Suspension bridge spanning the Han River mouth with wide views of the bay and city skyline."
+    "descriptionEn": "Suspension bridge spanning the Han River mouth with wide views of the bay and city skyline.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N8300346317",
@@ -6102,7 +6112,7 @@
     "longitude": 108.30078125,
     "priceVnd": 0,
     "durationMin": 120,
-    "openingHours": "07:00 - 16:30",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Son Tra",
     "intro": "Son Tra is a mapped unclassified object in Da Nang (typical visit ~120 min).",
@@ -6120,7 +6130,8 @@
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Bán đảo có rừng ven biển, các bãi nhỏ và điểm nhìn ra thành phố.",
-    "descriptionEn": "Forested coastal peninsula offering quiet coves, winding roads, and panoramic overlooks above Da Nang."
+    "descriptionEn": "Forested coastal peninsula offering quiet coves, winding roads, and panoramic overlooks above Da Nang.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_N4222784590",

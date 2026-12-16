@@ -13,7 +13,7 @@
     "longitude": 107.9947280883789,
     "priceVnd": 950000,
     "durationMin": 240,
-    "openingHours": "08:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Ba Na Hills",
     "intro": "Ba Na Hills is mapped as a mountain peak. OpenStreetMap records its elevation as 1487 meters.",
@@ -31,7 +31,8 @@
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Công viên trên núi có Cầu Vàng, khu làng Pháp và vườn hoa.",
-    "descriptionEn": "Mountain hilltop complex featuring the Golden Bridge, French Village streets, and landscaped flower gardens."
+    "descriptionEn": "Mountain hilltop complex featuring the Golden Bridge, French Village streets, and landscaped flower gardens.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_W630377259",
@@ -47,7 +48,7 @@
     "longitude": 108.22100067138672,
     "priceVnd": 30000,
     "durationMin": 60,
-    "openingHours": "07:00 - 17:00",
+    "openingHours": null,
     "cityEn": "Da Nang",
     "nameEn": "Tien Sa Beach",
     "intro": "Tien Sa Beach is mapped as a beach.",
@@ -65,7 +66,8 @@
     "descriptionSourceUrl": "https://vnexpress.net/cam-nang-du-lich-da-nang-4470111.html",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Bãi biển ở Sơn Trà, phù hợp để dạo ven nước và ngắm vịnh.",
-    "descriptionEn": "Sheltered cove beach on the Son Tra Peninsula suited for shoreline walks and bay views."
+    "descriptionEn": "Sheltered cove beach on the Son Tra Peninsula suited for shoreline walks and bay views.",
+    "unverifiedFields": ["openingHours"]
   },
   {
     "id": "OTM_VN_48_W279353637",
@@ -114,10 +116,11 @@
     "coordinateKind": "AREA_POINT",
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": "06:00 - 18:00",
+    "openingHours": null,
     "nameEn": "Mỹ Khê Beach",
     "cityEn": "Da Nang",
     "descriptionVi": "Dải cát ven thành phố là nơi đi dạo, ngắm bình minh và quan sát sinh hoạt ven biển.",
-    "descriptionEn": "Wide urban sandy beach ideal for coastal strolls, sunrise views, and observing local seaside life."
+    "descriptionEn": "Wide urban sandy beach ideal for coastal strolls, sunrise views, and observing local seaside life.",
+    "unverifiedFields": ["openingHours"]
   }
 ]
