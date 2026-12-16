@@ -695,6 +695,35 @@ test("Start planning goes straight to the first form question; old describe rout
   const tick = () => new Promise(resolve => setTimeout(resolve, 10));
   const actOn = async callback => { await act(async () => { callback(); await tick(); }); };
   try {
+    // A previous in-progress trip must not be restored when the user explicitly
+    // chooses Start planning from the Welcome page.
+    sessionStorage.setItem("tpva-wizard-draft", JSON.stringify({
+      step: 2,
+      values: {
+        tripId: "old-trip",
+        tripName: "Old trip",
+        departureLocation: "Ha Noi",
+        destination: "Huế",
+        periodType: "dates",
+        startDate: "2026-12-20",
+        endDate: "2026-12-23",
+        durationDays: "3",
+        travelerCount: "4",
+        budgetAmount: "10,000,000",
+        budgetScope: "group",
+        interests: ["culture"],
+        tripPace: "balanced",
+        additionalRequirements: "",
+      },
+      reached: [0, 1, 2],
+    }));
+    sessionStorage.setItem("tpva-travel-request", JSON.stringify({
+      tripId: "old-trip",
+      departureLocation: "Ha Noi",
+      travelPeriod: { startDate: "2026-12-20", endDate: "2026-12-23" },
+    }));
+    sessionStorage.setItem("tpva-ai-plan", JSON.stringify({ pipeline: { candidates: [] } }));
+
     const { default: App } = await import(pathToFileURL(output).href);
     const { createRoot } = await import("react-dom/client");
     const { MemoryRouter } = await import("react-router-dom");
@@ -705,10 +734,15 @@ test("Start planning goes straight to the first form question; old describe rout
     assert.ok(start, "Welcome has Start planning");
     assert.equal(start.getAttribute("href"), "/");
     await actOn(() => start.click());
+    assert.equal(sessionStorage.getItem("tpva-wizard-draft"), null);
+    assert.equal(sessionStorage.getItem("tpva-travel-request"), null);
+    assert.equal(sessionStorage.getItem("tpva-ai-plan"), null);
     assert.equal(doc.querySelector(".entry-choice"), null, "Chooser is not rendered after Start planning");
     assert.equal(doc.querySelector("#trip-describe-panel"), null);
     assert.ok(doc.getElementById("departureLocation"), "First form question is visible");
     assert.equal(doc.querySelector("#request-step-0 h2")?.textContent, "Where are you traveling?");
+    assert.equal(doc.getElementById("departureLocation").value, "");
+    assert.equal(doc.getElementById("destination").value, "");
     assert.equal(doc.activeElement?.id, "departureLocation");
 
     for (const path of ["/describe", "/describe/anything"]) {

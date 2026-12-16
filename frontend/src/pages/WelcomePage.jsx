@@ -7,7 +7,7 @@ import {
   INTRO_STORAGE_KEY,
 } from '../components/intro/introAssets.js'
 import { getDestinationImage } from '../services/destinationImages.js'
-import { getLocalTrips, hasActiveDraftOrTrip } from '../services/planSelection.js'
+import { getLocalTrips, hasActiveDraftOrTrip, resetCurrentTrip } from '../services/planSelection.js'
 import { openSampleWelcomeItinerary } from '../data/sampleWelcomePlan.js'
 
 const previewImage = getDestinationImage('H')
@@ -57,13 +57,13 @@ export default function WelcomePage() {
   }, [])
 
   const handleStartPlanning = () => {
+    resetCurrentTrip()
     try {
       sessionStorage.setItem(INTRO_STORAGE_KEY, '1')
     } catch {}
   }
 
   const handleReviewSampleItinerary = () => {
-    handleStartPlanning()
     openSampleWelcomeItinerary()
   }
 
