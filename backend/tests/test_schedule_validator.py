@@ -87,6 +87,20 @@ def test_break_in_opening_hours_is_not_a_valid_visit(m4_case):
     assert validate_schedule(request, plan, dataset)["status"] == "INFEASIBLE"
 
 
+def test_estimated_opening_hours_are_not_a_hard_constraint(m4_case):
+    request, plan, dataset, _ = m4_case
+    place = dataset["attractions"][0]
+    place["opening_hours"] = "09:00 - 17:00"
+    place["unverifiedFields"] = ["openingHours"]
+    place["openingHoursEvidence"] = {"status": "ESTIMATED"}
+
+    result = validate_schedule(request, plan, dataset)
+
+    assert result["status"] == "UNVERIFIED"
+    assert any(item["code"] == "OPENING_HOURS" for item in result["reasons"])
+    assert not any(item["code"] == "OUTSIDE_OPENING_HOURS" for item in result["reasons"])
+
+
 def test_days_can_cross_month_when_start_month_matches(m4_case):
     request, plan, dataset, _ = m4_case
     request.update(travelPeriod={"month": "2026-11"}, durationDays=2)

@@ -155,7 +155,20 @@ def _check_place(activity, places, checks, path, visit_date):
         status = "INFEASIBLE" if places else "UNVERIFIED"
         add_check(checks, status, "PLACE_DATA", path, "Không tìm thấy địa điểm đúng loại trong dataset.")
         return
-    windows = _calendar_windows(place.get("openingHours", place.get("opening_hours")), visit_date)
+    opening_hours = place.get("openingHours", place.get("opening_hours"))
+    unverified_fields = place.get("unverifiedFields") or []
+    if not isinstance(unverified_fields, (list, tuple, set)):
+        unverified_fields = []
+    opening_hours_evidence = place.get("openingHoursEvidence")
+    hours_unverified = (
+        "openingHours" in unverified_fields
+        or "openHours" in unverified_fields
+        or (
+            isinstance(opening_hours_evidence, dict)
+            and opening_hours_evidence.get("status") in {"ESTIMATED", "UNVERIFIED", "PENDING"}
+        )
+    )
+    windows = None if hours_unverified else _calendar_windows(opening_hours, visit_date)
     start = time_to_minutes(activity["startTime"])
     end = time_to_minutes(activity["endTime"])
     if "unverified" in str(place.get("source", "")).lower():

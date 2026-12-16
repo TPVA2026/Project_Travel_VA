@@ -40,6 +40,11 @@ def test_hue_day2_repair_and_reevaluate(monkeypatch):
             field for field in target.get("unverifiedFields", [])
             if field != "openingHours"
         ]
+        target["openingHoursEvidence"] = {
+            "status": "VERIFIED",
+            "sourceUrl": "https://example.test/synthetic-opening-hours",
+            "method": "synthetic_test_evidence",
+        }
         return dataset
 
     monkeypatch.setattr(planning_service, "_load_planning_dataset", test_hours_dataset)

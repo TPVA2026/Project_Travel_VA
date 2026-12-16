@@ -116,8 +116,10 @@ def test_hue_supplemental_fields_are_in_canonical_collections():
     assert places["REST_H_04"]["priceRangeVnd"]["min"] == 15000
     assert places["REST_H_04"]["priceRangeVnd"]["status"] == "ESTIMATED"
     assert places["REST_H_02"]["openingHours"] == "08:00 - 19:00"
-    # Visiting advice must not become a fabricated hard opening constraint.
-    assert places["ATTR_H_06"]["openingHours"] == "Hours vary"
+    # Planning-hour estimates are visible but must not become hard constraints.
+    assert places["ATTR_H_06"]["openingHours"] == "07:00 - 17:00"
+    assert places["ATTR_H_06"]["openingHoursEvidence"]["status"] == "ESTIMATED"
+    assert "openingHours" in places["ATTR_H_06"]["unverifiedFields"]
     assert places["ATTR_H_06"]["recommendedVisitWindow"] == "08:00 - 16:00"
 
 

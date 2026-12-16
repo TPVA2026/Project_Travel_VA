@@ -39,6 +39,15 @@ def evidence_dataset(real_dataset, monkeypatch):
     for place in dataset["attractions"]:
         if place["id"] == "ATTR_H_09":
             place["openingHours"] = "07:00 - 17:30"
+            place["openingHoursEvidence"] = {
+                "status": "VERIFIED",
+                "sourceUrl": "https://example.test/synthetic-opening-hours",
+                "method": "synthetic_test_evidence",
+            }
+            place["unverifiedFields"] = [
+                field for field in place.get("unverifiedFields", [])
+                if field != "openingHours"
+            ]
     monkeypatch.setattr(planning_service, "_load_planning_dataset", lambda request: dataset)
     return dataset
 
