@@ -7,10 +7,11 @@ evaluate_candidate_costs: chuyển TravelRequest/CandidatePlan sang các nhóm �
 from math import isfinite
 
 from app.algorithms.cost_estimates import (MINIMUM_ESTIMATE_REASONS, estimated_accommodation,
-                                           estimated_place_cost, estimated_transport,
+                                           estimated_transport,
                                            minimum_estimate)
 from app.algorithms.cost_range import item_range, trip_range
-from app.services.price_evidence import price_evidence_status
+from app.algorithms.user_messages import budget_warning_text
+from app.services.ai.planning_price import planning_price
 
 
 
@@ -120,43 +121,39 @@ def validate_cost_budget(request: dict, plan: dict) -> dict:
     }
 
 
-def _verified_activity_cost(activity: dict, place: dict, travelers: int):
-    """Lấy giá hoạt động từ dataset và quy đổi sang tổng tiền của nhóm.
-
-    Giá AI phải khớp dataset và có trạng thái KNOWN. Không đoán giá từ chuỗi
-    như '30k - 70k'. priceVnd cần priceScope rõ ràng; avgPricePerPersonVnd
-    đã thể hiện đơn vị theo người ngay trong tên trường.
-    """
-    if activity["costStatus"] != "KNOWN":
-        return None
-    # 'in' kiểm tra chuỗi con; lower() chuyển chữ thường để so sánh ổn định.
-    if price_evidence_status(place, dining=place.get("priceVnd") is None) != "KNOWN":
-        return None
-    if place.get("priceVnd") is not None:
-        price = _amount(place["priceVnd"])
-        scope = place.get("priceScope")
-    else:
-        price = _amount(place.get("avgPricePerPersonVnd"))
+def _price_scope(place: dict, *, dining: bool) -> str | None:
+    """Top-level canonical scope; also accept explicit scope in legacy ranges."""
+    scope = place.get("priceScope")
+    if scope is None and isinstance(place.get("priceRangeVnd"), dict):
+        scope = place["priceRangeVnd"].get("scope")
+    if scope is None and dining and "avgPricePerPersonVnd" in place:
         scope = "perPerson"
-    proposed = _amount(activity["estimatedCostVnd"])
-    if price is None or proposed != price or scope not in ("perPerson", "group"):
+    return scope if scope in ("perPerson", "group") else None
+
+
+def _verified_activity_cost(activity: dict, place: dict, travelers: int):
+    """Representative dataset amount for the whole group (not a source quote)."""
+    dining = activity.get("type") == "dining"
+    price = planning_price(place, dining=dining)
+    proposed = _amount(activity.get("estimatedCostVnd"))
+    # M4 trusts the dataset, not an AI-declared status. A missing proposal
+    # does not erase a known price; a conflicting proposal is rejected.
+    if proposed is not None and proposed != price:
         return None
-    return price * travelers if scope == "perPerson" else price
+    return _dataset_group_price(place, travelers, dining=dining)
 
 
-def _dataset_group_price(place: dict, travelers: int):
-    """Group amount from the dataset price, verified or not; None if absent."""
-    if place.get("priceVnd") is not None:
-        price, scope = _amount(place["priceVnd"]), place.get("priceScope")
-    else:
-        price, scope = _amount(place.get("avgPricePerPersonVnd")), "perPerson"
+def _dataset_group_price(place: dict, travelers: int, *, dining: bool = False):
+    """Representative price converted to a group amount; unknown never means free."""
+    price = planning_price(place, dining=dining)
     if price is None:
         return None
-    if price == 0:
-        return 0.0
+    scope = _price_scope(place, dining=dining)
     if scope == "perPerson":
         return price * travelers
-    return price if scope == "group" else None
+    if scope == "group":
+        return price
+    return None
 
 
 def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
@@ -200,8 +197,7 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
             if isinstance(place, dict) and isinstance(place.get("id"), str):
                 places[(kind, place["id"])] = place
 
-    # Verified prices come first. When none exists, an estimate from the
-    # dataset fills the gap and is listed in estimatedItems (see cost_estimates).
+    # All numerical dataset prices use one representative-price contract.
     estimated_items = []
     estimates, evidence, range_inputs = [], [], []
     for day in candidate["days"]:
@@ -209,33 +205,25 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
             category = "dining" if activity["type"] == "dining" else "activities"
             place = places.get((activity["type"], activity["placeId"]), {})
             verified = _verified_activity_cost(activity, place, travelers)
-            estimate = estimated_place_cost(place, travelers) if verified is None else None
-            if estimate is not None:
-                estimated_items.append({"category": category, "name": place.get("nameEn") or place.get("name") or activity["placeId"],
-                                        "referenceId": activity["placeId"], "activityId": activity["activityId"],
-                                        "amountVnd": estimate[0], "basis": estimate[1],
-                                        "source": place.get("sourceUrl") or place.get("source")})
             costs[category].append({
                 "name": activity["activityId"],
-                "amount": verified if estimate is None else estimate[0],
+                "amount": verified,
             })
             evidence.append({"activityId": activity["activityId"],
                              "category": category, "currency": "VND",
-                             "scope": place.get("priceScope", "perPerson" if "avgPricePerPersonVnd" in place else None),
+                             "scope": place.get("priceScope") or (place.get("priceRangeVnd") or {}).get("scope") or _price_scope(place, dining=activity["type"] == "dining"),
                              "source": place.get("source"),
-                             "knownGroupAmountVnd": verified,
-                             **({"estimatedGroupAmountVnd": estimate[0]} if estimate is not None else {})})
+                             "knownGroupAmountVnd": verified})
             range_input = {"name": activity["activityId"], "category": category,
                            "verified": verified,
-                           "dataset_price": _dataset_group_price(place, travelers),
-                           "estimate": estimate[0] if estimate is not None else None}
+                           "dataset_price": _dataset_group_price(place, travelers, dining=activity["type"] == "dining")}
             range_inputs.append(range_input)
             price_range = place.get("priceRangeVnd")
             if isinstance(price_range, dict):
                 low, high = _amount(price_range.get("min")), _amount(price_range.get("max"))
-                scope = price_range.get("scope", place.get("priceScope"))
+                scope = place.get("priceScope") or price_range.get("scope") or _price_scope(place, dining=activity["type"] == "dining")
                 source = price_range.get("source", place.get("source"))
-                if low is not None and (high is None or high >= low) and isinstance(source, str) and source.strip():
+                if low is not None and (high is None or high >= low):
                     factor = travelers if scope == "perPerson" else 1
                     estimates.append({"activityId": activity["activityId"], "category": category,
                                       "minVnd": low * factor, "maxVnd": high * factor if high is not None else None,
@@ -264,11 +252,12 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
                     priced_items.append(item)
                     verified_fixed[category] = item["amountVnd"]
     result = validate_cost_budget({"budget": budget}, {"costs": costs})
-    result["estimated"] = bool(estimated_items)
+    # The budget above is for the whole group; keep how the user entered it.
+    result["budgetScope"] = travel_request.budget.scope
+    result["travelers"] = travelers
+    result["estimated"] = bool(estimated_items)  # non-price provisional estimates only
     result["estimatedItems"] = estimated_items
     result["pricedItems"] = priced_items
-    if estimated_items and result["status"] == "FEASIBLE":
-        result["reasons"] = ["Total includes estimated prices from the dataset; check them before booking."]
     # TPVA-95: say why the total is a lower bound; these items do not change status.
     reasons, uncounted = minimum_estimate(dataset_fixed_items)
     result["minimumEstimate"] = True
@@ -281,13 +270,47 @@ def evaluate_candidate_costs(request: dict, plan: dict, dataset: dict,
     projection = project_hue_costs(request_json, candidate, dataset, result)
     if projection is not None:
         result["projection"] = projection
-    result["costRange"] = _cost_range(verified_fixed, estimated_items, range_inputs, projection)
+    # Preserve hotel and fare intervals as well as attraction/meal intervals.
+    fixed_ranges = {}
+    for item in dataset_fixed_items:
+        category = item.get("category")
+        collection = "hotels" if category == "accommodation" else "transport"
+        original = next(
+            (row for row in dataset.get(collection, [])
+             if row.get("id") == item.get("referenceId")), None
+        )
+        if original is None or not isinstance(original.get("priceRangeVnd"), dict):
+            continue
+        raw = original["priceRangeVnd"]
+        low, high = _amount(raw.get("min")), _amount(raw.get("max"))
+        if low is None or (high is not None and high < low):
+            continue
+        if category == "accommodation":
+            multiplier = item.get("rooms", 0) * item.get("nights", 0)
+        else:
+            multiplier = item.get("travelers", 0) * (
+                1 if original.get("tripType") == "roundTrip" else 2
+            )
+        fixed_ranges[category] = (
+            low * multiplier,
+            high * multiplier if high is not None else None,
+        )
+    result["costRange"] = _cost_range(
+        verified_fixed, estimated_items, range_inputs, projection, fixed_ranges
+    )
+    ceiling = result["costRange"].get("max")
+    result["budgetWarning"] = (
+        budget_warning_text(ceiling - budget)
+        if ceiling is not None and ceiling > budget and result["status"] == "FEASIBLE"
+        else None
+    )
     return result
 
 
-def _cost_range(verified_fixed, estimated_items, range_inputs, projection):
+def _cost_range(verified_fixed, estimated_items, range_inputs, projection, fixed_ranges=None):
     """M4-7: {min, max} for the trip; free (0) and unknown (null) stay apart."""
     projected = {}
+    fixed_ranges = fixed_ranges or {}
     for item in (projection or {}).get("items") or []:
         key = item.get("activityId") or item.get("category")
         projected[key] = item.get("amountVnd")
@@ -298,7 +321,7 @@ def _cost_range(verified_fixed, estimated_items, range_inputs, projection):
         verified = _amount(verified_fixed.get(category)) if not isinstance(verified_fixed.get(category), list) else None
         estimate = fixed_estimates.get(category, projected.get(category))
         items.append({"name": category, "category": category, **item_range(
-            verified=verified, estimate=estimate)})
+            verified=verified, price_range=fixed_ranges.get(category), estimate=estimate)})
     for entry in range_inputs:
         estimate = entry.get("estimate")
         items.append({"name": entry["name"], "category": entry["category"], **item_range(

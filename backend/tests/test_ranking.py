@@ -105,6 +105,22 @@ def test_rank_candidates_keeps_missing_components_unscored(m4_case):
     assert "P_current" in result["unscored"][0]["missingComponents"]
 
 
+@pytest.mark.parametrize("tags, expected", [
+    (["nature", "history"], 1),  # The unsupported tag does not discard the valid one.
+    (["culture", "food"], 0),  # Known tags that do not match: scored, P = 0.
+    ([], 0),
+    (["food", "history"], None),  # Only unsupported tags: still missing data.
+])
+def test_unsupported_tags_are_ignored(m4_case, tags, expected):
+    request, plan, dataset, supplemental = _rank_case(m4_case)
+    dataset["attractions"][0]["interestTags"] = tags
+    result = rank_candidates(
+        request, [plan], dataset=dataset, supplemental_costs_by_plan=supplemental
+    )
+    scored = result["unscored"] if expected is None else result["ranked"]
+    assert [item["components"]["P_current"] for item in scored] == [expected]
+
+
 def test_rank_candidates_excludes_infeasible_plan(m4_case):
     request, plan, dataset, supplemental = _rank_case(m4_case)
     request["budget"]["amount"] = 1

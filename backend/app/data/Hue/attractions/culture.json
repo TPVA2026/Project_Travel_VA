@@ -2661,7 +2661,7 @@
     "name": "Truong Tien Bridge",
     "address": "Cau Truong Tien, over the Perfume River, Hue",
     "googlemapid": "https://www.google.com/maps/search/?api=1&query=Cầu+Trường+Tiền+Huế",
-    "openingHours": "Open public access",
+    "openingHours": "24/7",
     "priceVnd": 0,
     "priceScope": "perPerson",
     "ticketPricesVnd": {
@@ -2922,7 +2922,7 @@
     "nameEn": "Truong Tien Bridge",
     "descriptionEn": "Steel spans cross the river. In the evening photograph, colored lights reflect on the water.",
     "addressEn": "Cau Truong Tien, over the Perfume River, Hue",
-    "openingHoursEn": "Open public access",
+    "openingHoursEn": "24/7",
     "intro": "Truong Tien Bridge is a steel bridge over the Perfume River in central Hue. Its distinctive arched spans link the two banks near Dong Ba Market.",
     "introEvidence": "published_text",
     "introSources": [

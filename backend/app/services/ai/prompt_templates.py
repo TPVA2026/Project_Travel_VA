@@ -1,19 +1,20 @@
 """System/user prompt templates for candidate itinerary generation (M3)."""
 import json
 
-from app.services.price_evidence import price_evidence_status
+from app.services.ai.planning_price import planning_price, planning_cost_status
 
 # Fields the model must copy. Bulky evidence stays in grounding context, not in this prompt.
 _PROMPT_DEST_KEYS = ("id", "city", "name")
 _PROMPT_PLACE_KEYS = (
     "id", "name", "city", "destinationId", "category", "durationMin",
     "openingHours", "source", "priceVnd", "avgPricePerPersonVnd",
+    "planningPriceVnd", "priceType", "priceRangeVnd", "priceScope",
     "interestTags",
 )
 _PROMPT_HOTEL_KEYS = (
     "id", "name", "destinationId", "roomType",
     "capacityAdults", "pricePerRoomNightVnd",
-    "priceStatus", "priceType",
+    "priceStatus", "priceType", "priceRangeVnd", "priceScope", "planningPriceVnd",
 )
 
 _PROMPT_LEG_KEYS = ("from", "to", "durationMin", "distanceKm")
@@ -28,7 +29,15 @@ def _keep(record, keys):
 def _place_for_prompt(item, *, dining: bool):
     kept = _keep(item, _PROMPT_PLACE_KEYS)
     if isinstance(item, dict):
-        kept["costStatus"] = price_evidence_status(item, dining=dining)
+        kept["planningPriceVnd"] = planning_price(item, dining=dining)
+        kept["costStatus"] = planning_cost_status(item, dining=dining)
+    return kept
+
+
+def _hotel_for_prompt(item):
+    kept = _keep(item, _PROMPT_HOTEL_KEYS)
+    if isinstance(item, dict):
+        kept["planningPriceVnd"] = planning_price(item, hotel=True)
     return kept
 
 
@@ -170,7 +179,7 @@ def _prompt_dataset(dataset: dict) -> dict:
             or item.get("distanceKm") is not None
         ]),
         **({"hotels": [
-            _keep(item, _PROMPT_HOTEL_KEYS)
+            _hotel_for_prompt(item)
             for item in dataset["hotels"]
         ]} if dataset.get("hotels") else {}),
     }
@@ -180,7 +189,10 @@ SYSTEM_PROMPT = """You generate grounded Vietnam travel itineraries.
 
 GROUNDING AND OUTPUT:
 - Use only DATASET places, destinations and hotels. Never invent evidence.
-- Copy activity prices and costStatus EXACTLY from DATASET.
+- Use planningPriceVnd as the representative activity amount and copy costStatus EXACTLY from DATASET.
+- RANGE uses its midpoint, FROM uses its lower bound.
+- Prefer places with numeric planningPriceVnd where feasible.
+- A planning amount is not a verified booking quote.
 - Unknown costs are null, never zero. Do not multiply by group size.
 - Use sightseeing for attractions and dining for restaurants.
 - Return every required schema field. Never add extra fields, scores or feasibility claims.
@@ -257,6 +269,8 @@ REQUEST AND ACCOMMODATION:
 - Never include hotels as daily activities.
 - If accommodation is not required, omit hotelId or use null.
 - If required but unavailable in DATASET, use null and report missing accommodation data.
+- Use hotel planningPriceVnd for budget planning, not as a booking quote.
+- For multi-day trips with supported hotel records, hotelId must be a real supported ID, never null.
 - Estimated hotel prices are not verified booking quotes.
 
 Return only schema-compliant JSON."""
@@ -409,7 +423,28 @@ def build_prompt(
             if request.get("durationDays") == 1:
                 prompt_dataset.pop("hotels", None)
 
+    # Keep TRAVEL_REQUEST and DATASET adjacent JSON sections for existing
+    # consumers, placing planning guidance before both sections.
+    from app.services.ai.context_builder import MIN_DAILY_PLACES
     prompt = (
+        "DAILY_SCHEDULE_VALIDATION_CHECKLIST:\n"
+        f"For EACH day choose at least {MIN_DAILY_PLACES} DISTINCT sightseeing placeIds "
+        "from DATASET (count unique sightseeing placeIds, not visits). "
+        "Also include at least 2 DISTINCT dining placeIds per day. "
+        "Before returning, independently count sightseeing and dining placeIds "
+        "on EVERY day, including the last day. "
+        "Repeated visits do not increase these counts. "
+        "Respect the requested destination, supported opening hours, and "
+        "travel times. Never fabricate placeIds, prices, routes, or hours. "
+        "For each day, choose a compact geographic cluster when supported; "
+        "do not mix far-apart regions just to reach the minimum stop count. "
+        "geographicGroups are hints, not evidence: check ACTUAL directed "
+        "travel time for EVERY consecutive pair, including transitions "
+        "between dining and sightseeing. A transfer requiring 168 minutes "
+        "cannot fit a 20-minute gap. If a long cross-region transfer is "
+        "unavoidable, explicitly reserve that full travel time or rebuild "
+        "the day with closer supported places. Never fill the day with "
+        "unreachable attractions.\n\n"
         f"TRAVEL_REQUEST:\n{json.dumps(request, ensure_ascii=False, separators=(",", ":"))}\n\n"
         f"DATASET:\n{json.dumps(prompt_dataset, ensure_ascii=False, separators=(",", ":"))}"
     )
@@ -526,7 +561,24 @@ def build_prompt(
             "Revise the previous candidate itinerary using the deterministic "
             "M4 evaluation feedback below.\n"
             "Keep the travel request, dataset constraints and output schema unchanged.\n"
-            "Fix only supported problems. Do not invent missing evidence.\n"
+            "Rebuild affected days rather than preserving a broken activity order.\n"
+            "For EVERY day include at least four distinct sightseeing places and two different dining places.\n"
+            "Choose geographically close, supported stops and check every directed transfer time against the dataset BEFORE returning.\n"
+            "If a place requires a long transfer or has incompatible hours, substitute a nearer supported attraction rather than squeezing the gap.\n"
+            "Place all activities within their opening hours and leave enough time to travel between consecutive stops.\n"
+            "Keep mandatory places and user constraints; do not invent routes, prices or opening hours.\n"
+            "Return EXACTLY the number of days in TRAVEL_REQUEST.durationDays; "
+            "preserve the requested start date and consecutive dates.\n"
+            "On EVERY day include at least four DISTINCT sightseeing placeIds "
+            "and two DISTINCT dining placeIds. Check the last day explicitly.\n"
+            "If a lunch restaurant opens only after 14:00, replace it with "
+            "a DATASET restaurant serving lunch; do not shift lunch to dinner.\n"
+            "Use openingHours and mealOptions, and respect activity durationMin "
+            "and transfer time for every consecutive pair. Never use a "
+            "zero-minute transfer when the duration is positive or missing.\n"
+            "For missing sightseeing stops, add supported attractions only when "
+            "they fit the real opening hours and transfers; reorganize affected "
+            "days rather than appending conflicting stops.\n"
             + ("Return the COMPLETE corrected CompactPlan JSON, not a patch.\n"
                if compact_repair else
                "Return the COMPLETE corrected CandidatePlan JSON, not a patch.\n")
@@ -567,7 +619,7 @@ def build_prompt(
 COMPACT_SYSTEM_PROMPT = SYSTEM_PROMPT
 
 _COMPACT_REPLACEMENTS = {
-    "- Copy activity prices and costStatus EXACTLY from DATASET.":
+    "- Use planningPriceVnd as the representative activity amount and copy costStatus EXACTLY from DATASET.":
         "- Use DATASET prices to plan within the budget. Backend fills activity prices and costStatus.",
 
     "- Unknown costs are null, never zero. Do not multiply by group size.":

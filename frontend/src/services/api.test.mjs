@@ -34,6 +34,7 @@ import {
   getPlanServiceItems,
   getRoutingEvidence,
   groupEvaluationReasons,
+  displayConflictReasons,
   indexPlaces,
   normalizeCandidateStatus,
   planSignature,
@@ -458,6 +459,38 @@ test('API helpers use their individual endpoint contracts', async () => {
   ])
   assert.deepEqual(calls[1].body, { request, plan })
   assert.deepEqual(calls[2].body, { request, plans: [plan] })
+})
+
+test('rankItineraries sends the Google token so ranking can use trip history', async () => {
+  const claims = { sub: 'google-sub-a', exp: Math.floor(Date.now() / 1000) + 3600 }
+  const token = `x.${Buffer.from(JSON.stringify(claims)).toString('base64url')}.y`
+  const store = new Map([['tpva-google-id-token', token]])
+  const previous = globalThis.sessionStorage
+  globalThis.sessionStorage = {
+    getItem: (k) => (store.has(k) ? store.get(k) : null),
+    setItem: (k, v) => store.set(k, String(v)),
+    removeItem: (k) => store.delete(k),
+  }
+  const headers = []
+  globalThis.fetch = async (url, options) => {
+    headers.push([url, options.headers.Authorization || null])
+    return new Response(JSON.stringify({ ok: true }), {
+      status: 200, headers: { 'content-type': 'application/json' },
+    })
+  }
+  try {
+    await rankItineraries(request, [plan])
+    await evaluateItinerary(request, plan)
+    store.clear()
+    await rankItineraries(request, [plan])
+  } finally {
+    globalThis.sessionStorage = previous
+  }
+  assert.deepEqual(headers, [
+    ['/itineraries/rank', `Bearer ${token}`],
+    ['/itineraries/evaluate', null],
+    ['/itineraries/rank', null],
+  ])
 })
 
 test('HTTP status without a message gets a useful user-facing error', async () => {
@@ -1192,4 +1225,44 @@ test('NETWORK errors retain their backend error code', async () => {
   assert.equal(error.code, 'NETWORK')
   assert.equal(error.status, 502)
   assert.equal(error.message, 'Connection failed')
+})
+
+test('post-edit missing travel time is shown once per directed leg', () => {
+  const first = 'No travel time is available from Mỹ Khê Beach to Bep Cuon.'
+  const second = 'No travel time is available from Bep Cuon to Cau Thuan Phuoc Bridge.'
+  const groups = [
+    { key: 'travelTime', label: 'Travel time', reasons: [
+      { status: 'UNVERIFIED', code: 'TRANSFER_GAP', userMessage: first },
+      { status: 'UNVERIFIED', code: 'TRANSFER_GAP', userMessage: second },
+    ] },
+    { key: 'routing', label: 'Unverified route', reasons: [
+      { status: 'UNVERIFIED', code: 'UNSUPPORTED_LEG', userMessage: first },
+      { status: 'UNVERIFIED', code: 'UNSUPPORTED_LEG', userMessage: second },
+    ] },
+  ]
+  const displayed = displayConflictReasons(groups)
+  assert.equal(displayed.length, 2)
+  assert.deepEqual(displayed.map(({ reason }) => reason.userMessage), [first, second])
+  assert.equal(groups[1].reasons.length, 2) // Underlying checks remain unchanged.
+})
+
+test('post-edit warnings preserve other route failures and distinct legs', () => {
+  const groups = [
+    { key: 'travelTime', label: 'Travel time', reasons: [
+      { status: 'UNVERIFIED', code: 'TRANSFER_GAP',
+        userMessage: 'No travel time is available from A to B.' },
+      { status: 'INFEASIBLE', code: 'TRANSFER_GAP',
+        userMessage: 'Not enough travel time between B and C.' },
+    ] },
+    { key: 'routing', label: 'Unverified route', reasons: [
+      { status: 'UNVERIFIED', code: 'UNSUPPORTED_LEG',
+        userMessage: 'No travel time is available from A to B.' },
+      { status: 'UNVERIFIED', code: 'UNSUPPORTED_LEG',
+        userMessage: 'No travel time is available from B to A.' },
+    ] },
+  ]
+  const displayed = displayConflictReasons(groups)
+  assert.equal(displayed.length, 3)
+  assert.equal(displayed[1].reason.status, 'INFEASIBLE')
+  assert.match(displayed[2].reason.userMessage, /from B to A/)
 })

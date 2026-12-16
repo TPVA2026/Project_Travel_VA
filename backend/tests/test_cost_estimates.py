@@ -6,6 +6,7 @@ from app.algorithms.cost_estimates import (estimated_accommodation, estimated_pl
                                            estimated_transport)
 from app.algorithms.cost_validator import evaluate_candidate_costs
 from app.algorithms.feasibility import evaluate_feasibility
+from app.services.ai.planning_price import planning_price
 from app.services.data_service import load_dataset
 
 SOURCED = {"priceStatus": "ESTIMATED", "priceSourceType": "assistant_estimate",
@@ -14,7 +15,8 @@ SOURCED = {"priceStatus": "ESTIMATED", "priceSourceType": "assistant_estimate",
 
 def test_sourced_estimate_counts_per_person():
     place = {"priceVnd": 50000, "priceScope": "perPerson", **SOURCED}
-    assert estimated_place_cost(place, 3) == (150000, "Typical ticket.")
+    assert estimated_place_cost(place, 3) is None
+    assert planning_price(place) == 50000
 
 
 def test_estimate_without_a_source_is_never_used():
@@ -26,6 +28,7 @@ def test_a_price_range_alone_is_not_turned_into_a_price():
     place = {"priceVnd": None, "priceRangeVnd": {"min": 100000, "max": 150000, "scope": "perPerson"},
              "sourceUrl": "https://example.test", "priceStatus": "ESTIMATED"}
     assert estimated_place_cost(place, 2) is None
+    assert planning_price(place) == 125000
 
 
 def test_unpriced_places_are_never_guessed_from_their_kind():
@@ -120,7 +123,10 @@ def test_lam_dong_plan_is_feasible_on_dataset_prices():
     result = evaluate_candidate_costs(request, plan, dataset)
     assert result["status"] == "FEASIBLE" and result["estimated"] is False
     assert result["estimatedItems"] == []
-    expected = (249000 * 2 * 2 + hotel["pricePerRoomNightVnd"] * 1
+    # Cheapest bus fare from Ho Chi Minh City in the dataset, both ways for 2 people.
+    bus = min(r["price"] for r in dataset["transport"]
+              if r["fromDestinationId"] == "HCM" and r["kindOfTransport"] == "bus")
+    expected = (bus * 2 * 2 + hotel["pricePerRoomNightVnd"] * 1
                 + sum(p["priceVnd"] * 2 for p in places) + lunch["avgPricePerPersonVnd"] * 2 * 2)
     assert result["total_cost"] == expected
     assert {i["category"] for i in result["pricedItems"]} == {"transport", "accommodation"}

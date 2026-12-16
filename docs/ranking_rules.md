@@ -72,6 +72,46 @@ tag lịch sử. Khi alpha=0, P_history không cần có giá trị. Ở alpha=0
 sử tối đa là `0.6 * 0.2 = 0.12`, tương đương 12 điểm trên thang 100.
 Module nhận lịch sử từ bên gọi, không tự ghi lịch sử hoặc lấy danh tính từ client.
 
+### Lịch sử lấy từ đâu (TPVA-140)
+
+Backend dựng `selected_history` trong `app/services/ranking_history.py`, chỉ khi
+người dùng đã đăng nhập Google. Danh tính là `sub` đã xác minh (`user.id`), không
+bao giờ lấy từ body:
+
+1. Đọc các chuyến `selected` (đã có itinerary được chọn) của đúng `user.id` qua
+   `trip_store`, mới nhất trước, có cùng `destinationId` với điểm đến của request
+   (khớp bằng `resolve_destination_id`, giống bước sinh lịch).
+2. Với mỗi chuyến, chỉ xét activity `type == "sightseeing"`. Mỗi địa điểm dùng
+   đúng quy tắc của `_candidate_tags` (các hàm dùng chung `attraction_index`,
+   `verified_attraction`, `attraction_interest_tags` trong `ranking.py`): phải nằm
+   trong `dataset["attractions"]`, id không trùng, `source` không chứa
+   `unverified`, và có `interestTags` hợp lệ (list có ít nhất một nhãn sightseeing /
+   culture / nature / relaxation, nhãn khác bị bỏ qua; list rỗng được chấp nhận).
+   Địa điểm đạt thêm `sightseeing`
+   và các tag của nó; địa điểm không đạt bị **bỏ qua**, không bịa tag.
+3. Chuyến có ít nhất một tag thành record
+   `{"planId": <trip id>, "interestTags": [...], "source": "saved_trip"}`.
+   Chuyến không còn tag nào thì không có record.
+4. Lấy tối đa 3 record dùng được (alpha đã đạt 0.20 ở 3 lịch). Chuyến không suy
+   được tag không chiếm chỗ, nên 3 chuyến cũ có tag vẫn cho alpha 0.20 dù 3 chuyến
+   mới nhất không có tag.
+
+Khác `_candidate_tags`: với plan đang xếp hạng, một địa điểm thiếu tag làm cả plan
+vào `unscored`; với lịch sử, địa điểm đó chỉ bị bỏ. `get_trip_history` (dùng cho
+prompt AI, giới hạn 3 chuyến *trước* khi chuyển đổi) không đổi và không dùng ở đây.
+
+`/itineraries/rank`, `/itineraries/pipeline` và `/itineraries/pipeline-stream` cùng
+gọi `rank_candidate_plans(..., history_owner_id=user.id)`. Lịch sử được dựng từ
+cùng bản dataset đã dùng để đánh giá, nên cùng user, request và plans thì cùng
+`components` và thứ tự. Chưa đăng nhập: không có lịch sử, alpha = 0, kết quả như
+trước TPVA-140. Lỗi khi đọc lịch sử chỉ ghi log và xếp hạng với alpha = 0.
+
+**Khi nào alpha > 0:** đã đăng nhập, có ít nhất một chuyến đã chọn ở cùng điểm đến,
+và chuyến đó có ít nhất một điểm tham quan có `interestTags`. Ngày 2026-12-15 chỉ
+Huế (10/602 attractions), Lâm Đồng (24/476), Quảng Trị (16/258) và An Giang
+(21/576) có tag dùng được. Ở các tỉnh khác alpha vẫn bằng 0 cho đến khi dữ liệu
+được gắn tag.
+
 ## C — tiết kiệm chi phí
 
 ```text
@@ -118,6 +158,8 @@ Các nhãn khác đọc từ metadata `interestTags` của địa điểm, ví d
 bắt buộc của dataset hiện tại. Danh sách rỗng thể hiện đã xác nhận không có
 nhãn phù hợp; thiếu field, sai định dạng, id lặp hoặc nguồn `UNVERIFIED` không
 đủ để chấm. Không suy nhãn từ tên, mô tả hoặc `reason` do AI viết.
+Nhãn ngoài bốn loại sở thích (ví dụ `food`, `history`) bị bỏ qua, các nhãn hợp lệ còn lại
+vẫn được dùng. Nếu địa điểm chỉ có nhãn ngoài bốn loại này thì coi là thiếu nhãn.
 Chỉ xét các hoạt động sightseeing. Nhãn món ăn/nhà hàng không tự trở thành nhãn tham quan.
 
 Dataset hiện tại chưa có đầy đủ metadata này, nên kế hoạch có thể khả thi nhưng
@@ -199,7 +241,6 @@ phát sinh ValueError; tầng API cần xử lý các lỗi này khi tích hợp
 ## Các hàm nhỏ để luyện Python
 
 - `filter_feasible(results)`: lọc kết quả đánh giá nội bộ đáng tin cậy.
-- `count_matching_interests(interests, plan_tags)`: đếm số loại sở thích khớp.
 - `calculate_preference_score(interests, plan_tags)`: tính điểm có trọng số.
 - `build_history_profile(selected_history)`: suy tần suất tag và chọn alpha.
 - `calculate_personalized_preference(current_score, history_score, alpha)`: ghép hai điểm P.

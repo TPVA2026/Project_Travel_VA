@@ -406,6 +406,32 @@ export function groupEvaluationReasons(evaluation, ranking, planId) {
     .map((key) => ({ key, label: TOPIC_LABELS.get(key), reasons: buckets.get(key) }))
 }
 
+/**
+ * Collapse duplicate user-visible missing-route warnings from independent
+ * schedule and travel validators. Evaluation and ranking remain untouched.
+ * Preserve all distinct legs and all non-route reasons.
+ */
+export function displayConflictReasons(groups) {
+  const seenUnknownLegs = new Set()
+  return (groups || []).flatMap((group) =>
+    (group.reasons || []).flatMap((reason) => {
+      if (
+        reason.status === 'UNVERIFIED' &&
+        ['TRANSFER_GAP', 'UNSUPPORTED_LEG'].includes(reason.code)
+      ) {
+        const message = reason.userMessage || ''
+        const match = message.match(/^No travel time is available from (.+?) to (.+?)\.?$/i)
+        if (match) {
+          const identity = `${match[1].trim().toLowerCase()}\u0000${match[2].trim().toLowerCase()}`
+          if (seenUnknownLegs.has(identity)) return []
+          seenUnknownLegs.add(identity)
+        }
+      }
+      return [{ group, reason }]
+    })
+  )
+}
+
 export function collectPlaceIds(plan) {
   const ids = new Set()
   const add = (id) => {
@@ -724,6 +750,16 @@ export function formatReason(reason, context = {}) {
   }
 }
 
+/** Bearer header for a signed-in user; empty when there is no valid token. */
+function authHeaders() {
+  try {
+    const token = getAuthToken()
+    return token ? { Authorization: `Bearer ${token}` } : {}
+  } catch {
+    return {}
+  }
+}
+
 async function requestJson(path, payload, opts = {}) {
   const timeoutMs = Number(opts.timeoutMs) || 0
   const controller = timeoutMs > 0 ? new AbortController() : null
@@ -734,7 +770,7 @@ async function requestJson(path, payload, opts = {}) {
   try {
     res = await fetch(apiUrl(path), {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", ...(opts.auth ? authHeaders() : {}) },
       body: JSON.stringify(payload),
       signal: controller?.signal,
     })
@@ -782,7 +818,9 @@ export async function evaluateItinerary(request, plan) {
 }
 
 export async function rankItineraries(request, plans) {
-  return requestJson("/itineraries/rank", { request, plans })
+  // TPVA-140: signed-in ranking uses the account's saved trips (alpha), the same
+  // as the pipeline stream, so re-ranking after an edit keeps the same scores.
+  return requestJson("/itineraries/rank", { request, plans }, { auth: true })
 }
 
 export async function evaluateCandidatePlan(request, plan) {
@@ -950,6 +988,7 @@ export function getCandidateCost(candidate) {
     budget: cost.budget ?? null,
     remaining: cost.remaining_budget ?? null,
     range: cost.costRange && typeof cost.costRange === 'object' ? cost.costRange : null,
+    budgetWarning: cost.budgetWarning || null,
     ...(cost.projection ? { projection: cost.projection } : {}),
   }
 }

@@ -3,6 +3,7 @@
 Candidate evaluation validates and grounds data before M4. Revision helpers
 from TPVA-26 then re-run feasibility and ranking without trusting stale state.
 """
+import logging
 from copy import deepcopy
 
 from pydantic import ValidationError
@@ -20,6 +21,7 @@ from app.services.ai.context_builder import build_context, supported_place_ids, 
 from app.services.ai.freemodel_client import AIError
 from app.services.ai.itinerary_generator import _candidate_signature, _unique_plan_id, check_grounding, generate_candidate
 from app.services.data_service import load_dataset
+from app.services.ranking_history import selected_history_for_request
 from app.services.input_service import (
     request_problems,
     validate_revision_request,
@@ -286,8 +288,17 @@ def revalidate_revision(request: dict, original_plan: dict, revision: dict, *,
 def rank_candidate_plans(
     request: dict, plans: list[dict], limit: int = 3, *,
     supplemental_costs_by_plan: dict | None = None,
+    selected_history: list | None = None,
+    history_owner_id: str | None = None,
 ) -> dict:
-    """Validate, ground and re-evaluate candidates before using Sand's ranking."""
+    """Validate, ground and re-evaluate candidates before using Sand's ranking.
+
+    TPVA-140: `history_owner_id` is the verified id of a signed-in user. Their
+    saved trips become `selected_history` using the same dataset snapshot as the
+    evaluation, so /rank and both pipelines score a user identically. A list
+    passed as `selected_history` is used as is. Neither ever comes from a client
+    body; without both, alpha stays 0.
+    """
     if not isinstance(plans, list) or not plans:
         raise PlanningError("INVALID_PLANS", "At least one candidate plan is required.")
     normalized_request, validated_plans, dataset = _prepare_evaluation_inputs(
@@ -296,11 +307,23 @@ def rank_candidate_plans(
     evaluations_by_plan_id, resolved_costs_by_plan = _evaluate_prepared_plans(
         normalized_request, validated_plans, dataset, supplemental_costs_by_plan,
     )
+    if selected_history is None and history_owner_id:
+        try:
+            selected_history = selected_history_for_request(
+                history_owner_id, normalized_request, dataset,
+            )
+        except Exception:
+            # History only personalizes the score: never fail ranking over it.
+            logging.getLogger("uvicorn.error").warning(
+                "[RANKING] trip history unavailable; ranking without it", exc_info=True,
+            )
+            selected_history = None
     try:
         result = rank_candidates(
             normalized_request, validated_plans, dataset=dataset,
             supplemental_costs_by_plan=resolved_costs_by_plan,
             evaluations_by_plan_id=evaluations_by_plan_id,
+            selected_history=selected_history,
         )
     except (ValidationError, ValueError, TypeError) as exc:
         raise PlanningError("RANKING_ERROR", "Candidates could not be ranked.") from None
@@ -315,6 +338,8 @@ def rank_candidate_plans(
 def run_itinerary_pipeline(
     request: dict,
     count: int = 3,
+    *,
+    history_owner_id: str | None = None,
 ) -> dict:
     """Generate distinct candidates, evaluate them, and rank eligible plans."""
     if not isinstance(count, int) or isinstance(count, bool) or not 1 <= count <= 3:
@@ -350,9 +375,13 @@ def run_itinerary_pipeline(
     warnings = list(must_visit_warnings)
     generation_error = None
     consecutive_failures = 0
-    for _ in range(count * 3):
+    max_attempts = count * 3
+    validation_retries_left = count
+    attempts = 0
+    while attempts < max_attempts:
         if len(plans) == count:
             break
+        attempts += 1
         try:
             plan = generate_candidate(
                 normalized_request,
@@ -361,7 +390,10 @@ def run_itinerary_pipeline(
             )
         except AIError as exc:
             generation_error = exc
-            if exc.code in {"MALFORMED", "INVALID_PLAN", "EMPTY"} and consecutive_failures < 2:
+            if exc.code == "INVALID_PLAN" and validation_retries_left > 0:
+                validation_retries_left -= 1
+                max_attempts += 1
+            if exc.code in {"MALFORMED", "INVALID_PLAN", "EMPTY"} and consecutive_failures < count * 2:
                 consecutive_failures += 1
                 continue
             break
@@ -370,7 +402,10 @@ def run_itinerary_pipeline(
             generation_error = AIError(
                 "INVALID_PLAN", "Plan has no activities", 422
             )
-            if consecutive_failures < 2:
+            if validation_retries_left > 0:
+                validation_retries_left -= 1
+                max_attempts += 1
+            if consecutive_failures < count * 2:
                 consecutive_failures += 1
                 continue
             break
@@ -407,21 +442,37 @@ def run_itinerary_pipeline(
             "No distinct candidate itineraries could be generated.",
         )
     if generation_error:
-        warnings.append({
+        warning = {
             "code": "PARTIAL_GENERATION",
             "message": generation_error.message,
-        })
+        }
+        if generation_error.code == "INVALID_PLAN" and generation_error.details:
+            warning["details"] = generation_error.details
+        warnings.append(warning)
     if len(plans) < count:
         warnings.append({
             "code": "INSUFFICIENT_CANDIDATES",
             "message": f"Only {len(plans)} distinct candidate(s) generated; requested {count}.",
         })
 
+    # Imported here: repair_service itself imports evaluate_plan from this module.
+    from app.services.ai.repair_service import repair_candidate
+
     candidates = []
     rankable_plans = []
-    for plan in plans:
+    for index, plan in enumerate(plans):
+        repair_info = None
         try:
             evaluation = evaluate_plan(normalized_request, plan)
+            if evaluation.get("status") == "INFEASIBLE":
+                # TPVA-141: repair from M4 feedback; the result is M4's verdict on
+                # the final plan, for the unchanged request.
+                plan, evaluation, repair_info, repair_warnings = repair_candidate(
+                    normalized_request, plan, evaluation, dataset,
+                    other_plans=[other for other in plans if other is not plan],
+                )
+                plans[index] = plan
+                warnings.extend(repair_warnings)
             status = evaluation.get("status")
             if status not in {"FEASIBLE", "UNVERIFIED", "INFEASIBLE"}:
                 status = "UNVERIFIED"
@@ -445,6 +496,8 @@ def run_itinerary_pipeline(
             "evaluation": evaluation,
             "presentation": presentation(evaluation),
         }
+        if repair_info is not None:
+            candidate["repair"] = repair_info
 
         if visit_warnings:
             candidate["mustVisitWarnings"] = visit_warnings
@@ -458,7 +511,9 @@ def run_itinerary_pipeline(
     ranking = {"ranked": [], "unscored": [], "excluded": []}
     if rankable_plans:
         try:
-            ranking = rank_candidate_plans(normalized_request, rankable_plans)
+            ranking = rank_candidate_plans(
+                normalized_request, rankable_plans, history_owner_id=history_owner_id,
+            )
         except PlanningError as exc:
             warnings.append({
                 "code": "RANKING_UNAVAILABLE",

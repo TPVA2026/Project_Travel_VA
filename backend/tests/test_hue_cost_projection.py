@@ -45,9 +45,9 @@ def test_demo_estimates_cannot_become_known_costs(m4_case):
     # The estimate counts toward the total, but only as an estimate: it is never
     # reported as a known (verified) cost.
     assert result["breakdown"]["dining"] == 100000
-    assert result["estimated"] is True
+    assert result["estimated"] is False
     meal = next(e for e in result["costEvidence"] if e["activityId"] == activity["activityId"])
-    assert meal["knownGroupAmountVnd"] is None and meal["estimatedGroupAmountVnd"] == 100000
+    assert meal["knownGroupAmountVnd"] == 100000 and "estimatedGroupAmountVnd" not in meal
     assert result["total_cost"] is None
     # The demo projection no longer repeats a meal the estimate already covers.
     assert all(i.get("activityId") != activity["activityId"] for i in result["projection"]["items"])
@@ -134,7 +134,7 @@ def test_selected_hotel_overrides_default():
     assert stays[0]["rooms"] == 1
     assert stays[0]["nights"] == 2
     assert stays[0]["amountVnd"] == 3000000
-    assert stays[0]["status"] == "ESTIMATED"
+    assert stays[0]["status"] == "KNOWN"
 
 
 def test_missing_hotel_does_not_use_default():

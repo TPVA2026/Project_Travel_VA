@@ -8685,6 +8685,42 @@ body.intro-flying .plan-panel {
   font-size: 0.8rem;
 }
 
+.card-body > .ai-plan-note--warn {
+  margin-bottom: 12px;
+}
+
+.constraint-conflict {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.constraint-conflict h3 {
+  margin: 6px 0 0;
+  color: var(--rv-ink);
+  font-size: 0.95rem;
+}
+
+.constraint-conflict ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.constraint-conflict li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border: 1px solid var(--rv-line-strong);
+  border-radius: 9px;
+  background: #ffffff;
+}
+
 .hidden-plans-note {
   margin-top: 10px;
   padding: 10px 12px;

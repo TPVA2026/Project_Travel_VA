@@ -93,7 +93,7 @@ def test_infeasible_original_can_become_feasible(m4_case):
 @pytest.mark.parametrize("edit, expected", [
     ("overlap", "INFEASIBLE"), ("opening", "INFEASIBLE"),
     ("transfer", "INFEASIBLE"), ("leg_endpoint", "INFEASIBLE"),
-    ("unknown_cost", "UNVERIFIED"), ("price_mismatch", "UNVERIFIED"),
+    ("unknown_cost", "FEASIBLE"), ("price_mismatch", "UNVERIFIED"),
     ("missing_leg", "UNVERIFIED"),
 ])
 def test_activity_edits_are_revalidated(m4_case, edit, expected):
@@ -117,7 +117,10 @@ def test_activity_edits_are_revalidated(m4_case, edit, expected):
         day["travelLegs"] = []
     result = revalidate_plan(request, revised, **revision_options(m4_case))
     assert result["status"] == expected
-    assert result["ranking"]["ranked"] == []
+    if expected == "FEASIBLE":
+        assert {item["planId"] for item in result["ranking"]["ranked"]} == {"p1"}
+    else:
+        assert result["ranking"]["ranked"] == []
     assert original["days"][0]["activities"][0]["startTime"] == "08:00"
 
 

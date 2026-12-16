@@ -140,3 +140,32 @@ def test_unsupported_route_format_is_preserved():
     }
 
     assert _encode_route_place_ids(dataset) == dataset
+
+
+def test_initial_generation_prompt_requires_distinct_places_each_day():
+    prompt = build_prompt(
+        {"durationDays": 3}, sample_dataset(), compact_dataset=True
+    )
+    assert "DAILY_SCHEDULE_VALIDATION_CHECKLIST" in prompt
+    assert "at least 4 DISTINCT sightseeing placeIds" in prompt
+    assert "2 DISTINCT dining placeIds per day" in prompt
+    assert "including the last day" in prompt
+    assert "Repeated visits do not increase these counts" in prompt
+    assert "Never fabricate placeIds" in prompt
+
+
+def test_repair_prompt_restores_meal_and_day_constraints():
+    dataset = sample_dataset()
+    prompt = build_prompt(
+        {"durationDays": 3}, dataset,
+        repair_plan={"days": []},
+        repair_feedback=[{"code": "INVALID_PLAN", "message": "Wrong meal time"}],
+        compact_repair=True,
+    )
+
+    assert "Return EXACTLY the number of days" in prompt
+    assert "four DISTINCT sightseeing placeIds" in prompt
+    assert "two DISTINCT dining placeIds" in prompt
+    assert "lunch restaurant opens only after 14:00" in prompt
+    assert "zero-minute transfer" in prompt
+    assert "reorganize affected" in prompt

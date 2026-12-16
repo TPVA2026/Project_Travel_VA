@@ -1,74 +1,12 @@
 [
   {
-    "id": "TPVA83_LAMDONG_TRANSPORT_01",
+    "id": "LAMDONG_TRANSPORT_01",
     "destinationId": "VN_68",
     "fromDestinationId": "HCM",
     "from": "Ho Chi Minh City",
-    "to": "Da Lat",
-    "kindOfTransport": "bus",
-    "price": 249000,
-    "currency": "VND",
-    "priceScope": "perPerson",
-    "tripType": "oneWay",
-    "passengerType": "adult",
-    "serviceFeesIncluded": true,
-    "priceStatus": "KNOWN",
-    "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html",
-    "sourceStatus": "PROVIDED",
-    "excludedCosts": [
-      "terminalTransfers"
-    ]
-  },
-  {
-    "id": "TPVA83_LAMDONG_TRANSPORT_02",
-    "destinationId": "VN_68",
-    "fromDestinationId": "HCM",
-    "from": "Ho Chi Minh City",
-    "to": "Da Lat",
+    "to": "Da Lat (Lien Khuong Airport)",
     "kindOfTransport": "flight",
-    "price": 1110781,
-    "currency": "VND",
-    "priceScope": "perPerson",
-    "tripType": "oneWay",
-    "passengerType": "adult",
-    "serviceFeesIncluded": true,
-    "priceStatus": "KNOWN",
-    "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-sai-gon-di-da-lat-lam-dong.29.457.vi",
-    "sourceStatus": "PROVIDED",
-    "excludedCosts": [
-      "terminalTransfers"
-    ]
-  },
-  {
-    "id": "TPVA83_LAMDONG_TRANSPORT_03",
-    "destinationId": "VN_68",
-    "fromDestinationId": "VN_01",
-    "from": "Hanoi",
-    "to": "Da Lat",
-    "kindOfTransport": "flight",
-    "price": 1542781,
-    "currency": "VND",
-    "priceScope": "perPerson",
-    "tripType": "oneWay",
-    "passengerType": "adult",
-    "serviceFeesIncluded": true,
-    "priceStatus": "KNOWN",
-    "sourceUrl": "https://vexere.com/vn/ve-may-bay/tu-ha-noi-di-da-lat.24.457.vi",
-    "sourceStatus": "PROVIDED",
-    "excludedCosts": [
-      "terminalTransfers"
-    ]
-  },
-  {
-    "id": "TEAM_LAMDONG_TRANSPORT_01",
-    "destinationId": "VN_68",
-    "fromDestinationId": "VN_48",
-    "from": "Da Nang",
-    "to": "Da Lat",
-    "fromEn": "Da Nang",
-    "toEn": "Da Lat",
-    "kindOfTransport": "flight",
-    "price": 1100000,
+    "price": 1010000,
     "currency": "VND",
     "priceScope": "perPerson",
     "tripType": "oneWay",
@@ -79,6 +17,448 @@
     "sourceStatus": "PENDING",
     "excludedCosts": [
       "terminalTransfers"
-    ]
+    ],
+    "priceBasis": "Vietjet Air, Economy. One-way reference fare 670,000-1,350,000 VND; price is the midpoint. Travel time 55 min. From Tan Son Nhat (SGN) to Lien Khuong (DLI). Basic taxes and fees included; book via Vietjet Air or Traveloka. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_02",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Lat (Lien Khuong Airport)",
+    "kindOfTransport": "flight",
+    "price": 1470000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Vietnam Airlines, Economy. One-way reference fare 1,090,000-1,850,000 VND; price is the midpoint. Travel time 55 min - 1 h 05 min. From Tan Son Nhat (SGN) to Lien Khuong (DLI). Includes 23 kg checked baggage; book via Vietnam Airlines. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_03",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Lat (Lien Khuong Airport)",
+    "kindOfTransport": "flight",
+    "price": 1300000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Bamboo Airways, Economy. One-way reference fare 1,100,000-1,500,000 VND; price is the midpoint. Travel time 55 min. From Tan Son Nhat (SGN) to Lien Khuong (DLI). Book via Bamboo Airways, Traveloka or BestPrice. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_04",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 290000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Phuong Trang (FUTA Bus Lines), Sleeper bus, 34-40 berths. One-way reference fare 290,000 VND; price is the listed fare. Travel time 6 h 30 min - 8 h. Free shuttle to your address in Da Lat; book via the FUTA app. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_05",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 280000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Dien Linh / Thanh Binh Xanh, Sleeper bus, 36-40 berths. One-way reference fare 270,000-290,000 VND; price is the midpoint. Travel time 6 h 30 min - 8 h. Book via Vexere or MoMo. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_06",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 400000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Phong Phu / Tien Oanh / Trong Minh, Limousine, 21-24 single cabins. One-way reference fare 350,000-450,000 VND; price is the midpoint. Travel time 6 h 30 min - 8 h. Privacy curtains and charging ports; book via Vexere or the operator. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_07",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 350000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Long Van / An Anh / Phong Phu / Trong Minh, Limousine double cabin (2 people per cabin). One-way reference fare 650,000-750,000 VND per cabin; price is the midpoint per person (half a cabin). Travel time 6 h 30 min - 8 h. Priced per cabin for 2 passengers; book via Vexere or Traveloka. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_08",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Ho Chi Minh City",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 450000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Nguyen Kim / Lac Hong / Thinh Phat, VIP limousine, 9-11 seats. One-way reference fare 400,000-500,000 VND; price is the midpoint. Travel time 6 h 30 min - 7 h 30 min. Reclining massage seats; day and night departures. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_09",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_92",
+    "from": "Can Tho",
+    "to": "Da Lat (Lien Khuong Airport)",
+    "kindOfTransport": "flight",
+    "price": 1494000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Vietnam Airlines / Vietjet Air, Economy, direct. One-way reference fare 1,137,000-1,850,000 VND; price is the midpoint. Travel time 1 h 15 min - 1 h 20 min. From Can Tho (VCA) to Lien Khuong (DLI). Direct flights on the operating schedule; book via Vietnam Airlines or Trip.com. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_10",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_92",
+    "from": "Can Tho",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 415000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Phuong Trang (FUTA) / Tuan Hiep, Sleeper bus, 34-36 berths. One-way reference fare 380,000-450,000 VND; price is the midpoint. Travel time 11 h - 12 h 30 min. Departs Can Tho New Bus Station; book via FUTA or redBus. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_11",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_92",
+    "from": "Can Tho",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 535000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Giap Diep / Vu Linh / Tan Nien / Hoa Hiep, Limousine, 9 seats or 20-24 cabins. One-way reference fare 470,000-600,000 VND; price is the midpoint. Travel time 11 h - 12 h. A double cabin for 2 is about 800,000-850,000 VND. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_12",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_01",
+    "from": "Hanoi",
+    "to": "Da Lat (Lien Khuong Airport)",
+    "kindOfTransport": "flight",
+    "price": 1825000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Vietjet Air, Economy. One-way reference fare 1,350,000-2,300,000 VND; price is the midpoint. Travel time 1 h 50 min - 1 h 55 min. From Noi Bai (HAN) to Lien Khuong (DLI). Checked baggage not included; book via Vietjet Air or Traveloka. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_13",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_01",
+    "from": "Hanoi",
+    "to": "Da Lat (Lien Khuong Airport)",
+    "kindOfTransport": "flight",
+    "price": 2430000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Vietnam Airlines, Economy. One-way reference fare 1,740,000-3,120,000 VND; price is the midpoint. Travel time 1 h 50 min - 1 h 55 min. From Noi Bai (HAN) to Lien Khuong (DLI). Includes 23 kg checked baggage; book via Vietnam Airlines or Vexere. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_14",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_01",
+    "from": "Hanoi",
+    "to": "Da Lat (Lien Khuong Airport)",
+    "kindOfTransport": "flight",
+    "price": 5600000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Vietnam Airlines, Business. One-way reference fare 4,700,000-6,500,000 VND; price is the midpoint. Travel time 1 h 50 min - 1 h 55 min. From Noi Bai (HAN) to Lien Khuong (DLI). Business lounge and 32 kg checked baggage. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_15",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_01",
+    "from": "Hanoi",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 900000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Tai Thang / Lien Khoa / Ngoc Hung Van Nhan, North-South sleeper bus. One-way reference fare 700,000-1,100,000 VND; price is the midpoint. Travel time 30 h - 34 h. Departs Nuoc Ngam Bus Station; meals on the way may be included. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_16",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_48",
+    "from": "Da Nang",
+    "to": "Da Lat (Lien Khuong Airport)",
+    "kindOfTransport": "flight",
+    "price": 1400000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Vietnam Airlines / Vietjet Air, Economy. One-way reference fare 1,150,000-1,650,000 VND; price is the midpoint. Travel time 1 h 05 min - 1 h 15 min. From Da Nang (DAD) to Lien Khuong (DLI). Book via the airline website, Traveloka or BestPrice. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_17",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_48",
+    "from": "Da Nang",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 495000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Phuong Trang / Thanh Thuy / Tan Quang Dung, Sleeper bus, 34-40 berths. One-way reference fare 440,000-550,000 VND; price is the midpoint. Travel time 12 h 30 min - 14 h. Book via Vexere, redBus or FUTA. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_18",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_48",
+    "from": "Da Nang",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 675000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Tan Kim Chi / HM Happycar / Viet Lao, Limousine, 22-24 double cabins. One-way reference fare 600,000-750,000 VND; price is the midpoint. Travel time 12 h 30 min - 13 h 30 min. Private cabin with an on-board toilet; book via Vexere. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_19",
+    "destinationId": "VN_68",
+    "fromDestinationId": "NT",
+    "from": "Khanh Hoa",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 145000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Phuong Trang / Nam Phuong / Hanh Cafe, 29-seat coach or sleeper bus. One-way reference fare 120,000-170,000 VND; price is the midpoint. Travel time 3 h - 3 h 30 min. Departs Nha Trang via Khanh Le Pass; book via FUTA or Vexere. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_20",
+    "destinationId": "VN_68",
+    "fromDestinationId": "NT",
+    "from": "Khanh Hoa",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 205000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Cuc Tung / Khanh Phong / Lac Hong / Xe Nha, Limousine, 9-11 seats. One-way reference fare 180,000-230,000 VND; price is the midpoint. Travel time 3 h. Departs Nha Trang; door-to-door pick-up and drop-off in Nha Trang and Da Lat. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_21",
+    "destinationId": "VN_68",
+    "fromDestinationId": "HCM",
+    "from": "Vung Tau",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 382000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Phuong Trang / Thao Hong / Toan Thang, Sleeper bus or limousine. One-way reference fare 315,000-450,000 VND; price is the midpoint. Travel time 7 h - 8 h. Book via FUTA or Vexere. Source: Team reference fare table (phuongtien_di_dalat.csv)."
+  },
+  {
+    "id": "LAMDONG_TRANSPORT_22",
+    "destinationId": "VN_68",
+    "fromDestinationId": "VN_75",
+    "from": "Dong Nai",
+    "to": "Da Lat",
+    "kindOfTransport": "bus",
+    "price": 360000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "KNOWN",
+    "sourceUrl": null,
+    "sourceStatus": "PENDING",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Dien Linh / Long Van / Trong Minh, Limousine, 21-34 cabins. One-way reference fare 270,000-450,000 VND; price is the midpoint. Travel time 5 h 30 min - 6 h 30 min. Departs Bien Hoa; pick-up along National Route 1A and Amata; book via Vexere or MoMo. Source: Team reference fare table (phuongtien_di_dalat.csv)."
   }
 ]

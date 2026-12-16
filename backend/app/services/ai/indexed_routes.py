@@ -35,7 +35,7 @@ class IndexedRoutes:
                 if isinstance(origin, str) and isinstance(target, str):
                     self.routes[(origin, target)].append(row)
 
-    def estimate(self, origin, target):
+    def estimate(self, origin, target, transport_mode=None, *, use_coordinates=True):
         scoped = {
             "attractions": [],
             "dining": [],
@@ -49,6 +49,10 @@ class IndexedRoutes:
             for key, place in self.places.get(pid, []):
                 scoped[key].append(place)
 
+        if transport_mode is None and use_coordinates:
+            return route_estimate(scoped, origin, target)
+
         return route_estimate(
-            scoped, origin, target
+            scoped, origin, target, transport_mode,
+            use_coordinates=use_coordinates,
         )

@@ -1,18 +1,11 @@
-"""Conservative status for a place's planning price."""
+"""Shared presence-based planning price status for M3 and M4.
+
+In the agreed TPVA policy, all numeric dataset prices are usable for planning.
+Their old priceStatus/verification labels do not determine budget feasibility.
+"""
+
+from app.services.ai.planning_price import planning_cost_status
 
 
 def price_evidence_status(place: dict, *, dining: bool) -> str:
-    field = "avgPricePerPersonVnd" if dining else "priceVnd"
-    if place.get(field) is None:
-        return "NO_DATA"
-    status = place.get("priceStatus")
-    if status == "ESTIMATED":
-        return "UNVERIFIED"
-    if status not in (None, "KNOWN", "VERIFIED"):
-        return "UNVERIFIED"
-    fields = place.get("unverifiedFields") or []
-    if field in fields or "priceScope" in fields:
-        return "UNVERIFIED"
-    if "UNVERIFIED" in str(place.get("source", "")).upper():
-        return "UNVERIFIED"
-    return "KNOWN"
+    return planning_cost_status(place, dining=dining)

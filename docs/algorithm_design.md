@@ -26,7 +26,11 @@ flowchart TD
     H --> E
     I -- khác --> J["M4: evaluate_feasibility<br/>chi phí và ngân sách, lịch và giờ mở cửa,<br/>chặng di chuyển và giới hạn"]
     J --> K{"Trạng thái<br/>INFEASIBLE > UNVERIFIED > FEASIBLE"}
-    K -- INFEASIBLE --> K1["Ẩn khỏi danh sách chính,<br/>kèm lý do và gợi ý sửa"]
+    K -- INFEASIBLE --> K3{"Lịch AI vừa sinh,<br/>sửa chưa đủ 2 lần?"}
+    K3 -- có --> R["AI sửa lịch theo các lỗi M4 tìm thấy,<br/>giữ nguyên yêu cầu (TPVA-141)"]
+    R -- "kiểm tra lại" --> J
+    R -- "AI lỗi hoặc trùng lịch khác" --> K1
+    K3 -- không --> K1["Ẩn khỏi danh sách chính,<br/>kèm lý do và gợi ý sửa"]
     K -- UNVERIFIED --> K2["Hiện, ghi rõ phần chưa xác minh;<br/>không xếp hạng"]
     K -- FEASIBLE --> L["Xếp hạng: S = 0.6·P + 0.4·C"]
     K1 --> M["Trả từng phương án qua stream (NDJSON);<br/>UI so sánh các phương án"]
@@ -169,8 +173,10 @@ RANK(request, plans):
 
 - **Bỏ điểm thời gian di chuyển T khỏi công thức (TPVA-93):** số phút giữa các điểm gần như
   toàn là ước lượng. Thời gian di chuyển vẫn là ràng buộc bắt buộc ở bước 4.4.
-- **Lịch sử (α) trong pipeline hiện tại:** `rank_candidate_plans` gọi xếp hạng mà không
-  truyền lịch sử, nên α = 0. Lịch sử chuyến đi chỉ được đưa vào prompt của M3.
+- **Lịch sử (α) trong pipeline hiện tại (TPVA-140):** khi người dùng đã đăng nhập,
+  `rank_candidate_plans` lấy lịch sử chuyến đi của đúng người đó để tính α và P_history.
+  Chưa đăng nhập hoặc không đọc được lịch sử thì α = 0. Lịch sử không bao giờ lấy từ dữ
+  liệu client gửi lên.
 - **Nhãn trên thẻ so sánh (TPVA-94):** theo pace người dùng chọn và số điểm, số giờ thật
   mỗi ngày.
 
@@ -196,9 +202,10 @@ REVALIDATE_STOP_CHANGE(request, plan, {day, activityId, newPlaceId}):
 
 ## 4.7 Giới hạn hiện tại (để báo cáo trung thực)
 
-- **Đổi điểm trên giao diện:** `applyStopChange` ở SelectedPlanPage chỉ đổi ở phía trình
-  duyệt và chưa gọi `revalidate_stop_change`. Phần nối endpoint là TPVA-107, phần nối
-  giao diện là TPVA-121.
+- **Đổi điểm trên giao diện:** `applyStopChange` thay điểm ở phía trình duyệt, rồi giao diện gọi
+  `POST /itineraries/evaluate` để kiểm tra lại; giờ của các hoạt động sau chưa được tự dời.
+  Endpoint `POST /itineraries/replace-place` (TPVA-107) có dời giờ, dùng `place_replacement.py`
+  chứ không dùng `revalidate_stop_change`, nhưng giao diện chưa gọi; phần nối là TPVA-121.
 - **Số phút di chuyển phần lớn là ước lượng:** haversine × 1.3, tốc độ 20 km/h. Vì vậy
   thời gian di chuyển chỉ dùng làm ràng buộc, không dùng để chấm điểm.
 - **Nhãn chủ đề (`interestTags`) mới có ở Huế, Lâm Đồng, Quảng Trị và An Giang.** Ở các tỉnh

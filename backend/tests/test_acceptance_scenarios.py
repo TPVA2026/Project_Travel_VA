@@ -30,6 +30,24 @@ def test_acceptance_scenario(scenario, monkeypatch):
     if scenario["id"] in LIVE_ONLY:
         pytest.skip(LIVE_ONLY[scenario["id"]])
     monkeypatch.delenv("FREEMODEL_API_KEY", raising=False)
+    if scenario["id"] == "S09_missing_food_price":
+        # This regression must stay a missing-price case even when M2 later
+        # adds a price for REST_H_01 to the shared Huế data.
+        from app.services import planning_service
+
+        dataset = deepcopy(
+            planning_service.load_dataset(request=scenario["body"]["request"])
+        )
+        restaurant = next(
+            place for place in dataset["dining"]
+            if place["id"] == "REST_H_01"
+        )
+        restaurant["avgPricePerPersonVnd"] = None
+        restaurant["priceStatus"] = "UNVERIFIED"
+        restaurant.pop("priceRangeVnd", None)
+        monkeypatch.setattr(
+            planning_service, "load_dataset", lambda **_: dataset
+        )
     if "raw" in scenario:
         resp = client.post(scenario["endpoint"], content=scenario["raw"], headers={"Content-Type": "application/json"})
     else:

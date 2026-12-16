@@ -54,9 +54,10 @@ def test_danang_fixture_matches_the_scoped_dataset():
     for key in ("attractions", "dining", "hotels"):
         assert dataset[key], f"Da Nang has no {key}"
         assert all(item["destinationId"] == "VN_48" for item in dataset[key])
-    # Reference fares to Da Nang are labelled estimates, never verified quotes.
+    # Under the unified policy, any non-negative numeric dataset fare is usable.
     assert dataset["transport"]
-    assert all(row["priceStatus"] == "ESTIMATED" and row.get("priceBasis") for row in dataset["transport"])
+    from app.algorithms.cost_estimates import _fare_price
+    assert all(_fare_price(row) is not None for row in dataset["transport"])
 
     focused = {
         item["id"]: item

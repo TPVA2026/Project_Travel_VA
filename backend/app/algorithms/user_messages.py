@@ -6,7 +6,9 @@ known) and, when there is a concrete action, `fixSuggestion`.
 Validators pass specific texts; codes without one fall back to DEFAULT_TEXTS.
 """
 
-from math import isfinite
+from math import ceil, floor, isfinite
+
+from app.services.ai.planning_price import planning_price
 
 DEFAULT_TEXTS = {
     "INVALID_INPUT": ("The request or plan is incomplete or malformed.",
@@ -75,12 +77,19 @@ def fill_user_text(check):
     return check
 
 
-def format_vnd(amount):
-    """1200000 -> '1.2 million VND'; 350000 -> '350,000 VND'."""
+def format_vnd(amount, rounding=round):
+    """1200000 -> '1.2 million VND'; 350000 -> '350,000 VND'.
+
+    Millions are shown to one decimal. Pass rounding=ceil for "at least" amounts
+    and rounding=floor for "at most" amounts, so that following the advice always
+    covers the real number (1,240,000 needed -> "at least 1.3 million").
+    """
     if isinstance(amount, bool) or not isinstance(amount, (int, float)) or not isfinite(amount):
         return "an unknown amount"
     if abs(amount) >= 1_000_000:
-        millions = f"{amount / 1_000_000:.1f}".rstrip("0").rstrip(".")
+        # rounding=round keeps the usual one-decimal formatting of the exact value.
+        value = amount / 1_000_000 if rounding is round else rounding(amount / 100_000) / 10
+        millions = f"{value:.1f}".rstrip("0").rstrip(".")
         return f"{millions} million VND"
     return f"{amount:,.0f} VND"
 
@@ -149,7 +158,7 @@ def _cheaper_hotels(hotels, current, rooms, nights, limit_vnd):
     for hotel in hotels or []:
         if not isinstance(hotel, dict) or hotel.get("id") == current.get("id"):
             continue
-        price = _positive(hotel.get("pricePerRoomNightVnd"))
+        price = _positive(planning_price(hotel, hotel=True))
         if (price is None or hotel.get("destinationId") != current.get("destinationId")
                 or hotel.get("currency", "VND") != "VND"):
             continue
@@ -190,7 +199,7 @@ def budget_fix_options(cost, request=None, plan=None, dataset=None):
                   "currentPerNightVnd": round(accommodation / nights),
                   "maxPerNightVnd": int((accommodation - over) // nights),
                   "savingVnd": round(over), "coversOverBudget": True, "alternatives": []}
-        room_price = _positive(hotel.get("pricePerRoomNightVnd"))
+        room_price = _positive(planning_price(hotel, hotel=True))
         if room_price:
             rooms = max(1, round(accommodation / (room_price * nights)))
             option["alternatives"] = _cheaper_hotels(dataset.get("hotels"), hotel, rooms, nights,
@@ -237,12 +246,12 @@ def _option_text(option):
             alt = option["alternatives"][0]
             return (f"switch from {option['hotelName']} to {alt['name']} "
                     f"({format_vnd(alt['pricePerRoomNightVnd'])} per room night)")
-        return (f"choose a hotel costing at most {format_vnd(option['maxPerNightVnd'])} per night "
+        return (f"choose a hotel costing at most {format_vnd(option['maxPerNightVnd'], floor)} per night "
                 f"instead of {option['hotelName']} ({format_vnd(option['currentPerNightVnd'])})")
     if action == "DROP_ACTIVITIES":
         names = ", ".join(item["name"] for item in option["activities"])
         return f"drop {names} (saves {format_vnd(option['savingVnd'])})"
-    return f"raise your budget by at least {format_vnd(option['budgetIncreaseVnd'])}"
+    return f"raise your budget by at least {format_vnd(option['budgetIncreaseVnd'], ceil)}"
 
 
 def budget_fix_text(options):
@@ -256,6 +265,12 @@ def budget_fix_text(options):
         if changes:
             text += "; " + " and ".join(_option_text(o) for o in changes) + " would help but is not enough"
     return text[0].upper() + text[1:] + "."
+
+
+def budget_warning_text(over):
+    """The plan fits at representative prices but not at the highest listed ones."""
+    return ("At the highest listed prices, this trip could go over your budget "
+            f"by about {format_vnd(over)}.")
 
 
 def budget_text(cost, request=None, plan=None, dataset=None):
@@ -280,7 +295,7 @@ def budget_text(cost, request=None, plan=None, dataset=None):
         elif (breakdown.get("activities") or 0) > 0 or (breakdown.get("dining") or 0) > 0:
             fix = "Replace some paid activities or meals with cheaper or free ones."
         else:
-            fix = f"Raise your budget by at least {format_vnd(over)}."
+            fix = f"Raise your budget by at least {format_vnd(over, ceil)}."
         return message, fix
     if status == "UNVERIFIED":
         if budget is None:

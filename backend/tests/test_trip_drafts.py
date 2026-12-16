@@ -248,7 +248,7 @@ def _fake_stream(monkeypatch, request, fail_after=None):
     monkeypatch.setattr(itineraries, "generate_candidate", generate)
     monkeypatch.setattr(itineraries, "evaluate_plan", lambda req, plan: {"status": "UNVERIFIED"})
     monkeypatch.setattr(itineraries, "rank_candidate_plans",
-                        lambda req, plans: {"ranked": [], "unscored": [], "excluded": []})
+                        lambda req, plans, **kwargs: {"ranked": [], "unscored": [], "excluded": []})
 
 
 def _events(response):
@@ -334,7 +334,7 @@ def test_non_stream_pipeline_also_saves_plans(api, monkeypatch, m4_case):
     request["tripId"] = "trip-pipe0001"
     result = {"pipelineStatus": "COMPLETE", "candidates": [{"planId": "p1"}], "request": request,
               "ranking": {"ranked": [], "unscored": [], "excluded": []}, "warnings": []}
-    monkeypatch.setattr(itineraries, "run_itinerary_pipeline", lambda req, count: dict(result))
+    monkeypatch.setattr(itineraries, "run_itinerary_pipeline", lambda req, count, **kwargs: dict(result))
     sign_in("account-a")
     body = api.post("/itineraries/pipeline", json={"request": request, "count": 1}).json()
     assert body["savedTripId"] == "trip-pipe0001"
