@@ -4,7 +4,7 @@ The plans use only places with a known price, parseable opening hours and a leg
 in the travel matrix. The real dataset still lacks two pieces of evidence, so the
 fixture supplies them as clearly labelled test evidence (never written to data/):
 - transport/accommodation as trusted server quotes (supplemental_costs_by_plan);
-- dining prices marked VERIFIED for three restaurants.
+- dining prices and opening windows for three restaurants.
 test_real_dataset_blocks_feasible pins exactly what the real data is missing.
 """
 
@@ -33,6 +33,15 @@ def evidence_dataset(real_dataset, monkeypatch):
     for place in dataset["dining"]:
         if place["id"] in verified:
             place.update(avgPricePerPersonVnd=max(50000, place.get("avgPricePerPersonVnd") or 0), priceStatus="VERIFIED", unverifiedFields=[], source="test-evidence")
+            place["openingHoursEvidence"] = {
+                "status": "VERIFIED",
+                "sourceUrl": "https://example.test/synthetic-opening-hours",
+                "method": "synthetic_test_evidence",
+            }
+            place["unverifiedFields"] = [
+                field for field in place.get("unverifiedFields", [])
+                if field != "openingHours"
+            ]
     # M2 has not normalized the approximate hours of Thien Mu Pagoda yet.
     # Supply a synthetic parseable time window only inside this M4-11 fixture.
     # Never promote approximate real dataset hours to verified production data.
