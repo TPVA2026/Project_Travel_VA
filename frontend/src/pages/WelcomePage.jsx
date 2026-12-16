@@ -7,23 +7,23 @@ import {
   INTRO_STORAGE_KEY,
 } from '../components/intro/introAssets.js'
 import { getDestinationImage } from '../services/destinationImages.js'
-import { getLocalTrips, hasActiveDraftOrTrip, resetCurrentTrip } from '../services/planSelection.js'
-import { openSampleWelcomeItinerary } from '../data/sampleWelcomePlan.js'
+import {
+  getCurrentTripResumePath,
+  getLocalTrips,
+  hasActiveDraftOrTrip,
+  resetCurrentTrip,
+} from '../services/planSelection.js'
 
 const previewImage = getDestinationImage('H')
 
 function readWelcomeCtaState() {
   const hasActive = hasActiveDraftOrTrip()
-  let hasAiPlan = false
-  try {
-    hasAiPlan = Boolean(window.sessionStorage?.getItem('tpva-ai-plan'))
-  } catch {
-    hasAiPlan = false
-  }
+  const resumePath = getCurrentTripResumePath()
+  const hasAiPlan = resumePath === '/results'
   const localTripsCount = getLocalTrips().filter((trip) =>
     Boolean(trip.selectedPlan || trip.savedTripId)
   ).length
-  return { hasActive, hasAiPlan, localTripsCount }
+  return { hasActive, hasAiPlan, resumePath, localTripsCount }
 }
 
 export default function WelcomePage() {
@@ -56,15 +56,15 @@ export default function WelcomePage() {
     })
   }, [])
 
-  const handleStartPlanning = () => {
-    resetCurrentTrip()
+  const markIntroSeen = () => {
     try {
       sessionStorage.setItem(INTRO_STORAGE_KEY, '1')
     } catch {}
   }
 
-  const handleReviewSampleItinerary = () => {
-    openSampleWelcomeItinerary()
+  const handleStartPlanning = () => {
+    resetCurrentTrip()
+    markIntroSeen()
   }
 
   return (
@@ -90,7 +90,7 @@ export default function WelcomePage() {
               <Icon name="arrowRight" size={17} />
             </Link>
             {ctaState.hasActive ? (
-              <Link to={ctaState.hasAiPlan ? '/results' : '/'} className="welcome-link">
+              <Link to={ctaState.resumePath} className="welcome-link">
                 Continue current trip
                 <Icon name="arrowRight" size={15} />
               </Link>
@@ -138,7 +138,7 @@ export default function WelcomePage() {
         </div>
 
         <div className="welcome-stage">
-          <Link to="/selected" className="welcome-plan-card" onClick={handleReviewSampleItinerary}>
+          <Link to="/selected?sample=hue" className="welcome-plan-card" onClick={markIntroSeen}>
             <div className="welcome-plan-media">
               <img src={previewImage} alt="Huế landscape" decoding="async" />
               <span className="welcome-plan-location">

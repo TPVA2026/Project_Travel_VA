@@ -116,6 +116,49 @@ test('TPVA-120: MyTripsPage excludes drafts and shows only Open itinerary + Dele
       b.textContent.trim()
     )
     assert.deepEqual(actionButtons, ['Open itinerary', 'Delete'])
+
+    const returnLink = dom.window.document.querySelector('.current-trip-bar-link')
+    assert.ok(returnLink)
+    assert.ok(returnLink.textContent.includes('Back to your current trip'))
+    assert.equal(returnLink.getAttribute('href'), '/')
+
+    dom.window.sessionStorage.setItem('tpva-ai-plan', JSON.stringify({ plans: [] }))
+    await act(async () => {
+      root.render(
+        React.createElement(
+          authLoaded.mod.AuthProvider,
+          null,
+          React.createElement(
+            MemoryRouter,
+            { initialEntries: ['/my-trips'] },
+            React.createElement(loaded.mod.default)
+          )
+        )
+      )
+    })
+    assert.equal(
+      dom.window.document.querySelector('.current-trip-bar-link')?.getAttribute('href'),
+      '/results'
+    )
+
+    // Opening a saved Hue itinerary from My Trips must NOT overwrite the active Da Nang session
+    dom.window.sessionStorage.setItem(
+      'tpva-travel-request',
+      JSON.stringify({ preferences: { destination: 'Đà Nẵng' } })
+    )
+    dom.window.sessionStorage.setItem(
+      'tpva-ai-plan',
+      JSON.stringify({ pipeline: { generator: 'ai', candidates: [{ planId: 'dn-1' }] } })
+    )
+    const openBtn = dom.window.document.querySelector('.my-trip-action-btn--primary')
+    assert.ok(openBtn)
+    await act(async () => {
+      openBtn.click()
+    })
+    assert.match(
+      dom.window.sessionStorage.getItem('tpva-ai-plan') || '',
+      /dn-1/
+    )
   } finally {
     await act(async () => root.unmount())
     await rm(authLoaded.outDir, { recursive: true, force: true })
@@ -635,6 +678,11 @@ test('TPVA-130 & TPVA-139: saved ?trip= view hides Remove button and avoids dupl
     assert.equal(dom.window.document.querySelector('.page-eyebrow')?.textContent?.includes('Step 3 of 3'), false)
     assert.ok(dom.window.document.querySelector('.page-eyebrow')?.textContent?.includes('Saved itinerary'))
     assert.ok(dom.window.document.querySelector('.back-link')?.textContent?.includes('Back to My Trips'))
+    assert.ok(
+      dom.window.document
+        .querySelector('.current-trip-bar-link')
+        ?.textContent?.includes('Back to your current trip')
+    )
     // TPVA-139: SelectedPlanPage fetches catalog once; PlacesQuickView does not duplicate it
     assert.equal(placeFetchCount, 1, `Expected 1 /api/v1/places request, got ${placeFetchCount}`)
 

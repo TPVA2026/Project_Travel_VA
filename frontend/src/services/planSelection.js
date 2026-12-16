@@ -203,6 +203,7 @@ export function saveCurrentTripSnapshot({
   pipeline,
   selectedPlan,
   savedTripId,
+  preserveActiveSession = false,
 } = {}) {
   const session = getSessionStorage()
   const local = getLocalStorage()
@@ -264,7 +265,9 @@ export function saveCurrentTripSnapshot({
   }
 
   try {
-    session?.setItem(CURRENT_TRIP_ID_KEY, resolvedId)
+    if (!preserveActiveSession) {
+      session?.setItem(CURRENT_TRIP_ID_KEY, resolvedId)
+    }
   } catch {
     // Ignore sessionStorage errors
   }
@@ -412,6 +415,20 @@ export function hasActiveDraftOrTrip() {
       session?.getItem(AI_PLAN_KEY)
   )
   return hasSessionDraft || Boolean(getSelectedPlan())
+}
+
+/**
+ * Resolve the route to resume the user's current trip (`/results` if an AI
+ * plan session exists, otherwise Step 1 `/`).
+ * @returns {string}
+ */
+export function getCurrentTripResumePath() {
+  const session = getSessionStorage()
+  const aiPlan = readJson(session, AI_PLAN_KEY)
+  if (aiPlan?.pipeline?.generator === 'sample') {
+    return '/'
+  }
+  return aiPlan ? '/results' : '/'
 }
 
 /**

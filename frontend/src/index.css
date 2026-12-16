@@ -4849,6 +4849,38 @@ textarea {
 /* Selected page shell */
 .page-back {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.current-trip-bar {
+  padding: 6px 16px;
+  border: 1px solid var(--rv-line);
+  border-radius: 14px;
+  background: var(--rv-surface, #ffffff);
+  box-shadow: 0 2px 8px rgba(14, 33, 52, 0.04);
+}
+
+.current-trip-bar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  color: var(--rv-ink);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.current-trip-bar-link:hover {
+  color: var(--rv-terra);
+}
+
+.current-trip-bar-hint {
+  color: var(--rv-muted);
+  font-size: 0.82rem;
 }
 
 .back-link {
