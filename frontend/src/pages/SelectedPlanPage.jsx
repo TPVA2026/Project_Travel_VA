@@ -148,6 +148,7 @@ export default function SelectedPlanPage() {
   const [params] = useSearchParams()
   const queryId = params.get('id')
   const savedTripId = params.get('trip')
+  const isMyTripsView = Boolean(savedTripId) || params.get('from') === 'my-trips'
   const storedId = getSelectedPlanId()
   const [activePlanId, setActivePlanId] = useState(
     () => savedTripId || queryId || storedId || null
@@ -845,12 +846,14 @@ export default function SelectedPlanPage() {
     }
     return (
       <div className="selected-page-container">
-        <TripProgress currentStep={3} sticky={false} />
+        {!isMyTripsView && <TripProgress currentStep={3} sticky={false} />}
         <div className="empty-chosen-view">
           <span className="empty-chosen-icon" aria-hidden="true">
             <Icon name="compass" size={34} />
           </span>
-          <p className="page-eyebrow">Step 3 of 3 · Review</p>
+          <p className="page-eyebrow">
+            {isMyTripsView ? 'Saved itinerary · My Trips' : 'Step 3 of 3 · Review'}
+          </p>
           <h1>Your next trip starts here</h1>
           <p className="muted">
             {hasCachedResults
@@ -936,13 +939,13 @@ export default function SelectedPlanPage() {
     <div className={`selected-page-container${isChosen ? ' is-chosen' : ''}`}>
       <Fireworks active={celebrate} onDone={() => setCelebrate(false)} />
       <nav className="page-back no-print" aria-label="Breadcrumb">
-        <Link to="/results" className="back-link">
+        <Link to={isMyTripsView ? '/my-trips' : '/results'} className="back-link">
           <Icon name="arrowLeft" size={16} />
-          Back to compare plans
+          {isMyTripsView ? 'Back to My Trips' : 'Back to compare plans'}
         </Link>
       </nav>
 
-      <TripProgress currentStep={3} sticky={false} />
+      {!isMyTripsView && <TripProgress currentStep={3} sticky={false} />}
 
       {loading && (
         <Loading message="Loading daily activity timeline, attractions, and dining..." />
@@ -1020,7 +1023,8 @@ export default function SelectedPlanPage() {
 
               <div className="selected-hero-copy">
                 <p className="page-eyebrow">
-                  Step 3 of 3 · {destinationLabel || 'Your destination'}
+                  {isMyTripsView ? 'Saved itinerary' : 'Step 3 of 3'} ·{' '}
+                  {destinationLabel || 'Your destination'}
                 </p>
                 <h1 className="selected-hero-title">{plan.title}</h1>
                 <div className="selected-hero-status-row">
@@ -1069,10 +1073,12 @@ export default function SelectedPlanPage() {
               )}
 
               <div className="selected-hero-secondary">
-                <Link to="/results" className="btn btn-outline btn-sm selected-summary-back">
-                  <Icon name="swap" size={14} />
-                  Back to compare plans
-                </Link>
+                {!isMyTripsView && (
+                  <Link to="/results" className="btn btn-outline btn-sm selected-summary-back">
+                    <Icon name="swap" size={14} />
+                    Back to compare plans
+                  </Link>
+                )}
                 <div className="intro-actions">
                   <button
                     type="button"

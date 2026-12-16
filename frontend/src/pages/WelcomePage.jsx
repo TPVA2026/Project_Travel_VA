@@ -141,10 +141,6 @@ export default function WelcomePage() {
           <Link to="/selected" className="welcome-plan-card" onClick={handleReviewSampleItinerary}>
             <div className="welcome-plan-media">
               <img src={previewImage} alt="Huế landscape" decoding="async" />
-              <span className="welcome-plan-badge">
-                <Icon name="check" size={13} />
-                Backend checked
-              </span>
               <span className="welcome-plan-location">
                 <span>Sample itinerary</span>
                 <strong>Huế · 2 days</strong>

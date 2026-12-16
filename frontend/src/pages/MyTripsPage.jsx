@@ -294,11 +294,11 @@ export default function MyTripsPage() {
       openLocalTrip(trip.localId)
       const planId = trip.selectedPlan?.planId || trip.selectedPlan?.id
       if (planId) {
-        navigate(`/selected?id=${encodeURIComponent(planId)}`)
+        navigate(`/selected?id=${encodeURIComponent(planId)}&from=my-trips`)
       } else if (trip.savedTripId) {
         navigate(`/selected?trip=${encodeURIComponent(trip.savedTripId)}`)
       } else {
-        navigate('/selected')
+        navigate('/selected?from=my-trips')
       }
       return
     }
