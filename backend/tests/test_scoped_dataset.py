@@ -119,9 +119,9 @@ def test_generate_evaluate_rank_pipeline_and_place_names_never_read_other_folder
 
     # Add two distinct dining places per day.
     meals = [
-        ("REST_H_01", 35000, "REST_H_02", 50000),
-        ("REST_H_08", 67500, "REST_H_04", 17500),
-        ("REST_H_04", 17500, "REST_H_01", 35000),
+        ("REST_H_01", 50000, "REST_H_02", 50000),
+        ("REST_H_08", 67500, "REST_H_04", 50000),
+        ("REST_H_04", 50000, "REST_H_01", 50000),
     ]
 
     for day, meal in zip(body["plan"]["days"], meals):

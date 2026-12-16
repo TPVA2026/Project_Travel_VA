@@ -32,7 +32,7 @@ def evidence_dataset(real_dataset, monkeypatch):
     verified = set(FIXTURE["testEvidence"]["verifiedDiningIds"])
     for place in dataset["dining"]:
         if place["id"] in verified:
-            place.update(priceStatus="VERIFIED", unverifiedFields=[], source="test-evidence")
+            place.update(avgPricePerPersonVnd=max(50000, place.get("avgPricePerPersonVnd") or 0), priceStatus="VERIFIED", unverifiedFields=[], source="test-evidence")
     # M2 has not normalized the approximate hours of Thien Mu Pagoda yet.
     # Supply a synthetic parseable time window only inside this M4-11 fixture.
     # Never promote approximate real dataset hours to verified production data.

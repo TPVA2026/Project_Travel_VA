@@ -175,7 +175,7 @@
               "type": "dining",
               "startTime": "07:30",
               "endTime": "08:30",
-              "estimatedCostVnd": 17500,
+              "estimatedCostVnd": 50000,
               "costStatus": "KNOWN",
               "reason": "Lunch"
             },
@@ -298,11 +298,11 @@
           "activities": [
             {
               "activityId": "Cd30",
-              "placeId": "REST_H_08",
+              "placeId": "REST_H_02",
               "type": "dining",
               "startTime": "11:00",
               "endTime": "12:00",
-              "estimatedCostVnd": 67500,
+              "estimatedCostVnd": 50000,
               "costStatus": "KNOWN",
               "reason": "Lunch"
             },
@@ -312,14 +312,14 @@
               "type": "dining",
               "startTime": "18:00",
               "endTime": "19:00",
-              "estimatedCostVnd": 17500,
+              "estimatedCostVnd": 50000,
               "costStatus": "KNOWN",
               "reason": "Lunch"
             }
           ],
           "travelLegs": [
             {
-              "fromPlaceId": "REST_H_08",
+              "fromPlaceId": "REST_H_02",
               "toPlaceId": "REST_H_04",
               "durationMin": null,
               "distanceKm": null

@@ -114,13 +114,12 @@
     "tripType": "oneWay",
     "passengerType": "adult",
     "serviceFeesIncluded": true,
-    "priceStatus": "VERIFIED",
+    "priceStatus": "KNOWN",
     "sourceUrl": "https://danangfantasticity.com/xe-buyt-da-nang-2026-tong-hop-tuyen-lo-trinh-gia-ve-va-cach-di-chuyen",
-    "sourceStatus": "VERIFIED",
+    "sourceStatus": "PROVIDED",
     "excludedCosts": [
       "terminalTransfers"
     ],
-    "priceSourceType": "published_fare",
     "priceBasis": "Published full-route fare for bus route LK01 between Da Nang Central Bus Station and Hue South Bus Station.",
     "priceCheckedOn": "2026-12-16"
   }
