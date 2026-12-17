@@ -1786,6 +1786,12 @@
     "priceVnd": 120000,
     "durationMin": 150,
     "openingHours": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "dataset_listing_unconfirmed",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Tra Su Cajuput Forest",
     "intro": "A flooded cajuput forest explored by boat through green duckweed, best in the flood season.",
@@ -2045,6 +2051,12 @@
     "priceVnd": 200000,
     "durationMin": 60,
     "openingHours": "06:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Chau Doc Floating Village",
     "intro": "Floating fish-farm houses on the Hau River, visited by boat together with the Cham village opposite.",
@@ -2213,6 +2225,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: free; 05:00 - 18:00.",
     "openingHours": "05:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
@@ -2309,6 +2327,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: free; 06:00 - 18:00.",
     "openingHours": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
     "durationStatus": "ESTIMATED",

@@ -690,6 +690,12 @@
     "priceVnd": 50000,
     "durationMin": 90,
     "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Prenn Waterfall",
     "intro": "A waterfall at the city gateway, with a path behind the falling water and a rope bridge.",
@@ -1424,6 +1430,12 @@
     "priceVnd": 0,
     "durationMin": 90,
     "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Tuyen Lam Lake",
     "intro": "A large lake among pine forests, with boat rides and lakeside trails.",
@@ -1542,6 +1554,12 @@
     "priceVnd": 0,
     "durationMin": 90,
     "openingHours": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Cau Dat Tea Hill",
     "intro": "Rolling tea hills dating from the French era, with cafes overlooking the slopes and an old tea factory.",

@@ -380,6 +380,12 @@
     "priceVnd": 250000,
     "durationMin": 120,
     "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Dream Hill (Doi Mong Mo)",
     "intro": "A landscaped hill with gardens, miniature models and photo spots.",
@@ -504,6 +510,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 120.000 VND; 07:30 - 17:30.",
     "openingHours": "07:30 - 17:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 90,
     "durationStatus": "ESTIMATED",
@@ -599,6 +611,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 100.000 - 120.000 VND; 07:00 - 17:30.",
     "openingHours": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 120,
     "durationStatus": "ESTIMATED",
@@ -699,6 +717,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 100.000 VND; 07:30 - 17:30.",
     "openingHours": "07:30 - 17:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 90,
     "durationStatus": "ESTIMATED",

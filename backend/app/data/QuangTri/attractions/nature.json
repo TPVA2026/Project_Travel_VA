@@ -188,6 +188,12 @@
     "priceVnd": 150000,
     "durationMin": 150,
     "openingHours": "07:30 - 16:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Phong Nha Cave",
     "intro": "A river cave entered by boat along the Son River, in a UNESCO World Heritage park.",
@@ -321,6 +327,12 @@
     "priceVnd": 250000,
     "durationMin": 120,
     "openingHours": "07:30 - 16:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "dataset_listing_unconfirmed",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Paradise Cave",
     "intro": "A dry cave over 31 km long with huge stalactites and a 1 km boardwalk.",
@@ -525,6 +537,12 @@
     "priceVnd": 80000,
     "durationMin": 60,
     "openingHours": "07:30 - 16:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Tien Son Cave",
     "intro": "A dry cave next to Phong Nha Cave, with formations that ring when tapped.",
@@ -818,6 +836,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: free (Thue van truot 30.000 VND); 24/24. Free entry; sandboard rental 30,000 VND.",
     "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 90,
     "durationStatus": "ESTIMATED",
@@ -906,6 +930,12 @@
     "priceVnd": 0,
     "durationMin": 90,
     "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Da Nhay Beach",
     "intro": "A rocky beach below Than Dinh Mountain where waves break on the boulders.",
@@ -1022,6 +1052,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 150.000 - 250.000 VND; 07:30 - 16:30.",
     "openingHours": "07:30 - 16:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 240,
     "durationStatus": "ESTIMATED",

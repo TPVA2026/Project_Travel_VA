@@ -611,6 +611,12 @@
     "priceVnd": 40000,
     "durationMin": 120,
     "openingHours": "07:30 - 16:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Phong Nha Botanic Garden",
     "intro": "A botanic garden in the Phong Nha area with forest trails and Mo Waterfall.",
@@ -1374,6 +1380,12 @@
     "priceVnd": 0,
     "durationMin": 60,
     "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Canh Duong Mural Village",
     "intro": "A fishing village whose walls are painted with scenes of life at sea.",
@@ -1479,6 +1491,12 @@
     "priceVnd": 0,
     "durationMin": 60,
     "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Ngang Pass & Hoanh Son Gate",
     "intro": "The famous pass with the Hoanh Son gate, overlooking the sea and the Hoanh Son range.",
@@ -1986,6 +2004,12 @@
     "priceVnd": 300000.0,
     "durationMin": 150,
     "openingHours": "07:30 - 16:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Chay River - Dark Cave",
     "intro": "Kayaking on the Chay River, mud bathing in Dark Cave and a zipline.",
@@ -3386,6 +3410,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: free; 05:00 - 19:00.",
     "openingHours": "05:00 - 19:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 60,
     "durationStatus": "ESTIMATED",

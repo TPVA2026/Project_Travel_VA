@@ -3285,6 +3285,12 @@
     "priceVnd": 0,
     "durationMin": 30,
     "openingHours": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Domaine de Marie Church",
     "intro": "A pink 1940s church that blends French design with a Central Highlands roofline, set in a flower garden.",
@@ -3779,6 +3785,12 @@
     "priceVnd": 0,
     "durationMin": 60,
     "openingHours": "05:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Truc Lam Zen Monastery",
     "intro": "A large Zen monastery on Phoenix Mountain above Tuyen Lam Lake, reachable by cable car from Robin Hill.",
@@ -3906,6 +3918,12 @@
     "priceVnd": 0,
     "durationMin": 30,
     "openingHours": "05:15 - 18:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Cathedral (Chicken Church)",
     "intro": "Da Lat's cathedral, built 1931-1942, known for the bronze rooster on top of its bell tower.",
@@ -4100,6 +4118,12 @@
     "priceVnd": 20000,
     "durationMin": 60,
     "openingHours": "07:30 - 11:30 ; 13:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Lam Dong Museum",
     "intro": "The provincial museum on Central Highlands peoples, gong culture and the history of Da Lat.",
@@ -4529,6 +4553,12 @@
     "priceVnd": 90000,
     "durationMin": 60,
     "openingHours": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Bao Dai Palace I",
     "intro": "Bao Dai's first palace in Da Lat, on a pine-covered hill, displaying royal furniture and belongings.",
@@ -5171,6 +5201,12 @@
     "priceVnd": 120000,
     "durationMin": 90,
     "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Clay Tunnel (Infinity Lake)",
     "intro": "A tunnel of red-clay sculptures telling Da Lat's history, next to the mirror-like Infinity Lake.",

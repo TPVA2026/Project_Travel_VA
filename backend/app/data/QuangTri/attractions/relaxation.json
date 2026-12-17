@@ -37,6 +37,12 @@
     "priceVnd": 0,
     "durationMin": 120,
     "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Phong Nha - Dong Hoi",
     "nameEn": "Nhat Le Beach",
     "intro": "Dong Hoi's main beach, with fine white sand and seafood restaurants.",
@@ -162,6 +168,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: free; 24/24.",
     "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 120,
     "durationStatus": "ESTIMATED",
@@ -257,6 +269,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 200.000 VND; 08:00 - 16:30.",
     "openingHours": "08:00 - 16:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 180,
     "durationStatus": "ESTIMATED",
@@ -352,6 +370,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 150.000 - 300.000 VND; 07:00 - 21:00.",
     "openingHours": "07:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 180,
     "durationStatus": "ESTIMATED",
