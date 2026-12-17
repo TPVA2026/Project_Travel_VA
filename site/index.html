@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TPVA – Trợ lý lên lịch du lịch Việt Nam</title>
-<meta name="description" content="TPVA dùng AI để đề xuất lịch trình du lịch Việt Nam, rồi kiểm tra chi phí, giờ mở cửa, lịch và thời gian di chuyển bằng code tất định.">
+<title>TPVA – Travel planning assistant for Vietnam</title>
+<meta name="description" content="TPVA asks an AI for Vietnam travel itineraries, then checks cost, opening hours, schedule and travel time with deterministic code.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23172f49'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='%23fff' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -175,14 +175,14 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 </style>
 </head>
 <body>
-<a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
+<a class="skip" href="#noi-dung">Skip to content</a>
 
 <header class="navbar">
   <a class="brand" href="#">Travel Planning Assistant</a>
-  <nav class="nav-links" aria-label="Mục lục">
-    <a class="nav-link" href="#cach-hoat-dong">Cách hoạt động</a>
-    <a class="nav-link" href="#cai-dat">Cài đặt</a>
-    <a class="nav-link" href="#nhom">Nhóm</a>
+  <nav class="nav-links" aria-label="Sections">
+    <a class="nav-link" href="#cach-hoat-dong">How it works</a>
+    <a class="nav-link" href="#cai-dat">Setup</a>
+    <a class="nav-link" href="#nhom">Team</a>
     <a class="nav-link" href="https://github.com/TPVA2026/Project_Travel_VA">GitHub</a>
   </nav>
 </header>
@@ -190,36 +190,36 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 <main class="main" id="noi-dung">
   <div class="hero">
     <div class="hero-copy">
-      <h1>Lịch trình do AI viết, được code kiểm từng chặng.</h1>
-      <p class="lead">TPVA hỏi bạn muốn đi đâu, bao lâu, ngân sách bao nhiêu, rồi nhờ mô hình ngôn ngữ đề xuất vài lịch trình. Mỗi lịch được kiểm chi phí, giờ mở cửa và thời gian di chuyển trước khi tới tay bạn. AI không được tự nói lịch nào đi được.</p>
+      <h1>An AI writes the itinerary. Code checks every stop.</h1>
+      <p class="lead">TPVA asks where you want to go, for how long and on what budget, then has a language model draft a few itineraries. Each one is checked for cost, opening hours and travel time before you see it. The AI never decides on its own whether a plan works.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="#cai-dat">Cài đặt dự án</a>
-        <a class="btn btn-link" href="https://github.com/TPVA2026/Project_Travel_VA">Xem mã nguồn trên GitHub</a>
+        <a class="btn btn-primary" href="#cai-dat">Set up the project</a>
+        <a class="btn btn-link" href="https://github.com/TPVA2026/Project_Travel_VA">View the source on GitHub</a>
       </div>
       <ul class="facts">
-        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>11 điểm đến Việt Nam</li>
-        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Kiểm tra khả thi tất định</li>
-        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tự sửa tối đa 2 lần</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>11 destinations in Vietnam</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Deterministic feasibility checks</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Up to 2 automatic repairs</li>
       </ul>
     </div>
 
     <div class="stage">
       <figure class="plan" aria-labelledby="plan-cap">
         <div class="plan-media">
-          <img src="images/hue.jpg" alt="Phong cảnh Huế" decoding="async">
-          <span class="plan-state" id="plan-state">Đang kiểm tra</span>
-          <span class="plan-loc"><span>Lịch trình mẫu</span><strong id="plan-cap">Huế, ngày 1</strong></span>
+          <img src="images/hue.jpg" alt="Landscape in Huế" decoding="async">
+          <span class="plan-state" id="plan-state">Checking</span>
+          <span class="plan-loc"><span>Sample itinerary</span><strong id="plan-cap">Huế, day 1</strong></span>
         </div>
         <ol class="stops">
-          <li class="stop"><span class="t">06:30</span><span class="place">Bún bò Mệ Kẻo</span><span class="chip chip-pass">Đạt</span><span class="why">Mở 06:00–10:00</span></li>
-          <li class="stop" id="bad"><span class="t" id="bad-t">06:15</span><span class="place">Đại Nội Huế</span><span class="chip chip-fail" id="bad-chip">Trượt</span><span class="why" id="bad-why">Mở 07:00–17:30, đến lúc 06:15 là quá sớm</span></li>
-          <li class="stop"><span class="t">11:30</span><span class="place">Bánh bèo O Lé</span><span class="chip chip-pass">Đạt</span><span class="why">Mở 11:00–20:00</span></li>
-          <li class="stop"><span class="t">13:30</span><span class="place">Lăng Khải Định</span><span class="chip chip-warn">Ước tính</span><span class="why">Xe từ trung tâm khoảng 25 phút, số liệu ước tính</span></li>
-          <li class="stop"><span class="t">16:00</span><span class="place">Bún giấm Gia Hội</span><span class="chip chip-pass">Đạt</span><span class="why">Mở 15:00–18:00</span></li>
+          <li class="stop"><span class="t">06:30</span><span class="place">Me Keo Beef Noodle Soup</span><span class="chip chip-pass">Passed</span><span class="why">Open 06:00–10:00</span></li>
+          <li class="stop" id="bad"><span class="t" id="bad-t">06:15</span><span class="place">Hue Imperial City</span><span class="chip chip-fail" id="bad-chip">Failed</span><span class="why" id="bad-why">Opens 07:00–17:30, arriving at 06:15 is too early</span></li>
+          <li class="stop"><span class="t">11:30</span><span class="place">O Le Hue Rice Cakes</span><span class="chip chip-pass">Passed</span><span class="why">Open 11:00–20:00</span></li>
+          <li class="stop"><span class="t">13:30</span><span class="place">Tomb of Khai Dinh</span><span class="chip chip-warn">Estimated</span><span class="why">About 25 minutes by car from the centre, estimated</span></li>
+          <li class="stop"><span class="t">16:00</span><span class="place">Gia Hoi Bun Giam Nuoc</span><span class="chip chip-pass">Passed</span><span class="why">Open 15:00–18:00</span></li>
         </ol>
         <div class="plan-foot">
           <span class="verdict" id="verdict" aria-live="polite">&nbsp;</span>
-          <button class="replay" id="replay" type="button">Kiểm lại</button>
+          <button class="replay" id="replay" type="button">Check again</button>
         </div>
       </figure>
     </div>
@@ -227,89 +227,89 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 
   <div class="container">
     <section class="section" id="cach-hoat-dong">
-      <h2>Từ yêu cầu của bạn tới lịch trình có thể đi</h2>
-      <p class="intro">Mỗi lần bấm tạo lịch, hệ thống đi qua sáu bước theo đúng thứ tự này. Bước 4 là nơi quyết định: chỉ code tất định được gắn nhãn khả thi.</p>
+      <h2>From your request to a plan you can actually follow</h2>
+      <p class="intro">Every time you generate a trip, the system runs these six steps in order. Step 4 is where the decision is made: only deterministic code can label a plan feasible.</p>
       <div class="panel">
         <ol class="flow">
-          <li><h3>Nhận yêu cầu</h3><p>Điểm đến, ngày đi, số người, ngân sách, sở thích. Dữ liệu nhập sai bị chặn ngay.</p><span class="owner">M1</span></li>
-          <li><h3>Lấy dữ liệu</h3><p>Chỉ dùng địa điểm, giá và giờ mở cửa có trong bộ dữ liệu của điểm đến.</p><span class="owner">M2</span></li>
-          <li><h3>AI đề xuất</h3><p>Mô hình ngôn ngữ viết vài lịch trình ứng viên, chưa lịch nào được coi là đúng.</p><span class="owner">M3</span></li>
-          <li class="judge"><h3>Kiểm tra</h3><p>Chi phí, giờ mở cửa, lịch trong ngày, thời gian di chuyển.</p><span class="owner">M4</span></li>
-          <li><h3>Sửa nếu trượt</h3><p>Lịch không khả thi được gửi lại cho AI kèm lỗi cụ thể, tối đa 2 lần, rồi kiểm lại.</p><span class="owner">M3, M4</span></li>
-          <li><h3>Xếp hạng và hiển thị</h3><p>Lịch khả thi được xếp hạng; bạn so sánh, chọn và lưu chuyến đi.</p><span class="owner">M5, M6</span></li>
+          <li><h3>Take the request</h3><p>Destination, dates, group size, budget and interests. Invalid input is stopped here.</p><span class="owner">M1</span></li>
+          <li><h3>Load the data</h3><p>Only places, prices and opening hours from the destination's dataset are used.</p><span class="owner">M2</span></li>
+          <li><h3>AI drafts</h3><p>A language model writes a few candidate itineraries. None is trusted yet.</p><span class="owner">M3</span></li>
+          <li class="judge"><h3>Check</h3><p>Cost, opening hours, the daily schedule and travel time.</p><span class="owner">M4</span></li>
+          <li><h3>Repair if it fails</h3><p>An infeasible plan goes back to the AI with the exact violations, up to 2 times, and is checked again.</p><span class="owner">M3, M4</span></li>
+          <li><h3>Rank and show</h3><p>Feasible plans are ranked. You compare them, pick one and save the trip.</p><span class="owner">M5, M6</span></li>
         </ol>
       </div>
     </section>
 
     <section class="section">
-      <h2>Bốn thứ được kiểm trên mọi lịch trình</h2>
-      <p class="intro">Các luật nằm trong <code>backend/app/algorithms/</code> và cho cùng một kết quả mỗi lần chạy. Mô hình ngôn ngữ không chạm vào phần này.</p>
+      <h2>Four things every itinerary is checked for</h2>
+      <p class="intro">The rules live in <code>backend/app/algorithms/</code> and give the same result on every run. The language model has no part in them.</p>
       <dl class="checks">
-        <div class="check"><dt>Chi phí</dt><dd>Cộng vé, ăn uống, lưu trú và di chuyển, so với ngân sách bạn đặt. Giá không rõ được ghi là không rõ, không tính bằng 0.</dd></div>
-        <div class="check"><dt>Giờ mở cửa</dt><dd>Giờ đến phải nằm trong giờ mở cửa của ngày đó. Giờ ước tính vẫn được kiểm, kèm ghi chú nguồn.</dd></div>
-        <div class="check"><dt>Lịch trong ngày</dt><dd>Các hoạt động không chồng giờ, có đủ thời gian nghỉ, không nhồi quá nhiều điểm vào một ngày.</dd></div>
-        <div class="check"><dt>Thời gian di chuyển</dt><dd>Khoảng trống giữa hai chặng phải đủ cho quãng đường, theo ma trận di chuyển của bộ dữ liệu.</dd></div>
+        <div class="check"><dt>Cost</dt><dd>Tickets, food, lodging and transport are added up and compared with your budget. An unknown price stays unknown and is never counted as 0.</dd></div>
+        <div class="check"><dt>Opening hours</dt><dd>Each visit must fall inside that day's opening hours. Estimated hours are still checked, with their source noted.</dd></div>
+        <div class="check"><dt>Daily schedule</dt><dd>Activities don't overlap, there is time to rest, and a day isn't packed with too many stops.</dd></div>
+        <div class="check"><dt>Travel time</dt><dd>The gap between two stops must cover the trip between them, using the dataset's travel matrix.</dd></div>
       </dl>
       <div class="states">
-        <p class="state"><span class="chip chip-pass">Khả thi</span>Mọi luật đều đạt với dữ liệu đã có.</p>
-        <p class="state"><span class="chip chip-fail">Không khả thi</span>Vi phạm ít nhất một luật, kèm lý do.</p>
-        <p class="state"><span class="chip chip-warn">Chưa xác minh</span>Thiếu dữ liệu để kết luận, hệ thống không đoán.</p>
+        <p class="state"><span class="chip chip-pass">Feasible</span>Every rule passes with the data available.</p>
+        <p class="state"><span class="chip chip-fail">Infeasible</span>At least one rule fails, with the reason shown.</p>
+        <p class="state"><span class="chip chip-warn">Unverified</span>Not enough data to decide, so the system doesn't guess.</p>
       </div>
     </section>
 
     <section class="section">
-      <h2>Mười một điểm đến trong bộ dữ liệu</h2>
-      <p class="intro">Huế là điểm đến đầy đủ nhất. Các nơi khác có thể thiếu một số nhóm dữ liệu. Thời gian di chuyển hiện đều là số ước tính, nên lịch dựa vào chúng không bao giờ được báo là đã xác minh hoàn toàn.</p>
+      <h2>Eleven destinations in the dataset</h2>
+      <p class="intro">Huế has the most complete data. Other destinations may be missing some categories. All travel times are currently estimates, so a plan that relies on them is never reported as fully verified.</p>
       <ul class="places">
-        <li class="main-dest">Huế</li><li>Đà Nẵng</li><li>Hà Nội</li><li>TP. Hồ Chí Minh</li><li>Nha Trang</li><li>Lâm Đồng</li><li>Lào Cai</li><li>Ninh Bình</li><li>Quảng Ninh</li><li>Quảng Trị</li><li>An Giang</li>
+        <li class="main-dest">Huế</li><li>Đà Nẵng</li><li>Hà Nội</li><li>Ho Chi Minh City</li><li>Nha Trang</li><li>Lâm Đồng</li><li>Lào Cai</li><li>Ninh Bình</li><li>Quảng Ninh</li><li>Quảng Trị</li><li>An Giang</li>
       </ul>
     </section>
 
     <section class="section" id="cai-dat">
-      <h2>Chạy TPVA trên máy của bạn</h2>
-      <p class="intro">Khoảng 10 phút. Backend chạy được mà không cần khóa AI: kiểm tra, xếp hạng và lưu chuyến vẫn hoạt động, chỉ phần tạo lịch cần khóa.</p>
+      <h2>Run TPVA on your machine</h2>
+      <p class="intro">About 10 minutes. The backend runs without an AI key: checks, ranking and saved trips all work, and only itinerary generation needs the key.</p>
       <div class="setup">
         <div class="panel">
-          <h3>Cần có</h3>
+          <h3>You need</h3>
           <ul class="need">
-            <li>Python 3.11 trở lên</li>
-            <li>Node.js 20 trở lên, kèm npm</li>
-            <li>Khóa FreeModel API, nếu muốn tạo lịch bằng AI</li>
-            <li>Google OAuth Client ID, nếu muốn đăng nhập và lưu chuyến trên server</li>
+            <li>Python 3.11 or newer</li>
+            <li>Node.js 20 or newer, with npm</li>
+            <li>A FreeModel API key, to generate itineraries with AI</li>
+            <li>A Google OAuth client ID, to sign in and save trips on the server</li>
           </ul>
-          <p class="note">Không commit file <code>.env</code> hay khóa thật. Cấu hình chi tiết nằm trong <a href="https://github.com/TPVA2026/Project_Travel_VA#configuration">README</a>.</p>
+          <p class="note">Never commit <code>.env</code> files or real keys. Full configuration is in the <a href="https://github.com/TPVA2026/Project_Travel_VA#configuration">README</a>.</p>
         </div>
 
         <ol class="steps">
           <li>
-            <h3>Tải mã nguồn</h3>
-            <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>git clone https://github.com/TPVA2026/Project_Travel_VA.git
+            <h3>Get the code</h3>
+            <div class="code"><button class="copy" type="button">Copy</button><pre><code>git clone https://github.com/TPVA2026/Project_Travel_VA.git
 cd Project_Travel_VA</code></pre></div>
           </li>
           <li>
-            <h3>Chạy backend</h3>
-            <p>FastAPI ở cổng 3001. Trên Windows, kích hoạt bằng <code>.venv\Scripts\activate</code>.</p>
-            <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>cd backend
+            <h3>Start the backend</h3>
+            <p>FastAPI on port 3001. On Windows, activate with <code>.venv\Scripts\activate</code>.</p>
+            <div class="code"><button class="copy" type="button">Copy</button><pre><code>cd backend
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   <span class="c"># điền FREEMODEL_API_KEY nếu có</span>
+cp .env.example .env   <span class="c"># add FREEMODEL_API_KEY if you have one</span>
 python -m uvicorn app.main:app --reload --port 3001</code></pre></div>
-            <p>Kiểm tra tại <a href="http://localhost:3001/health">localhost:3001/health</a>, tài liệu API tại <a href="http://localhost:3001/docs">localhost:3001/docs</a>.</p>
+            <p>Health check at <a href="http://localhost:3001/health">localhost:3001/health</a>, API docs at <a href="http://localhost:3001/docs">localhost:3001/docs</a>.</p>
           </li>
           <li>
-            <h3>Chạy frontend</h3>
-            <p>Mở terminal thứ hai. React và Vite ở cổng 5173, tự chuyển các lời gọi API sang backend.</p>
-            <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>cd frontend
+            <h3>Start the frontend</h3>
+            <p>In a second terminal. React and Vite on port 5173, with API calls proxied to the backend.</p>
+            <div class="code"><button class="copy" type="button">Copy</button><pre><code>cd frontend
 npm ci
-cp .env.example .env   <span class="c"># chỉ cần cho Google Sign-In</span>
+cp .env.example .env   <span class="c"># only needed for Google Sign-In</span>
 npm run dev</code></pre></div>
-            <p>Mở <a href="http://localhost:5173">localhost:5173</a> và tạo chuyến đi đầu tiên.</p>
+            <p>Open <a href="http://localhost:5173">localhost:5173</a> and plan your first trip.</p>
           </li>
           <li>
-            <h3>Chạy kiểm thử</h3>
-            <p>Kiểm thử không bao giờ gọi mô hình thật.</p>
-            <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>cd backend &amp;&amp; python -m pytest -q
+            <h3>Run the tests</h3>
+            <p>The tests never call the real model.</p>
+            <div class="code"><button class="copy" type="button">Copy</button><pre><code>cd backend &amp;&amp; python -m pytest -q
 cd ../frontend &amp;&amp; npm test &amp;&amp; npm run build</code></pre></div>
           </li>
         </ol>
@@ -317,15 +317,15 @@ cd ../frontend &amp;&amp; npm test &amp;&amp; npm run build</code></pre></div>
     </section>
 
     <section class="section" id="nhom">
-      <h2>Nhóm thực hiện</h2>
-      <p class="intro">Nhóm 1, môn Tư duy tính toán. Mỗi người phụ trách một module, mọi thay đổi đều qua pull request có người khác review.</p>
+      <h2>The team</h2>
+      <p class="intro">Group 1, Computational Thinking. Each member owns one module, and every change goes through a pull request reviewed by someone else.</p>
       <ul class="team">
-        <li class="member"><span class="avatar"><img src="https://github.com/DrakyNeUwU.png?size=104" alt="" loading="lazy"></span><div><span class="name">Khánh <span class="mod">M1</span></span><p class="does">Kiểm tra và chuẩn hóa dữ liệu nhập, schema; cùng làm giao diện</p><a class="gh" href="https://github.com/DrakyNeUwU">@DrakyNeUwU</a></div></li>
-        <li class="member"><span class="avatar"><img src="https://github.com/ThuAhn.png?size=104" alt="" loading="lazy"></span><div><span class="name">Thư Anh <span class="mod">M2</span></span><p class="does">Bộ dữ liệu 11 điểm đến và ma trận di chuyển</p><a class="gh" href="https://github.com/ThuAhn">@ThuAhn</a></div></li>
-        <li class="member"><span class="avatar"><img src="https://github.com/thienguyen0302-art.png?size=104" alt="" loading="lazy"></span><div><span class="name">Thiện <span class="mod">M3</span></span><p class="does">Sinh lịch trình bằng AI, sửa lịch, chỉnh sửa theo yêu cầu</p><a class="gh" href="https://github.com/thienguyen0302-art">@thienguyen0302-art</a></div></li>
-        <li class="member"><span class="avatar"><img src="https://github.com/sand012.png?size=104" alt="" loading="lazy"></span><div><span class="name">Sand <span class="mod">M4</span></span><p class="does">Thuật toán kiểm tra khả thi, chi phí và xếp hạng</p><a class="gh" href="https://github.com/sand012">@sand012</a></div></li>
-        <li class="member"><span class="avatar"><img src="https://github.com/thhuule.png?size=104" alt="" loading="lazy"></span><div><span class="name">Thư Lê <span class="mod">M5</span></span><p class="does">Giao diện: biểu mẫu, so sánh lịch, lịch trình, chuyến đi của tôi</p><a class="gh" href="https://github.com/thhuule">@thhuule</a></div></li>
-        <li class="member"><span class="avatar"><img src="https://github.com/Zoto1.png?size=104" alt="" loading="lazy"></span><div><span class="name">ZT <span class="mod">M6</span></span><p class="does">Điều phối pipeline, API, kiểm thử và tài liệu</p><a class="gh" href="https://github.com/Zoto1">@Zoto1</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/DrakyNeUwU.png?size=104" alt="" loading="lazy"></span><div><span class="name">Nguyễn Huy Khánh <span class="mod">M1</span></span><p class="does">Input validation and normalization, schemas; co-owns the frontend</p><a class="gh" href="https://github.com/DrakyNeUwU">@DrakyNeUwU</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/ThuAhn.png?size=104" alt="" loading="lazy"></span><div><span class="name">Nguyễn Ngọc Anh Thư <span class="mod">M2</span></span><p class="does">Dataset for 11 destinations and the travel matrix</p><a class="gh" href="https://github.com/ThuAhn">@ThuAhn</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/thienguyen0302-art.png?size=104" alt="" loading="lazy"></span><div><span class="name">Nguyễn Hiếu Thiện <span class="mod">M3</span></span><p class="does">AI itinerary generation, repair and revision</p><a class="gh" href="https://github.com/thienguyen0302-art">@thienguyen0302-art</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/sand012.png?size=104" alt="" loading="lazy"></span><div><span class="name">Huỳnh Nhật Hạ <span class="mod">M4</span></span><p class="does">Feasibility checks, cost and ranking algorithms</p><a class="gh" href="https://github.com/sand012">@sand012</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/thhuule.png?size=104" alt="" loading="lazy"></span><div><span class="name">Lê Hữu Anh Thư <span class="mod">M5</span></span><p class="does">UI: trip form, plan comparison, itinerary view, My Trips</p><a class="gh" href="https://github.com/thhuule">@thhuule</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/Zoto1.png?size=104" alt="" loading="lazy"></span><div><span class="name">Nguyễn Minh Nhật <span class="mod">M6</span></span><p class="does">Pipeline orchestration, API, tests and docs</p><a class="gh" href="https://github.com/Zoto1">@Zoto1</a></div></li>
       </ul>
     </section>
   </div>
@@ -333,7 +333,7 @@ cd ../frontend &amp;&amp; npm test &amp;&amp; npm run build</code></pre></div>
 
 <footer>
   <div class="container">
-    <span>TPVA, Nhóm 1, Tư duy tính toán, 2026</span>
+    <span>TPVA, Group 1, Computational Thinking, 2026</span>
     <a href="https://github.com/TPVA2026/Project_Travel_VA">github.com/TPVA2026/Project_Travel_VA</a>
   </div>
 </footer>
@@ -344,8 +344,8 @@ cd ../frontend &amp;&amp; npm test &amp;&amp; npm run build</code></pre></div>
     b.addEventListener('click',function(){
       var text=b.nextElementSibling.innerText.replace(/\s+#.*$/gm,'');
       navigator.clipboard.writeText(text).then(function(){
-        b.textContent='Đã sao chép';
-        setTimeout(function(){b.textContent='Sao chép'},1600);
+        b.textContent='Copied';
+        setTimeout(function(){b.textContent='Copy'},1600);
       });
     });
   });
@@ -360,28 +360,28 @@ cd ../frontend &amp;&amp; npm test &amp;&amp; npm run build</code></pre></div>
   function at(ms,fn){timers.push(setTimeout(fn,ms))}
   function setBroken(){
     bad.classList.remove('failed');badT.className='t';badT.textContent='06:15';
-    badChip.className='chip chip-fail';badChip.textContent='Trượt';
-    badWhy.textContent='Mở 07:00–17:30, đến lúc 06:15 là quá sớm';
+    badChip.className='chip chip-fail';badChip.textContent='Failed';
+    badWhy.textContent='Opens 07:00–17:30, arriving at 06:15 is too early';
   }
   function setRepaired(){
     bad.classList.remove('failed');badT.className='t fixed';badT.textContent='07:30';
-    badChip.className='chip chip-pass on';badChip.textContent='Đạt';
-    badWhy.textContent='Sửa lần 1: dời sang 07:30, trong giờ mở cửa';
+    badChip.className='chip chip-pass on';badChip.textContent='Passed';
+    badWhy.textContent='Repair 1: moved to 07:30, inside opening hours';
   }
   function done(){
-    setRepaired();verdict.className='verdict pass';verdict.textContent='Khả thi sau 1 lần sửa';state.textContent='Đã kiểm 5 chặng';
+    setRepaired();verdict.className='verdict pass';verdict.textContent='Feasible after 1 repair';state.textContent='5 stops checked';
   }
   function run(){
     timers.forEach(clearTimeout);timers=[];
     if(reduce){stops.forEach(function(s){s.querySelector('.chip').classList.add('on')});done();return}
     stops.forEach(function(s){s.querySelector('.chip').classList.remove('on')});
-    setBroken();verdict.className='verdict';verdict.innerHTML='&nbsp;';state.textContent='Đang kiểm tra';
+    setBroken();verdict.className='verdict';verdict.innerHTML='&nbsp;';state.textContent='Checking';
     var t=500;
     stops.forEach(function(s){
       at(t,function(){s.querySelector('.chip').classList.add('on');if(s===bad)bad.classList.add('failed')});
       t+=520;
     });
-    at(t+200,function(){verdict.className='verdict fail';verdict.textContent='Không khả thi, gửi lại cho AI sửa';state.textContent='Đang sửa'});
+    at(t+200,function(){verdict.className='verdict fail';verdict.textContent='Infeasible, sent back to the AI for repair';state.textContent='Repairing'});
     at(t+1900,function(){badChip.classList.remove('on')});
     at(t+2200,done);
   }
