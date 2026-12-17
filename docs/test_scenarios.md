@@ -235,16 +235,14 @@ lúc 06:00 trong khi điểm mở cửa 07:00 (`OUTSIDE_OPENING_HOURS`). Test n�
 | R06 | Phương án FEASIBLE/UNVERIFIED ngay từ đầu | không gọi sửa (0 lần), không có `repair`, không có `phase: "repairing"` | `R[test_feasible_or_unverified_plans_are_never_repaired]` |
 | R07 | Cùng dữ liệu giả lập cho `/pipeline` và `/pipeline-stream` | cùng status, `repair`, plan; `/rank` và `/evaluate` trên các phương án cuối cho cùng thứ tự và trạng thái | `R[test_pipeline_stream_and_rank_agree_after_repair]` |
 | R08 | Đăng nhập + `tripId` | trip lưu bản cuối cùng (đã sửa) ở cả stream và `/pipeline` | `R[test_signed_in_trip_stores_the_final_plan]`, `R[test_signed_in_non_stream_pipeline_stores_the_final_plan]` |
-| R09 | `count = 3`, mọi lần sinh và sửa đều INFEASIBLE | gọi sinh ≤ `count·3`, gọi sửa ≤ `count·MAX_REPAIRS` | `R[test_llm_calls_are_bounded]` |
+| R09 | `count = 3`, mọi lần sinh và sửa đều INFEASIBLE | gọi sinh có giới hạn (trần code: `count·4` ở `/pipeline-stream`, `count·3` ở `/pipeline`; test kiểm tra ≤ `count·3` với dữ liệu giả lập), gọi sửa ≤ `count·MAX_REPAIRS` | `R[test_llm_calls_are_bounded]` |
 
 - **Kết quả:** PASS (19/19), chạy lặp 8 lần các test stream không thấy dao động.
 - **Test cũ của vòng sửa:** `tests/test_fix05_multiple_repair.py` PASS (3/3) sau khi
   `generate_candidates_with_repair` dùng `repair_until_feasible`.
-- **Lỗi có sẵn, không thuộc TPVA-141** (fail cả trên `main` @ `85b7d76`):
-  `A[S05_attr_h_08_before_opening]`, `test_canonical_collections.py` (2),
-  `test_fix05_hue_acceptance.py::test_hue_day2_repair_and_reevaluate`,
-  `test_hue_cost_projection.py::test_demo_estimates_cannot_become_known_costs`,
-  `test_m4_11_feasible_ranking.py` (4), `test_tpva_75_danang_feasibility.py` (2).
+- **Lỗi có sẵn lúc làm TPVA-141** (fail trên `main` @ `85b7d76`) đã được sửa. Trên
+  `main` @ `ada2306` (tag `1.0.0`), `python -m pytest -q` cho **1365 passed, 7 skipped,
+  1 xfailed, 0 failed**.
 - **Chưa chạy với LLM thật:** chưa đo tỉ lệ sửa thành công và thời gian chờ thực tế.
 
 ## Chạy lại

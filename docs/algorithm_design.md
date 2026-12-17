@@ -63,7 +63,7 @@ PIPELINE(rawRequest, count = 3):
     history ← TRIP_HISTORY(user, destination)       # [] nếu chưa đăng nhập
 
     plans ← [];  candidates ← [];  attempts ← 0
-    while |candidates| < count and attempts < 3·count:
+    while |candidates| < count and attempts < 4·count:   # /pipeline: 3·count; +1 mỗi lần cứu INVALID_PLAN (≤ count)
         plan ← GENERATE_CANDIDATE(request, dataset, plans, themeHint(attempts), history)   # 4.3
         attempts ← attempts + 1
         if plan failed: continue                    # lỗi AI tạm thời: thử lại có giới hạn

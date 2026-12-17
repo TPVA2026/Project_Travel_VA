@@ -3,13 +3,15 @@
 Owner: M6. Chỉ ghi **PASS/FAIL** cho bước đã thực sự chạy. Bước cần môi trường
 thật mà chưa chạy được thì ghi **CHƯA CHẠY**, kèm lý do và cách tái hiện.
 
-Lần chạy: 2026-12-07 23:29 (+07), nhánh `feat/TPVA-46-89-79-m6-backend`,
-code của commit TPVA-79 chứa file này (cha: `439f940`), Python 3.14.4, WSL2 Linux.
+Lần chạy gần nhất: 2026-12-17, `main` @ `ada2306` (tag `1.0.0`), Python 3.14.4, WSL2 Linux.
 
-- Backend: `cd backend && python -m pytest -q` → **908 passed, 7 skipped, 1 xfailed**.
-  Baseline trước khi sửa: 849 passed, 7 skipped, 1 xfailed. Không test cũ nào bị xoá
-  hoặc chuyển sang skip. 7 skip và 1 xfail có sẵn từ trước.
-- Frontend (giống CI): `npm test` → **101 pass, 0 fail**; `npm run build` → **build thành công**.
+- Backend: `cd backend && python -m pytest -q` → **1365 passed, 7 skipped, 1 xfailed, 0 failed**.
+  7 skip và 1 xfail có sẵn từ trước.
+- Frontend (giống CI): `npm test` → **136 tests: 134 pass, 2 skipped, 0 fail**;
+  `npm run build` → **build thành công**.
+
+Lần chạy đầu (TPVA-79): 2026-12-07 23:29 (+07), nhánh `feat/TPVA-46-89-79-m6-backend`
+(cha: `439f940`) → backend 908 passed (baseline 849), frontend 101 pass.
 - Secret scan (giống CI): không tìm thấy mẫu `AIza…` trong file được track.
 
 ## Cách giả lập trong test tự động

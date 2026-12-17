@@ -116,7 +116,9 @@ main thread then evaluates the final plan with M4 once more before it emits it. 
   is still over budget, `constraintConflict` (`NO_FEASIBLE_PLAN`, `askUser`) asks the user.
 - Only M4 sets the status. An AI or evaluation error during a repair keeps the last evaluated plan
   and adds a `REPAIR_FAILED` warning; the stream still ends with `complete`.
-- LLM calls: at most `count·3` generation attempts plus `count·MAX_REPAIRS` repairs.
+- LLM calls: `/pipeline-stream` allows at most `count·4` generation attempts (raised from `count·3`
+  in #157), plus one extra attempt per `INVALID_PLAN` recovery (at most `count`). `/pipeline` and
+  `/generate` keep `count·3`. Repairs add at most `count·MAX_REPAIRS` calls.
 
 ## Revision flow
 
@@ -124,6 +126,26 @@ main thread then evaluates the final plan with M4 once more before it emits it. 
   grounding and feasibility again on the same plan.
 - **Edit or swap a stop** (frontend `itineraryEdit.js` → `POST /itineraries/evaluate`): the edited
   plan is checked again from scratch, then `/itineraries/rank` reorders the candidates.
+  `POST /itineraries/replace-place` does the same swap on the server (api_contract §TPVA-107).
+
+## Results and Change UI
+
+- **Recommended badge** (`CandidateComparison.jsx`): only one plan gets it, the first `FEASIBLE`
+  plan in `/rank`'s `ranked` order. `UNVERIFIED` and `INFEASIBLE` plans never get it.
+- **Change a stop** (`StopAlternativesDialog.jsx`, `itineraryEdit.js` `getValidAlternatives`):
+  alternatives have the same category (sightseeing or dining) and destination, are not already in
+  the plan, have no noisy OpenTripMap name and are open at the stop's time. They are sorted by data
+  richness.
+- **Curated label** ("Recommend" in the dialog): a place is Curated when it is within
+  `CURATED_MAX_DISTANCE_KM` = 4 km (straight line) of the stop being replaced and costs at most
+  `CURATED_MAX_EXTRA_PRICE_VND` = 100,000 VND more per person. Both need exact coordinates and a
+  known price, otherwise the place is not Curated. Curated places are listed first.
+- **M4 check for restaurants** (`stopReplacement.js` `assessDiningAlternatives`): each restaurant
+  is swapped into a copy of the plan and sent to `POST /itineraries/evaluate`. Restaurants with
+  `OUTSIDE_OPENING_HOURS`, or that push the trip over budget (or further over it), are hidden.
+  The rest get notes: opening hours, price or travel time not available, far from the route.
+  If the evaluator fails, the place stays with "Could not be checked". Too-far legs the traveler
+  accepts are saved as a `feasibilityOverride` (`source: user_confirmation`).
 
 ## State and storage
 

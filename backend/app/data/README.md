@@ -43,8 +43,8 @@ explicit alias. Imported VN_56 place references were remapped to NT and retain
 legacyDestinationId. No ambiguous physical-place duplicates were auto-merged.
 
 The attraction with mixed restaurant/religion tags remains flagged for manual
-classification review. Dining currently covers Hue only; it is not a complete
-nationwide restaurant inventory. Lodging includes room/rate options and sourced
+classification review. Every destination has a `restaurants.json` (1–14 venues each); it is
+not a complete restaurant inventory. Lodging includes room/rate options and sourced
 properties imported from main; records without dated quotes remain unknown.
 Multiple room options may belong to the same hotel. Estimated prices remain ESTIMATED.
 
@@ -61,7 +61,7 @@ routing service.
 They are not substitutes for exact visitor hours or booking quotes.
 
 `Hue/transport.json` preserves the nine reference transport fares imported from
-main. Other destinations currently have empty transport arrays. The confirmed MVP
+main. Every other destination also has its own reference fares (2–22 each). The confirmed MVP
 policy uses VND per adult, one-way, with service fees included, fixed for all
 dates. Terminal transfers are excluded. Sources remain pending (`sourceUrl: null`);
 these are ESTIMATED references, not verified booking quotes. The projection uses
@@ -104,33 +104,12 @@ places use the recorded name and classification.
 | NT | Khánh Hoà | `NhaTrang/` |
 | HCM | Thành phố Hồ Chí Minh | `HoChiMinh/` |
 | VN_01 | Hà Nội | `HaNoi/` |
-| VN_04 | Cao Bằng | `CaoBang/` |
-| VN_08 | Tuyên Quang | `TuyenQuang/` |
-| VN_11 | Điện Biên | `DienBien/` |
-| VN_12 | Lai Châu | `LaiChau/` |
-| VN_14 | Sơn La | `SonLa/` |
 | VN_15 | Lào Cai | `LaoCai/` |
-| VN_19 | Thái Nguyên | `ThaiNguyen/` |
-| VN_20 | Lạng Sơn | `LangSon/` |
 | VN_22 | Quảng Ninh | `QuangNinh/` |
-| VN_24 | Bắc Ninh | `BacNinh/` |
-| VN_25 | Phú Thọ | `PhuTho/` |
-| VN_31 | Hải Phòng | `HaiPhong/` |
-| VN_33 | Hưng Yên | `HungYen/` |
 | VN_37 | Ninh Bình | `NinhBinh/` |
-| VN_38 | Thanh Hoá | `ThanhHoa/` |
-| VN_40 | Nghệ An | `NgheAn/` |
-| VN_42 | Hà Tĩnh | `HaTinh/` |
 | VN_44 | Quảng Trị | `QuangTri/` |
 | VN_48 | Đà Nẵng | `DaNang/` |
-| VN_51 | Quảng Ngãi | `QuangNgai/` |
-| VN_52 | Gia Lai | `GiaLai/` |
-| VN_66 | Đắk Lắk | `DakLak/` |
 | VN_68 | Lâm Đồng | `LamDong/` |
-| VN_75 | Đồng Nai | `DongNai/` |
-| VN_80 | Tây Ninh | `TayNinh/` |
-| VN_82 | Đồng Tháp | `DongThap/` |
-| VN_86 | Vĩnh Long | `VinhLong/` |
 | VN_91 | An Giang | `AnGiang/` |
-| VN_92 | Cần Thơ | `CanTho/` |
-| VN_96 | Cà Mau | `CaMau/` |
+
+These are the 11 entries in `destinations.json`; there are no other destination folders.

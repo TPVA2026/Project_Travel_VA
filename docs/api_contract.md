@@ -73,6 +73,7 @@ legs are flagged as estimates and never count as verified evidence.
 | POST | `/itineraries/revise` | M3/M6 | Implemented — request revision + re-evaluation |
 | POST | `/itineraries/pipeline` | M6 | Implemented — generate, evaluate and rank in one call (§10.1) |
 | POST | `/itineraries/pipeline-stream` | M6 | Implemented — NDJSON stream used by the UI (§10.1) |
+| POST | `/itineraries/replace-place` | M3/M6 | Implemented — swap one place, retime and re-evaluate (TPVA-107/108) |
 | GET | `/api/v1/requests/budget-suggestion` | M1/M2 | Implemented (§10.2) |
 | GET | `/api/v1/places` | M2/M5 | Implemented — place names and display data (§10.3) |
 | GET, POST | `/api/trips` | M6 | Implemented — Google Sign-In required (§9) |
@@ -1018,6 +1019,12 @@ recommendedAmountVnd, minAmountVnd, maxAmountVnd, tiers, note}`. `basis` says wh
 suggestion came from dataset prices or a reference band. The suggestion is a starting value for
 the form only. It is not evidence for feasibility. Dataset load failure → 500
 `{detail: {code: "DATASET_ERROR"}}`.
+
+**Form budget floor (frontend only).** The input form requires a total budget of at least
+`MIN_BUDGET_VND` × travelers = 3,000,000 VND per traveler (`frontend/src/components/input/travelRequest.js`)
+and raises suggested tiers below that floor (`clampBudgetSuggestionToMin`). This endpoint
+returns unclamped values. The backend does not enforce the floor: `budget.amount` only has to be an
+integer ≥ 0 (§4.3), so API clients and tests can still send small budgets such as 100 VND.
 
 ### 10.3 GET `/api/v1/places`
 
