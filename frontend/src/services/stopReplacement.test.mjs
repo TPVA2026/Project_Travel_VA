@@ -61,7 +61,7 @@ test('closed and over-budget restaurants are hidden, far and incomplete ones sta
   }
   const list = await assessDiningAlternatives({
     request: {}, plan, dayNumber: 1, activityId: 'A2',
-    alternatives: [...Object.keys(outcomes), 'ERROR'].map((id) => ({ id, name: id, type: 'dining' })),
+    alternatives: [...Object.keys(outcomes), 'ERROR'].map((id) => ({ id, name: id, type: 'dining', nearCurrentStop: true })),
     evaluate: async (_, edited) => {
       const id = edited.days[0].activities[1].placeId
       if (!outcomes[id]) throw new Error('offline')
@@ -75,6 +75,29 @@ test('closed and over-budget restaurants are hidden, far and incomplete ones sta
   assert.match(byId.FAR.notes[0], /Far from your route/)
   assert.match(byId.NOPRICE.notes[0], /Price not available/)
   assert.match(byId.NOHOURS.notes[0], /Opening hours not available/)
+})
+
+test('only places within 4 km of the replaced stop can be Curated; others stay listed', async () => {
+  // 0.01 degree of latitude is about 1.11 km.
+  const at = (id, latitude) => ({ id, name: id, type: 'dining', latitude, longitude: 107.58 })
+  const catalog = [
+    at('R0', 16.46), at('NEAR', 16.49), at('JUST_IN', 16.4959), at('JUST_OUT', 16.4961),
+    { id: 'NOCOORDS', name: 'NOCOORDS', type: 'dining' },
+  ]
+  const run = async (places) => {
+    const alternatives = getValidAlternatives(plan, 1, 'A2', places)
+    const list = await assessDiningAlternatives({
+      request: {}, plan, dayNumber: 1, activityId: 'A2', alternatives, evaluate: async () => result('FEASIBLE'),
+    })
+    return Object.fromEntries(list.map((place) => [place.id, place.assessment]))
+  }
+  const byId = await run(catalog)
+  assert.deepEqual(Object.keys(byId).filter((id) => byId[id].curated).sort(), ['JUST_IN', 'NEAR'])
+  assert.deepEqual(byId.JUST_OUT, { curated: false, notes: [] })
+  assert.equal(byId.NOCOORDS.curated, false)
+  // The replaced stop has no exact coordinates: distance cannot be confirmed.
+  const unknownOrigin = await run([{ ...catalog[0], latitude: null }, ...catalog.slice(1)])
+  assert.ok(Object.values(unknownOrigin).every((value) => !value.curated))
 })
 
 test('when the trip is already over budget, cheaper restaurants stay visible', async () => {

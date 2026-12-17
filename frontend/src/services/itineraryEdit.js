@@ -1,3 +1,8 @@
+import { resolvePlaceCoords } from '../data/curatedPlaceCoords.js'
+
+// In Change, only places this close to the stop being replaced can be Curated.
+export const CURATED_MAX_DISTANCE_KM = 4
+
 const SIGHTSEEING_TYPES = new Set(['sightseeing', 'attraction'])
 const DINING_TYPES = new Set(['dining', 'meal'])
 
@@ -158,6 +163,32 @@ function sameDestination(plan, place) {
   return String(place.destinationId) === String(destination)
 }
 
+export function haversineKm(aLat, aLng, bLat, bLng) {
+  const toRad = (v) => (v * Math.PI) / 180
+  const R = 6371
+  const dLat = toRad(bLat - aLat)
+  const dLng = toRad(bLng - aLng)
+  const lat1 = toRad(aLat)
+  const lat2 = toRad(bLat)
+  const h =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos(lat1) * Math.cos(lat2) * Math.sin(dLng / 2) * Math.sin(dLng / 2)
+  return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)))
+}
+
+function exactCoords(id, place, activity) {
+  const coords = resolvePlaceCoords(id, place, activity)
+  return coords && !coords.approximate ? coords : null
+}
+
+/** Straight-line check; false when either place has no exact coordinates. */
+function isNearCoords(from, place) {
+  const to = exactCoords(place.id, place, null)
+  return Boolean(from && to) &&
+    haversineKm(from.lat, from.lng, to.lat, to.lng) <= CURATED_MAX_DISTANCE_KM
+}
+
+/** Places that can replace a stop. `nearCurrentStop` only decides the Curated label. */
 export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], options = {}) {
   const day = findDay(plan, dayNumber)
   const activity = day ? findActivity(day, activityId, options?.stopIndex ?? null) : null
@@ -167,6 +198,10 @@ export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], 
   const used = scheduledPlaceIds(plan)
   const currentId = String(activity.placeId)
   const startTime = activity.startTime || activity.start
+  const currentPlace = (Array.isArray(catalog) ? catalog : []).find(
+    (place) => String(place?.id) === currentId
+  )
+  const currentCoords = exactCoords(currentId, currentPlace, activity)
   const visit = { date: day.date, endTime: activity.endTime || activity.end }
 
   return (Array.isArray(catalog) ? catalog : [])
@@ -182,6 +217,7 @@ export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], 
       if (diff !== 0) return diff
       return String(a.name || '').localeCompare(String(b.name || ''))
     })
+    .map((place) => ({ ...place, nearCurrentStop: isNearCoords(currentCoords, place) }))
 }
 
 function finiteNumberOrUndefined(value) {

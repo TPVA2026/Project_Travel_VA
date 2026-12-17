@@ -139,7 +139,9 @@ export async function assessDiningAlternatives({
     const assessment = assessAlternative({
       evaluation, editedPlan: edit.plan, dayNumber, activityId, stopIndex, placeId: place.id, currentCost,
     })
-    return assessment && { ...place, assessment }
+    if (!assessment) return null
+    const curated = assessment.curated && place.nearCurrentStop === true
+    return { ...place, assessment: { ...assessment, curated } }
   }))
   return checked
     .filter(Boolean)

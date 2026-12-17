@@ -256,7 +256,7 @@ export default function StopAlternativesDialog({
               </legend>
               {filteredAlternatives.map((place) => {
                 const isSelected = String(place.id) === String(selectedId)
-                const curated = place.assessment ? place.assessment.curated : !isDiningSlot && isCuratedPlace(place)
+                const curated = place.assessment ? place.assessment.curated : !isDiningSlot && isCuratedPlace(place) && place.nearCurrentStop === true
                 const notes = place.assessment?.notes || []
                 const distanceKm = place?.distanceWarningKm
                 return (
