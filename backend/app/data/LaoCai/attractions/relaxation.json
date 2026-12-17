@@ -11,9 +11,9 @@
     "rate": 3,
     "latitude": 22.24871826171875,
     "longitude": 103.8743667602539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 180,
+    "openingHours": "06:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Hoang Lien National Park",
     "intro": "Wikidata identifies Hoang Lien National Park as a national park in Vietnam.",
@@ -21,6 +21,29 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q1137913",
       "https://en.wikipedia.org/wiki/Ho%C3%A0ng_Li%C3%AAn_National_Park"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 150000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   }
 ]

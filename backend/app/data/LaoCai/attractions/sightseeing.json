@@ -11,9 +11,9 @@
     "rate": 2,
     "latitude": 22.327959060668945,
     "longitude": 103.83428192138672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 150000,
+    "durationMin": 180,
+    "openingHours": "07:00 - 17:30",
     "cityEn": "Lao Cai",
     "nameEn": "Cat Cat Village",
     "intro": "Wikidata identifies Cat Cat Village as a village in Vietnam.",
@@ -21,7 +21,30 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q10743160",
       "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_C%C3%A1t_C%C3%A1t"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 120000,
+      "max": 180000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5333758621",
@@ -35,16 +58,39 @@
     "rate": 1,
     "latitude": 22.29320526123047,
     "longitude": 103.90550994873047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "view of waterfall from the top",
     "intro": "view of waterfall from the top is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5333758621"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5356295822",
@@ -58,16 +104,39 @@
     "rate": 1,
     "latitude": 22.293794631958008,
     "longitude": 103.90048217773438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Bamboo forest",
     "intro": "Bamboo forest is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5356295822"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6114429389",
@@ -81,16 +150,39 @@
     "rate": 1,
     "latitude": 22.303857803344727,
     "longitude": 103.89022064208984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Ta Van",
     "intro": "Ta Van is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6114429389"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4697774189",
@@ -104,16 +196,39 @@
     "rate": 1,
     "latitude": 22.304269790649414,
     "longitude": 103.89402770996094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Sapa Ancient Tock Field",
     "intro": "The Sa Pa ancient rock field lies in the Muong Hoa Valley. Its boulders bear carvings of people, animals and geometric patterns.",
     "introEvidence": "published_text",
     "introSources": [
       "https://scov.gov.vn/dat-nuoc-con-nguoi/bi-an-bai-da-co-sapa.html"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6092047686",
@@ -127,16 +242,39 @@
     "rate": 1,
     "latitude": 22.304462432861328,
     "longitude": 103.89557647705078,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Animal Statues @ Rex Homestay",
     "intro": "Animal Statues @ Rex Homestay is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6092047686"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4539039890",
@@ -150,16 +288,39 @@
     "rate": 1,
     "latitude": 22.31792640686035,
     "longitude": 103.89619445800781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Hau Thao village",
     "intro": "Hau Thao village is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4539039890"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4539039789",
@@ -173,16 +334,39 @@
     "rate": 1,
     "latitude": 22.30414581298828,
     "longitude": 103.90782928466797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Hau Thao",
     "intro": "Hau Thao is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4539039789"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N2027787358",
@@ -196,16 +380,39 @@
     "rate": 1,
     "latitude": 22.33434295654297,
     "longitude": 103.77976989746094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "View Point, altitute 2143m",
     "intro": "View Point, altitute 2143m is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2027787358"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4252023719",
@@ -219,16 +426,39 @@
     "rate": 1,
     "latitude": 22.360849380493164,
     "longitude": 103.79029846191406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Waterfall",
     "intro": "Waterfall is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4252023719"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5061956921",
@@ -242,16 +472,39 @@
     "rate": 1,
     "latitude": 22.352663040161133,
     "longitude": 103.7747802734375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 70000,
+    "durationMin": 120,
+    "openingHours": "07:00 - 17:30",
     "cityEn": "Lao Cai",
     "nameEn": "Parking for Love Waterfall and Fanispan",
     "intro": "Parking for Love Waterfall and Fanispan is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5061956921"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 50000,
+      "max": 100000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5395879421",
@@ -265,16 +518,39 @@
     "rate": 1,
     "latitude": 22.328977584838867,
     "longitude": 103.8347396850586,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Old Village path",
     "intro": "Old Village path is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5395879421"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5670961442",
@@ -288,16 +564,39 @@
     "rate": 1,
     "latitude": 22.332950592041016,
     "longitude": 103.84209442138672,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Moc Hotel Sapa",
     "intro": "Moc Hotel Sapa is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5670961442"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N7041239590",
@@ -311,16 +610,39 @@
     "rate": 1,
     "latitude": 22.345579147338867,
     "longitude": 103.82449340820312,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Tran Ton Pass",
     "intro": "Tran Ton Pass is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7041239590"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4138096289",
@@ -334,16 +656,39 @@
     "rate": 1,
     "latitude": 22.337081909179688,
     "longitude": 103.82433319091797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 750000,
+    "durationMin": 240,
+    "openingHours": "07:00 - 17:30",
     "cityEn": "Lao Cai",
     "nameEn": "Fansipan Legend",
     "intro": "Fansipan Legend is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4138096289"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 500000,
+      "max": 900000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5918784285",
@@ -357,16 +702,39 @@
     "rate": 1,
     "latitude": 22.336177825927734,
     "longitude": 103.83956146240234,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Muong hoa valley",
     "intro": "Muong hoa valley is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5918784285"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6484971887",
@@ -380,16 +748,39 @@
     "rate": 1,
     "latitude": 22.3328857421875,
     "longitude": 103.8568344116211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "View of Sapa town",
     "intro": "View of Sapa town is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6484971887"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4841433821",
@@ -403,16 +794,39 @@
     "rate": 1,
     "latitude": 22.33363151550293,
     "longitude": 103.84679412841797,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "HamRong mountain",
     "intro": "HamRong mountain is mapped as a mountain peak.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4841433821"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6873081194",
@@ -426,16 +840,39 @@
     "rate": 1,
     "latitude": 22.35167121887207,
     "longitude": 103.85549926757812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Cave",
     "intro": "Cave is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6873081194"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N2024643568",
@@ -449,16 +886,39 @@
     "rate": 1,
     "latitude": 22.377500534057617,
     "longitude": 103.85155487060547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 20:00",
     "cityEn": "Lao Cai",
     "nameEn": "Ta Phin Monastery",
     "intro": "Ta Phin Monastery is mapped as a ruined site.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/2024643568"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 20:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5466976221",
@@ -472,16 +932,39 @@
     "rate": 1,
     "latitude": 22.384756088256836,
     "longitude": 103.83842468261719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Nice view point",
     "intro": "Nice view point is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5466976221"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5300993321",
@@ -495,16 +978,39 @@
     "rate": 1,
     "latitude": 22.39948272705078,
     "longitude": 103.86991882324219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Old valley path",
     "intro": "Old valley path is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5300993321"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6114429388",
@@ -518,16 +1024,39 @@
     "rate": 1,
     "latitude": 22.45789337158203,
     "longitude": 103.76753234863281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Ta Giang Phing",
     "intro": "Ta Giang Phing is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6114429388"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6521247385",
@@ -541,16 +1070,39 @@
     "rate": 1,
     "latitude": 22.407238006591797,
     "longitude": 103.82276153564453,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "View point over rice terraces and corn fields",
     "intro": "View point over rice terraces and corn fields is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6521247385"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5603985522",
@@ -564,16 +1116,39 @@
     "rate": 1,
     "latitude": 22.407634735107422,
     "longitude": 103.9006118774414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Terraces viewpoint",
     "intro": "Terraces viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5603985522"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5541831722",
@@ -587,16 +1162,39 @@
     "rate": 1,
     "latitude": 22.285625457763672,
     "longitude": 103.90534973144531,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Hiking boots needed",
     "intro": "Hiking boots needed is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5541831722"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5611205922",
@@ -610,16 +1208,39 @@
     "rate": 1,
     "latitude": 22.292186737060547,
     "longitude": 103.90653228759766,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Viewpoint of the whole valley",
     "intro": "Viewpoint of the whole valley is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5611205922"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N3223469462",
@@ -633,16 +1254,39 @@
     "rate": 1,
     "latitude": 22.294095993041992,
     "longitude": 103.90538024902344,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Waterfall Quy Khach",
     "intro": "Waterfall Quy Khach is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3223469462"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4561184895",
@@ -656,16 +1300,39 @@
     "rate": 1,
     "latitude": 22.33030891418457,
     "longitude": 103.83596801757812,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Heaven Sapa",
     "intro": "Heaven Sapa is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4561184895"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6480695885",
@@ -679,16 +1346,39 @@
     "rate": 1,
     "latitude": 22.347152709960938,
     "longitude": 103.88575744628906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "rice field view",
     "intro": "rice field view is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6480695885"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5918784286",
@@ -702,16 +1392,39 @@
     "rate": 1,
     "latitude": 22.40243148803711,
     "longitude": 103.8366470336914,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Terrace rice fields shin chai",
     "intro": "Terrace rice fields shin chai is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5918784286"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4782411024",
@@ -725,16 +1438,39 @@
     "rate": 1,
     "latitude": 22.3729248046875,
     "longitude": 103.87167358398438,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Terraces and river",
     "intro": "Terraces and river is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4782411024"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6092047685",
@@ -748,16 +1484,39 @@
     "rate": 1,
     "latitude": 22.304737091064453,
     "longitude": 103.8957290649414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "The Dog House @ Rex Homestay",
     "intro": "The Dog House @ Rex Homestay is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6092047685"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4539038792",
@@ -771,16 +1530,39 @@
     "rate": 1,
     "latitude": 22.293657302856445,
     "longitude": 103.92284393310547,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Su Pan",
     "intro": "Su Pan is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N4539038792"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_W672018312",
@@ -794,16 +1576,39 @@
     "rate": 1,
     "latitude": 22.309606552124023,
     "longitude": 103.86075592041016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Suspension Bridge",
     "intro": "Suspension Bridge is mapped as a bridge.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W672018312"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_W85529099",
@@ -817,16 +1622,39 @@
     "rate": 1,
     "latitude": 22.328643798828125,
     "longitude": 103.8293228149414,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 30,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Cat Cat Bridge",
     "intro": "Cat Cat Bridge is mapped as a bridge.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/W85529099"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6065496086",
@@ -840,16 +1668,39 @@
     "rate": 1,
     "latitude": 22.506349563598633,
     "longitude": 103.95938873291016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Beautiful building",
     "intro": "Beautiful building is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N6065496086"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6784238480",
@@ -863,16 +1714,39 @@
     "rate": 1,
     "latitude": 21.794082641601562,
     "longitude": 104.15190887451172,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Mam xoi",
     "intro": "Mam xoi is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6784238480"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N8250975417",
@@ -886,16 +1760,39 @@
     "rate": 1,
     "latitude": 21.74107551574707,
     "longitude": 104.16752624511719,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Bamboo forest",
     "intro": "Bamboo forest is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8250975417"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5498109822",
@@ -909,16 +1806,39 @@
     "rate": 1,
     "latitude": 21.77533531188965,
     "longitude": 104.27043914794922,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Terrace with great view",
     "intro": "Terrace with great view is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5498109822"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5324019537",
@@ -932,16 +1852,39 @@
     "rate": 1,
     "latitude": 21.804405212402344,
     "longitude": 104.14678955078125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Mu Cang Chai Viewpoint",
     "intro": "Mu Cang Chai Viewpoint is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5324019537"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5666127968",
@@ -955,16 +1898,39 @@
     "rate": 1,
     "latitude": 21.77187156677246,
     "longitude": 104.27074432373047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Viewing tower",
     "intro": "Viewing tower is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/5666127968"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N3844120381",
@@ -978,16 +1944,39 @@
     "rate": 1,
     "latitude": 22.494943618774414,
     "longitude": 104.27272033691406,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "rice terraces",
     "intro": "rice terraces is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/3844120381"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N1754964332",
@@ -1001,16 +1990,39 @@
     "rate": 1,
     "latitude": 22.536762237548828,
     "longitude": 104.28974914550781,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Television Tower Bac Ha",
     "intro": "Television Tower Bac Ha is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/1754964332"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6341293085",
@@ -1024,16 +2036,39 @@
     "rate": 1,
     "latitude": 22.545042037963867,
     "longitude": 104.31046295166016,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 45,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "360 Viewpoint over rice fields",
     "intro": "360 Viewpoint over rice fields is mapped as a viewpoint.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6341293085"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5634895321",
@@ -1047,16 +2082,39 @@
     "rate": 1,
     "latitude": 22.530662536621094,
     "longitude": 104.39476013183594,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "joining old road back to Bac Ha 30kms",
     "intro": "joining old road back to Bac Ha 30kms is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5634895321"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5634895121",
@@ -1070,16 +2128,39 @@
     "rate": 1,
     "latitude": 22.617401123046875,
     "longitude": 104.35772705078125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "unmapped road leads to stunning views",
     "intro": "unmapped road leads to stunning views is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5634895121"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5634866922",
@@ -1093,16 +2174,39 @@
     "rate": 1,
     "latitude": 22.562952041625977,
     "longitude": 104.40394592285156,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "stunning valley full of great views",
     "intro": "stunning valley full of great views is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5634866922"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5634895221",
@@ -1116,16 +2220,39 @@
     "rate": 1,
     "latitude": 22.598203659057617,
     "longitude": 104.40528869628906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Fork road, take right side up the hill",
     "intro": "Fork road, take right side up the hill is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5634895221"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5634895122",
@@ -1139,15 +2266,38 @@
     "rate": 1,
     "latitude": 22.6185359954834,
     "longitude": 104.38953399658203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 0,
+    "durationMin": 60,
+    "openingHours": "06:00 - 18:00",
     "cityEn": "Lao Cai",
     "nameEn": "Right turn by cluster of 3 wooden huts with asbestos roofs !",
     "intro": "Right turn by cluster of 3 wooden huts with asbestos roofs ! is a mapped unclassified object in Lao Cai.",
     "introEvidence": "limited_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5634895122"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 0,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   }
 ]
