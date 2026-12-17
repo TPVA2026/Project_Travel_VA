@@ -48,16 +48,62 @@ function toMinutes(value) {
   return hours * 60 + minutes
 }
 
-export function isPlaceOpenAt(place, startTime) {
+const WEEKDAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']
+const HOURS_PIECE_RE =
+  /^(?:(mon|tue|wed|thu|fri|sat|sun)(?:\s*[-\u2013\u2014]\s*(mon|tue|wed|thu|fri|sat|sun))?\s*:?\s+)?(\d{1,2}:\d{2})\s*[-\u2013\u2014]\s*(\d{1,2}:\d{2})$/i
+
+/** ISO weekday index, Monday = 0; null when the date is missing. */
+function weekdayIndex(date) {
+  const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(date || ''))
+  if (!match) return null
+  return (new Date(Date.UTC(+match[1], +match[2] - 1, +match[3])).getUTCDay() + 6) % 7
+}
+
+function inWeekdayRange(index, first, last) {
+  const from = WEEKDAYS.indexOf(first.toLowerCase())
+  const to = WEEKDAYS.indexOf((last || first).toLowerCase())
+  return from <= to ? index >= from && index <= to : index >= from || index <= to
+}
+
+/**
+ * 'open' | 'closed' | 'unknown' for a whole visit, same text formats as the backend:
+ * '24/7', '07:00 - 17:30', split shifts joined by ';', overnight ranges, and weekday
+ * prefixes such as 'Mon-Sat 11:00-00:00'. Anything else is unknown, never closed.
+ */
+export function openingStatus(place, { date, startTime, endTime } = {}) {
   const start = toMinutes(startTime)
-  if (start == null) return true
-  const range = /(\d{1,2}:\d{2})\s*[-\u2013]\s*(\d{1,2}:\d{2})/.exec(String(place?.openingHours || ''))
-  if (!range) return true
-  const open = toMinutes(range[1])
-  const close = toMinutes(range[2])
-  if (open == null || close == null) return true
-  if (close < open) return start >= open || start <= close
-  return start >= open && start <= close
+  if (start == null) return 'unknown'
+  const end = Math.max(toMinutes(endTime) ?? start, start)
+  const text = typeof place?.openingHours === 'string' ? place.openingHours.trim() : ''
+  if (text === '24/7') return 'open'
+  const pieces = text.split(';').map((piece) => HOURS_PIECE_RE.exec(piece.trim()))
+  if (pieces.some((piece) => !piece)) return 'unknown'
+
+  const labelled = pieces.filter((piece) => piece[1]).length
+  if (labelled > 0 && labelled < pieces.length) return 'unknown'
+  const today = weekdayIndex(date)
+  if (labelled > 0 && today == null) return 'unknown'
+  const applies = (piece, index) => !piece[1] || inWeekdayRange(index, piece[1], piece[2])
+
+  const windows = []
+  let listedToday = false
+  for (const piece of pieces) {
+    const open = toMinutes(piece[3])
+    const close = piece[4] === '24:00' ? 1440 : toMinutes(piece[4])
+    if (open == null || close == null || open === close) return 'unknown'
+    const overnight = close < open
+    if (applies(piece, today)) {
+      listedToday = true
+      windows.push([open, overnight ? 1440 : close])
+    }
+    if (overnight && applies(piece, (today + 6) % 7)) windows.push([0, close])
+  }
+  if (windows.some(([open, close]) => open <= start && end <= close)) return 'open'
+  return listedToday ? 'closed' : 'unknown'
+}
+
+export function isPlaceOpenAt(place, startTime, options = {}) {
+  return openingStatus(place, { ...options, startTime }) !== 'closed'
 }
 
 export function buildStopKey(dayNumber, stopIndex) {
@@ -121,6 +167,7 @@ export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], 
   const used = scheduledPlaceIds(plan)
   const currentId = String(activity.placeId)
   const startTime = activity.startTime || activity.start
+  const visit = { date: day.date, endTime: activity.endTime || activity.end }
 
   return (Array.isArray(catalog) ? catalog : [])
     .filter((place) => place && place.id != null)
@@ -129,7 +176,7 @@ export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], 
     .filter((place) => placeCategory(place) === category)
     .filter((place) => sameDestination(plan, place))
     .filter((place) => !used.has(String(place.id)))
-    .filter((place) => isPlaceOpenAt(place, startTime))
+    .filter((place) => isPlaceOpenAt(place, startTime, visit))
     .sort((a, b) => {
       const diff = placeRichnessScore(b) - placeRichnessScore(a)
       if (diff !== 0) return diff

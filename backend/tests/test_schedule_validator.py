@@ -162,3 +162,35 @@ def test_transfer_gap_uses_estimated_leg(m4_case):
     short = validate_schedule(request, plan, dataset)
     gap = next(c for c in short["reasons"] if c["code"] == "TRANSFER_GAP")
     assert (short["status"], gap["estimated"]) == ("INFEASIBLE", True)
+
+
+@pytest.mark.parametrize("date, start, end, expected", [
+    ("2026-12-19", "22:30", "23:30", "FEASIBLE"),  # Saturday, open until midnight
+    ("2026-12-20", "22:30", "23:30", "INFEASIBLE"),  # Sunday, closes at 23:00
+    ("2026-12-20", "12:00", "13:00", "FEASIBLE"),
+    ("2026-12-20", "09:00", "10:00", "INFEASIBLE"),
+])
+def test_weekday_text_hours_use_the_visit_date(date, start, end, expected):
+    from app.algorithms.schedule_validator import _check_place
+    checks = []
+    place = {"id": "r1", "openingHours": "Mon-Sat 11:00-00:00; Sun 11:00-23:00"}
+    _check_place({"type": "dining", "placeId": "r1", "startTime": start, "endTime": end},
+                 {("dining", "r1"): place}, checks, "x", date)
+    assert ("INFEASIBLE" if checks else "FEASIBLE") == expected
+    assert all(check["code"] == "OUTSIDE_OPENING_HOURS" for check in checks)
+
+
+@pytest.mark.parametrize("hours", [
+    "Mon-Fri 08:00-20:00",  # Sunday is not listed: unknown, not closed
+    "Tue-Sun 08:30-17:30; closed during Lunar New Year",
+])
+def test_weekday_text_without_a_clear_answer_is_unknown(hours):
+    from app.algorithms.schedule_validator import _calendar_windows
+    assert _calendar_windows(hours, "2026-12-20") is None
+
+
+def test_transfer_gap_names_its_leg(m4_case):
+    request, plan, dataset, _ = m4_case
+    plan["days"][0]["activities"][1].update(startTime="09:05", endTime="10:00")
+    reason = next(r for r in validate_schedule(request, plan, dataset)["reasons"] if r["code"] == "TRANSFER_GAP")
+    assert (reason["fromPlaceId"], reason["toPlaceId"]) == ("s1", "r1")

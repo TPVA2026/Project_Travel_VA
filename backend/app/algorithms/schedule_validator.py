@@ -61,6 +61,36 @@ def _window(value):
     return windows or None
 
 
+_WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+_WEEKDAY_PIECE = re.compile(
+    r"\s*(mon|tue|wed|thu|fri|sat|sun)(?:\s*[-–—]\s*(mon|tue|wed|thu|fri|sat|sun))?"
+    r"\s*:?\s+([0-9]{1,2}:[0-9]{2})\s*[-–—]\s*([0-9]{1,2}:[0-9]{2})\s*", re.IGNORECASE)
+
+
+def _weekday_calendar(value):
+    """'Mon-Sat 11:00-00:00; Sun 11:00-23:00' -> {"weekly": {...}}; None if not this format.
+
+    Every piece must be readable. A weekday that is not listed stays unknown:
+    the text does not say the place is closed that day.
+    """
+    if not isinstance(value, str):
+        return None
+    weekly = {}
+    for piece in value.split(";"):
+        match = _WEEKDAY_PIECE.fullmatch(piece)
+        if match is None:
+            return None
+        first, last, start, end = match.groups()
+        index = _WEEKDAYS.index(first.lower())
+        stop = _WEEKDAYS.index((last or first).lower())
+        while True:
+            weekly.setdefault(str(index + 1), []).append([start, end])
+            if index == stop:
+                break
+            index = (index + 1) % 7
+    return {"weekly": weekly}
+
+
 def _check_dates(request, days, checks):
     """Đối chiếu số ngày, số thứ tự và ngày liên tiếp với ngày/tháng yêu cầu."""
     if len(days) != request["durationDays"]:
@@ -95,6 +125,7 @@ def _calendar_windows(value, visit_date):
     Missing weekdays/holiday windows remain unknown. Overnight spill belongs
     to the previous calendar day, including its overrides.
     """
+    value = _weekday_calendar(value) or value
     if not isinstance(value, dict) or "weekly" not in value:
         return _window(value)
 
@@ -291,6 +322,8 @@ def validate_schedule(request: dict, plan: dict, dataset: dict | None = None) ->
                       f"Thời gian giữa {previous['activityId']} và {following['activityId']}.",
                       estimated=bool(estimate and estimate["estimated"] and duration is not None),
                       user_message=user_message, fix_suggestion=fix)
+            # Structured leg so the UI can tell which stops a travel problem belongs to.
+            checks[-1].update(fromPlaceId=previous["placeId"], toPlaceId=following["placeId"])
     warnings = _check_repeated_stops(plan["days"], places, checks)
     result = result_from_checks(checks)
     result["warnings"] = warnings

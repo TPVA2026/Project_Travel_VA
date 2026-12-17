@@ -27,10 +27,12 @@ def _limit_text(field, value):
     return f"{value:g}-minute limit" if field == "durationMin" else f"{value:g} km limit"
 
 
-def _check_limits(values, limits, checks, path, estimated=False, label=None, scope="leg"):
+def _check_limits(values, limits, checks, path, estimated=False, label=None, scope="leg",
+                  place=None):
     """So sánh từng số đo với giới hạn; thiếu số đo không được coi là 0.
 
     label: mô tả tiếng Anh của đoạn đường (ví dụ 'from A to B') cho userMessage.
+    place: chặng hoặc ngày bị vượt, thêm vào check TRAVEL_LIMIT cho UI.
     """
     for field, limit_field in (("durationMin", "maxTravelTimeMinutes"),
                                ("distanceKm", "maxDistanceKm")):
@@ -52,7 +54,7 @@ def _check_limits(values, limits, checks, path, estimated=False, label=None, sco
                                    f"{_limit_text(field, maximum)}.",
                       fix_suggestion=_LIMIT_FIXES[scope])
             # M4-10: structured values so constraint_conflict can suggest a concrete new limit.
-            checks[-1].update(limitField=limit_field, measured=value, limit=maximum)
+            checks[-1].update(limitField=limit_field, measured=value, limit=maximum, **(place or {}))
 
 
 def _sum_measurements(references, field):
@@ -125,7 +127,8 @@ def validate_travel(request: dict, plan: dict, dataset: dict | None = None) -> d
                           f"Chặng {origin} -> {destination} dùng số liệu ước lượng.", estimated=True)
             if limits.get("appliesTo") == "betweenActivities":
                 _check_limits(estimate or {}, limits, checks, path,
-                              estimated=bool(estimate and estimate["estimated"]), label=leg_label)
+                              estimated=bool(estimate and estimate["estimated"]), label=leg_label,
+                              place={"fromPlaceId": origin, "toPlaceId": destination})
 
         for position, leg in enumerate(day["travelLegs"]):
             reference = route_reference(
@@ -150,7 +153,7 @@ def validate_travel(request: dict, plan: dict, dataset: dict | None = None) -> d
                 if subtotal is not None and subtotal > limits[limit_field]:
                     _check_limits({field: subtotal}, {limit_field: limits[limit_field]}, checks, path,
                                   estimated=day_estimated, label=f"on day {day['dayNumber']}",
-                                  scope="day")
+                                  scope="day", place={"dayNumber": day["dayNumber"]})
                 elif not complete:
                     add_check(checks, "UNVERIFIED", "DAILY_LIMIT_DATA", path, f"Chưa đủ {field} của cả ngày.",
                               user_message=f"Travel data for day {day['dayNumber']} is incomplete, so "

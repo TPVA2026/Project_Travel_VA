@@ -954,7 +954,7 @@ export function normalizeCandidateStatus(status) {
 
 export const CANDIDATE_STATUS_LABEL = {
   FEASIBLE: "Feasible",
-  UNVERIFIED: "Unverified",
+  UNVERIFIED: "Unknown",
   INFEASIBLE: "Not feasible",
 }
 
