@@ -115,16 +115,17 @@ def test_estimated_opening_hours_are_checked_like_known_hours(m4_case):
     assert not any(item["code"] == "OPENING_HOURS" for item in result["reasons"])
 
 
-@pytest.mark.parametrize("status", ["UNVERIFIED", "PENDING", "SOURCE_REPORTED_UNVERIFIED"])
-def test_opening_hours_without_usable_evidence_stay_unverified(m4_case, status):
+@pytest.mark.parametrize("status", [None, "ESTIMATED", "UNVERIFIED", "PENDING", "SOURCE_REPORTED_UNVERIFIED"])
+@pytest.mark.parametrize("hours, expected", [
+    ("07:00 - 17:30", "FEASIBLE"), ("09:00 - 17:00", "INFEASIBLE"),
+    (None, "UNVERIFIED"), ("Hours vary", "UNVERIFIED"),
+])
+def test_opening_hours_result_does_not_depend_on_labels(m4_case, status, hours, expected):
+    """Readable hours are always checked; only missing or unreadable hours are UNVERIFIED."""
     request, plan, dataset, _ = m4_case
-    _estimated_hours(dataset["attractions"][0], "09:00 - 17:00", status)
+    _estimated_hours(dataset["attractions"][0], hours, status)
 
-    result = validate_schedule(request, plan, dataset)
-
-    assert result["status"] == "UNVERIFIED"
-    assert any(item["code"] == "OPENING_HOURS" for item in result["reasons"])
-    assert not any(item["code"] == "OUTSIDE_OPENING_HOURS" for item in result["reasons"])
+    assert validate_schedule(request, plan, dataset)["status"] == expected
 
 
 def test_days_can_cross_month_when_start_month_matches(m4_case):

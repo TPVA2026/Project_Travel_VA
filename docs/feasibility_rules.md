@@ -175,12 +175,10 @@ tách hai trường hợp này:
   các ca cách nhau bởi `;`, list cặp giờ hoặc dict `{open, close}`.
 - `24/7` là mở cả ngày; cửa sổ mở qua đêm được tách thành hai khoảng. `tự do`,
   `không cố định`, nguồn `UNVERIFIED` hoặc định dạng chưa hiểu -> `UNVERIFIED`.
-- Giờ mở cửa ước tính (`openingHoursEvidence.status = "ESTIMATED"`, ví dụ ước tính
-  theo loại địa điểm) được kiểm tra như giờ đã biết: nằm trong ca -> đạt, ngoài ca ->
-  `INFEASIBLE` `OUTSIDE_OPENING_HOURS`. Không gắn `UNVERIFIED` chỉ vì giờ là ước tính,
-  kể cả khi `unverifiedFields` có `openingHours`. Đây cũng là giờ bước sinh lịch đã dùng.
-  Giờ có bằng chứng `UNVERIFIED`/`PENDING`, hoặc nằm trong `unverifiedFields` mà không
-  có bằng chứng `ESTIMATED`, vẫn là `UNVERIFIED` (`OPENING_HOURS`).
+- Giờ mở cửa đọc được luôn được dùng để kiểm tra, không xét nhãn (`openingHoursEvidence`,
+  `unverifiedFields`): nằm trong ca -> đạt, ngoài ca -> `INFEASIBLE`
+  `OUTSIDE_OPENING_HOURS`. Chỉ giờ bị thiếu hoặc không đọc được mới là `UNVERIFIED`
+  (`OPENING_HOURS`).
 - Nếu dataset có `minVisitMinutes`, phải đạt thời lượng tối thiểu này. Không
   biến thời lượng khuyến nghị thành ràng buộc bắt buộc.
 
