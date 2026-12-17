@@ -145,6 +145,7 @@ function CandidateCard({
   entry,
   entriesCount,
   ranking,
+  recommendedPlanId,
   selected,
   placesById,
   coverImage,
@@ -174,7 +175,12 @@ function CandidateCard({
     plan.image ||
     getDestinationImage(plan.destinationId, destination, plan.title)
   const isInfeasible = status === 'INFEASIBLE'
-  const isRecommended = status === 'FEASIBLE' && rank.kind === 'ranked'
+  const candidatePlanId = candidate.planId || plan.planId
+  const isRecommended =
+    status === 'FEASIBLE' &&
+    (recommendedPlanId !== undefined
+      ? Boolean(recommendedPlanId && candidatePlanId === recommendedPlanId)
+      : rank.kind === 'ranked' && rank.position === 1)
   const activityCount =
     plan.days?.reduce((count, day) => count + (day.activities?.length || 0), 0) || 0
   const dayCount = plan.days?.length || 0
@@ -284,7 +290,7 @@ function CandidateCard({
 
             <div className="card-body">
               <span className="card-option-kicker">
-                {entriesCount > 1 ? `Option ${entry.index + 1}` : 'Recommended option'}
+                {entriesCount === 1 && isRecommended ? 'Recommended option' : `Option ${entry.index + 1}`}
               </span>
               <h3 className="card-plan-name">{entry.personaTitle || plan.title || destination}</h3>
               <p className="card-destination">
@@ -706,6 +712,15 @@ export default function CandidateComparison({
     ? getDestinationLabel(sameDestination) || sameDestination
     : ''
   const sameDestinationPlans = sameDestination && entries.length > 1
+  const feasibleEntryIds = new Set(
+    entries
+      .filter((entry) => normalizeCandidateStatus(entry.candidate?.status) === 'FEASIBLE')
+      .map((entry) => entry.candidate?.planId || entry.plan?.planId)
+      .filter(Boolean)
+  )
+  const rankedList = Array.isArray(ranking?.ranked) ? ranking.ranked : []
+  const recommendedPlanId =
+    rankedList.find((item) => item?.planId && feasibleEntryIds.has(item.planId))?.planId || null
 
   return (
     <section
@@ -759,6 +774,7 @@ export default function CandidateComparison({
               entry={entry}
               entriesCount={entries.length}
               ranking={ranking}
+              recommendedPlanId={recommendedPlanId}
               selected={Boolean(selectedPlanId && selectedPlanId === entry.id)}
               placesById={placesById}
               coverImage={visual?.url}

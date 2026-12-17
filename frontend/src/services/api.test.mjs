@@ -1162,6 +1162,80 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
   }
 })
 
+test('CandidateComparison marks only the #1 ranked FEASIBLE card as Recommended and avoids Recommended option on single UNVERIFIED card', async () => {
+  const feasible1 = candidatePlan('p1', 'ATTR_H_01')
+  const feasible2 = candidatePlan('p2', 'ATTR_H_02')
+  const makeFeasibleCandidate = (id, plan) => ({
+    planId: id,
+    status: 'FEASIBLE',
+    plan,
+    evaluation: {
+      planId: id,
+      status: 'FEASIBLE',
+      reasons: [],
+      components: {
+        cost: { status: 'FEASIBLE', known_total: 500000, missing_costs: [], total_cost: 500000, budget: 1000000 },
+        schedule: { status: 'FEASIBLE', reasons: [] },
+        travel: { status: 'FEASIBLE', reasons: [] },
+        routing: { enabled: true, routes: [] },
+      },
+    },
+  })
+
+  const multiCandidates = [
+    makeFeasibleCandidate('p1', feasible1),
+    makeFeasibleCandidate('p2', feasible2),
+  ]
+  const multiRanking = {
+    ranked: [
+      { planId: 'p1', rank: 1, score: 0.9, score100: 90 },
+      { planId: 'p2', rank: 2, score: 0.75, score100: 75 },
+    ],
+    unscored: [],
+    excluded: [],
+  }
+
+  const multi = await renderCandidateComparison(multiCandidates, multiRanking)
+  try {
+    const doc = multi.dom.window.document
+    assert.ok(doc.querySelector('[data-testid="candidate-recommended-p1"]'))
+    assert.equal(doc.querySelector('[data-testid="candidate-recommended-p2"]'), null)
+    assert.equal(doc.querySelectorAll('.badge-suggested').length, 1)
+  } finally {
+    await multi.cleanup()
+  }
+
+  const singleUnverified = await renderCandidateComparison(
+    [
+      {
+        planId: 'p-only-unverified',
+        status: 'UNVERIFIED',
+        plan: candidatePlan('p-only-unverified', 'ATTR_H_01'),
+        evaluation: {
+          planId: 'p-only-unverified',
+          status: 'UNVERIFIED',
+          reasons: [],
+          components: {
+            cost: { status: 'UNVERIFIED', known_total: 400000, missing_costs: ['lodging'] },
+            schedule: { status: 'UNVERIFIED', reasons: [] },
+            travel: { status: 'UNVERIFIED', reasons: [] },
+            routing: { enabled: true, routes: [] },
+          },
+        },
+      },
+    ],
+    { ranked: [], unscored: [{ planId: 'p-only-unverified' }], excluded: [] }
+  )
+  try {
+    const doc = singleUnverified.dom.window.document
+    assert.equal(doc.querySelector('.badge-suggested'), null)
+    assert.equal(doc.querySelector('.card-option-kicker')?.textContent, 'Option 1')
+    assert.equal(doc.body.textContent.includes('Recommended option'), false)
+  } finally {
+    await singleUnverified.cleanup()
+  }
+})
+
 test('formatReason prefers the backend userMessage over the developer message', () => {
   assert.equal(
     formatReason({
