@@ -1,0 +1,16 @@
+frontend/src/components/comparison/CandidateComparison.jsx
+  h_a910a13e260132 148,178-183,293,715-723,777
+frontend/src/services/api.test.mjs
+  h_a910a13e260132 1165-1238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c845383e4f0b96c4d482b46e31cb017fcba23147",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
