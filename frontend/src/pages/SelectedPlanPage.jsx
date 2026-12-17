@@ -30,10 +30,10 @@ import {
 import {
   applyStopChange,
   buildStopKey,
+  getAlternativeRouteDistance,
   getValidAlternatives,
   isCuratedPlace,
 } from '../services/itineraryEdit.js'
-import { resolvePlaceCoords } from '../data/curatedPlaceCoords.js'
 import ItineraryTimeline from '../components/itinerary/ItineraryTimeline.jsx'
 import ItineraryMap from '../components/itinerary/ItineraryMap.jsx'
 import PlacesQuickView from '../components/itinerary/PlacesQuickView.jsx'
@@ -64,66 +64,6 @@ const STATUS_EXPLANATION = {
   FEASIBLE: 'All checked schedule, route, and budget constraints pass.',
   INFEASIBLE: 'Breaks one or more trip constraints.',
   UNVERIFIED: 'Needs review — some prices or travel times are unverified.',
-}
-
-const NON_CURATED_DISTANCE_WARN_KM = 2
-
-function haversineKm(aLat, aLng, bLat, bLng) {
-  const toRad = (v) => (v * Math.PI) / 180
-  const R = 6371
-  const dLat = toRad(bLat - aLat)
-  const dLng = toRad(bLng - aLng)
-  const lat1 = toRad(aLat)
-  const lat2 = toRad(bLat)
-  const h =
-    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-    Math.cos(lat1) * Math.cos(lat2) * Math.sin(dLng / 2) * Math.sin(dLng / 2)
-  return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)))
-}
-
-function getPlanStopCoords(plan, placesById) {
-  const out = []
-  const days = Array.isArray(plan?.days) ? plan.days : []
-  for (const day of days) {
-    const activities = Array.isArray(day?.activities) ? day.activities : []
-    for (const act of activities) {
-      const place = placesById?.get?.(String(act?.placeId)) || placesById?.[act?.placeId] || null
-      const coords = resolvePlaceCoords(act?.placeId, place, act, plan?.destinationId)
-      if (!coords) continue
-      out.push({
-        placeId: String(act?.placeId || ''),
-        name: place?.name || act?.name || 'A stop',
-        lat: coords.lat,
-        lng: coords.lng,
-      })
-    }
-  }
-  return out
-}
-
-function getDistanceWarningForAlternative(plan, placesById, alternative) {
-  if (!alternative) return null
-  const id = String(alternative?.id || '').trim().toUpperCase()
-  if (!id || !id.startsWith('OTM_')) return null
-  const altCoords = resolvePlaceCoords(alternative.id, alternative, null, plan?.destinationId)
-  if (!altCoords) return null
-  const stops = getPlanStopCoords(plan, placesById).filter((s) => s.placeId !== String(alternative.id))
-  if (stops.length === 0) return null
-
-  let nearest = null
-  let sum = 0
-  for (const stop of stops) {
-    const d = haversineKm(altCoords.lat, altCoords.lng, stop.lat, stop.lng)
-    sum += d
-    if (!nearest || d < nearest.distanceKm) nearest = { distanceKm: d, name: stop.name }
-  }
-  const avgKm = sum / stops.length
-  const distanceKm = Math.min(nearest?.distanceKm ?? avgKm, avgKm)
-  if (!Number.isFinite(distanceKm) || distanceKm < NON_CURATED_DISTANCE_WARN_KM) return null
-  return {
-    distanceKm,
-    referenceName: nearest?.name || '',
-  }
 }
 
 function readSessionRequest() {
@@ -590,8 +530,15 @@ export default function SelectedPlanPage() {
         catalog,
         { stopIndex }
       ).map((place) => {
-        const warning = getDistanceWarningForAlternative(plan, placesById, place)
-        return warning ? { ...place, distanceWarningKm: warning.distanceKm } : place
+        const routeDistance = getAlternativeRouteDistance(plan, placesById, place)
+        if (!routeDistance) return place
+        return {
+          ...place,
+          routeDistanceKm: routeDistance.distanceKm,
+          ...(routeDistance.distanceKm >= 2
+            ? { distanceWarningKm: routeDistance.distanceKm }
+            : {}),
+        }
       })
 
       setEditTarget((current) =>
@@ -680,7 +627,11 @@ export default function SelectedPlanPage() {
       }
     }
 
-    const warning = getDistanceWarningForAlternative(plan, placesById, alternative)
+    const routeDistance = getAlternativeRouteDistance(plan, placesById, alternative)
+    const warning =
+      routeDistance && routeDistance.distanceKm >= 2
+        ? routeDistance
+        : null
     if (warning && !options.force) {
       setEditError('')
       setEditDistanceWarning({

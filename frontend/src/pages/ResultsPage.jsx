@@ -30,6 +30,7 @@ import {
   applyStopChange,
   findActivity,
   findDay,
+  getAlternativeRouteDistance,
   getValidAlternatives,
 } from '../services/itineraryEdit.js'
 import {
@@ -826,7 +827,21 @@ export default function ResultsPage() {
         resolvedActivity.activityId,
         catalog,
         { stopIndex: target.stopIndex }
-      )
+      ).map((place) => {
+        const routeDistance = getAlternativeRouteDistance(
+          targetPlan,
+          placesById,
+          place
+        )
+        if (!routeDistance) return place
+        return {
+          ...place,
+          routeDistanceKm: routeDistance.distanceKm,
+          ...(routeDistance.distanceKm >= 2
+            ? { distanceWarningKm: routeDistance.distanceKm }
+            : {}),
+        }
+      })
       if (!mountedRef.current) return
       setCompareEditTarget((current) =>
         current === target ? { ...target, alternatives, loading: false } : current

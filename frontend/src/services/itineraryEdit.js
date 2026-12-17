@@ -1,5 +1,8 @@
+import { resolvePlaceCoords } from '../data/curatedPlaceCoords.js'
+
 const SIGHTSEEING_TYPES = new Set(['sightseeing', 'attraction'])
 const DINING_TYPES = new Set(['dining', 'meal'])
+export const MAX_CURATED_ROUTE_DISTANCE_KM = 4
 
 export const NOISY_POI_RE =
   /\?|!{2,}|\b(gate closed|entrance closed|road ends|end of the road|old hotel|hamburger hill)\b/i
@@ -26,7 +29,68 @@ export function isNoisyPlace(place) {
 
 export function isCuratedPlace(place) {
   const id = String(place?.id || '').trim()
-  return Boolean(id) && !id.toUpperCase().startsWith('OTM_')
+  if (!id) return false
+  if (!id.toUpperCase().startsWith('OTM_')) return true
+  const routeDistanceKm = Number(place?.routeDistanceKm)
+  return Number.isFinite(routeDistanceKm) && routeDistanceKm <= MAX_CURATED_ROUTE_DISTANCE_KM
+}
+
+function haversineKm(aLat, aLng, bLat, bLng) {
+  const toRad = (value) => (value * Math.PI) / 180
+  const radiusKm = 6371
+  const dLat = toRad(bLat - aLat)
+  const dLng = toRad(bLng - aLng)
+  const lat1 = toRad(aLat)
+  const lat2 = toRad(bLat)
+  const h =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos(lat1) * Math.cos(lat2) * Math.sin(dLng / 2) * Math.sin(dLng / 2)
+  return 2 * radiusKm * Math.asin(Math.min(1, Math.sqrt(h)))
+}
+
+export function getAlternativeRouteDistance(plan, placesById, alternative) {
+  if (!alternative) return null
+  const alternativeId = String(alternative.id || '')
+  if (!alternativeId.toUpperCase().startsWith('OTM_')) return null
+  const alternativeCoords = resolvePlaceCoords(
+    alternative.id,
+    alternative,
+    null,
+    plan?.destinationId
+  )
+  if (!alternativeCoords) return null
+
+  const distances = []
+  for (const day of Array.isArray(plan?.days) ? plan.days : []) {
+    for (const activity of Array.isArray(day?.activities) ? day.activities : []) {
+      const placeId = String(activity?.placeId || '')
+      if (placeId === alternativeId) continue
+      const place = placesById?.get?.(placeId) || placesById?.[placeId] || null
+      const coords = resolvePlaceCoords(placeId, place, activity, plan?.destinationId)
+      if (coords) {
+        distances.push({
+          distanceKm: haversineKm(
+            alternativeCoords.lat,
+            alternativeCoords.lng,
+            coords.lat,
+            coords.lng
+          ),
+          name: place?.name || activity?.name || 'A stop',
+        })
+      }
+    }
+  }
+  if (distances.length === 0) return null
+
+  const nearest = distances.reduce((result, current) =>
+    current.distanceKm < result.distanceKm ? current : result
+  )
+  const averageKm =
+    distances.reduce((sum, item) => sum + item.distanceKm, 0) / distances.length
+  return {
+    distanceKm: Math.min(nearest.distanceKm, averageKm),
+    referenceName: nearest.name,
+  }
 }
 
 export function placeRichnessScore(place) {

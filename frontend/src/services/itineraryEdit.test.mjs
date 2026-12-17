@@ -3,6 +3,7 @@ import test from 'node:test'
 import {
   applyStopChange,
   buildStopKey,
+  getAlternativeRouteDistance,
   getValidAlternatives,
   isCuratedPlace,
   isNoisyPlace,
@@ -82,6 +83,27 @@ test('isPlaceOpenAt reads time ranges and treats flexible hours as open', () => 
   assert.equal(isPlaceOpenAt({ openingHours: '22:00 - 02:00' }, '12:00'), false)
 })
 
+test('alternative route distance measures the closest itinerary stop and excludes non-OTM places', () => {
+  const plan = {
+    destinationId: 'H',
+    days: [{ activities: [{ placeId: 'ATTR_H_03', name: 'Đại Nội' }] }],
+  }
+  const alternative = {
+    id: 'OTM_H_5',
+    latitude: 16.4637,
+    longitude: 107.5909,
+  }
+  const distance = getAlternativeRouteDistance(plan, new Map(), alternative)
+
+  assert.ok(distance)
+  assert.ok(distance.distanceKm > 0)
+  assert.equal(distance.referenceName, 'Đại Nội')
+  assert.equal(
+    getAlternativeRouteDistance(plan, new Map(), { id: 'ATTR_H_04' }),
+    null
+  )
+})
+
 test('valid alternatives keep the same type and destination, skip used and closed places', () => {
   const plan = makePlan()
   const ids = getValidAlternatives(plan, 1, 'A1', CATALOG).map((place) => place.id).sort()
@@ -106,6 +128,10 @@ test('noisy OSM POIs are filtered out and curated/rich places sort ahead of OTM 
   assert.equal(isNoisyPlace({ name: 'An Dinh Palace' }), false)
   assert.equal(isCuratedPlace({ id: 'ATTR_H_04' }), true)
   assert.equal(isCuratedPlace({ id: 'OTM_H_5' }), false)
+  assert.equal(isCuratedPlace({ id: 'OTM_H_7', routeDistanceKm: 1.9 }), true)
+  assert.equal(isCuratedPlace({ id: 'OTM_H_8', routeDistanceKm: 2 }), true)
+  assert.equal(isCuratedPlace({ id: 'OTM_H_9', routeDistanceKm: 4 }), true)
+  assert.equal(isCuratedPlace({ id: 'OTM_H_10', routeDistanceKm: 4.1 }), false)
 
   assert.equal(ids.includes('OTM_H_1'), false)
   assert.equal(ids.includes('OTM_H_2'), false)
