@@ -138,7 +138,8 @@ def test_stream_limits_duplicate_attempts(monkeypatch):
         for line in response.text.splitlines()
     ]
 
-    assert len(calls) == 9
+    # The base duplicate-attempt budget is now 4 * requested count.
+    assert len(calls) == 12
     assert len([
         e for e in events if e['type'] == 'candidate'
     ]) == 1

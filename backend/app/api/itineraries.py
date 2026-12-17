@@ -388,7 +388,7 @@ def pipeline_stream(
         repair_jobs = {}
         seen_ids = set()
         attempts = 0
-        max_attempts = body.count * 3
+        max_attempts = body.count * 4
         # Reserve a small, bounded recovery budget for invalid model output.
         # Duplicate-only requests keep the original attempt cap.
         validation_retries_left = body.count
