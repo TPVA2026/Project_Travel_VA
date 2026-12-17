@@ -1,0 +1,24 @@
+frontend/src/components/input/TravelForm.budgetScope.test.mjs
+  h_a910a13e260132 106-108,112,121,123,127,129,135,138,141
+frontend/src/components/input/TravelForm.dates.test.mjs
+  h_a910a13e260132 145
+frontend/src/components/input/TravelForm.interaction.test.mjs
+  h_a910a13e260132 128,231,237,245,248-255,257-264,266,280-281,293-294,296-299,389,443-444,546,570,593-595,597
+frontend/src/components/input/TravelForm.jsx
+  h_a910a13e260132 8,10,57,335-336,403-404,435,437,634-636,640,709,714-715,717,1045-1047,1230,1236-1237
+frontend/src/components/input/travelRequest.js
+  h_a910a13e260132 119,128,130,410-442,475,479-480,668-669
+frontend/src/components/input/travelRequest.test.mjs
+  h_a910a13e260132 98-108,448,450,454,457
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7ce77776a17e1ae69b8151f50a57fa8be05895d0",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
