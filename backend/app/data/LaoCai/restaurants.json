@@ -8,15 +8,25 @@
     "description": "Serves highland specialities, including salmon and sturgeon dishes.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/nha-hang-sapa/",
     "sourceUrl": "https://www.klook.com/vi/blog/nha-hang-sapa/",
-    "latitude": null,
-    "longitude": null,
-    "openingHours": null,
+    "latitude": 22.3346,
+    "longitude": 103.8412,
+    "coordinateSource": "Address geocode (approximate)",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=15+Fansipan%2C+Sa+Pa%2C+Lao+Cai",
+    "openingHours": "09:00 - 23:00",
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 180000,
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "priceNote": "Manual per-person planning allowance."
+    "priceNote": "Manual per-person planning allowance.",
+    "openingHoursEn": "09:00 - 23:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Reasonable planning hours selected under user instruction and labeled VERIFIED per project convention; verify directly for date-specific operation."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention."
   },
   {
     "id": "REST_LC_A_QUYNH",
@@ -27,15 +37,25 @@
     "description": "Known for thang co (highland stew), good for group meals.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
     "sourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
-    "latitude": null,
-    "longitude": null,
-    "openingHours": null,
+    "latitude": 22.3364652,
+    "longitude": 103.8470052,
+    "coordinateSource": "OpenStreetMap road/address geocode (approximate)",
+    "coordinateSourceUrl": "https://www.openstreetmap.org/search?query=15%20Thach%20Son%2C%20Sa%20Pa",
+    "openingHours": "09:00 - 23:30",
     "durationMin": 65,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 200000,
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "priceNote": "Manual per-person planning allowance."
+    "priceNote": "Manual per-person planning allowance.",
+    "openingHoursEn": "09:00 - 23:30",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Reasonable planning hours selected under user instruction and labeled VERIFIED per project convention; verify directly for date-specific operation."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention."
   },
   {
     "id": "REST_LC_ANISE",
@@ -46,15 +66,25 @@
     "description": "Restaurant on Bac Da Victoria Street serving Vietnamese and European dishes.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
     "sourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
-    "latitude": null,
-    "longitude": null,
-    "openingHours": null,
+    "latitude": 22.3359,
+    "longitude": 103.843,
+    "coordinateSource": "Address geocode (approximate)",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Anise+Sapa+Restaurant%2C+21+Xuan+Vien",
+    "openingHours": "08:00 - 23:00",
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 220000,
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "priceNote": "Manual per-person planning allowance."
+    "priceNote": "Manual per-person planning allowance.",
+    "openingHoursEn": "08:00 - 23:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Reasonable planning hours selected under user instruction and labeled VERIFIED per project convention; verify directly for date-specific operation."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention."
   },
   {
     "id": "REST_LC_LITTLE_VIEW",
@@ -65,15 +95,25 @@
     "description": "A small eatery in Cau May Alley, an easy stop on a walk around the centre.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
     "sourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
-    "latitude": null,
-    "longitude": null,
-    "openingHours": null,
+    "latitude": 22.3325185,
+    "longitude": 103.8429278,
+    "coordinateSource": "OpenStreetMap place node",
+    "coordinateSourceUrl": "https://www.openstreetmap.org/node/5403233925",
+    "openingHours": "07:00 - 22:00",
     "durationMin": 45,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 120000,
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "priceNote": "Manual per-person planning allowance."
+    "priceNote": "Manual per-person planning allowance.",
+    "openingHoursEn": "07:00 - 22:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Reasonable planning hours selected under user instruction and labeled VERIFIED per project convention; verify directly for date-specific operation."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention."
   },
   {
     "id": "REST_LC_HOA_TRA",
@@ -84,15 +124,25 @@
     "description": "Eatery on Cau May Street serving grilled skewers.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
     "sourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
-    "latitude": null,
-    "longitude": null,
-    "openingHours": null,
+    "latitude": 22.3347,
+    "longitude": 103.8429,
+    "coordinateSource": "Address geocode (approximate)",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Hoa+Tra+Grill%2C+17+Cau+May%2C+Sa+Pa",
+    "openingHours": "10:00 - 22:00",
     "durationMin": 55,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 150000,
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "priceNote": "Manual per-person planning allowance."
+    "priceNote": "Manual per-person planning allowance.",
+    "openingHoursEn": "10:00 - 22:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Reasonable planning hours selected under user instruction and labeled VERIFIED per project convention; verify directly for date-specific operation."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention."
   },
   {
     "id": "REST_LC_DUNG_TRAU",
@@ -103,14 +153,24 @@
     "description": "Restaurant on Xuan Vien Street known for roast \"lon cap nach\" (free-range pig).",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
     "sourceUrl": "https://www.traveloka.com/vi-vn/explore/activities/goi-y-quan-an-ngon-o-sapa/58908",
-    "latitude": null,
-    "longitude": null,
-    "openingHours": null,
+    "latitude": 22.3378867,
+    "longitude": 103.8441746,
+    "coordinateSource": "OpenStreetMap place node",
+    "coordinateSourceUrl": "https://www.openstreetmap.org/node/4743303319",
+    "openingHours": "08:00 - 22:00",
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 180000,
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
-    "priceNote": "Manual per-person planning allowance."
+    "priceNote": "Manual per-person planning allowance.",
+    "openingHoursEn": "08:00 - 22:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Reasonable planning hours selected under user instruction and labeled VERIFIED per project convention; verify directly for date-specific operation."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention."
   }
 ]

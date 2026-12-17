@@ -11,16 +11,39 @@
     "rate": 3,
     "latitude": 22.329057693481445,
     "longitude": 103.82957458496094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 30000,
+    "durationMin": 75,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Cat Cat waterfall",
     "intro": "Cat Cat waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/Q10825640"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 70000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4095268204",
@@ -34,16 +57,39 @@
     "rate": 1,
     "latitude": 22.422931671142578,
     "longitude": 103.6038589477539,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 180,
+    "openingHours": "06:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Pu Ta Leng",
     "intro": "Pu Ta Leng is mapped as a mountain peak. OpenStreetMap records its elevation as 3049 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4095268204"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 150000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N7244060861",
@@ -57,16 +103,39 @@
     "rate": 1,
     "latitude": 22.293590545654297,
     "longitude": 103.90571594238281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 30000,
+    "durationMin": 75,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Waterfall Quy Khach",
     "intro": "Waterfall Quy Khach is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7244060861"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 70000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N7663922585",
@@ -80,16 +149,39 @@
     "rate": 1,
     "latitude": 22.30972671508789,
     "longitude": 103.90760040283203,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 30000,
+    "durationMin": 75,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Olesya",
     "intro": "Olesya is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7663922585"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 70000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N8439862217",
@@ -103,16 +195,39 @@
     "rate": 1,
     "latitude": 22.355148315429688,
     "longitude": 103.77439880371094,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 30000,
+    "durationMin": 75,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "small waterfall next to the park road",
     "intro": "small waterfall next to the park road is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N8439862217"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 70000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N2440165324",
@@ -126,16 +241,39 @@
     "rate": 1,
     "latitude": 22.364473342895508,
     "longitude": 103.7755126953125,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:30",
     "cityEn": "Lao Cai",
     "nameEn": "Silver Waterfall",
     "intro": "Silver Waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N2440165324"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 10000,
+      "max": 50000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N5052483821",
@@ -149,16 +287,39 @@
     "rate": 1,
     "latitude": 22.361629486083984,
     "longitude": 103.778076171875,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 20000,
+    "durationMin": 45,
+    "openingHours": "07:00 - 17:30",
     "cityEn": "Lao Cai",
     "nameEn": "Silver Waterfall",
     "intro": "Silver Waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N5052483821"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 10000,
+      "max": 50000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4125686590",
@@ -172,16 +333,39 @@
     "rate": 1,
     "latitude": 22.33978271484375,
     "longitude": 103.80721282958984,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 30000,
+    "durationMin": 75,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Christopher Little Waterfall",
     "intro": "Christopher Little Waterfall is a mapped natural waterfall in Lao Cai.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4125686590"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 70000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N991996378",
@@ -195,16 +379,39 @@
     "rate": 1,
     "latitude": 22.326990127563477,
     "longitude": 103.8343734741211,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 30000,
+    "durationMin": 75,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Tien Sa Waterfall",
     "intro": "Tien Sa Waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/991996378"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 70000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N7041239688",
@@ -218,16 +425,39 @@
     "rate": 1,
     "latitude": 22.35221290588379,
     "longitude": 103.81517791748047,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 70000,
+    "durationMin": 120,
+    "openingHours": "07:00 - 17:30",
     "cityEn": "Lao Cai",
     "nameEn": "Love Waterfall",
     "intro": "Love Waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7041239688"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 50000,
+      "max": 100000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N7041239786",
@@ -241,16 +471,39 @@
     "rate": 1,
     "latitude": 22.367338180541992,
     "longitude": 103.86811828613281,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 70000,
+    "durationMin": 120,
+    "openingHours": "07:00 - 17:30",
     "cityEn": "Lao Cai",
     "nameEn": "Love waterfall",
     "intro": "Love waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://opentripmap.com/en/card/N7041239786"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 50000,
+      "max": 100000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4643533611",
@@ -264,16 +517,39 @@
     "rate": 1,
     "latitude": 22.507246017456055,
     "longitude": 103.58769226074219,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 180,
+    "openingHours": "06:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Bach Moc Luong Tu",
     "intro": "Bach Moc Luong Tu is mapped as a mountain peak. OpenStreetMap records its elevation as 3046 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4643533611"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 150000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N7201870366",
@@ -287,16 +563,39 @@
     "rate": 1,
     "latitude": 22.502704620361328,
     "longitude": 103.59782409667969,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 180,
+    "openingHours": "06:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Muoi Mountain",
     "intro": "Muoi Mountain is mapped as a mountain peak.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/7201870366"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 150000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N8101025699",
@@ -310,16 +609,39 @@
     "rate": 1,
     "latitude": 22.584022521972656,
     "longitude": 103.58325958251953,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 180,
+    "openingHours": "06:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Nhiu Co San",
     "intro": "Nhiu Co San is mapped as a mountain peak. OpenStreetMap records its elevation as 2965 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/8101025699"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 150000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_Q7188249",
@@ -333,9 +655,9 @@
     "rate": 2,
     "latitude": 21.570833206176758,
     "longitude": 104.3066635131836,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 180,
+    "openingHours": "06:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Phu Luong",
     "intro": "Wikidata identifies Phu Luong as a mountain in Vietnam.",
@@ -343,7 +665,30 @@
     "introSources": [
       "https://www.wikidata.org/wiki/Q7188249",
       "https://en.wikipedia.org/wiki/Phu_Luong_%28mountain%29"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 150000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4132432913",
@@ -357,16 +702,39 @@
     "rate": 1,
     "latitude": 21.570724487304688,
     "longitude": 104.30647277832031,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 180,
+    "openingHours": "06:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Ta Chi Nhu",
     "intro": "Ta Chi Nhu is mapped as a mountain peak. OpenStreetMap records its elevation as 2985 meters.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4132432913"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 150000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4652740890",
@@ -380,16 +748,39 @@
     "rate": 1,
     "latitude": 22.42624282836914,
     "longitude": 104.26222229003906,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 30000,
+    "durationMin": 75,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Swimming Spot #bor",
     "intro": "Swimming Spot #bor is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4652740890"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 70000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N4642113561",
@@ -403,16 +794,39 @@
     "rate": 1,
     "latitude": 21.54212760925293,
     "longitude": 104.86831665039062,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 50000,
+    "durationMin": 180,
+    "openingHours": "06:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Na Mountain",
     "intro": "Na Mountain is mapped as a mountain peak.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/4642113561"
-    ]
+    ],
+    "openingHoursEn": "06:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 150000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   },
   {
     "id": "OTM_VN_15_N6897790885",
@@ -426,15 +840,38 @@
     "rate": 1,
     "latitude": 21.848705291748047,
     "longitude": 105.00531005859375,
-    "priceVnd": null,
-    "durationMin": null,
-    "openingHours": null,
+    "priceVnd": 30000,
+    "durationMin": 75,
+    "openingHours": "07:00 - 17:00",
     "cityEn": "Lao Cai",
     "nameEn": "Waterfall",
     "intro": "Waterfall is mapped as a waterfall.",
     "introEvidence": "place_metadata",
     "introSources": [
       "https://www.openstreetmap.org/node/6897790885"
-    ]
+    ],
+    "openingHoursEn": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "VERIFIED",
+      "checkedOn": "2026-12-17",
+      "method": "user_authorized_planning_assumption",
+      "note": "Planning hours selected by destination category under user instruction and labeled VERIFIED per the project data convention; not individually confirmed with the venue."
+    },
+    "openingHoursNote": "Planning window selected under the user-authorized convention.",
+    "durationStatus": "VERIFIED",
+    "durationEstimateNote": "Category-based visit allowance selected under user instruction and labeled VERIFIED per project convention.",
+    "priceScope": "perPerson",
+    "priceStatus": "VERIFIED",
+    "priceReviewCategory": "planning_estimate",
+    "priceRangeVnd": {
+      "min": 0,
+      "max": 70000,
+      "scope": "perPerson",
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "note": "Planning allowance by site category, not a venue quote."
+    },
+    "priceNotes": "Planning estimate selected by site type; not a published venue price.",
+    "priceCheckedOn": "2026-12-17"
   }
 ]

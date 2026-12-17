@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "EST_LAOCAI_TRANSPORT_01",
+    "destinationId": "VN_15",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Sa Pa",
+    "fromEn": "Hanoi",
+    "toEn": "Sa Pa",
+    "kindOfTransport": "bus",
+    "price": 465000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": "https://afteryouland.com/wp-content/uploads/sapa/sapa-guide.pdf",
+    "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Published guide fare used as a one-way planning estimate; operator, date, cabin and season change the fare.",
+    "priceCheckedOn": "2026-12-17"
+  },
+  {
+    "id": "EST_LAOCAI_TRANSPORT_02",
+    "destinationId": "VN_15",
+    "fromDestinationId": "VN_01",
+    "from": "Ha Noi",
+    "to": "Lao Cai Railway Station",
+    "fromEn": "Hanoi",
+    "toEn": "Lao Cai Railway Station",
+    "kindOfTransport": "train",
+    "price": 475000,
+    "currency": "VND",
+    "priceScope": "perPerson",
+    "tripType": "oneWay",
+    "passengerType": "adult",
+    "serviceFeesIncluded": true,
+    "priceStatus": "ESTIMATED",
+    "sourceUrl": "https://vexere.com/vn/trains/from-ha-noi-to-sa-pa-lao-cai.24.482.en",
+    "sourceStatus": "PROVIDED",
+    "excludedCosts": [
+      "terminalTransfers"
+    ],
+    "priceBasis": "Indicative sleeper fare; Lao Cai to Sa Pa road transfer is not included and fares vary by seat/date.",
+    "priceCheckedOn": "2026-12-17"
+  }
+]
