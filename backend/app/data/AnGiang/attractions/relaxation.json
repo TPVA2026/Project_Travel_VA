@@ -342,6 +342,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: free; 24/24.",
     "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 45,
     "durationStatus": "ESTIMATED",
@@ -437,6 +443,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: 100.000 - 150.000 VND; 08:00 - 17:00.",
     "openingHours": "08:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 180,
     "durationStatus": "ESTIMATED",

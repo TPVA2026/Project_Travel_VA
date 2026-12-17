@@ -984,6 +984,12 @@
     "priceVnd": 50000,
     "durationMin": 60,
     "openingHours": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Tuc Dup Hill Historic Site",
     "intro": "A wartime resistance site on a rocky hill, with caves and a trail to a viewpoint over rice fields.",
@@ -1388,6 +1394,12 @@
     "priceVnd": 0,
     "durationMin": 30,
     "openingHours": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Ta Pa Pagoda",
     "intro": "A Khmer pagoda on To Mountain with stone architecture and views over the palm fields.",
@@ -2091,6 +2103,12 @@
     "priceVnd": 0,
     "durationMin": 60,
     "openingHours": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Thuy Liem Lake & Van Linh Pagoda (Cam Mountain)",
     "intro": "A lake on Cam Mountain next to Van Linh Pagoda, its stupa and the giant Maitreya Buddha.",
@@ -2945,6 +2963,12 @@
     "priceVnd": 0,
     "durationMin": 30,
     "openingHours": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Lau Pagoda (Phuoc Lam Pagoda)",
     "intro": "A multi-storey pagoda at the foot of the hills, in a Chinese-Vietnamese style.",
@@ -9026,6 +9050,12 @@
     "priceVnd": 20000,
     "durationMin": 240,
     "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "dataset_listing_unconfirmed",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Cam Mountain",
     "intro": "The highest mountain in the Mekong Delta, with a cable car, the Maitreya Buddha and a cool climate.",
@@ -9416,6 +9446,12 @@
     "priceVnd": 0,
     "durationMin": 30,
     "openingHours": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Mubarak Mosque",
     "intro": "A white-domed mosque of the Cham community, reached by boat from Chau Doc.",
@@ -9680,6 +9716,12 @@
     "priceVnd": 0,
     "durationMin": 20,
     "openingHours": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Thoai Ngoc Hau Tomb",
     "intro": "The laterite tomb of Thoai Ngoc Hau, who dug the Vinh Te Canal.",
@@ -9882,6 +9924,12 @@
     "priceVnd": 0,
     "durationMin": 30,
     "openingHours": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Bo De Dao Trang Pagoda",
     "intro": "A hillside pagoda on Sam Mountain with a large Buddha statue and a path up the hill.",
@@ -10596,6 +10644,12 @@
     "priceVnd": 0,
     "durationMin": 60,
     "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Ba Chua Xu Temple",
     "intro": "The Lady of the Realm Temple, the Mekong Delta's largest pilgrimage site, with a festival in the fourth lunar month.",
@@ -10874,6 +10928,12 @@
     "priceVnd": 0,
     "durationMin": 30,
     "openingHours": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Tay An Pagoda",
     "intro": "A 19th-century pagoda mixing Indian and Vietnamese architecture.",
@@ -11387,6 +11447,12 @@
     "priceVnd": 0,
     "durationMin": 30,
     "openingHours": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Chau Doc",
     "nameEn": "Hang Pagoda",
     "intro": "A cliffside pagoda on Sam Mountain with a rock cave and resident birds.",
@@ -12471,6 +12537,12 @@
     "priceCheckedOn": "2026-12-05",
     "priceNotes": "Table: free; 06:00 - 18:00.",
     "openingHours": "06:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "openingHoursSourceType": "user_provided_table",
     "durationMin": 30,
     "durationStatus": "ESTIMATED",

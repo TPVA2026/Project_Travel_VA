@@ -2101,6 +2101,12 @@
     "priceVnd": 45000,
     "durationMin": 60,
     "openingHours": "07:00 - 17:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Bao Dai Summer Palace (Palace III)",
     "intro": "Emperor Bao Dai's summer palace among pine hills, with its 1930s furniture and study preserved.",
@@ -4095,6 +4101,12 @@
     "priceVnd": 0,
     "durationMin": 90,
     "openingHours": "17:00 - 23:59",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "user_provided_table",
+      "note": "Opening hours from the project's source table; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "cityEn": "Da Lat",
     "nameEn": "Da Lat Night Market",
     "intro": "The evening market below Da Lat Market, with wool clothes, farm produce and grilled street food after 6 pm.",
