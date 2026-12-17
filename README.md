@@ -5,6 +5,20 @@ for candidate itineraries in selected areas of Vietnam, then checks cost, openin
 and travel-time constraints with deterministic code. The LLM never decides whether a plan is
 feasible.
 
+**Project page:** https://tpva2026.github.io/Project_Travel_VA/ (overview and setup guide, in
+Vietnamese; source in [site/](site/)).
+
+## Team
+
+| Module | Member | Responsibility | GitHub |
+| --- | --- | --- | --- |
+| M1 | Khánh | Input validation and normalization, schemas; co-owns the frontend | [@DrakyNeUwU](https://github.com/DrakyNeUwU) |
+| M2 | Thư Anh | Dataset for 11 destinations, travel matrix | [@ThuAhn](https://github.com/ThuAhn) |
+| M3 | Thiện | AI generation, repair and revision | [@thienguyen0302-art](https://github.com/thienguyen0302-art) |
+| M4 | Sand | Feasibility checks, cost and ranking algorithms | [@sand012](https://github.com/sand012) |
+| M5 | Thư Lê | UI: trip form, plan comparison, itinerary, My Trips | [@thhuule](https://github.com/thhuule) |
+| M6 | ZT | Pipeline orchestration, API, tests and docs | [@Zoto1](https://github.com/Zoto1) |
+
 ## Requirements
 
 - Python 3.11 or newer (CI runs 3.12 and 3.14)
@@ -135,7 +149,8 @@ live-generation scenario is skipped without a key. Test scenarios and their late
 │   ├── .env.example
 │   ├── package.json
 │   └── vite.config.js
-└── docs/                        # Architecture, API contract, rules, test scenarios
+├── docs/                        # Architecture, API contract, rules, test scenarios
+└── site/                        # Project page, deployed to GitHub Pages by .github/workflows/pages.yml
 ```
 
 ## Data and its limits
