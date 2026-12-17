@@ -1,0 +1,24 @@
+frontend/src/index.css
+  h_a910a13e260132 4852-4883
+frontend/src/pages/MyTripsPage.jsx
+  h_a910a13e260132 11,293-295,298-301,306,310-316
+frontend/src/pages/SelectedPlanPage.jsx
+  h_a910a13e260132 55,152,156,224,226,301-308,320-328,348-351,360,496-523,562,986-993,995,997-1002,1005,1083
+frontend/src/pages/WelcomePage.jsx
+  h_a910a13e260132 10-15,21-22,26,59,65-67,93,141
+frontend/src/pages/m5Flow.test.mjs
+  h_a910a13e260132 119-161,681-685
+frontend/src/services/planSelection.js
+  h_a910a13e260132 206,268-270,420-433
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "69b5cc07c56862c471b61dcd19bc877778347cb2",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
