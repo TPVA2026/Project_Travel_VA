@@ -760,7 +760,7 @@
     "openingHoursEvidence": {
       "openingHours": "08:00 - 19:00",
       "sourceUrl": "https://vnexpress.net/12-hang-quan-khach-phai-thu-khi-den-hue-4903753.html",
-      "status": "SOURCE_REPORTED_DEMO",
+      "status": "ESTIMATED",
       "note": "User approved choosing a reported schedule for demo. Foody lists 09:00–21:00; not verified directly with venue."
     },
     "diningEstimateEvidence": {
