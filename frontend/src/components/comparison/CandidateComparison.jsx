@@ -15,7 +15,7 @@ import {
 } from '../../services/destinationImages.js'
 import { getPlaceImageUrl } from '../../services/placeImages.js'
 import { fmtMoney } from '../../utils/money.js'
-import { compareCandidatePlans, sharedDestination } from '../../services/planComparison.js'
+import { buildCalmCheckNotes, compareCandidatePlans, sharedDestination } from '../../services/planComparison.js'
 import Icon from '../common/Icon.jsx'
 
 function money(value) {
@@ -200,6 +200,7 @@ function CandidateCard({
       highlightItems?.[0]?.name ||
       ''
   )
+  const calmNotes = buildCalmCheckNotes(entry, candidate)
   const diffMeta = differenceTypeMeta(entry)
   const hasKnownCost = cost.complete || (cost.knownTotal != null && cost.knownTotal > 0)
   const flipLabel = flipped ? 'Show plan details' : 'Show what is different'
@@ -399,6 +400,18 @@ function CandidateCard({
                   )}
                   {showDifference && entry.difference && (
                     <p className="card-difference">{entry.difference}</p>
+                  )}
+                  {calmNotes.length > 0 && (
+                    <ul className="card-calm-notes">
+                      {calmNotes.map((note) => (
+                        <li
+                          key={`${note.title}-${note.detail}`}
+                          className={`card-calm-note card-calm-note--${note.tone}`}
+                        >
+                          <strong>{note.title}:</strong> {note.detail}
+                        </li>
+                      ))}
+                    </ul>
                   )}
                   {canFlip && (
                     <button

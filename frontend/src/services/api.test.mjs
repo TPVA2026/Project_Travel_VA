@@ -1147,9 +1147,9 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
     assert.match(doc.body.textContent, /Known costs · partial/)
     assert.doesNotMatch(doc.body.textContent, /Unverified 1 cost item/)
 
-    // Check note alerts (Busy day / Limited flexibility / Needs review boxes) are hidden in comparison cards.
-    assert.equal(doc.querySelector('.card-calm-notes'), null)
-    assert.doesNotMatch(doc.body.textContent, /Busy day:|Limited flexibility:/)
+    // Plain check explanations remain visible in comparison cards (without numeric rank/score).
+    assert.ok(doc.querySelector('.card-calm-notes'))
+    assert.match(doc.body.textContent, /Route: 2\/2 legs verified/)
 
     // INFEASIBLE cannot be selected and is never called verified/recommended.
     const infeasibleCard = [...doc.querySelectorAll('.plan-card')].find((node) => node.textContent.includes('Not feasible'))
