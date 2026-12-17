@@ -5,302 +5,334 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TPVA – Trợ lý lên lịch du lịch Việt Nam</title>
 <meta name="description" content="TPVA dùng AI để đề xuất lịch trình du lịch Việt Nam, rồi kiểm tra chi phí, giờ mở cửa, lịch và thời gian di chuyển bằng code tất định.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231D6B73'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='%23EBF0EA' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23172f49'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='%23fff' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap&subset=vietnamese" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
+/* Tokens copied from frontend/src/index.css so the page matches the app */
 :root{
-  --celadon:#EBF0EA; --celadon-deep:#DCE5DC; --paper:#F7F9F5;
-  --ink:#1B2733; --ink-soft:#4A5866; --line:#C3CFC5;
-  --river:#1D6B73; --river-deep:#14525A;
-  --pass:#2D7A55; --fail:#A8322A; --warn:#A86F12;
-  --sans:"Be Vietnam Pro",system-ui,sans-serif;
+  --primary-navy:#0b0b6b;
+  --rv-ink:#172f49; --rv-ink-deep:#0e2134; --rv-ink-soft:#33495e; --rv-muted:#4e5d6c;
+  --rv-line:#e7e3da; --rv-line-strong:#d7d1c5;
+  --rv-paper:#ffffff; --rv-sand:#f8f5ef; --rv-sand-deep:#efe9df;
+  --rv-terra:#965020; --rv-terra-soft:#f7e9dc;
+  --rv-green:#1f7a4d; --rv-green-soft:#e7f4ec;
+  --rv-amber:#7c4d00; --rv-amber-soft:#fbf1dd;
+  --rv-red:#b42318; --rv-red-soft:#fdecea;
+  --rv-radius-lg:18px; --rv-radius-md:12px; --rv-radius-sm:9px;
+  --rv-shadow-sm:0 1px 2px rgba(23,47,73,.05),0 10px 26px rgba(23,47,73,.06);
   --mono:"JetBrains Mono",ui-monospace,monospace;
-  --measure:62ch;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--celadon);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:var(--river-deep);text-underline-offset:.2em}
-a:hover{color:var(--ink)}
-:focus-visible{outline:3px solid var(--river);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#fbfbfa;color:#0f172a;line-height:1.55}
+a{color:var(--rv-ink);text-underline-offset:.2em}
+a:hover{color:var(--rv-terra)}
+:focus-visible{outline:3px solid rgba(164,91,40,.45);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+.main{max-width:1300px;margin:0 auto;padding:24px}
+.container{max-width:1140px;margin:0 auto}
 
-/* top bar */
-.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.25rem 0}
-.brand{font-weight:800;font-size:1.125rem;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
-.bar nav{display:flex;gap:1.5rem;font-size:.9375rem}
-.bar nav a{text-decoration:none;color:var(--ink-soft)}
-.bar nav a:hover{color:var(--ink)}
+/* Navbar, same as the app shell */
+.navbar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:14px 32px;background:#e8f1fc;border-bottom:1px solid #d0e1f9}
+.brand{font-weight:800;font-size:.95rem;letter-spacing:-.01em;color:var(--primary-navy);text-decoration:none}
+.nav-links{display:flex;flex-wrap:wrap;gap:20px}
+.nav-link{text-decoration:none;color:#334155;font-size:.95rem;font-weight:500;padding-bottom:3px}
+.nav-link:hover{color:var(--primary-navy)}
 
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;padding:clamp(2rem,6vw,5rem) 0 clamp(3rem,7vw,6rem)}
-.hero h1{font-size:clamp(2.4rem,5.4vw,4.25rem);line-height:1.02;font-weight:800;letter-spacing:-.035em;margin:0 0 1.5rem;max-width:13ch}
-.lede{font-size:1.1875rem;color:var(--ink-soft);max-width:44ch;margin:0 0 2rem}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-block;padding:.8rem 1.35rem;border-radius:999px;font-weight:600;font-size:.9875rem;text-decoration:none;border:2px solid var(--ink)}
-.btn-solid{background:var(--ink);color:var(--celadon)}
-.btn-solid:hover{background:var(--river-deep);border-color:var(--river-deep);color:#fff}
-.btn-line{color:var(--ink)}
-.btn-line:hover{background:var(--ink);color:var(--celadon)}
+/* Buttons, same as .welcome-actions */
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:999px;font-size:.9rem;font-weight:800;text-decoration:none;border:1px solid var(--rv-ink);transition:background-color .18s,box-shadow .18s,transform .14s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--rv-ink);color:#fff;box-shadow:0 10px 24px rgba(23,47,73,.18)}
+.btn-primary:hover{background:var(--rv-ink-deep);color:#fff;box-shadow:0 14px 30px rgba(23,47,73,.22)}
+.btn-link{border-color:transparent;padding:0;border-radius:0;border-bottom:1px solid transparent;color:var(--rv-ink)}
+.btn-link:hover{border-bottom-color:rgba(164,91,40,.45);color:var(--rv-terra)}
 
-/* the check sheet */
-.sheet{background:var(--paper);border-radius:18px;padding:1.5rem 1.5rem 1.25rem;box-shadow:0 1px 0 var(--line),0 24px 48px -28px rgba(27,39,51,.45);position:relative}
-.sheet-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding-bottom:.9rem;border-bottom:2px solid var(--ink)}
-.sheet-head strong{font-size:1.125rem;letter-spacing:-.01em}
-.sheet-head span{font-size:.875rem;color:var(--ink-soft)}
-.stops{list-style:none;margin:0;padding:0}
-.stop{display:grid;grid-template-columns:4.1rem 1fr auto;gap:.25rem 1rem;align-items:start;padding:.8rem 0;border-bottom:1px solid var(--celadon-deep)}
-.stop:last-child{border-bottom:0}
-.t{font:500 .9375rem var(--mono);padding-top:.1rem;font-variant-numeric:tabular-nums}
-.place{font-weight:600;line-height:1.35}
-.why{grid-column:2/4;font-size:.875rem;color:var(--ink-soft);line-height:1.45}
-.mark{font-size:.8125rem;font-weight:700;padding:.2rem .6rem;border-radius:6px;white-space:nowrap;border:1.5px solid currentColor;opacity:0;transform:scale(1.25) rotate(-4deg);transition:opacity .25s,transform .3s cubic-bezier(.2,1.6,.4,1)}
-.mark.on{opacity:1;transform:none}
-.mark.pass{color:var(--pass)} .mark.fail{color:var(--fail);background:#F6E3E0} .mark.warn{color:var(--warn)}
-.stop.failed .t{color:var(--fail);text-decoration:line-through}
-.fixed-t{color:var(--river-deep)}
-.sheet-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.9rem;padding-top:.9rem;border-top:2px solid var(--ink);font-size:.9375rem}
-.verdict{font-weight:800;letter-spacing:-.01em}
-.verdict.pass{color:var(--pass)} .verdict.fail{color:var(--fail)}
-.replay{font:inherit;font-size:.875rem;background:none;border:0;color:var(--river-deep);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;padding:.25rem}
+/* Hero, same treatment as .welcome-hero */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(24px,3.8vw,52px);align-items:center;padding:clamp(24px,3vw,44px);border:1px solid var(--rv-line);border-radius:28px;overflow:hidden;
+  background:radial-gradient(120% 100% at 100% 0%,rgba(164,91,40,.09),transparent 55%),radial-gradient(100% 90% at 0% 100%,rgba(31,122,77,.07),transparent 60%),linear-gradient(135deg,#fbf8f3 0%,#f8f5ef 55%,#f4efe6 100%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(23,47,73,.08) 1px,transparent 1px);background-size:22px 22px;opacity:.55;pointer-events:none;-webkit-mask-image:radial-gradient(80% 70% at 80% 20%,#000 0%,transparent 70%);mask-image:radial-gradient(80% 70% at 80% 20%,#000 0%,transparent 70%)}
+.hero-copy{position:relative;z-index:1;max-width:620px}
+.hero h1{margin:0;color:var(--rv-ink);font-size:clamp(2.1rem,3.8vw,3.35rem);font-weight:800;letter-spacing:-.05em;line-height:1.09;text-wrap:balance}
+.lead{max-width:540px;margin:14px 0 0;color:var(--rv-muted);font-size:1rem;line-height:1.6}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.facts li{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border:1px solid rgba(23,47,73,.1);border-radius:999px;background:rgba(255,255,255,.6);color:var(--rv-ink-soft);font-size:.78rem;font-weight:700}
+.facts svg{color:var(--rv-green)}
 
-/* sections */
-section{padding:clamp(3.5rem,8vw,6.5rem) 0}
-.alt{background:var(--paper)}
-h2{font-size:clamp(1.85rem,3.4vw,2.6rem);line-height:1.1;font-weight:800;letter-spacing:-.025em;margin:0 0 1rem;max-width:22ch}
-h3{font-size:1.1875rem;line-height:1.3;margin:0 0 .35rem;letter-spacing:-.01em}
-.intro{max-width:var(--measure);color:var(--ink-soft);margin:0 0 3rem}
-p{max-width:var(--measure)}
+/* Plan card with the live check, styled like .welcome-plan-card */
+.stage{position:relative;z-index:1;min-width:0;padding:4px 0 12px}
+.stage::before{content:"";position:absolute;inset:4% -3% 0 8%;z-index:-1;border-radius:40px;background:linear-gradient(155deg,rgba(164,91,40,.16),rgba(23,47,73,.06));transform:rotate(-2.5deg)}
+.plan{margin:0;overflow:hidden;border:1px solid var(--rv-line);border-radius:26px;background:var(--rv-paper);box-shadow:0 24px 60px rgba(23,47,73,.16),0 4px 12px rgba(23,47,73,.06)}
+.plan-media{position:relative;aspect-ratio:16/6.2;overflow:hidden;background:var(--rv-sand-deep)}
+.plan-media img{display:block;width:100%;height:100%;object-fit:cover}
+.plan-media::after{content:"";position:absolute;inset:25% 0 0;background:linear-gradient(180deg,rgba(14,33,52,0),rgba(14,33,52,.78))}
+.plan-loc{position:absolute;left:18px;bottom:14px;z-index:2;color:#fff;text-shadow:0 1px 8px rgba(14,33,52,.55)}
+.plan-loc span{display:block;font-size:.78rem;font-weight:600;opacity:.95}
+.plan-loc strong{font-size:1.35rem;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.plan-state{position:absolute;top:14px;right:14px;z-index:2;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--rv-ink-soft);font-size:.75rem;font-weight:800;box-shadow:0 2px 8px rgba(23,47,73,.12)}
+.stops{list-style:none;margin:0;padding:6px 18px 0}
+.stop{display:grid;grid-template-columns:3.4rem 1fr auto;gap:2px 12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--rv-line)}
+.t{font-weight:700;font-size:.9rem;color:var(--rv-ink);font-variant-numeric:tabular-nums;padding-top:1px}
+.place{font-weight:700;font-size:.95rem;color:var(--rv-ink);line-height:1.35}
+.why{grid-column:2/4;font-size:.8rem;color:var(--rv-muted);line-height:1.45}
+.chip{display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;font-size:.75rem;font-weight:800;white-space:nowrap}
+.chip-pass{background:var(--rv-green-soft);color:var(--rv-green)}
+.chip-fail{background:var(--rv-red-soft);color:var(--rv-red)}
+.chip-warn{background:var(--rv-amber-soft);color:var(--rv-amber)}
+.stop .chip{opacity:0;transform:scale(.8);transition:opacity .22s,transform .28s cubic-bezier(.2,1.5,.4,1)}
+.stop .chip.on{opacity:1;transform:none}
+.stop.failed .t{color:var(--rv-red);text-decoration:line-through}
+.t.fixed{color:var(--rv-green)}
+.plan-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px 14px;font-size:.88rem}
+.verdict{font-weight:800}
+.verdict.pass{color:var(--rv-green)} .verdict.fail{color:var(--rv-red)}
+.replay{font:inherit;font-size:.85rem;font-weight:700;background:none;border:0;color:var(--rv-terra);cursor:pointer;padding:4px;text-decoration:underline;text-underline-offset:.2em}
 
-/* pipeline: a real sequence, drawn as a line with stations */
-.line{list-style:none;margin:0;padding:0;counter-reset:st;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
-.line::before{content:"";position:absolute;left:0;right:0;top:1.05rem;height:4px;background:var(--river);border-radius:2px}
-.line li{counter-increment:st;position:relative;padding:3.2rem 1.1rem 0 0}
-.line li::before{content:counter(st);position:absolute;top:0;left:0;width:2.35rem;height:2.35rem;border-radius:50%;background:var(--celadon);border:4px solid var(--river);display:grid;place-items:center;font-weight:800;font-size:.9375rem;color:var(--river-deep)}
-.line li.judge::before{background:var(--ink);border-color:var(--ink);color:var(--celadon)}
-.line p{font-size:.9375rem;color:var(--ink-soft);margin:0}
-.who{display:block;font-size:.8125rem;font-weight:600;color:var(--river-deep);margin-top:.5rem}
+/* Sections */
+.section{padding:clamp(48px,7vw,84px) 0 0}
+.section h2{margin:0 0 10px;color:var(--rv-ink);font-size:clamp(1.6rem,2.6vw,2.1rem);font-weight:800;letter-spacing:-.035em;line-height:1.15;max-width:26ch}
+.section h3{margin:0 0 4px;color:var(--rv-ink);font-size:1rem;font-weight:800;letter-spacing:-.01em}
+.intro{max-width:62ch;margin:0 0 28px;color:var(--rv-muted)}
+.panel{background:var(--rv-paper);border:1px solid var(--rv-line);border-radius:var(--rv-radius-lg);box-shadow:var(--rv-shadow-sm);padding:clamp(20px,3vw,32px)}
 
-/* checks */
-.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 4rem;margin:0}
-.checks div{border-left:4px solid var(--river);padding-left:1.25rem}
-.checks dt{font-weight:700;font-size:1.1875rem;margin-bottom:.3rem}
-.checks dd{margin:0;color:var(--ink-soft);max-width:44ch}
-.states{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--line)}
-.state{display:flex;gap:.75rem;align-items:baseline;max-width:30ch;font-size:.9375rem;color:var(--ink-soft)}
-.state b{font-size:.8125rem;padding:.15rem .55rem;border-radius:6px;border:1.5px solid currentColor;white-space:nowrap}
+/* Pipeline: a real sequence */
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;counter-reset:st;position:relative}
+.flow::before{content:"";position:absolute;left:14px;right:14px;top:14px;height:2px;background:var(--rv-line-strong)}
+.flow li{counter-increment:st;position:relative;padding-top:42px}
+.flow li::before{content:counter(st);position:absolute;top:0;left:0;width:30px;height:30px;border-radius:50%;background:var(--rv-sand-deep);color:var(--rv-ink);display:grid;place-items:center;font-size:.8rem;font-weight:800;box-shadow:0 0 0 4px var(--rv-paper)}
+.flow li.judge::before{background:var(--rv-ink);color:#fff}
+.flow p{margin:0;font-size:.86rem;color:var(--rv-muted)}
+.owner{display:inline-block;margin-top:8px;padding:2px 9px;border-radius:999px;background:var(--rv-terra-soft);color:var(--rv-terra);font-size:.72rem;font-weight:800}
 
-/* data */
-.places{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2rem;padding:0;list-style:none}
-.places li{padding:.4rem .9rem;border-radius:999px;background:var(--celadon-deep);font-weight:500;font-size:.9375rem}
-.places li.main{background:var(--ink);color:var(--celadon)}
+/* Checks */
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0}
+.check{background:var(--rv-paper);border:1px solid var(--rv-line);border-radius:var(--rv-radius-md);padding:18px 20px}
+.check dt{font-weight:800;color:var(--rv-ink);margin-bottom:4px}
+.check dd{margin:0;color:var(--rv-muted);font-size:.92rem}
+.states{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:22px}
+.state{display:flex;gap:10px;align-items:center;margin:0;font-size:.9rem;color:var(--rv-muted)}
 
-/* setup */
-.setup{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,5rem)}
-.need{margin:0;padding-left:1.1rem;color:var(--ink-soft)}
-.need li{margin-bottom:.45rem}
+/* Destinations */
+.places{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.places li{padding:7px 14px;border-radius:999px;background:var(--rv-paper);border:1px solid var(--rv-line);font-weight:600;font-size:.9rem;color:var(--rv-ink-soft)}
+.places li.main-dest{background:var(--rv-ink);border-color:var(--rv-ink);color:#fff}
+
+/* Setup */
+.setup{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);align-items:start}
+.need{margin:0;padding-left:1.1rem;color:var(--rv-ink-soft);font-size:.94rem}
+.need li{margin-bottom:6px}
+.note{margin-top:18px;padding:12px 14px;border-radius:var(--rv-radius-sm);background:var(--rv-amber-soft);color:var(--rv-amber);font-size:.88rem;font-weight:500}
+.note code{background:rgba(255,255,255,.6)}
 .steps{list-style:none;margin:0;padding:0;counter-reset:sp}
-.steps>li{counter-increment:sp;position:relative;padding:0 0 2.5rem 3.25rem}
-.steps>li::before{content:counter(sp);position:absolute;left:0;top:-.1rem;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--ink);color:var(--celadon);display:grid;place-items:center;font-weight:800;font-size:.9375rem}
-.steps>li::after{content:"";position:absolute;left:1rem;top:2.3rem;bottom:.4rem;width:2px;background:var(--line)}
+.steps>li{counter-increment:sp;position:relative;padding:0 0 28px 46px}
+.steps>li::before{content:counter(sp);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--rv-ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.steps>li::after{content:"";position:absolute;left:14px;top:34px;bottom:6px;width:2px;background:var(--rv-line)}
+.steps>li:last-child{padding-bottom:0}
 .steps>li:last-child::after{display:none}
-.steps p{font-size:.9375rem;color:var(--ink-soft);margin:.25rem 0 .9rem}
-.code{position:relative;background:var(--ink);color:#DDE7E0;border-radius:12px;margin:0}
-.code pre{margin:0;padding:1rem 1.1rem;overflow-x:auto;font:400 .875rem/1.7 var(--mono)}
-.code .c{color:#8FA7A0}
-.copy{position:absolute;top:.55rem;right:.55rem;font:600 .75rem var(--sans);background:#2C3B49;color:#DDE7E0;border:0;border-radius:6px;padding:.35rem .65rem;cursor:pointer}
-.copy:hover{background:var(--river)}
-code{font-family:var(--mono);font-size:.875em;background:var(--celadon-deep);padding:.1em .35em;border-radius:4px}
+.steps p{font-size:.9rem;color:var(--rv-muted);margin:2px 0 10px}
+.code{position:relative;background:var(--rv-ink-deep);color:#dde6ef;border-radius:var(--rv-radius-md);margin:0}
+.code pre{margin:0;padding:14px 16px;overflow-x:auto;font:400 .84rem/1.7 var(--mono)}
+.code .c{color:#8aa0b5}
+.copy{position:absolute;top:8px;right:8px;font:700 .74rem "Inter",sans-serif;background:#25415f;color:#dde6ef;border:0;border-radius:999px;padding:5px 11px;cursor:pointer}
+.copy:hover{background:var(--rv-terra)}
+code{font-family:var(--mono);font-size:.86em;background:var(--rv-sand-deep);padding:.1em .35em;border-radius:5px}
+.code code{background:none;padding:0;font-size:inherit}
 
-/* team */
-.team{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-.team li{display:grid;grid-template-columns:3.5rem minmax(0,1fr) minmax(0,1.6fr) auto;gap:1.25rem;align-items:baseline;padding:1.15rem 0;border-bottom:1px solid var(--line)}
-.mod{font-weight:800;font-size:1.25rem;color:var(--river-deep);letter-spacing:-.02em}
-.name{font-weight:700;font-size:1.125rem}
-.does{color:var(--ink-soft);font-size:.9375rem}
-.gh{font-size:.9375rem}
+/* Team */
+.team{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.member{display:flex;gap:14px;align-items:flex-start;background:var(--rv-paper);border:1px solid var(--rv-line);border-radius:var(--rv-radius-lg);padding:18px}
+.avatar{flex:none;width:52px;height:52px;border-radius:50%;background:var(--rv-sand-deep);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.member .name{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--rv-ink);font-size:1.02rem}
+.mod{padding:1px 8px;border-radius:999px;background:var(--rv-terra-soft);color:var(--rv-terra);font-size:.72rem;font-weight:800}
+.does{margin:4px 0 6px;color:var(--rv-muted);font-size:.88rem;line-height:1.45}
+.gh{font-size:.85rem;font-weight:600}
 
-footer{padding:2.5rem 0 3rem;font-size:.9375rem;color:var(--ink-soft)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+footer{margin-top:clamp(48px,7vw,84px);border-top:1px solid var(--rv-line);background:var(--rv-sand)}
+footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px;font-size:.9rem;color:var(--rv-muted)}
 
-@media (max-width:900px){
+@media (max-width:980px){
   .hero,.setup{grid-template-columns:1fr}
-  .line{grid-template-columns:1fr;gap:0}
-  .line::before{left:1.05rem;right:auto;top:0;bottom:0;width:4px;height:auto}
-  .line li{padding:0 0 1.75rem 3.5rem;min-height:2.6rem}
-  .checks{grid-template-columns:1fr}
-  .team li{grid-template-columns:3rem 1fr;gap:.2rem 1rem}
-  .team .does,.team .gh{grid-column:2}
+  .flow{grid-template-columns:1fr 1fr;row-gap:28px}
+  .flow::before{display:none}
+  .team{grid-template-columns:1fr 1fr}
 }
-@media (max-width:560px){
-  .bar nav{display:none}
-  .stop{grid-template-columns:3.6rem 1fr}
-  .stop .mark{grid-column:2;justify-self:start}
+@media (max-width:620px){
+  .navbar{padding:12px 18px}
+  .nav-links{display:none}
+  .main{padding:14px}
+  .hero{border-radius:22px;padding:20px}
+  .flow,.checks,.team{grid-template-columns:1fr}
+  .stop{grid-template-columns:3rem 1fr}
+  .stop .chip{grid-column:2;justify-self:start}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .mark{transition:none}
+  .stop .chip,.btn{transition:none}
 }
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+<a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
 
-<header class="wrap bar">
-  <a class="brand" href="#">TPVA</a>
-  <nav aria-label="Mục lục">
-    <a href="#cach-hoat-dong">Cách hoạt động</a>
-    <a href="#cai-dat">Cài đặt</a>
-    <a href="#nhom">Nhóm</a>
-    <a href="https://github.com/TPVA2026/Project_Travel_VA">GitHub</a>
+<header class="navbar">
+  <a class="brand" href="#">Travel Planning Assistant</a>
+  <nav class="nav-links" aria-label="Mục lục">
+    <a class="nav-link" href="#cach-hoat-dong">Cách hoạt động</a>
+    <a class="nav-link" href="#cai-dat">Cài đặt</a>
+    <a class="nav-link" href="#nhom">Nhóm</a>
+    <a class="nav-link" href="https://github.com/TPVA2026/Project_Travel_VA">GitHub</a>
   </nav>
 </header>
 
-<main id="main">
-  <div class="wrap hero">
-    <div>
+<main class="main" id="noi-dung">
+  <div class="hero">
+    <div class="hero-copy">
       <h1>Lịch trình do AI viết, được code kiểm từng chặng.</h1>
-      <p class="lede">TPVA hỏi bạn muốn đi đâu, bao lâu, ngân sách bao nhiêu, rồi nhờ mô hình ngôn ngữ đề xuất vài lịch trình. Mỗi lịch được kiểm chi phí, giờ mở cửa và thời gian di chuyển trước khi tới tay bạn. AI không được tự nói lịch nào đi được.</p>
+      <p class="lead">TPVA hỏi bạn muốn đi đâu, bao lâu, ngân sách bao nhiêu, rồi nhờ mô hình ngôn ngữ đề xuất vài lịch trình. Mỗi lịch được kiểm chi phí, giờ mở cửa và thời gian di chuyển trước khi tới tay bạn. AI không được tự nói lịch nào đi được.</p>
       <div class="actions">
-        <a class="btn btn-solid" href="#cai-dat">Cài đặt dự án</a>
-        <a class="btn btn-line" href="https://github.com/TPVA2026/Project_Travel_VA">Xem mã nguồn</a>
+        <a class="btn btn-primary" href="#cai-dat">Cài đặt dự án</a>
+        <a class="btn btn-link" href="https://github.com/TPVA2026/Project_Travel_VA">Xem mã nguồn trên GitHub</a>
       </div>
+      <ul class="facts">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>11 điểm đến Việt Nam</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Kiểm tra khả thi tất định</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tự sửa tối đa 2 lần</li>
+      </ul>
     </div>
 
-    <figure class="sheet" aria-labelledby="sheet-cap" style="margin:0">
-      <div class="sheet-head">
-        <strong id="sheet-cap">Huế, ngày 1</strong>
-        <span id="sheet-state">Đang kiểm tra</span>
-      </div>
-      <ol class="stops" id="stops">
-        <li class="stop"><span class="t">06:30</span><span class="place">Bún bò Mệ Kẻo</span><span class="mark pass">Đạt</span><span class="why">Mở 06:00–10:00</span></li>
-        <li class="stop" id="bad"><span class="t" id="bad-t">06:15</span><span class="place">Đại Nội Huế</span><span class="mark fail" id="bad-mark">Trượt</span><span class="why" id="bad-why">Mở 07:00–17:30, đến lúc 06:15 là quá sớm</span></li>
-        <li class="stop"><span class="t">11:30</span><span class="place">Bánh bèo O Lé</span><span class="mark pass">Đạt</span><span class="why">Mở 11:00–20:00</span></li>
-        <li class="stop"><span class="t">13:30</span><span class="place">Lăng Khải Định</span><span class="mark warn">Ước tính</span><span class="why">Xe từ trung tâm khoảng 25 phút, số liệu ước tính</span></li>
-        <li class="stop"><span class="t">16:00</span><span class="place">Bún giấm Gia Hội</span><span class="mark pass">Đạt</span><span class="why">Mở 15:00–18:00</span></li>
-      </ol>
-      <div class="sheet-foot">
-        <span class="verdict" id="verdict" aria-live="polite">&nbsp;</span>
-        <button class="replay" id="replay" type="button">Kiểm lại</button>
-      </div>
-    </figure>
+    <div class="stage">
+      <figure class="plan" aria-labelledby="plan-cap">
+        <div class="plan-media">
+          <img src="images/hue.jpg" alt="Phong cảnh Huế" decoding="async">
+          <span class="plan-state" id="plan-state">Đang kiểm tra</span>
+          <span class="plan-loc"><span>Lịch trình mẫu</span><strong id="plan-cap">Huế, ngày 1</strong></span>
+        </div>
+        <ol class="stops">
+          <li class="stop"><span class="t">06:30</span><span class="place">Bún bò Mệ Kẻo</span><span class="chip chip-pass">Đạt</span><span class="why">Mở 06:00–10:00</span></li>
+          <li class="stop" id="bad"><span class="t" id="bad-t">06:15</span><span class="place">Đại Nội Huế</span><span class="chip chip-fail" id="bad-chip">Trượt</span><span class="why" id="bad-why">Mở 07:00–17:30, đến lúc 06:15 là quá sớm</span></li>
+          <li class="stop"><span class="t">11:30</span><span class="place">Bánh bèo O Lé</span><span class="chip chip-pass">Đạt</span><span class="why">Mở 11:00–20:00</span></li>
+          <li class="stop"><span class="t">13:30</span><span class="place">Lăng Khải Định</span><span class="chip chip-warn">Ước tính</span><span class="why">Xe từ trung tâm khoảng 25 phút, số liệu ước tính</span></li>
+          <li class="stop"><span class="t">16:00</span><span class="place">Bún giấm Gia Hội</span><span class="chip chip-pass">Đạt</span><span class="why">Mở 15:00–18:00</span></li>
+        </ol>
+        <div class="plan-foot">
+          <span class="verdict" id="verdict" aria-live="polite">&nbsp;</span>
+          <button class="replay" id="replay" type="button">Kiểm lại</button>
+        </div>
+      </figure>
+    </div>
   </div>
 
-  <section class="alt" id="cach-hoat-dong">
-    <div class="wrap">
+  <div class="container">
+    <section class="section" id="cach-hoat-dong">
       <h2>Từ yêu cầu của bạn tới lịch trình có thể đi</h2>
       <p class="intro">Mỗi lần bấm tạo lịch, hệ thống đi qua sáu bước theo đúng thứ tự này. Bước 4 là nơi quyết định: chỉ code tất định được gắn nhãn khả thi.</p>
-      <ol class="line">
-        <li><h3>Nhận yêu cầu</h3><p>Điểm đến, ngày đi, số người, ngân sách, sở thích. Dữ liệu nhập sai bị chặn ngay.</p><span class="who">M1</span></li>
-        <li><h3>Lấy dữ liệu</h3><p>Chỉ dùng địa điểm, giá và giờ mở cửa có trong bộ dữ liệu của điểm đến.</p><span class="who">M2</span></li>
-        <li><h3>AI đề xuất</h3><p>Mô hình ngôn ngữ viết vài lịch trình ứng viên, chưa ai được coi là đúng.</p><span class="who">M3</span></li>
-        <li class="judge"><h3>Kiểm tra</h3><p>Chi phí, giờ mở cửa, lịch trong ngày, thời gian di chuyển. Kết quả: khả thi, không khả thi hoặc chưa xác minh.</p><span class="who">M4</span></li>
-        <li><h3>Sửa nếu trượt</h3><p>Lịch không khả thi được gửi lại cho AI kèm lỗi cụ thể, tối đa 2 lần, rồi kiểm lại từ đầu.</p><span class="who">M3, M4</span></li>
-        <li><h3>Xếp hạng và hiển thị</h3><p>Lịch khả thi được xếp hạng, bạn so sánh, chọn và lưu chuyến đi.</p><span class="who">M5, M6</span></li>
-      </ol>
-    </div>
-  </section>
+      <div class="panel">
+        <ol class="flow">
+          <li><h3>Nhận yêu cầu</h3><p>Điểm đến, ngày đi, số người, ngân sách, sở thích. Dữ liệu nhập sai bị chặn ngay.</p><span class="owner">M1</span></li>
+          <li><h3>Lấy dữ liệu</h3><p>Chỉ dùng địa điểm, giá và giờ mở cửa có trong bộ dữ liệu của điểm đến.</p><span class="owner">M2</span></li>
+          <li><h3>AI đề xuất</h3><p>Mô hình ngôn ngữ viết vài lịch trình ứng viên, chưa lịch nào được coi là đúng.</p><span class="owner">M3</span></li>
+          <li class="judge"><h3>Kiểm tra</h3><p>Chi phí, giờ mở cửa, lịch trong ngày, thời gian di chuyển.</p><span class="owner">M4</span></li>
+          <li><h3>Sửa nếu trượt</h3><p>Lịch không khả thi được gửi lại cho AI kèm lỗi cụ thể, tối đa 2 lần, rồi kiểm lại.</p><span class="owner">M3, M4</span></li>
+          <li><h3>Xếp hạng và hiển thị</h3><p>Lịch khả thi được xếp hạng; bạn so sánh, chọn và lưu chuyến đi.</p><span class="owner">M5, M6</span></li>
+        </ol>
+      </div>
+    </section>
 
-  <section>
-    <div class="wrap">
+    <section class="section">
       <h2>Bốn thứ được kiểm trên mọi lịch trình</h2>
       <p class="intro">Các luật nằm trong <code>backend/app/algorithms/</code> và cho cùng một kết quả mỗi lần chạy. Mô hình ngôn ngữ không chạm vào phần này.</p>
       <dl class="checks">
-        <div><dt>Chi phí</dt><dd>Cộng vé, ăn uống, lưu trú và di chuyển, so với ngân sách bạn đặt. Giá không rõ được ghi là không rõ, không tính bằng 0.</dd></div>
-        <div><dt>Giờ mở cửa</dt><dd>Đến nơi phải nằm trong giờ mở cửa của ngày đó. Giờ chỉ là ước tính thì vẫn kiểm, nhưng ghi rõ nguồn.</dd></div>
-        <div><dt>Lịch trong ngày</dt><dd>Các hoạt động không chồng giờ, có đủ thời gian nghỉ, không nhồi quá nhiều điểm vào một ngày.</dd></div>
-        <div><dt>Thời gian di chuyển</dt><dd>Khoảng trống giữa hai chặng phải đủ cho quãng đường, theo ma trận di chuyển của bộ dữ liệu.</dd></div>
+        <div class="check"><dt>Chi phí</dt><dd>Cộng vé, ăn uống, lưu trú và di chuyển, so với ngân sách bạn đặt. Giá không rõ được ghi là không rõ, không tính bằng 0.</dd></div>
+        <div class="check"><dt>Giờ mở cửa</dt><dd>Giờ đến phải nằm trong giờ mở cửa của ngày đó. Giờ ước tính vẫn được kiểm, kèm ghi chú nguồn.</dd></div>
+        <div class="check"><dt>Lịch trong ngày</dt><dd>Các hoạt động không chồng giờ, có đủ thời gian nghỉ, không nhồi quá nhiều điểm vào một ngày.</dd></div>
+        <div class="check"><dt>Thời gian di chuyển</dt><dd>Khoảng trống giữa hai chặng phải đủ cho quãng đường, theo ma trận di chuyển của bộ dữ liệu.</dd></div>
       </dl>
       <div class="states">
-        <p class="state"><b style="color:var(--pass)">Khả thi</b> Mọi luật đều đạt với dữ liệu đã có.</p>
-        <p class="state"><b style="color:var(--fail)">Không khả thi</b> Vi phạm ít nhất một luật, kèm lý do cụ thể.</p>
-        <p class="state"><b style="color:var(--warn)">Chưa xác minh</b> Thiếu dữ liệu để kết luận, hệ thống không đoán.</p>
+        <p class="state"><span class="chip chip-pass">Khả thi</span>Mọi luật đều đạt với dữ liệu đã có.</p>
+        <p class="state"><span class="chip chip-fail">Không khả thi</span>Vi phạm ít nhất một luật, kèm lý do.</p>
+        <p class="state"><span class="chip chip-warn">Chưa xác minh</span>Thiếu dữ liệu để kết luận, hệ thống không đoán.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="alt">
-    <div class="wrap">
+    <section class="section">
       <h2>Mười một điểm đến trong bộ dữ liệu</h2>
       <p class="intro">Huế là điểm đến đầy đủ nhất. Các nơi khác có thể thiếu một số nhóm dữ liệu. Thời gian di chuyển hiện đều là số ước tính, nên lịch dựa vào chúng không bao giờ được báo là đã xác minh hoàn toàn.</p>
       <ul class="places">
-        <li class="main">Huế</li><li>Đà Nẵng</li><li>Hà Nội</li><li>TP. Hồ Chí Minh</li><li>Nha Trang</li><li>Lâm Đồng</li><li>Lào Cai</li><li>Ninh Bình</li><li>Quảng Ninh</li><li>Quảng Trị</li><li>An Giang</li>
+        <li class="main-dest">Huế</li><li>Đà Nẵng</li><li>Hà Nội</li><li>TP. Hồ Chí Minh</li><li>Nha Trang</li><li>Lâm Đồng</li><li>Lào Cai</li><li>Ninh Bình</li><li>Quảng Ninh</li><li>Quảng Trị</li><li>An Giang</li>
       </ul>
-    </div>
-  </section>
+    </section>
 
-  <section id="cai-dat">
-    <div class="wrap setup">
-      <div>
-        <h2>Chạy TPVA trên máy của bạn</h2>
-        <p class="intro" style="margin-bottom:1.5rem">Khoảng 10 phút. Backend chạy được mà không cần khóa AI: kiểm tra, xếp hạng và lưu chuyến vẫn hoạt động, chỉ phần tạo lịch cần khóa.</p>
-        <h3>Cần có</h3>
-        <ul class="need">
-          <li>Python 3.11 trở lên</li>
-          <li>Node.js 20 trở lên, kèm npm</li>
-          <li>Khóa FreeModel API, nếu muốn tạo lịch bằng AI</li>
-          <li>Google OAuth Client ID, nếu muốn đăng nhập và lưu chuyến trên server</li>
-        </ul>
-        <p style="font-size:.9375rem;color:var(--ink-soft);margin-top:1.5rem">Không bao giờ commit file <code>.env</code> hay khóa thật. Cấu hình chi tiết nằm trong <a href="https://github.com/TPVA2026/Project_Travel_VA#configuration">README</a>.</p>
-      </div>
+    <section class="section" id="cai-dat">
+      <h2>Chạy TPVA trên máy của bạn</h2>
+      <p class="intro">Khoảng 10 phút. Backend chạy được mà không cần khóa AI: kiểm tra, xếp hạng và lưu chuyến vẫn hoạt động, chỉ phần tạo lịch cần khóa.</p>
+      <div class="setup">
+        <div class="panel">
+          <h3>Cần có</h3>
+          <ul class="need">
+            <li>Python 3.11 trở lên</li>
+            <li>Node.js 20 trở lên, kèm npm</li>
+            <li>Khóa FreeModel API, nếu muốn tạo lịch bằng AI</li>
+            <li>Google OAuth Client ID, nếu muốn đăng nhập và lưu chuyến trên server</li>
+          </ul>
+          <p class="note">Không commit file <code>.env</code> hay khóa thật. Cấu hình chi tiết nằm trong <a href="https://github.com/TPVA2026/Project_Travel_VA#configuration">README</a>.</p>
+        </div>
 
-      <ol class="steps">
-        <li>
-          <h3>Tải mã nguồn</h3>
-          <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>git clone https://github.com/TPVA2026/Project_Travel_VA.git
+        <ol class="steps">
+          <li>
+            <h3>Tải mã nguồn</h3>
+            <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>git clone https://github.com/TPVA2026/Project_Travel_VA.git
 cd Project_Travel_VA</code></pre></div>
-        </li>
-        <li>
-          <h3>Chạy backend</h3>
-          <p>FastAPI ở cổng 3001. Trên Windows, kích hoạt bằng <code>.venv\Scripts\activate</code>.</p>
-          <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>cd backend
+          </li>
+          <li>
+            <h3>Chạy backend</h3>
+            <p>FastAPI ở cổng 3001. Trên Windows, kích hoạt bằng <code>.venv\Scripts\activate</code>.</p>
+            <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>cd backend
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env   <span class="c"># điền FREEMODEL_API_KEY nếu có</span>
 python -m uvicorn app.main:app --reload --port 3001</code></pre></div>
-          <p>Kiểm tra tại <a href="http://localhost:3001/health">localhost:3001/health</a>, tài liệu API tại <a href="http://localhost:3001/docs">localhost:3001/docs</a>.</p>
-        </li>
-        <li>
-          <h3>Chạy frontend</h3>
-          <p>Mở terminal thứ hai. React và Vite ở cổng 5173, tự chuyển các lời gọi API sang backend.</p>
-          <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>cd frontend
+            <p>Kiểm tra tại <a href="http://localhost:3001/health">localhost:3001/health</a>, tài liệu API tại <a href="http://localhost:3001/docs">localhost:3001/docs</a>.</p>
+          </li>
+          <li>
+            <h3>Chạy frontend</h3>
+            <p>Mở terminal thứ hai. React và Vite ở cổng 5173, tự chuyển các lời gọi API sang backend.</p>
+            <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>cd frontend
 npm ci
 cp .env.example .env   <span class="c"># chỉ cần cho Google Sign-In</span>
 npm run dev</code></pre></div>
-          <p>Mở <a href="http://localhost:5173">localhost:5173</a> và tạo chuyến đi đầu tiên.</p>
-        </li>
-        <li>
-          <h3>Chạy kiểm thử</h3>
-          <p>Kiểm thử không bao giờ gọi mô hình thật.</p>
-          <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>cd backend &amp;&amp; python -m pytest -q
+            <p>Mở <a href="http://localhost:5173">localhost:5173</a> và tạo chuyến đi đầu tiên.</p>
+          </li>
+          <li>
+            <h3>Chạy kiểm thử</h3>
+            <p>Kiểm thử không bao giờ gọi mô hình thật.</p>
+            <div class="code"><button class="copy" type="button">Sao chép</button><pre><code>cd backend &amp;&amp; python -m pytest -q
 cd ../frontend &amp;&amp; npm test &amp;&amp; npm run build</code></pre></div>
-        </li>
-      </ol>
-    </div>
-  </section>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-  <section class="alt" id="nhom">
-    <div class="wrap">
+    <section class="section" id="nhom">
       <h2>Nhóm thực hiện</h2>
       <p class="intro">Nhóm 1, môn Tư duy tính toán. Mỗi người phụ trách một module, mọi thay đổi đều qua pull request có người khác review.</p>
       <ul class="team">
-        <li><span class="mod">M1</span><span class="name">Khánh</span><span class="does">Kiểm tra và chuẩn hóa dữ liệu nhập, schema; cùng làm giao diện</span><a class="gh" href="https://github.com/DrakyNeUwU">@DrakyNeUwU</a></li>
-        <li><span class="mod">M2</span><span class="name">Thư Anh</span><span class="does">Bộ dữ liệu 11 điểm đến và ma trận di chuyển</span><a class="gh" href="https://github.com/ThuAhn">@ThuAhn</a></li>
-        <li><span class="mod">M3</span><span class="name">Thiện</span><span class="does">Sinh lịch trình bằng AI, sửa lịch, chỉnh sửa theo yêu cầu</span><a class="gh" href="https://github.com/thienguyen0302-art">@thienguyen0302-art</a></li>
-        <li><span class="mod">M4</span><span class="name">Sand</span><span class="does">Thuật toán kiểm tra khả thi, chi phí và xếp hạng</span><a class="gh" href="https://github.com/sand012">@sand012</a></li>
-        <li><span class="mod">M5</span><span class="name">Thư Lê</span><span class="does">Giao diện: biểu mẫu, so sánh lịch, lịch trình, chuyến đi của tôi</span><a class="gh" href="https://github.com/thhuule">@thhuule</a></li>
-        <li><span class="mod">M6</span><span class="name">ZT</span><span class="does">Điều phối pipeline, API, kiểm thử và tài liệu</span><a class="gh" href="https://github.com/Zoto1">@Zoto1</a></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/DrakyNeUwU.png?size=104" alt="" loading="lazy"></span><div><span class="name">Khánh <span class="mod">M1</span></span><p class="does">Kiểm tra và chuẩn hóa dữ liệu nhập, schema; cùng làm giao diện</p><a class="gh" href="https://github.com/DrakyNeUwU">@DrakyNeUwU</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/ThuAhn.png?size=104" alt="" loading="lazy"></span><div><span class="name">Thư Anh <span class="mod">M2</span></span><p class="does">Bộ dữ liệu 11 điểm đến và ma trận di chuyển</p><a class="gh" href="https://github.com/ThuAhn">@ThuAhn</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/thienguyen0302-art.png?size=104" alt="" loading="lazy"></span><div><span class="name">Thiện <span class="mod">M3</span></span><p class="does">Sinh lịch trình bằng AI, sửa lịch, chỉnh sửa theo yêu cầu</p><a class="gh" href="https://github.com/thienguyen0302-art">@thienguyen0302-art</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/sand012.png?size=104" alt="" loading="lazy"></span><div><span class="name">Sand <span class="mod">M4</span></span><p class="does">Thuật toán kiểm tra khả thi, chi phí và xếp hạng</p><a class="gh" href="https://github.com/sand012">@sand012</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/thhuule.png?size=104" alt="" loading="lazy"></span><div><span class="name">Thư Lê <span class="mod">M5</span></span><p class="does">Giao diện: biểu mẫu, so sánh lịch, lịch trình, chuyến đi của tôi</p><a class="gh" href="https://github.com/thhuule">@thhuule</a></div></li>
+        <li class="member"><span class="avatar"><img src="https://github.com/Zoto1.png?size=104" alt="" loading="lazy"></span><div><span class="name">ZT <span class="mod">M6</span></span><p class="does">Điều phối pipeline, API, kiểm thử và tài liệu</p><a class="gh" href="https://github.com/Zoto1">@Zoto1</a></div></li>
       </ul>
-    </div>
-  </section>
+    </section>
+  </div>
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="container">
     <span>TPVA, Nhóm 1, Tư duy tính toán, 2026</span>
     <a href="https://github.com/TPVA2026/Project_Travel_VA">github.com/TPVA2026/Project_Travel_VA</a>
   </div>
@@ -308,7 +340,6 @@ cd ../frontend &amp;&amp; npm test &amp;&amp; npm run build</code></pre></div>
 
 <script>
 (function(){
-  // Copy buttons
   document.querySelectorAll('.copy').forEach(function(b){
     b.addEventListener('click',function(){
       var text=b.nextElementSibling.innerText.replace(/\s+#.*$/gm,'');
@@ -319,47 +350,40 @@ cd ../frontend &amp;&amp; npm test &amp;&amp; npm run build</code></pre></div>
     });
   });
 
-  // Check-sheet sequence: check each stop, fail one, repair it, re-check.
+  // Check sequence: check each stop, fail one, repair it, re-check.
   var stops=[].slice.call(document.querySelectorAll('.stop'));
   var bad=document.getElementById('bad'), badT=document.getElementById('bad-t'),
-      badMark=document.getElementById('bad-mark'), badWhy=document.getElementById('bad-why'),
-      verdict=document.getElementById('verdict'), state=document.getElementById('sheet-state');
+      badChip=document.getElementById('bad-chip'), badWhy=document.getElementById('bad-why'),
+      verdict=document.getElementById('verdict'), state=document.getElementById('plan-state');
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var timers=[];
   function at(ms,fn){timers.push(setTimeout(fn,ms))}
-
   function setBroken(){
     bad.classList.remove('failed');badT.className='t';badT.textContent='06:15';
-    badMark.className='mark fail';badMark.textContent='Trượt';
+    badChip.className='chip chip-fail';badChip.textContent='Trượt';
     badWhy.textContent='Mở 07:00–17:30, đến lúc 06:15 là quá sớm';
   }
   function setRepaired(){
-    bad.classList.remove('failed');badT.className='t fixed-t';badT.textContent='07:30';
-    badMark.className='mark pass on';badMark.textContent='Đạt';
+    bad.classList.remove('failed');badT.className='t fixed';badT.textContent='07:30';
+    badChip.className='chip chip-pass on';badChip.textContent='Đạt';
     badWhy.textContent='Sửa lần 1: dời sang 07:30, trong giờ mở cửa';
   }
-  function finalState(){
-    stops.forEach(function(s){s.querySelector('.mark').classList.add('on')});
-    setRepaired();
-    verdict.className='verdict pass';verdict.textContent='Khả thi sau 1 lần sửa';
-    state.textContent='Đã kiểm 5 chặng';
+  function done(){
+    setRepaired();verdict.className='verdict pass';verdict.textContent='Khả thi sau 1 lần sửa';state.textContent='Đã kiểm 5 chặng';
   }
   function run(){
     timers.forEach(clearTimeout);timers=[];
-    if(reduce){finalState();return}
-    stops.forEach(function(s){s.querySelector('.mark').classList.remove('on')});
+    if(reduce){stops.forEach(function(s){s.querySelector('.chip').classList.add('on')});done();return}
+    stops.forEach(function(s){s.querySelector('.chip').classList.remove('on')});
     setBroken();verdict.className='verdict';verdict.innerHTML='&nbsp;';state.textContent='Đang kiểm tra';
     var t=500;
     stops.forEach(function(s){
-      at(t,function(){
-        s.querySelector('.mark').classList.add('on');
-        if(s===bad) bad.classList.add('failed');
-      });
+      at(t,function(){s.querySelector('.chip').classList.add('on');if(s===bad)bad.classList.add('failed')});
       t+=520;
     });
     at(t+200,function(){verdict.className='verdict fail';verdict.textContent='Không khả thi, gửi lại cho AI sửa';state.textContent='Đang sửa'});
-    at(t+1900,function(){badMark.classList.remove('on')});
-    at(t+2200,function(){setRepaired();verdict.className='verdict pass';verdict.textContent='Khả thi sau 1 lần sửa';state.textContent='Đã kiểm 5 chặng'});
+    at(t+1900,function(){badChip.classList.remove('on')});
+    at(t+2200,done);
   }
   document.getElementById('replay').addEventListener('click',function(){reduce=false;run()});
   run();
