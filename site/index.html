@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Tokens copied from frontend/src/index.css so the page matches the app */
+/* App tokens (frontend/src/index.css) + highlighter bands for linked groups */
 :root{
   --primary-navy:#0b0b6b;
   --rv-ink:#172f49; --rv-ink-deep:#0e2134; --rv-ink-soft:#33495e; --rv-muted:#4e5d6c;
@@ -22,99 +22,170 @@
   --rv-red:#b42318; --rv-red-soft:#fdecea;
   --rv-radius-lg:18px; --rv-radius-md:12px; --rv-radius-sm:9px;
   --rv-shadow-sm:0 1px 2px rgba(23,47,73,.05),0 10px 26px rgba(23,47,73,.06);
+  --band-pass:#a8ecc0; --band-fail:#ffb3d3; --band-warn:#fff08a; --band-idle:#dbe6f5;
   --mono:"JetBrains Mono",ui-monospace,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#fbfbfa;color:#0f172a;line-height:1.55}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#fbfbfa;color:#0f172a;line-height:1.55;overflow-x:clip}
 a{color:var(--rv-ink);text-underline-offset:.2em}
 a:hover{color:var(--rv-terra)}
-:focus-visible{outline:3px solid rgba(164,91,40,.45);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+::selection{background:var(--rv-ink);color:#fff}
+:focus-visible{outline:2px solid var(--rv-ink);outline-offset:3px;border-radius:4px}
+.skip{position:fixed;left:12px;top:-64px;z-index:80;padding:10px 14px;background:var(--rv-ink);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;transition:top .2s var(--ease)}
+.skip:focus{top:12px;color:#fff}
 .main{max-width:1300px;margin:0 auto;padding:24px}
 .container{max-width:1140px;margin:0 auto}
+code{font-family:var(--mono);font-size:.86em;background:var(--rv-sand-deep);padding:.1em .35em;border-radius:5px}
 
-/* Navbar, same as the app shell */
-.navbar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:14px 32px;background:#e8f1fc;border-bottom:1px solid #d0e1f9}
+/* Sticky bar */
+.navbar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:0 32px;height:58px;background:#e8f1fc;border-bottom:1px solid #d0e1f9}
 .brand{font-weight:800;font-size:.95rem;letter-spacing:-.01em;color:var(--primary-navy);text-decoration:none}
-.nav-links{display:flex;flex-wrap:wrap;gap:20px}
-.nav-link{text-decoration:none;color:#334155;font-size:.95rem;font-weight:500;padding-bottom:3px}
-.nav-link:hover{color:var(--primary-navy)}
+.nav-links{display:flex;gap:24px}
+.nav-link{text-decoration:none;color:#334155;font-size:.95rem;font-weight:600;padding:8px 0;box-shadow:inset 0 -2px 0 transparent;transition:box-shadow .16s,color .16s}
+.nav-link:hover,.nav-link.is-current{color:var(--primary-navy);box-shadow:inset 0 -2px 0 var(--primary-navy)}
 
-/* Buttons, same as .welcome-actions */
+/* Buttons */
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:999px;font-size:.9rem;font-weight:800;text-decoration:none;border:1px solid var(--rv-ink);transition:background-color .18s,box-shadow .18s,transform .14s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:800 .92rem/1 "Inter",sans-serif;text-decoration:none;border:1.5px solid var(--rv-ink);background:transparent;color:var(--rv-ink);cursor:pointer;transition:background-color .16s,color .16s,transform .16s var(--ease),box-shadow .16s}
 .btn:active{transform:translateY(1px)}
 .btn-primary{background:var(--rv-ink);color:#fff;box-shadow:0 10px 24px rgba(23,47,73,.18)}
-.btn-primary:hover{background:var(--rv-ink-deep);color:#fff;box-shadow:0 14px 30px rgba(23,47,73,.22)}
-.btn-link{border-color:transparent;padding:0;border-radius:0;border-bottom:1px solid transparent;color:var(--rv-ink)}
-.btn-link:hover{border-bottom-color:rgba(164,91,40,.45);color:var(--rv-terra)}
+.btn-primary:hover{background:var(--rv-ink-deep);color:#fff}
+.btn-line:hover{background:var(--rv-ink);color:#fff}
 
-/* Hero, same treatment as .welcome-hero */
-.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(24px,3.8vw,52px);align-items:center;padding:clamp(24px,3vw,44px);border:1px solid var(--rv-line);border-radius:28px;overflow:hidden;
+/* Hero */
+.hero{position:relative;border:1px solid var(--rv-line);border-radius:28px;overflow:hidden;padding:clamp(22px,3vw,40px);
   background:radial-gradient(120% 100% at 100% 0%,rgba(164,91,40,.09),transparent 55%),radial-gradient(100% 90% at 0% 100%,rgba(31,122,77,.07),transparent 60%),linear-gradient(135deg,#fbf8f3 0%,#f8f5ef 55%,#f4efe6 100%)}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(23,47,73,.08) 1px,transparent 1px);background-size:22px 22px;opacity:.55;pointer-events:none;-webkit-mask-image:radial-gradient(80% 70% at 80% 20%,#000 0%,transparent 70%);mask-image:radial-gradient(80% 70% at 80% 20%,#000 0%,transparent 70%)}
-.hero-copy{position:relative;z-index:1;max-width:620px}
-.hero h1{margin:0;color:var(--rv-ink);font-size:clamp(2.1rem,3.8vw,3.35rem);font-weight:800;letter-spacing:-.05em;line-height:1.09;text-wrap:balance}
-.lead{max-width:540px;margin:14px 0 0;color:var(--rv-muted);font-size:1rem;line-height:1.6}
-.facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
-.facts li{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border:1px solid rgba(23,47,73,.1);border-radius:999px;background:rgba(255,255,255,.6);color:var(--rv-ink-soft);font-size:.78rem;font-weight:700}
-.facts svg{color:var(--rv-green)}
+.hero-top{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:28px}
+.hero h1{margin:0;color:var(--rv-ink);font-size:clamp(2.1rem,4vw,3.4rem);font-weight:800;letter-spacing:-.05em;line-height:1.06;text-wrap:balance}
+.lead{margin:0;color:var(--rv-muted);font-size:1rem;line-height:1.6;max-width:52ch}
+.hero-top .actions{margin-top:16px}
 
-/* Plan card with the live check, styled like .welcome-plan-card */
-.stage{position:relative;z-index:1;min-width:0;padding:4px 0 12px}
-.stage::before{content:"";position:absolute;inset:4% -3% 0 8%;z-index:-1;border-radius:40px;background:linear-gradient(155deg,rgba(164,91,40,.16),rgba(23,47,73,.06));transform:rotate(-2.5deg)}
-.plan{margin:0;overflow:hidden;border:1px solid var(--rv-line);border-radius:26px;background:var(--rv-paper);box-shadow:0 24px 60px rgba(23,47,73,.16),0 4px 12px rgba(23,47,73,.06)}
-.plan-media{position:relative;aspect-ratio:16/6.2;overflow:hidden;background:var(--rv-sand-deep)}
-.plan-media img{display:block;width:100%;height:100%;object-fit:cover}
-.plan-media::after{content:"";position:absolute;inset:25% 0 0;background:linear-gradient(180deg,rgba(14,33,52,0),rgba(14,33,52,.78))}
-.plan-loc{position:absolute;left:18px;bottom:14px;z-index:2;color:#fff;text-shadow:0 1px 8px rgba(14,33,52,.55)}
-.plan-loc span{display:block;font-size:.78rem;font-weight:600;opacity:.95}
-.plan-loc strong{font-size:1.35rem;font-weight:800;letter-spacing:-.02em;line-height:1.15}
-.plan-state{position:absolute;top:14px;right:14px;z-index:2;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--rv-ink-soft);font-size:.75rem;font-weight:800;box-shadow:0 2px 8px rgba(23,47,73,.12)}
-.stops{list-style:none;margin:0;padding:6px 18px 0}
-.stop{display:grid;grid-template-columns:3.4rem 1fr auto;gap:2px 12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--rv-line)}
-.t{font-weight:700;font-size:.9rem;color:var(--rv-ink);font-variant-numeric:tabular-nums;padding-top:1px}
-.place{font-weight:700;font-size:.95rem;color:var(--rv-ink);line-height:1.35}
-.why{grid-column:2/4;font-size:.8rem;color:var(--rv-muted);line-height:1.45}
-.chip{display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;font-size:.75rem;font-weight:800;white-space:nowrap}
-.chip-pass{background:var(--rv-green-soft);color:var(--rv-green)}
-.chip-fail{background:var(--rv-red-soft);color:var(--rv-red)}
-.chip-warn{background:var(--rv-amber-soft);color:var(--rv-amber)}
-.stop .chip{opacity:0;transform:scale(.8);transition:opacity .22s,transform .28s cubic-bezier(.2,1.5,.4,1)}
-.stop .chip.on{opacity:1;transform:none}
-.stop.failed .t{color:var(--rv-red);text-decoration:line-through}
-.t.fixed{color:var(--rv-green)}
-.plan-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px 14px;font-size:.88rem}
-.verdict{font-weight:800}
-.verdict.pass{color:var(--rv-green)} .verdict.fail{color:var(--rv-red)}
-.replay{font:inherit;font-size:.85rem;font-weight:700;background:none;border:0;color:var(--rv-terra);cursor:pointer;padding:4px;text-decoration:underline;text-underline-offset:.2em}
+/* The weave: plan on the left, checks on the right, ribbons between */
+.weave{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) clamp(70px,11vw,150px) minmax(0,1fr);background:var(--rv-paper);border:1.5px solid var(--rv-ink);border-radius:18px;overflow:hidden}
+.pane{position:relative;z-index:2;min-width:0;display:flex;flex-direction:column;background:var(--rv-paper)}
+.pane-plan{grid-column:1;border-right:1.5px solid var(--rv-ink)}
+.pane-rules{grid-column:3;border-left:1.5px solid var(--rv-ink)}
+.pane-head{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:8px 16px;border-bottom:1.5px solid var(--rv-ink)}
+.pane-title{font-size:.84rem;color:var(--rv-muted);font-weight:500}
+.pane-title b{display:block;color:var(--rv-ink);font-size:.98rem;font-weight:800}
+.lens{display:inline-flex;flex:none;border:1.5px solid var(--rv-ink);border-radius:8px;overflow:hidden}
+.lens button{height:32px;padding:0 12px;border:0;border-left:1.5px solid var(--rv-ink);background:transparent;font:700 .8rem/1 "Inter",sans-serif;color:var(--rv-ink);cursor:pointer;transition:background-color .16s,color .16s}
+.lens button:first-child{border-left:0}
+.lens button:hover{background:var(--band-idle)}
+.lens button[aria-checked="true"]{background:var(--rv-ink);color:#fff}
+.lens button:focus-visible{outline-offset:-4px;outline-color:currentColor}
+.stops,.rules{list-style:none;margin:0;padding:0;flex:1}
+.stop,.rule{position:relative;display:grid;align-items:center;cursor:default;background:var(--band,transparent);transition:background-color .45s ease,opacity .18s,box-shadow .16s}
+.stop{grid-template-columns:4.2rem 1fr;gap:0 10px;min-height:64px;padding:8px 16px}
+.stop+.stop,.rule+.rule{border-top:1px solid rgba(23,47,73,.08)}
+.t{position:relative;overflow:hidden;height:1.4em;font:500 .9rem/1.4 var(--mono);color:var(--rv-ink);font-variant-numeric:tabular-nums}
+.t span{display:block;transition:transform .55s var(--ease),opacity .3s}
+.t .t-new{position:absolute;inset:0;transform:translateY(100%);opacity:0}
+.stop.is-moved .t .t-old{transform:translateY(-100%);opacity:0}
+.stop.is-moved .t .t-new{transform:none;opacity:1}
+.place{font-weight:700;font-size:.95rem;color:var(--rv-ink);line-height:1.3}
+.why{grid-column:2;font-size:.8rem;color:var(--rv-ink-soft);line-height:1.4;min-height:1.4em}
+.rule{grid-template-columns:1fr auto;gap:2px 10px;padding:10px 16px}
+.rule b{font-size:.95rem;color:var(--rv-ink)}
+.rule small{grid-column:1;font-size:.8rem;color:var(--rv-ink-soft);line-height:1.4}
+.rule .chip{grid-row:1/3;grid-column:2}
+.pane-note{margin:0;padding:10px 16px 12px;border-top:1.5px solid var(--rv-ink);font-size:.84rem;color:var(--rv-ink-soft);min-height:62px;line-height:1.45}
+.pane-note b{color:var(--rv-ink)}
+.loom{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:visible}
+.loom path{transition:fill .45s ease,opacity .18s}
+.weave.is-focus .stop:not(.is-lit),.weave.is-focus .rule:not(.is-lit),.weave.is-focus .loom path:not(.is-lit){opacity:.22}
+.stop.is-lit,.rule.is-lit{box-shadow:inset 0 1.5px 0 var(--rv-ink),inset 0 -1.5px 0 var(--rv-ink)}
+.b-pass{--band:var(--band-pass)} .b-fail{--band:var(--band-fail)} .b-warn{--band:var(--band-warn)} .b-idle{--band:var(--band-idle)}
+.chip{display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;font-size:.74rem;font-weight:800;white-space:nowrap;border:1.5px solid currentColor;background:rgba(255,255,255,.7)}
+.c-pass{color:var(--rv-green)} .c-fail{color:var(--rv-red)} .c-warn{color:var(--rv-amber)} .c-idle{color:var(--rv-muted)}
+.rule .chip,.verdict{transition:color .3s}
+.verdict{font-size:.8rem}
+.tag{display:none}
 
 /* Sections */
-.section{padding:clamp(48px,7vw,84px) 0 0}
-.section h2{margin:0 0 10px;color:var(--rv-ink);font-size:clamp(1.6rem,2.6vw,2.1rem);font-weight:800;letter-spacing:-.035em;line-height:1.15;max-width:26ch}
+.section{padding:clamp(56px,8vw,92px) 0 0}
+.section h2{margin:0 0 10px;color:var(--rv-ink);font-size:clamp(1.6rem,2.6vw,2.15rem);font-weight:800;letter-spacing:-.035em;line-height:1.15;max-width:28ch}
 .section h3{margin:0 0 4px;color:var(--rv-ink);font-size:1rem;font-weight:800;letter-spacing:-.01em}
-.intro{max-width:62ch;margin:0 0 28px;color:var(--rv-muted)}
+.intro{max-width:64ch;margin:0 0 28px;color:var(--rv-muted)}
 .panel{background:var(--rv-paper);border:1px solid var(--rv-line);border-radius:var(--rv-radius-lg);box-shadow:var(--rv-shadow-sm);padding:clamp(20px,3vw,32px)}
 
-/* Pipeline: a real sequence */
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;counter-reset:st;position:relative}
-.flow::before{content:"";position:absolute;left:14px;right:14px;top:14px;height:2px;background:var(--rv-line-strong)}
-.flow li{counter-increment:st;position:relative;padding-top:42px}
-.flow li::before{content:counter(st);position:absolute;top:0;left:0;width:30px;height:30px;border-radius:50%;background:var(--rv-sand-deep);color:var(--rv-ink);display:grid;place-items:center;font-size:.8rem;font-weight:800;box-shadow:0 0 0 4px var(--rv-paper)}
-.flow li.judge::before{background:var(--rv-ink);color:#fff}
+/* Pipeline */
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;position:relative}
+.flow::before,.flow::after{content:"";position:absolute;left:14px;right:14px;top:14px;height:2px;background:var(--rv-line-strong)}
+.flow::after{background:var(--rv-ink);transform-origin:left}
+.flow.is-armed::after{transform:scaleX(0)}
+.flow.is-armed.is-run::after{transform:scaleX(1);transition:transform 1.3s var(--ease)}
+.flow li{position:relative;padding-top:42px}
+.flow .num{position:absolute;top:0;left:0;z-index:1;width:30px;height:30px;border-radius:50%;background:var(--rv-sand-deep);color:var(--rv-ink);display:grid;place-items:center;font-size:.8rem;font-weight:800;box-shadow:0 0 0 4px var(--rv-paper)}
+.flow li.judge .num{background:var(--rv-ink);color:#fff}
+.flow.is-armed li{opacity:.3}
+.flow.is-armed .num{transform:scale(.7)}
+.flow.is-armed.is-run li{opacity:1;transition:opacity .3s calc(var(--k)*200ms)}
+.flow.is-armed.is-run .num{transform:none;transition:transform .45s var(--ease) calc(var(--k)*200ms)}
 .flow p{margin:0;font-size:.86rem;color:var(--rv-muted)}
 .owner{display:inline-block;margin-top:8px;padding:2px 9px;border-radius:999px;background:var(--rv-terra-soft);color:var(--rv-terra);font-size:.72rem;font-weight:800}
-
-/* Checks */
-.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0}
-.check{background:var(--rv-paper);border:1px solid var(--rv-line);border-radius:var(--rv-radius-md);padding:18px 20px}
-.check dt{font-weight:800;color:var(--rv-ink);margin-bottom:4px}
-.check dd{margin:0;color:var(--rv-muted);font-size:.92rem}
 .states{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:22px}
 .state{display:flex;gap:10px;align-items:center;margin:0;font-size:.9rem;color:var(--rv-muted)}
 
-/* Destinations */
+/* Numbers band */
+.band{margin-top:clamp(56px,8vw,92px);background:var(--rv-ink);color:#fff;border-radius:28px;padding:clamp(24px,4vw,44px)}
+.band h2{color:#fff;margin:0 0 6px;font-size:clamp(1.6rem,2.6vw,2.15rem);font-weight:800;letter-spacing:-.035em}
+.band .intro{color:#c3cfdb;margin-bottom:26px}
+.band code{background:rgba(255,255,255,.12);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin:0}
+.stats div{display:flex;flex-direction:column-reverse;border-top:2px solid rgba(255,255,255,.22);padding-top:12px}
+.stats dd{margin:0;font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.04em;line-height:1.1;font-variant-numeric:tabular-nums}
+.stats dt{color:#c3cfdb;font-size:.86rem;margin-top:4px}
+
+/* Destination explorer */
+.dest{border:1.5px solid var(--rv-ink);border-radius:18px;overflow:hidden;background:var(--rv-paper)}
+.dest-bar{position:relative;display:flex;flex-wrap:wrap;gap:6px;padding:12px;border-bottom:1.5px solid var(--rv-ink);background:var(--rv-sand)}
+.dest-ind{position:absolute;left:0;top:0;height:0;width:0;border-radius:999px;background:var(--rv-ink);transition:transform .5s var(--ease),width .5s var(--ease),height .5s var(--ease);pointer-events:none}
+.dest-ind.no-anim{transition:none}
+.dest-tab{position:relative;z-index:1;font:700 .88rem/1 "Inter",sans-serif;padding:9px 14px;border-radius:999px;border:0;background:transparent;color:var(--rv-ink-soft);cursor:pointer;transition:color .3s,background-color .16s}
+.dest-tab:hover{background:var(--band-idle);color:var(--rv-ink)}
+.dest-tab[aria-selected="true"]{color:#fff;background:transparent}
+.dest-tab .n{font-weight:600;opacity:.65;margin-left:6px;font-size:.78rem;font-variant-numeric:tabular-nums}
+.dest-body{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.dest-media{position:relative;margin:0;height:470px;overflow:hidden;background:var(--rv-sand-deep);border-right:1.5px solid var(--rv-ink)}
+.dest-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s ease,transform 6s linear}
+.dest-media img.is-on{opacity:1;transform:scale(1)}
+.dest-media::after{content:"";position:absolute;inset:60% 0 0;background:linear-gradient(180deg,rgba(14,33,52,0),rgba(14,33,52,.72));pointer-events:none;z-index:1}
+.dest-media figcaption{position:absolute;left:18px;right:18px;bottom:14px;z-index:2;color:#fff;font-size:.82rem;font-weight:600;text-shadow:0 1px 8px rgba(14,33,52,.6);transition:opacity .3s}
+.dest-info{display:grid;grid-template-rows:auto auto auto auto 1fr;gap:16px;padding:clamp(20px,2.6vw,28px);height:470px}
+.fade{transition:opacity .22s ease}
+.fade.is-out{opacity:0}
+.dest-info h3{font-size:1.55rem;letter-spacing:-.03em;margin:0;color:var(--rv-ink);line-height:1.15}
+.dest-desc{margin:0;color:var(--rv-muted);font-size:.93rem;line-height:1.5;min-height:4.5em}
+.dest-nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:0;border:1.5px solid var(--rv-ink);border-radius:10px;overflow:hidden}
+.dest-nums div{display:flex;flex-direction:column-reverse;padding:8px 10px;border-left:1.5px solid var(--rv-ink)}
+.dest-nums div:first-child{border-left:0}
+.dest-nums dd{margin:0;font-size:1.25rem;font-weight:800;color:var(--rv-ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.dest-nums dt{font-size:.7rem;color:var(--rv-muted);font-weight:600;line-height:1.25}
+.thumbs{display:flex;gap:8px;min-height:62px}
+.thumb{padding:0;border:1.5px solid var(--rv-ink);border-radius:9px;overflow:hidden;width:84px;height:62px;cursor:pointer;background:var(--rv-sand-deep);opacity:.55;transition:opacity .16s,transform .16s var(--ease)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb:hover{opacity:1}
+.thumb[aria-pressed="true"]{opacity:1;box-shadow:0 0 0 2px var(--rv-paper),0 0 0 4px var(--rv-ink)}
+.dest-sub{font-size:.78rem;font-weight:800;color:var(--rv-ink);margin:0 0 6px}
+.srcs{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.srcs a{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--band-warn);color:var(--rv-ink);font-size:.78rem;font-weight:700;text-decoration:none;transition:background-color .16s,color .16s}
+.srcs a:hover{background:var(--rv-ink);color:#fff}
+.dest-note{margin:8px 0 0;font-size:.78rem;color:var(--rv-muted);line-height:1.5;align-self:end}
+.scrub{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:10px 14px;border-top:1.5px solid var(--rv-ink);background:var(--rv-sand)}
+.play{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border:1.5px solid var(--rv-ink);border-radius:8px;background:transparent;font:700 .82rem/1 "Inter",sans-serif;color:var(--rv-ink);cursor:pointer;transition:background-color .16s,color .16s}
+.play:hover,.play[aria-pressed="true"]{background:var(--rv-ink);color:#fff}
+.play svg{width:12px;height:12px;fill:currentColor}
+#dest-range{-webkit-appearance:none;appearance:none;width:100%;height:30px;margin:0;background:transparent;cursor:pointer}
+#dest-range::-webkit-slider-runnable-track{height:2px;background:var(--rv-ink)}
+#dest-range::-moz-range-track{height:2px;background:var(--rv-ink)}
+#dest-range::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:26px;margin-top:-12px;border:0;border-radius:4px;background:var(--rv-ink)}
+#dest-range::-moz-range-thumb{width:18px;height:26px;border:0;border-radius:4px;background:var(--rv-ink)}
+.scrub-at{font-size:.82rem;font-weight:700;color:var(--rv-ink);font-variant-numeric:tabular-nums;min-width:3.5em;text-align:right}
 
 /* Setup */
 .setup{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);align-items:start}
@@ -132,117 +203,55 @@ a:hover{color:var(--rv-terra)}
 .code{position:relative;background:var(--rv-ink-deep);color:#dde6ef;border-radius:var(--rv-radius-md);margin:0}
 .code pre{margin:0;padding:14px 16px;overflow-x:auto;font:400 .84rem/1.7 var(--mono)}
 .code .c{color:#8aa0b5}
+.code code{background:none;padding:0;font-size:inherit}
 .copy{position:absolute;top:8px;right:8px;font:700 .74rem "Inter",sans-serif;background:#25415f;color:#dde6ef;border:0;border-radius:999px;padding:5px 11px;cursor:pointer}
 .copy:hover{background:var(--rv-terra)}
-code{font-family:var(--mono);font-size:.86em;background:var(--rv-sand-deep);padding:.1em .35em;border-radius:5px}
-.code code{background:none;padding:0;font-size:inherit}
 
 /* Team */
 .team{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .member{display:flex;gap:14px;align-items:flex-start;background:var(--rv-paper);border:1px solid var(--rv-line);border-radius:var(--rv-radius-lg);padding:18px}
 .avatar{flex:none;width:52px;height:52px;border-radius:50%;background:var(--rv-sand-deep);overflow:hidden}
 .avatar img{width:100%;height:100%;object-fit:cover;display:block}
-.member .name{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--rv-ink);font-size:1.02rem}
+.member .name{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;font-weight:800;color:var(--rv-ink);font-size:1.02rem}
 .mod{padding:1px 8px;border-radius:999px;background:var(--rv-terra-soft);color:var(--rv-terra);font-size:.72rem;font-weight:800}
 .does{margin:4px 0 6px;color:var(--rv-muted);font-size:.88rem;line-height:1.45}
 .gh{font-size:.85rem;font-weight:600}
 
-footer{margin-top:clamp(48px,7vw,84px);border-top:1px solid var(--rv-line);background:var(--rv-sand)}
+footer{margin-top:clamp(56px,8vw,92px);border-top:1px solid var(--rv-line);background:var(--rv-sand)}
 footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px;font-size:.9rem;color:var(--rv-muted)}
 
-
-/* Sticky bar: underline on hover and on the section in view */
-.navbar{box-shadow:0 1px 0 #d0e1f9}
-.nav-link{padding:6px 0;box-shadow:inset 0 -2px 0 transparent;transition:box-shadow .16s,color .16s}
-.nav-link:hover,.nav-link.is-current{color:var(--primary-navy);box-shadow:inset 0 -2px 0 var(--primary-navy)}
-:root{--ease:cubic-bezier(.16,1,.3,1)}
-
-/* Pipeline lights up one station at a time when it scrolls into view */
-.flow::after{content:"";position:absolute;left:14px;right:14px;top:14px;height:2px;background:var(--rv-ink);transform:scaleX(1);transform-origin:left}
-.flow.is-armed::after{transform:scaleX(0)}
-.flow.is-armed.is-run::after{transform:scaleX(1);transition:transform 1.3s var(--ease)}
-.flow.is-armed li{opacity:.3}
-.flow.is-armed li::before{transform:scale(.7)}
-.flow.is-armed.is-run li{opacity:1;transition:opacity .3s calc(var(--k)*200ms)}
-.flow.is-armed.is-run li::before{transform:none;transition:transform .45s var(--ease) calc(var(--k)*200ms)}
-.flow li::before{z-index:1}
-
-/* Numbers band */
-.band{margin-top:clamp(48px,7vw,84px);background:var(--rv-ink);color:#fff;border-radius:28px;padding:clamp(24px,4vw,44px)}
-.band h2{color:#fff;margin:0 0 6px}
-.band .intro{color:#c3cfdb;margin-bottom:26px}
-.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin:0}
-.stats div{border-top:2px solid rgba(255,255,255,.22);padding-top:12px}
-.stats dd{margin:0;font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.04em;line-height:1.1;font-variant-numeric:tabular-nums}
-.stats dt{order:2;color:#c3cfdb;font-size:.86rem;margin-top:4px}
-.stats div{display:flex;flex-direction:column-reverse}
-
-/* Destination explorer */
-.dest-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
-.dest-tab{font:inherit;font-size:.9rem;font-weight:700;padding:8px 15px;border-radius:999px;border:1px solid var(--rv-line);background:var(--rv-paper);color:var(--rv-ink-soft);cursor:pointer;transition:background-color .16s,color .16s,border-color .16s,transform .16s var(--ease)}
-.dest-tab:hover{border-color:var(--rv-ink);color:var(--rv-ink)}
-.dest-tab:active{transform:translateY(1px)}
-.dest-tab[aria-selected="true"]{background:var(--rv-ink);border-color:var(--rv-ink);color:#fff}
-.dest-tab .n{font-weight:600;opacity:.7;margin-left:6px;font-size:.8rem}
-.dest-panel{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;overflow:hidden;background:var(--rv-paper);border:1px solid var(--rv-line);border-radius:26px;box-shadow:var(--rv-shadow-sm)}
-.dest-media{position:relative;margin:0;min-height:360px;background:var(--rv-sand-deep)}
-.dest-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s ease,transform .6s var(--ease)}
-.dest-media img.is-out{opacity:0;transform:scale(1.03)}
-.dest-media::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(180deg,rgba(14,33,52,0),rgba(14,33,52,.75));pointer-events:none}
-.dest-media figcaption{position:absolute;left:18px;right:18px;bottom:14px;z-index:1;color:#fff;font-size:.82rem;font-weight:600;text-shadow:0 1px 8px rgba(14,33,52,.6)}
-.dest-info{padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;gap:16px}
-.dest-info h3{font-size:1.5rem;letter-spacing:-.03em;margin:0}
-.dest-info>p{margin:0;color:var(--rv-muted);font-size:.95rem}
-.dest-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0}
-.dest-nums div{background:var(--rv-sand);border-radius:var(--rv-radius-md);padding:10px 12px;display:flex;flex-direction:column-reverse}
-.dest-nums dd{margin:0;font-size:1.35rem;font-weight:800;color:var(--rv-ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.dest-nums dt{font-size:.75rem;color:var(--rv-muted);font-weight:600;line-height:1.3}
-.thumbs{display:flex;gap:8px;flex-wrap:wrap}
-.thumb{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;width:84px;height:62px;cursor:pointer;background:var(--rv-sand-deep);transition:border-color .16s,transform .16s var(--ease)}
-.thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.thumb:hover{transform:translateY(-2px)}
-.thumb[aria-pressed="true"]{border-color:var(--rv-terra)}
-.dest-sub{font-size:.8rem;font-weight:800;color:var(--rv-ink);margin:0 0 6px}
-.srcs{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
-.srcs a{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--rv-terra-soft);color:var(--rv-terra);font-size:.78rem;font-weight:700;text-decoration:none}
-.srcs a:hover{background:var(--rv-terra);color:#fff}
-.dest-note{margin:0;font-size:.8rem;color:var(--rv-muted);line-height:1.5}
-.dest-info.is-swapping>*{opacity:0;transform:translateY(6px)}
-.dest-info>*{transition:opacity .25s ease,transform .35s var(--ease)}
-
 @media (max-width:980px){
-  .dest-panel{grid-template-columns:1fr}
-  .dest-media{min-height:260px}
-  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .flow::after{display:none}
-}
-@media (max-width:620px){
-  .stats{grid-template-columns:1fr 1fr}
-  .dest-nums{grid-template-columns:1fr 1fr}
-}
-@media (prefers-reduced-motion:reduce){
-  .flow.is-armed li,.flow.is-armed li::before{opacity:1;transform:none}
-  .dest-media img,.dest-info>*{transition:none}
-}
-
-@media (max-width:980px){
-  .hero,.setup{grid-template-columns:1fr}
+  .hero-top,.setup{grid-template-columns:1fr}
   .flow{grid-template-columns:1fr 1fr;row-gap:28px}
-  .flow::before{display:none}
+  .flow::before,.flow::after{display:none}
   .team{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .dest-body{grid-template-columns:1fr}
+  .dest-media{height:300px;border-right:0;border-bottom:1.5px solid var(--rv-ink)}
+  .dest-info{height:auto}
+}
+@media (max-width:759px){
+  .weave{grid-template-columns:1fr}
+  .loom{display:none}
+  .pane-plan{border-right:0;border-bottom:1.5px solid var(--rv-ink)}
+  .pane-rules{grid-column:1;border-left:0}
+  .tag{display:inline;font-size:.72rem;font-weight:700;color:var(--rv-ink-soft);margin-left:6px}
+  .pane-head{flex-wrap:wrap}
 }
 @media (max-width:620px){
-  .navbar{padding:12px 18px}
+  .navbar{padding:0 18px}
   .nav-links{display:none}
   .main{padding:14px}
-  .hero{border-radius:22px;padding:20px}
-  .flow,.checks,.team{grid-template-columns:1fr}
-  .stop{grid-template-columns:3rem 1fr}
-  .stop .chip{grid-column:2;justify-self:start}
+  .hero{border-radius:22px;padding:18px}
+  .flow,.team{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .dest-nums{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .dest-nums div:nth-child(4){border-left:0}
+  .dest-nums div:nth-child(n+4){border-top:1.5px solid var(--rv-ink)}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .stop .chip,.btn{transition:none}
+  *,*::before,*::after{transition-duration:0s!important;transition-delay:0s!important}
 }
 </style>
 </head>
@@ -262,39 +271,37 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 
 <main class="main" id="noi-dung">
   <div class="hero">
-    <div class="hero-copy">
+    <div class="hero-top">
       <h1>An AI writes the itinerary. Code checks every stop.</h1>
-      <p class="lead">TPVA asks where you want to go, for how long and on what budget, then has a language model draft a few itineraries. Each one is checked for cost, opening hours and travel time before you see it. The AI never decides on its own whether a plan works.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#cai-dat">Set up the project</a>
-        <a class="btn btn-link" href="https://github.com/TPVA2026/Project_Travel_VA">View the source on GitHub</a>
+      <div>
+        <p class="lead">TPVA asks where you want to go, for how long and on what budget, then has a language model draft a few itineraries. Each one is checked for cost, opening hours and travel time before you see it. The AI never decides on its own whether a plan works.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#cai-dat">Set up the project</a>
+          <a class="btn btn-line" href="https://github.com/TPVA2026/Project_Travel_VA">View the source</a>
+        </div>
       </div>
-      <ul class="facts">
-        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>11 destinations in Vietnam</li>
-        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Deterministic feasibility checks</li>
-        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Up to 2 automatic repairs</li>
-      </ul>
     </div>
 
-    <div class="stage">
-      <figure class="plan" aria-labelledby="plan-cap">
-        <div class="plan-media">
-          <img src="images/hue.jpg" alt="Landscape in Huế" decoding="async">
-          <span class="plan-state" id="plan-state">Checking</span>
-          <span class="plan-loc"><span>Sample itinerary</span><strong id="plan-cap">Huế, day 1</strong></span>
+    <div class="weave" id="weave">
+      <div class="pane pane-plan">
+        <div class="pane-head">
+          <span class="pane-title"><b>Huế, day 1</b>Point at a stop to see which check decides it</span>
+          <div class="lens" id="lens" role="radiogroup" aria-label="Itinerary version">
+            <button type="button" role="radio" data-view="draft" aria-checked="true">AI draft</button>
+            <button type="button" role="radio" data-view="fixed" aria-checked="false" tabindex="-1">After repair</button>
+          </div>
         </div>
-        <ol class="stops">
-          <li class="stop"><span class="t">06:30</span><span class="place">Me Keo Beef Noodle Soup</span><span class="chip chip-pass">Passed</span><span class="why">Open 06:00–10:00</span></li>
-          <li class="stop" id="bad"><span class="t" id="bad-t">06:15</span><span class="place">Hue Imperial City</span><span class="chip chip-fail" id="bad-chip">Failed</span><span class="why" id="bad-why">Opens 07:00–17:30, arriving at 06:15 is too early</span></li>
-          <li class="stop"><span class="t">11:30</span><span class="place">O Le Hue Rice Cakes</span><span class="chip chip-pass">Passed</span><span class="why">Open 11:00–20:00</span></li>
-          <li class="stop"><span class="t">13:30</span><span class="place">Tomb of Khai Dinh</span><span class="chip chip-warn">Estimated</span><span class="why">About 25 minutes by car from the centre, estimated</span></li>
-          <li class="stop"><span class="t">16:00</span><span class="place">Gia Hoi Bun Giam Nuoc</span><span class="chip chip-pass">Passed</span><span class="why">Open 15:00–18:00</span></li>
-        </ol>
-        <div class="plan-foot">
-          <span class="verdict" id="verdict" aria-live="polite">&nbsp;</span>
-          <button class="replay" id="replay" type="button">Check again</button>
+        <ol class="stops" id="stops"></ol>
+        <p class="pane-note" id="plan-note" aria-live="polite"></p>
+      </div>
+      <svg class="loom" id="loom" aria-hidden="true"></svg>
+      <div class="pane pane-rules">
+        <div class="pane-head">
+          <span class="pane-title"><b>Deterministic checks</b>Same input, same result, every run</span>
+          <span class="chip verdict" id="verdict"></span>
         </div>
-      </figure>
+        <ul class="rules" id="rules"></ul>
+      </div>
     </div>
   </div>
 
@@ -304,35 +311,24 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
       <p class="intro">Every time you generate a trip, the system runs these six steps in order. Step 4 is where the decision is made: only deterministic code can label a plan feasible.</p>
       <div class="panel">
         <ol class="flow" id="flow">
-          <li><h3>Take the request</h3><p>Destination, dates, group size, budget and interests. Invalid input is stopped here.</p><span class="owner">M1</span></li>
-          <li><h3>Load the data</h3><p>Only places, prices and opening hours from the destination's dataset are used.</p><span class="owner">M2</span></li>
-          <li><h3>AI drafts</h3><p>A language model writes a few candidate itineraries. None is trusted yet.</p><span class="owner">M3</span></li>
-          <li class="judge"><h3>Check</h3><p>Cost, opening hours, the daily schedule and travel time.</p><span class="owner">M4</span></li>
-          <li><h3>Repair if it fails</h3><p>An infeasible plan goes back to the AI with the exact violations, up to 2 times, and is checked again.</p><span class="owner">M3, M4</span></li>
-          <li><h3>Rank and show</h3><p>Feasible plans are ranked. You compare them, pick one and save the trip.</p><span class="owner">M5, M6</span></li>
+          <li><span class="num">1</span><h3>Take the request</h3><p>Destination, dates, group size, budget and interests. Invalid input is stopped here.</p><span class="owner">M1</span></li>
+          <li><span class="num">2</span><h3>Load the data</h3><p>Only places, prices and opening hours from the destination's dataset are used.</p><span class="owner">M2</span></li>
+          <li><span class="num">3</span><h3>AI drafts</h3><p>A language model writes a few candidate itineraries. None is trusted yet.</p><span class="owner">M3</span></li>
+          <li class="judge"><span class="num">4</span><h3>Check</h3><p>Cost, opening hours, the daily schedule and travel time.</p><span class="owner">M4</span></li>
+          <li><span class="num">5</span><h3>Repair if it fails</h3><p>An infeasible plan goes back to the AI with the exact violations, up to 2 times, and is checked again.</p><span class="owner">M3, M4</span></li>
+          <li><span class="num">6</span><h3>Rank and show</h3><p>Feasible plans are ranked. You compare them, pick one and save the trip.</p><span class="owner">M5, M6</span></li>
         </ol>
       </div>
-    </section>
-
-    <section class="section">
-      <h2>Four things every itinerary is checked for</h2>
-      <p class="intro">The rules live in <code>backend/app/algorithms/</code> and give the same result on every run. The language model has no part in them.</p>
-      <dl class="checks">
-        <div class="check"><dt>Cost</dt><dd>Tickets, food, lodging and transport are added up and compared with your budget. An unknown price stays unknown and is never counted as 0.</dd></div>
-        <div class="check"><dt>Opening hours</dt><dd>Each visit must fall inside that day's opening hours. Estimated hours are still checked, with their source noted.</dd></div>
-        <div class="check"><dt>Daily schedule</dt><dd>Activities don't overlap, there is time to rest, and a day isn't packed with too many stops.</dd></div>
-        <div class="check"><dt>Travel time</dt><dd>The gap between two stops must cover the trip between them, using the dataset's travel matrix.</dd></div>
-      </dl>
       <div class="states">
-        <p class="state"><span class="chip chip-pass">Feasible</span>Every rule passes with the data available.</p>
-        <p class="state"><span class="chip chip-fail">Infeasible</span>At least one rule fails, with the reason shown.</p>
-        <p class="state"><span class="chip chip-warn">Unverified</span>Not enough data to decide, so the system doesn't guess.</p>
+        <p class="state"><span class="chip c-pass">Feasible</span>Every rule passes with the data available.</p>
+        <p class="state"><span class="chip c-fail">Infeasible</span>At least one rule fails, with the reason shown.</p>
+        <p class="state"><span class="chip c-warn">Unverified</span>Not enough data to decide, so the system doesn't guess.</p>
       </div>
     </section>
 
     <div class="band" id="so-lieu">
       <h2>What the planner works from</h2>
-      <p class="intro">Everything below comes from the team's dataset in <code style="background:rgba(255,255,255,.12);color:#fff">backend/app/data/</code>. Counted on 17 Dec 2026.</p>
+      <p class="intro">Everything below comes from the team's dataset in <code>backend/app/data/</code>. Counted on 17 Dec 2026.</p>
       <dl class="stats">
         <div><dt>destinations</dt><dd data-count="11">11</dd></div>
         <div><dt>places to visit</dt><dd data-count="6165">6,165</dd></div>
@@ -344,23 +340,30 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 
     <section class="section" id="diem-den">
       <h2>Eleven destinations, and where their data comes from</h2>
-      <p class="intro">Pick a destination to see sample photos from the dataset, how many records it has, and the sites the team took prices and hours from. Huế has the most complete data.</p>
-      <div class="dest-tabs" role="tablist" aria-label="Destinations" id="dest-tabs"></div>
-      <div class="dest-panel" role="tabpanel" id="dest-panel" tabindex="-1">
-        <figure class="dest-media"><img id="dest-img" src="images/destinations/Hue.jpg" alt=""><figcaption id="dest-cap"></figcaption></figure>
-        <div class="dest-info" id="dest-info">
-          <h3 id="dest-name">Huế</h3>
-          <p id="dest-desc"></p>
-          <dl class="dest-nums">
-            <div><dt>places from OpenTripMap</dt><dd id="n-otm">–</dd></div>
-            <div><dt>places checked by the team</dt><dd id="n-cur">–</dd></div>
-            <div><dt>restaurants</dt><dd id="n-rest">–</dd></div>
-            <div><dt>hotel room options</dt><dd id="n-rooms">–</dd></div>
-            <div><dt>transport fares</dt><dd id="n-fares">–</dd></div>
-          </dl>
-          <div id="dest-gal"><p class="dest-sub">Sample photos</p><div class="thumbs" id="thumbs"></div></div>
-          <div><p class="dest-sub">Sources for prices and hours</p><ul class="srcs" id="srcs"></ul></div>
-          <p class="dest-note">Place names and coordinates come from OpenTripMap. Prices and opening hours were compiled by the team from Google Maps, Booking.com, Traveloka and the sites above, and are estimates. Travel times are estimated too.</p>
+      <p class="intro">Pick a destination, drag the slider or press Play to walk through all eleven. Each one shows sample photos from the dataset, how many records it has, and the sites the team took prices and hours from.</p>
+      <div class="dest">
+        <div class="dest-bar" role="tablist" aria-label="Destinations" id="dest-tabs"><span class="dest-ind no-anim" id="dest-ind" aria-hidden="true"></span></div>
+        <div class="dest-body" role="tabpanel" id="dest-panel" aria-live="polite">
+          <figure class="dest-media" id="dest-media"><img alt="" class="is-on"><img alt=""><figcaption id="dest-cap"></figcaption></figure>
+          <div class="dest-info">
+            <div class="fade" id="dest-head"><h3 id="dest-name">Huế</h3></div>
+            <p class="dest-desc fade" id="dest-desc"></p>
+            <dl class="dest-nums">
+              <div><dt>places from OpenTripMap</dt><dd id="n-otm">0</dd></div>
+              <div><dt>places checked by the team</dt><dd id="n-cur">0</dd></div>
+              <div><dt>restaurants</dt><dd id="n-rest">0</dd></div>
+              <div><dt>room options</dt><dd id="n-rooms">0</dd></div>
+              <div><dt>transport fares</dt><dd id="n-fares">0</dd></div>
+            </dl>
+            <div><p class="dest-sub">Sample photos</p><div class="thumbs fade" id="thumbs"></div></div>
+            <div><p class="dest-sub">Sources for prices and hours</p><ul class="srcs fade" id="srcs"></ul>
+              <p class="dest-note">Place names and coordinates come from OpenTripMap. Prices and opening hours were compiled by the team from Google Maps, Booking.com, Traveloka and the sites above, and are estimates. Travel times are estimated too.</p></div>
+          </div>
+        </div>
+        <div class="scrub">
+          <button type="button" class="play" id="play" aria-pressed="false"><svg viewBox="0 0 12 12" aria-hidden="true"><path id="play-icon" d="M2 1l9 5-9 5z"/></svg><span>Play</span></button>
+          <input type="range" id="dest-range" min="0" max="10" step="1" value="0" aria-label="Destination">
+          <span class="scrub-at" id="scrub-at">1 / 11</span>
         </div>
       </div>
     </section>
@@ -440,161 +443,264 @@ cd ../frontend &amp;&amp; npm test &amp;&amp; npm run build</code></pre></div>
 
 <script>
 (function(){
-  document.querySelectorAll('.copy').forEach(function(b){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var phone=window.matchMedia('(max-width: 759px)');
+  var easeOut=function(x){return 1-Math.pow(1-x,4)};
+  var fmt=new Intl.NumberFormat('en-US');
+
+  /* ---------- copy buttons */
+  $$('.copy').forEach(function(b){
     b.addEventListener('click',function(){
-      var text=b.nextElementSibling.innerText.replace(/\s+#.*$/gm,'');
-      navigator.clipboard.writeText(text).then(function(){
-        b.textContent='Copied';
-        setTimeout(function(){b.textContent='Copy'},1600);
+      navigator.clipboard.writeText(b.nextElementSibling.innerText.replace(/\s+#.*$/gm,'')).then(function(){
+        b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600);
       });
     });
   });
 
-  // Check sequence: check each stop, fail one, repair it, re-check.
-  var stops=[].slice.call(document.querySelectorAll('.stop'));
-  var bad=document.getElementById('bad'), badT=document.getElementById('bad-t'),
-      badChip=document.getElementById('bad-chip'), badWhy=document.getElementById('bad-why'),
-      verdict=document.getElementById('verdict'), state=document.getElementById('plan-state');
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var timers=[];
-  function at(ms,fn){timers.push(setTimeout(fn,ms))}
-  function setBroken(){
-    bad.classList.remove('failed');badT.className='t';badT.textContent='06:15';
-    badChip.className='chip chip-fail';badChip.textContent='Failed';
-    badWhy.textContent='Opens 07:00–17:30, arriving at 06:15 is too early';
-  }
-  function setRepaired(){
-    bad.classList.remove('failed');badT.className='t fixed';badT.textContent='07:30';
-    badChip.className='chip chip-pass on';badChip.textContent='Passed';
-    badWhy.textContent='Repair 1: moved to 07:30, inside opening hours';
-  }
-  function done(){
-    setRepaired();verdict.className='verdict pass';verdict.textContent='Feasible after 1 repair';state.textContent='5 stops checked';
-  }
-  function run(){
-    timers.forEach(clearTimeout);timers=[];
-    if(reduce){stops.forEach(function(s){s.querySelector('.chip').classList.add('on')});done();return}
-    stops.forEach(function(s){s.querySelector('.chip').classList.remove('on')});
-    setBroken();verdict.className='verdict';verdict.innerHTML='&nbsp;';state.textContent='Checking';
-    var t=500;
-    stops.forEach(function(s){
-      at(t,function(){s.querySelector('.chip').classList.add('on');if(s===bad)bad.classList.add('failed')});
-      t+=520;
+  /* ---------- the weave: stops tied to the check that decides them */
+  var RULES=[
+    {id:'cost',name:'Cost',text:'Tickets, meals, lodging and transport against your budget'},
+    {id:'hours',name:'Opening hours',text:"Each visit inside that day's opening hours"},
+    {id:'schedule',name:'Daily schedule',text:'No overlaps, time to rest, not too many stops'},
+    {id:'travel',name:'Travel time',text:'Enough time between stops, from the travel matrix'}
+  ];
+  var STOPS=[
+    {place:'Me Keo Beef Noodle Soup',rule:'hours',draft:{t:'06:00',s:'pass',why:'Open 06:00–10:00'}},
+    {place:'Hue Imperial City',rule:'hours',draft:{t:'06:45',s:'fail',why:'Opens at 07:00, so arriving at 06:45 is too early'},fixed:{t:'07:30',s:'pass',why:'Repair 1 moved the visit to 07:30'}},
+    {place:'O Le Hue Rice Cakes',rule:'cost',draft:{t:'11:30',s:'pass',why:'Meal price is in the dataset and fits the budget'}},
+    {place:'Tomb of Khai Dinh',rule:'travel',draft:{t:'13:30',s:'warn',why:'About 25 minutes by car, an estimated travel time'}},
+    {place:'Gia Hoi Bun Giam Nuoc',rule:'schedule',draft:{t:'16:00',s:'pass',why:'Open 15:00–18:00, no overlap with the visit before'}}
+  ];
+  var NOTE={
+    draft:'<b>AI draft.</b> The model put the Imperial City before it opens. The opening-hours check fails it, so the whole plan is infeasible and goes back for repair.',
+    fixed:'<b>After repair.</b> The AI moved one visit, then every check ran again from the start. Only this rerun can mark the plan feasible.'
+  };
+  var LABEL={pass:'Passed',fail:'Failed',warn:'Estimated',idle:'No stop'};
+  var weave=$('#weave'), stopsEl=$('#stops'), rulesEl=$('#rules'), loom=$('#loom'), lens=$('#lens');
+  var NS='http://www.w3.org/2000/svg', view='draft', busy=false, touched=false;
+  var stateOf=function(st,v){return (v==='fixed'&&st.fixed)||st.draft};
+  var ruleName=function(id){return RULES.filter(function(r){return r.id===id})[0].name};
+
+  STOPS.forEach(function(st,i){
+    var li=document.createElement('li');
+    li.className='stop';li.dataset.g=st.rule;li.tabIndex=0;
+    var a=st.draft, b=st.fixed;
+    li.innerHTML='<span class="t"><span class="t-old"></span>'+(b?'<span class="t-new"></span>':'')+'</span><span class="place"></span><span class="why"></span>';
+    $('.t-old',li).textContent=a.t; if(b) $('.t-new',li).textContent=b.t;
+    $('.place',li).textContent=st.place;
+    var tag=document.createElement('span');tag.className='tag';tag.textContent='· '+ruleName(st.rule);$('.place',li).appendChild(tag);
+    stopsEl.appendChild(li);
+    st.el=li;
+    var p=document.createElementNS(NS,'path');loom.appendChild(p);st.path=p;
+  });
+  RULES.forEach(function(r){
+    var li=document.createElement('li');
+    li.className='rule';li.dataset.g=r.id;li.tabIndex=0;
+    li.innerHTML='<b></b><span class="chip"></span><small></small>';
+    $('b',li).textContent=r.name;$('small',li).textContent=r.text;
+    rulesEl.appendChild(li);r.el=li;
+  });
+
+  function paint(v){
+    STOPS.forEach(function(st){
+      var s=stateOf(st,v);
+      st.el.className='stop b-'+s.s+(v==='fixed'&&st.fixed?' is-moved':'')+(st.el.classList.contains('is-lit')?' is-lit':'');
+      $('.why',st.el).textContent=s.why;
+      st.path.style.fill='var(--band-'+s.s+')';
     });
-    at(t+200,function(){verdict.className='verdict fail';verdict.textContent='Infeasible, sent back to the AI for repair';state.textContent='Repairing'});
-    at(t+1900,function(){badChip.classList.remove('on')});
-    at(t+2200,done);
+    RULES.forEach(function(r){
+      var ss=STOPS.filter(function(st){return st.rule===r.id}).map(function(st){return stateOf(st,v).s});
+      var s=ss.indexOf('fail')>=0?'fail':ss.indexOf('warn')>=0?'warn':ss.length?'pass':'pass';
+      r.el.className='rule b-'+s+(r.el.classList.contains('is-lit')?' is-lit':'');
+      var c=$('.chip',r.el);c.className='chip c-'+s;c.textContent=LABEL[s];
+    });
+    var bad=STOPS.some(function(st){return stateOf(st,v).s==='fail'});
+    var vd=$('#verdict');vd.className='chip verdict '+(bad?'c-fail':'c-pass');vd.textContent=bad?'Infeasible':'Feasible after 1 repair';
+    $('#plan-note').innerHTML=NOTE[v];
+    $$('button',lens).forEach(function(b){var on=b.dataset.view===v;b.setAttribute('aria-checked',on);b.tabIndex=on?0:-1});
   }
 
-  // Sticky nav: underline the section in view
-  var links=[].slice.call(document.querySelectorAll('.nav-link[href^="#"]'));
+  // ribbon geometry: from a stop's right edge to its share of the rule's left edge
+  function geometry(){
+    var W=weave.getBoundingClientRect(), geo=[], per={};
+    STOPS.forEach(function(st){(per[st.rule]=per[st.rule]||[]).push(st)});
+    STOPS.forEach(function(st){
+      var a=st.el.getBoundingClientRect(), r=RULES.filter(function(x){return x.id===st.rule})[0].el.getBoundingClientRect();
+      var group=per[st.rule], k=group.indexOf(st), n=group.length, h=(r.height-12)/n;
+      geo.push({xL:a.right-W.left,xR:r.left-W.left,la:a.top-W.top+3,lb:a.bottom-W.top-3,ra:r.top-W.top+6+k*h+2,rb:r.top-W.top+6+(k+1)*h-2});
+    });
+    return geo;
+  }
+  function pathD(g){
+    var k=(g.xR-g.xL)*.5;
+    return 'M'+g.xL+','+g.la+'C'+(g.xL+k)+','+g.la+' '+(g.xR-k)+','+g.ra+' '+g.xR+','+g.ra+'L'+g.xR+','+g.rb+'C'+(g.xR-k)+','+g.rb+' '+(g.xL+k)+','+g.lb+' '+g.xL+','+g.lb+'Z';
+  }
+  function draw(geo){STOPS.forEach(function(st,i){st.path.setAttribute('d',pathD(geo[i]))})}
+  function redraw(){ if(!phone.matches) draw(geometry()) }
+  // ribbons grow out of the plan, one after another
+  function grow(dur){
+    var to=geometry(), t0=performance.now();
+    return new Promise(function(done){
+      (function step(now){
+        STOPS.forEach(function(st,i){
+          var g=to[i], t=Math.max(0,Math.min(1,(now-t0-i*110)/dur)), e=easeOut(t);
+          st.path.style.opacity=t>0?1:0;
+          st.path.setAttribute('d',pathD({xL:g.xL,xR:g.xL+(g.xR-g.xL)*e,la:g.la,lb:g.lb,ra:g.la+(g.ra-g.la)*e,rb:g.lb+(g.rb-g.lb)*e}));
+        });
+        if(now-t0<dur+STOPS.length*110) requestAnimationFrame(step); else {STOPS.forEach(function(st){st.path.style.opacity=''});draw(to);done()}
+      })(t0);
+    });
+  }
+  function setView(v){
+    if(v===view) return;
+    view=v;paint(v);
+    if(!busy) redraw();   // while the ribbons are still growing, grow() draws the final shape itself
+  }
+  lens.addEventListener('click',function(e){var b=e.target.closest('button[data-view]');if(b){touched=true;setView(b.dataset.view)}});
+  lens.addEventListener('keydown',function(e){
+    if(['ArrowLeft','ArrowRight','Home','End'].indexOf(e.key)<0) return;
+    var bs=$$('button',lens), i=bs.indexOf(document.activeElement), j=e.key==='Home'?0:e.key==='End'?bs.length-1:(i+1)%bs.length;
+    bs[j].focus();bs[j].click();e.preventDefault();
+  });
+
+  // pointing at a stop or a check lights the group it belongs to
+  function light(key){
+    weave.classList.toggle('is-focus',!!key);
+    STOPS.forEach(function(st){var on=!!key&&st.rule===key;st.el.classList.toggle('is-lit',on);st.path.classList.toggle('is-lit',on)});
+    RULES.forEach(function(r){r.el.classList.toggle('is-lit',!!key&&r.id===key)});
+  }
+  [stopsEl,rulesEl].forEach(function(host){
+    host.addEventListener('pointerover',function(e){var x=e.target.closest('[data-g]');if(!busy)light(x?x.dataset.g:null)});
+    host.addEventListener('pointerleave',function(){light(null)});
+    host.addEventListener('focusin',function(e){var x=e.target.closest('[data-g]');light(x?x.dataset.g:null)});
+    host.addEventListener('focusout',function(){light(null)});
+  });
+
+  // first sight: the draft is drawn, fails, and then becomes the repaired plan
+  paint('draft');
+  window.addEventListener('resize',redraw);
+  var fontsReady=document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve();
+  fontsReady.then(function(){
+    if(calm||phone.matches){redraw();return}
+    STOPS.forEach(function(st){st.path.style.opacity=0});
+    busy=true;
+    grow(700).then(function(){
+      busy=false;
+      setTimeout(function(){if(!touched) setView('fixed')},2200);
+    });
+  });
+
+  /* ---------- sticky nav: underline the section in view */
+  var links=$$('.nav-link[href^="#"]');
   if('IntersectionObserver' in window){
     var spy=new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if(!e.isIntersecting) return;
-        links.forEach(function(a){a.classList.toggle('is-current',a.getAttribute('href')==='#'+e.target.id)});
-      });
+      es.forEach(function(e){ if(e.isIntersecting) links.forEach(function(a){a.classList.toggle('is-current',a.getAttribute('href')==='#'+e.target.id)}) });
     },{rootMargin:'-45% 0px -50% 0px'});
-    links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)spy.observe(t)});
+    links.forEach(function(a){var t=$(a.getAttribute('href'));if(t)spy.observe(t)});
   }
-
-  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function onView(el,fn,th){
     if(!el) return;
     if(calm||!('IntersectionObserver' in window)){fn();return}
     new IntersectionObserver(function(es,io){if(es.some(function(e){return e.isIntersecting})){io.disconnect();fn()}},{threshold:th||.4}).observe(el);
   }
 
-  // Pipeline: stations light up one after another
-  var flow=document.getElementById('flow');
-  if(flow&&!calm&&'IntersectionObserver' in window){
-    [].slice.call(flow.children).forEach(function(li,i){li.style.setProperty('--k',i)});
+  /* ---------- pipeline lights up station by station */
+  var flow=$('#flow');
+  if(!calm&&'IntersectionObserver' in window){
+    $$('li',flow).forEach(function(li,i){li.style.setProperty('--k',i)});
     flow.classList.add('is-armed');
     onView(flow,function(){flow.classList.add('is-run')},.5);
   }
 
-  // Count-up numbers
-  var fmt=new Intl.NumberFormat('en-US');
-  function countTo(el,to,ms){
-    if(calm){el.textContent=fmt.format(to);return}
+  /* ---------- numbers tween from where they are to where they go */
+  function tween(el,to,ms){
+    var from=+(el.dataset.v||0);el.dataset.v=to;
+    if(calm||from===to){el.textContent=fmt.format(to);return}
     var t0=performance.now();
     (function tick(now){
-      var p=Math.min(1,(now-t0)/ms),e=1-Math.pow(1-p,3);
-      el.textContent=fmt.format(Math.round(to*e));
+      var p=Math.min(1,(now-t0)/ms);
+      el.textContent=fmt.format(Math.round(from+(to-from)*easeOut(p)));
       if(p<1) requestAnimationFrame(tick);
     })(t0);
   }
-  var stats=document.querySelector('.stats');
-  onView(stats,function(){
-    stats.querySelectorAll('[data-count]').forEach(function(el){countTo(el,+el.dataset.count,1400)});
-  },.5);
+  var stats=$('.stats');
+  $$('[data-count]',stats).forEach(function(el){el.textContent='0'});
+  onView(stats,function(){$$('[data-count]',stats).forEach(function(el){tween(el,+el.dataset.count,1400)})},.5);
 
-  // Destination explorer
+  /* ---------- destination explorer */
   var DEST=[{"id": "Hue", "desc": "The former imperial capital on the Perfume River: the Citadel, royal tombs, pagodas and its own cuisine.", "photo": "images/destinations/Hue.jpg", "otm": 592, "curated": 10, "restaurants": 10, "rooms": 13, "transport": 9, "sources": ["traveloka.com", "vinpearl.com", "mia.vn", "booking.com", "vnexpress.net"], "gallery": [{"src": "images/places/ATTR_H_01_01.jpg", "name": "Tomb of Khai Dinh"}, {"src": "images/places/ATTR_H_03_01.jpg", "name": "Hue Imperial City"}, {"src": "images/places/ATTR_H_05_01.jpg", "name": "Dong Ba Market"}], "label": "Huế"}, {"id": "DaNang", "desc": "A coastal city in central Vietnam with long beaches, the Marble Mountains and easy trips to Hội An and the Hải Vân Pass.", "photo": "images/destinations/DaNang.jpg", "otm": 613, "curated": 2, "restaurants": 7, "rooms": 27, "transport": 5, "sources": ["traveloka.com", "booking.com", "klook.com", "vnexpress.net", "bepcuon.net"], "gallery": [], "label": "Đà Nẵng"}, {"id": "HaNoi", "desc": "Vietnam's capital, with the Old Quarter, Hoàn Kiếm Lake, temples and a dense street-food scene.", "photo": "images/destinations/HaNoi.jpg", "otm": 835, "curated": 2, "restaurants": 7, "rooms": 26, "transport": 3, "sources": ["traveloka.com", "booking.com", "klook.com", "vietnamairlines.com", "pizza4ps.com"], "gallery": [], "label": "Hà Nội"}, {"id": "HoChiMinh", "desc": "One of southern Vietnam's largest and busiest cities, Ho Chi Minh City combines a rich history and a lively economy with old and modern streetscapes.", "photo": "images/destinations/HoChiMinh.jpg", "otm": 1984, "curated": 5, "restaurants": 7, "rooms": 26, "transport": 3, "sources": ["traveloka.com", "booking.com", "pasgo.vn", "pizza4ps.com"], "gallery": [], "label": "Ho Chi Minh City"}, {"id": "NhaTrang", "desc": "Nha Trang is the main coastal tourism hub of Khanh Hoa Province. Its bay, coastal scenery, historic and cultural sites, and entertainment options draw visitors to the city.", "photo": "images/destinations/NhaTrang.jpg", "otm": 248, "curated": 20, "restaurants": 14, "rooms": 5, "transport": 4, "sources": ["klook.com", "zalopay.vn", "nhatrangfood.vn", "booking.com", "vinpearl.com"], "gallery": [], "label": "Nha Trang"}, {"id": "LamDong", "desc": "The highlands around Đà Lạt: pine hills, lakes, waterfalls, flower gardens and a cool climate all year.", "photo": "images/destinations/LamDong.jpg", "otm": 471, "curated": 5, "restaurants": 8, "rooms": 50, "transport": 22, "sources": ["booking.com", "mia.vn", "csdl.vietnamtourism.gov.vn", "vietnambooking.com", "dalat.vn"], "gallery": [{"src": "images/places/ATTR_VN_68_FRESH_GARDEN_DA_LAT_01.jpg", "name": "Fresh Garden Da Lat"}, {"src": "images/places/ATTR_VN_68_MONGO_LAND_DA_LAT_01.jpg", "name": "Mongo Land Da Lat"}, {"src": "images/places/ATTR_VN_68_PUPPY_FARM_01.jpg", "name": "Puppy Farm"}], "label": "Lâm Đồng (Đà Lạt)"}, {"id": "LaoCai", "desc": "A mountain province in the far north, home to Sa Pa, terraced rice fields and Fansipan.", "photo": "images/destinations/LaoCai.jpg", "otm": 105, "curated": 0, "restaurants": 6, "rooms": 5, "transport": 0, "sources": ["booking.com", "traveloka.com", "klook.com"], "gallery": [], "label": "Lào Cai"}, {"id": "NinhBinh", "desc": "Limestone karsts, river caves and rice fields around Tràng An, Tam Cốc and Hoa Lư.", "photo": "images/destinations/NinhBinh.jpg", "otm": 282, "curated": 5, "restaurants": 7, "rooms": 27, "transport": 2, "sources": ["traveloka.com", "klook.com", "booking.com", "dulichninhbinh.com.vn", "tamcoclanterns.com"], "gallery": [], "label": "Ninh Bình"}, {"id": "QuangNinh", "desc": "The northeast coast, with Hạ Long Bay and its limestone islands.", "photo": "images/destinations/QuangNinh.jpg", "otm": 145, "curated": 7, "restaurants": 1, "rooms": 5, "transport": 2, "sources": ["booking.com", "vinpearl.com", "klook.com", "beachatlas.com", "cdt.gov.vn"], "gallery": [], "label": "Quảng Ninh"}, {"id": "QuangTri", "desc": "The central coast from Đồng Hới to Quảng Trị: wartime history sites, sand dunes, beaches and hot springs.", "photo": "images/destinations/QuangTri.jpg", "otm": 251, "curated": 7, "restaurants": 8, "rooms": 50, "transport": 6, "sources": ["booking.com", "junglebosstours.com", "mia.vn", "hostelworld.com", "plo.vn"], "gallery": [{"src": "images/places/ATTR_VN_44_GENERAL_VO_NGUYEN_GIAP_MEMORIAL_HOUSE_01.jpg", "name": "General Vo Nguyen Giap Memorial House"}, {"src": "images/places/ATTR_VN_44_BANG_HOT_SPRING_01.jpg", "name": "Bang Hot Spring"}, {"src": "images/places/ATTR_VN_44_DONG_HOI_MARKET_01.jpg", "name": "Dong Hoi Market"}], "label": "Quảng Trị"}, {"id": "AnGiang", "desc": "The Mekong Delta near the Cambodian border: Châu Đốc, Sam Mountain, lakes and the palm fields of Tri Tôn.", "photo": "images/destinations/AnGiang.jpg", "otm": 566, "curated": 10, "restaurants": 8, "rooms": 50, "transport": 4, "sources": ["booking.com", "vinwonders.com", "trip.com", "mia.vn", "sg.trip.com"], "gallery": [{"src": "images/places/ATTR_VN_91_HUYNH_DAO_PAGODA_01.jpg", "name": "Huynh Dao Pagoda"}, {"src": "images/places/ATTR_VN_91_30_4_PARK_CHAU_DOC_RIVER_JUNCTION_01.jpg", "name": "30/4 Park & Chau Doc River Junction"}, {"src": "images/places/ATTR_VN_91_THANH_LONG_WATER_PARK_CAM_MOUNTAIN_01.jpg", "name": "Thanh Long Water Park (Cam Mountain)"}], "label": "An Giang"}];
-  var tabs=document.getElementById('dest-tabs'), img=document.getElementById('dest-img'),
-      cap=document.getElementById('dest-cap'), info=document.getElementById('dest-info'),
-      thumbs=document.getElementById('thumbs'), gal=document.getElementById('dest-gal'),
-      srcs=document.getElementById('srcs');
-  function setPhoto(src,alt){
-    if(img.getAttribute('src')===src){cap.textContent=alt;return}
-    var pre=new Image();pre.src=src;
-    img.classList.add('is-out');
-    var swap=function(){img.src=src;img.alt=alt;cap.textContent=alt;requestAnimationFrame(function(){img.classList.remove('is-out')})};
-    if(calm){swap();return}
-    setTimeout(function(){pre.decode?pre.decode().then(swap,swap):swap()},180);
-  }
-  function show(i,focus){
-    var d=DEST[i];
-    [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
-    if(focus) tabs.children[i].focus();
-    info.classList.add('is-swapping');
-    setTimeout(function(){
-      document.getElementById('dest-name').textContent=d.label;
-      document.getElementById('dest-desc').textContent=d.desc||'';
-      [['n-otm',d.otm],['n-cur',d.curated],['n-rest',d.restaurants],['n-rooms',d.rooms],['n-fares',d.transport]].forEach(function(p){countTo(document.getElementById(p[0]),p[1],600)});
-      thumbs.innerHTML='';
-      var all=[{src:d.photo,name:d.label}].concat(d.gallery);
-      gal.hidden=all.length<2;
-      all.forEach(function(g,k){
-        var b=document.createElement('button');b.type='button';b.className='thumb';
-        b.setAttribute('aria-pressed',k===0);b.setAttribute('aria-label','Show photo: '+g.name);
-        b.innerHTML='<img alt="" loading="lazy">';b.firstChild.src=g.src;
-        b.addEventListener('click',function(){
-          [].forEach.call(thumbs.children,function(t){t.setAttribute('aria-pressed',t===b)});
-          setPhoto(g.src,g.name);
-        });
-        thumbs.appendChild(b);
-      });
-      srcs.innerHTML='';
-      d.sources.forEach(function(h){
-        var li=document.createElement('li'),a=document.createElement('a');
-        a.href='https://'+h;a.textContent=h;a.target='_blank';a.rel='noopener';
-        li.appendChild(a);srcs.appendChild(li);
-      });
-      info.classList.remove('is-swapping');
-    },calm?0:160);
-    setPhoto(d.photo,d.label);
-  }
+  var bar=$('#dest-tabs'), ind=$('#dest-ind'), range=$('#dest-range'), at=$('#scrub-at'), playB=$('#play');
+  var imgs=$$('#dest-media img'), front=0, cur=-1, timer=0, swapT=0;
   DEST.forEach(function(d,i){
     var b=document.createElement('button');
-    b.type='button';b.className='dest-tab';b.setAttribute('role','tab');b.setAttribute('aria-controls','dest-panel');
-    b.innerHTML=d.label+'<span class="n"></span>';
-    b.querySelector('.n').textContent=fmt.format(d.otm+d.curated);
-    b.addEventListener('click',function(){show(i)});
-    tabs.appendChild(b);
+    b.type='button';b.className='dest-tab';b.setAttribute('role','tab');b.setAttribute('aria-controls','dest-panel');b.tabIndex=-1;
+    b.textContent=d.label;
+    var n=document.createElement('span');n.className='n';n.textContent=fmt.format(d.otm+d.curated);b.appendChild(n);
+    b.addEventListener('click',function(){stop();go(i)});
+    bar.appendChild(b);
   });
-  tabs.addEventListener('keydown',function(e){
-    var i=[].indexOf.call(tabs.children,document.activeElement),n=DEST.length;
-    if(i<0) return;
-    if(e.key==='ArrowRight'){show((i+1)%n,true);e.preventDefault()}
-    else if(e.key==='ArrowLeft'){show((i-1+n)%n,true);e.preventDefault()}
-    else if(e.key==='Home'){show(0,true);e.preventDefault()}
-    else if(e.key==='End'){show(n-1,true);e.preventDefault()}
+  var tabs=$$('.dest-tab',bar);
+  function moveInd(){
+    var t=tabs[cur]; if(!t) return;
+    ind.style.width=t.offsetWidth+'px';ind.style.height=t.offsetHeight+'px';
+    ind.style.transform='translate('+t.offsetLeft+'px,'+t.offsetTop+'px)';
+  }
+  function photo(src,alt){
+    var back=imgs[1-front];
+    var show=function(){
+      back.alt=alt;
+      back.classList.add('is-on');imgs[front].classList.remove('is-on');front=1-front;
+      $('#dest-cap').textContent=alt;
+    };
+    if(imgs[front].getAttribute('src')===src){$('#dest-cap').textContent=alt;return}
+    back.src=src;
+    if(back.decode) back.decode().then(show,show); else show();
+  }
+  function go(i){
+    if(i===cur) return;
+    var first=cur<0; cur=i;
+    var d=DEST[i];
+    tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});
+    moveInd(); if(first) requestAnimationFrame(function(){ind.classList.remove('no-anim')});
+    range.value=i; at.textContent=(i+1)+' / '+DEST.length;
+    photo(d.photo,d.label);
+    ['n-otm','n-cur','n-rest','n-rooms','n-fares'].forEach(function(id,k){tween($('#'+id),[d.otm,d.curated,d.restaurants,d.rooms,d.transport][k],600)});
+    var fades=$$('.dest-info .fade');
+    fades.forEach(function(f){f.classList.add('is-out')});
+    clearTimeout(swapT);
+    swapT=setTimeout(function(){
+      $('#dest-name').textContent=d.label;
+      $('#dest-desc').textContent=d.desc||'';
+      var th=$('#thumbs');th.innerHTML='';
+      [{src:d.photo,name:d.label}].concat(d.gallery).forEach(function(g,k){
+        var b=document.createElement('button');b.type='button';b.className='thumb';
+        b.setAttribute('aria-pressed',k===0);b.setAttribute('aria-label','Show photo: '+g.name);
+        var im=document.createElement('img');im.alt='';im.loading='lazy';im.src=g.src;b.appendChild(im);
+        b.addEventListener('click',function(){stop();$$('.thumb',th).forEach(function(t){t.setAttribute('aria-pressed',t===b)});photo(g.src,g.name)});
+        th.appendChild(b);
+      });
+      var sr=$('#srcs');sr.innerHTML='';
+      d.sources.forEach(function(h){var li=document.createElement('li'),a=document.createElement('a');a.href='https://'+h;a.textContent=h;a.target='_blank';a.rel='noopener';li.appendChild(a);sr.appendChild(li)});
+      fades.forEach(function(f){f.classList.remove('is-out')});
+    },first||calm?0:220);
+  }
+  bar.addEventListener('keydown',function(e){
+    var n=DEST.length,j=null;
+    if(e.key==='ArrowRight') j=(cur+1)%n; else if(e.key==='ArrowLeft') j=(cur-1+n)%n; else if(e.key==='Home') j=0; else if(e.key==='End') j=n-1;
+    if(j===null) return; e.preventDefault(); stop(); go(j); tabs[j].focus();
   });
-  show(0);
-
-  document.getElementById('replay').addEventListener('click',function(){reduce=false;run()});
-  run();
+  range.addEventListener('input',function(){stop();go(+range.value)});
+  function stop(){ if(!timer) return; clearInterval(timer);timer=0;playB.setAttribute('aria-pressed','false');$('span',playB).textContent='Play';$('#play-icon').setAttribute('d','M2 1l9 5-9 5z') }
+  playB.addEventListener('click',function(){
+    if(timer){stop();return}
+    playB.setAttribute('aria-pressed','true');$('span',playB).textContent='Pause';$('#play-icon').setAttribute('d','M2 1h3v10H2zM7 1h3v10H7z');
+    go((cur+1)%DEST.length);
+    timer=setInterval(function(){go((cur+1)%DEST.length)},2600);
+  });
+  window.addEventListener('resize',function(){ind.classList.add('no-anim');moveInd();requestAnimationFrame(function(){ind.classList.remove('no-anim')})});
+  DEST.forEach(function(d){var im=new Image();im.src=d.photo});
+  go(0);
 })();
 </script>
 </body>
