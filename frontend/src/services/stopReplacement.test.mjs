@@ -93,6 +93,7 @@ test('Curated needs at most 4 km and at most 100,000 VND more than the replaced 
   const run = (places) => getValidAlternatives(plan, 1, 'A2', places)
   const list = run(catalog)
   assert.equal(list.length, 8)
+  assert.deepEqual(list.map((place) => place.curated), [true, true, true, true, false, false, false, false])
   assert.deepEqual(list.filter((place) => place.curated).map((place) => place.id).sort(), ['CHEAP', 'LIMITS', 'NOHOURS', 'OTM_1'])
   // The replaced stop has no price or no coordinates: nothing can be compared.
   for (const missing of [{ priceVnd: null }, { latitude: null }]) {

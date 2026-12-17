@@ -274,7 +274,7 @@ export default function StopAlternativesDialog({
                     <span className="stop-option-body">
                       <span className="stop-option-name-row">
                         <span className="stop-option-name">{cleanDisplayName(place.name)}</span>
-                        {curated && <span className="stop-option-curated">Curated</span>}
+                        {curated && <span className="stop-option-curated">Recommend</span>}
                         {Number.isFinite(distanceKm) && (
                           <span className="stop-option-distance-warn">Far from route</span>
                         )}
