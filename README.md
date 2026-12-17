@@ -8,6 +8,24 @@ feasible.
 **Project page:** https://tpva2026.github.io/Project_Travel_VA/ (overview and setup guide;
 source in [site/](site/)).
 
+## What it does
+
+- **Plan a trip in a few steps.** Pick one of 11 destinations, dates, group size, budget, pace and
+  interests. The budget must be at least 3,000,000 VND per traveler.
+- **Get up to 3 itineraries.** Results stream in as each candidate is generated and checked.
+- **Every plan is checked by code.** Cost, opening hours, daily schedule and travel time are checked
+  by `backend/app/algorithms/`. A plan is `FEASIBLE`, `INFEASIBLE` or `UNVERIFIED`, with reasons.
+- **Failed plans are repaired.** An `INFEASIBLE` plan goes back to the model with its violations,
+  at most 2 times, and is checked again (TPVA-141).
+- **Compare and choose.** Feasible plans are ranked and only the top one is marked Recommended.
+  The selected plan has a day-by-day timeline, a map, cost details and a print view.
+- **Change a stop.** Replace an attraction or restaurant with another place from the dataset. Closed
+  and over-budget restaurants are hidden. A place is labelled Curated when it is within 4 km of the
+  stop and costs at most 100,000 VND more per person.
+- **Revise through the API.** `POST /itineraries/revise` applies a change to a plan and checks it
+  again. The UI does not call it yet.
+- **Keep your trips.** My Trips stores trips in the browser, or on the server after Google Sign-In.
+
 ## Team
 
 | Module | Member | Responsibility | GitHub |
@@ -61,7 +79,8 @@ Open http://localhost:5173. The Vite dev server proxies `/api` and `/itineraries
 
 ## Configuration
 
-Copy the example files. **Never commit `.env` files or real keys.** `.gitignore` already excludes
+Copy the example files. Both already contain the team's Google OAuth client ID, which is a public
+identifier, not a secret. **Never commit `.env` files or real keys.** `.gitignore` already excludes
 `.env` and `.env.*` (except `.env.example`), and CI fails on anything that looks like a Google API
 key.
 
@@ -124,16 +143,19 @@ live-generation scenario is skipped without a key. Test scenarios and their late
 
 ```text
 .
-├── .github/workflows/ci.yml     # Backend tests, frontend tests + build, secret scan
+├── .github/workflows/
+│   ├── ci.yml                   # Backend tests, frontend tests + build, secret scan
+│   └── pages.yml                # Deploys site/ to GitHub Pages
 ├── backend/
 │   ├── app/
 │   │   ├── main.py              # FastAPI app, CORS, /health, /api/v1/info
 │   │   ├── auth.py              # Google ID token verification
 │   │   ├── api/                 # Routes: itineraries, requests, destinations, places, trips
-│   │   ├── algorithms/          # Deterministic checks (M4): cost, schedule, travel, feasibility, ranking
+│   │   ├── algorithms/          # Deterministic checks (M4): cost, schedule, travel, feasibility, ranking, stop changes
 │   │   ├── schemas/             # Pydantic models + JSON schemas (TravelRequest, CandidatePlan, revision)
-│   │   ├── services/            # Input validation, dataset loading, planning orchestration, trip store
+│   │   ├── services/            # Input validation, dataset loading, planning orchestration, place replacement, trip store
 │   │   │   └── ai/              # FreeModel client, context building, prompts, generation, repair, revision
+│   │   ├── mocks/               # Sample itinerary used by tests
 │   │   └── data/                # Curated dataset, one folder per destination (see below)
 │   ├── scripts/                 # Acceptance runner and data helpers
 │   ├── tests/                   # pytest suite and fixtures
@@ -150,6 +172,7 @@ live-generation scenario is skipped without a key. Test scenarios and their late
 │   ├── package.json
 │   └── vite.config.js
 ├── docs/                        # Architecture, API contract, rules, test scenarios
+├── scripts/, reports/           # Huế opening-hours crawl and review helpers
 └── site/                        # Project page, deployed to GitHub Pages by .github/workflows/pages.yml
 ```
 
@@ -160,9 +183,15 @@ live-generation scenario is skipped without a key. Test scenarios and their late
   `QuangTri/`, `AnGiang/`). Each folder has `attractions/` (four category files),
   `restaurants.json`, `accomodation.json` and `transport.json`. See
   [backend/app/data/README.md](backend/app/data/README.md).
+- **Size on 17 Dec 2026:** 6,165 places to visit (73 checked by the team, the rest from
+  OpenTripMap), 83 restaurants, 284 hotel room options and 60 transport fares, across all 11
+  destinations.
 - **Huế** is the most complete MVP destination. Other destinations may have empty or partial
   collections (`[]`).
-- **Travel times are estimates.** All rows in `travel_matrix.json` are `estimated`, none
+- **Prices and opening hours are estimates** compiled by the team from Google Maps, Booking.com,
+  Traveloka and similar sites. Opening hours marked `ESTIMATED` are still checked like any other
+  hours. Hours marked `UNVERIFIED`, `PENDING` or `SOURCE_REPORTED_*` make the result `UNVERIFIED`.
+- **Travel times are estimates.** All 6,305 rows in `travel_matrix.json` are `estimated`, none
   `verified`. A plan that relies on them is reported as `UNVERIFIED` or flagged as estimated. It is
   never reported as fully verified.
 - **Unknown data stays unknown.** Missing prices, opening hours or travel times are `null` and
@@ -175,8 +204,14 @@ live-generation scenario is skipped without a key. Test scenarios and their late
 ```text
 TravelRequest -> input validation -> scoped dataset + context
   -> FreeModel candidate (UNVERIFIED) -> schema + grounding checks
-  -> deterministic feasibility (cost, hours, schedule, travel) -> ranking -> UI
+  -> deterministic feasibility (cost, hours, schedule, travel)
+  -> if INFEASIBLE: repair with the violations, re-check (at most 2 times)
+  -> ranking (only the top FEASIBLE plan is Recommended) -> UI
 ```
+
+The model never sets a plan's status. The request is never changed during repair. The streaming
+endpoint is `POST /itineraries/pipeline-stream`; `POST /itineraries/pipeline` returns the same
+result in one response.
 
 Details: [docs/architecture.md](docs/architecture.md), API: [docs/api_contract.md](docs/api_contract.md),
 rules: [docs/feasibility_rules.md](docs/feasibility_rules.md).
@@ -197,10 +232,10 @@ rules: [docs/feasibility_rules.md](docs/feasibility_rules.md).
 
 | Area | Owner |
 | --- | --- |
-| `frontend/` | Thư Lê, Khánh |
-| `backend/app/main.py`, `api/`, `services/planning_service.py` | ZT |
-| `backend/app/schemas/`, `services/input_service.py` | Khánh |
-| `backend/app/services/data_service.py`, `backend/app/data/` | Thư Anh |
-| `backend/app/services/ai/` | Thiện |
-| `backend/app/algorithms/` | Sand |
+| `frontend/` | Lê Hữu Anh Thư (M5), Nguyễn Huy Khánh (M1) |
+| `backend/app/main.py`, `api/`, `services/planning_service.py` | Nguyễn Minh Nhật (M6) |
+| `backend/app/schemas/`, `services/input_service.py` | Nguyễn Huy Khánh (M1) |
+| `backend/app/services/data_service.py`, `backend/app/data/` | Nguyễn Ngọc Anh Thư (M2) |
+| `backend/app/services/ai/` | Nguyễn Hiếu Thiện (M3) |
+| `backend/app/algorithms/` | Huỳnh Nhật Hạ (M4) |
 | `backend/tests/`, `docs/` | everyone, for their own module |
