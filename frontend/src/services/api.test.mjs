@@ -425,7 +425,7 @@ test('comparison helpers separate known vs unknown costs and routing evidence', 
   assert.equal(routing.verified, 1)
   assert.equal(routing.unverified, 1)
 
-  assert.equal(candidateStatusLabel('SUCCESS'), 'Unverified')
+  assert.equal(candidateStatusLabel('SUCCESS'), 'Unknown')
   assert.equal(normalizeCandidateStatus('FEASIBLE'), 'FEASIBLE')
   assert.equal(normalizeCandidateStatus('nope'), 'UNVERIFIED')
 
@@ -1130,7 +1130,7 @@ test('CandidateComparison UI separates FEASIBLE, UNVERIFIED and INFEASIBLE candi
   const doc = dom.window.document
   try {
     assert.equal(doc.querySelector('[data-testid="candidate-status-p-feasible"]').textContent, 'Feasible')
-    assert.equal(doc.querySelector('[data-testid="candidate-status-p-unverified"]').textContent, 'Unverified')
+    assert.equal(doc.querySelector('[data-testid="candidate-status-p-unverified"]').textContent, 'Unknown')
     assert.equal(doc.querySelector('[data-testid="candidate-status-p-infeasible"]').textContent, 'Not feasible')
 
     // Only the ranked FEASIBLE candidate carries a verified recommendation tag.

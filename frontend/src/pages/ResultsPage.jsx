@@ -11,7 +11,6 @@ import {
   updateSavedTrip,
   groupEvaluationReasons,
   displayConflictReasons,
-  normalizeCandidateStatus,
   getSelectedPlan,
   getSelectedPlanId,
   indexPlaces,
@@ -27,11 +26,18 @@ import {
   saveCurrentTripSnapshot,
 } from '../services/planSelection.js'
 import {
+  activityCategory,
   applyStopChange,
   findActivity,
   findDay,
   getValidAlternatives,
 } from '../services/itineraryEdit.js'
+import {
+  assessDiningAlternatives,
+  buildFeasibilityOverride,
+  reviewReplacement,
+  statusWithAcceptedTravel,
+} from '../services/stopReplacement.js'
 import {
   getDestinationImage,
   getDestinationLabel,
@@ -499,6 +505,7 @@ export default function ResultsPage() {
   const [compareEditTarget, setCompareEditTarget] = useState(null)
   const [compareEditStatus, setCompareEditStatus] = useState('idle')
   const [compareEditError, setCompareEditError] = useState('')
+  const [compareEditWarning, setCompareEditWarning] = useState(null)
   const [compareConflictNotice, setCompareConflictNotice] = useState(null)
   const redirectTimerRef = useRef(null)
   const lastAutoSavedRef = useRef('')
@@ -817,16 +824,28 @@ export default function ResultsPage() {
     }
     setCompareEditError('')
     setCompareEditStatus('idle')
+    setCompareEditWarning(null)
     setCompareEditTarget(target)
     try {
       const catalog = await fetchDestinationPlaceCatalog(targetPlan.destinationId)
-      const alternatives = getValidAlternatives(
+      let alternatives = getValidAlternatives(
         targetPlan,
         dayNumber,
         resolvedActivity.activityId,
         catalog,
         { stopIndex: target.stopIndex }
       )
+      if (activityCategory(resolvedActivity) === 'dining') {
+        alternatives = await assessDiningAlternatives({
+          request: pendingRequest,
+          plan: { ...targetPlan, evaluation: candidate.evaluation || targetPlan.evaluation },
+          dayNumber,
+          activityId: resolvedActivity.activityId,
+          stopIndex: target.stopIndex,
+          alternatives,
+          evaluate: evaluateCandidatePlan,
+        })
+      }
       if (!mountedRef.current) return
       setCompareEditTarget((current) =>
         current === target ? { ...target, alternatives, loading: false } : current
@@ -844,6 +863,7 @@ export default function ResultsPage() {
   const handleCloseCompareEdit = () => {
     if (compareEditStatus === 'updating') return
     setCompareEditTarget(null)
+    setCompareEditWarning(null)
     setCompareEditError('')
     setCompareEditStatus('idle')
   }
@@ -897,7 +917,7 @@ export default function ResultsPage() {
     }
   }
 
-  const handleConfirmCompareStopChange = async (alternative) => {
+  const handleConfirmCompareStopChange = async (alternative, options = {}) => {
     if (!compareEditTarget || !alternative) return
     const { candidate, planId, dayNumber, activityId, stopIndex } = compareEditTarget
     const result = applyStopChange(candidate.plan, dayNumber, activityId, alternative, { stopIndex })
@@ -907,6 +927,57 @@ export default function ResultsPage() {
       return
     }
 
+    if (!pendingRequest) {
+      setCompareEditStatus('error')
+      setCompareEditError('The original trip details are unavailable, so this change cannot be checked.')
+      return
+    }
+
+    // A failed check is an editing error: the plan and its status stay as they were.
+    let evaluation = options.acceptedEvaluation || null
+    if (!evaluation) {
+      setCompareEditStatus('checking')
+      setCompareEditError('')
+      try {
+        evaluation = await evaluateCandidatePlan(pendingRequest, result.plan)
+      } catch (err) {
+        if (!mountedRef.current) return
+        setCompareEditStatus('error')
+        setCompareEditError(`The stop was not changed. ${err?.message || 'Could not check the itinerary.'}`)
+        return
+      }
+      if (!mountedRef.current) return
+    }
+
+    const review = reviewReplacement({
+      evaluation,
+      editedPlan: result.plan,
+      dayNumber,
+      placeId: alternative.id,
+      acceptedKeys: candidate.plan?.feasibilityOverride?.acceptedTravel || [],
+    })
+    const travelOnly = review.newKeys.length > 0 && review.statusIfAccepted !== 'INFEASIBLE'
+    if (!options.confirmed && review.status === 'INFEASIBLE') {
+      setCompareEditWarning({
+        place: alternative,
+        evaluation,
+        groups: travelOnly
+          ? [{ key: 'travelTime', reasons: review.newReasons }]
+          : groupEvaluationReasons(evaluation, null, planId),
+        travelOnly,
+      })
+      setCompareEditStatus('idle')
+      return
+    }
+
+    // Only too-far travel can be accepted; any other violation keeps the real status.
+    const acceptedKeys =
+      travelOnly && options.confirmed ? [...review.carriedKeys, ...review.newKeys] : review.carriedKeys
+    const nextStatus = statusWithAcceptedTravel(evaluation, acceptedKeys)
+    const feasibilityOverride =
+      nextStatus === 'INFEASIBLE' ? null : buildFeasibilityOverride(evaluation, acceptedKeys)
+
+    setCompareEditWarning(null)
     setCompareEditStatus('updating')
     setCompareEditError('')
     setPlacesById((previous) => {
@@ -917,24 +988,11 @@ export default function ResultsPage() {
 
     const previousCandidate = candidate
     const previousRanking = pipeline?.ranking || null
-    let evaluation = candidate.evaluation || null
-    let nextStatus = candidate.status || 'UNVERIFIED'
-    let nextRanking = previousRanking
-    let evalError = ''
-
-    if (pendingRequest) {
-      try {
-        evaluation = await evaluateCandidatePlan(pendingRequest, result.plan)
-        nextStatus = normalizeCandidateStatus(evaluation?.status)
-        const nextPlans = (pipeline?.candidates || []).map((c) =>
-          String(c.planId || c.plan?.planId || '') === planId ? result.plan : c.plan
-        )
-        const ranked = await rankCandidatePlans(pendingRequest, nextPlans).catch(() => null)
-        if (ranked) nextRanking = ranked
-      } catch (err) {
-        evalError = err?.message || 'Could not verify the updated stop with the backend.'
-      }
-    }
+    const nextPlans = (pipeline?.candidates || []).map((c) =>
+      String(c.planId || c.plan?.planId || '') === planId ? result.plan : c.plan
+    )
+    const nextRanking =
+      (await rankCandidatePlans(pendingRequest, nextPlans).catch(() => null)) || previousRanking
 
     if (!mountedRef.current) return
 
@@ -942,6 +1000,7 @@ export default function ResultsPage() {
       ...result.plan,
       status: nextStatus,
       evaluation,
+      feasibilityOverride,
       missing: (Array.isArray(evaluation?.reasons) ? evaluation.reasons : [])
         .map((reason) => reason?.userMessage || reason?.message || reason?.code)
         .filter(Boolean),
@@ -960,8 +1019,7 @@ export default function ResultsPage() {
     const groups = groupEvaluationReasons(evaluation, nextRanking, planId)
     const hasConflict =
       nextStatus === 'INFEASIBLE' ||
-      groups.some((g) => g.key === 'openingHours' || g.key === 'travelTime' || g.key === 'budget' || g.key === 'schedule') ||
-      Boolean(evalError)
+      groups.some((g) => g.key === 'openingHours' || g.key === 'travelTime' || g.key === 'budget' || g.key === 'schedule')
 
     if (hasConflict) {
       setCompareConflictNotice({
@@ -970,7 +1028,6 @@ export default function ResultsPage() {
         status: nextStatus,
         changedTo: alternative.name,
         groups,
-        error: evalError,
         previousCandidate,
         previousRanking,
       })
@@ -982,10 +1039,8 @@ export default function ResultsPage() {
     setCompareEditStatus('idle')
     setCompareEditError('')
     setActionNotice({
-      kind: nextStatus === 'INFEASIBLE' || evalError ? 'warning' : 'success',
-      message: evalError
-        ? `Changed stop to ${alternative.name}, but live verification failed: ${evalError}`
-        : `Updated stop to ${alternative.name} · Status: ${candidateStatusLabel(nextStatus)}.`,
+      kind: nextStatus === 'INFEASIBLE' ? 'warning' : 'success',
+      message: `Updated stop to ${alternative.name} · Status: ${candidateStatusLabel(nextStatus)}.`,
     })
   }
 
@@ -1116,19 +1171,15 @@ export default function ResultsPage() {
                     {candidateStatusLabel(compareConflictNotice.status)}
                   </span>
                 </div>
-                {compareConflictNotice.error ? (
-                  <p className="revalidation-alert-msg">{compareConflictNotice.error}</p>
-                ) : (
-                  <ul className="revalidation-alert-list">
-                    {displayConflictReasons(compareConflictNotice.groups).map(({ group, reason }, idx) => (
-                      <li key={`${group.key}-${reason.code}-${idx}`}>
-                        <strong>{group.label}:</strong>{' '}
-                        {reason.userMessage || reason.message || reason.code}
-                        {reason.fixSuggestion ? ` (${reason.fixSuggestion})` : ''}
-                      </li>
-                    ))}
-                  </ul>
-                )}
+                <ul className="revalidation-alert-list">
+                  {displayConflictReasons(compareConflictNotice.groups).map(({ group, reason }, idx) => (
+                    <li key={`${group.key}-${reason.code}-${idx}`}>
+                      <strong>{group.label}:</strong>{' '}
+                      {reason.userMessage || reason.message || reason.code}
+                      {reason.fixSuggestion ? ` (${reason.fixSuggestion})` : ''}
+                    </li>
+                  ))}
+                </ul>
               </div>
               <div className="revalidation-alert-actions">
                 <button
@@ -1236,6 +1287,16 @@ export default function ResultsPage() {
           status={compareEditStatus}
           loading={compareEditTarget.loading}
           error={compareEditError || compareEditTarget.loadError}
+          infeasibleWarning={compareEditWarning}
+          onConfirmInfeasible={() => {
+            if (compareEditWarning?.place) {
+              void handleConfirmCompareStopChange(compareEditWarning.place, {
+                confirmed: true,
+                acceptedEvaluation: compareEditWarning.evaluation,
+              })
+            }
+          }}
+          onCancelInfeasible={() => setCompareEditWarning(null)}
           onConfirm={handleConfirmCompareStopChange}
           onClose={handleCloseCompareEdit}
         />

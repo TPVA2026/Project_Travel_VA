@@ -3,8 +3,6 @@ import { isCuratedPlace } from '../../services/itineraryEdit.js'
 import { fmtMoney, roundVnd100k } from '../../utils/money.js'
 import Icon from '../common/Icon.jsx'
 
-const MIN_DINING_PRICE_VND = 50000
-
 function cleanDisplayName(name) {
   const raw = String(name || '').trim()
   if (!raw) return ''
@@ -13,17 +11,11 @@ function cleanDisplayName(name) {
 
 function priceLabel(place, isDining = false) {
   if (isDining) {
-    const estimate = place?.diningEstimateEvidence
-    const sourcePrice = [
-      place?.planningPriceVnd,
-      place?.priceVnd,
-      place?.avgPricePerPersonVnd,
-      place?.unitPriceVnd,
-      estimate?.min,
-      estimate?.upperPerPersonVnd,
-    ].find((value) => value != null && Number.isFinite(Number(value)) && Number(value) > 0)
-    const amount = Math.max(Number(sourcePrice) || 0, MIN_DINING_PRICE_VND)
-    return `${Math.round(amount).toLocaleString('en-US')} VND`
+    // The amount the backend counts in the total; a missing price stays unknown.
+    const amount = place?.priceVnd ?? place?.planningPriceVnd
+    if (amount == null || !Number.isFinite(Number(amount))) return 'Price not available'
+    const average = String(place?.priceType || '').toLowerCase() === 'range' ? ' (average)' : ''
+    return `${Math.round(Number(amount)).toLocaleString('en-US')} VND/person${average}`
   }
 
   if (place?.priceVnd != null && Number.isFinite(Number(place.priceVnd))) {
@@ -61,10 +53,8 @@ function priceLabel(place, isDining = false) {
 
 function costStatusClass(place, isDining = false) {
   if (isDining) {
-    const sourcePrice = Number(place?.planningPriceVnd ?? place?.priceVnd ?? place?.avgPricePerPersonVnd)
-    if (!Number.isFinite(sourcePrice) || sourcePrice < MIN_DINING_PRICE_VND || place?.costStatus === 'UNVERIFIED') {
-      return 'cost-status--unverified'
-    }
+    const amount = place?.priceVnd ?? place?.planningPriceVnd
+    if (amount == null || place?.costStatus === 'UNVERIFIED') return 'cost-status--unverified'
   }
   const status = String(place?.costStatus || 'NO_DATA').toLowerCase().replace('_', '-')
   return `cost-status--${status}`
@@ -137,14 +127,8 @@ export default function StopAlternativesDialog({
     .flatMap((group) => group.reasons || [])
     .map((reason) => reason.userMessage || reason.message || reason.code)
     .filter(Boolean)
-  const fallbackNonCuratedReason = infeasibleWarning?.nonCurated
-    ? ['This place is not in the curated list, so feasibility cannot be guaranteed.']
-    : []
-  const shownInfeasibleReasons = (
-    infeasibleWarning?.nonCurated
-      ? [...fallbackNonCuratedReason, ...infeasibleReasons]
-      : infeasibleReasons
-  ).slice(0, 3)
+  const travelOnly = Boolean(infeasibleWarning?.travelOnly)
+  const shownInfeasibleReasons = infeasibleReasons.slice(0, 3)
   const startLabel = activity?.startTime || activity?.start || ''
   const endLabel = activity?.endTime || activity?.end || ''
   const isDiningSlot = stopKindLabel(activity) === 'dining'
@@ -213,14 +197,16 @@ export default function StopAlternativesDialog({
               <div className="stop-dialog-warning-head">
                 <Icon name="alert" size={16} />
                 <strong>
-                  {infeasibleWarning.nonCurated
-                    ? `Changing to ${cleanDisplayName(infeasibleWarning.place?.name)} can't be feasibility-checked.`
+                  {travelOnly
+                    ? `${cleanDisplayName(infeasibleWarning.place?.name)} is far from your route.`
                     : `Changing to ${cleanDisplayName(infeasibleWarning.place?.name)} makes this itinerary infeasible.`}
                 </strong>
               </div>
-              <div className="stop-dialog-status-pill" aria-label={infeasibleWarning.nonCurated ? 'Status UNVERIFIED' : 'Status INFEASIBLE'}>
-                {infeasibleWarning.nonCurated ? 'UNVERIFIED' : 'INFEASIBLE'}
-              </div>
+              {!travelOnly && (
+                <div className="stop-dialog-status-pill" aria-label="Status INFEASIBLE">
+                  INFEASIBLE
+                </div>
+              )}
               {shownInfeasibleReasons.length > 0 ? (
                 <ul className="stop-dialog-infeasible-reasons">
                   {shownInfeasibleReasons.map((reason, index) => (
@@ -232,7 +218,11 @@ export default function StopAlternativesDialog({
                   The evaluator did not return a specific reason.
                 </p>
               )}
-              <strong className="stop-dialog-risk">Change at your own risk.</strong>
+              <strong className="stop-dialog-risk">
+                {travelOnly
+                  ? 'You may arrive late. Do you still want to change to this place?'
+                  : 'You can still change it, but the itinerary will stay not feasible.'}
+              </strong>
             </div>
           ) : confirmWarning ? (
             <div className="stop-dialog-warning" role="alert">
@@ -247,7 +237,7 @@ export default function StopAlternativesDialog({
             </div>
           ) : loading ? (
             <p className="stop-dialog-empty" role="status">
-              Loading alternatives…
+              {isDiningSlot ? 'Checking restaurants for this time slot…' : 'Loading alternatives…'}
             </p>
           ) : alternatives.length === 0 && !error ? (
             <p className="stop-dialog-empty">
@@ -266,7 +256,8 @@ export default function StopAlternativesDialog({
               </legend>
               {filteredAlternatives.map((place) => {
                 const isSelected = String(place.id) === String(selectedId)
-                const curated = isCuratedPlace(place)
+                const curated = place.assessment ? place.assessment.curated : !isDiningSlot && isCuratedPlace(place)
+                const notes = place.assessment?.notes || []
                 const distanceKm = place?.distanceWarningKm
                 return (
                   <label
@@ -309,6 +300,13 @@ export default function StopAlternativesDialog({
                           </span>
                         )}
                       </span>
+                      {notes.length > 0 && (
+                        <span className="stop-option-notes">
+                          {notes.map((note) => (
+                            <span key={note}>{note}</span>
+                          ))}
+                        </span>
+                      )}
                     </span>
                   </label>
                 )
@@ -341,7 +339,7 @@ export default function StopAlternativesDialog({
                 onClick={onConfirmInfeasible}
                 disabled={updating}
               >
-                Apply anyway
+                {travelOnly ? 'Yes, change it' : 'Apply anyway'}
               </button>
             </>
           ) : confirmWarning ? (
