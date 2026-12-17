@@ -236,12 +236,6 @@ export default function SignInPage() {
             <div className="signin-action">
               <div className="signin-google-frame">
                 <div className="signin-google-btn">
-                  <span className="signin-google-pill" aria-hidden="true">
-                    <span className="signin-google-chip">
-                      <img src="/assets/google-icon.svg" alt="" width="18" height="18" />
-                    </span>
-                    <span>Continue with Google</span>
-                  </span>
                   <div ref={googleBtnRef} className="signin-google-hitbox" aria-label="Continue with Google" />
                 </div>
               </div>
