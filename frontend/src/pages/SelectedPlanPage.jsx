@@ -1339,6 +1339,8 @@ export default function SelectedPlanPage() {
                 destinationId={plan.destinationId}
                 diningEstimateByKey={diningEstimateByKey}
                 activeStopKey={activeStopKey}
+                // Price tags only matter when the plan is not FEASIBLE.
+                showPriceStatus={plan.status !== 'FEASIBLE'}
                 onHoverStop={handleHoverStop}
                 onFocusMapStop={handleFocusMapStop}
                 onEditStop={handleEditStop}

@@ -256,6 +256,7 @@ export default function ActivityCard({
   stopKey,
   isHighlighted = false,
   diningEstimate = null,
+  showPriceStatus = true,
   onHoverStop,
   onFocusMapStop,
   onEditStop,
@@ -459,9 +460,11 @@ export default function ActivityCard({
                 {price.unit && <span className="activity-price-unit">{price.unit}</span>}
               </span>
             )}
-            <span className={`activity-price-status cost-status--${price.statusKey}`}>
-              {price.statusLabel}
-            </span>
+            {showPriceStatus && (
+              <span className={`activity-price-status cost-status--${price.statusKey}`}>
+                {price.statusLabel}
+              </span>
+            )}
           </div>
         </div>
 

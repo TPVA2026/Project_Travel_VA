@@ -21,6 +21,7 @@ export default function ItineraryTimeline({
   destinationId,
   diningEstimateByKey,
   activeStopKey = null,
+  showPriceStatus = true,
   onHoverStop,
   onFocusMapStop,
   onEditStop,
@@ -130,6 +131,7 @@ export default function ItineraryTimeline({
                         stopKey={stopKey}
                         isHighlighted={Boolean(activeStopKey && stopKey === activeStopKey)}
                         diningEstimate={diningEstimateByKey?.get?.(diningEstimateKey) || null}
+                        showPriceStatus={showPriceStatus}
                         onHoverStop={onHoverStop}
                         onFocusMapStop={onFocusMapStop}
                         onEditStop={
