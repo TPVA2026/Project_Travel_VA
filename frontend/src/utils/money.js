@@ -13,9 +13,17 @@ export function roundVnd100k(v) {
   return sign * (rem >= 50000 ? base + 100000 : base)
 }
 
+/** Label shown instead of an amount of 0 VND, including small prices rounded down to 0. */
+export const FREE_LABEL = 'Free'
+
+/** "Free" for 0, otherwise "1,200,000 VND". */
+export function vndText(amount) {
+  return Number(amount) === 0 ? FREE_LABEL : `${Number(amount).toLocaleString('en-US')} VND`
+}
+
 export const fmtMoney = (v) => {
   const rounded = roundVnd100k(v)
-  return rounded == null ? 'Unverified' : `${rounded.toLocaleString('en-US')} VND`
+  return rounded == null ? 'Unverified' : vndText(rounded)
 }
 
 /** Sum the known cost lines of a plan; null lines are listed as missing, never counted as 0. */

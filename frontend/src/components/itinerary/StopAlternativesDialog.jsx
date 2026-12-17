@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { fmtMoney, roundVnd100k } from '../../utils/money.js'
+import { FREE_LABEL, fmtMoney, roundVnd100k, vndText } from '../../utils/money.js'
 import Icon from '../common/Icon.jsx'
 
 function cleanDisplayName(name) {
@@ -14,6 +14,7 @@ function priceLabel(place, isDining = false) {
     const amount = place?.priceVnd ?? place?.planningPriceVnd
     if (amount == null || !Number.isFinite(Number(amount))) return 'Price not available'
     const average = String(place?.priceType || '').toLowerCase() === 'range' ? ' (average)' : ''
+    if (Math.round(Number(amount)) === 0) return FREE_LABEL
     return `${Math.round(Number(amount)).toLocaleString('en-US')} VND/person${average}`
   }
 
@@ -31,10 +32,10 @@ function priceLabel(place, isDining = false) {
     const rMin = roundVnd100k(min)
     const rMax = roundVnd100k(max)
     return rMin === rMax
-      ? `${rMin.toLocaleString('en-US')} VND`
-      : `${rMin.toLocaleString('en-US')}–${rMax.toLocaleString('en-US')} VND`
+      ? vndText(rMin)
+      : `${rMin === 0 ? FREE_LABEL : rMin.toLocaleString('en-US')}–${rMax.toLocaleString('en-US')} VND`
   }
-  if (max != null) return `Up to ${roundVnd100k(max).toLocaleString('en-US')} VND`
+  if (max != null) return roundVnd100k(max) === 0 ? FREE_LABEL : `Up to ${roundVnd100k(max).toLocaleString('en-US')} VND`
   const fallbackPositive = [
     place?.planningPriceVnd,
     place?.avgPricePerPersonVnd,

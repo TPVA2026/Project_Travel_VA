@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { fmtMoney, roundVnd100k } from '../../utils/money.js'
+import { FREE_LABEL, fmtMoney, roundVnd100k } from '../../utils/money.js'
 import { formatMissingCostList } from '../../services/tripEstimate.js'
 import Icon from '../common/Icon.jsx'
 
@@ -100,8 +100,8 @@ export default function EstimatedTripTotal({ estimate, dayCount, resolveName }) 
         <h2 id="trip-estimate-title">Estimated trip total</h2>
         {displayedTotal != null ? (
           <p className="trip-estimate-amount">
-            {displayedTotal.toLocaleString('en-US')}
-            <small>VND</small>
+            {displayedTotal === 0 ? FREE_LABEL : displayedTotal.toLocaleString('en-US')}
+            {displayedTotal !== 0 && <small>VND</small>}
           </p>
         ) : (
           <p className="trip-estimate-amount trip-estimate-amount--partial">

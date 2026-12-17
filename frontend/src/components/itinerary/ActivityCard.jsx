@@ -2,7 +2,7 @@ import { useRef, useState } from 'react'
 import { safeSourceUrl } from '../../services/api.js'
 import { getPlaceImageUrl } from '../../services/placeImages.js'
 import { resolvePlaceCoords } from '../../data/curatedPlaceCoords.js'
-import { roundVnd100k } from '../../utils/money.js'
+import { FREE_LABEL, roundVnd100k } from '../../utils/money.js'
 import Icon from '../common/Icon.jsx'
 
 const TYPE_LABEL = {
@@ -10,6 +10,13 @@ const TYPE_LABEL = {
   meal: 'Dining',
   sightseeing: 'Sightseeing',
   attraction: 'Sightseeing',
+}
+
+/** value/unit pair for a price; 0 (also after rounding) reads "Free" with no unit. */
+function priceText(amount) {
+  return Number(amount) === 0
+    ? { value: FREE_LABEL, unit: '' }
+    : { value: Number(amount).toLocaleString('en-US'), unit: 'VND' }
 }
 
 const COST_STATUS_LABEL = {
@@ -120,8 +127,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
     const diningFloor = positiveNum(place?.planningPriceVnd) ?? MIN_DINING_PRICE_VND
     const displayAmount = isDiningActivity ? Math.max(numeric, diningFloor) : numeric
     return {
-      value: Math.round(isDiningActivity ? displayAmount : roundVnd100k(numeric)).toLocaleString('en-US'),
-      unit: 'VND',
+      ...priceText(Math.round(isDiningActivity ? displayAmount : roundVnd100k(numeric))),
       statusLabel: COST_STATUS_LABEL[unsupportedDiningPrice || place?.costStatus === 'UNVERIFIED' ? 'UNVERIFIED' : costStatus] || COST_STATUS_LABEL.KNOWN,
       statusKey: costStatusClass(unsupportedDiningPrice || place?.costStatus === 'UNVERIFIED' ? 'UNVERIFIED' : costStatus),
     }
@@ -136,8 +142,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
         ? 'UNVERIFIED'
         : costStatus
     return {
-      value: Math.round(planningPrice).toLocaleString('en-US'),
-      unit: 'VND',
+      ...priceText(Math.round(planningPrice)),
       statusLabel: COST_STATUS_LABEL[planningStatus] || COST_STATUS_LABEL.KNOWN,
       statusKey: costStatusClass(planningStatus),
     }
@@ -155,13 +160,10 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
   if (min != null && max != null) {
     const rMin = roundVnd100k(min)
     const rMax = roundVnd100k(max)
-    const label =
-      rMin === rMax
-        ? rMin.toLocaleString('en-US')
-        : `${rMin.toLocaleString('en-US')}–${rMax.toLocaleString('en-US')}`
     return {
-      value: label,
-      unit: 'VND',
+      ...(rMin === rMax
+        ? priceText(rMin)
+        : { value: `${rMin === 0 ? FREE_LABEL : rMin.toLocaleString('en-US')}–${rMax.toLocaleString('en-US')}`, unit: 'VND' }),
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
     }
@@ -171,8 +173,9 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
     const lo = roundVnd100k(Math.min(unitPrice, upper))
     const hi = roundVnd100k(Math.max(unitPrice, upper))
     return {
-      value: lo === hi ? lo.toLocaleString('en-US') : `${lo.toLocaleString('en-US')}–${hi.toLocaleString('en-US')}`,
-      unit: 'VND',
+      ...(lo === hi
+        ? priceText(lo)
+        : { value: `${lo === 0 ? FREE_LABEL : lo.toLocaleString('en-US')}–${hi.toLocaleString('en-US')}`, unit: 'VND' }),
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
     }
@@ -180,8 +183,9 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (upper != null) {
     return {
-      value: `Up to ${roundVnd100k(upper).toLocaleString('en-US')}`,
-      unit: 'VND',
+      ...(roundVnd100k(upper) === 0
+        ? priceText(0)
+        : { value: `Up to ${roundVnd100k(upper).toLocaleString('en-US')}`, unit: 'VND' }),
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
     }
@@ -189,8 +193,9 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (estAmount != null) {
     return {
-      value: `~${roundVnd100k(estAmount).toLocaleString('en-US')}`,
-      unit: 'VND',
+      ...(roundVnd100k(estAmount) === 0
+        ? priceText(0)
+        : { value: `~${roundVnd100k(estAmount).toLocaleString('en-US')}`, unit: 'VND' }),
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
     }
@@ -198,8 +203,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (unitPrice != null) {
     return {
-      value: roundVnd100k(unitPrice).toLocaleString('en-US'),
-      unit: 'VND',
+      ...priceText(roundVnd100k(unitPrice)),
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
     }
@@ -207,8 +211,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (avgPrice != null) {
     return {
-      value: roundVnd100k(avgPrice).toLocaleString('en-US'),
-      unit: 'VND',
+      ...priceText(roundVnd100k(avgPrice)),
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
     }
@@ -216,8 +219,7 @@ export function resolveActivityPrice(activity, place, diningEstimate = null) {
 
   if (ticketAdult != null) {
     return {
-      value: roundVnd100k(ticketAdult).toLocaleString('en-US'),
-      unit: 'VND',
+      ...priceText(roundVnd100k(ticketAdult)),
       statusLabel: 'Estimated · Unverified',
       statusKey: 'unverified',
     }

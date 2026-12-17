@@ -219,6 +219,9 @@ test('roundVnd100k rounds >= 50,000 up to 100,000 and < 50,000 down to 00,000', 
   assert.equal(fmtMoney(4180952), '4,200,000 VND')
   assert.equal(fmtMoney(2340000), '2,300,000 VND')
   assert.equal(fmtMoney(null), 'Unverified')
+  // 0 VND, also a small price rounded down to 0, reads Free.
+  assert.equal(fmtMoney(0), 'Free')
+  assert.equal(fmtMoney(30000), 'Free')
 })
 
 test('minimum estimate flag and uncounted local transport come from the backend (TPVA-95)', () => {

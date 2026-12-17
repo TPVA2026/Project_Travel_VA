@@ -2,7 +2,7 @@ import { getTokenUser as getPipelineUser } from './authSession.js';
 // TODO(M6): API client for the backend. The browser must never hold third-party API credentials.
 export const API_BASE = import.meta.env?.VITE_API_BASE ?? "/api";
 
-import { roundVnd100k } from "../utils/money.js";
+import { roundVnd100k, vndText } from "../utils/money.js";
 
 export { knownTotal, fmtMoney, roundVnd100k } from "../utils/money.js";
 
@@ -1005,7 +1005,7 @@ export function formatCostRange(range) {
   const roundedMax = max == null ? null : roundVnd100k(max)
   const amount = (value) => value.toLocaleString('en-US')
   if (roundedMax == null) return `From ${amount(roundedMin)} VND`
-  if (roundedMax === roundedMin) return `${amount(roundedMin)} VND`
+  if (roundedMax === roundedMin) return vndText(roundedMin)
   return `${amount(roundedMin)} – ${amount(roundedMax)} VND`
 }
 

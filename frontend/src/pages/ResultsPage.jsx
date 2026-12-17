@@ -1,4 +1,5 @@
 import { getPipelineIdentity } from '../services/pipelineSession.js'
+import { vndText } from '../utils/money.js'
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import {
@@ -73,7 +74,7 @@ function readPendingRequest() {
 
 function money(value) {
   if (value == null) return 'Unverified'
-  return `${Number(value).toLocaleString('en-US')} VND`
+  return vndText(value)
 }
 
 function periodLabel(period) {
