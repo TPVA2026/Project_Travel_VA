@@ -1,0 +1,22 @@
+frontend/src/components/comparison/CandidateComparison.jsx
+  h_a910a13e260132 18
+frontend/src/pages/MyTripsPage.jsx
+  h_a910a13e260132 297,301
+frontend/src/pages/SelectedPlanPage.jsx
+  h_a910a13e260132 151,849,854-856,942,944,948,1026-1027,1076-1081
+frontend/src/pages/m5Flow.test.mjs
+  h_a910a13e260132 633-637,640-678
+frontend/src/services/api.test.mjs
+  h_a910a13e260132 1140-1143,1150-1152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "66bd46fc9503f6fdd88429cff45831ec8f8c84ef",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
