@@ -125,7 +125,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     // Current-step validation only; no API until the final review.
     const initialThreadText = doc.getElementById("request-thread-list").textContent;
     assert.equal(initialThreadText.includes("2 travelers"), false, "Unreached default traveler count is not shown before visiting step 2");
-    assert.equal(initialThreadText.includes("5,000,000"), false, "Unreached default budget is not shown before visiting step 2");
+    assert.equal(initialThreadText.includes("7,000,000"), false, "Unreached default budget is not shown before visiting step 2");
     assert.equal(doc.querySelector(".wizard-chat-header"), null, "Outer TRIP SUMMARY / Your trip so far header is removed");
     assert.equal(doc.querySelectorAll("#request-thread-list .wizard-thread-bubble-pair").length, 4, "All 4 unreached steps render Q+A bubble pairs initially");
     assert.ok(doc.querySelector("#request-thread-list .wizard-thread-bubble-pair.is-active .wizard-chat-current-pill"), "Current step question bubble shows Current pill");
@@ -228,13 +228,13 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(doc.querySelector('[data-testid="budget-tier-suggested"]')?.classList.contains("is-selected"), true);
     assert.equal(doc.querySelector(".budget-per-person-hint")?.textContent, "~3,714,286 VND / traveler");
     await actOn(() => doc.querySelector('[data-testid="budget-tier-economical"]').click());
-    assert.equal(field("budgetAmount").value, "18,000,000");
+    assert.equal(field("budgetAmount").value, "21,000,000");
     assert.equal(doc.querySelector('[data-testid="budget-tier-economical"]')?.classList.contains("is-selected"), true);
     await fill("budgetAmount", "");
     assert.equal(field("budgetAmount").value, "");
     assert.equal(field("budgetScope").value, "group");
     assert.equal(doc.querySelector(".request-scope-segmented"), null);
-    assert.equal(field("budgetSlider").value, "1000000");
+    assert.equal(field("budgetSlider").value, "21000000");
     assert.equal(field("budgetSlider").name, "");
     assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "Budget not set");
     assert.equal(new FormData(form).has("budgetSlider"), false);
@@ -242,20 +242,28 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assertStep(2);
     assert.equal(doc.getElementById("budgetAmount-error").textContent, "This field is required.");
     await actOn(() => field("budgetSlider").dispatchEvent(new dom.window.KeyboardEvent("keyup", { key: "Home", bubbles: true })));
-    assert.equal(field("budgetAmount").value, "1,000,000");
+    assert.equal(field("budgetAmount").value, "21,000,000");
     await fill("budgetAmount", "");
     await actOn(() => field("budgetSlider").dispatchEvent(new dom.window.Event("pointerup", { bubbles: true })));
-    assert.equal(field("budgetAmount").value, "1,000,000");
-    await fill("budgetSlider", "7000000");
-    assert.equal(field("budgetAmount").value, "7,000,000");
-    assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "7,000,000 VND");
-    await fill("budgetAmount", "2234567");
-    assert.equal(field("budgetSlider").value, "2000000");
-    // Standard slider range is 1,000,000..80,000,000 VND (step 1,000,000).
-    assert.equal(field("budgetSlider").min, "1000000");
+    assert.equal(field("budgetAmount").value, "21,000,000");
+    await fill("budgetSlider", "27000000");
+    assert.equal(field("budgetAmount").value, "27,000,000");
+    assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "27,000,000 VND");
+    await fill("budgetAmount", "22345678");
+    assert.equal(field("budgetSlider").value, "22000000");
+    // Standard slider range starts at 3,000,000 per traveler (21,000,000 for 7 travelers)..80,000,000 VND (step 1,000,000).
+    assert.equal(field("budgetSlider").min, "21000000");
     assert.equal(field("budgetSlider").max, "80000000");
+    assert.equal(doc.querySelector(".budget-range-labels").textContent, "21,000,000 VND80,000,000 VND");
+    await fill("travelerCount", "1");
+    assert.equal(field("budgetSlider").min, "3000000");
+    assert.equal(doc.querySelector(".budget-range-labels").textContent, "3,000,000 VND80,000,000 VND");
+    await fill("travelerCount", "2");
+    assert.equal(field("budgetSlider").min, "6000000");
+    assert.equal(doc.querySelector(".budget-range-labels").textContent, "6,000,000 VND80,000,000 VND");
+    await fill("travelerCount", "7");
     assert.equal(field("budgetSlider").step, "1000000");
-    assert.equal(doc.querySelector(".budget-range-labels").textContent, "1,000,000 VND80,000,000 VND");
+    assert.equal(doc.querySelector(".budget-range-labels").textContent, "21,000,000 VND80,000,000 VND");
     await fill("budgetAmount", "45,678,901");
     assert.equal(field("budgetSlider").max, "80000000");
     assert.equal(field("budgetSlider").value, "45000000");
@@ -269,8 +277,8 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(field("budgetSlider").max, "123456789");
     assert.equal(field("budgetSlider").value, "123000000");
     assert.equal(buildPayload(new FormData(form)).budget.amount, 123000000);
-    await fill("budgetSlider", "12000000");
-    assert.equal(field("budgetAmount").value, "12,000,000");
+    await fill("budgetSlider", "25000000");
+    assert.equal(field("budgetAmount").value, "25,000,000");
     assert.equal(field("budgetSlider").max, "123456789", "Sliding must not shrink its own range");
     await fill("budgetAmount", "");
     assert.equal(field("budgetSlider").max, "80000000", "Clearing the amount returns to the standard range");
@@ -282,13 +290,13 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     }
     await click("Next");
     assertStep(2, "Invalid budget blocks Next");
-    await fill("budgetAmount", "999000");
-    assert.equal(clientErrors(new FormData(form)).budgetAmount, "Enter at least 1,000,000 VND.");
+    await fill("budgetAmount", "20999000");
+    assert.equal(clientErrors(new FormData(form)).budgetAmount, "Enter at least 21,000,000 VND.");
     await click("Next");
-    assertStep(2, "Budget below 1,000,000 stays on this question");
-    await fill("budgetAmount", "1000000");
-    await fill("budgetAmount", "7654000");
-    assert.equal(field("budgetAmount").value, "7,654,000", "Comma formatting happens live on input");
+    assertStep(2, "Budget below 21,000,000 for 7 travelers stays on this question");
+    await fill("budgetAmount", "21000000");
+    await fill("budgetAmount", "27654000");
+    assert.equal(field("budgetAmount").value, "27,654,000", "Comma formatting happens live on input");
     assert.equal(field("budgetSlider").max, "80000000");
     assert.equal(apiCalls(), 0, "No API call before the final review");
     await click("Next");
@@ -378,7 +386,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
       "Going to": "Not chosen. We'll suggest destinations based on your trip.",
       When: `${showDate(startCross)} – ${showDate(endCross)} · ${MAX_TRIP_DAYS} days`,
       Travelers: "7 travelers",
-      Budget: "7,000,000 VND",
+      Budget: "27,000,000 VND",
       "Travel style": "Culture, Nature",
       "Trip pace": "Balanced",
       "Extra description": "We love seafood.\nOne of us is an older adult.",
@@ -432,8 +440,8 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     await click("Next");
     assertStep(1, "Thread edit returns to the dates question we left");
     for (let index = 2; index <= 4; index += 1) { await click("Next"); assertStep(index); }
-    assert.equal(field("budgetAmount").value, "7,000,000");
-    assert.equal(field("budgetSlider").value, "7000000");
+    assert.equal(field("budgetAmount").value, "27,000,000");
+    assert.equal(field("budgetSlider").value, "27000000");
     assert.equal(field("tripDescription").value, "We love seafood and prefer taxis.");
 
     // Editing from review still validates the edited question before returning.
@@ -535,7 +543,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
       durationDays: MAX_TRIP_DAYS,
       departureLocation: "Hue",
       travelers: { count: 7 },
-      budget: { amount: 7000000, currency: "VND", scope: "group" },
+      budget: { amount: 27000000, currency: "VND", scope: "group" },
       preferences: { interests: [{ type: "culture" }, { type: "nature" }] },
       additionalRequirements: "We love seafood and prefer taxis.",
     });
@@ -559,7 +567,7 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     const hydratedRows = Object.fromEntries([...doc.querySelectorAll(".request-review > div")].map(row => [row.querySelector("dt").textContent, row.querySelector("dd").textContent]));
     assert.equal(hydratedRows["Leaving from"], "Hue");
     assert.equal(hydratedRows.Travelers, "7 travelers");
-    assert.equal(hydratedRows.Budget, "7,000,000 VND");
+    assert.equal(hydratedRows.Budget, "27,000,000 VND");
     assert.equal(hydratedRows["Travel style"], "Culture, Nature");
     assert.equal(hydratedRows["Trip pace"], "Balanced");
     assert.equal(hydratedRows["Extra description"], "We love seafood and prefer taxis.");
@@ -582,10 +590,11 @@ test("M1 one-question request flow: steps, validation, budget, dates, review and
     assert.equal(field("durationDays").value, "2");
     assert.equal(field("endDate").value, addDaysIso(today, 1));
     assert.equal(field("travelerCount").value, "2");
-    assert.equal(field("budgetAmount").value, "5,000,000");
-    assert.equal(field("budgetSlider").value, "5000000");
+    assert.equal(field("budgetAmount").value, "7,000,000");
+    assert.equal(field("budgetSlider").value, "7000000");
+    assert.equal(field("budgetSlider").min, "6000000");
     assert.equal(field("budgetSlider").max, "80000000");
-    assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "5,000,000 VND");
+    assert.equal(field("budgetSlider").getAttribute("aria-valuetext"), "7,000,000 VND");
     assert.equal(clean.querySelector('[name="periodMode"]'), null);
     assert.equal(clean.querySelector(".request-draft-note"), null);
     assert.equal(doc.getElementById("request-describe-count").textContent, `0 / ${ADDITIONAL_REQUIREMENTS_MAX}`);

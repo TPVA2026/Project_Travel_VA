@@ -95,16 +95,17 @@ assert.equal(normalizeBudgetInput("5.000.000"), "5000000");
 assert.equal(normalizeBudgetInput("5 000 000"), "5000000");
 assert.equal(normalizeBudgetInput(" 5.000.000 "), "5000000");
 assert.equal(normalizeBudgetInput("5, 000, 000"), "5000000");
-assert.equal(buildPayload(form({ ...valid, budgetAmount: "5.000.000" })).budget.amount, 5000000);
-assert.equal(buildPayload(form({ ...valid, budgetAmount: "5 000 000" })).budget.amount, 5000000);
-assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "5.000.000" })), {});
-assert.equal(buildPayload(form({ ...valid, budgetAmount: "5,000,000" })).budget.amount, 5000000);
-assert.equal(buildPayload(form({ ...valid, budgetAmount: "3987654" })).budget.amount, 3000000);
-assert.equal(clientErrors(form({ ...valid, budgetAmount: "500" })).budgetAmount, "Enter at least 1,000,000 VND.");
-assert.equal(clientErrors(form({ ...valid, budgetAmount: "999999" })).budgetAmount, "Enter at least 1,000,000 VND.");
-assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "1000000" })), {});
-assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "2000000" })), {});
-assert.deepEqual(clientErrors(form({ ...valid, budgetAmount: "5,000,000" })), {});
+assert.equal(buildPayload(form({ ...valid, travelerCount: "1", budgetAmount: "5.000.000" })).budget.amount, 5000000);
+assert.equal(buildPayload(form({ ...valid, travelerCount: "1", budgetAmount: "5 000 000" })).budget.amount, 5000000);
+assert.deepEqual(clientErrors(form({ ...valid, travelerCount: "1", budgetAmount: "5.000.000" })), {});
+assert.equal(buildPayload(form({ ...valid, travelerCount: "1", budgetAmount: "5,000,000" })).budget.amount, 5000000);
+assert.equal(buildPayload(form({ ...valid, travelerCount: "1", budgetAmount: "3987654" })).budget.amount, 3000000);
+assert.equal(clientErrors(form({ ...valid, travelerCount: "1", budgetAmount: "500" })).budgetAmount, "Enter at least 3,000,000 VND.");
+assert.equal(clientErrors(form({ ...valid, travelerCount: "1", budgetAmount: "2999999" })).budgetAmount, "Enter at least 3,000,000 VND.");
+assert.deepEqual(clientErrors(form({ ...valid, travelerCount: "1", budgetAmount: "3000000" })), {});
+assert.equal(clientErrors(form({ ...valid, travelerCount: "2", budgetAmount: "5000000" })).budgetAmount, "Enter at least 6,000,000 VND.");
+assert.deepEqual(clientErrors(form({ ...valid, travelerCount: "2", budgetAmount: "6000000" })), {});
+assert.deepEqual(clientErrors(form({ ...valid, travelerCount: "2", budgetAmount: "7,000,000" })), {});
 assert.equal(formatBudgetInput("0"), "0");
 for (const invalid of ["5,00,000", "-1", "1.5", "abc"]) {
   assert.equal(formatBudgetInput(invalid), invalid);
@@ -444,16 +445,16 @@ assert.equal(isSoloTravelerCount("1.5"), false);
   const baseFallback = computeFallbackBudgetSuggestion({ destination: "", departure: "", durationDays: 2, travelers: 2 });
   assert.equal(baseFallback.basis, "reference_band");
   assert.equal(baseFallback.currency, "VND");
-  assert.equal(baseFallback.recommendedAmountVnd, 5_000_000);
+  assert.equal(baseFallback.recommendedAmountVnd, 7_000_000);
   assert.deepEqual(baseFallback.tiers.map(t => t.id), ["economical", "suggested", "comfortable"]);
-  assert.deepEqual(baseFallback.tiers.map(t => t.amountVnd), [3_000_000, 5_000_000, 7_000_000]);
+  assert.deepEqual(baseFallback.tiers.map(t => t.amountVnd), [6_000_000, 7_000_000, 8_000_000]);
   assert.ok(baseFallback.tiers[0].amountVnd < baseFallback.tiers[1].amountVnd && baseFallback.tiers[1].amountVnd < baseFallback.tiers[2].amountVnd);
 
   const soloShort = computeFallbackBudgetSuggestion({ destination: "Huế", departure: "Huế", durationDays: 1, travelers: 1 });
-  assert.deepEqual(soloShort.tiers.map(t => t.amountVnd), [1_000_000, 2_000_000, 3_000_000]);
+  assert.deepEqual(soloShort.tiers.map(t => t.amountVnd), [3_000_000, 4_000_000, 5_000_000]);
 
   const intercity = computeFallbackBudgetSuggestion({ destination: "Đà Nẵng", departure: "Hà Nội", durationDays: 2, travelers: 2 });
-  assert.deepEqual(intercity.tiers.map(t => t.amountVnd), [4_000_000, 7_000_000, 10_000_000]);
+  assert.deepEqual(intercity.tiers.map(t => t.amountVnd), [6_000_000, 7_000_000, 10_000_000]);
   assert.equal(intercity.recommendedAmountVnd, 7_000_000);
 
   assert.ok(valueErrors(form({ ...valid, tripName: "a".repeat(TRIP_NAME_MAX + 1) })).tripName);

@@ -116,6 +116,7 @@ export function computeFallbackBudgetSuggestion({
   const normDep = normalizePlaceToken(departure);
   const isIntercity = Boolean(normDest && normDep && normDest !== normDep);
 
+  const minBudget = minBudgetVndForTravelers(count);
   const perDayPerTraveler = [850_000, 1_250_000, 1_850_000];
   const intercityPerTraveler = [500_000, 800_000, 1_400_000];
 
@@ -124,9 +125,9 @@ export function computeFallbackBudgetSuggestion({
     const raw =
       perDayPerTraveler[i] * days * count +
       (isIntercity ? intercityPerTraveler[i] * count : 0);
-    let amountVnd = Math.max(MIN_BUDGET_VND, Math.round(raw / 1_000_000) * 1_000_000);
+    let amountVnd = Math.max(minBudget, Math.round(raw / BUDGET_STEP_VND) * BUDGET_STEP_VND);
     if (snapped.length > 0 && amountVnd <= snapped[snapped.length - 1]) {
-      amountVnd = snapped[snapped.length - 1] + 1_000_000;
+      amountVnd = snapped[snapped.length - 1] + BUDGET_STEP_VND;
     }
     snapped.push(amountVnd);
   }
@@ -406,7 +407,39 @@ function filledWrong(value, bad) {
   return value !== "" && value != null && bad(Number(value));
 }
 
-export const MIN_BUDGET_VND = 1_000_000;
+export const BUDGET_STEP_VND = 1_000_000;
+export const MIN_BUDGET_VND = 3_000_000;
+
+export function minBudgetVndForTravelers(travelerCount) {
+  const count = Number(String(travelerCount ?? "").trim());
+  const travelers = Number.isInteger(count) && count >= 1 ? count : 1;
+  return travelers * MIN_BUDGET_VND;
+}
+
+export function clampBudgetSuggestionToMin(suggestion, minBudget) {
+  if (!suggestion || !Array.isArray(suggestion.tiers) || suggestion.tiers.length === 0) return suggestion;
+  const floor = Number(minBudget) || MIN_BUDGET_VND;
+  const count = Number(suggestion.travelers) || 1;
+  const tiers = [];
+  for (const tier of suggestion.tiers) {
+    let amountVnd = Math.max(floor, Number(tier.amountVnd) || floor);
+    if (tiers.length > 0 && amountVnd <= tiers[tiers.length - 1].amountVnd) {
+      amountVnd = tiers[tiers.length - 1].amountVnd + BUDGET_STEP_VND;
+    }
+    tiers.push({
+      ...tier,
+      amountVnd,
+      perPersonVnd: Math.round(amountVnd / count),
+    });
+  }
+  return {
+    ...suggestion,
+    tiers,
+    minAmountVnd: tiers[0].amountVnd,
+    recommendedAmountVnd: tiers[1]?.amountVnd ?? tiers[0].amountVnd,
+    maxAmountVnd: tiers[tiers.length - 1].amountVnd,
+  };
+}
 
 export function valueErrors(data) {
   const errors = {};
@@ -439,11 +472,12 @@ export function valueErrors(data) {
   } else if (filledWrong(data.get("travelerCount"), (n) => n > MAX_TRAVELERS)) {
     errors.travelerCount = `Traveler count must be ${MAX_TRAVELERS} or fewer.`;
   }
+  const minBudget = minBudgetVndForTravelers(data.get("travelerCount"));
   const budget = normalizeBudgetInput(data.get("budgetAmount"));
   if (budget !== "" && (!/^\d+$/.test(budget) || !Number.isSafeInteger(Number(budget)))) {
     errors.budgetAmount = "Budget must be a whole number of VND.";
-  } else if (/^\d+$/.test(budget) && Number(budget) < MIN_BUDGET_VND) {
-    errors.budgetAmount = "Enter at least 1,000,000 VND.";
+  } else if (/^\d+$/.test(budget) && Number(budget) < minBudget) {
+    errors.budgetAmount = `Enter at least ${formatBudgetInput(String(minBudget))} VND.`;
   }
   for (const [type] of INTERESTS) {
     const priority = data.get(`${type}Priority`);
@@ -631,8 +665,8 @@ function thousandVnd(value) {
   const raw = normalizeBudgetInput(value);
   if (!/^\d+$/.test(raw)) return raw;
   const amount = Number(raw);
-  if (!Number.isSafeInteger(amount) || amount < MIN_BUDGET_VND) return raw;
-  return String(Math.floor(amount / 1_000_000) * 1_000_000);
+  if (!Number.isSafeInteger(amount) || amount < BUDGET_STEP_VND) return raw;
+  return String(Math.floor(amount / BUDGET_STEP_VND) * BUDGET_STEP_VND);
 }
 
 export function formatBudgetInput(value) {

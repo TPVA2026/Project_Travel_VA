@@ -5,9 +5,9 @@ import { BusIllustration } from "../common/Illustrations.jsx";
 import ProvinceInput from "./ProvinceInput.jsx";
 import { fetchBudgetSuggestion, saveTripForResults, validateTravelRequest } from "../../services/api";
 import { resetPipelineSession } from "../../services/pipelineSession.js";
-import { buildPayload, clientErrors, serverFieldErrors, valueErrors, progressOf, formatBudgetInput, normalizeBudgetInput, inclusiveDays, isSoloTravelerCount, ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, tripLimitHint, startDateBounds, isValidTripDays, endDateFromLength, formatReturnLabel, formatBangkokDate, isIsoDate, MIN_BUDGET_VND, INTERESTS, TRIP_PACES, DEFAULT_TRIP_PACE, paceLabel, extractPaceFromRequirements, localTodayIso, localYearMonth, addDaysIso, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion } from "./travelRequest";
+import { buildPayload, clientErrors, serverFieldErrors, valueErrors, progressOf, formatBudgetInput, normalizeBudgetInput, inclusiveDays, isSoloTravelerCount, ADDITIONAL_REQUIREMENTS_MAX, MAX_TRIP_DAYS, MAX_TRAVELERS, tripLimitHint, startDateBounds, isValidTripDays, endDateFromLength, formatReturnLabel, formatBangkokDate, isIsoDate, BUDGET_STEP_VND, MIN_BUDGET_VND, minBudgetVndForTravelers, clampBudgetSuggestionToMin, INTERESTS, TRIP_PACES, DEFAULT_TRIP_PACE, paceLabel, extractPaceFromRequirements, localTodayIso, localYearMonth, addDaysIso, REVIEW_STEP, DEFAULT_DURATION_DAYS, DEFAULT_TRAVELER_COUNT, TRIP_NAME_MAX, generateTripId, defaultTripName, formatPerPersonHint, computeFallbackBudgetSuggestion } from "./travelRequest";
 
-// The slider's standard range is 1,000,000..80,000,000 VND. It is not a limit on valid budget
+// The slider's standard range starts at 3,000,000 VND per traveler up to 80,000,000 VND (widening if needed). It is not a limit on valid budget
 // input: a larger exact amount typed by hand widens the range so the slider can show it.
 export const BUDGET_SLIDER_MAX = 80_000_000;
 const WIZARD_DRAFT_KEY = "tpva-wizard-draft";
@@ -54,7 +54,7 @@ const QUICK_EXAMPLES = [
     offsetDays: 7,
     durationDays: "2",
     travelerCount: "2",
-    budgetAmount: 5_000_000,
+    budgetAmount: 6_000_000,
     budgetScope: "group",
     interests: ["sightseeing", "relaxation"],
     tripPace: "balanced",
@@ -332,7 +332,8 @@ function hydrateFromSaved(saved) {
   const rawAmount = saved.budget?.amount;
   const validAmount = Number.isSafeInteger(Number(rawAmount)) && Number(rawAmount) > 0;
   const amountNum = validAmount ? Number(rawAmount) : 0;
-  const snapped = validAmount ? Math.max(MIN_BUDGET_VND, Math.floor(amountNum / 1_000_000) * 1_000_000) : MIN_BUDGET_VND;
+  const minBudget = minBudgetVndForTravelers(countStr);
+  const snapped = validAmount ? Math.max(minBudget, Math.floor(amountNum / BUDGET_STEP_VND) * BUDGET_STEP_VND) : minBudget;
   const { pace, cleanedText } = extractPaceFromRequirements(saved.additionalRequirements);
   const savedTripName = String(saved.tripName ?? "");
   return {
@@ -399,8 +400,8 @@ function readWizardDraft() {
         tripPace: String(parsed.values.tripPace ?? DEFAULT_TRIP_PACE),
         additionalRequirements: String(parsed.values.additionalRequirements ?? parsed.descriptionDraft ?? ""),
       },
-      budgetSliderValue: Number.isFinite(Number(parsed.budgetSliderValue)) ? Number(parsed.budgetSliderValue) : MIN_BUDGET_VND,
-      budgetSliderMax: Number.isFinite(Number(parsed.budgetSliderMax)) ? Math.max(BUDGET_SLIDER_MAX, Number(parsed.budgetSliderMax)) : BUDGET_SLIDER_MAX,
+      budgetSliderValue: Number.isFinite(Number(parsed.budgetSliderValue)) ? Number(parsed.budgetSliderValue) : minBudgetVndForTravelers(parsed.values.travelerCount),
+      budgetSliderMax: Number.isFinite(Number(parsed.budgetSliderMax)) ? Math.max(BUDGET_SLIDER_MAX, minBudgetVndForTravelers(parsed.values.travelerCount), Number(parsed.budgetSliderMax)) : Math.max(BUDGET_SLIDER_MAX, minBudgetVndForTravelers(parsed.values.travelerCount)),
       budgetIsSet: Boolean(parsed.budgetIsSet),
       budgetTouched: Boolean(parsed.budgetTouched),
       tripNameTouched: Boolean(parsed.tripNameTouched),
@@ -431,8 +432,9 @@ export default function TravelForm({ onValidated } = {}) {
   });
   const [budgetSliderValue, setBudgetSliderValue] = useState(() => {
     if (initialData?.budgetSliderValue) return initialData.budgetSliderValue;
+    const minBudget = minBudgetVndForTravelers(formSeed.travelerCount);
     const raw = Number(normalizeBudgetInput(formSeed.budgetAmount));
-    return Number.isSafeInteger(raw) && raw >= MIN_BUDGET_VND ? raw : MIN_BUDGET_VND;
+    return Number.isSafeInteger(raw) && raw >= minBudget ? raw : minBudget;
   });
   const [budgetSliderMax, setBudgetSliderMax] = useState(() => initialData?.budgetSliderMax ?? BUDGET_SLIDER_MAX);
   const [budgetIsSet, setBudgetIsSet] = useState(() => initialData?.budgetIsSet ?? Boolean(formSeed.budgetAmount));
@@ -629,11 +631,13 @@ export default function TravelForm({ onValidated } = {}) {
       ? parsedTravelers
       : Number(DEFAULT_TRAVELER_COUNT);
 
-    const applySuggestion = (nextSuggestion) => {
+    const applySuggestion = (rawSuggestion) => {
+      const minBudget = minBudgetVndForTravelers(effectiveTravelers);
+      const nextSuggestion = clampBudgetSuggestionToMin(rawSuggestion, minBudget);
       setBudgetSuggestion(nextSuggestion);
       if (budgetTouchedRef.current) return;
       const rec = Number(nextSuggestion?.recommendedAmountVnd);
-      if (!Number.isFinite(rec) || rec < MIN_BUDGET_VND) return;
+      if (!Number.isFinite(rec) || rec < minBudget) return;
       const formatted = formatBudgetInput(String(rec));
       const budgetInput = formRef.current?.elements.namedItem("budgetAmount");
       if (budgetInput && budgetInput.value !== formatted) {
@@ -702,14 +706,15 @@ export default function TravelForm({ onValidated } = {}) {
       tripName: tripNameTouchedRef.current ? String(data.get("tripName") ?? "") : "",
       interests: data.getAll("interest"),
     }));
+    const minBudget = minBudgetVndForTravelers(data.get("travelerCount"));
     const amount = normalizeBudgetInput(data.get("budgetAmount"));
     const validBudget = /^\d+$/.test(amount) && Number.isSafeInteger(Number(amount));
     setBudgetIsSet(validBudget);
     if (validBudget || amount === "") {
-      const snapped = validBudget ? Math.floor(Number(amount) / 1_000_000) * 1_000_000 : MIN_BUDGET_VND;
-      setBudgetSliderValue(Math.max(MIN_BUDGET_VND, snapped));
+      const snapped = validBudget ? Math.floor(Number(amount) / BUDGET_STEP_VND) * BUDGET_STEP_VND : minBudget;
+      setBudgetSliderValue(Math.max(minBudget, snapped));
     }
-    if (resizeBudgetRange) setBudgetSliderMax(Math.max(BUDGET_SLIDER_MAX, validBudget ? Number(amount) : 0));
+    if (resizeBudgetRange) setBudgetSliderMax(Math.max(BUDGET_SLIDER_MAX, minBudget, validBudget ? Number(amount) : 0));
   }
 
   function syncComputedEnd(form) {
@@ -1037,6 +1042,9 @@ export default function TravelForm({ onValidated } = {}) {
     ["Trip pace", currentPaceLabel, STYLE, "pace", '.request-pace-card[aria-checked="true"], input[name="tripPace"]:checked'],
   ];
   const currentBudgetNum = Number(normalizeBudgetInput(values.budgetAmount));
+  const minBudgetVnd = minBudgetVndForTravelers(values.travelerCount);
+  const effectiveBudgetSliderMax = Math.max(budgetSliderMax, minBudgetVnd);
+  const effectiveBudgetSliderValue = Math.min(effectiveBudgetSliderMax, Math.max(minBudgetVnd, budgetSliderValue));
   const perPersonHint = formatPerPersonHint(values.budgetAmount, values.travelerCount);
   const nextLabel = returnStep === REVIEW ? "Back to review" : "Next";
   const hasTypedRoute = Boolean(values.departureLocation?.trim() || values.destination?.trim());
@@ -1219,14 +1227,14 @@ export default function TravelForm({ onValidated } = {}) {
                 </div>
               </div>
               <div className="budget-amount-row">
-                <input id="budgetAmount" name="budgetAmount" type="text" inputMode="numeric" defaultValue={formSeed.budgetAmount ?? ""} placeholder="e.g. 5,000,000" onBlur={event => { const shown = formatBudgetInput(event.currentTarget.value); if (shown !== event.currentTarget.value) setControl("budgetAmount", shown); }} required {...described("budgetAmount", null, "request-tile-input")} />
+                <input id="budgetAmount" name="budgetAmount" type="text" inputMode="numeric" defaultValue={formSeed.budgetAmount ?? ""} placeholder={`e.g. ${formatBudgetInput(String(minBudgetVnd))}`} onBlur={event => { const shown = formatBudgetInput(event.currentTarget.value); if (shown !== event.currentTarget.value) setControl("budgetAmount", shown); }} required {...described("budgetAmount", null, "request-tile-input")} />
                 {perPersonHint && (
                   <p className="budget-per-person-hint" aria-live="polite">{perPersonHint}</p>
                 )}
               </div>
               <StepError name="budgetAmount" error={errors.budgetAmount} />
-              <input id="budgetSlider" type="range" min={MIN_BUDGET_VND} max={budgetSliderMax} step="1000000" value={budgetSliderValue} onChange={slideBudget} onPointerUp={slideBudget} onKeyUp={event => { if (["Home", "End", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "PageUp", "PageDown"].includes(event.key)) slideBudget(event); }} aria-label="Budget slider (VND)" aria-valuetext={budgetIsSet ? `${formatBudgetInput(budgetSliderValue)} VND` : "Budget not set"} aria-describedby={errors.budgetAmount ? "budgetAmount-error" : undefined} />
-              <div className="budget-range-labels" aria-hidden="true"><span>{formatBudgetInput(MIN_BUDGET_VND)} VND</span><span>{formatBudgetInput(budgetSliderMax)} VND</span></div>
+              <input id="budgetSlider" type="range" min={minBudgetVnd} max={effectiveBudgetSliderMax} step={BUDGET_STEP_VND} value={effectiveBudgetSliderValue} onChange={slideBudget} onPointerUp={slideBudget} onKeyUp={event => { if (["Home", "End", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "PageUp", "PageDown"].includes(event.key)) slideBudget(event); }} aria-label="Budget slider (VND)" aria-valuetext={budgetIsSet ? `${formatBudgetInput(effectiveBudgetSliderValue)} VND` : "Budget not set"} aria-describedby={errors.budgetAmount ? "budgetAmount-error" : undefined} />
+              <div className="budget-range-labels" aria-hidden="true"><span>{formatBudgetInput(String(minBudgetVnd))} VND</span><span>{formatBudgetInput(String(effectiveBudgetSliderMax))} VND</span></div>
               <input type="hidden" name="budgetScope" value={isSoloTravelerCount(values.travelerCount) ? "perPerson" : "group"} readOnly />
             </div>
           </>)}
