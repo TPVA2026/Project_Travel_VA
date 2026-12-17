@@ -87,10 +87,10 @@ function addsToOverBudget(cost, currentCost) {
   return !(Number(cost.known_total) <= Number(currentCost.known_total))
 }
 
-/** null = hide it (closed then, or pushes the trip over budget). Otherwise { curated, notes }. */
+/** null = hide it (closed then, or pushes the trip over budget). Otherwise { notes }. */
 export function assessAlternative({ evaluation, editedPlan, dayNumber, activityId, stopIndex, placeId, currentCost }) {
   if (!evaluation) {
-    return { curated: false, notes: ['Could not be checked against your schedule and budget.'] }
+    return { notes: ['Could not be checked against your schedule and budget.'] }
   }
   const day = findDay(editedPlan, dayNumber)
   const activity = findActivity(day, activityId, stopIndex)
@@ -117,8 +117,7 @@ export function assessAlternative({ evaluation, editedPlan, dayNumber, activityI
     reason?.code === 'TRANSFER_GAP' && reason.status === 'UNVERIFIED' &&
     (String(reason.fromPlaceId) === id || String(reason.toPlaceId) === id))
   if (travelUnknown) notes.push('Travel time not available.')
-  const unique = [...new Set(notes)]
-  return { curated: unique.length === 0, notes: unique }
+  return { notes: [...new Set(notes)] }
 }
 
 /**
@@ -139,11 +138,9 @@ export async function assessDiningAlternatives({
     const assessment = assessAlternative({
       evaluation, editedPlan: edit.plan, dayNumber, activityId, stopIndex, placeId: place.id, currentCost,
     })
-    if (!assessment) return null
-    const curated = assessment.curated && place.nearCurrentStop === true
-    return { ...place, assessment: { ...assessment, curated } }
+    return assessment && { ...place, assessment }
   }))
   return checked
     .filter(Boolean)
-    .sort((a, b) => Number(b.assessment.curated) - Number(a.assessment.curated))
+    .sort((a, b) => Number(b.curated === true) - Number(a.curated === true))
 }

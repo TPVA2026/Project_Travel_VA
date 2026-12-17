@@ -1,7 +1,8 @@
 import { resolvePlaceCoords } from '../data/curatedPlaceCoords.js'
 
-// In Change, only places this close to the stop being replaced can be Curated.
+// Curated in Change: close to the stop being replaced and not much more expensive.
 export const CURATED_MAX_DISTANCE_KM = 4
+export const CURATED_MAX_EXTRA_PRICE_VND = 100000
 
 const SIGHTSEEING_TYPES = new Set(['sightseeing', 'attraction'])
 const DINING_TYPES = new Set(['dining', 'meal'])
@@ -188,7 +189,14 @@ function isNearCoords(from, place) {
     haversineKm(from.lat, from.lng, to.lat, to.lng) <= CURATED_MAX_DISTANCE_KM
 }
 
-/** Places that can replace a stop. `nearCurrentStop` only decides the Curated label. */
+/** Per-person prices; false when either one is missing. A cheaper place always passes. */
+function isPriceClose(fromPrice, toPrice) {
+  const from = finiteNumberOrUndefined(fromPrice)
+  const to = finiteNumberOrUndefined(toPrice)
+  return from !== undefined && to !== undefined && to <= from + CURATED_MAX_EXTRA_PRICE_VND
+}
+
+/** Places that can replace a stop. `curated` compares each one with the stop being replaced. */
 export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], options = {}) {
   const day = findDay(plan, dayNumber)
   const activity = day ? findActivity(day, activityId, options?.stopIndex ?? null) : null
@@ -202,6 +210,7 @@ export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], 
     (place) => String(place?.id) === currentId
   )
   const currentCoords = exactCoords(currentId, currentPlace, activity)
+  const currentPrice = currentPlace ? currentPlace.priceVnd : activity.estimatedCostVnd
   const visit = { date: day.date, endTime: activity.endTime || activity.end }
 
   return (Array.isArray(catalog) ? catalog : [])
@@ -217,7 +226,10 @@ export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], 
       if (diff !== 0) return diff
       return String(a.name || '').localeCompare(String(b.name || ''))
     })
-    .map((place) => ({ ...place, nearCurrentStop: isNearCoords(currentCoords, place) }))
+    .map((place) => ({
+      ...place,
+      curated: isNearCoords(currentCoords, place) && isPriceClose(currentPrice, place.priceVnd),
+    }))
 }
 
 function finiteNumberOrUndefined(value) {

@@ -61,7 +61,7 @@ test('closed and over-budget restaurants are hidden, far and incomplete ones sta
   }
   const list = await assessDiningAlternatives({
     request: {}, plan, dayNumber: 1, activityId: 'A2',
-    alternatives: [...Object.keys(outcomes), 'ERROR'].map((id) => ({ id, name: id, type: 'dining', nearCurrentStop: true })),
+    alternatives: [...Object.keys(outcomes), 'ERROR'].map((id) => ({ id, name: id, type: 'dining', curated: id === 'FAR' })),
     evaluate: async (_, edited) => {
       const id = edited.days[0].activities[1].placeId
       if (!outcomes[id]) throw new Error('offline')
@@ -69,35 +69,35 @@ test('closed and over-budget restaurants are hidden, far and incomplete ones sta
     },
   })
   const byId = Object.fromEntries(list.map((place) => [place.id, place.assessment]))
-  assert.deepEqual(Object.keys(byId), ['GOOD', 'FAR', 'NOPRICE', 'NOHOURS', 'ERROR'])
-  assert.deepEqual(byId.GOOD, { curated: true, notes: [] })
-  assert.ok(Object.entries(byId).every(([id, value]) => id === 'GOOD' || (!value.curated && value.notes.length > 0)))
+  assert.deepEqual(Object.keys(byId), ['FAR', 'NOPRICE', 'NOHOURS', 'GOOD', 'ERROR'])
+  assert.deepEqual(byId.GOOD, { notes: [] })
+  assert.ok(Object.entries(byId).every(([id, value]) => id === 'GOOD' || value.notes.length > 0))
+  // The label does not depend on these checks, and a Curated place keeps its notes.
+  assert.equal(list[0].curated, true)
   assert.match(byId.FAR.notes[0], /Far from your route/)
   assert.match(byId.NOPRICE.notes[0], /Price not available/)
   assert.match(byId.NOHOURS.notes[0], /Opening hours not available/)
 })
 
-test('only places within 4 km of the replaced stop can be Curated; others stay listed', async () => {
+test('Curated needs at most 4 km and at most 100,000 VND more than the replaced stop', () => {
   // 0.01 degree of latitude is about 1.11 km.
-  const at = (id, latitude) => ({ id, name: id, type: 'dining', latitude, longitude: 107.58 })
+  const at = (id, latitude, priceVnd, extra = {}) => ({
+    id, name: id, type: 'dining', latitude, longitude: 107.58, priceVnd, ...extra,
+  })
   const catalog = [
-    at('R0', 16.46), at('NEAR', 16.49), at('JUST_IN', 16.4959), at('JUST_OUT', 16.4961),
-    { id: 'NOCOORDS', name: 'NOCOORDS', type: 'dining' },
+    at('R0', 16.46, 150000),
+    at('LIMITS', 16.4959, 250000), at('CHEAP', 16.47, 0), at('OTM_1', 16.47, 150000),
+    at('TOO_FAR', 16.4961, 150000), at('TOO_DEAR', 16.47, 250001),
+    at('NOPRICE', 16.47, null), at('NOCOORDS', undefined, 150000), at('NOHOURS', 16.47, 150000, { openingHours: null }),
   ]
-  const run = async (places) => {
-    const alternatives = getValidAlternatives(plan, 1, 'A2', places)
-    const list = await assessDiningAlternatives({
-      request: {}, plan, dayNumber: 1, activityId: 'A2', alternatives, evaluate: async () => result('FEASIBLE'),
-    })
-    return Object.fromEntries(list.map((place) => [place.id, place.assessment]))
+  const run = (places) => getValidAlternatives(plan, 1, 'A2', places)
+  const list = run(catalog)
+  assert.equal(list.length, 8)
+  assert.deepEqual(list.filter((place) => place.curated).map((place) => place.id).sort(), ['CHEAP', 'LIMITS', 'NOHOURS', 'OTM_1'])
+  // The replaced stop has no price or no coordinates: nothing can be compared.
+  for (const missing of [{ priceVnd: null }, { latitude: null }]) {
+    assert.ok(run([{ ...catalog[0], ...missing }, ...catalog.slice(1)]).every((place) => !place.curated))
   }
-  const byId = await run(catalog)
-  assert.deepEqual(Object.keys(byId).filter((id) => byId[id].curated).sort(), ['JUST_IN', 'NEAR'])
-  assert.deepEqual(byId.JUST_OUT, { curated: false, notes: [] })
-  assert.equal(byId.NOCOORDS.curated, false)
-  // The replaced stop has no exact coordinates: distance cannot be confirmed.
-  const unknownOrigin = await run([{ ...catalog[0], latitude: null }, ...catalog.slice(1)])
-  assert.ok(Object.values(unknownOrigin).every((value) => !value.curated))
 })
 
 test('when the trip is already over budget, cheaper restaurants stay visible', async () => {
@@ -108,7 +108,6 @@ test('when the trip is already over budget, cheaper restaurants stay visible', a
     evaluate: async (_, edited) => over(edited.days[0].activities[1].placeId === 'CHEAP' ? 400 : 600),
   })
   assert.deepEqual(list.map((place) => place.id), ['CHEAP'])
-  assert.equal(list[0].assessment.curated, false)
 })
 
 function review(evaluation, acceptedKeys = []) {

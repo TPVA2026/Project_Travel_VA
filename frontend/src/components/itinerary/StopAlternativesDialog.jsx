@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { isCuratedPlace } from '../../services/itineraryEdit.js'
 import { fmtMoney, roundVnd100k } from '../../utils/money.js'
 import Icon from '../common/Icon.jsx'
 
@@ -256,7 +255,7 @@ export default function StopAlternativesDialog({
               </legend>
               {filteredAlternatives.map((place) => {
                 const isSelected = String(place.id) === String(selectedId)
-                const curated = place.assessment ? place.assessment.curated : !isDiningSlot && isCuratedPlace(place) && place.nearCurrentStop === true
+                const curated = place.curated === true
                 const notes = place.assessment?.notes || []
                 const distanceKm = place?.distanceWarningKm
                 return (
@@ -276,7 +275,7 @@ export default function StopAlternativesDialog({
                       <span className="stop-option-name-row">
                         <span className="stop-option-name">{cleanDisplayName(place.name)}</span>
                         {curated && <span className="stop-option-curated">Curated</span>}
-                        {!curated && Number.isFinite(distanceKm) && (
+                        {Number.isFinite(distanceKm) && (
                           <span className="stop-option-distance-warn">Far from route</span>
                         )}
                       </span>
@@ -293,7 +292,7 @@ export default function StopAlternativesDialog({
                         <span className={`cost-status ${costStatusClass(place, isDiningSlot)}`}>
                           {priceLabel(place, isDiningSlot)}
                         </span>
-                        {!curated && Number.isFinite(distanceKm) && (
+                        {Number.isFinite(distanceKm) && (
                           <span className="stop-option-distance-note">
                             <Icon name="mapPin" size={13} />
                             ~{distanceKm.toFixed(1)} km from nearby stops
