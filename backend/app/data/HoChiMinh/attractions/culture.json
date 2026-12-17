@@ -4404,7 +4404,6 @@
     "longitude": 106.690673828125,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": null,
     "cityEn": "Ho Chi Minh City",
     "nameEn": "The Tan Dinh Church of Sacred Heart",
     "intro": "Wikidata identifies The Tan Dinh Church of Sacred Heart as a church building in Ho Chi Minh City, Vietnam.",
@@ -4415,6 +4414,13 @@
     ],
     "planningOpeningHours": "08:00 - 11:30; 14:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 11:30; 14:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -4423,7 +4429,10 @@
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Mặt đứng màu hồng và các vòm nhọn là điểm nhấn của nhà thờ trên đường Hai Bà Trưng.",
-    "descriptionEn": "Vibrant pink Catholic church on Hai Ba Trung Street renowned for its Gothic arches and tall bell tower."
+    "descriptionEn": "Vibrant pink Catholic church on Hai Ba Trung Street renowned for its Gothic arches and tall bell tower.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_HCM_W801950766",
@@ -4439,7 +4448,6 @@
     "longitude": 106.69901275634766,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": null,
     "cityEn": "Ho Chi Minh City",
     "nameEn": "Notre Dame Cathedral",
     "intro": "Wikidata identifies Notre Dame Cathedral as a cathedral located in Ho Chi Minh City, Vietnam.",
@@ -4450,6 +4458,13 @@
     ],
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -4458,7 +4473,10 @@
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Nhà thờ gạch đỏ cạnh Bưu điện Trung tâm là một điểm ngắm kiến trúc từ quảng trường.",
-    "descriptionEn": "Red-brick cathedral on Paris Commune Square beside the Central Post Office, admired for its twin spires and square setting."
+    "descriptionEn": "Red-brick cathedral on Paris Commune Square beside the Central Post Office, admired for its twin spires and square setting.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_HCM_W39619627",
@@ -5090,7 +5108,6 @@
     "longitude": 106.70758819580078,
     "priceVnd": 30000,
     "durationMin": 90,
-    "openingHours": null,
     "cityEn": "Ho Chi Minh City",
     "nameEn": "Museum of Vietnamese History",
     "intro": "Wikidata identifies Museum of Vietnamese History as a history museum in Ho Chi Minh City, Vietnam.",
@@ -5101,6 +5118,13 @@
     ],
     "planningOpeningHours": "08:00 - 11:30; 13:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 11:30; 13:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "nameVi": "Bảo tàng Lịch sử TP.HCM",
     "category": "culture",
     "address": "2 Nguyễn Bỉnh Khiêm, TP. Hồ Chí Minh",
@@ -5114,7 +5138,10 @@
     "priceNote": "Mức tham khảo cho vé thông thường.",
     "openingHoursNote": "08:00–11:30 và 13:00–17:00 theo Traveloka. Cần đối chiếu ngày hoạt động.",
     "descriptionVi": "Các phòng trưng bày hiện vật kể về nhiều giai đoạn lịch sử Việt Nam. Tòa nhà có hành lang rộng và bố cục đối xứng.",
-    "descriptionEn": "History museum displaying artifacts spanning ancient and modern Vietnamese eras inside a symmetrical veranda-lined building."
+    "descriptionEn": "History museum displaying artifacts spanning ancient and modern Vietnamese eras inside a symmetrical veranda-lined building.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_HCM_Q65069176",

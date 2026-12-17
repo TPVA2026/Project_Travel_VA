@@ -834,7 +834,6 @@
     "longitude": 106.71910095214844,
     "priceVnd": 0,
     "durationMin": 35,
-    "openingHours": null,
     "cityEn": "Ho Chi Minh City",
     "nameEn": "Anh sao bridge",
     "intro": "Anh sao bridge is a mapped unclassified object in Ho Chi Minh City (typical visit ~35 min).",
@@ -844,6 +843,13 @@
     ],
     "planningOpeningHours": "17:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "17:00 - 22:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -852,7 +858,10 @@
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Cầu đi bộ ở Phú Mỹ Hưng có đèn trang trí và góc nhìn ra mặt hồ.",
-    "descriptionEn": "Illuminated pedestrian footbridge in Phu My Hung overlooking the crescent lake."
+    "descriptionEn": "Illuminated pedestrian footbridge in Phu My Hung overlooking the crescent lake.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_HCM_N4754078821",
@@ -3773,7 +3782,6 @@
     "longitude": 106.73925018310547,
     "priceVnd": 0,
     "durationMin": 90,
-    "openingHours": null,
     "cityEn": "Ho Chi Minh City",
     "nameEn": "Binh Quoi Village 1",
     "intro": "Binh Quoi Village 1 is a mapped unclassified object in Ho Chi Minh City (typical visit ~90 min).",
@@ -3783,6 +3791,13 @@
     ],
     "planningOpeningHours": "08:00 - 18:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -3791,7 +3806,10 @@
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Khu dạo chơi có thảm cỏ, lối đi và các góc ngắm cảnh ven sông.",
-    "descriptionEn": "Riverfront recreational park with manicured lawns, shaded walkways, and open Saigon River views."
+    "descriptionEn": "Riverfront recreational park with manicured lawns, shaded walkways, and open Saigon River views.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_HCM_W55880135",

@@ -2,6 +2,13 @@
   {
     "planningOpeningHours": "06:30 - 11:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "06:30 - 11:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HN_AU_TRIEU",
     "description": "Street-side pho stall on Au Trieu Street serving rich beef noodle soup with thinly sliced beef.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
@@ -15,7 +22,6 @@
     "plusCode": "7PH72RHX+HF",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 35,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 65000,
@@ -24,11 +30,21 @@
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Quán trên phố Âu Triệu chuyên phở bò với thịt thái mỏng và nước dùng nóng.",
-    "descriptionEn": "Street-side pho stall on Au Trieu Street serving rich beef noodle soup with thinly sliced beef."
+    "descriptionEn": "Street-side pho stall on Au Trieu Street serving rich beef noodle soup with thinly sliced beef.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "06:30 - 12:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "06:30 - 12:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HN_BA_XUAN",
     "description": "Traditional shop preparing fresh steamed rice rolls stuffed with minced pork and wood-ear mushrooms topped with crispy shallots.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
@@ -41,7 +57,6 @@
     "longitude": 105.8478356,
     "coordinateSourceUrl": "https://www.openstreetmap.org/node/9699422117",
     "coordinateKind": "PROPERTY_POINT",
-    "openingHours": null,
     "durationMin": 35,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 50000,
@@ -50,11 +65,21 @@
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Bánh cuốn tráng tại chỗ, cuộn thịt băm và mộc nhĩ rồi rắc hành phi.",
-    "descriptionEn": "Traditional shop preparing fresh steamed rice rolls stuffed with minced pork and wood-ear mushrooms topped with crispy shallots."
+    "descriptionEn": "Traditional shop preparing fresh steamed rice rolls stuffed with minced pork and wood-ear mushrooms topped with crispy shallots.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "10:30 - 20:30",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "10:30 - 20:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HN_BUN_CHA_TA",
     "description": "Popular eatery on Nguyen Huu Huan Street serving charcoal-grilled pork bun cha with vermicelli and herbs.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
@@ -67,7 +92,6 @@
     "longitude": 105.8544931,
     "coordinateSourceUrl": "https://www.openstreetmap.org/node/4662691589",
     "coordinateKind": "PROPERTY_POINT",
-    "openingHours": null,
     "durationMin": 45,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 90000,
@@ -76,7 +100,10 @@
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Quán trên phố Nguyễn Hữu Huân phục vụ bún chả với thịt nướng, bún và rau ăn kèm.",
-    "descriptionEn": "Popular eatery on Nguyen Huu Huan Street serving charcoal-grilled pork bun cha with vermicelli and herbs."
+    "descriptionEn": "Popular eatery on Nguyen Huu Huan Street serving charcoal-grilled pork bun cha with vermicelli and herbs.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "16:00 - 22:00",
@@ -109,6 +136,13 @@
   {
     "planningOpeningHours": "11:00 - 14:00; 17:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "11:00 - 14:00; 17:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HN_CHA_CA_THANG_LONG",
     "description": "Restaurant on Duong Thanh Street specializing in turmeric grilled fish served sizzling with dill, noodles, and shrimp paste.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
@@ -121,7 +155,6 @@
     "longitude": 105.8461226,
     "coordinateSourceUrl": "https://www.openstreetmap.org/node/11491405059",
     "coordinateKind": "PROPERTY_POINT",
-    "openingHours": null,
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 200000,
@@ -130,11 +163,21 @@
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Quán trên phố Đường Thành chuyên chả cá ăn cùng bún, rau và mắm tôm.",
-    "descriptionEn": "Restaurant on Duong Thanh Street specializing in turmeric grilled fish served sizzling with dill, noodles, and shrimp paste."
+    "descriptionEn": "Restaurant on Duong Thanh Street specializing in turmeric grilled fish served sizzling with dill, noodles, and shrimp paste.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "11:00 - 14:00; 17:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "11:00 - 14:00; 17:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HN_XOI_COM",
     "description": "Cozy alley restaurant off Lang Ha serving homestyle Northern Vietnamese meals such as stir-fried morning glory and scallion-glazed tofu.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
@@ -147,7 +190,6 @@
     "longitude": 105.8132176,
     "coordinateSourceUrl": "https://www.openstreetmap.org/node/13649628501",
     "coordinateKind": "PROPERTY_POINT",
-    "openingHours": null,
     "durationMin": 55,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 160000,
@@ -156,7 +198,10 @@
     "sourceUrl": "https://www.klook.com/vi/blog/quan-an-ngon-ha-noi/",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Quán trong ngõ Láng Hạ phục vụ cơm nhà, có các món như rau muống xào và đậu phụ rán hành.",
-    "descriptionEn": "Cozy alley restaurant off Lang Ha serving homestyle Northern Vietnamese meals such as stir-fried morning glory and scallion-glazed tofu."
+    "descriptionEn": "Cozy alley restaurant off Lang Ha serving homestyle Northern Vietnamese meals such as stir-fried morning glory and scallion-glazed tofu.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "TPVA83_HANOI_REST_01",

@@ -1003,7 +1003,6 @@
     "longitude": 105.8809814453125,
     "priceVnd": 100000,
     "durationMin": 90,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Van Long Wetland Nature Reserve",
     "intro": "Van Long Wetland Nature Reserve is mapped as a viewpoint.",
@@ -1013,6 +1012,13 @@
     ],
     "planningOpeningHours": "07:30 - 16:30",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 16:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -1021,7 +1027,10 @@
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Thuyền nan đi qua đầm nước và các vách núi đá vôi, nơi có thể quan sát chim.",
-    "descriptionEn": "Tranquil reed wetland and towering limestone cliffs explored by bamboo boat, ideal for bird watching."
+    "descriptionEn": "Tranquil reed wetland and towering limestone cliffs explored by bamboo boat, ideal for bird watching.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_N5294753328",
@@ -1375,7 +1384,6 @@
     "longitude": 105.90702056884766,
     "priceVnd": 20000,
     "durationMin": 75,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Hoa Lu",
     "intro": "Hoa Lu is a mapped unclassified object in Ninh Binh (typical visit ~75 min).",
@@ -1385,6 +1393,13 @@
     ],
     "planningOpeningHours": "07:30 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "VERIFIED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -1413,7 +1428,10 @@
       }
     ],
     "descriptionVi": "Khu di tích cố đô có đền thờ và dấu tích gắn với các triều Đinh và Tiền Lê.",
-    "descriptionEn": "Tenth-century ancient capital site housing royal temples and historic relics of the Dinh and Early Le dynasties."
+    "descriptionEn": "Tenth-century ancient capital site housing royal temples and historic relics of the Dinh and Early Le dynasties.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_N6251103487",
@@ -2772,6 +2790,13 @@
   {
     "planningOpeningHours": "07:30 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -2790,10 +2815,12 @@
     "coordinateKind": "PROPERTY_POINT",
     "priceVnd": 50000,
     "durationMin": 60,
-    "openingHours": null,
     "nameEn": "Am Tiên Cave",
     "cityEn": "Ninh Binh",
     "descriptionVi": "Lối tham quan dẫn vào thung lũng có hồ nước nép giữa vách đá, với góc nhìn từ các đoạn đường ven hồ.",
-    "descriptionEn": "Cliff-ringed mountain valley cave and emerald lake accessed via hillside steps and lakeside paths."
+    "descriptionEn": "Cliff-ringed mountain valley cave and emerald lake accessed via hillside steps and lakeside paths.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   }
 ]

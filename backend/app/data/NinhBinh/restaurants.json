@@ -2,6 +2,13 @@
   {
     "planningOpeningHours": "10:30 - 14:00; 17:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "10:30 - 14:00; 17:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_NB_CO_LAU",
     "description": "Garden-lined restaurant on Trang An Street serving Vietnamese dishes and daily set lunches.",
     "descriptionSourceUrl": "https://dulichninhbinh.com.vn/item/3120",
@@ -15,7 +22,6 @@
     "plusCode": "7PG77X8C+HM",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 55,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 120000,
@@ -24,11 +30,21 @@
     "sourceUrl": "https://dulichninhbinh.com.vn/item/3120",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Nhà hàng trên đường Tràng An phục vụ món Việt và cơm văn phòng trong không gian có nhiều cây xanh.",
-    "descriptionEn": "Garden-lined restaurant on Trang An Street serving Vietnamese dishes and daily set lunches."
+    "descriptionEn": "Garden-lined restaurant on Trang An Street serving Vietnamese dishes and daily set lunches.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "10:00 - 14:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "10:00 - 14:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_NB_THANH_LOI",
     "description": "Casual local eatery on Le Hong Phong Street serving affordable Vietnamese lunch plates.",
     "descriptionSourceUrl": "https://dulichninhbinh.com.vn/item/3120",
@@ -42,7 +58,6 @@
     "plusCode": "7PG77X5G+98",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 35,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 50000,
@@ -51,11 +66,21 @@
     "sourceUrl": "https://dulichninhbinh.com.vn/item/3120",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Nhà hàng trên đường Lê Hồng Phong phục vụ cơm văn phòng bình dân.",
-    "descriptionEn": "Casual local eatery on Le Hong Phong Street serving affordable Vietnamese lunch plates."
+    "descriptionEn": "Casual local eatery on Le Hong Phong Street serving affordable Vietnamese lunch plates.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "10:30 - 14:00; 17:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "10:30 - 14:00; 17:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_NB_CHUON_CHUON_XUA",
     "description": "Restaurant on Do Thien Street preparing Northern home-cooked dishes such as braised fish and crab vegetable soup.",
     "descriptionSourceUrl": "https://dulichninhbinh.com.vn/item/3120",
@@ -69,7 +94,6 @@
     "plusCode": "7PG77XF3+6W",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 50,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 100000,
@@ -78,11 +102,21 @@
     "sourceUrl": "https://dulichninhbinh.com.vn/item/3120",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Quán trên đường Đô Thiên phục vụ món cơm nhà như cá kho và canh cua rau đay.",
-    "descriptionEn": "Restaurant on Do Thien Street preparing Northern home-cooked dishes such as braised fish and crab vegetable soup."
+    "descriptionEn": "Restaurant on Do Thien Street preparing Northern home-cooked dishes such as braised fish and crab vegetable soup.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "10:30 - 14:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "10:30 - 14:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_NB_VAN_ANH",
     "description": "Local spot on Le Hong Phong Street serving set rice lunch plates.",
     "descriptionSourceUrl": "https://dulichninhbinh.com.vn/item/3120",
@@ -96,7 +130,6 @@
     "plusCode": "7PG77X5F+6Q",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 35,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 45000,
@@ -107,7 +140,10 @@
     "sourceUrl": "https://dulichninhbinh.com.vn/item/3120",
     "sourceNote": "Source lists a starting price per serving. The per-person budget is a separate planning estimate.",
     "descriptionVi": "Quán trên đường Lê Hồng Phong phục vụ cơm văn phòng theo suất.",
-    "descriptionEn": "Local spot on Le Hong Phong Street serving set rice lunch plates."
+    "descriptionEn": "Local spot on Le Hong Phong Street serving set rice lunch plates.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "REST_NB_ROM_VANG",
@@ -138,6 +174,13 @@
   {
     "planningOpeningHours": "10:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "10:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_NB_KOMBO",
     "description": "Branch on Dinh Tien Hoang Street serving Singapore-style sizzling claypot rice with crispy crust.",
     "descriptionSourceUrl": "https://dulichninhbinh.com.vn/item/3120",
@@ -151,7 +194,6 @@
     "plusCode": "7PG77X8F+2M",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 45,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 110000,
@@ -160,7 +202,10 @@
     "sourceUrl": "https://dulichninhbinh.com.vn/item/3120",
     "sourceNote": "Address is taken from the linked guide. The per-person budget and duration are planning estimates.",
     "descriptionVi": "Cơ sở trên đường Đinh Tiên Hoàng phục vụ cơm niêu kiểu Singapore với lớp cơm cháy và nước sốt.",
-    "descriptionEn": "Branch on Dinh Tien Hoang Street serving Singapore-style sizzling claypot rice with crispy crust."
+    "descriptionEn": "Branch on Dinh Tien Hoang Street serving Singapore-style sizzling claypot rice with crispy crust.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "TPVA83_NINHBINH_REST_01",

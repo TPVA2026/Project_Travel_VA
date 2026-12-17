@@ -36,7 +36,6 @@
     "longitude": 105.84034729003906,
     "priceVnd": 100000,
     "durationMin": 90,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Imperial Citadel of Thang Long",
     "intro": "The central sector of the Imperial Citadel of Thang Long preserves buildings and archaeological remains from several periods of Hanoi's history. The Ly dynasty established the citadel in the eleventh century.",
@@ -46,6 +45,13 @@
     ],
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "category": "culture",
     "description": "Historic citadel complex featuring ancient gates, archaeological excavations, and royal capital exhibitions.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
@@ -54,7 +60,10 @@
     "priceScope": "perPerson",
     "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "descriptionVi": "Khu di tích có cổng thành, dấu tích khảo cổ và không gian trưng bày về kinh đô xưa.",
-    "descriptionEn": "Historic citadel complex featuring ancient gates, archaeological excavations, and royal capital exhibitions."
+    "descriptionEn": "Historic citadel complex featuring ancient gates, archaeological excavations, and royal capital exhibitions.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_W185540946",
@@ -182,7 +191,6 @@
     "longitude": 105.8072280883789,
     "priceVnd": 30000,
     "durationMin": 75,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Thu Le Park",
     "intro": "Thu Le Park is mapped as a zoo in Ba Dinh.",
@@ -192,6 +200,13 @@
     ],
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -200,7 +215,10 @@
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Công viên có hồ, đường dạo và các khu tham quan dành cho gia đình.",
-    "descriptionEn": "Tree-lined lakeside park with shaded walking paths and family-friendly outdoor grounds."
+    "descriptionEn": "Tree-lined lakeside park with shaded walking paths and family-friendly outdoor grounds.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_W208188482",
@@ -231,6 +249,13 @@
   {
     "planningOpeningHours": "10:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "10:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -253,10 +278,12 @@
     "coordinateSource": "User-provided Plus Code",
     "priceVnd": 200000,
     "durationMin": 90,
-    "openingHours": null,
     "nameEn": "Vinpearl Aquarium Times City",
     "cityEn": "Hanoi",
     "descriptionVi": "Thủy cung ở tầng B1 của Times City có các khu trưng bày sinh vật nước ngọt và sinh vật biển. Đường hầm kính cho phép quan sát cá bơi bên trên và hai bên lối đi.",
-    "descriptionEn": "Subterranean aquarium at Times City level B1 featuring freshwater and marine habitats plus a glass walkthrough tunnel."
+    "descriptionEn": "Subterranean aquarium at Times City level B1 featuring freshwater and marine habitats plus a glass walkthrough tunnel.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   }
 ]

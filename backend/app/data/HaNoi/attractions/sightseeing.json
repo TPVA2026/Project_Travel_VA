@@ -497,7 +497,6 @@
     "longitude": 105.85704803466797,
     "priceVnd": 0,
     "durationMin": 35,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Long Bien Bridge",
     "intro": "Long Bien Bridge is a mapped unclassified object in Hanoi (typical visit ~35 min).",
@@ -507,6 +506,13 @@
     ],
     "planningOpeningHours": "07:00 - 18:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -515,7 +521,10 @@
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Kết cấu thép của cây cầu là góc ngắm sông Hồng và bãi giữa.",
-    "descriptionEn": "Historic steel cantilever bridge spanning the Red River with pedestrian walkways overlooking the alluvial island."
+    "descriptionEn": "Historic steel cantilever bridge spanning the Red River with pedestrian walkways overlooking the alluvial island.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_N6906187785",
@@ -581,7 +590,6 @@
     "longitude": 105.85242462158203,
     "priceVnd": 50000,
     "durationMin": 35,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ngoc Son Temple",
     "intro": "Wikidata identifies Ngoc Son Temple as a temple in Vietnam.",
@@ -592,6 +600,13 @@
     ],
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "category": "culture",
     "description": "Lakeside temple reached via the red-painted The Huc Bridge on Hoan Kiem Lake.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
@@ -600,7 +615,10 @@
     "priceScope": "perPerson",
     "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "descriptionVi": "Cầu Thê Húc dẫn đến đền trên đảo nhỏ giữa hồ Hoàn Kiếm.",
-    "descriptionEn": "Lakeside temple reached via the red-painted The Huc Bridge on Hoan Kiem Lake."
+    "descriptionEn": "Lakeside temple reached via the red-painted The Huc Bridge on Hoan Kiem Lake.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_W874082900",
@@ -804,7 +822,6 @@
     "longitude": 105.78404998779297,
     "priceVnd": 230000,
     "durationMin": 60,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Keangnam Hanoi Landmark Tower",
     "intro": "Wikidata identifies Keangnam Hanoi Landmark Tower as a Skyscraper in Hanoi, Vietnam.",
@@ -815,6 +832,13 @@
     ],
     "planningOpeningHours": "10:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "10:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -823,7 +847,10 @@
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Đài quan sát trên tầng cao cho phép nhìn qua các khu phố và đường chân trời Hà Nội.",
-    "descriptionEn": "High-floor observation deck offering panoramic views across Hanoi's neighborhoods and skyline."
+    "descriptionEn": "High-floor observation deck offering panoramic views across Hanoi's neighborhoods and skyline.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_Q4837050",
@@ -966,7 +993,6 @@
     "longitude": 105.83578491210938,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ba Dinh Square",
     "intro": "Ba Dinh Square is a mapped unclassified object in Hanoi (typical visit ~30 min).",
@@ -976,6 +1002,13 @@
     ],
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -984,7 +1017,10 @@
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Quảng trường trước lăng là nơi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập năm 1945.",
-    "descriptionEn": "Spacious ceremonial square fronting the mausoleum, site of the 1945 Independence proclamation."
+    "descriptionEn": "Spacious ceremonial square fronting the mausoleum, site of the 1945 Independence proclamation.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_W874082903",
@@ -2293,7 +2329,6 @@
     "longitude": 105.82722473144531,
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Tay Lake",
     "intro": "Tay Lake is a mapped unclassified object in Hanoi (typical visit ~60 min).",
@@ -2303,6 +2338,13 @@
     ],
     "planningOpeningHours": "06:00 - 20:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "06:00 - 20:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -2311,7 +2353,10 @@
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Các đoạn đường ven hồ phù hợp để dạo bộ và ngắm mặt nước.",
-    "descriptionEn": "Expansive urban lake lined with lakeside promenades for walking and sunset views."
+    "descriptionEn": "Expansive urban lake lined with lakeside promenades for walking and sunset views.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_N6248728585",
@@ -2844,6 +2889,13 @@
   {
     "planningOpeningHours": "06:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "06:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "ATTR_VN_01_HOAN_KIEM_LAKE",
     "destinationId": "VN_01",
     "name": "Hoàn Kiếm Lake",
@@ -2862,10 +2914,12 @@
     "coordinateKind": "AREA_POINT",
     "priceVnd": 0,
     "durationMin": 45,
-    "openingHours": null,
     "nameEn": "Hoàn Kiếm Lake",
     "cityEn": "Hanoi",
     "descriptionVi": "Đường dạo quanh hồ có góc nhìn ra Tháp Rùa và cầu Thê Húc.",
-    "descriptionEn": "Tree-shaded loop path around the central lake with views of Turtle Tower and The Huc Bridge."
+    "descriptionEn": "Tree-shaded loop path around the central lake with views of Turtle Tower and The Huc Bridge.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   }
 ]

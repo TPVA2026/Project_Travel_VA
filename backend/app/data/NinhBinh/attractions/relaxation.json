@@ -13,7 +13,6 @@
     "longitude": 105.61784362792969,
     "priceVnd": 60000,
     "durationMin": 180,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Cuc Phuong National Park",
     "intro": "Cuc Phuong National Park is mapped as a national park.",
@@ -23,6 +22,13 @@
     ],
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -31,7 +37,10 @@
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Các tuyến trong vườn đi qua rừng và những điểm tìm hiểu về hệ sinh thái.",
-    "descriptionEn": "Vietnam's oldest national park featuring primary rainforest trails and wildlife conservation centers."
+    "descriptionEn": "Vietnam's oldest national park featuring primary rainforest trails and wildlife conservation centers.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_R7128004",

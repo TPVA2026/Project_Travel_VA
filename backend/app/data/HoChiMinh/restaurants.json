@@ -2,6 +2,13 @@
   {
     "planningOpeningHours": "16:00 - 22:30",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "16:00 - 22:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HCM_TOI_BEN",
     "description": "Casual restaurant on Ben Van Don Street serving shareable Vietnamese dishes suited for groups.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
@@ -15,7 +22,6 @@
     "plusCode": "7P28QM6X+P5",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 175000,
@@ -30,11 +36,21 @@
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "sourceNote": "The budget is a planning estimate based on the published per-person range.",
     "descriptionVi": "Quán trên đường Bến Vân Đồn phục vụ các món gọi chung, phù hợp cho bữa ăn theo nhóm.",
-    "descriptionEn": "Casual restaurant on Ben Van Don Street serving shareable Vietnamese dishes suited for groups."
+    "descriptionEn": "Casual restaurant on Ben Van Don Street serving shareable Vietnamese dishes suited for groups.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "18:00 - 21:30",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "18:00 - 21:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HCM_TAU_BEN_NGHE",
     "description": "Floating dinner cruise restaurant near Nguyen Tat Thanh Pier combining evening dining with Saigon River views.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
@@ -48,7 +64,6 @@
     "plusCode": "7P28QP85+Q7",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 90,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 750000,
@@ -63,11 +78,21 @@
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "sourceNote": "The budget is a planning estimate based on the published per-person range.",
     "descriptionVi": "Nhà hàng trên tàu ở khu vực Nguyễn Tất Thành, nơi khách có thể dùng bữa tối và ngắm cảnh sông.",
-    "descriptionEn": "Floating dinner cruise restaurant near Nguyen Tat Thanh Pier combining evening dining with Saigon River views."
+    "descriptionEn": "Floating dinner cruise restaurant near Nguyen Tat Thanh Pier combining evening dining with Saigon River views.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "10:30 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "10:30 - 22:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HCM_BIEN_VIET",
     "description": "Spacious restaurant on Nguyen Van Cu Street serving Vietnamese dishes suitable for group meals.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
@@ -81,7 +106,6 @@
     "plusCode": "7P28QM6M+2C",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 60,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 260000,
@@ -96,11 +120,21 @@
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "sourceNote": "The budget is a planning estimate based on the published per-person range.",
     "descriptionVi": "Cơ sở trên đường Nguyễn Văn Cừ phục vụ món Việt và có không gian cho bữa ăn theo nhóm.",
-    "descriptionEn": "Spacious restaurant on Nguyen Van Cu Street serving Vietnamese dishes suitable for group meals."
+    "descriptionEn": "Spacious restaurant on Nguyen Van Cu Street serving Vietnamese dishes suitable for group meals.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "11:00 - 21:30",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "11:00 - 21:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HCM_CHANG",
     "description": "Modern Thai restaurant located in the My Khanh 2 neighborhood.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
@@ -113,7 +147,6 @@
     "longitude": 106.7084199,
     "coordinateSourceUrl": "https://www.openstreetmap.org/node/2347543374",
     "coordinateKind": "PROPERTY_POINT",
-    "openingHours": null,
     "durationMin": 55,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 125000,
@@ -128,11 +161,21 @@
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "sourceNote": "The budget is a planning estimate based on the published per-person range.",
     "descriptionVi": "Cơ sở tại khu Mỹ Khánh 2 phục vụ các món Thái.",
-    "descriptionEn": "Modern Thai restaurant located in the My Khanh 2 neighborhood."
+    "descriptionEn": "Modern Thai restaurant located in the My Khanh 2 neighborhood.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "08:00 - 21:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 21:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HCM_BANH_CANH_GHE",
     "description": "Noodle restaurant on Nguyen Tri Phuong Street serving handmade crab thick noodle soup with green chili dipping salt.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
@@ -146,7 +189,6 @@
     "plusCode": "7P28QM88+RW",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 40,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 150000,
@@ -161,11 +203,21 @@
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "sourceNote": "The budget is a planning estimate based on the published per-person range.",
     "descriptionVi": "Quán trên đường Nguyễn Tri Phương phục vụ bánh canh ghẹ với sợi bánh làm thủ công và muối ớt xanh.",
-    "descriptionEn": "Noodle restaurant on Nguyen Tri Phuong Street serving handmade crab thick noodle soup with green chili dipping salt."
+    "descriptionEn": "Noodle restaurant on Nguyen Tri Phuong Street serving handmade crab thick noodle soup with green chili dipping salt.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "11:00 - 22:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "11:00 - 22:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "id": "REST_HCM_LAU_GA_109",
     "description": "Go Vap eatery specializing in spicy bird's-eye chili chicken hot pot made for sharing.",
     "descriptionSourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
@@ -179,7 +231,6 @@
     "plusCode": "7P28RMCM+G3",
     "coordinateKind": "PLUS_CODE_CELL_CENTER",
     "coordinateSource": "User-provided Plus Code",
-    "openingHours": null,
     "durationMin": 75,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 200000,
@@ -194,7 +245,10 @@
     "sourceUrl": "https://pasgo.vn/kham-pha/diem-danh-cac-quan-an-ngon-noi-tieng-duoc-yeu-thich-nhat-o-tphcm-542",
     "sourceNote": "The budget is a planning estimate based on the published per-person range.",
     "descriptionVi": "Cơ sở ở Gò Vấp chuyên lẩu gà ớt hiểm, phù hợp để gọi chung theo nhóm.",
-    "descriptionEn": "Go Vap eatery specializing in spicy bird's-eye chili chicken hot pot made for sharing."
+    "descriptionEn": "Go Vap eatery specializing in spicy bird's-eye chili chicken hot pot made for sharing.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "TPVA83_HOCHIMINH_REST_01",

@@ -5488,7 +5488,6 @@
     "longitude": 105.83470916748047,
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Ho Chi Minh Mausoleum",
     "intro": "Wikidata identifies Ho Chi Minh Mausoleum as a national mausoleum in Hanoi, Vietnam.",
@@ -5499,6 +5498,13 @@
     ],
     "planningOpeningHours": "08:00 - 10:30",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 10:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "category": "culture",
     "description": "Monumental granite mausoleum bordering Ba Dinh Square, where Vietnam's Declaration of Independence was proclaimed.",
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
@@ -5507,7 +5513,10 @@
     "priceScope": "perPerson",
     "priceSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "descriptionVi": "Lăng nằm bên Quảng trường Ba Đình, nơi gắn với sự kiện công bố Tuyên ngôn Độc lập.",
-    "descriptionEn": "Monumental granite mausoleum bordering Ba Dinh Square, where Vietnam's Declaration of Independence was proclaimed."
+    "descriptionEn": "Monumental granite mausoleum bordering Ba Dinh Square, where Vietnam's Declaration of Independence was proclaimed.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_W37933256",
@@ -5795,7 +5804,6 @@
     "longitude": 105.8488540649414,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "Saint Joseph Cathedral",
     "intro": "Wikidata identifies Saint Joseph Cathedral as a church in Hanoi, Vietnam.",
@@ -5806,6 +5814,13 @@
     ],
     "planningOpeningHours": "09:00 - 11:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "09:00 - 11:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -5814,7 +5829,10 @@
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Nhà thờ gần phố cổ có mặt đứng Gothic, mái vòm và cửa kính màu.",
-    "descriptionEn": "Neo-Gothic cathedral near the Old Quarter distinguished by twin bell towers, vaulted ceilings, and stained-glass windows."
+    "descriptionEn": "Neo-Gothic cathedral near the Old Quarter distinguished by twin bell towers, vaulted ceilings, and stained-glass windows.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_N1000087290",
@@ -5935,7 +5953,6 @@
     "longitude": 105.83363342285156,
     "priceVnd": 0,
     "durationMin": 30,
-    "openingHours": null,
     "cityEn": "Hanoi",
     "nameEn": "One Pillar Pagoda",
     "intro": "Wikidata identifies One Pillar Pagoda as a Historic Buddhist temple in Hanoi, Vietnam, dedicated to the deity Guanyin.",
@@ -5946,6 +5963,13 @@
     ],
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -5954,7 +5978,10 @@
     "descriptionSourceUrl": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/ha-noi-di-dau-choi",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Ngôi chùa nhỏ trên một trụ đá giữa hồ có dáng gợi hình hoa sen.",
-    "descriptionEn": "Iconic wooden pagoda rising from a single stone pillar in the middle of a lotus pond."
+    "descriptionEn": "Iconic wooden pagoda rising from a single stone pillar in the middle of a lotus pond.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_01_W185531691",

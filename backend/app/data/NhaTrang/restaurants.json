@@ -38,16 +38,25 @@
     "longitude": 109.1841875,
     "plusCode": "7P4F65PM+8M",
     "coordinateStatus": "UNVERIFIED",
-    "openingHours": null,
     "planningOpeningHours": "7:00 AM - 11:30 AM",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:00 - 11:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "durationMin": 30,
     "durationStatus": "ESTIMATED",
     "avgPricePerPersonVnd": 40000,
     "priceScope": "perPerson",
     "priceStatus": "ESTIMATED",
     "sourceUrl": "https://dulichlive.com/nha-trang/dia-chi-an-bun-ca-nha-trang-ngon-nhat-va-dat-khach-nhat-hien-nay.html",
-    "sourceNote": "The source lists the restaurant and its address. Coordinates are the center of the user-provided Plus Code. Hours for the sample itinerary, duration and meal budget are planning estimates."
+    "sourceNote": "The source lists the restaurant and its address. Coordinates are the center of the user-provided Plus Code. Hours for the sample itinerary, duration and meal budget are planning estimates.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "REST_NT_HANH_XUAN",

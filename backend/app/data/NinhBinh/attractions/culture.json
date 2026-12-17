@@ -13,7 +13,6 @@
     "longitude": 105.91560363769531,
     "priceVnd": 250000,
     "durationMin": 180,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Trang An",
     "intro": "The Trang An Landscape Complex in Ninh Binh contains limestone towers, valleys and cave waterways. The UNESCO property also includes the former capital of Hoa Lu.",
@@ -23,6 +22,13 @@
     ],
     "planningOpeningHours": "07:30 - 16:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 16:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "category": "nature",
     "description": "UNESCO karst river landscape explored by rowboat through limestone valleys, water caves, and riverside temples.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
@@ -32,7 +38,10 @@
     "priceSourceUrl": "https://hoilienhiepphunutinh.ninhbinh.gov.vn/trai-nghiem-du-lich/bang-gia-ve-mot-so-khu-diem-du-lich-trong-tinh-ninh-binh-thoi-diem-thang-72025-1890.html",
     "priceNote": "Mức tham khảo tháng 7/2025 cho khách cao trên 1,3 m, gồm đò và tham quan.",
     "descriptionVi": "Thuyền đưa khách qua các thung nước, núi đá vôi và hang xuyên núi. Các điểm lên bờ thay đổi theo tuyến.",
-    "descriptionEn": "UNESCO karst river landscape explored by rowboat through limestone valleys, water caves, and riverside temples."
+    "descriptionEn": "UNESCO karst river landscape explored by rowboat through limestone valleys, water caves, and riverside temples.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_N1540779110",
@@ -178,7 +187,6 @@
     "longitude": 105.86277770996094,
     "priceVnd": 0,
     "durationMin": 120,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Bai Dinh Temple",
     "intro": "Wikidata identifies Bai Dinh Temple as a Buddhist pagoda complex in Vietnam.",
@@ -189,6 +197,13 @@
     ],
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -197,7 +212,10 @@
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Quần thể chùa có hành lang tượng, sân rộng và các điện thờ.",
-    "descriptionEn": "Expansive Buddhist temple complex featuring long Arhat corridors, wide courtyards, and grand prayer halls."
+    "descriptionEn": "Expansive Buddhist temple complex featuring long Arhat corridors, wide courtyards, and grand prayer halls.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_N4347622398",
@@ -889,7 +907,6 @@
     "longitude": 105.9057846069336,
     "priceVnd": 20000,
     "durationMin": 35,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "vua Le Dai Hanh Temple",
     "intro": "vua Le Dai Hanh Temple is mapped as a Buddhist place of worship.",
@@ -899,6 +916,13 @@
     ],
     "planningOpeningHours": "07:30 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -907,7 +931,10 @@
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Điểm dừng gần đền Vua Đinh để tìm hiểu về Lê Đại Hành và nhà Tiền Lê.",
-    "descriptionEn": "Historic temple adjacent to King Dinh Temple dedicated to Emperor Le Dai Hanh and the Early Le dynasty."
+    "descriptionEn": "Historic temple adjacent to King Dinh Temple dedicated to Emperor Le Dai Hanh and the Early Le dynasty.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_W449263547",
@@ -1385,7 +1412,6 @@
     "longitude": 105.90513610839844,
     "priceVnd": 20000,
     "durationMin": 40,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "King Dinh temple",
     "intro": "King Dinh temple is mapped as a Buddhist place of worship.",
@@ -1395,6 +1421,13 @@
     ],
     "planningOpeningHours": "07:30 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -1403,7 +1436,10 @@
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Đền ở cố đô Hoa Lư có sân, cổng và các chi tiết chạm khắc gắn với triều Đinh.",
-    "descriptionEn": "Ancient capital temple in Hoa Lu with stone courtyards, ceremonial gates, and traditional carvings honoring King Dinh."
+    "descriptionEn": "Ancient capital temple in Hoa Lu with stone courtyards, ceremonial gates, and traditional carvings honoring King Dinh.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_N7178586085",
@@ -1670,7 +1706,6 @@
     "longitude": 106.07962799072266,
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Phat Diem Cathedral",
     "intro": "Phat Diem Cathedral is mapped as a Roman Catholic cathedral.",
@@ -1680,6 +1715,13 @@
     ],
     "planningOpeningHours": "08:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -1688,7 +1730,10 @@
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Quần thể nhà thờ có công trình bằng đá, hồ và sân, với chi tiết kiến trúc Việt.",
-    "descriptionEn": "Stone-and-timber cathedral complex blending Gothic layout with traditional Vietnamese temple roof architecture."
+    "descriptionEn": "Stone-and-timber cathedral complex blending Gothic layout with traditional Vietnamese temple roof architecture.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_Q73529",

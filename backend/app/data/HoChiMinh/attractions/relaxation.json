@@ -526,7 +526,6 @@
     "longitude": 106.70667266845703,
     "priceVnd": 20000,
     "durationMin": 75,
-    "openingHours": null,
     "cityEn": "Ho Chi Minh City",
     "nameEn": "Nha Rong Port Historic Site",
     "intro": "Nha Rong Port Historic Site is mapped as a garden or park.",
@@ -536,6 +535,13 @@
     ],
     "planningOpeningHours": "07:30 - 11:30; 13:30 - 17:30",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 11:30; 13:30 - 17:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "category": "culture",
     "description": "Historic river port and museum grounds opening onto views of the Saigon River.",
     "descriptionSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
@@ -545,7 +551,10 @@
     "priceSourceUrl": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-di-choi-o-sai-gon/250819",
     "openingHoursNote": "Thứ Ba–Chủ Nhật, 07:30–11:30 và 13:30–17:30.",
     "descriptionVi": "Bến cảng lịch sử có bảo tàng và khuôn viên nhìn ra sông Sài Gòn.",
-    "descriptionEn": "Historic river port and museum grounds opening onto views of the Saigon River."
+    "descriptionEn": "Historic river port and museum grounds opening onto views of the Saigon River.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_HCM_W220821647",
@@ -911,6 +920,13 @@
   {
     "planningOpeningHours": "08:00 - 18:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "08:00 - 18:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -929,10 +945,12 @@
     "coordinateKind": "PROPERTY_POINT",
     "priceVnd": 0,
     "durationMin": 75,
-    "openingHours": null,
     "nameEn": "Văn Thánh Tourist Area",
     "cityEn": "Ho Chi Minh City",
     "descriptionVi": "Khuôn viên ven hồ có đường dạo, cây xanh và không gian gợi cảnh làng quê.",
-    "descriptionEn": "Lakeside garden retreat offering shaded walkways, greenery, and traditional village-style pavilions."
+    "descriptionEn": "Lakeside garden retreat offering shaded walkways, greenery, and traditional village-style pavilions.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   }
 ]

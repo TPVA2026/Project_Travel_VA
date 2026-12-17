@@ -13,7 +13,6 @@
     "longitude": 105.91600036621094,
     "priceVnd": 250000,
     "durationMin": 150,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Tam Coc-Bich Dong",
     "intro": "Tam Coc and Bich Dong form part of the Trang An Landscape Complex in Ninh Binh. The area brings together limestone scenery, caves, waterways and historic religious sites.",
@@ -23,6 +22,13 @@
     ],
     "planningOpeningHours": "07:30 - 16:30",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 16:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -31,7 +37,10 @@
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
     "durationStatus": "ESTIMATED",
     "descriptionVi": "Cảnh quan có dòng nước giữa đồng lúa, núi đá vôi và các hang dọc tuyến thuyền.",
-    "descriptionEn": "Scenic boat route gliding between limestone karsts, riverbanks, rice paddies, and three natural water caves."
+    "descriptionEn": "Scenic boat route gliding between limestone karsts, riverbanks, rice paddies, and three natural water caves.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_N2455467654",
@@ -125,7 +134,6 @@
     "longitude": 105.93379974365234,
     "priceVnd": 100000,
     "durationMin": 90,
-    "openingHours": null,
     "cityEn": "Ninh Binh",
     "nameEn": "Mua cave",
     "intro": "Mua cave is mapped as a mountain peak.",
@@ -135,6 +143,13 @@
     ],
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "category": "sightseeing",
     "description": "Steep dragon-crested stone stairway rising to a panoramic viewpoint above Tam Coc's valley and river.",
     "descriptionSourceUrl": "https://www.klook.com/vi/blog/ninh-binh-co-gi-choi/",
@@ -143,7 +158,10 @@
     "priceStatus": "ESTIMATED",
     "priceSourceUrl": "https://www.klook.com/vi/blog/hang-mua-ninh-binh/",
     "descriptionVi": "Bậc đá dẫn lên đỉnh núi, nơi có thể nhìn xuống ruộng lúa và dòng nước ở khu vực Tam Cốc.",
-    "descriptionEn": "Steep dragon-crested stone stairway rising to a panoramic viewpoint above Tam Coc's valley and river."
+    "descriptionEn": "Steep dragon-crested stone stairway rising to a panoramic viewpoint above Tam Coc's valley and river.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "id": "OTM_VN_37_N2198389436",
@@ -532,6 +550,13 @@
   {
     "planningOpeningHours": "07:30 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -550,15 +575,24 @@
     "coordinateKind": "AREA_POINT",
     "priceVnd": 50000,
     "durationMin": 90,
-    "openingHours": null,
     "nameEn": "Đồng Chương Lake",
     "cityEn": "Ninh Binh",
     "descriptionVi": "Hồ được bao quanh bởi rừng thông và có không gian đi dạo, nghỉ ngoài trời.",
-    "descriptionEn": "Quiet freshwater lake encircled by pine forests with peaceful lakeside walking spaces."
+    "descriptionEn": "Quiet freshwater lake encircled by pine forests with peaceful lakeside walking spaces.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "07:30 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -577,15 +611,24 @@
     "coordinateKind": "TICKET_OFFICE",
     "priceVnd": 150000,
     "durationMin": 120,
-    "openingHours": null,
     "nameEn": "Thung Nham Bird Park",
     "cityEn": "Ninh Binh",
     "descriptionVi": "Khu du lịch sinh thái có vườn chim, vùng nước và hang động. Có thể ngắm cảnh từ đường dạo hoặc theo tuyến thuyền.",
-    "descriptionEn": "Ecological wetland park combining limestone caves, waterways, and evening bird-watching habitats."
+    "descriptionEn": "Ecological wetland park combining limestone caves, waterways, and evening bird-watching habitats.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "07:30 - 16:30",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:30 - 16:30",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -604,15 +647,24 @@
     "coordinateKind": "AREA_POINT",
     "priceVnd": 120000,
     "durationMin": 90,
-    "openingHours": null,
     "nameEn": "Thung Nắng",
     "cityEn": "Ninh Binh",
     "descriptionVi": "Tuyến thuyền qua lau sậy, đồng lúa và các khoảng nước giữa núi đá vôi.",
-    "descriptionEn": "Serene sampan boat route winding past reed beds, flooded paddies, and limestone peaks."
+    "descriptionEn": "Serene sampan boat route winding past reed beds, flooded paddies, and limestone peaks.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   },
   {
     "planningOpeningHours": "07:00 - 17:00",
     "planningOpeningHoursStatus": "ESTIMATED",
+    "openingHours": "07:00 - 17:00",
+    "openingHoursEvidence": {
+      "status": "ESTIMATED",
+      "checkedOn": "2026-12-17",
+      "method": "demo_planning_estimate",
+      "note": "Copied from planningOpeningHours for demo planning; not verified with the venue. Confirm before relying on it for a real visit."
+    },
     "priceStatus": "ESTIMATED",
     "priceScope": "perPerson",
     "estimatedPriceBasis": "Manual sample itinerary allowance for standard admission. Zero assumes no admission charge for the planned visit.",
@@ -631,10 +683,12 @@
     "coordinateKind": "AREA_POINT",
     "priceVnd": 0,
     "durationMin": 60,
-    "openingHours": null,
     "nameEn": "Cồn Nổi",
     "cityEn": "Ninh Binh",
     "descriptionVi": "Khu ven biển Kim Sơn có cảnh quan bãi bồi, đầm nước và rừng ngập mặn.",
-    "descriptionEn": "Coastal Kim Son reserve characterized by mudflats, lagoons, and mangrove wetlands."
+    "descriptionEn": "Coastal Kim Son reserve characterized by mudflats, lagoons, and mangrove wetlands.",
+    "unverifiedFields": [
+      "openingHours"
+    ]
   }
 ]
