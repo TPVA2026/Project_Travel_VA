@@ -155,23 +155,7 @@ def _check_place(activity, places, checks, path, visit_date):
         status = "INFEASIBLE" if places else "UNVERIFIED"
         add_check(checks, status, "PLACE_DATA", path, "Không tìm thấy địa điểm đúng loại trong dataset.")
         return
-    opening_hours = place.get("openingHours", place.get("opening_hours"))
-    unverified_fields = place.get("unverifiedFields") or []
-    if not isinstance(unverified_fields, (list, tuple, set)):
-        unverified_fields = []
-    opening_hours_evidence = place.get("openingHoursEvidence")
-    evidence_status = (
-        opening_hours_evidence.get("status") if isinstance(opening_hours_evidence, dict) else None
-    )
-    # Estimated planning hours are checked like known hours (inside → pass,
-    # outside → OUTSIDE_OPENING_HOURS), the same hours the generator already
-    # plans against. Hours with no usable evidence stay UNVERIFIED.
-    hours_unverified = evidence_status != "ESTIMATED" and (
-        "openingHours" in unverified_fields
-        or "openHours" in unverified_fields
-        or evidence_status in {"UNVERIFIED", "PENDING"}
-    )
-    windows = None if hours_unverified else _calendar_windows(opening_hours, visit_date)
+    windows = _calendar_windows(place.get("openingHours", place.get("opening_hours")), visit_date)
     start = time_to_minutes(activity["startTime"])
     end = time_to_minutes(activity["endTime"])
     if "unverified" in str(place.get("source", "")).lower():
