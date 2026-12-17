@@ -20,6 +20,16 @@ def test_hue_day2_repair_and_reevaluate(monkeypatch):
 
     request = scenario["body"]["request"]
     original = deepcopy(scenario["body"]["plan"])
+    # Day 2 as this test needs it: ATTR_H_01 07:00-08:00, then ATTR_H_08 at
+    # 08:30, before the synthetic 09:00 opening below. S05 itself may use other
+    # times, so the day is rebuilt here instead of read from the fixture.
+    day = original["days"][1]
+    by_place = {item["placeId"]: item for item in day["activities"]}
+    by_place["ATTR_H_01"].update(startTime="07:00", endTime="08:00")
+    by_place["ATTR_H_08"].update(startTime="08:30", endTime="09:30")
+    day["activities"] = [by_place["ATTR_H_01"], by_place["ATTR_H_08"]]
+    day["travelLegs"] = [{**day["travelLegs"][0], "fromPlaceId": "ATTR_H_01",
+                          "toPlaceId": "ATTR_H_08"}]
     repaired = deepcopy(original)
 
     activity = repaired["days"][1]["activities"][1]

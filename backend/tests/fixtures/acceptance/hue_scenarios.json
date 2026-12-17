@@ -392,7 +392,7 @@
     },
     {
       "id": "S05_attr_h_08_before_opening",
-      "title": "ATTR_H_08 has approximate household opening hours, so 08:30 cannot be confirmed",
+      "title": "ATTR_H_08 (estimated opening 07:00) scheduled at 06:00",
       "endpoint": "/itineraries/evaluate",
       "body": {
         "request": {
@@ -466,30 +466,30 @@
               "date": "2026-12-02",
               "activities": [
                 {
-                  "activityId": "d2a",
-                  "placeId": "ATTR_H_01",
+                  "activityId": "d2b",
+                  "placeId": "ATTR_H_08",
                   "type": "sightseeing",
-                  "startTime": "07:00",
-                  "endTime": "08:00",
-                  "estimatedCostVnd": 150000,
+                  "startTime": "06:00",
+                  "endTime": "06:45",
+                  "estimatedCostVnd": 0,
                   "costStatus": "UNVERIFIED",
                   "reason": "acceptance fixture"
                 },
                 {
-                  "activityId": "d2b",
-                  "placeId": "ATTR_H_08",
+                  "activityId": "d2a",
+                  "placeId": "ATTR_H_01",
                   "type": "sightseeing",
-                  "startTime": "08:30",
-                  "endTime": "09:30",
-                  "estimatedCostVnd": 0,
+                  "startTime": "07:30",
+                  "endTime": "08:30",
+                  "estimatedCostVnd": 150000,
                   "costStatus": "UNVERIFIED",
                   "reason": "acceptance fixture"
                 }
               ],
               "travelLegs": [
                 {
-                  "fromPlaceId": "ATTR_H_01",
-                  "toPlaceId": "ATTR_H_08",
+                  "fromPlaceId": "ATTR_H_08",
+                  "toPlaceId": "ATTR_H_01",
                   "durationMin": null,
                   "distanceKm": null
                 }
@@ -534,9 +534,9 @@
       },
       "expected": {
         "http": 200,
-        "status": "UNVERIFIED",
+        "status": "INFEASIBLE",
         "codes": [
-          "OPENING_HOURS"
+          "OUTSIDE_OPENING_HOURS"
         ]
       },
       "owner": "M4",

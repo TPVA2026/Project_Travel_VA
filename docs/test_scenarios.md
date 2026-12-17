@@ -149,7 +149,7 @@ Các tham chiếu test bên dưới tính từ thư mục `backend/`. `A[...]` l
 
 | # | Đầu vào | Mong đợi |
 | --- | --- | --- |
-| S05 | ATTR_H_08 (mở cửa 09:00) xếp lúc 08:30 | 200 `INFEASIBLE`, `OUTSIDE_OPENING_HOURS` |
+| S05 | ATTR_H_08 (giờ mở cửa ước tính 07:00) xếp lúc 06:00 | 200 `INFEASIBLE`, `OUTSIDE_OPENING_HOURS` |
 | S06 | Plan không có `travelLegs` giữa các hoạt động liên tiếp | 200 `UNVERIFIED`, `MISSING_LEG` |
 | S10 | Hai hoạt động chồng giờ (08:00–11:00 và 10:30–12:00) | 422 `INVALID_PLAN` hoặc 200 `INFEASIBLE`; không `FEASIBLE` |
 | S11 | Giới hạn `betweenActivities` 10 phút, chặng ngày 2 mất 22 phút (ước tính) | 200 `INFEASIBLE`, `TRAVEL_LIMIT` |

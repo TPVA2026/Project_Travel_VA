@@ -32,7 +32,7 @@ reported as `FEASIBLE`: no Huế leg or trip cost (transport, lodging) is verifi
 | S02 | Valid 3-day Huế generation | `POST /itineraries/generate` | 200 `UNVERIFIED` + plan | 500 `CONFIG` | **BLOCKED** — no `GEMINI_API_KEY` on the box | M3 |
 | S03 | Valid 3-day Huế plan (dataset-grounded fixture) | `POST /itineraries/evaluate` | 200 `UNVERIFIED`, `BUDGET`, `UNSUPPORTED_LEG`; never `FEASIBLE` | 200 `UNVERIFIED`, `BUDGET`, `UNSUPPORTED_LEG`, `TRAVEL_DATA`, `TRANSFER_GAP` | PASS | M4 |
 | S04 | Rank the same plan | `POST /itineraries/rank` | 200, `ranked: []`, plan in `excluded` | as expected | PASS | M4 |
-| S05 | ATTR_H_08 at 08:30 (opens 09:00) | `/itineraries/evaluate` | 200 `INFEASIBLE`, `OUTSIDE_OPENING_HOURS` | as expected | PASS | M4 |
+| S05 | ATTR_H_08 at 06:00 (estimated opening 07:00) | `/itineraries/evaluate` | 200 `INFEASIBLE`, `OUTSIDE_OPENING_HOURS` | as expected | PASS | M4 |
 | S06 | No travel legs | `/itineraries/evaluate` | 200 `UNVERIFIED`, `MISSING_LEG` | as expected | PASS | M4 |
 | S07 | Over budget, group 300,000 VND | `/itineraries/evaluate` | 200 `INFEASIBLE`, `BUDGET` | as expected | PASS | M4 |
 | S08 | Over budget, perPerson 300,000 × 2 | `/itineraries/evaluate` | 200 `INFEASIBLE`, `BUDGET` | as expected | PASS | M4 |

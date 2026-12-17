@@ -87,12 +87,38 @@ def test_break_in_opening_hours_is_not_a_valid_visit(m4_case):
     assert validate_schedule(request, plan, dataset)["status"] == "INFEASIBLE"
 
 
-def test_estimated_opening_hours_are_not_a_hard_constraint(m4_case):
-    request, plan, dataset, _ = m4_case
-    place = dataset["attractions"][0]
-    place["opening_hours"] = "09:00 - 17:00"
+def _estimated_hours(place, hours, status="ESTIMATED"):
+    place["opening_hours"] = hours
     place["unverifiedFields"] = ["openingHours"]
-    place["openingHoursEvidence"] = {"status": "ESTIMATED"}
+    place["openingHoursEvidence"] = {"status": status}
+
+
+def test_estimated_opening_hours_inside_the_window_are_not_unverified(m4_case):
+    request, plan, dataset, _ = m4_case
+    known = validate_schedule(request, plan, deepcopy(dataset))
+    _estimated_hours(dataset["attractions"][0], "07:00 - 17:30")
+
+    result = validate_schedule(request, plan, dataset)
+
+    assert not any(item["code"] == "OPENING_HOURS" for item in result["reasons"])
+    assert result["status"] == known["status"] == "FEASIBLE"
+
+
+def test_estimated_opening_hours_are_checked_like_known_hours(m4_case):
+    request, plan, dataset, _ = m4_case
+    _estimated_hours(dataset["attractions"][0], "09:00 - 17:00")
+
+    result = validate_schedule(request, plan, dataset)
+
+    assert result["status"] == "INFEASIBLE"
+    assert any(item["code"] == "OUTSIDE_OPENING_HOURS" for item in result["reasons"])
+    assert not any(item["code"] == "OPENING_HOURS" for item in result["reasons"])
+
+
+@pytest.mark.parametrize("status", ["UNVERIFIED", "PENDING", "SOURCE_REPORTED_UNVERIFIED"])
+def test_opening_hours_without_usable_evidence_stay_unverified(m4_case, status):
+    request, plan, dataset, _ = m4_case
+    _estimated_hours(dataset["attractions"][0], "09:00 - 17:00", status)
 
     result = validate_schedule(request, plan, dataset)
 
