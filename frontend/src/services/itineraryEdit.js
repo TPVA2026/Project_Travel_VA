@@ -230,6 +230,8 @@ export function getValidAlternatives(plan, dayNumber, activityId, catalog = [], 
       ...place,
       curated: isNearCoords(currentCoords, place) && isPriceClose(currentPrice, place.priceVnd),
     }))
+    // Curated places first; the order inside each group stays the same.
+    .sort((a, b) => Number(b.curated) - Number(a.curated))
 }
 
 function finiteNumberOrUndefined(value) {
